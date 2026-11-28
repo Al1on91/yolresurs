@@ -18427,5 +18427,1467 @@
   "fileSize": 0,
   "createdAt": 1795746593123,
   "updatedAt": 1795746593123
+ },
+ {
+  "id": "a20261128-01",
+  "ident": "YR-20261128-01",
+  "title": "Technical Solutions For Paved And Unpaved Roads - A PIARC Collection Of Case Studies In Low, Middle And High Income Countries (2026R15EN)",
+  "authors": [
+   "PIARC Technical Committee 2.2"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "qoplamasiz yo‘llar",
+   "past xarajatli qoplama",
+   "сельские дороги",
+   "unpaved roads",
+   "rural roads"
+  ],
+  "abs": "Case-study collection by PIARC TC 2.2 on paved and unpaved road solutions in Canada, Romania, Uganda, Tunisia, Chile, Burkina Faso, Niger and Spain. It analyses obstacles such as low investment and weak maintenance and proposes practical recommendations for improving rural and interurban accessibility.",
+  "link": "https://www.piarc.org/ressources/publications/source/5/15bb6c80-49591-2026R15EN-Technical-Solutions-Paved-Unpaved-Roads-PIARC-Case-Studies-Collection.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplamali va qoplamasiz yo‘llar uchun texnik yechimlar — past, o‘rta va yuqori daromadli mamlakatlar tajribasi (PIARC, 2026)",
+    "ab": "PIARC TK 2.2 tomonidan tayyorlangan 29 betlik to‘plam Kanada, Ruminiya, Uganda, Tunis, Chili, Burkina-Faso, Niger va Ispaniyadagi qoplamali va shag‘al/tuproq yo‘llar bo‘yicha amaliy yechimlarni ko‘rib chiqadi. Kam investitsiya, sust ta’mirlash va resurs taqchilligi kabi to‘siqlar tahlil qilinib, qishloq va shaharlararo yo‘llarda qulaylikni oshirish uchun tavsiyalar beriladi. O‘zbekistonda ming kilometrlab mahalliy va qishloq yo‘llari rekonstruksiya qilinayotgani sababli bu tajriba arzon va bardoshli yechim tanlashda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208788,
+  "updatedAt": 1795833208788
+ },
+ {
+  "id": "a20261128-02",
+  "ident": "YR-20261128-02",
+  "title": "Coping with Extreme Weather Events - A PIARC Technical Report (2026R14EN)",
+  "authors": [
+   "PIARC Technical Committee 1.5"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ekstremal ob-havo",
+   "favqulodda vaziyatlar",
+   "yo‘l tarmog‘i chidamliligi",
+   "экстремальные погодные явления",
+   "extreme weather",
+   "disaster management"
+  ],
+  "abs": "PIARC TC 1.5 report based on a survey of 67 respondents from 29 countries and 20 case studies on how road administrations prepare for and respond to floods, heavy rain, wildfires and droughts. It identifies gaps in prediction technology, inter-agency data sharing and funding and gives recommendations for decision-makers.",
+  "link": "https://www.piarc.org/ressources/publications/source/5/15ace274-49552-2026R14EN-Coping-Extreme-Weather-Events-PIARC-Technical-Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ekstremal ob-havo hodisalariga bardosh berish (PIARC texnik hisoboti, 2026)",
+    "ab": "50 betlik hisobot 29 mamlakatdan 67 ta javob va 10 mamlakatdagi 20 ta amaliy misolga asoslanadi: toshqin, kuchli yomg‘ir, yong‘in va qurg‘oqchilik yo‘llarga eng ko‘p zarar yetkazuvchi xavflar sifatida qayd etilgan. Respondentlarning ~60 foizi ob-havoni bashorat qilish uchun avtomatik meteostansiya va SMS ogohlantirishlardan foydalanadi, ammo idoralararo ma’lumot almashinuvi va moliyalash zaif. O‘zbekistonda sel, suv toshqini va issiq to‘lqinlari yo‘llarga xavf solayotgani uchun bu tavsiyalar favqulodda reja tuzishda muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208789,
+  "updatedAt": 1795833208789
+ },
+ {
+  "id": "a20261128-03",
+  "ident": "YR-20261128-03",
+  "title": "Winter Maintenance In Urban Areas - Survey Methodology And Key Results (2026R16EN)",
+  "authors": [
+   "PIARC Technical Committee 3.2"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishki saqlash",
+   "shahar ko‘chalari",
+   "muzga qarshi materiallar",
+   "зимнее содержание",
+   "winter maintenance",
+   "de-icing"
+  ],
+  "abs": "Early results of a PIARC survey (80+ responses, about 30 countries) on winter service for pedestrian, cycling and micromobility networks in cities. It finds that days below freezing predict winter-service length better than snowfall and that sodium chloride dominates, with uneven use of pre-wetted salt.",
+  "link": "https://www.piarc.org/ressources/publications/source/5/15bb742e-49601-2026R16EN-Winter-Maintenance-Urban-Areas-Survey-Methodology-Key-Results-PIARC-Technical-Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shahar hududlarida qishki saqlash — so‘rov metodikasi va asosiy natijalar (PIARC, 2026)",
+    "ab": "PIARC TK 3.2 ning 30 ga yaqin mamlakatdan 80 dan ortiq javobga asoslangan so‘rovi piyodalar yo‘laklari, velosiped va mikromobillik tarmoqlarida qishki xizmat amaliyotini o‘rganadi. Qishki xizmat davomiyligini qor miqdoridan ko‘ra sovuq kunlar soni aniqroq belgilashi, natriy xlorid eng ko‘p ishlatilishi va namlangan tuz qo‘llanishi shaharlarda keskin farq qilishi aniqlangan. Toshkent va tog‘li viloyatlarda qishki saqlashni rejalashtirishda foydali qiyosiy manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208790,
+  "updatedAt": 1795833208790
+ },
+ {
+  "id": "a20261128-04",
+  "ident": "YR-20261128-04",
+  "title": "Electric Road Systems - A PIARC Collection of Case Studies (2026R11EN)",
+  "authors": [
+   "PIARC Technical Committee 3.5"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "elektr yo‘l tizimlari",
+   "dekarbonizatsiya",
+   "avtomagistral",
+   "электрифицированные дороги",
+   "electric road systems",
+   "ERS"
+  ],
+  "abs": "Review of the state of the art of electric road systems with 26 use cases from trials in 7 countries over the past five years. Cases are compared on decarbonisation strategy, life-cycle cost, business case and deployment, mostly on open roads and motorways.",
+  "link": "https://www.piarc.org/ressources/publications/source/5/159503dd-49449-2026R11EN-Electric-Road-Systems-PIARC-Collection-Case-Studies.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Elektr yo‘l tizimlari — PIARC amaliy misollar to‘plami (2026)",
+    "ab": "104 betlik to‘plam 7 mamlakatdagi so‘nggi besh yillik sinovlardan 26 ta elektr yo‘l tizimi (ERS) misolini dekarbonizatsiya strategiyasi, hayotiy sikl xarajati va biznes-model bo‘yicha taqqoslaydi. Aksariyat loyihalar ochiq yo‘l va avtomagistrallarda sinalgani texnologiya yetukligi oshganini ko‘rsatadi. O‘zbekistonda yuk tashish yo‘laklari va transportni yashillashtirish strategiyasi uchun uzoq muddatli istiqbolni baholashga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208791,
+  "updatedAt": 1795833208791
+ },
+ {
+  "id": "a20261128-05",
+  "ident": "YR-20261128-05",
+  "title": "Decarbonisation of the Road Transport Sector - A PIARC Briefing Note (2026R03EN)",
+  "authors": [
+   "PIARC Technical Committee 3.5"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "dekarbonizatsiya",
+   "issiqxona gazlari",
+   "yo‘l transporti",
+   "декарбонизация",
+   "decarbonisation",
+   "climate policy"
+  ],
+  "abs": "Literature-based briefing note mapping the challenges of decarbonising road transport into ten areas such as demand management, modal shift, technology, circular economy and financing. It compares national pathways toward climate neutrality and includes a chapter on low- and middle-income countries.",
+  "link": "https://www.piarc.org/ressources/publications/source/4/14986b66-48265-2026R03EN-Decarbonisation-Road-Transport-Sector-PIARC-Briefing-Note.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l transporti sohasini dekarbonizatsiya qilish — PIARC qisqacha sharhi (2026)",
+    "ab": "Sharh yo‘l transportidagi uglerod chiqindilarini kamaytirish muammolarini o‘nta yo‘nalishga ajratadi: talabni boshqarish, transport turini almashtirish, texnologik innovatsiya, aylanma iqtisodiyot va moliyalash. Ichki yonuv dvigatellarini taqiqlashdan vodorod strategiyasigacha bo‘lgan milliy yondashuvlar taqqoslanib, past va o‘rta daromadli mamlakatlarga alohida bob bag‘ishlangan. O‘zbekistonning “yashil” iqtisodiyot va Parij kelishuvi majburiyatlari doirasida yo‘l sohasi siyosatini shakllantirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208792,
+  "updatedAt": 1795833208792
+ },
+ {
+  "id": "a20261128-06",
+  "ident": "YR-20261128-06",
+  "title": "Supporting Supply Chain During Extreme Weather Events - A PIARC Survey Report (2026R05EN)",
+  "authors": [
+   "PIARC Technical Committee 1.5"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ta’minot zanjiri",
+   "favqulodda vaziyat",
+   "logistika",
+   "цепочки поставок",
+   "supply chain",
+   "emergency response"
+  ],
+  "abs": "Intermediate PIARC survey report (questionnaire October–November 2024) on how road and transport agencies support freight supply chains during extreme weather. It finds good general emergency preparedness but weak awareness, data collection and support for supply-chain needs.",
+  "link": "https://www.piarc.org/ressources/publications/source/4/14e7160d-48647-2026R05EN-Supporting-Supply-Chain-Extreme-Weather-Events-PIARC-Survey-Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ekstremal ob-havo paytida ta’minot zanjirini qo‘llab-quvvatlash — PIARC so‘rov hisoboti (2026)",
+    "ab": "19 betlik oraliq hisobot transport tashkilotlari favqulodda vaziyatlarga yaxshi tayyor ekanini, ammo yuk tashish va ta’minot zanjiri ehtiyojlarini kuzatish, ma’lumot to‘plash va qo‘llab-quvvatlash sust ekanini ko‘rsatadi. Yakuniy texnik hisobot 2027-yilgi Jahon yo‘l kongressidan keyin chiqishi rejalashtirilgan. Tranzit yuk oqimi o‘sayotgan O‘zbekiston uchun yo‘l yopilganda logistikani saqlash rejalari muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208793,
+  "updatedAt": 1795833208793
+ },
+ {
+  "id": "a20261128-07",
+  "ident": "YR-20261128-07",
+  "title": "Measures for Improving Resilience of Road Network - A PIARC Technical Report (2023R38EN)",
+  "authors": [
+   "PIARC Technical Committee 3.3"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l tarmog‘i chidamliligi",
+   "aktivlarni boshqarish",
+   "profilaktik ta’mirlash",
+   "устойчивость дорожной сети",
+   "resilience",
+   "asset management"
+  ],
+  "abs": "98-page report explaining resilience concepts (robustness, redundancy, rapidity, resourcefulness) and practical measures for reducing hazard magnitude, failure probability and consequences, plus recovery actions. Examples come from both low- and high-income countries and argue for building resilience into maintenance prioritisation.",
+  "link": "https://www.piarc.org/ressources/publications/source/3/11eac013-43552-2023R38EN-Measures-for-Improving-Resilience-of-Road-Network-A-PIARC-Technical-Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l tarmog‘ining chidamliligini oshirish choralari (PIARC texnik hisoboti, 2023)",
+    "ab": "Hisobot chidamlilikning to‘rt jihatini — mustahkamlik, zaxira yo‘nalishlar, tez tiklanish va resurslardan oqilona foydalanishni tushuntiradi hamda profilaktik ta’mirlash, inshoot ishdan chiqishi ehtimolini kamaytirish va oqibatlarni yumshatish bo‘yicha amaliy misollar keltiradi. Chidamlilikni, ayniqsa ta’mirlash ustuvorligini belgilashda, qaror qabul qilishning asosiy mezoniga aylantirish tavsiya etiladi. O‘zbekiston yo‘l aktivlarini boshqarish tizimini rivojlantirishda bevosita qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208794,
+  "updatedAt": 1795833208794
+ },
+ {
+  "id": "a20261128-08",
+  "ident": "YR-20261128-08",
+  "title": "Climate Change, Other Hazards and Resilience of Road Networks - A PIARC Collection of Case Studies (2022R33EN)",
+  "authors": [
+   "PIARC Technical Committee 1.4"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "iqlim o‘zgarishi",
+   "xavflar",
+   "yo‘l chidamliligi",
+   "изменение климата",
+   "climate change adaptation",
+   "case studies"
+  ],
+  "abs": "Collection of 71 case studies from 24 countries on climate change, other hazards and road network resilience, gathered by survey. Part 1 explains methodology and resilience definitions; Part 2 summarises key cases by whole-network, regional and asset-specific focus.",
+  "link": "https://www.piarc.org/ressources/publications/source/1/e6a134f-39884-2022R33EN-Climate-Change-Other-Hazards-and-Resilience-of-Road-Networks-A-PIARC-Collection-of-Case-Studies.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Iqlim o‘zgarishi, boshqa xavflar va yo‘l tarmoqlarining chidamliligi — amaliy misollar (PIARC, 2022)",
+    "ab": "56 betlik to‘plam olti qit’adagi 24 mamlakatdan 71 ta tadqiqotni yagona shablon asosida umumlashtiradi va chidamlilik ta’riflari hamda baholash usullarini tushuntiradi. Misollar butun tarmoq, mintaqa va alohida inshoot darajasida guruhlangan. O‘zbekistonda iqlimga moslashuv rejalarini tuzishda xorijiy tajribani tanlashga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208795,
+  "updatedAt": 1795833208795
+ },
+ {
+  "id": "a20261128-09",
+  "ident": "YR-20261128-09",
+  "title": "Well-Prepared Projects in Low- and Middle-Income Countries - A PIARC Technical Report (2023R53EN)",
+  "authors": [
+   "PIARC Task Force 1.3"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "loyiha tayyorlash",
+   "xalqaro moliya institutlari",
+   "xarid",
+   "подготовка проектов",
+   "project preparation",
+   "MDB procurement"
+  ],
+  "abs": "PIARC task-force report on preparing road projects in low- and middle-income countries. It examines how recent multilateral development bank changes (Paris alignment, rated procurement criteria) and quality-infrastructure initiatives like Blue Dot Network and FAST-Infra affect preparation, procurement and financing.",
+  "link": "https://www.piarc.org/ressources/publications/source/3/11d94e13-45222-2023R53EN-Well-Prepared-Projects-in-LMICs-PIARC-Technical-Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Past va o‘rta daromadli mamlakatlarda yaxshi tayyorlangan yo‘l loyihalari (PIARC, 2023)",
+    "ab": "45 betlik hisobot yo‘l loyihalarini tayyorlash bosqichidagi kamchiliklar va xalqaro taraqqiyot banklarining yangi talablari — Parij kelishuviga moslik, xaridda sifat mezonlari — loyiha tayyorlash, xarid va moliyalashga qanday ta’sir qilishini tahlil qiladi. Blue Dot Network va FAST-Infra kabi sifatli infratuzilma tashabbuslari ham ko‘rib chiqiladi. O‘zbekistonda ADB, Jahon banki va AIIB moliyalayotgan yo‘l loyihalarini tayyorlashda to‘g‘ridan-to‘g‘ri qo‘llanma bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208796,
+  "updatedAt": 1795833208796
+ },
+ {
+  "id": "a20261128-10",
+  "ident": "YR-20261128-10",
+  "title": "Final Programme Report: CEDR Call 2022 Data (DROIDS, PRESORT, TIARA)",
+  "authors": [
+   "Risto Kulmala",
+   "Adewole Adesiyun",
+   "Ilkka Kotilainen",
+   "Scott Stephenson",
+   "Alan Walker"
+  ],
+  "org": "CEDR (Yevropa)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "raqamli yo‘l operatori",
+   "yo‘l ma’lumotlari",
+   "C-ITS",
+   "цифровизация дорог",
+   "digital road operator",
+   "road data"
+  ],
+  "abs": "Final report of CEDR's 2022 Data research call combining three projects: DROIDS on national road authorities becoming digital road operators, PRESORT on third-party data use, and TIARA on trust and privacy in C-ITS. It proposes a data strategy and an 11-category roadmap, with asset management, speed-limit data and road works as top use cases.",
+  "link": "https://www.cedr.eu/docs/view/69dccb1a01fb2-en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CEDR 2022 “Ma’lumotlar” chaqirig‘i bo‘yicha yakuniy hisobot (2025)",
+    "ab": "41 betlik hisobot uch loyiha natijasini birlashtiradi: DROIDS — yo‘l idoralarining raqamli operatorga aylanishi va raqamli egizak tushunchalari, PRESORT — tashqi provayderlar ma’lumotlaridan foydalanish, TIARA — C-ITS da ishonch va maxfiylik. Ustuvor yo‘nalishlar sifatida aktivlarni boshqarish, tezlik cheklovlari ma’lumotlari va yo‘l ishlari belgilangan, 11 toifali harakat rejasi taklif etiladi. O‘zbekiston yo‘l qo‘mitasining raqamlashtirish dasturlari uchun tayyor strategik andoza."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208797,
+  "updatedAt": 1795833208797
+ },
+ {
+  "id": "a20261128-11",
+  "ident": "YR-20261128-11",
+  "title": "CEDR Call 2021 Remote Condition Monitoring of Physical Road Assets: Final Programme Report (CR2025-02)",
+  "authors": [
+   "Robin Workman",
+   "Kevin McPherson",
+   "Alex Wright",
+   "Darko Kokot",
+   "Anna Arvidsson"
+  ],
+  "org": "CEDR (Yevropa)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "masofaviy monitoring",
+   "ko‘prik inspeksiyasi",
+   "qoplama holati",
+   "мониторинг состояния",
+   "remote condition monitoring",
+   "INFRACOMS"
+  ],
+  "abs": "Final report of the INFRACOMS project on helping road agencies appraise and adopt remote monitoring technologies for pavements and bridges. It describes the online knowledge base, appraisal methodology, data architecture model, self-assessment toolkit and three options for sustaining the platform.",
+  "link": "https://www.cedr.eu/docs/view/6839d4b390bf3-en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l aktivlari holatini masofadan monitoring qilish — CEDR 2021 chaqirig‘i yakuniy hisoboti (2025)",
+    "ab": "INFRACOMS loyihasi yo‘l qoplamalari va ko‘priklar holatini masofadan kuzatish texnologiyalarini baholash uchun onlayn bilimlar bazasi, baholash metodikasi, ma’lumotlar arxitekturasi va o‘z-o‘zini baholash vositasini yaratdi. Norvegiyadagi ko‘prikda inspeksiya tizimini namoyish qilish loyihasi va platformani saqlashning uch varianti taklif etilgan. O‘zbekistonda dron, sensor va tasvir asosida yo‘l diagnostikasini joriy etishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208798,
+  "updatedAt": 1795833208798
+ },
+ {
+  "id": "a20261128-12",
+  "ident": "YR-20261128-12",
+  "title": "INFRACOMS D5.2/D5.3 Roadmap implementation report & Roadmap to adopt remote monitoring technologies",
+  "authors": [
+   "Anna Arvidsson",
+   "Darko Kokot",
+   "Kevin McPherson",
+   "Robin Workman",
+   "Yuguang Yang"
+  ],
+  "org": "CEDR (Yevropa)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "texnologiyani joriy etish",
+   "yo‘l xaritasi",
+   "ko‘prik monitoringi",
+   "внедрение технологий",
+   "technology roadmap",
+   "asset monitoring"
+  ],
+  "abs": "INFRACOMS deliverable presenting an organisational self-assessment tool piloted by the Norwegian Public Roads Administration and a nine-element framework for implementing new remote-monitoring technologies for pavements and bridges. It stresses running implementation as a managed project and planning scale-up from the pilot stage.",
+  "link": "https://www.cedr.eu/docs/view/671815360d87e-en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Masofaviy monitoring texnologiyalarini joriy etish yo‘l xaritasi (CEDR INFRACOMS, 2024)",
+    "ab": "25 betlik hujjat yo‘l idorasining tayyorgarligini strategiya, rejalashtirish, ishlab chiqish va joriy etish bo‘yicha baholovchi vositani hamda xavf, xarajat-foyda, huquqiy, xarid, raqamli, xavfsizlik va boshqa to‘qqiz elementli joriy etish ramkasini taqdim etadi. Sinov loyihasidan boshlab miqyoslashni rejalashtirish tavsiya qilinadi. O‘zbekistonda yangi diagnostika uskunalarini xarid qilish va tatbiq etishni tizimli tashkil etishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208799,
+  "updatedAt": 1795833208799
+ },
+ {
+  "id": "a20261128-13",
+  "ident": "YR-20261128-13",
+  "title": "ICARUS D2.3 Guidelines providing an overview of and characterisation of adaptation options, with recommendations on implementation",
+  "authors": [
+   "Caitriona de Paor",
+   "Lorcan Connolly",
+   "Thomas Bles",
+   "Martin Lamb"
+  ],
+  "org": "CEDR (Yevropa)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "iqlimga moslashuv",
+   "moslashuv choralari",
+   "yo‘l idoralari",
+   "адаптация к климату",
+   "climate adaptation",
+   "ICARUS"
+  ],
+  "abs": "CEDR ICARUS guideline that maps more than 500 ROADAPT adaptation measures to climate impact drivers and characterises them by asset type, life-cycle stage, nature-based potential and emerging technology. It sets out a five-block implementation process with decision gates and practical lessons for national road authorities.",
+  "link": "https://www.cedr.eu/docs/view/66e491afa33a2-en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Iqlimga moslashuv choralari va ularni joriy etish bo‘yicha qo‘llanma (CEDR ICARUS D2.3, 2024)",
+    "ab": "Qo‘llanma 500 dan ortiq moslashuv chorasini iqlim ta’sir omillari, inshoot turi va hayotiy sikl bosqichi bo‘yicha tasniflaydi hamda ko‘p mezonli baholash usulini beradi. Xabardorlik, qaror konteksti, chidamlilikni baholash, moslashuv rejasi va joriy etishdan iborat besh bosqichli jarayon taklif qilinadi. O‘zbekiston yo‘llarida issiqlik, sel va suv toshqini xavflariga moslashuv rejasini tuzishda amaliy vosita."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208800,
+  "updatedAt": 1795833208800
+ },
+ {
+  "id": "a20261128-14",
+  "ident": "YR-20261128-14",
+  "title": "ICARUS D4.2 Nature-based Solutions Report",
+  "authors": [
+   "Tiina Ketolainen",
+   "Stine Dybkjær",
+   "Ida Bülow Gregersen",
+   "Thomas Bles"
+  ],
+  "org": "CEDR (Yevropa)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tabiatga asoslangan yechimlar",
+   "yashil infratuzilma",
+   "iqlimga moslashuv",
+   "природоориентированные решения",
+   "nature-based solutions",
+   "road drainage"
+  ],
+  "abs": "CEDR ICARUS report on using nature-based solutions for climate adaptation of roads, adopting the European Commission definition. It covers stakeholder engagement, implementation success factors, barriers, a four-step valuation method linked to road-authority KPIs and an illustrative case study.",
+  "link": "https://www.cedr.eu/docs/view/66e4923e3b39a-en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘llarda tabiatga asoslangan yechimlar — CEDR ICARUS hisoboti (2024)",
+    "ab": "Hisobot yo‘l idoralari iqlim o‘zgarishiga moslashishda yashil infratuzilma va tabiatga asoslangan yechimlardan qanday foydalanishi mumkinligini tushuntiradi: manfaatdor tomonlarni jalb qilish, ta’mirlashni boshidan rejalashtirish va monitoring. Foydani yo‘l idorasining KPI ko‘rsatkichlariga bog‘lab baholovchi to‘rt bosqichli usul taklif etiladi. O‘zbekistonda yo‘l bo‘yi ko‘kalamzorlashtirish, eroziya va suv oqimini boshqarishda qo‘llanishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208801,
+  "updatedAt": 1795833208801
+ },
+ {
+  "id": "a20261128-15",
+  "ident": "YR-20261128-15",
+  "title": "ISAC WP1 Report: Building blocks for Intelligent Access",
+  "authors": [
+   "Scott Stephenson (AECOM)"
+  ],
+  "org": "CEDR (Yevropa)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "intellektual kirish",
+   "og‘ir yuk transporti",
+   "o‘ta yuklanish",
+   "интеллектуальный доступ",
+   "intelligent access",
+   "weigh-in-motion"
+  ],
+  "abs": "Report for the CEDR-funded ISAC project developing building blocks for Intelligent Access, matching freight vehicle characteristics and loads to infrastructure capacity. It reviews Australia's IAP, Estonia's VELUB, Italy's TEWeb and European pilots, identifies barriers and data gaps and proposes a five-step approach with an EU legal review.",
+  "link": "https://www.cedr.eu/docs/view/6985d4216e554-en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Intellektual kirish (Intelligent Access) tizimi uchun asosiy bloklar — CEDR ISAC hisoboti (2025)",
+    "ab": "Hisobot “to‘g‘ri yuk bilan to‘g‘ri transport to‘g‘ri yo‘lda to‘g‘ri vaqtda” tamoyilidagi tizimlarni — ruxsatnoma, dinamik marshrut va avtomatik nazoratni — Avstraliya, Estoniya, Italiya va boshqa davlatlar tajribasi asosida tahlil qiladi. Huquqiy asos, ma’lumot standartlari va transchegaraviy hamkorlik bo‘yicha besh bosqichli yondashuv taklif etiladi. O‘zbekistonda o‘ta yuklangan transport yo‘l qoplamasi va ko‘priklarni yemirayotgani sababli og‘irlik nazorati tizimini loyihalashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208802,
+  "updatedAt": 1795833208802
+ },
+ {
+  "id": "a20261128-16",
+  "ident": "YR-20261128-16",
+  "title": "ERTRAC Strategic Research Agenda — Input to 10th EU Framework Programme",
+  "authors": [
+   "ERTRAC"
+  ],
+  "org": "ERTRAC (Yevropa Ittifoqi)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ilmiy tadqiqot agendasi",
+   "yo‘l transporti",
+   "bashoratli ta’mirlash",
+   "научная повестка",
+   "strategic research agenda",
+   "FP10"
+  ],
+  "abs": "ERTRAC's final research agenda (March 2026) for road transport research in the EU FP10 period 2028–2035, built around a 2050 vision. Infrastructure topics include resilient networks, digital twins, AI-based predictive maintenance of pavements and bridges, low-carbon and recycled road materials and context-sensitive safe road design.",
+  "link": "https://www.ertrac.org/wp-content/uploads/2026/03/ERTRAC_SRA_for_FP10_final.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ERTRAC strategik tadqiqot agendasi — Yevropa Ittifoqining 10-ramka dasturi uchun (2026)",
+    "ab": "Hujjat 2028–2035 yillarda Yevropada yo‘l transporti bo‘yicha qanday tadqiqotlar moliyalashtirilishini belgilaydi: chidamli infratuzilma, raqamli egizaklar, qoplama va ko‘priklarni sun’iy intellekt yordamida bashoratli ta’mirlash, kam uglerodli beton, qayta ishlangan materiallar va g‘ovak qoplamalar. Shuningdek shina-yo‘l yemirilish zarralari va qishloq yo‘llarida xavfsiz dizayn mavzulari bor. O‘zbekiston ilmiy-tadqiqot institutlari o‘z mavzularini jahon yo‘nalishlariga moslashtirishi uchun yo‘l-yo‘riq."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208803,
+  "updatedAt": 1795833208803
+ },
+ {
+  "id": "a20261128-17",
+  "ident": "YR-20261128-17",
+  "title": "ERTRAC Road Transport Vision 2050",
+  "authors": [
+   "ERTRAC"
+  ],
+  "org": "ERTRAC (Yevropa Ittifoqi)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "2050 yil istiqboli",
+   "yo‘l transporti",
+   "xavfsiz yo‘l",
+   "видение 2050",
+   "road transport vision",
+   "resilience"
+  ],
+  "abs": "Eight-page vision adopted by the ERTRAC Plenary in June 2024 setting 2050 goals for seamless, zero-pollution, circular and safe road transport. It calls for right-sized, resilient, low-maintenance infrastructure, adaptive traffic management, smart charging networks and safe road design.",
+  "link": "https://www.ertrac.org/wp-content/uploads/2024/06/ERTRAC-Vision-2050-adopted-ERTRAC-Plenary-24-06-2024.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ERTRAC: 2050-yilgacha yo‘l transporti istiqboli (2024)",
+    "ab": "Qisqa hujjat Yevropa yo‘l transporti uchun 2050-yilgacha maqsadlarni belgilaydi: uzluksiz multimodal harakat, ifloslanishsiz va aylanma transport, xavfsizlik. Infratuzilma kam ta’mir talab qiladigan, buzilishlardan keyin tez tiklanadigan, avtomatlashtirilgan qurilish va saqlashga tayangan bo‘lishi kerakligi ta’kidlanadi. O‘zbekiston yo‘l sohasining uzoq muddatli konsepsiyasini ishlab chiqishda solishtirma manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208804,
+  "updatedAt": 1795833208804
+ },
+ {
+  "id": "a20261128-18",
+  "ident": "YR-20261128-18",
+  "title": "Long Distance Freight Transport: A roadmap for competitive, sustainable and resilient Road Transport",
+  "authors": [
+   "ERTRAC"
+  ],
+  "org": "ERTRAC (Yevropa Ittifoqi)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "uzoq masofali yuk tashish",
+   "og‘ir transport",
+   "ko‘prik monitoringi",
+   "грузовые перевозки",
+   "freight transport roadmap",
+   "intelligent access"
+  ],
+  "abs": "ERTRAC roadmap (March 2026) on research priorities for decarbonised, connected long-distance road freight to 2035/40. On infrastructure it highlights deteriorating networks, heavy-vehicle wear on pavements and bridges, condition-based maintenance, weigh-in-motion enforcement and structural health monitoring of bridges.",
+  "link": "https://www.ertrac.org/wp-content/uploads/2026/04/ERTRAC-Long-Distance-Freight-Transport-roadmap-2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Uzoq masofali yuk tashish yo‘l xaritasi — raqobatbardosh, barqaror va chidamli yo‘l transporti uchun (ERTRAC, 2026)",
+    "ab": "Yo‘l xaritasi Yevropada yo‘l tarmog‘i yomonlashayotgani, og‘ir transport qoplama va ko‘priklar yemirilishining asosiy sababi ekanini qayd etib, holatga asoslangan ta’mirlash, harakatdagi tortish (WIM) orqali nazorat va ko‘priklar strukturaviy monitoringini ustuvor deb belgilaydi. Elektr zaryadlash infratuzilmasi va og‘irroq avtopoyezdlarning yo‘llarga ta’siri ham muhokama qilinadi. Tranzit yuk oqimi ortib borayotgan O‘zbekiston magistrallari uchun dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208805,
+  "updatedAt": 1795833208805
+ },
+ {
+  "id": "a20261128-19",
+  "ident": "YR-20261128-19",
+  "title": "Kyrgyzstan Road Safety Design Guidance for Road Infrastructure Designers in Central Asia – English",
+  "authors": [
+   "Safe and Inclusive Road Designs in Central Asia",
+   "International Road Federation (IRF)"
+  ],
+  "org": "IRF / gTKP (xalqaro)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati xavfsizligi",
+   "yo‘l loyihalash",
+   "Markaziy Osiyo",
+   "Qirg‘iziston",
+   "безопасность дорожного движения",
+   "road safety design",
+   "CAREC"
+  ],
+  "abs": "Country road safety design guidance for road infrastructure designers in Kyrgyzstan, prepared under the Safe and Inclusive Road Designs in Central Asia initiative (CAREC road safety guidance) and published on the IRF gTKP library. It complements the parallel guidance documents for Uzbekistan and Tajikistan.",
+  "link": "https://www.gtkp.com/knowledge/road-safety-design-guidance-for-road-infrastructure-designers-in-central-asia-kyrgyzstan/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qirg‘iziston: Markaziy Osiyo yo‘l infratuzilmasi loyihachilari uchun yo‘l xavfsizligi dizayni qo‘llanmasi (2025)",
+    "ab": "Qo‘llanma Markaziy Osiyoda xavfsiz va inklyuziv yo‘l dizayni tashabbusi doirasida Qirg‘iziston uchun tayyorlangan va yo‘l loyihachilariga xavfsiz infratuzilma yechimlarini tavsiya qiladi. U O‘zbekiston va Tojikiston uchun chiqarilgan shu turkumdagi qo‘llanmalar bilan bir xil tuzilishga ega. Qo‘shni davlatlar me’yorlarini taqqoslash va transchegaraviy yo‘laklarda yagona xavfsizlik yondashuvini qo‘llashda O‘zbekiston mutaxassislari uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208806,
+  "updatedAt": 1795833208806
+ },
+ {
+  "id": "a20261128-20",
+  "ident": "YR-20261128-20",
+  "title": "Tajikistan Road Safety Design Guidance for Road Infrastructure Designers in Central Asia – English",
+  "authors": [
+   "Safe and Inclusive Road Designs in Central Asia",
+   "International Road Federation (IRF)"
+  ],
+  "org": "IRF / gTKP (xalqaro)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati xavfsizligi",
+   "yo‘l loyihalash",
+   "Markaziy Osiyo",
+   "Tojikiston",
+   "безопасность дорожного движения",
+   "road safety design",
+   "CAREC"
+  ],
+  "abs": "Country road safety design guidance for road infrastructure designers in Tajikistan, prepared under the Safe and Inclusive Road Designs in Central Asia initiative (CAREC road safety guidance) and published on the IRF gTKP library. It forms a set with the Uzbekistan and Kyrgyzstan guidance documents.",
+  "link": "https://www.gtkp.com/knowledge/tajikistan-road-safety-design-guidance-for-road-infrastructure-designers-in-central-asia-english/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tojikiston: Markaziy Osiyo yo‘l infratuzilmasi loyihachilari uchun yo‘l xavfsizligi dizayni qo‘llanmasi (2025)",
+    "ab": "Markaziy Osiyoda xavfsiz va inklyuziv yo‘l dizayni tashabbusi doirasida Tojikiston uchun tayyorlangan qo‘llanma tog‘li hududlar yo‘llarini loyihalashda xavfsizlik choralarini tavsiya etadi. O‘zbekiston va Qirg‘iziston qo‘llanmalari bilan bitta turkumni tashkil qiladi. Tog‘li va chegaraoldi yo‘llarda ishlaydigan O‘zbekiston loyihachilari uchun qiyosiy manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208807,
+  "updatedAt": 1795833208807
+ },
+ {
+  "id": "a20261128-21",
+  "ident": "YR-20261128-21",
+  "title": "Uzbekistan Road Crash Data Review and Reporting: Status and Recommendations",
+  "authors": [
+   "Asian Development Bank (ADB)",
+   "CAREC"
+  ],
+  "org": "ADB / CAREC (xalqaro, O‘zbekiston uchun)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "YTH statistikasi",
+   "avariya ma’lumotlari bazasi",
+   "O‘zbekiston",
+   "статистика ДТП",
+   "road crash data",
+   "CAREC road safety"
+  ],
+  "abs": "ADB/CAREC review (March 2025) of how road crashes are recorded in Uzbekistan, reporting 11,068 deaths in 2018–2022 and a rise in fatalities after 2020. It recommends a single emergency number, internationally aligned injury definitions, GPS-coded police forms and a single GIS-based national crash database.",
+  "link": "https://carecprogram.org/uploads/UZB-Road-Crash-Data-Review_MAR2025_web.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘zbekistonda yo‘l-transport hodisalari ma’lumotlarini yig‘ish va hisobot berish: holat va tavsiyalar (ADB/CAREC, 2025)",
+    "ab": "Hisobotga ko‘ra 2018–2022 yillarda O‘zbekistonda 43 196 ta YTH, 41 816 jarohat va 11 068 o‘lim qayd etilgan; 2020–2022 yillarda o‘lim soni 46 foizga oshgan. Yagona favqulodda raqam, AIS/MAIS asosidagi jarohat ta’riflari, GPS koordinatali bayonnomalar va GIS asosidagi yagona milliy YTH bazasini yaratish tavsiya qilinadi. Xavfli uchastkalarni aniqlash va yo‘l xavfsizligi auditini ma’lumotga asoslash uchun bevosita zarur hujjat."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208808,
+  "updatedAt": 1795833208808
+ },
+ {
+  "id": "a20261128-22",
+  "ident": "YR-20261128-22",
+  "title": "Road Safety Performance Review: Uzbekistan (ECE/TRANS/349)",
+  "authors": [
+   "UNECE",
+   "UNICEF Uzbekistan"
+  ],
+  "org": "UNECE / UNICEF (xalqaro, O‘zbekiston uchun)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi",
+   "milliy baholash",
+   "piyodalar",
+   "O‘zbekiston",
+   "безопасность дорожного движения",
+   "road safety performance review",
+   "UNECE"
+  ],
+  "abs": "UN review of Uzbekistan's road safety system and compliance with UN road safety legal instruments. It reports 2,356 deaths in 2022, about half of them pedestrians, notes the lack of unified national road design standards and infrastructure safety management rules, and recommends functional road classification, regular audits and separation of vulnerable users.",
+  "link": "https://www.unicef.org/uzbekistan/en/media/6321/file/Road%20Safety%20Performance%20Review_ENG.pdf.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "BMT yo‘l harakati xavfsizligi bo‘yicha samaradorlik sharhi: O‘zbekiston (UNECE/UNICEF, 2024)",
+    "ab": "Sharhga ko‘ra 2022-yilda 2 356 kishi halok bo‘lgan (100 ming aholiga 6,7), qurbonlarning qariyb yarmi piyodalar, halokatli YTHlarning ~30 foizida tezlik omili bor, iqtisodiy zarar YaIMning 2,6–3,8 foizini tashkil etadi. Yagona milliy yo‘l loyihalash standartlari va infratuzilma xavfsizligini boshqarish qoidalarini qabul qilish, yo‘l va ko‘chalarni funksional tasniflash, muntazam audit hamda zaif foydalanuvchilarni ajratish tavsiya etiladi. O‘zbekiston yo‘l me’yorlarini qayta ko‘rib chiqishda asosiy xalqaro baholash hujjati."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208809,
+  "updatedAt": 1795833208809
+ },
+ {
+  "id": "a20261128-23",
+  "ident": "YR-20261128-23",
+  "title": "Road Safety Report Card for the CAREC Region",
+  "authors": [
+   "Asian Development Bank (ADB)"
+  ],
+  "org": "ADB / CAREC (xalqaro)",
+  "cat": "report",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi",
+   "CAREC",
+   "Markaziy Osiyo",
+   "Safe System",
+   "безопасность дорожного движения",
+   "road safety report card"
+  ],
+  "abs": "ADB report (July 2022) tracking how 11 CAREC countries, including Uzbekistan, implement the CAREC Road Safety Strategy 2017–2030 under the Safe System pillars. It recommends crash databases, empowered lead agencies, dedicated funding, star-rating programmes, UNECE vehicle standards and stronger road policing.",
+  "link": "https://www.adb.org/sites/default/files/publication/813381/road-safety-report-card-carec-region.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CAREC mintaqasi uchun yo‘l harakati xavfsizligi hisobot kartasi (ADB, 2022)",
+    "ab": "Hisobot O‘zbekiston bilan birga 11 ta CAREC davlatining 2030-yilgacha CAREC yo‘laklarida o‘limni 2010-yilga nisbatan ikki baravar kamaytirish strategiyasini bajarishini Safe System yondashuvi bo‘yicha baholaydi. YTH bazalarini yaratish, yetakchi idorani kuchaytirish, maxsus moliyalash va yo‘llarni yulduzli reyting (iRAP) asosida yaxshilash tavsiya qilinadi. O‘zbekistonni qo‘shni davlatlar bilan taqqoslash uchun qulay manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208810,
+  "updatedAt": 1795833208810
+ },
+ {
+  "id": "a20261128-24",
+  "ident": "YR-20261128-24",
+  "title": "Uzbekistan: Bukhara Road Network Improvement Project (Phase 1), P000313 — Project Implementation Monitoring Report No.7 (September 2025)",
+  "authors": [
+   "Asian Infrastructure Investment Bank (AIIB)"
+  ],
+  "org": "AIIB (xalqaro, O‘zbekiston uchun)",
+  "cat": "project",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "Buxoro",
+   "A380 yo‘li",
+   "rekonstruksiya",
+   "loyiha monitoringi",
+   "реконструкция дорог",
+   "AIIB",
+   "project monitoring"
+  ],
+  "abs": "AIIB implementation monitoring report (progress to 15 September 2025) for rehabilitation of 78 km of international road A380 around Bukhara, financed by a US$165.5 million loan. It reports lot-by-lot physical progress, delays from under-mobilisation and material sourcing, and results indicators such as lanes upgraded and climate-resilient kilometres.",
+  "link": "https://www.aiib.org/en/projects/details/2025/_download/Uzbekistan/PIMR_SBF_Uzbekistan_P000313_Bukhara-Road-Network-Improvement-Project-Phase-1_No.7_September_2025_Public-Version.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Buxoro yo‘l tarmog‘ini yaxshilash loyihasi (1-bosqich) — AIIB monitoring hisoboti №7 (2025)",
+    "ab": "Hisobot Buxoro shahri atrofidagi A380 xalqaro yo‘lining 78 km uchastkasini reabilitatsiya qilish (AIIB krediti 165,5 mln dollar, ijrochi — Transport vazirligi huzuridagi Avtomobil yo‘llari qo‘mitasi) bo‘yicha 2025-yil sentabrgacha holatni bayon qiladi: 1-lot 59,6%, 2-lot 83,4%, 3-lot 33% bajarilgan, kechikish sabablari — texnika yetishmasligi, material ta’minoti va loyiha o‘zgarishlari. 60 km to‘rt qatorli qism bitgan, 78 km dan 58 km iqlimga chidamli choralar bilan qamrab olingan. O‘zbekistondagi xalqaro moliyalangan yo‘l loyihalarini boshqarish tajribasini o‘rganish uchun real manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208811,
+  "updatedAt": 1795833208811
+ },
+ {
+  "id": "a20261128-25",
+  "ident": "YR-20261128-25",
+  "title": "Uzbekistan: Rural Roads Resilience Sector Project (57004-001, Loan 4426-UZB) — Social Safeguards Monitoring Report, July–December 2025",
+  "authors": [
+   "Committee for Roads of Uzbekistan",
+   "Asian Development Bank (ADB)"
+  ],
+  "org": "ADB (xalqaro, O‘zbekiston uchun)",
+  "cat": "project",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "chidamlilik",
+   "ADB loyihasi",
+   "Jizzax",
+   "Sirdaryo",
+   "сельские дороги",
+   "rural roads resilience"
+  ],
+  "abs": "Semi-annual social safeguards monitoring report for ADB's Rural Roads Resilience Sector Project in Uzbekistan, which will improve and maintain about 752 km of rural roads in twelve regions and Karakalpakstan at a cost of US$282 million. Batch 1 covers 151.8 km in Jizzakh and Syrdarya regions; no land acquisition impacts were reported for the period.",
+  "link": "https://www.adb.org/sites/default/files/project-documents/57004/57004-001-smr-en_1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘zbekiston: Qishloq yo‘llarining chidamliligini oshirish sektor loyihasi — ijtimoiy kafolatlar monitoringi hisoboti (ADB, 2025-yil II yarim yillik)",
+    "ab": "Loyiha 12 viloyat va Qoraqalpog‘iston Respublikasidagi ~752 km qishloq yo‘llarini yaxshilash va saqlashni, shuningdek yo‘l saqlash va xavfsizlik salohiyatini oshirishni ko‘zda tutadi (umumiy qiymat 282 mln dollar, ADB krediti 240 mln). Birinchi to‘plamda Jizzax viloyatida 87,5 km va Sirdaryo viloyatida 64,4 km yo‘l rekonstruksiya qilinadi, hisobot davrida yer olish va ko‘chirish holatlari bo‘lmagan. Mamlakatdagi eng yirik qishloq yo‘llari dasturlaridan birining amalga oshirilishini kuzatish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208812,
+  "updatedAt": 1795833208812
+ },
+ {
+  "id": "a20261128-26",
+  "ident": "YR-20261128-26",
+  "title": "Avtomobil yo‘llari asfaltbeton qoplamasining ekspluatatsion ko‘rsatkichlarini gidratli ohak bilan modifikatsiyalangan bitum asosida oshirish",
+  "authors": [
+   "Tovboyev Baxrom Habibullayevich"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton",
+   "gidratli ohak",
+   "modifikatsiyalangan bitum",
+   "05.09.02",
+   "асфальтобетон",
+   "гидратная известь",
+   "hydrated lime"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 05.09.02 – Geotexnika (Yo‘llar, yo‘llarni raqamlashtirish va yo‘l harakati xavfsizligi. Yo‘l telematikasi). Himoya Toshkent davlat transport universiteti huzuridagi PhD.10/2025.27.12.T.01.05 raqamli Ilmiy kengashda 2026-yil 3-dekabr kuni soat 16:00 da bo‘lib o‘tadi. Havola UzA dagi rasmiy himoya e’loniga olib boradi; avtoreferat PDF fayli topilmadi.",
+  "link": "https://uza.uz/uz/posts/tovboev-baxrom-habibullaevichning-texnika-fanlari-boyicha-falsafa-doktori-phd-dissertaciya-ishi-himoyasi-togrisida_943199",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795833208813,
+  "updatedAt": 1795833208813
+ },
+ {
+  "id": "trbidea-010",
+  "ident": "TRB-IDEA-010",
+  "title": "Low-Cost Corrosion Resistant Coating for Steel Rebars and Components",
+  "authors": [
+   "Angel Sanjurjo",
+   "Palitha Jayaweera",
+   "David Lowe",
+   "Kai Lau (SRI International)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1995,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "armatura korroziyasi",
+   "metall qoplama",
+   "ko‘prik",
+   "xlorid",
+   "po‘lat"
+  ],
+  "abs": "SRI International tested three ways of coating steel rebar with corrosion-resistant metals and alloys (Si, Ti, Ni, Ti-Ni, Sn): fluidized-bed chemical vapour deposition, a paint-and-heat powder process with induction heating, and plasma spraying. In salt spray and impedance tests the best paint-and-heat alloy coatings lowered the corrosion rate more than 20-fold versus bare steel, at a projected cost similar to polymer coatings.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP010_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Po‘lat armatura va detallar uchun arzon korroziyabardosh qoplama",
+    "ab": "Muzga qarshi tuz va dengiz muhitidagi xloridlar ko‘prik betonidagi armaturani zanglatib, betonni yorib yuboradi, epoksi qoplamalar esa ba’zi sharoitlarda yaxshi ishlamaydi. SRI International jamoasi armaturani kremniy, titan, nikel va qalay asosidagi metall qoplamalar bilan uch usulda — kimyoviy bug‘dan cho‘ktirish, kukunni surtib induksion qizdirish va plazma purkash bilan qopladi. Tuzli tuman va 5% NaCl eritmasidagi sinovlarda qoplanmagan po‘lat yiliga taxminan 27,6 mil tezlikda zanglagan bo‘lsa, eng yaxshi Ti-Ni va Si(Cu)-Sn qoplamalar bu ko‘rsatkichni 20 martadan ko‘proq, taxminan 1,3 milgacha kamaytirdi; qoplama qalinligi 5–80 mikron bo‘ldi. O‘zbekistonning sho‘r tuproqlari va qishda tuz sepiladigan yo‘llaridagi ko‘prik armaturasini himoya qilishda bunday qoplamalar ta’mirlash xarajatini kamaytirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-015",
+  "ident": "TRB-IDEA-015",
+  "title": "A Road Crew Portable Laser Warning System Concept Development and Demonstration",
+  "authors": [
+   "Higgenbotham (Loral Advanced Projects)",
+   "Loral Electro-Optical Systems",
+   "Loral AeroSys"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1995,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ish zonasi xavfsizligi",
+   "lazerli ogohlantirish",
+   "yo‘l ishchilari",
+   "signal tizimi"
+  ],
+  "abs": "Loral adapted military MILES laser training hardware into a portable work-zone intrusion alarm: lasers on traffic cones form a beam across the lane taper, and a vehicle breaking the beam triggers a horn, flashing light and worker pagers. Bench tests and a limited demonstration showed the concept to be feasible, with an estimated cost of about $1,500 for a six-worker system.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP015_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l ishchilari uchun ko‘chma lazerli ogohlantirish tizimi: konsepsiya va namoyish",
+    "ab": "Qisqa muddatli yo‘l ta’mirlash zonalarida ishchilar adashgan avtomobillardan himoyalanmagan, chunki u yerda beton to‘siqlar odatda qo‘yilmaydi. Loral kompaniyasi harbiy MILES lazer tizimini moslashtirib, konuslarga o‘rnatiladigan lazer nurlari bilan ish zonasining kirish qismini «to‘sib», nur kesilganda sirena, chiroq va ishchilarning peydjeri orqali signal beradigan qurilma yaratdi. Hisob-kitoblarga ko‘ra 48 km/soat tezlikda ishchilarga taxminan 4 soniya ogohlantirish vaqti qoladi; laboratoriya va cheklangan namoyish sinovlari g‘oya amalga oshirilishi mumkinligini ko‘rsatdi, olti ishchilik tizim narxi esa taxminan 1500 dollar deb baholandi. O‘zbekiston yo‘llaridagi ta’mirlash ishlarida ishchilar xavfsizligini oshirish uchun shunday arzon ogohlantirish tizimlari foydali bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-016",
+  "ident": "TRB-IDEA-016",
+  "title": "Laser Removal of Paint on Pavement",
+  "authors": [
+   "Hans Pew",
+   "James Thorne (MOXTEK, Inc.)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2000,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l chiziqlari",
+   "bo‘yoqni olib tashlash",
+   "lazer",
+   "qoplama"
+  ],
+  "abs": "MOXTEK studied removing road-marking paint with short-pulse Nd:YAG laser shots that blast the paint off by a shock wave rather than burning it. Laboratory work found a removal threshold below 1.6 J/cm² and best pulse lengths of roughly 5–50 ns, and a field rig removed painted lines in a parking lot, though slowly compared with grinding or sandblasting.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP016_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplamadagi bo‘yoqni lazer bilan olib tashlash",
+    "ab": "Eski yo‘l chiziqlarini qum oqimi yoki jilvirlash bilan olib tashlash chang, ifloslanish beradi va qoplamani shikastlaydi. MOXTEK jamoasi qisqa impulsli Nd:YAG lazer yordamida bo‘yoqni kuydirmasdan, zarba to‘lqini bilan ko‘chirib tashlash usulini o‘rgandi va 30 ta beton plitkada tajriba o‘tkazdi. Bo‘yoq 1,6 J/sm² dan past energiyada ko‘chishi, eng mos impuls davomiyligi taxminan 5–50 nanosoniya ekani aniqlandi; har bir impuls 0,1 mm gacha bo‘yoqni olib tashladi va dala sinovida avtoturargohdagi chiziqlar tozalandi, ammo usul jilvirlashga nisbatan sekin bo‘lib chiqdi. Shahar ko‘chalarida harakat sxemasi o‘zgarganda chiziqlarni changsiz va qoplamaga zarar yetkazmay olib tashlash uchun bu yo‘nalish O‘zbekiston uchun ham qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-017",
+  "ident": "TRB-IDEA-017",
+  "title": "Development of Self-Contained Portable Device for SHRP Binder Testing: Field Quality Control/Quality Assurance Testing with Duomorph Asphalt Rheology Tester",
+  "authors": [
+   "Samuel H. Carpenter",
+   "Jag Mallela (University of Illinois)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1996,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "bog‘lovchi sinovi",
+   "reologiya",
+   "sifat nazorati",
+   "ko‘chma qurilma"
+  ],
+  "abs": "The University of Illinois adapted a piezoelectric bending-plate sensor (duomorph) into a portable Duomorph Asphalt Rheology Tester to measure binder complex modulus and phase angle in the field instead of with the costly laboratory DSR. On PAV-aged binder at intermediate temperatures it agreed closely with the DSR, but it was too stiff for unaged binder at high temperatures; electronics cost under $8,000.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP017_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SHRP bog‘lovchilarini sinash uchun avtonom ko‘chma qurilma: Duomorph bilan dala sifat nazorati",
+    "ab": "Superpave bitum talablarini tekshiradigan dinamik siljish reometri (DSR) qimmat, katta va faqat laboratoriyada ishlaydi. Illinoys universiteti jamoasi ikki pyezokristall orasidagi po‘lat plastinadan iborat sensorni bitumga botirib, uning tebranishiga qarab kompleks modul va faza burchagini o‘lchaydigan ko‘chma DART qurilmasini yaratdi. PAV usulida eskirtirilgan bitumda 22 °C da DART faza burchagi 42,3°, DSR esa 44,9° ko‘rsatdi, ya’ni natijalar yaqin chiqdi; lekin yuqori haroratda yangi bitum uchun qurilma juda qattiq bo‘lib, natijalar ishonchsiz bo‘ldi; elektronika narxi 8000 dollardan kam. O‘zbekistonda bitum sifati dolzarb muammo bo‘lgani uchun zavod va qurilish maydonchasida arzon tezkor bitum nazorati laboratoriya imkoniyatlarini kengaytirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-019",
+  "ident": "TRB-IDEA-019",
+  "title": "Aluminum Bronze Alloy for Corrosion-Resistant Rebar",
+  "authors": [
+   "David Stein (Man-Tech Development)",
+   "Frank Lu (University of Texas at Arlington)",
+   "Alexander Iglecia (Cornell University)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1996,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "armatura",
+   "alyuminiy bronza",
+   "korroziya",
+   "ko‘prik",
+   "xlorid"
+  ],
+  "abs": "The project tested aluminum bronze (C95800) as a rebar material against ductile iron and mild steel in salt solutions. Bronze corroded more than ten times slower than mild steel at pH 12, and while as-cast bars fell short of the 65 ksi yield requirement, cold drawing with an 18% area reduction brought them into specification.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP019_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Korroziyabardosh armatura uchun alyuminiy bronza qotishmasi",
+    "ab": "Muzga qarshi tuzlar oddiy po‘lat armaturani tez zanglatib, yo‘l va ko‘priklarning xizmat muddatini qisqartiradi. Tadqiqotchilar alyuminiy bronza (C95800) qotishmasidan armatura quyib, uni cho‘yan va oddiy po‘lat bilan 3,5% NaCl eritmasida solishtirdilar, mustahkamlikni esa ASTM A370 bo‘yicha sinadilar. pH 12 da bronza yiliga 6,6 mil, oddiy po‘lat esa 102,8 mil tezlikda zangladi; quyma bronzaning oquvchanlik chegarasi 40,2 ksi bo‘lib talabdan (65 ksi) past chiqdi, ammo kesimni 18% ga kamaytirib sovuq cho‘zish uni talab darajasiga yetkazdi. Sho‘r tuproq va tuzli suv ta’siridagi O‘zbekiston ko‘priklari uchun zanglamaydigan muqobil armatura materiallarini baholashda bu natijalar foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-021",
+  "ident": "TRB-IDEA-021",
+  "title": "Development of LED Light Source for Traffic Control Devices",
+  "authors": [
+   "Mark Finkle (The Last Resource Inc.)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1996,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "LED",
+   "ogohlantiruvchi chiroq",
+   "yo‘l harakati vositalari",
+   "energiya tejash"
+  ],
+  "abs": "The Last Resource Inc. built a modular LED light source with a separate power controller for battery-powered warning lights and tested it against incandescent units. In long-term tests the LED prototypes stayed above the 2 cd minimum for an average of 374 hours versus 270 hours for incandescent lamps, nearly 40% longer.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP021_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l harakatini boshqarish vositalari uchun LED yorug‘lik manbaini ishlab chiqish",
+    "ab": "Batareyada ishlaydigan cho‘g‘lanma lampali ogohlantiruvchi chiroqlar tez-tez xizmat ko‘rsatishni talab qiladi va energiyani isrof qiladi. Loyihada almashtiriladigan modulli LED yorug‘lik manbai va yorug‘likni bir xil ushlab turadigan alohida quvvat boshqaruvchisi yaratilib, oddiy ogohlantiruvchi chiroq korpusiga o‘rnatildi va cho‘g‘lanma lampali chiroq bilan solishtirildi. Uzoq muddatli sinovda LED namunalar o‘rtacha 374 soat, cho‘g‘lanma chiroqlar esa 270 soat davomida 2 kandeladan yuqori yorug‘lik berdi, ya’ni xizmat muddati deyarli 40% oshdi. O‘zbekiston yo‘llaridagi ta’mirlash zonalari va vaqtinchalik belgilar uchun LED chiroqlar batareya almashtirish va xizmat xarajatlarini kamaytiradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-022",
+  "ident": "TRB-IDEA-022",
+  "title": "Use of Phase Change Materials to Prevent Overnight Freezing of Bridge Decks",
+  "authors": [
+   "Frederick Stoll",
+   "Michael L. Drake",
+   "Ival O. Salyer (University of Dayton Research Institute)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1996,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik muzlashi",
+   "fazaviy o‘tish materiali",
+   "qishki xizmat",
+   "beton"
+  ],
+  "abs": "The University of Dayton modelled 19 bridge-deck designs and found that adding about 20% phase change material pellets plus bottom insulation could cut the 'bridge frozen, road not' hazard by 84%. Outdoor slab tests, however, did not confirm the delay in freezing because the PCM lowered the concrete's thermal conductivity; darkening the deck surface proved a simple helpful measure.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP022_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prikning tunda muzlashining oldini olish uchun fazaviy o‘tish materiallaridan foydalanish",
+    "ab": "Ko‘prik qoplamasi yondagi yo‘ldan oldinroq soviydi va muzlaydi, bu haydovchilar uchun kutilmagan xavf tug‘diradi. Deyton universiteti olimlari betonga issiqlikni yig‘ib, muzlash haroratida chiqaradigan fazaviy o‘tish materiali (PCM) qo‘shishni 19 xil variantda kompyuterda modelladi, so‘ng 1,2×2,4 m li uchta beton plitani ochiq havoda sinadi. Modelga ko‘ra yuqori 10 sm qatlamga 20% PCM granula qo‘shib, pastdan izolyatsiya qilish xavfli vaqtni 84% ga qisqartirishi kerak edi, ammo dala sinovida PCM betonning issiqlik o‘tkazuvchanligini pasaytirgani sababli muzlash kechikmadi; qoplama yuzasini qoraytirish esa haroratni barqaror oshirdi. O‘zbekistonning tog‘li hududlaridagi ko‘priklarda tungi muzlashga qarshi oddiy passiv choralarni tanlashda bu tajriba foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-023",
+  "ident": "TRB-IDEA-023",
+  "title": "Paint Removal from Steel Structures",
+  "authors": [
+   "Rudolf Keller (EMEC Consultants)",
+   "T. David Burleigh",
+   "KTA/SET Engineering"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1996,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bo‘yoqni olib tashlash",
+   "po‘lat ko‘prik",
+   "elektrokimyo",
+   "qo‘rg‘oshinli bo‘yoq"
+  ],
+  "abs": "EMEC Consultants developed ElectroStrip, which debonds paint from steel by passing a direct current through an electrolyte pad pressed onto scored paint, so that hydrogen formed at the steel surface breaks the paint bond. Field trials on Pennsylvania bridges removed over 95% of the paint on some test areas in about 1.5 hours, but results varied with coating type and pad contact.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP023_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Po‘lat konstruksiyalardan bo‘yoqni olib tashlash",
+    "ab": "Po‘lat ko‘priklardagi qo‘rg‘oshinli bo‘yoqni qum oqimi bilan tozalash havoga zaharli chang chiqaradi va ko‘p xavfli chiqindi hosil qiladi. EMEC jamoasi bo‘yoq yuzasini chizib, ustiga natriy sulfat eritmasi shimdirilgan va magnit bilan mahkamlangan yostiqcha qo‘yadigan hamda o‘zgarmas tok o‘tkazib bo‘yoqni elektrokimyoviy yo‘l bilan ko‘chiradigan ElectroStrip usulini sinadi. Pensilvaniyadagi ko‘priklarda ba’zi uchastkalarda 1,5 soatda bo‘yoqning 95% dan ortig‘i ko‘chdi, boshqalarida 40–85% ko‘chdi, qalin rezinasimon qoplamada esa natija past bo‘ldi; oddiy konstruksion po‘lat vodorod mo‘rtlashuviga moyil emasligi qayd etildi. O‘zbekistondagi eski po‘lat ko‘priklarni changsiz qayta bo‘yashga tayyorlashda bunday usullar ekologik xavfni kamaytirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-024",
+  "ident": "TRB-IDEA-024",
+  "title": "Development of a Novel Fiber-Optic Strain Sensor System for Long-Term Monitoring of Highway Structures",
+  "authors": [
+   "Ken-An Lou (Simula Government Products, Inc.)",
+   "Bernd Zimmermann",
+   "Apostolos Fafitis (Arizona State University)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "optik tolali sensor",
+   "deformatsiya",
+   "ko‘prik monitoringi",
+   "NDT"
+  ],
+  "abs": "Simula built fiber-optic strain patches read by an optical time-domain reflectometer and tested them on steel and composite coupons, a composite I-beam and a concrete beam. The patches worked on coupons, but the instrument's resolution was too coarse to detect the small strains in the concrete beam and the fiber leads were too fragile for embedding.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP024_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l inshootlarini uzoq muddatli monitoring qilish uchun yangi optik tolali deformatsiya sensori tizimi",
+    "ab": "Elektr qarshilikli tenzodatchiklar zanglaydi, faqat bir nuqtada o‘lchaydi va ko‘p sim talab qiladi, shu sababli ko‘priklarni uzoq kuzatish qiyin. Simula kompaniyasi ikkita aks ettiruvchi belgili optik tolani shisha tolali epoksi qatlamlar orasiga joylab, nur o‘tish vaqti o‘zgarishidan deformatsiyani aniqlaydigan 3, 5 va 10 metrli sensor «yamoqlar» yasadi va ularni po‘lat va kompozit namunalarda, kompozit to‘sinda hamda beton to‘sinda sinadi. Kichik namunalarda tizim ishladi, lekin reflektometr aniqligi 10 pikosoniya o‘rniga taxminan 40 pikosoniya bo‘lgani uchun beton to‘sindagi juda kichik deformatsiyalar sezilmadi, mualliflar fikricha ±3 pikosoniya kerak; optik sim esa betonga joylash uchun juda mo‘rt chiqdi. O‘zbekiston ko‘priklarida sensorli monitoring tizimlarini tanlashda bu ish qurilma aniqligi va mustahkamligiga oid muhim saboqlarni beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-025",
+  "ident": "TRB-IDEA-025",
+  "title": "Basalt Fiber Composite Reinforcement for Concrete",
+  "authors": [
+   "Vladimir B. Brik (Research & Technology, Inc.)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bazalt tola",
+   "kompozit armatura",
+   "beton",
+   "korroziya"
+  ],
+  "abs": "Research & Technology, Inc. tested continuous basalt fibers from Ukraine as rovings, pultruded rods, resin-transfer-moulded panels and concrete additives. Basalt composites were stronger and stiffer than equivalent E-glass composites and kept their strength after 1,200 hours in 70°C water, suggesting basalt rebar as a possible corrosion-free substitute for steel, though only at bench scale.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP025_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bazalt tolali kompozit armaturali ilg‘or beton konsepsiyasi",
+    "ab": "Po‘lat armaturaning zanglashi betonga xizmat ko‘rsatish va almashtirish xarajatini oshiradi, shuning uchun zanglamaydigan va arzon muqobil izlandi. Tadqiqotda Ukrainadan keltirilgan uzluksiz bazalt tolasi ip, epoksi bilan presslangan sterjen va kompozit plastina shaklida sinaldi hamda betonga qo‘shib ko‘rildi. Bazalt kompozit bir yo‘nalishli variantda 220 ksi mustahkamlik va 13,5 Msi modul ko‘rsatdi (E-shisha tolada 160 ksi va 6 Msi), 70 °C suvda 1200 soatdan keyin ham mustahkamligini saqladi, E-shisha esa faqat 200 soat chidadi; ammo natijalar faqat laboratoriya miqyosida. Bazalt xomashyosi mavjud bo‘lgan O‘zbekiston uchun sho‘r muhitdagi ko‘prik va drenaj inshootlarida bazalt armaturadan foydalanish istiqbolli yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-027",
+  "ident": "TRB-IDEA-027",
+  "title": "Automated Bridge Deck Anti- and De-Icing System",
+  "authors": [
+   "Rand Decker (University of Utah, Winter/Alpine Engineering Laboratory)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1998,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik muzlashi",
+   "avtomatik purkagich",
+   "magniy xlorid",
+   "qishki xizmat"
+  ],
+  "abs": "The University of Utah installed a fixed automated spray system that applies liquid magnesium chloride through 49 parapet nozzles on an I-215 overpass in Salt Lake City, with the opposite lanes left untreated as a control. During the 1997/98 winter the treated-to-untreated snow and ice crash ratio fell to 0.7 after exceeding 1 in each of six earlier winters, though the system could not keep the deck bare in heavy continuous snowfall.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP027_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik oraliq qoplamasini avtomatik muzlashdan saqlash va muzdan tozalash tizimi",
+    "ab": "Ko‘prik qoplamasi yo‘ldan oldin muzlaydi va xizmat mashinalarini o‘z vaqtida yuborish qiyin. Yuta universiteti Solt-Leyk-Sitidagi 465 futlik ko‘prikning bir yo‘nalishiga 49 ta purkagichli, sensor yoki masofadan buyruq bilan ishga tushadigan suyuq magniy xlorid purkash tizimini o‘rnatdi, qarama-qarshi yo‘nalish esa nazorat uchun qoldirildi. 1997/98 qishida 18 ta qor bo‘ronida ishlov berildi: oldingi olti qishda ishlov berilgan va berilmagan yo‘nalishlardagi qor-muz bilan bog‘liq avariyalar nisbati 1 dan katta bo‘lgan bo‘lsa, bu qishda 0,7 ga tushdi; ammo kuchli uzluksiz qorda tizim qoplamani toza ushlay olmadi. O‘zbekistonning tog‘ dovonlaridagi ko‘priklar va yo‘l o‘tkazgichlarida qishki xavfsizlikni oshirish uchun bunday avtomatik tizimlar ko‘rib chiqilishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-028",
+  "ident": "TRB-IDEA-028",
+  "title": "New Corrosion Resistant Low Carbon Steels for Concrete Reinforcement",
+  "authors": [
+   "Gareth Thomas",
+   "Ben Gerwick (University of California, Berkeley)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "armatura",
+   "ikki fazali po‘lat",
+   "korroziya",
+   "beton",
+   "xlorid"
+  ],
+  "abs": "UC Berkeley developed a low-carbon dual-phase ferritic-martensitic rebar steel by intercritical rolling and water quenching. With about 25–30% martensite it met Grade 60 strength and ductility, and in Southern Exposure chloride cycling tests it corroded less than standard A615 and A706 bars, although a short-term polarization test gave contradictory results.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP028_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Beton uchun yangi korroziyabardosh kam uglerodli ikki fazali po‘latlar",
+    "ab": "Xlorid ta’sirida armaturaning zanglashi davlat va mulk egalariga katta iqtisodiy zarar keltiradi. Berkli universiteti olimlari tarkibida 0,1% uglerod va 1,8% kremniy bo‘lgan po‘latni ma’lum haroratda prokatlab, suvda tez sovutib, ferrit-martensitli ikki fazali (DFM) armatura po‘latini oldilar va uni tuzli suvda namlash-quritish sikllari bilan oddiy A615 va A706 armaturalari bilan solishtirdilar. Taxminan 25–30% martensitli po‘lat 480–515 MPa oquvchanlik chegarasi bilan 60-sinf talablarini qondirdi va uzoq muddatli tuzli sinovlarda oddiy armaturadan kam zangladi, biroq qisqa elektrokimyoviy sinov qarama-qarshi natija berdi. Sho‘r tuproqlar va yer osti suvlari ko‘p bo‘lgan O‘zbekiston hududlaridagi ko‘prik va inshootlar uchun zanglashga chidamli arzon armatura po‘latlari muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-029",
+  "ident": "TRB-IDEA-029",
+  "title": "Superelasticity-Based Rehabilitation and Post-Tensioning of Bridge Structures",
+  "authors": [
+   "Parviz Soroushian (Michigan State University)",
+   "Jer-Wen Hsu (DPD, Inc.)"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prikni kuchaytirish",
+   "o‘ta elastik qotishma",
+   "nikel-titan",
+   "oldindan zo‘riqtirish"
+  ],
+  "abs": "Michigan State University and DPD, Inc. used a superelastic chromium-doped nickel-titanium wire to post-tension and repair reinforced concrete members. A repaired beam's capacity rose from 60 kN to 100 kN and its 1.4 mm cracks closed to under 0.1 mm, and a pier-cap case study estimated about 40% lower cost and a closure time cut from 126 to 30 hours compared with steel strands.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP029_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘ta elastiklikka asoslangan ko‘prik konstruksiyalarini tiklash va keyingi zo‘riqtirish",
+    "ab": "Temir-beton ko‘prik elementlarini an’anaviy po‘lat arqonlar bilan kuchaytirishda zo‘riqish vaqt o‘tib yo‘qoladi, ish qimmat va ko‘prikni uzoq yopishni talab qiladi. Tadqiqotchilar 8% gacha deformatsiyadan keyin asl shakliga qaytadigan xrom qo‘shilgan nikel-titan (o‘ta elastik) simdan sterjen va kompozit plastinalar yasab, ular bilan beton to‘sinni ta’mirlash va kuchaytirishni sinadilar. Ta’mirlangan to‘sinning yuk ko‘tarish qobiliyati 60 kN dan 100 kN ga oshdi, 1,4 mm li yoriqlar 0,1 mm dan kichik bo‘lib yopildi; tayanch rigelini kuchaytirish narxi po‘lat arqonga nisbatan taxminan 40% arzon (435 ming dollar va 740 ming dollar), ko‘prik yopilish vaqti esa 126 soatdan 30 soatga qisqarishi hisoblandi. O‘zbekistondagi eskirgan temir-beton ko‘priklarni harakatni uzoq to‘xtatmasdan kuchaytirish uchun bu yondashuv qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
  }
 ]
