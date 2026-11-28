@@ -60,12 +60,14 @@ function defaultInner(art){
   return ART[art]+`<div class="sa-b"><span class="lbl" data-i="ad_tag">${tr("ad_tag")}</span><b data-i="ad_h">${tr("ad_h")}</b><span data-i="ad_p">${tr("ad_p")}</span>`+
     `<a class="btn sm" href="${TG}" target="_blank" rel="noopener noreferrer"><span data-i="ad_btn">${tr("ad_btn")}</span></a><a class="sa-tel" href="tel:${TEL}">${TEL_T}</a></div>`}
 function paidInner(a,side){
-  const link=okU(a.link)?a.link.trim():"";const img=okU(a.img)?a.img.trim():"";
-  const tel=String(a.phone||"").replace(/[^\d+]/g,"");
+  let link=okU(a.link)?a.link.trim():"";const img=okU(a.img)?a.img.trim():"";
+  let tel=String(a.phone||"").replace(/[^\d+]/g,"");
+  const own=!link&&!tel; // havola ham, telefon ham kiritilmagan — platforma egasining aloqasi ko‘rsatiladi
+  if(own){link=TG;tel=TEL;a=Object.assign({},a,{phone:TEL_T,btn:(a.btn&&a.btn!=="Batafsil")?a.btn:tr("ad_btn")})}
   const imgH=img?`<img class="ad-img" src="${E(img)}" alt="${E(a.title||"")}" loading="lazy" referrerpolicy="no-referrer">`:"";
   const pic=link&&imgH?`<a href="${E(link)}" target="_blank" rel="noopener sponsored" tabindex="-1">${imgH}</a>`:imgH;
   const body=`<span class="lbl">${E(tr("ad_tag"))}</span>${a.title?`<b>${E(a.title)}</b>`:""}${a.text?`<span>${E(a.text)}</span>`:""}`;
-  const btn=link?`<a class="btn sm" href="${E(link)}" target="_blank" rel="noopener sponsored">${E(a.btn||"Batafsil")}</a>`:"";
+  const btn=link?`<a class="btn sm" href="${E(link)}" target="_blank" rel="noopener ${own?"noreferrer":"sponsored"}">${E(a.btn||"Batafsil")}</a>`:"";
   const ph=tel?`<a class="sa-tel" href="tel:${E(tel)}">${E(a.phone)}</a>`:"";
   if(side)return pic+`<div class="sa-b">${body}${btn}${ph}</div>`;
   return `<div class="ad-art">${pic}</div><div class="ad-body">${body}${btn||ph?`<div class="ad-cta">${btn}${ph}</div>`:""}</div>`;
@@ -129,7 +131,7 @@ window.renderAdsAdmin=function(P,warn){
       <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px"><label class="btn sec sm" style="cursor:pointer">Kompyuterdan yuklash<input type="file" id="adFile" accept="image/jpeg,image/png,image/webp,image/gif" hidden></label><span class="note" id="adUp"></span>${ED.img?`<button class="btn danger sm" type="button" id="adImgRm">Rasmni olib tashlash</button>`:""}</div></div>
     <div class="field"><label for="adL">Reklama beruvchining havolasi (sayt, Telegram, Instagram)</label><input id="adL" type="url" value="${E(ED.link)}" placeholder="https://…"></div>
     <div class="field"><label for="adB">Tugma matni</label><input id="adB" maxlength="30" value="${E(ED.btn)}"></div>
-    <div class="field"><label for="adP">Telefon (ixtiyoriy)</label><input id="adP" maxlength="30" value="${E(ED.phone)}" placeholder="+998 …"></div>
+    <div class="field"><label for="adP">Telefon (ixtiyoriy)</label><input id="adP" maxlength="30" value="${E(ED.phone)}" placeholder="+998 …"><div class="note">Havola ham, telefon ham bo‘sh qoldirilsa, blokda sizning aloqangiz chiqadi: «Reklama joylashtirish» tugmasi (Telegram @Ali_Abduqodirov91) va ${TEL_T}.</div></div>
     <div class="field"><label for="adU">Ko‘rsatish muddati (ixtiyoriy)</label><input id="adU" type="date" value="${E(ED.until)}"><div class="note">Shu sanadan keyin reklama avtomatik yashiriladi.</div></div>
     <p class="err" id="adErr"></p>
     <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="submit">Saqlash</button><button class="btn sec" type="button" id="adCancel">Bekor qilish</button>${AD[ED.k]?`<button class="btn danger" type="button" id="adDel">Reklamani o‘chirish</button>`:""}</div>
