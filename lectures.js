@@ -17,7 +17,7 @@ uz:{nav_lec:"Ma’ruzalar",lec_h:"Ma’ruza matnlari",lec_p:"Mavzuni yozing — 
  lec_dl_h:"Yuklab olish",lec_word:"Word (.docx)",lec_pdf:"PDF",lec_pdf_h:"Chop etish oynasi ochiladi — «PDF sifatida saqlash»ni tanlang.",lec_wait_dl:"Fayl tayyorlanmoqda…",lec_dl_fail:"Faylni yasab bo‘lmadi.",
  lec_plan:"Reja",lec_q:"Nazorat savollari",lec_src:"Foydalanilgan me’yoriy hujjatlar",lec_isrc:"Xorijiy manbalar",lec_terms:"Asosiy atamalar",lec_kw:"Kalit so‘zlar",lec_status_a:"amalda",lec_status_m:"o‘zgartirishlar bilan amalda",
  lec_disc:"Ushbu ma’ruza matni Yo‘lResurs.uz platformasida amaldagi me’yoriy hujjatlar asosida tayyorlangan. Foydalanishdan oldin fan o‘qituvchisi yoki mutaxassis tomonidan tekshirilishi lozim.",
- lec_back:"Barcha ma’ruzalar",lec_nolec:"Ma’ruza topilmadi.",lec_load:"Yuklanmoqda…",lec_fig:"rasm",lec_tbl:"jadval",lec_intl_badge:"xorijiy tajriba bilan",lec_upd:"Tayyorlangan sana"},
+ lec_back:"Barcha ma’ruzalar",lec_nolec:"Ma’ruza topilmadi.",lec_load:"Yuklanmoqda…",lec_fig:"rasm",lec_tbl:"jadval",lec_intl_badge:"xorijiy tajriba bilan",lec_upd:"Tayyorlangan sana",lec_onlyuz:""},
 ru:{nav_lec:"Лекции",lec_h:"Тексты лекций",lec_p:"Напишите тему — лекция готовится только на основе действующих нормативных документов, с источником (документ и пункт) для каждой цифры. Готовую лекцию с титульным листом можно скачать в Word или PDF.",
  lec_req_h:"Заказать лекцию",lec_topic:"Тема лекции",lec_topic_ph:"Например: Проектирование пересечений и примыканий автомобильных дорог",lec_pages:"Объём",lec_pg:"стр.",
  lec_intl:"Использовать также зарубежные источники платформы",lec_intl_h:"По желанию: зарубежный опыт отдельным разделом, с точными источниками.",lec_send:"Отправить тему",
@@ -30,7 +30,7 @@ ru:{nav_lec:"Лекции",lec_h:"Тексты лекций",lec_p:"Напиши
  lec_dl_h:"Скачать",lec_word:"Word (.docx)",lec_pdf:"PDF",lec_pdf_h:"Откроется окно печати — выберите «Сохранить как PDF».",lec_wait_dl:"Файл готовится…",lec_dl_fail:"Не удалось создать файл.",
  lec_plan:"План",lec_q:"Контрольные вопросы",lec_src:"Использованные нормативные документы",lec_isrc:"Зарубежные источники",lec_terms:"Основные термины",lec_kw:"Ключевые слова",lec_status_a:"действует",lec_status_m:"действует с изменениями",
  lec_disc:"Текст лекции подготовлен на платформе Yo‘lResurs.uz на основе действующих нормативных документов. Перед использованием его должен проверить преподаватель или специалист.",
- lec_back:"Все лекции",lec_nolec:"Лекция не найдена.",lec_load:"Загрузка…",lec_fig:"рис.",lec_tbl:"табл.",lec_intl_badge:"с зарубежным опытом",lec_upd:"Дата подготовки"},
+ lec_back:"Все лекции",lec_nolec:"Лекция не найдена.",lec_load:"Загрузка…",lec_fig:"рис.",lec_tbl:"табл.",lec_intl_badge:"с зарубежным опытом",lec_upd:"Дата подготовки",lec_onlyuz:"Тексты лекций пока доступны только на узбекском языке."},
 en:{nav_lec:"Lectures",lec_h:"Lecture notes",lec_p:"Enter a topic — the lecture is prepared only from normative documents in force, citing the document and clause for every figure. Download it with a cover page as Word or PDF.",
  lec_req_h:"Request a lecture",lec_topic:"Lecture topic",lec_topic_ph:"For example: Design of road intersections and junctions",lec_pages:"Length",lec_pg:"pages",
  lec_intl:"Also use the platform’s foreign sources",lec_intl_h:"Optional: foreign practice as a separate section, with exact sources.",lec_send:"Send topic",
@@ -235,6 +235,7 @@ function paintLecture(lec){
   const est=estPages(lec,bl);
   view.innerHTML=`<div class="page-h"><div class="crumbs"><a href="#home">${esc(t("nav_home"))}</a> / <a href="#lectures">${esc(t("nav_lec"))}</a> / <span>${esc(lec.title)}</span></div></div>
   <div class="doc-layout"><article class="lec-paper">
+    ${lang!=="uz"&&t("lec_onlyuz")?`<div class="note-b" style="margin-top:0">${esc(t("lec_onlyuz"))}</div>`:""}
     <h1>${esc(lec.title)}</h1>
     <div class="lec-badges"><span class="ok">✓ ${esc(t("lec_basis"))}</span><span>${esc(t("lec_checked"))}: ${esc(fmtD(lec.checked||lec.date))}</span>${lec.subject?`<span>${esc(lec.subject)}</span>`:""}</div>
     ${pl.length?`<ul class="plan" style="list-style:none;padding-left:18px" aria-label="${esc(t("lec_plan"))}">${pl.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
