@@ -6,14 +6,14 @@
 "use strict";
 const TG="https://t.me/Ali_Abduqodirov91", TEL="+998935621291", TEL_T="+998 93 562 12 91";
 const SLOTS=[
- {k:"home",   n:"Bosh sahifa — o‘ng ustun",        size:"640 × 260 px (yoki 320 × 130)", side:false},
- {k:"catalog",n:"Katalog — chap ustun",            size:"640 × 260 px (yoki 320 × 130)", side:false},
- {k:"doc",    n:"Hujjat sahifasi — o‘ng ustun",    size:"640 × 260 px (yoki 320 × 130)", side:false},
- {k:"news",   n:"Yangiliklar — sarlavha yonida",   size:"360 × 360 px (kvadrat)", side:false, wide:true},
- {k:"norms",  n:"Me’yorlar — sarlavha yonida",     size:"360 × 360 px (kvadrat)", side:false, wide:true},
- {k:"intl",   n:"Xalqaro manbalar — sarlavha yonida", size:"360 × 360 px (kvadrat)", side:false, wide:true},
- {k:"left",   n:"Chap yon blok (keng ekranlarda)", size:"400 × 520 px (yoki 200 × 260)", side:true},
- {k:"right",  n:"O‘ng yon blok (keng ekranlarda)", size:"400 × 520 px (yoki 200 × 260)", side:true}];
+ {k:"home",   n:"Bosh sahifa — o‘ng ustun",        size:"640 × 260 px (gorizontal, 2,5:1 nisbat) — blok tepasida 320 × 130 px atrofida ko‘rinadi", side:false},
+ {k:"catalog",n:"Katalog — chap ustun",            size:"640 × 260 px (gorizontal, 2,5:1 nisbat) — blok tepasida 320 × 130 px atrofida ko‘rinadi", side:false},
+ {k:"doc",    n:"Hujjat sahifasi — o‘ng ustun",    size:"640 × 260 px (gorizontal, 2,5:1 nisbat) — blok tepasida 320 × 130 px atrofida ko‘rinadi", side:false},
+ {k:"news",   n:"Yangiliklar — sarlavha yonida",   size:"300 × 460 px (tik, 2:3 nisbat) — rasm blokning chap qismida 150 × 230 px atrofida ko‘rinadi", side:false, wide:true},
+ {k:"norms",  n:"Me’yorlar — sarlavha yonida",     size:"300 × 460 px (tik, 2:3 nisbat) — rasm blokning chap qismida 150 × 230 px atrofida ko‘rinadi", side:false, wide:true},
+ {k:"intl",   n:"Xalqaro manbalar — sarlavha yonida", size:"300 × 460 px (tik, 2:3 nisbat) — rasm blokning chap qismida 150 × 230 px atrofida ko‘rinadi", side:false, wide:true},
+ {k:"left",   n:"Chap yon blok (keng ekranlarda)", size:"400 × 520 px (tik, 10:13 nisbat) — blok tepasida 200 × 260 px atrofida ko‘rinadi", side:true},
+ {k:"right",  n:"O‘ng yon blok (keng ekranlarda)", size:"400 × 520 px (tik, 10:13 nisbat) — blok tepasida 200 × 260 px atrofida ko‘rinadi", side:true}];
 const ART={
 L:'<svg viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sa1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b3a6e"/><stop offset="1" stop-color="#3d86d6"/></linearGradient></defs><rect width="200" height="260" fill="url(#sa1)"/><circle cx="160" cy="44" r="18" fill="#ffd36b"/><path d="M60 260 L92 120 L108 120 L140 260Z" fill="#2b2f36"/><path d="M100 128 L100 260" stroke="#f5c542" stroke-width="3" stroke-dasharray="12 10"/><path d="M0 260 L0 170 Q40 150 70 175 L60 260Z" fill="#2f5d3a"/><path d="M200 260 L200 165 Q165 150 132 178 L140 260Z" fill="#2f5d3a"/><rect x="74" y="200" width="52" height="22" rx="4" fill="#f5a524"/><rect x="84" y="186" width="26" height="16" rx="3" fill="#ffc861"/><rect x="66" y="218" width="16" height="14" rx="7" fill="#8a8f99"/><rect x="118" y="218" width="16" height="14" rx="7" fill="#8a8f99"/><g fill="#e57b5c"><path d="M30 236 l8 -22 l8 22z"/><path d="M162 236 l8 -22 l8 22z"/></g></svg>',
 R:'<svg viewBox="0 0 200 260" aria-hidden="true"><defs><linearGradient id="sa2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e7a6e"/><stop offset="1" stop-color="#4cc3b0"/></linearGradient></defs><rect width="200" height="260" fill="url(#sa2)"/><rect y="200" width="200" height="60" fill="#2c6e9b"/><path d="M0 214 Q25 210 50 214 T100 214 T150 214 T200 214" stroke="#a9d8f2" stroke-width="2" fill="none"/><path d="M0 168 Q100 96 200 168" stroke="#f5f8fb" stroke-width="7" fill="none"/><rect x="0" y="166" width="200" height="9" fill="#e6ebf2"/><g stroke="#f5f8fb" stroke-width="2"><path d="M30 146 L30 166M55 128 L55 166M80 117 L80 166M100 114 L100 166M120 117 L120 166M145 128 L145 166M170 146 L170 166"/></g><rect x="18" y="175" width="12" height="40" fill="#dfe7ee"/><rect x="170" y="175" width="12" height="40" fill="#dfe7ee"/><rect x="36" y="157" width="22" height="9" rx="2" fill="#f5a524"/><rect x="130" y="157" width="18" height="9" rx="2" fill="#e57b5c"/><rect x="64" y="30" width="72" height="56" rx="6" fill="#f5f8fb"/><rect x="72" y="38" width="56" height="20" fill="#9fd3ff"/><circle cx="82" cy="72" r="5" fill="#0e7a6e"/><circle cx="100" cy="72" r="5" fill="#f5a524"/><circle cx="118" cy="72" r="5" fill="#e57b5c"/></svg>'
@@ -43,6 +43,7 @@ const css=`
 .adm-ads .ed{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:22px;align-items:start}
 @media (max-width:900px){.adm-ads .ed{grid-template-columns:1fr}}
 .adm-ads .field{margin-bottom:14px}.adm-ads .field input,.adm-ads .field textarea{width:100%;box-sizing:border-box}
+.adm-ads .ed.wide{grid-template-columns:1fr}.adm-ads .ed.wide .pv{order:-1;position:static;max-width:470px}
 .adm-ads .pv{position:sticky;top:110px}.adm-ads .pv .side-ad{position:static;display:flex;width:200px}
 `;
 const st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
@@ -119,7 +120,7 @@ window.renderAdsAdmin=function(P,warn){
   }
   const s=slotInfo(ED.k);
   P.innerHTML=`<div class="panel adm-ads">${warn||""}<div class="panel-h"><h2>${E(s.n)}</h2></div>
-  <div class="ed"><form id="adF" novalidate>
+  <div class="ed${s.wide?" wide":""}"><form id="adF" novalidate>
     <label class="switch" style="margin-bottom:14px"><input type="checkbox" id="adOn" ${ED.on?"checked":""}> <span><b>Reklama faol</b> — o‘chirilsa, standart blok ko‘rinadi</span></label>
     <div class="field"><label for="adT">Sarlavha</label><input id="adT" maxlength="70" value="${E(ED.title)}" placeholder="Masalan: «ABC Lab» — yo‘l laboratoriyasi uskunalari"></div>
     <div class="field"><label for="adX">Qisqa matn</label><textarea id="adX" maxlength="220" rows="3" placeholder="1–2 jumla">${E(ED.text)}</textarea></div>
@@ -138,7 +139,7 @@ window.renderAdsAdmin=function(P,warn){
   const collect=()=>{ED.on=$$("adOn").checked;ED.title=$$("adT").value.trim();ED.text=$$("adX").value.trim();ED.img=$$("adI").value.trim();ED.link=$$("adL").value.trim();ED.btn=$$("adB").value.trim()||"Batafsil";ED.phone=$$("adP").value.trim();ED.until=$$("adU").value};
   const pv=()=>{collect();const a=Object.assign({},ED,{on:true,until:""});const has=!!(a.title||a.img);
     $$("adPv").innerHTML=s.side?`<aside class="side-ad on${has?" paid":""}">${has?paidInner(a,true):defaultInner(ED.k==="left"?"L":"R")}</aside>`
-      :`<div class="ad ad-slot${s.wide?" ad-wide":""}${has?" paid":""}">${has?paidInner(a,false):(DEF.get(ED.k)||"")}</div>`};
+      :`<div class="ad ad-slot${s.wide?" ad-wide":""}${has?" paid":""}">${has?paidInner(a,false):(DEF.get(ED.k)||"").replace(/id="(ad\w+)"/g,'id="$1_pv"').replace(/url\(#(ad\w+)\)/g,'url(#$1_pv)')}</div>`};
   pv();P.querySelectorAll("#adF input,#adF textarea").forEach(i=>{i.addEventListener("input",pv);i.addEventListener("change",pv)});
   $$("adCancel").addEventListener("click",()=>{ED=null;renderAdsAdmin(P,warn)});
   if($$("adImgRm"))$$("adImgRm").addEventListener("click",()=>{collect();ED.img="";ED.imgId="";renderAdsAdmin(P,warn)});
