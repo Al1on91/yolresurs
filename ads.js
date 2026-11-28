@@ -9,6 +9,7 @@ const SLOTS=[
  {k:"home",   n:"Bosh sahifa — o‘ng ustun",        size:"640 × 260 px (yoki 320 × 130)", side:false},
  {k:"catalog",n:"Katalog — chap ustun",            size:"640 × 260 px (yoki 320 × 130)", side:false},
  {k:"doc",    n:"Hujjat sahifasi — o‘ng ustun",    size:"640 × 260 px (yoki 320 × 130)", side:false},
+ {k:"news",   n:"Yangiliklar — sarlavha yonida",   size:"360 × 360 px (kvadrat)", side:false, wide:true},
  {k:"left",   n:"Chap yon blok (keng ekranlarda)", size:"400 × 520 px (yoki 200 × 260)", side:true},
  {k:"right",  n:"O‘ng yon blok (keng ekranlarda)", size:"400 × 520 px (yoki 200 × 260)", side:true}];
 const ART={
@@ -28,6 +29,11 @@ const css=`
 .ad-img{display:block;width:100%;object-fit:cover;background:var(--surface2)}
 .ad-slot .ad-img{aspect-ratio:320/130}.side-ad .ad-img{aspect-ratio:200/260}
 .ad-cta .sa-tel{display:inline;text-align:left}
+.news-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,470px);gap:28px;align-items:start;margin-bottom:22px}.news-top .page-h{margin-bottom:0}
+.ad-wide{display:grid;grid-template-columns:150px minmax(0,1fr);margin-top:6px}.ad-wide .ad-art,.ad-wide .ad-art>a{display:block;height:100%}.ad-wide .ad-art svg{width:100%;height:100%;display:block}
+.ad-wide .ad-img{aspect-ratio:auto;height:100%;min-height:150px}.ad-wide .ad-body{padding:12px 16px 14px;font-size:13.5px;line-height:1.45}.ad-wide b{font-size:16px;margin:4px 0 4px}.ad-wide .ad-cta{margin-top:10px}
+@media (max-width:980px){.news-top{grid-template-columns:1fr;gap:14px}.ad-wide{margin-top:0}}
+@media (max-width:520px){.ad-wide{grid-template-columns:110px minmax(0,1fr)}}
 @media print{.side-ad{display:none!important}}
 .adm-ads .slot{display:grid;grid-template-columns:1fr auto;gap:6px 14px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;background:var(--surface)}
 .adm-ads .slot .st{font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 9px;display:inline-block;margin-right:8px}
@@ -130,7 +136,7 @@ window.renderAdsAdmin=function(P,warn){
   const collect=()=>{ED.on=$$("adOn").checked;ED.title=$$("adT").value.trim();ED.text=$$("adX").value.trim();ED.img=$$("adI").value.trim();ED.link=$$("adL").value.trim();ED.btn=$$("adB").value.trim()||"Batafsil";ED.phone=$$("adP").value.trim();ED.until=$$("adU").value};
   const pv=()=>{collect();const a=Object.assign({},ED,{on:true,until:""});const has=!!(a.title||a.img);
     $$("adPv").innerHTML=s.side?`<aside class="side-ad on${has?" paid":""}">${has?paidInner(a,true):defaultInner(ED.k==="left"?"L":"R")}</aside>`
-      :`<div class="ad ad-slot${has?" paid":""}">${has?paidInner(a,false):(DEF.get(ED.k)||"")}</div>`};
+      :`<div class="ad ad-slot${s.wide?" ad-wide":""}${has?" paid":""}">${has?paidInner(a,false):(DEF.get(ED.k)||"")}</div>`};
   pv();P.querySelectorAll("#adF input,#adF textarea").forEach(i=>{i.addEventListener("input",pv);i.addEventListener("change",pv)});
   $$("adCancel").addEventListener("click",()=>{ED=null;renderAdsAdmin(P,warn)});
   if($$("adImgRm"))$$("adImgRm").addEventListener("click",()=>{collect();ED.img="";ED.imgId="";renderAdsAdmin(P,warn)});
