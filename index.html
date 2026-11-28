@@ -206,6 +206,11 @@ mark{background:#ffe49a;color:#111;border-radius:2px;padding:0 1px}
 .ad{border:1px dashed var(--line);border-radius:10px;padding:16px;font-size:14px;color:var(--muted);background:var(--surface)}
 .ad b{display:block;color:var(--ink);margin:4px 0 2px}
 .ad .lbl{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.news-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(360px,470px);gap:28px;align-items:start;margin-bottom:22px}.news-top .page-h{margin-bottom:0}
+.ad-wide{display:grid;grid-template-columns:150px minmax(0,1fr);margin-top:6px;max-height:260px}.ad-wide .ad-art{overflow:hidden}.ad-wide .ad-art,.ad-wide .ad-art>a{display:block;height:100%}.ad-wide .ad-art svg{width:100%;height:100%;max-height:260px;display:block}
+.ad-wide .ad-img{aspect-ratio:auto;height:100%;min-height:150px;width:100%;object-fit:cover}.ad-wide .ad-body{padding:12px 16px 14px;font-size:13.5px;line-height:1.45}.ad-wide b{font-size:16px;margin:4px 0 4px}.ad-wide .ad-cta{margin-top:10px}
+@media (max-width:980px){.news-top{grid-template-columns:1fr;gap:14px}.ad-wide{margin-top:0}}
+@media (max-width:520px){.ad-wide{grid-template-columns:110px minmax(0,1fr)}}
 .ad-slot{padding:0;overflow:hidden;border-style:dashed;border-width:2px;border-color:color-mix(in srgb,var(--brand-2) 45%,var(--line))}
 .ad-art svg{display:block;width:100%;height:auto}.ad-body{padding:14px 16px 16px}.ad-slot b{font-size:16.5px;margin:6px 0 6px}
 .ad-cta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin-top:12px}.ad-cta .btn{margin:0}.ad-tel{font-weight:700;color:var(--link);text-decoration:none;white-space:nowrap}.ad-tel:hover{text-decoration:underline}
@@ -762,7 +767,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 <!-- NEWS -->
 <section class="view" id="v-news">
   <div class="news-top"><div class="page-h"><div class="crumbs"><a href="#home" data-i="nav_home"></a> / <span data-i="nav_news"></span></div><h1 data-i="news_h"></h1><p data-i="news_p"></p></div>
-  <div class="ad ad-slot ad-wide" data-slot="news"><div class="ad-art"><svg viewBox="0 0 170 170" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="adNw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3a6e"/><stop offset="1" stop-color="#0e8a5c"/></linearGradient></defs><rect width="170" height="170" fill="url(#adNw)"/><circle cx="132" cy="36" r="14" fill="#ffd36b"/><path d="M0 170 L0 118 Q85 96 170 118 L170 170Z" fill="#2b2f36"/><path d="M0 142 Q85 122 170 142" stroke="#f5c542" stroke-width="3" stroke-dasharray="12 9" fill="none"/><rect x="26" y="58" width="58" height="40" rx="5" fill="#f5f8fb"/><rect x="32" y="64" width="46" height="5" rx="2" fill="#0b3a6e"/><rect x="32" y="74" width="34" height="4" rx="2" fill="#9aa7b4"/><rect x="32" y="83" width="40" height="4" rx="2" fill="#9aa7b4"/><rect x="96" y="80" width="46" height="22" rx="4" fill="#f5a524"/><rect x="104" y="66" width="22" height="16" rx="3" fill="#ffc861"/><circle cx="104" cy="106" r="7" fill="#1d2026"/><circle cx="134" cy="106" r="7" fill="#1d2026"/></svg></div><div class="ad-body"><span class="lbl" data-i="ad_tag"></span><b data-i="ad_h"></b><span data-i="ad_p"></span><div class="ad-cta"><a class="btn sm" href="https://t.me/Ali_Abduqodirov91" target="_blank" rel="noopener noreferrer"><span data-i="ad_btn"></span></a><a class="ad-tel" href="tel:+998935621291">+998 93 562 12 91</a></div></div></div></div>
+  <div class="ad ad-slot ad-wide" data-slot="news"><div class="ad-art"><svg viewBox="0 0 170 170" width="150" height="170" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="adNw" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3a6e"/><stop offset="1" stop-color="#0e8a5c"/></linearGradient></defs><rect width="170" height="170" fill="url(#adNw)"/><circle cx="132" cy="36" r="14" fill="#ffd36b"/><path d="M0 170 L0 118 Q85 96 170 118 L170 170Z" fill="#2b2f36"/><path d="M0 142 Q85 122 170 142" stroke="#f5c542" stroke-width="3" stroke-dasharray="12 9" fill="none"/><rect x="26" y="58" width="58" height="40" rx="5" fill="#f5f8fb"/><rect x="32" y="64" width="46" height="5" rx="2" fill="#0b3a6e"/><rect x="32" y="74" width="34" height="4" rx="2" fill="#9aa7b4"/><rect x="32" y="83" width="40" height="4" rx="2" fill="#9aa7b4"/><rect x="96" y="80" width="46" height="22" rx="4" fill="#f5a524"/><rect x="104" y="66" width="22" height="16" rx="3" fill="#ffc861"/><circle cx="104" cy="106" r="7" fill="#1d2026"/><circle cx="134" cy="106" r="7" fill="#1d2026"/></svg></div><div class="ad-body"><span class="lbl" data-i="ad_tag"></span><b data-i="ad_h"></b><span data-i="ad_p"></span><div class="ad-cta"><a class="btn sm" href="https://t.me/Ali_Abduqodirov91" target="_blank" rel="noopener noreferrer"><span data-i="ad_btn"></span></a><a class="ad-tel" href="tel:+998935621291">+998 93 562 12 91</a></div></div></div></div>
   <div class="news-bar"><div class="seg" id="nScope"></div><div class="chips2" id="nCats"></div></div>
   <div class="news-grid" id="nList"></div>
 </section>
@@ -1006,7 +1011,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 
 <script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
-<script src="standalone.js"></script>
+<script src="standalone.js?v=20261129b"></script>
 <script>
 const T={
 uz:{tagline:"Yo‘l sohasi elektron kutubxonasi",nav_home:"Bosh sahifa",nav_catalog:"Katalog",nav_upload:"Hujjat yuklash",nav_admin:"Moderatsiya",nav_stats:"Statistika",
@@ -2475,7 +2480,7 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
   }catch(e){dbState="off";route()}
 })();
 </script>
-<script src="lectures.js"></script>
-<script src="ads.js"></script>
+<script src="lectures.js?v=20261129b"></script>
+<script src="ads.js?v=20261129b"></script>
 </body>
 </html>
