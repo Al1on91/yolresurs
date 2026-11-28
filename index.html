@@ -376,6 +376,11 @@ table.tbl td.act .btn{margin-left:4px}
 .art[data-c="bridges"]{--na1:#0d5aa7;--na2:#5fa8e8}.art[data-c="projects"]{--na1:#0b3a6e;--na2:#3d86d6}.art[data-c="law"]{--na1:#3b3f8f;--na2:#7b84d6}.art[data-c="materials"]{--na1:#5a4632;--na2:#b08a5c}.art[data-c="lab"]{--na1:#0e7a6e;--na2:#4cc3b0}.art[data-c="machinery"]{--na1:#8a5a00;--na2:#e0a52e}.art[data-c="lighting"]{--na1:#1d2b4f;--na2:#f2b705}.art[data-c="winter"]{--na1:#2c6e9b;--na2:#a9d8f2}.art[data-c="safety"]{--na1:#8f2d2d;--na2:#e57b5c}.art[data-c="stats"]{--na1:#2f5d3a;--na2:#6fbf73}
 .ncard .art svg{width:100%;height:100%;display:block;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
 .ncard:hover .art svg{transform:scale(1.07)}
+.ncard .art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.ncard:hover .art img{transform:scale(1.04)}
+.ncard .art img+svg{display:none}
+.ncard .nedit{margin-top:6px;align-self:flex-start}
+.nimg-prev{width:100%;max-width:360px;height:135px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block;margin-top:8px}
 .ncard .badge2{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.92);color:#0f1c2d;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
 .ncard .cnt2{position:absolute;right:12px;top:12px;background:rgba(15,28,45,.75);color:#fff;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
 .ncard .nb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
@@ -1233,9 +1238,9 @@ Object.assign(T.en,{rd_h:"Read the full text in translation",rd_p:"Open the orig
 const TOPICS=[["asfalt",/asphalt|bitumen|binder|\bHMA\b|raveling|rutting/i],["beton",/concrete|cement|UHPC/i],["ko‘prik",/bridge|deck|pier|stay cable|gusset|girder|expansion joint/i],["korroziya",/corros|rebar|galvanic|cathodic|coating|weathering steel/i],["monitoring va NDE",/sensor|sensing|monitor|\bNDE\b|nondestructive|inspection|scanner|detect|ultrason|radar|thermograph|tomograph|imaging|vision/i],["xavfsizlik",/safety|guardrail|work zone|crash|warning|cushion|terminal|hazard/i],["grunt va geotexnika",/soil|slope|landslide|liquefaction|subgrade|ground|scour|geocomposite|drain|borehole|heaving/i],["transport oqimi",/traffic|signal|intersection|turning movement|counting|travel data|weigh-in|curve/i],["yo‘l chiziqlari",/marking|retroreflect|delineation|stripe|sign/i],["seysmik",/seismic/i],["kompozitlar",/composite|\bFRP\b|GFRP|fiber|basalt|polymer|graphene/i],["qishki saqlash",/de-?icing|freez|snow|antifreeze/i],["ekologiya",/stormwater|biochar|water quality|environment|bio-based|renewable|sustainable|guayule|noise/i]];
 const topicsOf=t=>TOPICS.filter(([,re])=>re.test(t)).map(([k])=>k);
 let colls=[], staticColls=[];
-Object.assign(T.uz,{nav_news:"Yangiliklar",news_h:"Yo‘l xo‘jaligi yangiliklari",news_p:"O‘zbekiston va xorijdagi yo‘llar, ko‘priklar, materiallar, texnika va me’yoriy hujjatlar bo‘yicha yangiliklar. Har bir xabar qisqacha bayon qilingan, to‘liq matni manba saytida.",news_home:"So‘nggi yangiliklar",news_all:"Barcha yangiliklar →",sc_all:"Barchasi",sc_local:"Mahalliy",sc_foreign:"Xorijiy",nc_all:"Barcha mavzular",read_src:"Manbada o‘qish",src_l:"Manba",no_news:"Bu bo‘limda hozircha yangilik yo‘q.",a_news:"Yangiliklar",n_new_h:"Yangilik qo‘shish",n_title:"Sarlavha",n_sum:"Qisqacha bayon (o‘z so‘zlaringiz bilan)",n_url:"Manba havolasi (URL)",n_src:"Manba nomi",n_date:"Sana",n_scope:"Turi",n_cat:"Mavzu",n_country:"Davlat",n_add:"Qo‘shish"});
-Object.assign(T.ru,{nav_news:"Новости",news_h:"Новости дорожной отрасли",news_p:"Новости Узбекистана и мира о дорогах, мостах, материалах, технике и нормативах. Каждое сообщение кратко изложено, полный текст — на сайте источника.",news_home:"Последние новости",news_all:"Все новости →",sc_all:"Все",sc_local:"Местные",sc_foreign:"Зарубежные",nc_all:"Все темы",read_src:"Читать в источнике",src_l:"Источник",no_news:"В этом разделе пока нет новостей.",a_news:"Новости",n_new_h:"Добавить новость",n_title:"Заголовок",n_sum:"Краткое изложение (своими словами)",n_url:"Ссылка на источник (URL)",n_src:"Название источника",n_date:"Дата",n_scope:"Тип",n_cat:"Тема",n_country:"Страна",n_add:"Добавить"});
-Object.assign(T.en,{nav_news:"News",news_h:"Road sector news",news_p:"News from Uzbekistan and abroad on roads, bridges, materials, equipment and standards. Each item is briefly summarised; the full text is on the source site.",news_home:"Latest news",news_all:"All news →",sc_all:"All",sc_local:"Local",sc_foreign:"Foreign",nc_all:"All topics",read_src:"Read at source",src_l:"Source",no_news:"No news in this section yet.",a_news:"News",n_new_h:"Add news item",n_title:"Headline",n_sum:"Short summary (in your own words)",n_url:"Source link (URL)",n_src:"Source name",n_date:"Date",n_scope:"Type",n_cat:"Topic",n_country:"Country",n_add:"Add"});
+Object.assign(T.uz,{nav_news:"Yangiliklar",news_h:"Yo‘l xo‘jaligi yangiliklari",news_p:"O‘zbekiston va xorijdagi yo‘llar, ko‘priklar, materiallar, texnika va me’yoriy hujjatlar bo‘yicha yangiliklar. Har bir xabar qisqacha bayon qilingan, to‘liq matni manba saytida.",news_home:"So‘nggi yangiliklar",news_all:"Barcha yangiliklar →",sc_all:"Barchasi",sc_local:"Mahalliy",sc_foreign:"Xorijiy",nc_all:"Barcha mavzular",read_src:"Manbada o‘qish",src_l:"Manba",no_news:"Bu bo‘limda hozircha yangilik yo‘q.",a_news:"Yangiliklar",n_new_h:"Yangilik qo‘shish",n_edit_h:"Yangilikni tahrirlash",n_img:"Rasm (ixtiyoriy)",n_img_h:"Yangilikning asl rasmi havolasini qo‘ying yoki kompyuterdan yuklang. Rasm bo‘lmasa, sayt o‘z rasmini chizadi.",n_img_file:"Kompyuterdan rasm yuklash",n_img_rm:"Rasmni olib tashlash",n_img_big:"Rasm 5 MB dan katta bo‘lmasin",n_title:"Sarlavha",n_sum:"Qisqacha bayon (o‘z so‘zlaringiz bilan)",n_url:"Manba havolasi (URL)",n_src:"Manba nomi",n_date:"Sana",n_scope:"Turi",n_cat:"Mavzu",n_country:"Davlat",n_add:"Qo‘shish"});
+Object.assign(T.ru,{nav_news:"Новости",news_h:"Новости дорожной отрасли",news_p:"Новости Узбекистана и мира о дорогах, мостах, материалах, технике и нормативах. Каждое сообщение кратко изложено, полный текст — на сайте источника.",news_home:"Последние новости",news_all:"Все новости →",sc_all:"Все",sc_local:"Местные",sc_foreign:"Зарубежные",nc_all:"Все темы",read_src:"Читать в источнике",src_l:"Источник",no_news:"В этом разделе пока нет новостей.",a_news:"Новости",n_new_h:"Добавить новость",n_edit_h:"Редактировать новость",n_img:"Изображение (необязательно)",n_img_h:"Вставьте ссылку на оригинальное фото новости или загрузите файл. Без фото сайт рисует собственную иллюстрацию.",n_img_file:"Загрузить фото с компьютера",n_img_rm:"Убрать фото",n_img_big:"Фото не должно превышать 5 МБ",n_title:"Заголовок",n_sum:"Краткое изложение (своими словами)",n_url:"Ссылка на источник (URL)",n_src:"Название источника",n_date:"Дата",n_scope:"Тип",n_cat:"Тема",n_country:"Страна",n_add:"Добавить"});
+Object.assign(T.en,{nav_news:"News",news_h:"Road sector news",news_p:"News from Uzbekistan and abroad on roads, bridges, materials, equipment and standards. Each item is briefly summarised; the full text is on the source site.",news_home:"Latest news",news_all:"All news →",sc_all:"All",sc_local:"Local",sc_foreign:"Foreign",nc_all:"All topics",read_src:"Read at source",src_l:"Source",no_news:"No news in this section yet.",a_news:"News",n_new_h:"Add news item",n_edit_h:"Edit news item",n_img:"Image (optional)",n_img_h:"Paste a link to the original news photo or upload a file. Without a photo the site draws its own illustration.",n_img_file:"Upload photo from computer",n_img_rm:"Remove photo",n_img_big:"Photo must be under 5 MB",n_title:"Headline",n_sum:"Short summary (in your own words)",n_url:"Source link (URL)",n_src:"Source name",n_date:"Date",n_scope:"Type",n_cat:"Topic",n_country:"Country",n_add:"Add"});
 const NCATS={bridges:{uz:"Ko‘priklar",ru:"Мосты",en:"Bridges"},projects:{uz:"Loyihalar va qurilish",ru:"Проекты и строительство",en:"Projects & construction"},law:{uz:"Qonunchilik va me’yorlar",ru:"Законы и нормы",en:"Laws & standards"},materials:{uz:"Materiallar va qo‘shimchalar",ru:"Материалы и добавки",en:"Materials & additives"},lab:{uz:"Laboratoriyalar",ru:"Лаборатории",en:"Laboratories"},machinery:{uz:"Yo‘l texnikasi",ru:"Дорожная техника",en:"Machinery"},lighting:{uz:"Yoritish va belgilar",ru:"Освещение и знаки",en:"Lighting & signs"},winter:{uz:"Reagentlar va qishki saqlash",ru:"Реагенты и зимнее содержание",en:"De-icing & winter"},safety:{uz:"Yo‘l xavfsizligi",ru:"Безопасность движения",en:"Road safety"},stats:{uz:"Statistika va iqtisod",ru:"Статистика и экономика",en:"Statistics & economy"}};
 const ncName=c=>(NCATS[c]||NCATS.projects)[lang];
 function animNum(scope){
@@ -1281,7 +1286,7 @@ let SAMPLE=null; const trCache={};
 let DB=null, ASSETS=null, isAdmin=false, dbState="wait";
 let ownDocs=[], subs=[], links=[], settings={showSamples:true,announcement:""};
 const extraCounts={}; let lastViewed=null;
-let admTab="dash", editing=null, admQuery="", armDel=null, linkEdit=null;
+let admTab="dash", editing=null, admQuery="", armDel=null, linkEdit=null, newsEdit=null;
 const $=id=>document.getElementById(id);
 const t=k=>T[lang][k]??T.uz[k]??k;
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -1499,10 +1504,10 @@ async function runTranslate(d){
 }
 function newsCard(n){
   const u=safeUrl(n.url);
-  return `<article class="ncard"><span class="art" data-c="${esc(n.cat||"")}">${newsArt(n.cat,n.scope)}<span class="badge2">${n.scope==="local"?t("sc_local"):t("sc_foreign")}</span>${n.country?`<span class="cnt2">${esc(n.country)}</span>`:""}</span>
+  return `<article class="ncard"><span class="art" data-c="${esc(n.cat||"")}">${n.img?`<img src="${esc(n.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:""}${newsArt(n.cat,n.scope)}<span class="badge2">${n.scope==="local"?t("sc_local"):t("sc_foreign")}</span>${n.country?`<span class="cnt2">${esc(n.country)}</span>`:""}</span>
     <div class="nb"><div class="nmeta"><span>${esc(ncName(n.cat))}</span>${n.date?`<span>${esc(fmtDate(n.date))}</span>`:""}</div>
     <h3>${esc(n.title)}</h3><p>${esc(n.summary)}</p>
-    <div class="src"><span class="note">${t("src_l")}: ${esc(n.source||"—")}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t("read_src")} ${EXT}</a>`:""}</div></div></article>`;
+    <div class="src"><span class="note">${t("src_l")}: ${esc(n.source||"—")}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${t("read_src")} ${EXT}</a>`:""}</div>${isAdmin&&n._id?`<button class="btn sec sm nedit" data-nedit="${esc(n._id)}">✎ ${t("edit")}</button>`:""}</div></article>`;
 }
 function fmtDate(d){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");return m?`${m[3]}.${m[2]}.${m[1]}`:d}
 const newsSorted=()=>[...news].sort((a,b)=>(b.date||"").localeCompare(a.date||"")||b.createdAt-a.createdAt);
@@ -1652,20 +1657,36 @@ function renderAdmin(){
     $("linkForm").onsubmit=saveLink;
   }
   if(admTab==="news"){
-    P.innerHTML=`<div class="editor"><h3>${t("n_new_h")}</h3><form class="form" id="newsForm" novalidate>
-      <div class="field full"><label for="nT">${t("n_title")}</label><input id="nT"></div>
-      <div class="field full"><label for="nS">${t("n_sum")}</label><textarea id="nS" rows="3"></textarea></div>
-      <div class="field"><label for="nU">${t("n_url")}</label><input id="nU" type="url" placeholder="https://"></div>
-      <div class="field"><label for="nSrc">${t("n_src")}</label><input id="nSrc"></div>
-      <div class="field"><label for="nD">${t("n_date")}</label><input id="nD" type="date"></div>
-      <div class="field"><label for="nC">${t("n_country")}</label><input id="nC"></div>
-      <div class="field"><label for="nSc">${t("n_scope")}</label><select id="nSc"><option value="local">${t("sc_local")}</option><option value="foreign">${t("sc_foreign")}</option></select></div>
-      <div class="field"><label for="nCa">${t("n_cat")}</label><select id="nCa">${Object.keys(NCATS).map(c=>`<option value="${c}">${esc(ncName(c))}</option>`).join("")}</select></div>
-      <div class="full" style="display:flex;gap:10px;align-items:center"><button class="btn" type="submit">${t("n_add")}</button><span class="err" id="nErr"></span></div></form></div>
-      <div class="panel">${warn}<div class="panel-h"><h2>${t("a_news")}</h2></div>${news.length?`<div class="tbl-wrap"><table class="tbl"><thead><tr><th>${t("n_title")}</th><th>${t("n_date")}</th><th>${t("n_src")}</th><th style="text-align:right">${t("col_act")}</th></tr></thead><tbody>${newsSorted().map(n=>`<tr><td class="t">${esc(n.title)}<div class="note">${n.scope==="local"?t("sc_local"):t("sc_foreign")} · ${esc(ncName(n.cat))}</div></td><td>${esc(fmtDate(n.date))}</td><td>${safeUrl(n.url)?`<a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">${esc(n.source||"URL")}</a>`:esc(n.source)}</td><td class="act"><button class="btn danger sm ${armDel===n._id?"arm":""}" data-ndel="${esc(n._id)}">${armDel===n._id?t("del_sure"):t("del")}</button></td></tr>`).join("")}</tbody></table></div>`:`<p class="note">${t("no_news")}</p>`}</div>`;
-    $("newsForm").onsubmit=async e=>{e.preventDefault();const T_=$("nT").value.trim(),S=$("nS").value.trim(),U=$("nU").value.trim();
-      if(!T_||!S){$("nErr").textContent=t("n_title")+" / "+t("n_sum");return} if(U&&!okUrl(U)){$("nErr").textContent=t("bad_url");return} if(!DB){$("nErr").textContent=t("db_off");return}
-      try{await DB.collection("news").doc(newId("n")).set({title:T_,summary:S,url:U,source:$("nSrc").value.trim(),date:$("nD").value,country:$("nC").value.trim(),scope:$("nSc").value,cat:$("nCa").value,createdAt:Date.now()});toast(t("saved"));renderAdmin()}catch(err){$("nErr").textContent=(err&&err.message)||"Error"}};
+    const NE=newsEdit||{}, nv=k=>esc(NE[k]||"");
+    P.innerHTML=`<div class="editor" id="newsEditor"><h3>${NE._id?t("n_edit_h"):t("n_new_h")}</h3><form class="form" id="newsForm" novalidate>
+      <div class="field full"><label for="nT">${t("n_title")}</label><input id="nT" value="${nv("title")}"></div>
+      <div class="field full"><label for="nS">${t("n_sum")}</label><textarea id="nS" rows="5">${nv("summary")}</textarea></div>
+      <div class="field"><label for="nU">${t("n_url")}</label><input id="nU" type="url" placeholder="https://" value="${nv("url")}"></div>
+      <div class="field"><label for="nSrc">${t("n_src")}</label><input id="nSrc" value="${nv("source")}"></div>
+      <div class="field"><label for="nD">${t("n_date")}</label><input id="nD" type="date" value="${/^\d{4}-\d{2}-\d{2}$/.test(NE.date||"")?NE.date:""}"></div>
+      <div class="field"><label for="nC">${t("n_country")}</label><input id="nC" value="${nv("country")}"></div>
+      <div class="field"><label for="nSc">${t("n_scope")}</label><select id="nSc"><option value="local" ${NE.scope==="local"?"selected":""}>${t("sc_local")}</option><option value="foreign" ${NE.scope==="foreign"?"selected":""}>${t("sc_foreign")}</option></select></div>
+      <div class="field"><label for="nCa">${t("n_cat")}</label><select id="nCa">${Object.keys(NCATS).map(c=>`<option value="${c}" ${NE.cat===c?"selected":""}>${esc(ncName(c))}</option>`).join("")}</select></div>
+      <div class="field full"><label for="nImg">${t("n_img")}</label><input id="nImg" type="url" placeholder="https://…jpg" value="${nv("img")}">
+        <div class="note">${t("n_img_h")}</div>
+        ${ASSETS?`<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:8px"><label class="btn sec sm" style="cursor:pointer">${t("n_img_file")}<input type="file" id="nImgF" accept="image/jpeg,image/png,image/webp" hidden></label><span class="note" id="nImgSt"></span>${NE.img?`<button class="btn danger sm" type="button" id="nImgRm">${t("n_img_rm")}</button>`:""}</div>`:`<p class="note">${t("assets_na")}</p>`}
+        ${NE.img?`<img class="nimg-prev" id="nImgPrev" src="${nv("img")}" alt="" referrerpolicy="no-referrer">`:""}</div>
+      <div class="full" style="display:flex;gap:10px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit" id="nSave">${NE._id?t("save"):t("n_add")}</button>${NE._id?`<button class="btn sec" type="button" id="nCancel">${t("cancel")}</button>`:""}<span class="err" id="nErr"></span></div></form></div>
+      <div class="panel">${warn}<div class="panel-h"><h2>${t("a_news")}</h2></div>${news.length?`<div class="tbl-wrap"><table class="tbl"><thead><tr><th>${t("n_title")}</th><th>${t("n_date")}</th><th>${t("n_src")}</th><th style="text-align:right">${t("col_act")}</th></tr></thead><tbody>${newsSorted().map(n=>`<tr><td class="t">${esc(n.title)}<div class="note">${n.scope==="local"?t("sc_local"):t("sc_foreign")} · ${esc(ncName(n.cat))}${n.img?" · 🖼":""}</div></td><td>${esc(fmtDate(n.date))}</td><td>${safeUrl(n.url)?`<a href="${esc(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer">${esc(n.source||"URL")}</a>`:esc(n.source)}</td><td class="act"><button class="btn sec sm" data-nedit="${esc(n._id)}">${t("edit")}</button><button class="btn danger sm ${armDel===n._id?"arm":""}" data-ndel="${esc(n._id)}">${armDel===n._id?t("del_sure"):t("del")}</button></td></tr>`).join("")}</tbody></table></div>`:`<p class="note">${t("no_news")}</p>`}</div>`;
+    const keepForm=()=>{if(!newsEdit)newsEdit={};Object.assign(newsEdit,{title:$("nT").value,summary:$("nS").value,url:$("nU").value,source:$("nSrc").value,date:$("nD").value,country:$("nC").value,scope:$("nSc").value,cat:$("nCa").value,img:$("nImg").value.trim()})};
+    if($("nCancel"))$("nCancel").onclick=()=>{newsEdit=null;renderAdmin()};
+    if($("nImgRm"))$("nImgRm").onclick=()=>{keepForm();newsEdit.img="";newsEdit.imgId="";renderAdmin()};
+    if($("nImgF"))$("nImgF").onchange=async ev=>{const f=ev.target.files[0];if(!f)return;keepForm();
+      if(f.size>5*1024*1024){$("nImgSt").textContent=t("n_img_big");return}
+      $("nImgSt").textContent=t("uploading")+" "+f.name;$("nSave").disabled=true;
+      try{const r=await ASSETS.upload(f);newsEdit.img=r.url;newsEdit.imgId=r.id;renderAdmin()}catch(err){$("nImgSt").textContent=t("up_fail")+": "+((err&&err.message)||"");$("nSave").disabled=false}};
+    $("newsForm").onsubmit=async e=>{e.preventDefault();const T_=$("nT").value.trim(),S=$("nS").value.trim(),U=$("nU").value.trim(),IM=$("nImg").value.trim();
+      if(!T_||!S){$("nErr").textContent=t("n_title")+" / "+t("n_sum");return} if(U&&!okUrl(U)){$("nErr").textContent=t("bad_url");return} if(IM&&!okUrl(IM)){$("nErr").textContent=t("n_img")+": "+t("bad_url");return} if(!DB){$("nErr").textContent=t("db_off");return}
+      const NE2=newsEdit||{}, id=NE2._id||newId("n");
+      const rec={title:T_,summary:S,url:U,source:$("nSrc").value.trim(),date:$("nD").value,country:$("nC").value.trim(),scope:$("nSc").value,cat:$("nCa").value,createdAt:NE2._id?(+NE2.createdAt||Date.now()):Date.now()};
+      if(IM){rec.img=IM;if(NE2.imgId&&IM===NE2.img)rec.imgId=NE2.imgId}
+      if(NE2._id)rec.updatedAt=Date.now();
+      try{await DB.collection("news").doc(id).set(rec);newsEdit=null;toast(t("saved"));renderAdmin();window.scrollTo(0,0)}catch(err){$("nErr").textContent=(err&&err.message)||"Error"}};
   }
   if(admTab==="set"){
     P.innerHTML=`<div class="panel">${warn}<div class="panel-h"><h2>${t("a_set")}</h2></div>
@@ -2318,7 +2339,7 @@ document.addEventListener("click",e=>{
   if(el=g("[data-kw]")){resetFilters();$("q").value=el.dataset.kw;go("catalog");return}
   if(el=g("[data-lang]")){lang=el.dataset.lang;store("yr_lang",lang);applyI18n();route();return}
   if(g("#themeBtn")){mode=mode==="dark"?"light":"dark";store("yr_mode",mode);document.documentElement.setAttribute("data-mode",mode);paintTheme();route();return}
-  if(el=g("[data-tab]")){admTab=el.dataset.tab;editing=null;armDel=null;linkEdit=null;renderAdmin();return}
+  if(el=g("[data-tab]")){admTab=el.dataset.tab;editing=null;armDel=null;linkEdit=null;newsEdit=null;renderAdmin();return}
   if(el=g("[data-act]")){const a=el.dataset.act;
     if(a==="newdoc"){admTab="docs";editing={cat:"article",year:2026,lang:"uz",ftype:"PDF"};renderAdmin();window.scrollTo(0,0)}
     if(a==="cancel"){editing=null;renderAdmin()}
@@ -2350,6 +2371,7 @@ document.addEventListener("click",e=>{
   if(el=g("[data-xap]")){xApprove(el.dataset.xap);return}
   if(el=g("[data-xrj]")){xReject(el.dataset.xrj);return}
   if(el=g("[data-xdel]")){const id=el.dataset.xdel;if(armDel===id)xDelete(id);else{armDel=id;renderAdmin()}return}
+  if(el=g("[data-nedit]")){const n=news.find(x=>x._id===el.dataset.nedit);if(n&&isAdmin){newsEdit=Object.assign({},n);admTab="news";armDel=null;if(location.hash!=="#admin")go("admin");else renderAdmin();setTimeout(()=>{const f=$("newsEditor");if(f)f.scrollIntoView({behavior:"smooth",block:"start"});$("nT")&&$("nT").focus({preventScroll:true})},80)}return}
   if(el=g("[data-ndel]")){const id=el.dataset.ndel;if(armDel===id){DB.collection("news").doc(id).delete().then(()=>{armDel=null;toast(t("deleted"))}).catch(er=>toast(er.message||"Error"))}else{armDel=id;renderAdmin()}return}
   if(el=g("[data-ldel]")){const id=el.dataset.ldel;if(armDel===id){DB.collection("links").doc(id).delete().then(()=>{armDel=null;toast(t("deleted"))}).catch(er=>toast(er.message||"Error"))}else{armDel=id;renderAdmin()}return}
   if(el=g("[data-lmove]")){const [id,d]=el.dataset.lmove.split(":");moveLink(id,+d);return}
@@ -2418,7 +2440,7 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
     db.collection("submissions").onSnapshot(s=>{ok();subs=s.docs.map(d=>{const x=d.data()||{};return{_id:d.id,title:String(x.title||""),authors:arr(x.authors),org:String(x.org||""),cat:CATS[x.cat]?x.cat:"article",year:+x.year||0,lang:LANGN[x.lang]?x.lang:"uz",kw:arr(x.kw),abs:String(x.abs||""),link:String(x.link||""),contact:String(x.contact||""),status:["pending","approved","rejected"].includes(x.status)?x.status:"pending",at:+x.at||0}});rerender()},fail);
     db.collection("links").onSnapshot(s=>{ok();links=s.docs.map(d=>{const x=d.data()||{};return{_id:d.id,title:String(x.title||""),url:String(x.url||""),desc:String(x.desc||""),order:+x.order||0}}).filter(l=>okUrl(l.url));rerender()},fail);
     db.collection("collections").onSnapshot(s=>{ok();colls=s.docs.map(d=>{const x=d.data()||{};return{name:String(x.name||""),org:String(x.org||d.id),cat:CATS[x.cat]?x.cat:"report",lang:LANGN[x.lang]?x.lang:"en",listUrl:okUrl(x.listUrl)?String(x.listUrl):"",items:Array.isArray(x.items)?x.items.filter(it=>Array.isArray(it)&&it.length>=3).map(it=>[String(it[0]),String(it[1]),String(it[2]),okUrl(it[3])?String(it[3]):""]):[]}});rerender()},fail);
-    db.collection("news").onSnapshot(s=>{ok();news=s.docs.map(d=>{const x=d.data()||{};return{_id:d.id,title:String(x.title||""),summary:String(x.summary||""),url:String(x.url||""),source:String(x.source||""),date:/^\d{4}(-\d{2}){0,2}$/.test(x.date||"")?String(x.date):"",country:String(x.country||""),scope:x.scope==="local"?"local":"foreign",cat:NCATS[x.cat]?x.cat:"projects",createdAt:+x.createdAt||0}}).filter(n=>n.title);rerender()},fail);
+    db.collection("news").onSnapshot(s=>{ok();news=s.docs.map(d=>{const x=d.data()||{};return{_id:d.id,title:String(x.title||""),summary:String(x.summary||""),url:String(x.url||""),source:String(x.source||""),date:/^\d{4}(-\d{2}){0,2}$/.test(x.date||"")?String(x.date):"",country:String(x.country||""),scope:x.scope==="local"?"local":"foreign",cat:NCATS[x.cat]?x.cat:"projects",img:okUrl(x.img)?String(x.img).trim():"",imgId:String(x.imgId||""),createdAt:+x.createdAt||0}}).filter(n=>n.title);rerender()},fail);
     db.collection("specialists").onSnapshot(s=>{ok();experts=s.docs.map(d=>mapExpert(d.id,d.data()||{})).filter(x=>x.name);rerender()},fail);
     if(isAdmin){db.collection("specreq").onSnapshot(s=>{xreqRaw=s.docs.map(d=>mapExpert(d.id,d.data()||{})).filter(x=>x.name);calcXreqs();rerender()},()=>{});
       db.collection("specstat").onSnapshot(s=>{xstat={};s.docs.forEach(d=>{const x=d.data()||{};xstat[d.id]={status:String(x.status||""),at:+x.at||0}});calcXreqs();rerender()},()=>{})}
