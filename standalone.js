@@ -1,4 +1,4 @@
-/* Yo‘lResurs standalone backend shim: static JSON (data/*.json, maintained in the GitHub repo)
+/* AvtoyulResurs standalone backend shim: static JSON (data/*.json, maintained in the GitHub repo)
    + Supabase (admin edits, uploads, public submissions). Exposes window.claude.use() with the
    small API surface the app uses, so the app code stays the same as the Claude version. */
 (function(){

@@ -1,4 +1,4 @@
-/* Yo‘lResurs.uz — tashriflar hisoblagichi (anonim: brauzerdagi tasodifiy identifikator, shaxsiy ma’lumot yig‘ilmaydi). */
+/* AvtoyulResurs.uz — tashriflar hisoblagichi (anonim: brauzerdagi tasodifiy identifikator, shaxsiy ma’lumot yig‘ilmaydi). */
 (function(){
 "use strict";
 const L={uz:{vc_online:"Hozir saytda",vc_today:"Bugun tashrif buyurdi",vc_total:"Jami tashrif buyuruvchilar",vc_hits:"Jami ko‘rishlar"},

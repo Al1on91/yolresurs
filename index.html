@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yo‘lResurs.uz</title>
+<title>AvtoyulResurs.uz</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=1">
+<link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png?v=1">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
@@ -70,6 +73,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .mast.scrolled .brand small{display:none}
 :target,[id]{scroll-margin-top:84px}
 .brand{display:flex;align-items:center;gap:14px;color:var(--ink);text-decoration:none}
+.brand .logo{display:block;height:48px;width:auto;max-width:min(330px,62vw);object-fit:contain;transition:height .2s}
+.mast.scrolled .brand .logo{height:42px}
+:root[data-mode="dark"] .brand .logo{background:#fff;border-radius:10px;padding:4px 8px}
+@media (max-width:640px){.brand .logo{height:44px}}
 .emblem{width:50px;height:50px;border-radius:10px;background:var(--brand);display:grid;place-items:center;flex:none}
 .brand b{display:block;font:700 22px/1.1 var(--display);letter-spacing:.2px}
 .brand small{display:block;font-size:13px;color:var(--muted);margin-top:3px;max-width:34ch;line-height:1.3}
@@ -688,6 +695,8 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 .login .lnk{background:none;border:0;padding:0;color:var(--link);font-weight:600;cursor:pointer;text-decoration:underline;font-size:14px;align-self:flex-start}
 .login{display:flex;flex-direction:column;gap:14px;width:min(380px,100%);margin:22px auto 0;text-align:left}
 .login[hidden]{display:none}
+@media (max-width:1560px) and (min-width:1181px){nav.main a{padding:10px 7px;font-size:14.5px}}
+@media (max-width:1440px) and (min-width:1181px){.brand .logo{height:40px}nav.main a{padding:10px 6px;font-size:14px}.mast .wrap{gap:14px}}
 </style>
 </head>
 <body>
@@ -701,9 +710,8 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
   </div>
 </div></div>
 <header class="mast"><div class="wrap">
-  <a class="brand" href="#home">
-    <span class="emblem" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M8.6 2.5 4.6 21.5M15.4 2.5l4 19" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><path d="M12 4.5v3M12 10.5v3M12 16.5v3" stroke="#3fc28c" stroke-width="2.2" stroke-linecap="round"/></svg></span>
-    <span><b>Yo‘lResurs.uz</b><small data-i="tagline2"></small></span>
+  <a class="brand" href="#home" aria-label="AvtoyulResurs.uz — Avtomobil yo‘llari ilmiy-texnik kutubxonasi">
+    <img class="logo" src="img/logo.png?v=1" alt="AvtoyulResurs.uz — Avtomobil yo‘llari ilmiy-texnik kutubxonasi" width="1200" height="220">
   </a>
   <nav class="main" aria-label="Menu">
     <a href="#home" data-nav="home" data-i="nav_home"></a>
@@ -1004,7 +1012,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 <a class="askfab" id="askFab" href="#qa"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.5"/><path d="M12 16.6v.1"/></svg><span data-i="fab"></span></a>
 <footer><div class="wrap">
   <div class="cols">
-    <div><h4>Yo‘lResurs.uz</h4><div data-i="foot_about"></div><div style="margin-top:10px;font-style:italic">“Yo‘l ilmini jamlab, kelajakka yo‘l ochamiz.”</div></div>
+    <div><h4>AvtoyulResurs.uz</h4><div data-i="foot_about"></div><div style="margin-top:10px;font-style:italic">“Yo‘l ilmini jamlab, kelajakka yo‘l ochamiz.”</div></div>
     <div><h4 data-i="foot_nav"></h4><ul><li><a href="#catalog" data-i="nav_catalog"></a></li><li><a href="#upload" data-i="nav_upload"></a></li><li><a href="#stats" data-i="nav_stats"></a></li><li><a href="#qa" data-i="nav_qa"></a></li><li><a href="#experts" data-i="nav_exp"></a></li></ul></div>
     <div><h4 data-i="links_h"></h4><ul id="footLinks"></ul></div>
   </div>
@@ -1014,7 +1022,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 
 <script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
-<script src="standalone.js?v=20261129g"></script>
+<script src="standalone.js?v=20261129h"></script>
 <script>
 const T={
 uz:{tagline:"Yo‘l sohasi elektron kutubxonasi",nav_home:"Bosh sahifa",nav_catalog:"Katalog",nav_upload:"Hujjat yuklash",nav_admin:"Moderatsiya",nav_stats:"Statistika",
@@ -1136,7 +1144,7 @@ hero_eyebrow:"Milliy elektron kutubxona",hero_h:"Yo‘l sohasidagi ilmiy-texnik 
 hero_p:"Ilmiy maqolalar, tadqiqot hisobotlari, dissertatsiyalar, yo‘riqnomalar, loyiha hujjatlari va tarixiy arxivlarni qidiring, o‘qing va iqtibos keltiring.",
 quick_l:"Ko‘p qidiriladi:",cats_h:"Hujjat turlari",recent_h:"So‘nggi qo‘shilgan hujjatlar",popular_h:"Eng ko‘p o‘qilgan hujjatlar",see_all:"Barcha hujjatlar →",
 links_h:"Foydali havolalar",no_links:"Havolalar hali qo‘shilmagan.",about_h:"Platforma haqida",
-about_p1:"Yo‘lResurs.uz — Avtomobil yo‘llari ilmiy-tadqiqot instituti tashabbusi bilan yaratilgan, yo‘l sohasidagi ilmiy-texnik bilimlarni jamlovchi milliy platforma.",
+about_p1:"AvtoyulResurs.uz — Avtomobil yo‘llari ilmiy-tadqiqot instituti tashabbusi bilan yaratilgan, yo‘l sohasidagi ilmiy-texnik bilimlarni jamlovchi milliy platforma.",
 about_p2:"Platforma “Raqamli transformatsiya 2030” konsepsiyasi va TRID xalqaro tajribasi asosida ishlab chiqilmoqda.",cta_btn:"Hujjat taqdim etish",
 cat_title:"Hujjatlar katalogi",cat_p:"Kalit so‘z, muallif, hujjat turi, yil va til bo‘yicha qidiring.",filters:"Filtrlar",any:"Barcha tillar",found:"ta hujjat topildi",
 sample:"Namuna",has_link:"Tashqi havola",has_file:"Fayl biriktirilgan",
@@ -1170,7 +1178,7 @@ hero_eyebrow:"Национальная электронная библиотек
 hero_p:"Ищите, читайте и цитируйте научные статьи, отчёты НИР, диссертации, руководства, проектную документацию и исторические архивы.",
 quick_l:"Часто ищут:",cats_h:"Типы документов",recent_h:"Новые поступления",popular_h:"Самые читаемые",see_all:"Все документы →",
 links_h:"Полезные ссылки",no_links:"Ссылки пока не добавлены.",about_h:"О платформе",
-about_p1:"Yo‘lResurs.uz — национальная платформа научно-технических знаний дорожной отрасли, созданная по инициативе НИИ автомобильных дорог.",
+about_p1:"AvtoyulResurs.uz — национальная платформа научно-технических знаний дорожной отрасли, созданная по инициативе НИИ автомобильных дорог.",
 about_p2:"Платформа разрабатывается в рамках концепции «Цифровая трансформация 2030» с учётом международного опыта TRID.",cta_btn:"Предложить документ",
 cat_title:"Каталог документов",cat_p:"Поиск по ключевому слову, автору, типу документа, году и языку.",filters:"Фильтры",any:"Все языки",found:"документов найдено",
 sample:"Пример",has_link:"Внешняя ссылка",has_file:"Файл приложен",
@@ -1204,7 +1212,7 @@ hero_eyebrow:"National digital library",hero_h:"Scientific and technical road-se
 hero_p:"Search, read and cite research papers, reports, theses, guidelines, design documentation and historical archives.",
 quick_l:"Popular searches:",cats_h:"Document types",recent_h:"Recently added",popular_h:"Most read",see_all:"All documents →",
 links_h:"Useful links",no_links:"No links added yet.",about_h:"About the platform",
-about_p1:"Yo‘lResurs.uz is a national platform for road-sector scientific and technical knowledge, created on the initiative of the Road Research Institute.",
+about_p1:"AvtoyulResurs.uz is a national platform for road-sector scientific and technical knowledge, created on the initiative of the Road Research Institute.",
 about_p2:"It is being developed under the “Digital Transformation 2030” concept, following TRID international practice.",cta_btn:"Submit a document",
 cat_title:"Document catalog",cat_p:"Search by keyword, author, document type, year and language.",filters:"Filters",any:"All languages",found:"documents found",
 sample:"Sample",has_link:"External link",has_file:"File attached",
@@ -1416,7 +1424,7 @@ function recommend(doc){
   const kw=new Set(doc.kw.map(norm));
   return allDocs().filter(d=>d.id!==doc.id).map(d=>{const k2=d.kw.map(norm),inter=k2.filter(k=>kw.has(k)).length,uni=new Set([...kw,...k2]).size||1;let s=inter/uni*3;if(d.cat===doc.cat)s+=.6;if(d.a.some(a=>doc.a.includes(a)))s+=1;if(d.org===doc.org)s+=.2;return{d,s}}).filter(x=>x.s>.3).sort((a,b)=>b.s-a.s).slice(0,5).map(x=>x.d);
 }
-const citation=d=>`${d.a.join(", ")}. ${d.t} // ${d.org}.${d.y?` — ${d.y}.`:""}${d.p?` — ${d.p} ${t("pages")}.`:""} — Yo‘lResurs.uz, ${d.id}.`;
+const citation=d=>`${d.a.join(", ")}. ${d.t} // ${d.org}.${d.y?` — ${d.y}.`:""}${d.p?` — ${d.p} ${t("pages")}.`:""} — AvtoyulResurs.uz, ${d.id}.`;
 const docLink=id=>location.href.split("#")[0]+"#doc-"+id;
 async function copyText(txt,msg){try{await navigator.clipboard.writeText(txt);toast(msg)}catch(e){toast(txt)}}
 function paintTr(d){
@@ -1835,15 +1843,15 @@ async function saveSettings(patch,msg){
 
 /* ================= experts (opt-in specialists directory) ================= */
 Object.assign(T.uz,{nav_exp:"Mutaxassislar",x_h:"Yo‘l sohasi mutaxassislari",x_p:"Yo‘l xo‘jaligi bo‘yicha tajribali olimlar, muhandislar va amaliyotchilar. Har bir profil mutaxassisning o‘z arizasi va roziligi asosida, administrator tekshiruvidan so‘ng e’lon qilinadi.",x_search:"Ism, tashkilot yoki yo‘nalish bo‘yicha qidirish",x_join_btn:"Ro‘yxatga qo‘shilish",x_all_reg:"Barcha hududlar",x_all_areas:"Barcha yo‘nalishlar",x_none:"Hozircha e’lon qilingan profil yo‘q. Birinchi bo‘lib ro‘yxatga qo‘shiling.",x_none_f:"Tanlangan shartlarga mos mutaxassis topilmadi.",x_years_s:"yil tajriba",x_works_t:"Asosiy ishlari",x_contact:"Aloqa",
-x_form_h:"Mutaxassis sifatida ro‘yxatga qo‘shilish",x_form_p:"Arizani faqat o‘zingiz haqingizda to‘ldiring. Ma’lumotlar administrator tasdiqlagandan keyin ochiq e’lon qilinadi.",x_name:"F.I.Sh. *",x_deg:"Ilmiy daraja / unvon",x_deg_h:"Masalan: t.f.n., dotsent, PhD",x_pos:"Lavozim *",x_org:"Tashkilot *",x_region:"Hudud",x_years:"Sohadagi tajriba (yil)",x_areas:"Yo‘nalishlar (bir nechtasini tanlash mumkin)",x_works:"Asosiy ishlar, loyihalar va nashrlar",x_works_h:"Har birini yangi qatordan yozing (5 tagacha).",x_bio:"Qisqacha ma’lumot",x_email:"Elektron pochta",x_email_h:"Administrator siz bilan bog‘lanishi uchun. Pastdagi belgini qo‘ymasangiz, profilda ko‘rsatilmaydi.",x_show_email:"Elektron pochtamni profilda ko‘rsatish",x_consent:"Men o‘zim haqimdagi ushbu ma’lumotlarni yuboryapman va ularning Yo‘lResurs.uz saytida ochiq e’lon qilinishiga roziman. Istalgan vaqtda profilimni o‘chirishni so‘rashim mumkin. *",x_submit:"Arizani yuborish",x_req:"Belgilangan (*) maydonlarni to‘ldiring va roziligingizni tasdiqlang.",x_bad_email:"Elektron pochta manzili noto‘g‘ri.",x_sent:"Arizangiz yuborildi. Tasdiqlangach, profilingiz shu sahifada paydo bo‘ladi.",
+x_form_h:"Mutaxassis sifatida ro‘yxatga qo‘shilish",x_form_p:"Arizani faqat o‘zingiz haqingizda to‘ldiring. Ma’lumotlar administrator tasdiqlagandan keyin ochiq e’lon qilinadi.",x_name:"F.I.Sh. *",x_deg:"Ilmiy daraja / unvon",x_deg_h:"Masalan: t.f.n., dotsent, PhD",x_pos:"Lavozim *",x_org:"Tashkilot *",x_region:"Hudud",x_years:"Sohadagi tajriba (yil)",x_areas:"Yo‘nalishlar (bir nechtasini tanlash mumkin)",x_works:"Asosiy ishlar, loyihalar va nashrlar",x_works_h:"Har birini yangi qatordan yozing (5 tagacha).",x_bio:"Qisqacha ma’lumot",x_email:"Elektron pochta",x_email_h:"Administrator siz bilan bog‘lanishi uchun. Pastdagi belgini qo‘ymasangiz, profilda ko‘rsatilmaydi.",x_show_email:"Elektron pochtamni profilda ko‘rsatish",x_consent:"Men o‘zim haqimdagi ushbu ma’lumotlarni yuboryapman va ularning AvtoyulResurs.uz saytida ochiq e’lon qilinishiga roziman. Istalgan vaqtda profilimni o‘chirishni so‘rashim mumkin. *",x_submit:"Arizani yuborish",x_req:"Belgilangan (*) maydonlarni to‘ldiring va roziligingizni tasdiqlang.",x_bad_email:"Elektron pochta manzili noto‘g‘ri.",x_sent:"Arizangiz yuborildi. Tasdiqlangach, profilingiz shu sahifada paydo bo‘ladi.",
 x_how_h:"Qanday ishlaydi",x_how1:"Mutaxassis o‘zi haqida ariza to‘ldiradi va roziligini bildiradi.",x_how2:"Administrator ma’lumotlarni tekshiradi va tasdiqlaydi.",x_how3:"Profil «Mutaxassislar» sahifasida ochiq e’lon qilinadi.",x_priv_h:"Shaxsiy ma’lumotlar",x_priv_p:"Telefon raqami so‘ralmaydi. Elektron pochta faqat siz ruxsat bersangiz ko‘rsatiladi. Profilni o‘chirish uchun institut bilan bog‘laning — administrator uni darhol olib tashlaydi.",
 a_exp:"Mutaxassislar",x_pending_h:"Yangi arizalar",x_pub_h:"E’lon qilingan profillar",x_no_req:"Yangi ariza yo‘q.",x_approve:"Tasdiqlash va e’lon qilish",x_reject:"Rad etish",x_approved:"Profil e’lon qilindi",x_rejected:"Ariza rad etildi",x_email_pub:"pochta profilda ko‘rsatiladi",x_email_priv:"pochta yashirin",x_done_h:"Ko‘rib chiqilgan arizalar",x_st_approved:"tasdiqlangan",x_st_rejected:"rad etilgan"});
 Object.assign(T.ru,{nav_exp:"Специалисты",x_h:"Специалисты дорожной отрасли",x_p:"Опытные учёные, инженеры и практики дорожного хозяйства. Каждый профиль публикуется по заявке и с согласия самого специалиста после проверки администратором.",x_search:"Поиск по имени, организации или направлению",x_join_btn:"Добавить себя",x_all_reg:"Все регионы",x_all_areas:"Все направления",x_none:"Пока нет опубликованных профилей. Станьте первым.",x_none_f:"По выбранным условиям специалисты не найдены.",x_years_s:"лет опыта",x_works_t:"Основные работы",x_contact:"Контакт",
-x_form_h:"Заявка специалиста",x_form_p:"Заполняйте заявку только о себе. Данные будут опубликованы после подтверждения администратором.",x_name:"Ф.И.О. *",x_deg:"Учёная степень / звание",x_deg_h:"Например: к.т.н., доцент, PhD",x_pos:"Должность *",x_org:"Организация *",x_region:"Регион",x_years:"Опыт в отрасли (лет)",x_areas:"Направления (можно несколько)",x_works:"Основные работы, проекты и публикации",x_works_h:"Каждую с новой строки (до 5).",x_bio:"Кратко о себе",x_email:"Электронная почта",x_email_h:"Для связи администратора с вами. Без отметки ниже в профиле не показывается.",x_show_email:"Показывать мою почту в профиле",x_consent:"Я отправляю эти сведения о себе и согласен(на) на их открытую публикацию на сайте Yo‘lResurs.uz. Я могу в любой момент попросить удалить профиль. *",x_submit:"Отправить заявку",x_req:"Заполните поля со звёздочкой (*) и подтвердите согласие.",x_bad_email:"Неверный адрес почты.",x_sent:"Заявка отправлена. После подтверждения профиль появится на этой странице.",
+x_form_h:"Заявка специалиста",x_form_p:"Заполняйте заявку только о себе. Данные будут опубликованы после подтверждения администратором.",x_name:"Ф.И.О. *",x_deg:"Учёная степень / звание",x_deg_h:"Например: к.т.н., доцент, PhD",x_pos:"Должность *",x_org:"Организация *",x_region:"Регион",x_years:"Опыт в отрасли (лет)",x_areas:"Направления (можно несколько)",x_works:"Основные работы, проекты и публикации",x_works_h:"Каждую с новой строки (до 5).",x_bio:"Кратко о себе",x_email:"Электронная почта",x_email_h:"Для связи администратора с вами. Без отметки ниже в профиле не показывается.",x_show_email:"Показывать мою почту в профиле",x_consent:"Я отправляю эти сведения о себе и согласен(на) на их открытую публикацию на сайте AvtoyulResurs.uz. Я могу в любой момент попросить удалить профиль. *",x_submit:"Отправить заявку",x_req:"Заполните поля со звёздочкой (*) и подтвердите согласие.",x_bad_email:"Неверный адрес почты.",x_sent:"Заявка отправлена. После подтверждения профиль появится на этой странице.",
 x_how_h:"Как это работает",x_how1:"Специалист заполняет заявку о себе и даёт согласие.",x_how2:"Администратор проверяет и подтверждает данные.",x_how3:"Профиль публикуется на странице «Специалисты».",x_priv_h:"Персональные данные",x_priv_p:"Номер телефона не запрашивается. Почта показывается только с вашего разрешения. Чтобы удалить профиль, свяжитесь с институтом — администратор удалит его сразу.",
 a_exp:"Специалисты",x_pending_h:"Новые заявки",x_pub_h:"Опубликованные профили",x_no_req:"Новых заявок нет.",x_approve:"Подтвердить и опубликовать",x_reject:"Отклонить",x_approved:"Профиль опубликован",x_rejected:"Заявка отклонена",x_email_pub:"почта видна в профиле",x_email_priv:"почта скрыта",x_done_h:"Рассмотренные заявки",x_st_approved:"подтверждена",x_st_rejected:"отклонена"});
 Object.assign(T.en,{nav_exp:"Experts",x_h:"Road sector experts",x_p:"Experienced scientists, engineers and practitioners in road management. Each profile is published at the specialist's own request and with their consent, after review by the administrator.",x_search:"Search by name, organization or field",x_join_btn:"Join the directory",x_all_reg:"All regions",x_all_areas:"All fields",x_none:"No published profiles yet. Be the first to join.",x_none_f:"No experts match the selected filters.",x_years_s:"years of experience",x_works_t:"Key works",x_contact:"Contact",
-x_form_h:"Join as an expert",x_form_p:"Fill in the application about yourself only. It is published after the administrator approves it.",x_name:"Full name *",x_deg:"Academic degree / title",x_deg_h:"E.g. PhD, Associate Professor",x_pos:"Position *",x_org:"Organization *",x_region:"Region",x_years:"Years in the field",x_areas:"Fields (choose several)",x_works:"Key works, projects and publications",x_works_h:"One per line (up to 5).",x_bio:"Short bio",x_email:"Email",x_email_h:"So the administrator can contact you. Not shown on the profile unless you tick the box below.",x_show_email:"Show my email on the profile",x_consent:"I am submitting this information about myself and agree to it being published on Yo‘lResurs.uz. I can ask for my profile to be removed at any time. *",x_submit:"Send application",x_req:"Fill in the fields marked (*) and confirm your consent.",x_bad_email:"Invalid email address.",x_sent:"Application sent. Once approved, your profile will appear on this page.",
+x_form_h:"Join as an expert",x_form_p:"Fill in the application about yourself only. It is published after the administrator approves it.",x_name:"Full name *",x_deg:"Academic degree / title",x_deg_h:"E.g. PhD, Associate Professor",x_pos:"Position *",x_org:"Organization *",x_region:"Region",x_years:"Years in the field",x_areas:"Fields (choose several)",x_works:"Key works, projects and publications",x_works_h:"One per line (up to 5).",x_bio:"Short bio",x_email:"Email",x_email_h:"So the administrator can contact you. Not shown on the profile unless you tick the box below.",x_show_email:"Show my email on the profile",x_consent:"I am submitting this information about myself and agree to it being published on AvtoyulResurs.uz. I can ask for my profile to be removed at any time. *",x_submit:"Send application",x_req:"Fill in the fields marked (*) and confirm your consent.",x_bad_email:"Invalid email address.",x_sent:"Application sent. Once approved, your profile will appear on this page.",
 x_how_h:"How it works",x_how1:"The expert fills in an application about themselves and gives consent.",x_how2:"The administrator reviews and approves it.",x_how3:"The profile is published on the Experts page.",x_priv_h:"Personal data",x_priv_p:"No phone number is requested. Email is shown only with your permission. To remove a profile, contact the institute and the administrator will delete it right away.",
 a_exp:"Experts",x_pending_h:"New applications",x_pub_h:"Published profiles",x_no_req:"No new applications.",x_approve:"Approve and publish",x_reject:"Reject",x_approved:"Profile published",x_rejected:"Application rejected",x_email_pub:"email shown on profile",x_email_priv:"email hidden",x_done_h:"Reviewed applications",x_st_approved:"approved",x_st_rejected:"rejected"});
 Object.assign(T.uz,{x_my_pending:'Arizangiz administrator tomonidan ko‘rib chiqilmoqda. Shaklni qayta yuborsangiz, avvalgi ariza yangilanadi.',x_my_approved:'Profilingiz e’lon qilingan. O‘zgartirish uchun shaklni qayta yuboring.',x_my_rejected:'Arizangiz rad etilgan. Ma’lumotlarni aniqlashtirib, qayta yuborishingiz mumkin.',x_my_removed:'Profilingiz saytdan olib tashlangan.'});
@@ -2495,8 +2503,8 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
   }catch(e){dbState="off";route()}
 })();
 </script>
-<script src="lectures.js?v=20261129g"></script>
-<script src="ads.js?v=20261129g"></script>
-<script src="counter.js?v=20261129g"></script>
+<script src="lectures.js?v=20261129h"></script>
+<script src="ads.js?v=20261129h"></script>
+<script src="counter.js?v=20261129h"></script>
 </body>
 </html>

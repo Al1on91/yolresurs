@@ -1,4 +1,4 @@
-/* Yo‘lResurs.uz — reklama joylari.
+/* AvtoyulResurs.uz — reklama joylari.
    Sahifa ichidagi bloklar (.ad-slot[data-slot]) va keng ekrandagi chap/o‘ng vertikal bloklar.
    Reklama ma’lumoti Supabase: col "site", id "ads" → {slots:{home,catalog,doc,left,right:{on,title,text,img,imgId,link,btn,phone,until}}}.
    Faol reklama bo‘lmasa — «Sizning reklamangiz uchun joy» standart bloki ko‘rinadi. Admin panelda «Reklama» bo‘limi. */

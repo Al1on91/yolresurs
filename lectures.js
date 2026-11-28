@@ -1,4 +1,4 @@
-/* Yo‘lResurs.uz — «Ma’ruzalar» bo‘limi.
+/* AvtoyulResurs.uz — «Ma’ruzalar» bo‘limi.
    Foydalanuvchi mavzu so‘raydi (Supabase records, col="lecreq"); ma’ruzalar data/lectures.json va
    data/lectures/<id>.json da saqlanadi (faqat amaldagi hujjatlar asosida tayyorlanadi).
    Word (.docx) — vendor/docx.min.js orqali brauzerda; PDF — chop etish oynasi orqali. */
@@ -16,7 +16,7 @@ uz:{nav_lec:"Ma’ruzalar",lec_h:"Ma’ruza matnlari",lec_p:"Mavzuni yozing — 
  lec_cover_h:"Muqova",lec_c_uni:"OTM nomi",lec_c_fac:"Fakultet",lec_c_dep:"Kafedra",lec_c_sub:"Fan",lec_c_auth:"Tayyorlovchi (F.I.Sh.)",lec_c_city:"Shahar",lec_c_year:"Yil",lec_c_kind:"Hujjat turi",lec_kind_def:"MA’RUZA MATNI",
  lec_dl_h:"Yuklab olish",lec_word:"Word (.docx)",lec_pdf:"PDF",lec_pdf_h:"Chop etish oynasi ochiladi — «PDF sifatida saqlash»ni tanlang.",lec_wait_dl:"Fayl tayyorlanmoqda…",lec_dl_fail:"Faylni yasab bo‘lmadi.",
  lec_plan:"Reja",lec_q:"Nazorat savollari",lec_src:"Foydalanilgan me’yoriy hujjatlar",lec_isrc:"Xorijiy manbalar",lec_terms:"Asosiy atamalar",lec_kw:"Kalit so‘zlar",lec_status_a:"amalda",lec_status_m:"o‘zgartirishlar bilan amalda",
- lec_disc:"Ushbu ma’ruza matni Yo‘lResurs.uz platformasida amaldagi me’yoriy hujjatlar asosida tayyorlangan. Foydalanishdan oldin fan o‘qituvchisi yoki mutaxassis tomonidan tekshirilishi lozim.",
+ lec_disc:"Ushbu ma’ruza matni AvtoyulResurs.uz platformasida amaldagi me’yoriy hujjatlar asosida tayyorlangan. Foydalanishdan oldin fan o‘qituvchisi yoki mutaxassis tomonidan tekshirilishi lozim.",
  lec_back:"Barcha ma’ruzalar",lec_nolec:"Ma’ruza topilmadi.",lec_load:"Yuklanmoqda…",lec_fig:"rasm",lec_tbl:"jadval",lec_intl_badge:"xorijiy tajriba bilan",lec_upd:"Tayyorlangan sana",lec_onlyuz:""},
 ru:{nav_lec:"Лекции",lec_h:"Тексты лекций",lec_p:"Напишите тему — лекция готовится только на основе действующих нормативных документов, с источником (документ и пункт) для каждой цифры. Готовую лекцию с титульным листом можно скачать в Word или PDF.",
  lec_req_h:"Заказать лекцию",lec_topic:"Тема лекции",lec_topic_ph:"Например: Проектирование пересечений и примыканий автомобильных дорог",lec_pages:"Объём",lec_pg:"стр.",
@@ -29,7 +29,7 @@ ru:{nav_lec:"Лекции",lec_h:"Тексты лекций",lec_p:"Напиши
  lec_cover_h:"Титульный лист",lec_c_uni:"Вуз",lec_c_fac:"Факультет",lec_c_dep:"Кафедра",lec_c_sub:"Дисциплина",lec_c_auth:"Составитель (Ф.И.О.)",lec_c_city:"Город",lec_c_year:"Год",lec_c_kind:"Вид документа",lec_kind_def:"ТЕКСТ ЛЕКЦИИ",
  lec_dl_h:"Скачать",lec_word:"Word (.docx)",lec_pdf:"PDF",lec_pdf_h:"Откроется окно печати — выберите «Сохранить как PDF».",lec_wait_dl:"Файл готовится…",lec_dl_fail:"Не удалось создать файл.",
  lec_plan:"План",lec_q:"Контрольные вопросы",lec_src:"Использованные нормативные документы",lec_isrc:"Зарубежные источники",lec_terms:"Основные термины",lec_kw:"Ключевые слова",lec_status_a:"действует",lec_status_m:"действует с изменениями",
- lec_disc:"Текст лекции подготовлен на платформе Yo‘lResurs.uz на основе действующих нормативных документов. Перед использованием его должен проверить преподаватель или специалист.",
+ lec_disc:"Текст лекции подготовлен на платформе AvtoyulResurs.uz на основе действующих нормативных документов. Перед использованием его должен проверить преподаватель или специалист.",
  lec_back:"Все лекции",lec_nolec:"Лекция не найдена.",lec_load:"Загрузка…",lec_fig:"рис.",lec_tbl:"табл.",lec_intl_badge:"с зарубежным опытом",lec_upd:"Дата подготовки",lec_onlyuz:"Тексты лекций пока доступны только на узбекском языке."},
 en:{nav_lec:"Lectures",lec_h:"Lecture notes",lec_p:"Enter a topic — the lecture is prepared only from normative documents in force, citing the document and clause for every figure. Download it with a cover page as Word or PDF.",
  lec_req_h:"Request a lecture",lec_topic:"Lecture topic",lec_topic_ph:"For example: Design of road intersections and junctions",lec_pages:"Length",lec_pg:"pages",
@@ -42,7 +42,7 @@ en:{nav_lec:"Lectures",lec_h:"Lecture notes",lec_p:"Enter a topic — the lectur
  lec_cover_h:"Cover page",lec_c_uni:"University",lec_c_fac:"Faculty",lec_c_dep:"Department",lec_c_sub:"Course",lec_c_auth:"Prepared by",lec_c_city:"City",lec_c_year:"Year",lec_c_kind:"Document type",lec_kind_def:"LECTURE NOTES",
  lec_dl_h:"Download",lec_word:"Word (.docx)",lec_pdf:"PDF",lec_pdf_h:"A print dialog opens — choose “Save as PDF”.",lec_wait_dl:"Preparing file…",lec_dl_fail:"Could not create the file.",
  lec_plan:"Outline",lec_q:"Review questions",lec_src:"Normative documents used",lec_isrc:"Foreign sources",lec_terms:"Key terms",lec_kw:"Keywords",lec_status_a:"in force",lec_status_m:"in force with amendments",
- lec_disc:"These lecture notes were prepared on the Yo‘lResurs.uz platform from normative documents in force. They should be checked by the course teacher or a specialist before use.",
+ lec_disc:"These lecture notes were prepared on the AvtoyulResurs.uz platform from normative documents in force. They should be checked by the course teacher or a specialist before use.",
  lec_back:"All lectures",lec_nolec:"Lecture not found.",lec_load:"Loading…",lec_fig:"Fig.",lec_tbl:"Table",lec_intl_badge:"with foreign practice",lec_upd:"Prepared on"}
 };
 for(const k of Object.keys(L))Object.assign(T[k]||(T[k]={}),L[k]);
@@ -364,7 +364,7 @@ async function makeDocx(lec){
     if(cur.intl&&hasIntl(lec)&&Object.keys(lec.isrc||{}).length){out.push(head(t("lec_isrc").toUpperCase(),2));Object.values(lec.isrc).forEach((s,i)=>out.push(para([{t:`${i+1}. ${s.t}${s.org?", "+s.org:""}${s.y?", "+s.y:""}${s.u?". "+s.u:""}`}],{noind:true})))}
     out.push(new Paragraph({spacing:{before:360},children:[new TextRun({text:t("lec_disc")+" https://al1on91.github.io/yolresurs/#lec-"+lec.id,italics:true,font:F,size:22})]}));
     const pageProps={page:{size:{width:11906,height:16838},margin:{top:1134,bottom:1134,left:1701,right:850}}};
-    const doc=new Document({creator:"Yo‘lResurs.uz",title:lec.title,styles:{default:{document:{run:{font:F,size:SZ}}}},
+    const doc=new Document({creator:"AvtoyulResurs.uz",title:lec.title,styles:{default:{document:{run:{font:F,size:SZ}}}},
       sections:[{properties:pageProps,children:cov},{properties:pageProps,footers:{default:new Footer({children:[new Paragraph({alignment:AlignmentType.CENTER,children:[new TextRun({children:[PageNumber.CURRENT],font:F,size:24})]})]})},children:out}]});
     const blob=await Packer.toBlob(doc);
     const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=fileName(lec)+".docx";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);
