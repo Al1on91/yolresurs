@@ -1378,5 +1378,89 @@
   "source": "GantNews",
   "url": "https://gantnews.com/2026/11/25/penndot-highlight-accomplishments-of-2026-construction-season-in-its-north-central-region/",
   "createdAt": 1795745071587
+ },
+ {
+  "id": "d20261128-01",
+  "scope": "local",
+  "cat": "lab",
+  "country": "O‘zbekiston",
+  "date": "2026-11-27",
+  "title": "Prezident Avtomobil yo‘llari qo‘mitasining yangi ilmiy-amaliyot markazini ko‘zdan kechirdi",
+  "summary": "2,7 gektarlik markazda I–V toifadagi yo‘l uchastkalari va 75 turdagi yo‘l elementlari namoyish etiladigan o‘quv poligoni, asfaltbeton, sementbeton, inert materiallar va bitumni o‘rganadigan uchta laboratoriya hamda “Vaqt magistrali” muzeyi bor. Vaziyat markazi RAMS tizimi orqali 42,4 ming km yo‘l holatini baholaydi, WIM tarozi tizimi va pulli yo‘llardagi to‘lovlarni onlayn kuzatadi; A-373 yo‘lining Qamchiq dovonidagi 100 km qismi real vaqtda nazorat qilinadi. Markazda 15 nafar olim va 5 nafar tadqiqotchi ishlaydi.",
+  "source": "President.uz",
+  "url": "https://president.uz/oz/lists/view/9900",
+  "createdAt": 1795831481422
+ },
+ {
+  "id": "d20261128-02",
+  "scope": "local",
+  "cat": "law",
+  "country": "O‘zbekiston",
+  "date": "2026-11-27",
+  "title": "Polimer bitum va geotekstil xalqaro yo‘llar qurilishida keyingi yildan majburiy bo‘ladi",
+  "summary": "Transport-logistika sohasidagi investorlar bilan uchrashuvda so‘nggi o‘n yilda yo‘l sohasiga 80 trln so‘m yo‘naltirilgani, 7 ming km yo‘l qayta qurilib, 125 ming km ta’mirlangani aytildi. Hozir 5,6 mlrd dollarlik beshta loyiha doirasida 593 km pulli yo‘l qurilmoqda, investorlarga 4 mlrd dollarlik 131 ta hududiy yo‘l va ko‘prik loyihasi taklif etilgan. Keyingi yildan xalqaro ahamiyatdagi yo‘llarni qurish va rekonstruksiya qilishda polimer bitum va geotekstil qo‘llash standartlarga kiritilib, majburiy bo‘ladi.",
+  "source": "President.uz",
+  "url": "https://president.uz/oz/lists/view/9903",
+  "createdAt": 1795831481423
+ },
+ {
+  "id": "d20261128-03",
+  "scope": "local",
+  "cat": "projects",
+  "country": "O‘zbekiston",
+  "date": "2026-11-27",
+  "title": "Chirchiq tumanida D 028 va D 012d yo‘llari kesishmasida tunnel inshooti qurilmoqda",
+  "summary": "Toshkent viloyati Chirchiq tumanida Qibray shahrini aylanib o‘tuvchi D 028 yo‘li bilan Chirchiq shahriga boruvchi D 012d yo‘lining 32-km qismi kesishmasida tunnel quriladi. Pudratchi — “O‘zyo‘lko‘prik” klasteri, loyihachi — “Yo‘l-loyiha byurosi” MChJ. Hozir ikkinchi uchastkada tuproq ishlari va tunnel devorlarini barpo etish davom etmoqda.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90188",
+  "createdAt": 1795831481424
+ },
+ {
+  "id": "d20261128-04",
+  "scope": "local",
+  "cat": "safety",
+  "country": "O‘zbekiston",
+  "date": "2026-11-27",
+  "title": "Farg‘ona viloyatida yeyilgan yo‘l chiziqlari qayta chizilmoqda",
+  "summary": "Farg‘ona viloyatidagi umumiy foydalanishdagi yo‘llarning harakat jadal va chiziqlari yeyilib ketgan qismlarida yo‘l chiziqlari yangilanmoqda. Ishlar ayniqsa tunda va ob-havo yomon, tuman tushadigan paytlarda haydovchilar va piyodalar xavfsizligini oshirishga qaratilgan.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90203",
+  "createdAt": 1795831481425
+ },
+ {
+  "id": "d20261128-05",
+  "scope": "foreign",
+  "cat": "stats",
+  "country": "Yaponiya",
+  "date": "2026-11-27",
+  "title": "Yaponiya 2025-yilgi milliy yo‘l harakati so‘rovining dastlabki natijalarini e’lon qildi",
+  "summary": "MLIT 2025-yil kuzida o‘tkazilgan avtomobillar qatnovi boshlanish va yakun nuqtalari (OD) so‘rovining dastlabki natijalarini chop etdi. Onlayn javob berish ulushi 38 foizdan 57 foizga oshgan; safarlarning taxminan 30 foizi shaxsiy, yana 30 foizi ishga borish-kelish bilan bog‘liq. Yengil avtomobillarda o‘rtacha yo‘lovchilar soni kamaymoqda, yuk mashinalarida esa deyarli o‘zgarmagan.",
+  "source": "MLIT (Yaponiya)",
+  "url": "https://www.mlit.go.jp/report/press/road01_hh_002174.html",
+  "createdAt": 1795831481426
+ },
+ {
+  "id": "d20261128-06",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Xitoy",
+  "date": "2026-11-27",
+  "title": "Anxoyda Maanshan Yangtszi avtomobil-temiryo‘l ko‘prigining 9,8 km lik kirish yo‘llari qurilmoqda",
+  "summary": "Xitoyning Anxoy provinsiyasida Maanshan Yangtszi daryosi ustidagi avtomobil-temiryo‘l ko‘prigiga olib boruvchi umumiy uzunligi 9,8 km bo‘lgan avtomobil kirish yo‘llari qurilishi davom etmoqda. Uch pilonli vantli ko‘prik o‘z turidagi eng katta oraliqlarga ega va Chaoxu–Maanshan shaharlararo temir yo‘lining asosiy qismi hisoblanadi.",
+  "source": "Мосты Китая (Telegram)",
+  "url": "https://t.me/mostyCN/921",
+  "createdAt": 1795831481427
+ },
+ {
+  "id": "d20261128-07",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Rossiya",
+  "date": "2026-11-25",
+  "title": "Orenburg viloyatida 2024-yilgi toshqinda shikastlangan Borovka daryosi ko‘prigi ta’mirdan so‘ng ochildi",
+  "summary": "Buzuluk tumanidagi Panika qishlog‘ida Borovka daryosi ustidagi ko‘prik federal mablag‘lar hisobiga kapital ta’mirlanib, harakat uchun ochildi. Ko‘prik 2024-yilgi toshqinda jiddiy shikastlangan, ta’mir ishlari 2026-yil bahorida boshlangan. Inshoot oltita aholi punktini bog‘laydi.",
+  "source": "RIA56",
+  "url": "https://ria56.ru/posts/v-buzulukskom-rajone-torzhestvenno-otkryli-obnovlyonnyj-most-cherez-reku-borovku/",
+  "createdAt": 1795831481428
  }
 ]
