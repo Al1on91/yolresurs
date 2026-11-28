@@ -1,5 +1,5 @@
 {
- "v": "2026-11-26",
+ "v": "2026-11-29",
  "items": [
   {
    "id": "kesishma-va-tutashmalar",
@@ -28,6 +28,36 @@
     "10": 1937,
     "15": 3450,
     "20": 4788
+   }
+  },
+  {
+   "id": "yol-poyini-loyihalash",
+   "title": "Avtomobil yo‘llarining yo‘l poyini (yer to‘shamasini) loyihalash",
+   "subject": "Avtomobil yo‘llarini loyihalash",
+   "date": "2026-11-29",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "yo‘l poyi",
+    "ishchi qatlam",
+    "ko‘tarma",
+    "o‘yma",
+    "zichlash koeffitsiyenti",
+    "yo‘l-iqlim mintaqasi",
+    "qiyalik",
+    "ShNQ 2.05.02-23"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 2066,
+    "15": 3656,
+    "20": 4940
    }
   }
  ]

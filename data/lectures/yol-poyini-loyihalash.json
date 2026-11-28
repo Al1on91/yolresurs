@@ -1,0 +1,939 @@
+{
+ "id": "yol-poyini-loyihalash",
+ "title": "Avtomobil yo‘llarining yo‘l poyini (yer to‘shamasini) loyihalash",
+ "subject": "Avtomobil yo‘llarini loyihalash",
+ "date": "2026-11-29",
+ "checked": "2026-11-29",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "yo‘l poyi",
+  "ishchi qatlam",
+  "ko‘tarma",
+  "o‘yma",
+  "zichlash koeffitsiyenti",
+  "yo‘l-iqlim mintaqasi",
+  "qiyalik",
+  "ShNQ 2.05.02-23"
+ ],
+ "src": {
+  "r": {
+   "s": "ShNQ 2.05.02-23",
+   "t": "ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 23-avgustdagi 01/2-61-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7205692",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘lining mustahkamligi va uzoq xizmat qilishi faqat yo‘l to‘shamasiga emas, balki uning ostidagi **yo‘l poyiga** (yer to‘shamasiga) ham bog‘liq. Yo‘l poyi to‘shamadan uzatiladigan yukni qabul qiladi, uni asosga tarqatadi, yer usti va yer osti suvlari, muzlash va erish, shamol va eroziya ta’sirlariga qarshi turadi. Yo‘l poyi noto‘g‘ri loyihalansa, eng sifatli asfaltbeton qoplama ham cho‘kish, yoriqlar, ko‘pchish va qiyaliklarning surilishi natijasida tez buziladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida yo‘l poyini loyihalash talablari amaldagi **ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»** shaharsozlik normalari va qoidalarining 8-bobida belgilangan. Bob sakkiz paragrafdan iborat: asosiy talablar, gruntlar, yo‘l poyining yuqori qismi (ishchi qatlam), ko‘tarmalar, o‘ymalar, murakkab sharoitlardagi yo‘l poyi, suvni chetlatuvchi inshootlar hamda mustahkamlash va maxsus geotexnik tuzilmalar. Ushbu ma’ruzada shu bob talablari ketma-ket ko‘rib chiqiladi, barcha raqamli qiymatlar me’yorning tegishli bandi bilan keltiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga yo‘l poyining tarkibiy elementlarini, joy sharoitiga qarab yechim tanlash tartibini, ishchi qatlam va ko‘tarma gruntlariga qo‘yiladigan talablarni hamda ko‘tarma va o‘yma qiyaliklarini belgilash qoidalarini tushuntirish, me’yoriy jadvallardan amaliy hisob-kitobda foydalanish ko‘nikmasini shakllantirishdir.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyi yo‘l qurilishidagi eng katta hajmli ish turi hisoblanadi: tuproq ishlari, qiyaliklarni shakllantirish, zichlash va suv chetlatish inshootlari loyiha smetasining salmoqli qismini tashkil etadi. Shu sababli me’yor yo‘l poyini to‘shama bilan birga, eng kam xarajat bilan kerakli mustahkamlikni ta’minlaydigan yagona majmua sifatida loyihalashni talab qiladi. Ma’ruza oxiridagi nazorat savollari mavzuni mustaqil takrorlash uchun mo‘ljallangan.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l poyini loyihalashning umumiy talablari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyini loyihalashda quyidagi omillar hisobga olinadi: yo‘l toifasi, yo‘l to‘shamasining turi, ko‘tarma balandligi va o‘yma chuqurligi, yo‘l poyiga ishlatiladigan gruntlarning xossalari, qurilish sharoitlari, hududning iqlimi, qurilish uchastkalarining muhandislik-geologik sharoitlari va yo‘llardan foydalanishning mahalliy tajribasi [[r|213-band]]. Natijada yo‘l poyi to‘shama bilan birgalikda qurilish va foydalanish davri davomida talab qilingan mustahkamlik va barqarorlikka ega bo‘lishi, bunga eng kam xarajat bilan erishilishi, qishloq xo‘jaligi yerlari imkon qadar saqlanishi va atrof-muhitga zarar eng kam bo‘lishi kerak [[r|213-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor yo‘l poyi tarkibiga kiradigan **sakkiz element**ni sanab o‘tadi [[r|214-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "yo‘l poyining yuqori qismi — ishchi qatlam;",
+    "qiyaliklari bilan birga ko‘tarma tanasi;",
+    "ko‘tarma asosi;",
+    "o‘yma asosi;",
+    "o‘yma qiyaliklari;",
+    "yer usti suvlarini chetlatuvchi qurilmalar;",
+    "yer osti suvlari sathini pasaytiruvchi yoki ularni chetlatuvchi qurilmalar (drenaj);",
+    "xavfli geologik jarayonlarga (nurash, o‘pirilish, sel, qor ko‘chkisi, ko‘chki) qarshi tayanch va himoya geotexnik qurilmalari."
+   ],
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Yo‘l poyining asosiy elementlari (ko‘ndalang kesim, sxema)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"640\" height=\"260\" fill=\"#fff\"/><polygon points=\"40,200 200,90 440,90 600,200\" fill=\"#efe4cf\" stroke=\"#7a5c2e\"/><rect x=\"200\" y=\"78\" width=\"240\" height=\"12\" fill=\"#555\"/><polygon points=\"200,90 440,90 455,110 185,110\" fill=\"#d9c49a\" stroke=\"#7a5c2e\" stroke-dasharray=\"4 3\"/><line x1=\"20\" y1=\"200\" x2=\"620\" y2=\"200\" stroke=\"#333\"/><text x=\"250\" y=\"72\">Yo‘l to‘shamasi</text><text x=\"250\" y=\"104\">1 — ishchi qatlam</text><text x=\"270\" y=\"160\">2 — ko‘tarma tanasi</text><text x=\"70\" y=\"150\">qiyalik</text><text x=\"530\" y=\"150\">qiyalik</text><text x=\"250\" y=\"222\">3 — ko‘tarma asosi</text><rect x=\"600\" y=\"196\" width=\"24\" height=\"10\" fill=\"#9cc3e6\" stroke=\"#2b6ca3\"/><rect x=\"16\" y=\"196\" width=\"24\" height=\"10\" fill=\"#9cc3e6\" stroke=\"#2b6ca3\"/><text x=\"470\" y=\"245\">6 — yer usti suvini chetlatuvchi ariq</text></svg>",
+   "src": "r|214-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyini loyihalashda namunaviy, individual va individual bog‘langan namunaviy yechimlar qo‘llaniladi [[r|218-band]]. Murakkab yoki xavfli holatlar uchun me’yor asoslangan individual yechimni majburiy qiladi. Bunday holatlar 16 ta; ulardan eng muhimlari quyidagi jadvalda jamlangan [[r|218-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Individual loyihalash talab qilinadigan asosiy holatlar",
+   "head": [
+    "Holat",
+    "Chegaraviy shart"
+   ],
+   "rows": [
+    [
+     "Baland ko‘tarmalar",
+     "qiyalik balandligi 12 m dan ortiq"
+    ],
+    [
+     "Qoyali bo‘lmagan qulay sharoitdagi o‘ymalar",
+     "qiyalik balandligi 12 m dan ortiq"
+    ],
+    [
+     "Qoyali gruntlardagi o‘ymalar",
+     "chuqurligi 16 m dan ortiq"
+    ],
+    [
+     "Juda nam hududlardagi changsimon gruntlardagi o‘ymalar",
+     "chuqurligi 6 m dan ortiq"
+    ],
+    [
+     "Suvli gorizont ochilgan gilli gruntlardagi o‘ymalar",
+     "konsistensiya koeffitsiyenti 0,5 dan katta"
+    ],
+    [
+     "Murakkab muhandislik-geologik sharoitlar",
+     "yonbag‘ir qiyaligi 1:3 dan tik; jar, ko‘chki, karst, sel, qor ko‘chkisi xavfi"
+    ]
+   ],
+   "src": "r|218-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shuningdek, vaqtincha suv bosadigan joylardagi va doimiy suv havzalarini kesib o‘tuvchi ko‘tarmalar, bo‘sh asosdagi ko‘tarmalar, namligi yuqori gruntlardan qurilgan ko‘tarmalar, geotekstil qatlamlar yoki maxsus issiqlik, suv o‘tkazmaydigan, kapillyarni uzuvchi, armaturalangan qatlamlar qo‘llanilganda, cho‘kuvchan gruntlardagi ko‘tarmalarda, qatlamlari qatnov qismi tomon qiya yotgan gruntlardagi o‘ymalarda, bo‘kuvchan gruntlardagi o‘ymalarda, gidromexanizatsiya yoki portlatish usulida qurilganda va davriy suv bosadigan yo‘llarda ham individual yechim talab qilinadi [[r|218-band]]. To‘shama yuzasi suvning hisobiy sathidan 228-bandda talab qilinganidan kamroq ko‘tarilgan hollar ham shu ro‘yxatga kiradi [[r|218-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Murakkab sharoitlarda suvni chetlatuvchi, suv sathini pasaytiruvchi, mustahkamlovchi, himoya qiluvchi va boshqa qurilmalar, shuningdek ko‘prik va quvurlar bilan birga quriladigan yo‘l poyi qismlari ham individual loyihalanadi [[r|219-band]]. Bu talab sun’iy inshootga tutashgan joylarda yo‘l poyi va inshootning birgalikdagi ishlashini ta’minlash zarurligidan kelib chiqadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Amaliyotda individual loyiha batafsil muhandislik-geologik qidiruv, gruntlarning laboratoriya sinovlari, barqarorlik va cho‘kish hisoblari asosida tuziladi. Namunaviy yechim esa sharoiti oddiy bo‘lgan uchastkalar uchun tayyor ko‘ndalang kesimlar to‘plamidan tanlanadi. Loyihachi har bir uchastka uchun 218-band ro‘yxatini tekshirib, qaysi yechim turini qo‘llash kerakligini aniqlaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l-iqlim mintaqalari va joyning muhandislik-geologik sharoitlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ob-havo va iqlim omillari majmuasiga ko‘ra O‘zbekiston hududi **to‘rtta yo‘l-iqlim mintaqasiga** bo‘linadi; ularning tavsifi 33-jadvalda berilgan [[r|215-band]]. Mintaqa ishchi qatlam gruntining zichlash koeffitsiyenti va to‘shama yuzasining suv sathidan ko‘tarilish balandligi kabi muhim parametrlarni tanlashda asos bo‘ladi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yo‘l-iqlim mintaqalarining qisqacha tavsifi",
+   "head": [
+    "Mintaqa",
+    "Joylashuv va tavsif (qisqacha)"
+   ],
+   "rows": [
+    [
+     "I",
+     "Ustyurt, Shimoliy va Janubiy Qizilqum, Gazli va boshqa hududlar; quruq iqlim, turli darajada ko‘chuvchan barxan qumli cho‘l va cho‘l-dasht zonalari"
+    ],
+    [
+     "II",
+     "Qo‘ng‘irot, Taxtako‘pir, To‘rtko‘l, Xorazm, Qorako‘l, Buxoro, Kogon hududlari va Zarafshon daryosining ikki qirg‘og‘i; kuchli va juda sho‘rlangan gruntlar"
+    ],
+    [
+     "III",
+     "Chirchiq, Angren, Mirzacho‘l, Zomin, Samarqand, Shahrisabz, Surxondaryo va boshqa hududlar; yetarlicha namlanmagan tekislik, tog‘ oldi va tog‘ zonalari"
+    ],
+    [
+     "IV",
+     "Qolgan hududlar; quruq iqlim, gruntlari sug‘orish va yuvish natijasida ma’lum darajada namlangan"
+    ]
+   ],
+   "src": "r|215-band, 33-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tog‘li tumanlarda mintaqa obyektning dengiz sathidan balandligi va shu balandlikdagi tabiiy sharoitga qarab, qumli cho‘l tumanlarida esa barxan qumlarining ko‘chuvchanlik darajasi va relyefga qarab aniqlanadi [[r|215-band, 33-jadval izohi]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Joyning muhandislik-geologik sharoitlari quyidagilar bilan belgilanadi: yer usti oqimi va gruntning yuqori qatlamlari namlanishi bo‘yicha joy turi (2-ilova, 1-jadval), gruntlarning xossalari va yotish sharoitlari, geologik, gidrologik, muzlash va texnogen omillar hamda hududning o‘zlashtirilganlik darajasini hisobga olgan holda geomorfologiya (relyef) [[r|216-band]]. Yuqori qatlam namlanishiga ko‘ra hududlar ikki turga bo‘linadi: quruq hududlar va ayrim fasllarda kuchli namlanadigan zax hududlar [[r|217-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Mintaqa va joy turini to‘g‘ri aniqlash keyingi barcha hisob-kitoblarning boshlang‘ich nuqtasidir. Masalan, bitta yo‘l loyihasi bir necha mintaqani kesib o‘tishi mumkin; bunday holda har bir uchastka uchun o‘z mintaqasining jadval qiymatlari qo‘llaniladi. Qidiruv materiallarida mintaqa chegaralari va zax uchastkalar trassa bo‘ylab alohida ko‘rsatiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Gruntlar va ularning tasnifi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qurilishi gruntlari GOST 25100-2020 bo‘yicha kelib chiqishi, tarkibi, tabiiy yotish holati, bo‘kuvchanligi, cho‘kuvchanligi va muz bilan sementlanish darajasiga ko‘ra tasniflanadi; sho‘rlanish tavsifi va darajasi bo‘yicha turlari 2-ilovaning 2–10-jadvallari asosida belgilanadi [[r|220-band]]. Yo‘l poyining yuqori qismi gruntlari tarkibi, bo‘kuvchanligi, nisbiy cho‘kuvchanligi, sovuqda ko‘pchishga moyilligi va erishdagi cho‘kishi bo‘yicha tasniflanadi [[r|221-band]]. Ko‘tarma va ishchi qatlam gruntlari namlik darajasi bo‘yicha 2-ilovaning 11-jadvaliga ko‘ra tasniflanadi, ruxsat etilgan namlikdagi gruntlar esa 12-jadval talablariga javob berishi kerak [[r|222-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor **maxsus gruntlar** guruhini alohida ajratadi: torf va torfli gruntlar, sapropellar, illar, lyosslar, argillit va alevrolitlar, mergel va gilli mergellar, to‘rtlamchi davr gilli gruntlari, gilli slaneslar, barxan qumlari va texnogen gruntlar (sanoat chiqindilari) [[r|223-band]]. Bunday gruntlardan foydalanish alohida asoslash va himoya choralarini talab qiladi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Gruntlarning ayrim tasniflash mezonlari",
+   "head": [
+    "Grunt guruhi",
+    "Me’yoriy mezon",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Bo‘sh (kuchsiz) gruntlar",
+     "tabiiy holatda siljishga qarshiligi 0,075 MPa dan kam yoki 0,25 MPa yukda cho‘kish moduli 50 mm/m dan ortiq (deformatsiya moduli 5,0 MPa dan kam)",
+     "224"
+    ],
+    [
+     "Lyossimon gruntlar",
+     "0,05–0,005 mm li chang zarralari 50% dan ortiq, tarkibida oson va o‘rtacha eriydigan tuzlar va kalsiy karbonat bor",
+     "225"
+    ],
+    [
+     "Suv o‘tkazuvchi gruntlar",
+     "GOST 22733-2016 bo‘yicha zichlangan holda filtratsiya koeffitsiyenti kamida 0,5 m/sut",
+     "226"
+    ],
+    [
+     "Bir xil tarkibli qumlar",
+     "bir xillik darajasi 3 dan kam; mayda qumlarda 0,1–0,25 mm li zarralar massasi kamida 90%",
+     "227"
+    ]
+   ],
+   "src": "r|224-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sinov ma’lumotlari bo‘lmaganda bo‘sh gruntlar qatoriga torf va torfli gruntlar, illar, sapropellar, konsistensiyasi 0,5 dan yuqori gilli gruntlar va nam sho‘rlangan gruntlar kiritiladi [[r|224-band]]. Bu ro‘yxat dastlabki loyihalash bosqichida ko‘tarma asosining kuchsiz yoki mustahkam ekanini tez baholash imkonini beradi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Gruntni tasniflash laboratoriya sinovlari bilan tasdiqlanadi. Masalan, trassa bo‘ylab olingan namunada chang zarralari ulushi yarmidan ko‘p bo‘lsa va tarkibida karbonatlar aniqlansa, u lyossimon grunt sifatida ko‘riladi; bunday gruntlar uchun to‘shama yuzasining yer osti suvidan ko‘tarilishi alohida jadval bo‘yicha belgilanadi (keyingi bo‘limga qarang). Filtratsiya koeffitsiyenti esa grunt drenaj qatlamiga yaroqli-yaroqsizligini aniqlaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l poyining ishchi qatlami",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Ishchi qatlam** — yo‘l poyining to‘shama ostidagi yuqori qismi bo‘lib, transport yukining asosiy qismini qabul qiladi. Sement-beton va asfaltbeton qoplamalar yuzasidan hisoblaganda, ishchi qatlam mos ravishda 1,0 m va 0,8 m chuqurlikkacha bo‘kmaydigan va cho‘kmaydigan gruntlardan tashkil topishi kerak [[r|232-band]]. Ishchi qatlamda turli gruntlar bo‘lsa, to‘shama yuzasining ko‘tarilishi ular uchun talab qilinadigan eng katta qiymat bo‘yicha qabul qilinadi [[r|231-band]].",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "To‘shama yuzasining suv sathidan ko‘tarilishi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyi yuqori qismi va to‘shamaning mustahkamligi hamda barqarorligini ta’minlash uchun to‘shama yuzasi yer osti suvining hisobiy sathidan, uzoq vaqt (30 sutkadan ortiq) turadigan yer usti suvlari sathidan, yer usti oqimi ta’minlanmagan joylarda yoki suv qisqa muddat (30 sutkadan kam) turadigan joylarda esa shu suv sathidan ko‘tarilishi kerak; ko‘tarilish miqdori 34-jadvalga mos bo‘lishi lozim [[r|228-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "To‘shama yuzasining eng kam ko‘tarilishi, m (surat / maxraj)",
+   "head": [
+    "Ishchi qatlam grunti",
+    "I",
+    "II",
+    "III",
+    "IV"
+   ],
+   "rows": [
+    [
+     "Mayda qum, yengil yirik qumoq supes, yengil supes",
+     "0,5/0,3",
+     "0,7/0,4",
+     "0,7/0,5",
+     "0,9/0,7"
+    ],
+    [
+     "Changsimon qum, changsimon supes",
+     "0,8/0,5",
+     "1,1/0,7",
+     "0,9/0,7",
+     "1,2/0,9"
+    ],
+    [
+     "Yengil suglinok, og‘ir suglinok, gillar",
+     "1,1/0,8",
+     "1,5/1,1",
+     "1,3/1,0",
+     "1,5/1,2"
+    ],
+    [
+     "Og‘ir changsimon supes, yengil va og‘ir changsimon suglinok",
+     "1,2/0,8",
+     "1,7/1,2",
+     "1,6/1,2",
+     "1,6/1,2"
+    ]
+   ],
+   "src": "r|228-band, 34-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldagi suratda yer osti suvi, yer usti suvi yoki 30 sutkadan ortiq turadigan suv sathidan ko‘tarilish, maxrajda esa suv chetlatilmaydigan qismlar yoki 30 sutkadan kam turadigan suv uchun ko‘tarilish berilgan [[r|228-band, 34-jadval izohi]]. Yer osti suvining hisobiy sathi deganda to‘shama mustahkamligini tiklash (kapital ta’mirlash) oralig‘idagi davrdagi eng yuqori bahorgi sath tushuniladi [[r|228-band, 34-jadval izohi]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "To‘shama yuzasining yer osti suvi sathidan ko‘tarilishi (sxema)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 240\" width=\"600\" height=\"240\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"600\" height=\"240\" fill=\"#fff\"/><polygon points=\"60,180 180,70 420,70 540,180\" fill=\"#efe4cf\" stroke=\"#7a5c2e\"/><rect x=\"180\" y=\"60\" width=\"240\" height=\"10\" fill=\"#555\"/><line x1=\"20\" y1=\"200\" x2=\"580\" y2=\"200\" stroke=\"#2b6ca3\" stroke-width=\"2\" stroke-dasharray=\"8 4\"/><text x=\"400\" y=\"218\" fill=\"#2b6ca3\">yer osti suvining hisobiy sathi</text><line x1=\"460\" y1=\"60\" x2=\"460\" y2=\"200\" stroke=\"#c0392b\"/><polygon points=\"455,68 465,68 460,60\" fill=\"#c0392b\"/><polygon points=\"455,192 465,192 460,200\" fill=\"#c0392b\"/><text x=\"468\" y=\"120\" fill=\"#c0392b\">eng kam ko‘tarilish</text><text x=\"468\" y=\"136\" fill=\"#c0392b\">(34-jadval)</text><text x=\"200\" y=\"52\">to‘shama yuzasi</text></svg>",
+   "src": "r|228-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Hisob misoli.** III yo‘l-iqlim mintaqasida ishchi qatlam og‘ir suglinokdan iborat, yer osti suvi hisobiy sathi aniqlangan. 34-jadval bo‘yicha surat qiymati 1,3 m; demak, to‘shama yuzasi yer osti suvi sathidan kamida 1,3 m yuqori bo‘lishi kerak [[r|228-band, 34-jadval]]. Agar xuddi shu joyda yer usti suvi 30 sutkadan kam tursa, uning sathidan ko‘tarilish maxraj bo‘yicha kamida 1,0 m bo‘ladi. Agar ishchi qatlamda og‘ir suglinok bilan birga changsimon supes ham bo‘lsa, kattaroq talab — 1,3 m qabul qilinadi [[r|231-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Lyossli gruntlarda to‘shama yuzasining yer osti suvi sathidan ko‘tarilishi 35-jadval bo‘yicha zichlashdagi namlik va talab qilingan zichlash koeffitsiyentiga qarab olinadi [[r|229-band]]; kam va o‘rtacha sho‘rlangan gruntlarda bu ko‘tarilish 20% ga oshiriladi [[r|229-band, 35-jadval izohi]]. Me’yorda belgilangan ayrim hollarda to‘shama yuzasining balandligini hisob yo‘li bilan aniqlashga ruxsat beriladi [[r|230-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Zichlik va ishchi qatlam barqarorligi",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ishchi qatlam gruntining zichlik darajasi (zichlash koeffitsiyenti bo‘yicha) 36-jadval talablariga mos bo‘lishi kerak [[r|233-band]]. Jadvalda koeffitsiyent to‘shama turi (mukammal; yengillashtirilgan va o‘tuvchi), yo‘l-iqlim mintaqasi va qatlamning to‘shama yuzasidan chuqurligiga qarab berilgan. Ko‘tarma tanasi uchun qiymatlar quyidagicha [[r|233-band, 36-jadval]]:",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘tarma va o‘yma gruntlarining eng kam zichlash koeffitsiyenti (36-jadvaldan ko‘chirma)",
+   "head": [
+    "Yo‘l poyi elementi, chuqurlik",
+    "Mukammal: I",
+    "II, IV",
+    "III",
+    "Yengillashtirilgan: I",
+    "II, IV",
+    "III"
+   ],
+   "rows": [
+    [
+     "Ko‘tarmaning suv bosmaydigan qismi, 1,5–6,0 m",
+     "0,95",
+     "0,96",
+     "0,94",
+     "0,95",
+     "0,94",
+     "0,94"
+    ],
+    [
+     "Ko‘tarmaning suv bosadigan qismi, 1,5–6,0 m",
+     "0,95",
+     "0,98–1,00",
+     "0,97",
+     "0,95",
+     "0,98",
+     "0,98"
+    ],
+    [
+     "O‘ymaning mavsumiy muzlash sathidan pastdagi ishchi qatlami, 1,2 m gacha",
+     "–",
+     "0,95",
+     "0,95",
+     "–",
+     "0,95",
+     "0,95"
+    ]
+   ],
+   "src": "r|233-band, 36-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yirik bo‘lakli tabiiy va texnogen gruntlardan iborat ishchi qatlamning zichlik darajasi sinov natijalari asosida belgilanadi [[r|234-band]]. 228, 232, 234 va 235-bandlar talablari bajarilganda namunaviy to‘shama konstruksiyalarini sovuqdan himoya qatlamisiz qabul qilish mumkin [[r|236-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ishchi qatlam mustahkamligi yetarli bo‘lmaganda me’yor quyidagi choralarni nazarda tutadi [[r|237-band]]:",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "sovuqdan himoya qatlamini qurish;",
+    "suv, issiqlik himoyasi, drenaj yoki kapillyarni uzuvchi qatlamlar bilan suv-issiqlik rejimini boshqarish;",
+    "ishchi qatlam gruntini bog‘lovchilar va granulometrik qo‘shimchalar bilan yaxshilash;",
+    "armaturalangan qatlam qo‘llash;",
+    "drenaj yordamida yer osti suvi sathini pasaytirish;",
+    "yer usti suvidan himoyalovchi maxsus ko‘ndalang kesimlar qo‘llash;",
+    "to‘shamani texnologik tanaffus bilan yoki ikki bosqichda qurish."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Eng iqtisodiy natijaga erishish uchun ishchi qatlam to‘shama bilan birga yagona majmua sifatida loyihalanadi [[r|238-band]]. Ishchi qatlam gruntlarining hisobiy tavsiflari namlanish sxemasi (2-ilova, 13-jadval), zichlashdagi namlik, talab qilingan zichlash koeffitsiyentlari va zichlovchi mashina turlarini hisobga olib belgilanadi [[r|239-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Zichlash koeffitsiyenti amalda gruntning qurilishdagi zichligini laboratoriyada aniqlangan eng katta zichlikka nisbati sifatida nazorat qilinadi. Masalan, II mintaqadagi mukammal to‘shamali yo‘lda ko‘tarmaning suv bosadigan qismida koeffitsiyent kamida 0,98 bo‘lishi talab etiladi, ya’ni suv bosmaydigan qismga nisbatan (0,96) qattiqroq talab qo‘yiladi [[r|233-band, 36-jadval]]. Bu suvga to‘yingan gruntning mustahkamligi pasayishini zichlik hisobiga qoplash zarurligi bilan izohlanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘tarmalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘tarmalarda ob-havo va iqlim omillari ta’sirida mustahkamligi va barqarorligi kam o‘zgaradigan gruntlar va sanoat chiqindilari cheklovsiz ishlatiladi; vaqt o‘tishi bilan xossasi o‘zgaradigan gruntlar esa sinov natijalari bilan loyihada asoslangan holda cheklov bilan qo‘llaniladi [[r|240-band]]. Yirik bo‘lakli gruntlardan ko‘tarma qurilganda u bilan to‘shama orasida tekislovchi qatlam bo‘lishi shart: bo‘laklari 0,2 m dan katta bo‘lmagan, qalinligi kamida 0,5 m [[r|241-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘tarmalar asosning yuk ko‘tarish qobiliyatini hisobga olib loyihalanadi. Asoslar mustahkam va kuchsizga bo‘linadi: faol zonada qalinligi kamida 0,5 m bo‘lgan kuchsiz grunt qatlamlari mavjud asos kuchsiz hisoblanadi [[r|243-band]]. Ko‘priklarga tutashgan joylarda ko‘tarmaning yuqori qismi tayanchdan boshlab kamida ko‘tarma balandligi plyus 2 m uzunlikda drenajlovchi gruntlardan loyihalanadi [[r|242-band]].",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Qiyaliklar tikligi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Mustahkam asosdagi ko‘tarmalar qiyaliklari 37-jadval bo‘yicha belgilanadi [[r|244-band]]. Ko‘tarma qiyaligining balandligi qiyalik yuqori va pastki qoshlari belgilari orasidagi farq sifatida olinadi [[r|244-band, 37-jadval izohi]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Mustahkam asosdagi ko‘tarma qiyaliklarining eng katta tikligi",
+   "head": [
+    "Ko‘tarma grunti",
+    "Balandlik 6,0 m gacha",
+    "12,0 m gacha: pastki qism (0–6 m)",
+    "12,0 m gacha: yuqori qism (6–12 m)"
+   ],
+   "rows": [
+    [
+     "Kam nuraydigan tog‘ jinslarining yirik bo‘laklari",
+     "1:1 – 1:1,3",
+     "1:1,3 – 1:1,5",
+     "1:1,3 – 1:1,5"
+    ],
+    [
+     "Yirik bo‘lakli va qumli (mayda va changsimon qumlardan tashqari)",
+     "1:1,5",
+     "1:1,5",
+     "1:1,5"
+    ],
+    [
+     "Mayda va changsimon qumlar, gilli va lyossimon gruntlar",
+     "1:1,5",
+     "1:1,75",
+     "1:1,5"
+    ]
+   ],
+   "src": "r|244-band, 37-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Quruq iqlimli hududlarda mayda barxan qumlaridan qurilgan ko‘tarmalarning eng katta qiyaligi balandligidan qat’i nazar 1:2 qabul qilinadi [[r|244-band, 37-jadval izohi]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Harakat xavfsizligi talabi ham qiyalikni cheklaydi. Favqulodda holatda avtomobil xavfsiz tushib ketishi uchun I–III toifali yo‘llarda balandligi 3 m gacha bo‘lgan ko‘tarma qiyaliklari 1:4 dan, boshqa toifalarda balandligi 2 m gacha bo‘lgan qiyaliklar 1:3 dan tik bo‘lmasligi kerak [[r|245-band]]. Qishloq xo‘jaligi yerlarida harakat xavfsizligi choralari ko‘rilgan holda qiyaliklarni jadvaldagi chegaraviy qiymatlargacha oshirish mumkin [[r|245-band]]. Bu qiyaliklar o‘t ekish yoki chim yotqizish bilan mustahkamlanadi [[r|246-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Past ko‘tarma qiyaligining xavfsizlik talabi (I–III toifalar)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 220\" width=\"600\" height=\"220\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"600\" height=\"220\" fill=\"#fff\"/><polygon points=\"60,170 180,140 420,140 540,170\" fill=\"#efe4cf\" stroke=\"#7a5c2e\"/><line x1=\"20\" y1=\"170\" x2=\"580\" y2=\"170\" stroke=\"#333\"/><rect x=\"180\" y=\"132\" width=\"240\" height=\"8\" fill=\"#555\"/><text x=\"70\" y=\"128\">qiyalik 1:4 dan tik emas</text><line x1=\"440\" y1=\"140\" x2=\"440\" y2=\"170\" stroke=\"#c0392b\"/><text x=\"448\" y=\"160\" fill=\"#c0392b\">H ≤ 3 m</text><text x=\"160\" y=\"200\">I–III toifali yo‘llar (boshqa toifalarda H ≤ 2 m da 1:3)</text></svg>",
+   "src": "r|245-band",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Kuchsiz asosdagi va nam gruntli ko‘tarmalar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kuchsiz asosdagi ko‘tarmalar uchun qo‘shimcha talablar: foydalanish davrida asos gruntining siqilib chiqishiga yo‘l qo‘ymaslik va to‘shama qurilishidan oldin asosning tez cho‘kadigan qismi yakunlanishi; asos barqarorligi, cho‘kishi va elastik tebranishlar hisob bilan asoslanadi [[r|249-band]]. Mukammal to‘shamalar uchun cho‘kish yakunlangan deb hisoblanadi, agar zichlanish darajasi 90% ga yetsa yoki cho‘kish tezligi yiliga 2 sm dan oshmasa; yengillashtirilgan to‘shamalar uchun — 80% yoki yiliga 5 sm [[r|250-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Kuchsiz asosdagi ko‘tarmada geodezik kuzatuv yillik cho‘kish tezligi 3 sm ekanini ko‘rsatdi. Mukammal to‘shama uchun chegara yiliga 2 sm, shuning uchun to‘shamani qurish hali mumkin emas; yengillashtirilgan to‘shama uchun chegara yiliga 5 sm bo‘lgani bois cho‘kish yakunlangan deb hisoblanishi mumkin [[r|250-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kuchsiz asosda me’yor hisob bilan tanlanadigan maxsus choralarni sanaydi: yotiq qiyaliklar, yon prizmalar, vaqtincha qo‘shimcha yuk, ko‘tarma qurish ketma-ketligini boshqarish, vertikal drenlar, grunt-qoziq drenlar, qoziqli asoslar, yengil ko‘tarmalar va geotekstil bilan armaturalash [[r|267-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Namligi ruxsat etilganidan yuqori gruntlardan ko‘tarma qurilganda barqarorlikni ta’minlovchi choralar ko‘riladi: grunt tabiiy quritiladi yoki so‘ndirilmagan ohak, kul chiqindilari va boshqa faol moddalar bilan ishlanadi [[r|251-band]]. Aksincha, grunt namligi me’yoriy namlikning 0,9 qismidan past bo‘lsa, loyihada qo‘shimcha namlash va yupqa qatlamlab zichlash kabi maxsus choralar ko‘zda tutiladi [[r|252-band]]. Nisbiy zichlash koeffitsiyenti 2-ilovaning 14-jadvali bo‘yicha qabul qilinadi [[r|248-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qiyalik balandligi 12 m dan ortiq ko‘tarmalar uchun quyidagilar hisoblanadi: o‘z og‘irligidan keyingi cho‘kish va uning davomiyligi, qiyalik barqarorligini ta’minlovchi ko‘ndalang kesim shakli, asos gruntining siqilib chiqishiga yo‘l qo‘ymaydigan xavfsiz yuk hamda asosning cho‘kish vaqti va qiymati [[r|253-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "O‘ymalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Individual loyihalanmaydigan o‘ymalarning qiyaliklari 38-jadval bo‘yicha belgilanadi [[r|254-band]]. O‘yma qiyaligining balandligi ham yuqori va pastki qoshlar belgilari farqi sifatida olinadi [[r|254-band, 38-jadval izohi]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "O‘yma qiyaliklarining eng katta tikligi (ko‘chirma)",
+   "head": [
+    "Gruntlar",
+    "Qiyalik balandligi, m",
+    "Eng katta qiyalik"
+   ],
+   "rows": [
+    [
+     "Kam nuraydigan qoyali jinslar",
+     "16 gacha",
+     "1:0,2"
+    ],
+    [
+     "Oson nuraydigan qoyali jinslar",
+     "16 gacha",
+     "1:0,5 – 1:1,5"
+    ],
+    [
+     "Yirik bo‘lakli gruntlar",
+     "12 gacha",
+     "1:1 – 1:1,5"
+    ],
+    [
+     "Bir xil qattiq, yarim qattiq gilli va qumli gruntlar",
+     "12 gacha",
+     "1:1,5"
+    ],
+    [
+     "Mayda barxan qumlari",
+     "2 gacha",
+     "1:4"
+    ],
+    [
+     "Mayda barxan qumlari",
+     "2 dan 12 gacha",
+     "1:2"
+    ]
+   ],
+   "src": "r|254-band, 38-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kam nuraydigan qoyali jinslarda vertikal qiyaliklarga ruxsat beriladi; o‘simlik bilan mustahkamlangan qumli joylarda 12 m balandlikda 1:2 qiyalik qabul qilinadi; lyossli yonbag‘irlarda esa yuqori 1,5 m qismi asosiy qiyalikdan 1:0,2 – 1:0,3 ga yotiqroq qilinadi [[r|254-band, 38-jadval izohlari]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qor uyumidan himoya qilish uchun chuqurligi 1 m gacha bo‘lgan o‘ymalar 1:1,5 dan 1:10 gacha qiyaliklar bilan ochiq yoki ko‘tarma turida loyihalanadi. Chuqurligi 1 m dan 5 m gacha bo‘lgan o‘ymalarda qor uchiriladigan tomon tik (1:1,5 – 1:2) qilinib, kengligi kamida 4 m bo‘lgan yo‘l yoqasi yoki qo‘shimcha tokchalar bilan loyihalanadi [[r|255-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Mayda va changsimon qumlar, juda nam gilli gruntlar, kam nuraydigan yoki yoriqli qoyali jinslardagi chuqurligi 2 m dan ortiq o‘ymalar ariq oldi tokchalari bilan loyihalanadi. Tokcha kengligi mayda va changsimon qumlarda 1 m; boshqa sanalgan gruntlarda qiyalik balandligi 6 m gacha bo‘lsa 1 m, 12 m gacha (qoyali jinslarda 16 m gacha) bo‘lsa 2 m [[r|256-band]]. Tokcha yuzasi ariq tomon 20–40 ‰ qiyalikka ega bo‘ladi; qoyali jinslarda va quruq iqlimdagi qumlarda qiyalik berilmaydi [[r|257-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Ariq oldi tokchali o‘yma (sxema)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 230\" width=\"600\" height=\"230\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"600\" height=\"230\" fill=\"#fff\"/><polyline points=\"40,40 150,160 190,160 200,180 215,180 225,160 375,160 385,180 400,180 410,160 450,160 560,40\" fill=\"none\" stroke=\"#7a5c2e\" stroke-width=\"2\"/><rect x=\"225\" y=\"152\" width=\"150\" height=\"8\" fill=\"#555\"/><text x=\"250\" y=\"145\">qatnov qismi</text><line x1=\"150\" y1=\"172\" x2=\"190\" y2=\"172\" stroke=\"#c0392b\"/><text x=\"120\" y=\"190\" fill=\"#c0392b\">tokcha: 1 m yoki 2 m</text><text x=\"190\" y=\"205\">ariq</text><text x=\"40\" y=\"30\">o‘yma qiyaligi (38-jadval)</text><text x=\"400\" y=\"215\">tokcha qiyaligi ariq tomon 20–40 ‰</text></svg>",
+   "src": "r|256-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Oson nuraydigan qoyali jinslardagi I–III toifali yo‘l o‘ymalarida kengligi kamida 3 m va chuqurligi kamida 0,8 m bo‘lgan ariqlarga ruxsat beriladi [[r|256-band]]. Individual loyihalanadigan obyektlarda qiyaliklarning umumiy va ichki barqarorligi tekshiriladi, ko‘ndalang kesim, drenlar, himoya qatlamlari va qiyalikni mustahkamlash turlari asoslanadi [[r|258-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tog‘ yonbag‘irlari va ko‘chki xavfli uchastkalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tog‘ yonbag‘ridagi yo‘l poyining tuzilishi yo‘l qurilgandan keyingi tabiiy yonbag‘ir barqarorligini hisoblash bilan asoslanadi; qiyaligi 1:3 dan tik bo‘lgan mustahkam yonbag‘irlarda yo‘l poyi yonbag‘irga kesilgan tokchalarda joylashtiriladi [[r|259-band]]. Yonbag‘ir qiyaligiga qarab yechim quyidagicha tanlanadi:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yonbag‘ir qiyaligiga qarab yo‘l poyi yechimi",
+   "head": [
+    "Yonbag‘ir qiyaligi",
+    "Yechim",
+    "Band"
+   ],
+   "rows": [
+    [
+     "1:10 – 1:5",
+     "asosda pog‘onalarsiz ko‘tarma",
+     "260"
+    ],
+    [
+     "1:5 – 1:3",
+     "ko‘tarma, yarim ko‘tarma–yarim o‘yma yoki tokchalarda",
+     "261"
+    ],
+    [
+     "1:3 dan tik (mustahkam yonbag‘ir)",
+     "yonbag‘irga kesilgan tokchalarda",
+     "259"
+    ]
+   ],
+   "src": "r|259-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘tarma va yarim ko‘tarma–yarim o‘yma asoslarida kengligi 3–4 m va balandligi 1 m gacha bo‘lgan pog‘onalar loyihalanadi; kam nuraydigan qoyali yonbag‘irlarda pog‘onalarga yo‘l qo‘yilmaydi. Yo‘l poyi va qiyalik barqarorligi drenaj, yer usti suvini chetlatish, tayanch inshootlari va yonbag‘ir shaklini o‘zgartirish kabi choralar majmuasi bilan ta’minlanadi [[r|262-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Qiya yonbag‘irda ko‘tarma asosidagi pog‘onalar (sxema)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 230\" width=\"600\" height=\"230\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"600\" height=\"230\" fill=\"#fff\"/><line x1=\"20\" y1=\"210\" x2=\"580\" y2=\"60\" stroke=\"#333\" stroke-dasharray=\"5 4\"/><polygon points=\"120,183 120,170 200,170 200,148 280,148 280,127 360,127 360,105 440,105 440,80 300,80 140,180\" fill=\"#efe4cf\" stroke=\"#7a5c2e\"/><rect x=\"300\" y=\"72\" width=\"140\" height=\"8\" fill=\"#555\"/><line x1=\"200\" y1=\"160\" x2=\"280\" y2=\"160\" stroke=\"#c0392b\"/><text x=\"205\" y=\"196\" fill=\"#c0392b\">pog‘ona kengligi 3–4 m,</text><text x=\"205\" y=\"212\" fill=\"#c0392b\">balandligi 1 m gacha</text><text x=\"450\" y=\"140\">tabiiy yonbag‘ir</text></svg>",
+   "src": "r|262-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘chki xavfi bor yonbag‘irlarda mahalliy sharoitni hisobga olib, ko‘chki massalaridagi oqish va siljish jarayonlarini keltirib chiqaradigan tabiiy omillarning zararli ta’siri kamaytiriladi yoki bartaraf etiladi [[r|263-band]]. Ko‘chkiga qarshi choralarni loyihalashdan oldin bunday yonbag‘irni aylanib o‘tish yoki uni estakada yoki tunnel orqali kesib o‘tish variantlari ko‘rib chiqiladi [[r|264-band]]; aylanib o‘tish imkonsiz yoki texnik-iqtisodiy jihatdan maqsadga muvofiq bo‘lmasa, yo‘l o‘qini bunday yonbag‘irda joylashtirishga ruxsat beriladi [[r|265-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qayir uchastkalari, suv havzalarini kesib o‘tish joylari va ko‘prikka yaqinlashmalar suv toshqinidagi to‘lqin ta’siri, gidrostatik bosim va yuvilishni hisobga olib loyihalanadi; asoslangan hollarda foydalanish davrida qiyaliklarni ta’mirlash va mustahkamlash uchun kengligi kamida 4 m bo‘lgan bermalar quriladi [[r|266-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Sho‘rlangan gruntli hududlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Sho‘rlangan hududlarda yo‘l poyi 2-ilovaning 4–5-jadvallari bo‘yicha aniqlangan sho‘rlanish darajasiga qarab loyihalanadi; sho‘rlanmagan gruntlar uchun me’yorlarga amal qilingan holda kam va o‘rtacha sho‘rlangan gruntlarni ko‘tarma va ishchi qatlamga ishlatish mumkin [[r|269-band]]. Ishchi qatlam ortiqcha namlanishining oldi olinganda kuchli va o‘rtacha sho‘rlangan gruntlar ko‘tarma va ishchi qatlam materiali sifatida qo‘llanilishi mumkin; nam sho‘rxok uchastkalar esa kuchsiz asosdagi ko‘tarmalar talablari bo‘yicha loyihalanadi [[r|270-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ayrim maxsus gruntlardan qurilgan o‘yma va ko‘tarmalarda yo‘l poyini buzilishdan himoya qilish choralari — bunday qatlamlarning qalinligi va joylashuvini cheklash, barqaror gruntlardan himoya qatlamlari, armaturalash — loyihada nazarda tutiladi [[r|268-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qumli cho‘l hududlarida yo‘l poyi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘chuvchan barxan qumli hududlarda yo‘l poyi relyefni hisobga olib, qum bosishini eng kam darajaga tushiradigan ko‘tarma sifatida loyihalanadi. Qum ko‘chishiga ta’sir qiluvchi omillar — shamol tezligi va yo‘nalishi, o‘simlik qoplami, qum tarkibi hisobga olinadi; kengligi kamida 50–150 m bo‘lgan polosa doirasida shamol uchirishi va qum bosishiga qarshi choralar ko‘riladi [[r|271-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Qumli hududlarda ko‘tarma va o‘ymalarning asosiy parametrlari",
+   "head": [
+    "Sharoit",
+    "Me’yoriy talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Mayda ko‘chuvchan qum, tekis yoki biroz to‘lqinsimon relyef",
+     "ko‘tarma balandligi 0,5–0,6 m; zaxira chuqurligi 0,2 m gacha",
+     "272"
+    ],
+    [
+     "Cho‘zinchoq yirik relyef shakllari bo‘ylab",
+     "ko‘tarma balandligi 0,6–0,9 m",
+     "274"
+    ],
+    [
+     "Tekislik va barxan pastqamliklari orasida",
+     "yo‘l poyining ikki tomonida 15–40 m kenglikda tekislash; 200 m gacha kenglikda ko‘chuvchan relyefni mustahkamlash",
+     "275"
+    ],
+    [
+     "Balandligi 2 m gacha ko‘tarma qiyaligi",
+     "1:3 – 1:4",
+     "275"
+    ],
+    [
+     "Balandligi 2 m dan ortiq ko‘tarma qiyaligi",
+     "1:2",
+     "275"
+    ],
+    [
+     "Juda faol shamolda 2 m gacha chuqurlikdagi o‘yma",
+     "ochiq turda, qiyaligi 1:10",
+     "277"
+    ],
+    [
+     "2 m dan chuqur o‘ymalar",
+     "qiyalik 1:2 gacha; tekislangan polosa juda faol shamolda kamida 20 m, faol shamolda kamida 10 m",
+     "278"
+    ]
+   ],
+   "src": "r|271-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Notekis relyefda yoki barxan tizimi yo‘l poyi sifatida ishlatilganda ko‘tarma himoya polosasi ichidagi qo‘shni baland barxanlardan past bo‘lmagan sathda loyihalanadi [[r|273-band]]. I–II toifali yo‘llarda, shuningdek shamol faolligi juda yuqori bo‘lgan boshqa toifalarda yotiqroq yoki o‘zgaruvchan qiyaliklar qo‘llaniladi [[r|275-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yon zaxiralar shamol faolligi, yo‘nalishi va o‘simlik qoplamining barqarorligiga qarab joylashtiriladi: o‘simliksiz qumda juda faol shamolda zaxiralar yo‘l poyining ikki tomonida, siyrak o‘simlikda va faol shamolda esa bir tomonda, shamolga qarshi tomonning teskarisida quriladi [[r|276-band]]. Yer usti suvini chetlatish zarur yoki qor uyumi ehtimoli bo‘lgan joylarda o‘yma o‘rniga yo‘l konstruksiyasi va himoya qatlami qalinligiga teng balandlikdagi, qiyaligi 1:4 bo‘lgan ko‘tarma quriladi [[r|279-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "O‘simlik bilan qoplangan qumlarda o‘simlik va atrofdagi tabiiy relyef saqlanadi; tekis va mayda do‘nglikli qumlarda yo‘l poyi yer sathida yoki balandligi 0,3–0,4 m gacha ko‘tarmalarda, qiyaliklari 1:2 qilib loyihalanadi [[r|280-band]]. Siyrak o‘simlikli qumlarda kengaytirilgan o‘ymalar qo‘llaniladi, kengaytirish taxminan 3 m qabul qilinadi [[r|281-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** I mintaqada juda faol shamolli, o‘simliksiz barxan qumli uchastkada 3 m chuqurlikdagi o‘yma loyihalanmoqda. 278-bandga ko‘ra qiyalik 1:2 dan tik bo‘lmaydi va o‘yma bilan ko‘tarma qiyaliklari orasida kamida 20 m tekislangan polosa qoldiriladi; zaxiralar esa 276-bandga ko‘ra yo‘lning ikki tomonida joylashtiriladi [[r|278-band]] [[r|276-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Sug‘oriladigan yerlar, karst, jar va sel xavfli hududlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sug‘oriladigan hududlarda yo‘l poyi sug‘orish tizimining suv-issiqlik rejimiga ta’sirini hisobga olib ko‘tarma sifatida loyihalanadi [[r|283-band]]. Kanal tarmoqlari cheti bilan zaxira yoki drenaj ariqlari orasidagi masofa kamida 4,5 m bo‘lishi kerak; yo‘l ariqlari va drenaj ariqlarini taqsimlovchi ariq sifatida ishlatish taqiqlanadi [[r|284-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Karst kutiladigan hududlarda yo‘l loyihalash faqat aylanib o‘tish imkonsiz yoki texnik-iqtisodiy jihatdan maqsadga muvofiq bo‘lmagan hollarda ruxsat etiladi [[r|285-band]]. Bunday hududlarda yo‘l poyi maxsus muhandislik-geologik materiallar asosida ko‘tarma sifatida loyihalanadi, karst bo‘shliqlarining ta’sir zonasi hisobga olinadi [[r|286-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jarli hududlarda jarning paydo bo‘lish sharoitlari va rivojlanish bosqichi, qurilishda buziladigan oson yuviladigan gruntlar, jar qiyaliklari va tubining muhandislik-geologik tuzilishi hamda gidrogeologik sharoitlar hisobga olinadi [[r|287-band]]. Sel xavfli uchastkalarda avvalo aylanib o‘tish variantlari ko‘riladi; sel o‘zanini kesib o‘tishda ko‘prik oldida sel kuchini kamaytirish va ko‘prik elementlarini dinamik ta’sirdan himoyalash choralari ko‘zda tutiladi [[r|288-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tosh qulash xavfi bor qoyali yonbag‘irlarda yo‘l o‘qining asosiy jins yonbag‘ri yaxlitligini buzmaydigan variantlari qo‘llaniladi [[r|289-band]]. Yonbag‘ir baland yoki uzun bo‘lib, tayanch inshootlari harakat xavfsizligini yetarli ta’minlay olmasa, alohida toshlar qulashi va boshqa buzilishlarga qarshi himoya inshootlari loyihalanadi [[r|290-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Suvni chetlatish, qiyaliklarni mustahkamlash va geotekstil",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyining mustahkamligi va barqarorligiga yoki qurilishga ta’sir qilishi mumkin bo‘lgan yer osti va yer usti suvlari drenaj qurilmalari bilan to‘xtatiladi yoki pasaytiriladi. Ajratuvchi polosali ko‘p tasmali yo‘llarda virajdagi qatnov qismidan yer usti suvi yer osti suv chetlatish inshootlari orqali olib ketiladi; bir sathli halqasimon kesishmalarda qatnov qismidan suvni chetlatish uchun yer osti va yer usti tarmog‘i loyihalanadi [[r|296-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kichik ko‘priklar va quvurlarga yaqinlashmalarda yo‘l poyi qoshi hisobiy suv sathidan inshoot bosimsiz rejimda ishlaganda kamida 0,5 m, bosimli va yarim bosimli rejimda kamida 1 m yuqori bo‘lishi kerak [[r|297-band]]. Hisobiy toshqin sathining oshib ketish ehtimoli quyidagicha qabul qilinadi [[r|297-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yaqinlashmalar uchun hisobiy toshqinning oshib ketish ehtimoli",
+   "head": [
+    "Inshoot",
+    "I toifa",
+    "II toifa",
+    "III toifa",
+    "IV–V toifa va xo‘jalik yo‘llari"
+   ],
+   "rows": [
+    [
+     "Ko‘priklarga yaqinlashmalar",
+     "1%",
+     "1%",
+     "1%",
+     "2%"
+    ],
+    [
+     "Quvurlarga yaqinlashmalar",
+     "1%",
+     "2%",
+     "2%",
+     "3%"
+    ]
+   ],
+   "src": "r|297-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** III toifali yo‘ldagi quvur yarim bosimli rejimda ishlaydi. Yaqinlashmadagi yo‘l poyi qoshi oshib ketish ehtimoli 2% bo‘lgan toshqinning hisobiy sathidan kamida 1 m yuqori bo‘lishi kerak; agar quvur bosimsiz ishlasa, bu talab kamida 0,5 m ga kamayadi [[r|297-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyi va suv chetlatish inshootlari qiyaliklarini mustahkamlash turlari inshootning ish sharoiti, grunt xossalari, iqlim omillari va mexanizatsiya imkoniyatlariga mos, qurilish va foydalanish xarajatlari eng kam bo‘ladigan qilib variantlar asosida tanlanadi [[r|298-band]]. Suv bosadigan ko‘tarma qiyaliklari daryo yoki suv havzasining gidrologik rejimiga qarab to‘lqin ta’siridan himoyalanadi [[r|299-band]]. Texnik-iqtisodiy hisob asoslasa, mustahkamlash o‘rniga yotiq «plyaj» qiyaligi qabul qilinishi mumkin [[r|300-band]], uning qiyaligi 39-jadval bo‘yicha aniqlanadi [[r|301-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "To‘lqinga barqaror (plyaj) qiyaliklar",
+   "head": [
+    "Yonbag‘ir grunti",
+    "to‘lqin 0,1 m",
+    "0,2 m",
+    "0,3 m",
+    "0,4 m",
+    "0,5 m",
+    "0,6 m"
+   ],
+   "rows": [
+    [
+     "Mayda qum",
+     "1:5",
+     "1:7,5",
+     "1:10",
+     "1:15",
+     "1:20",
+     "1:25"
+    ],
+    [
+     "Yengil supes",
+     "1:4",
+     "1:7",
+     "1:10",
+     "1:15",
+     "1:20",
+     "1:20"
+    ],
+    [
+     "Suglinok, gil",
+     "1:3",
+     "1:5",
+     "1:7,5",
+     "1:10",
+     "1:15",
+     "1:15"
+    ]
+   ],
+   "src": "r|301-band, 39-jadval",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Geotekstil qatlamlari texnik-iqtisodiy asoslanganda yo‘l poyida armaturalash, namlikni chetlatish, filtrlash yoki ajratish uchun ishlatiladi [[r|293-band]]. Ular kuchsiz grunt ko‘tarmasining asosida, qiyalik mustahkamligini oshirish uchun ko‘tarma tanasida, drenaj qurilmalarida himoya filtri sifatida, turli tarkibli qatlamlar chegarasida ajratuvchi qatlam sifatida va yuk ko‘tarish qobiliyati past gruntlardagi qurilish yo‘laklarida qo‘llaniladi [[r|294-band]]. Noqulay gidrogeologik sharoitdagi o‘ymalarda texnika o‘tishi uchun texnologik geotekstil qatlami yotqizilib, ustidan qalinligi 0,2–0,6 m bo‘lgan suv o‘tkazuvchi grunt bilan qoplanadi [[r|295-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ochiq yuzali geotekstil himoya qoplamasi hosil qilish uchun 0,5–1,0 kg/m² miqdorida organik bog‘lovchi (bitum emulsiyasi) bilan shimdiriladi; suv chetlatish inshootlarida qattiqroq va suv o‘tkazuvchanligi kamroq bo‘lishi kerak bo‘lsa, geotekstil bog‘lovchi bilan 2–3 marta ishlanadi va qum sepiladi [[r|303-band]]. Geotekstil qiyaliklarni eroziyadan himoyalash, o‘t-chim rivojlanishini yaxshilash va yig‘ma elementlar yoki tosh bilan mustahkamlangan suv osti qiyaliklarida teskari filtr vazifasini bajarish uchun ham ishlatiladi [[r|302-band]]. Yo‘l poyida qo‘llaniladigan himoya va tayanch inshootlari qurilish va foydalanish sharoitlarini hisobga olib, tegishli me’yoriy hujjatlar bo‘yicha alohida loyihalanadi [[r|304-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyi — yo‘l konstruksiyasining poydevori. ShNQ 2.05.02-23 ning 8-bobi uni to‘shama bilan yagona majmua sifatida, joyning iqlimi, gruntlari va gidrogeologik sharoitlarini hisobga olib loyihalashni talab qiladi. Loyihachi avvalo yo‘l-iqlim mintaqasi va joy turini aniqlaydi, gruntlarni tasniflaydi, so‘ng ishchi qatlam talablari (bo‘kmaydigan va cho‘kmaydigan grunt, zichlash koeffitsiyenti, to‘shama yuzasining suv sathidan ko‘tarilishi) bajarilishini ta’minlaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘tarma va o‘yma qiyaliklari grunt turi va balandlikka qarab me’yoriy jadvallardan olinadi, past ko‘tarmalarda esa harakat xavfsizligi uchun yotiq qiyaliklar talab qilinadi. Baland ko‘tarmalar, chuqur o‘ymalar, kuchsiz asoslar, ko‘chki, karst, sel va ko‘chuvchan qumli hududlar individual loyihalanadi. Suvni chetlatish, qiyaliklarni mustahkamlash va geotekstil qo‘llash yo‘l poyining uzoq muddatli barqarorligini ta’minlovchi yakuniy bosqich hisoblanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor talablarini to‘g‘ri qo‘llash ta’mirlash xarajatlarini kamaytiradi va yo‘lning loyihaviy xizmat muddatini ta’minlaydi. Har bir raqamli qiymatni loyihada me’yorning amaldagi tahriri bo‘yicha tekshirish loyihachining asosiy vazifasidir.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "Yo‘l poyi tarkibiga qaysi sakkiz element kiradi?",
+  "Yo‘l poyini loyihalashda qaysi omillar hisobga olinadi?",
+  "Qaysi hollarda yo‘l poyi individual loyihalanishi shart? Kamida beshta misol keltiring.",
+  "O‘zbekiston hududi nechta yo‘l-iqlim mintaqasiga bo‘linadi va ular qanday tavsiflanadi?",
+  "Qaysi gruntlar bo‘sh (kuchsiz) gruntlar hisoblanadi?",
+  "Ishchi qatlam sement-beton va asfaltbeton qoplamalar ostida qanday chuqurlikkacha bo‘kmaydigan va cho‘kmaydigan gruntdan iborat bo‘lishi kerak?",
+  "34-jadvaldagi surat va maxraj qiymatlari nimani bildiradi?",
+  "I–III toifali yo‘llarda past ko‘tarmalar qiyaligiga qanday xavfsizlik talabi qo‘yiladi?",
+  "Yirik bo‘lakli gruntli ko‘tarma bilan to‘shama orasidagi tekislovchi qatlamga qanday talab qo‘yiladi?",
+  "Kuchsiz asosda cho‘kish qachon yakunlangan deb hisoblanadi?",
+  "Ariq oldi tokchalari qachon loyihalanadi va ularning kengligi qanday?",
+  "Tog‘ yonbag‘irida yo‘l poyi yechimi yonbag‘ir qiyaligiga qarab qanday tanlanadi?",
+  "Ko‘chuvchan barxan qumli hududlarda yo‘l poyiga qanday asosiy talablar qo‘yiladi?",
+  "Kichik ko‘prik va quvurlarga yaqinlashmalarda yo‘l poyi qoshi hisobiy suv sathidan qancha yuqori bo‘lishi kerak?",
+  "Geotekstil qatlamlar yo‘l poyida qanday maqsadlarda ishlatiladi?"
+ ]
+}
