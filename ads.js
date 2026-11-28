@@ -10,6 +10,8 @@ const SLOTS=[
  {k:"catalog",n:"Katalog — chap ustun",            size:"640 × 260 px (yoki 320 × 130)", side:false},
  {k:"doc",    n:"Hujjat sahifasi — o‘ng ustun",    size:"640 × 260 px (yoki 320 × 130)", side:false},
  {k:"news",   n:"Yangiliklar — sarlavha yonida",   size:"360 × 360 px (kvadrat)", side:false, wide:true},
+ {k:"norms",  n:"Me’yorlar — sarlavha yonida",     size:"360 × 360 px (kvadrat)", side:false, wide:true},
+ {k:"intl",   n:"Xalqaro manbalar — sarlavha yonida", size:"360 × 360 px (kvadrat)", side:false, wide:true},
  {k:"left",   n:"Chap yon blok (keng ekranlarda)", size:"400 × 520 px (yoki 200 × 260)", side:true},
  {k:"right",  n:"O‘ng yon blok (keng ekranlarda)", size:"400 × 520 px (yoki 200 × 260)", side:true}];
 const ART={
