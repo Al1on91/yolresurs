@@ -15,6 +15,13 @@ Tayyor ma’ruza — `data/lectures/<id>.json`. Indeks `data/lectures.json` ni q
 Javob 24 000 belgidan oshsa kesiladi — oraliqni toraytiring. Matn lex.uz da kirill yozuvida; ma’ruza o‘zbek lotin yozuvida yoziladi.
 Asosiy hujjatlar (lex.uz raqami): ShNQ 2.05.02-23 «Avtomobil yo‘llari» — 7205692; ShNQ 2.05.03-22 «Ko‘priklar va quvurlar» — 6130301; ShNQ 2.05.05-24 «Tunnellar» — 7179741; ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari» 1/2/3-qism — 7039154 / 7325622 / 7327695; ShNQ 3.01.03-24 «Qurilishda geodeziya ishlari» — 7165467; ShNQ 3.06.07-23 «Ko‘priklarni tekshirish va sinash» — 6579145; «Avtomobil yo‘llari to‘g‘risida»gi Qonun O‘RQ-1162 — lex.uz/mact/8380201. Boshqa hujjatlar uchun `data/norms.json` dagi manba havolasidan raqamni oling.
 
+## Navbat va reja (`data/lectures-plan.json`)
+Har ishga tushishda ma’ruzalar quyidagi tartibda tanlanadi:
+1. **Foydalanuvchi so‘rovlari** (lecreq) — eng yuqori ustuvorlik.
+2. **Yangi me’yoriy hujjatlar.** `data/norms.json` da `status` = active/amended bo‘lgan, lekin `normsSeen` da yo‘q yozuvlar, hamda `data/docs.json` da `cat:"norm"`, `intl:false` bo‘lgan, lekin `docsSeen` da yo‘q yozuvlar — yangi kuchga kirgan yoki platformaga yangi qo‘shilgan hujjat. Agar hujjat yo‘l sohasiga (yo‘l, ko‘prik, tunnel, ko‘cha, yo‘l materiallari, harakat xavfsizligi, yo‘l qurilishi va saqlash, transport qurilishi qonunchiligi) tegishli bo‘lsa — shu hujjat asosida ma’ruza yoziladi (yoki mavjud ma’ruza yangi hujjatga moslab yangilanadi, agar u eski tahrirni almashtirgan bo‘lsa). Ko‘rib chiqilgan har bir id `normsSeen`/`docsSeen` ga qo‘shiladi (ma’ruza yozilmasa ham).
+   Agar biror hujjat `replaced`/`cancelled` bo‘lib qolsa va u biror ma’ruzaning `src` ida bo‘lsa — ma’ruza yangi hujjat asosida qayta ko‘rib chiqiladi (yoki yangi tahriri bo‘lmasa, `src` dan olib tashlanib, tegishli qismlar o‘chiriladi).
+3. **Dolzarb mavzular** — `seed` ro‘yxatidagi `status:"queued"` mavzular tartib bilan; tayyor bo‘lgach `status:"done"`, `lecture: <id>`.
+
 ## Asosiy qoidalar
 1. **Faqat amaldagi hujjatlar.** `src` dagi har bir hujjat `data/norms.json` da `status` = `active` yoki `amended` bo‘lishi va rasmiy manbada (lex.uz, tmsiti.uz, avtoyulnorma.uz) amalda ekani tekshirilgan bo‘lishi kerak. `replaced`, `cancelled`, `updating`, `draft` hujjatlar ishlatilmaydi. Har bir `src` yozuvida `"st":"active"` yoki `"amended"`.
 2. **Har bir raqam — band bilan.** Matndagi har bir son, o‘lcham, chegaraviy qiymat `[[kalit|NNN-band]]` havolasi bilan beriladi va hujjatning o‘sha bandida haqiqatda yozilgan bo‘ladi. Hujjat matnini o‘qimasdan raqam yozilmaydi. Taxmin, «odatda», xotiradan raqam — taqiqlanadi.
