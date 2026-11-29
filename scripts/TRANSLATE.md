@@ -14,6 +14,7 @@ Mavjud `tr` obyektiga qo‘shiladi (`tr.uz` ga tegilmaydi):
 - `lang:"en"` (inglizcha asl): faqat `tr.ru = {"t": ruscha sarlavha, "ab": ruscha mazmun}` — mazmun `tr.uz.ab` (yoki `abs`) asosida.
 - `lang:"uz"`: `tr.ru` va `tr.en` — `{"t","ab"}`, asl `title`/`abs` asosida.
 - `lang:"ru"`: `tr.en` (`{"t","ab"}`) va, agar yo‘q bo‘lsa, `tr.uz`.
+- Boshqa asl tillar (`de`, `sv`, `ja`, `nl`, `ar` va h.k.): `tr.ru` **va** `tr.en` (`{"t","ab"}`) — `tr.uz.ab` (yoki `abs`) asosida; `tr.uz` yo‘q bo‘lsa uni ham yozing.
 Sayt `lang` asl tiliga teng bo‘lsa tarjimani ko‘rsatmaydi, shuning uchun asl tilga tarjima yozilmaydi.
 
 ## Qoidalar
