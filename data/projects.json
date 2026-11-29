@@ -1,0 +1,475 @@
+{
+ "updated": "2026-11-29",
+ "note": "Xaritadagi belgilar loyiha hududini taxminiy ko‘rsatadi (tuman yoki shahar markazi bo‘yicha); aniq trassa loyiha hujjatlarida.",
+ "items": [
+  {
+   "id": "ts-toll",
+   "st": "construction",
+   "fin": "DXSh (Xitoy kompaniyasi)",
+   "title": "Toshkent–Samarqand tezyurar pullik avtomagistrali",
+   "region": "Toshkent, Sirdaryo, Jizzax, Samarqand",
+   "len": "282 km",
+   "cost": "≈2,18–2,25 mlrd AQSh dollari",
+   "years": "2026–",
+   "line": true,
+   "desc": "Olti qatorli, 150 km/soat tezlikka mo‘ljallangan pullik yo‘l; Toshkent halqa yo‘lidan (Sergeli) boshlanib, mavjud yo‘lga parallel o‘tadi. 108 km qismi Jizzax, 47 km qismi Samarqand viloyatidan o‘tadi. Tender g‘olibi — Xitoy kompaniyasi; qurilish 2026-yil iyulda boshlanishi rejalashtirilgan.",
+   "pts": [
+    [
+     41.23,
+     69.22
+    ],
+    [
+     40.49,
+     68.78
+    ],
+    [
+     40.12,
+     67.84
+    ],
+    [
+     39.65,
+     66.96
+    ]
+   ],
+   "src": [
+    {
+     "t": "Kun.uz — 282 km, 2,25 mlrd $, 6 qator",
+     "u": "https://kun.uz/en/news/2026/04/18/government-reveals-preliminary-costs-and-plans-for-uzbekistans-first-toll-highways"
+    },
+    {
+     "t": "Kun.uz — Xitoy kompaniyasi 2,18 mlrd $ tenderda g‘olib",
+     "u": "https://kun.uz/en/news/2026/05/28/chinese-firm-wins-218-billion-tender-to-build-tashkent-samarkand-toll-road-60aec4"
+    },
+    {
+     "t": "Tashkent Times — trassa hududlar bo‘yicha",
+     "u": "https://www.tashkenttimes.uz/national/17774-uzbekistan-selects-chinese-contractor-for-2-18-billion-high-speed-toll-highway-to-samarkand"
+    }
+   ]
+  },
+  {
+   "id": "ta-toll",
+   "st": "construction",
+   "fin": "DXSh",
+   "title": "Toshkent–Andijon pullik avtomagistrali (Qamchiq dovoni orqali)",
+   "region": "Toshkent, Namangan, Farg‘ona, Andijon",
+   "len": "314 km",
+   "cost": "4,6 mlrd AQSh dollari (vazir ma’lumoti)",
+   "years": "2026–",
+   "line": true,
+   "desc": "Poytaxtni Farg‘ona vodiysi bilan bog‘laydigan pullik yo‘l. Rejaga ko‘ra Toshkent–Andijon yo‘l vaqti 5 soatdan 3 soatga qisqaradi. Transport vazirining intervyusida DXSh bitimi imzolangani va umumiy qiymati 4,6 mlrd $ ekani aytilgan.",
+   "pts": [
+    [
+     41.31,
+     69.24
+    ],
+    [
+     41.02,
+     70.14
+    ],
+    [
+     40.53,
+     70.94
+    ],
+    [
+     40.78,
+     72.34
+    ]
+   ],
+   "src": [
+    {
+     "t": "Kun.uz — 314 km, 5 soatdan 3 soatga",
+     "u": "https://kun.uz/en/news/2025/07/31/tashkent-samarkand-and-tashkent-andijan-toll-roads-slated-for-2026"
+    },
+    {
+     "t": "Transport vaziri I. Mahkamov intervyusi (invest.miit.uz, PDF)",
+     "u": "https://invest.miit.uz/document/services/portal/The%20Investor%20Interviews%20docs/ILKHOM%20MAKHKAMOV/8218df065aaa41809dddcb970ba6b624Minister%20Transport.pdf"
+    }
+   ]
+  },
+  {
+   "id": "tc-toll",
+   "st": "plan",
+   "fin": "DXSh (rejada)",
+   "title": "Toshkent–Chorvoq pullik yo‘li",
+   "region": "Toshkent viloyati",
+   "len": "56 km",
+   "cost": "—",
+   "years": "2026–",
+   "line": true,
+   "desc": "Texnik-iqtisodiy asoslash 2026-yil o‘rtasigacha, qurilishni yil oxirida boshlash rejalashtirilgan; yillik oqim 250 ming avtomobil deb baholangan. Qatarning Protocol Group va Koreya Expressway Corporation bilan dastlabki kelishuvlar bor.",
+   "pts": [
+    [
+     41.36,
+     69.4
+    ],
+    [
+     41.62,
+     69.95
+    ]
+   ],
+   "src": [
+    {
+     "t": "Kun.uz — 2027-yilda birinchi pullik yo‘llar",
+     "u": "https://kun.uz/en/12000360"
+    },
+    {
+     "t": "Kun.uz — pullik yo‘llar xarajatlari va rejalari",
+     "u": "https://kun.uz/en/news/2026/04/18/government-reveals-preliminary-costs-and-plans-for-uzbekistans-first-toll-highways"
+    }
+   ]
+  },
+  {
+   "id": "sb-toll",
+   "st": "plan",
+   "fin": "DXSh (rejada)",
+   "title": "Samarqand–Buxoro pullik yo‘li",
+   "region": "Samarqand, Navoiy, Buxoro",
+   "len": "—",
+   "cost": "≈1 mlrd AQSh dollari",
+   "years": "2027–2030 (reja)",
+   "line": true,
+   "desc": "DXShni rivojlantirish dasturiga kiritilgan; xususiy sherik tanlash va bitim imzolash muddatlari dasturda belgilangan.",
+   "pts": [
+    [
+     39.65,
+     66.96
+    ],
+    [
+     40.1,
+     65.38
+    ],
+    [
+     39.77,
+     64.42
+    ]
+   ],
+   "src": [
+    {
+     "t": "Kun.uz — Samarqand–Buxoro pullik yo‘li, 1 mlrd $",
+     "u": "https://kun.uz/en/news/2024/09/07/1-billion-toll-road-project-between-samarkand-and-bukhara-set-to-start-by-2027"
+    }
+   ]
+  },
+  {
+   "id": "surx-adb",
+   "st": "construction",
+   "fin": "OTB",
+   "title": "4R105 «Darband–Boysun–Elbayon» va 4P100 yo‘llarini rekonstruksiya qilish",
+   "region": "Surxondaryo",
+   "len": "107,9 km",
+   "cost": "227,3 mln AQSh dollari (OTB — 183,8 mln)",
+   "years": "2023–",
+   "desc": "Ikki qatorli sement-beton qoplama (27 sm M-400). 28.09.2025 holatiga yer ishlari 68 %, sement-beton qoplama 32,76 km (30 %) bajarilgan.",
+   "pts": [
+    [
+     38.21,
+     67.2
+    ],
+    [
+     37.95,
+     67.6
+    ]
+   ],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — loyiha ma’lumoti",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/89723"
+    }
+   ]
+  },
+  {
+   "id": "m41-wb",
+   "st": "tender",
+   "fin": "Jahon banki",
+   "title": "M41 «Bishkek–Dushanbe–Termiz» yo‘li, 1525–1622 km uchastka",
+   "region": "Surxondaryo (Termiz, Jarqo‘rg‘on)",
+   "len": "91–97 km",
+   "cost": "200 mln AQSh dollari (butun loyiha)",
+   "years": "2026–2031",
+   "desc": "«Bog‘lanish va transport sohasini takomillashtirish» loyihasi (P509487), Jahon banki 23.03.2026 da tasdiqlagan. Yo‘l 27 sm sement-beton qoplama bilan qayta quriladi; qurilish uchun tender 30.06.2026 da e’lon qilingan.",
+   "pts": [
+    [
+     37.37,
+     67.35
+    ]
+   ],
+   "src": [
+    {
+     "t": "Jahon banki — press-reliz, 23.03.2026",
+     "u": "https://www.worldbank.org/en/news/press-release/2026/03/23/uzbekistan-to-modernize-transport-infrastructure-and-reform-the-sector-with-support-from-the-world-bank"
+    },
+    {
+     "t": "GTAI — tender e’loni UZ-CTSIP-10002-CW (30.06.2026)",
+     "u": "https://www.gtai.de/de/trade/usbekistan/ausschreibungen-projekte/bau-strassensanierung-konnektivitaet--2010486"
+    }
+   ]
+  },
+  {
+   "id": "a380-bypass",
+   "st": "tender",
+   "fin": "OTB",
+   "title": "A380 yo‘li: To‘rtko‘l–Ellikqal’a–Beruniy aylanma yo‘li (CAREC 2-yo‘lak)",
+   "region": "Qoraqalpog‘iston",
+   "len": "≈87 km (75 km yangi aylanma + 12 km)",
+   "cost": "293,7 mln AQSh dollari (OTB — 233,1 mln)",
+   "years": "2025-yil tasdiqlangan",
+   "desc": "Iqlimga chidamli sement-beton qoplama, intellektual transport tizimi, harakatdagi tortish (WIM), elektromobil quvvatlash joyli 5 ta dam olish maskani.",
+   "pts": [
+    [
+     41.6,
+     60.9
+    ]
+   ],
+   "src": [
+    {
+     "t": "OTB — press-reliz, 28.08.2025",
+     "u": "https://www.adb.org/news/adb-supports-strategic-road-upgrade-uzbekistan"
+    }
+   ]
+  },
+  {
+   "id": "a380-kungrad",
+   "st": "done",
+   "fin": "OTB",
+   "title": "A380 «Qo‘ng‘irot–Beynov» yo‘lining 240 km uchastkasi",
+   "region": "Qoraqalpog‘iston (Qo‘ng‘irot — «Dovut-ota» chegara posti)",
+   "len": "240 km",
+   "cost": "323 mln AQSh dollari",
+   "years": "25.10.2024 foydalanishga topshirilgan",
+   "desc": "Xalqaro tranzit masofasi taxminan 1 000 km ga, tashish xarajatlari 25 % ga kamayishi kutiladi; strategik ko‘priklar elektron datchiklar bilan monitoring qilinadi.",
+   "pts": [
+    [
+     43.6,
+     57.4
+    ]
+   ],
+   "src": [
+    {
+     "t": "Gov.uz — yangi magistral foydalanishga topshirildi",
+     "u": "https://gov.uz/en/news/view/25659"
+    }
+   ]
+  },
+  {
+   "id": "a380-673",
+   "st": "construction",
+   "fin": "OTB",
+   "title": "A380 yo‘li 673–698 km uchastkasini kengaytirish (CAREC 2-yo‘lak)",
+   "region": "Qoraqalpog‘iston (Qorao‘zak, Beruniy tumanlari)",
+   "len": "29 km (25 + 4 km)",
+   "cost": "—",
+   "years": "2024–",
+   "desc": "To‘liq sement-beton qoplama (250 mm). Qurilish 2024-yil sentabr–oktabrda boshlangan.",
+   "pts": [
+    [
+     42.95,
+     60.0
+    ]
+   ],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — ekologik monitoring hisoboti",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/101019"
+    }
+   ]
+  },
+  {
+   "id": "kk-aiib",
+   "st": "tender",
+   "fin": "AIIB",
+   "title": "Qoraqalpog‘iston va Xorazm mahalliy yo‘llar tarmog‘ini rekonstruksiya qilish",
+   "region": "Xorazm (188 km), Qoraqalpog‘iston (328,1 km)",
+   "len": "516,1 km",
+   "cost": "173,47 mln AQSh dollari (AIIB)",
+   "years": "2025–2029",
+   "desc": "23 tumanda mahalliy yo‘llar. 1-bosqich — Xorazm (71,1 mln $ qarz shartnomasi imzolangan), 2-bosqich — Qoraqalpog‘iston. Raqamli geofazoviy platforma ham yaratiladi.",
+   "pts": [
+    [
+     41.55,
+     60.63
+    ],
+    [
+     42.46,
+     59.6
+    ]
+   ],
+   "src": [
+    {
+     "t": "AIIB — loyiha sahifasi",
+     "u": "https://aiib.org/en/projects/details/2025/approved/Uzbekistan-Karakalpakstan-and-Khorezm-Local-Roads-Network-Reconstruction-Project.html"
+    },
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — Xorazm tenderi",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/120007"
+    }
+   ]
+  },
+  {
+   "id": "bukhara-aiib",
+   "st": "construction",
+   "fin": "AIIB",
+   "title": "Buxoro viloyati yo‘l tarmog‘ini yaxshilash, 1-bosqich (A380)",
+   "region": "Buxoro",
+   "len": "78 km",
+   "cost": "165,5 mln AQSh dollari",
+   "years": "2020-yil tasdiqlangan",
+   "desc": "Buxoro shahri atrofidagi xalqaro A380 yo‘lining 78 km qismi tiklanmoqda; 2-bosqich (M37) tayyorlanmoqda.",
+   "pts": [
+    [
+     39.77,
+     64.42
+    ]
+   ],
+   "src": [
+    {
+     "t": "AIIB — loyiha sahifasi",
+     "u": "https://www.aiib.org/en/projects/details/2020/approved/Uzbekistan-Bukhara-Region-Road-Network-Improvement-Project.html"
+    },
+    {
+     "t": "AIIB — monitoring hisoboti, 2025-yil sentabr",
+     "u": "https://www.aiib.org/en/projects/details/2025/_download/Uzbekistan/PIMR_SBF_Uzbekistan_P000313_Bukhara-Road-Network-Improvement-Project-Phase-1_No.7_September_2025_Public-Version.pdf"
+    }
+   ]
+  },
+  {
+   "id": "rrrsp-adb",
+   "st": "construction",
+   "fin": "OTB",
+   "title": "Qishloq yo‘llari barqarorligi loyihasi (sement-beton qoplamali ichki yo‘llar)",
+   "region": "Ko‘p viloyatlar",
+   "len": "≈700 km",
+   "cost": "240 mln AQSh dollari",
+   "years": "2024–2032",
+   "desc": "PQ-157 (15.04.2024) asosida qishloq yo‘llarini tiklash va natijaga asoslangan saqlash; ko‘tarmalar, ko‘priklar, quvurlar va suv qochirish tizimlari mustahkamlanadi. Viloyatlar bo‘yicha alohida tenderlar o‘tkazilmoqda.",
+   "pts": [
+    [
+     40.12,
+     67.84
+    ],
+    [
+     40.49,
+     68.78
+    ],
+    [
+     41.04,
+     69.36
+    ],
+    [
+     40.78,
+     72.34
+    ],
+    [
+     40.38,
+     71.78
+    ],
+    [
+     41.0,
+     71.67
+    ],
+    [
+     40.1,
+     65.38
+    ],
+    [
+     41.55,
+     60.63
+    ],
+    [
+     37.22,
+     67.28
+    ],
+    [
+     38.86,
+     65.79
+    ],
+    [
+     42.46,
+     59.6
+    ]
+   ],
+   "src": [
+    {
+     "t": "OTB — 700 km qishloq yo‘llari, 11.12.2023",
+     "u": "https://www.adb.org/subjects/roads-and-highways?page=45"
+    },
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — loyiha borishi",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/91525"
+    }
+   ]
+  },
+  {
+   "id": "4r40-isdb",
+   "st": "tender",
+   "fin": "IsDB",
+   "title": "4R40 «Dashtobod–Zomin–Baxmal–G‘allaorol» yo‘lini rekonstruksiya qilish",
+   "region": "Jizzax",
+   "len": "—",
+   "cost": "—",
+   "years": "2026–",
+   "desc": "Ikki qatorli yo‘l; sement-beton, asfaltbeton yoki asfalt qoplama. Pudratchilarni oldindan malakadan o‘tkazish e’loni 14.01.2026 da chiqqan.",
+   "pts": [
+    [
+     39.96,
+     68.4
+    ]
+   ],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — oldindan malaka e’loni",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/120126"
+    },
+    {
+     "t": "IsDB — xarid e’loni",
+     "u": "https://www.isdb.org/project-procurement/node/3605"
+    }
+   ]
+  },
+  {
+   "id": "a373-isdb",
+   "st": "tender",
+   "fin": "IsDB",
+   "title": "A373 yo‘lining 0–37 km uchastkasini rekonstruksiya qilish va kengaytirish",
+   "region": "Toshkent viloyati",
+   "len": "37 km",
+   "cost": "—",
+   "years": "2026–",
+   "desc": "Oldindan malaka arizalari 09.06.2026 gacha qabul qilingan; buyurtmachi — «Avtoyo‘linvest» agentligi.",
+   "pts": [
+    [
+     41.15,
+     69.5
+    ]
+   ],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — oldindan malaka e’loni, 01.05.2026",
+     "u": "https://hukumat.uz/en/uzavtoyul/sections/view/158992"
+    }
+   ]
+  },
+  {
+   "id": "d213-ebrd",
+   "st": "tender",
+   "fin": "YTTB (EBRD)",
+   "title": "D213 «Urganch–Xonqa–Hazorasp–Amudaryo–A380» yo‘lini rekonstruksiya qilish",
+   "region": "Xorazm",
+   "len": "84 km",
+   "cost": "—",
+   "years": "2025–",
+   "desc": "Ikki lot: 0–43 km va 43–84 km. Tender e’loni YTTB mijozlarining elektron xarid portalida (ECEPP) joylashtirilgan.",
+   "pts": [
+    [
+     41.4,
+     60.9
+    ]
+   ],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — tender e’loni",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/65301"
+    }
+   ]
+  }
+ ]
+}

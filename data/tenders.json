@@ -1,0 +1,188 @@
+{
+ "updated": "2026-11-29",
+ "items": [
+  {
+   "id": "tubitak-2026",
+   "kind": "grant",
+   "title": "«O‘zbekiston–Turkiya» xalqaro qo‘shma tanlovi (TÜBİTAK bilan)",
+   "org": "Innovatsion rivojlanish agentligi",
+   "fin": "Davlat ilmiy dasturlari",
+   "deadline": "2026-12-14",
+   "issued": "2026-09-14",
+   "desc": "Ikki yillikkacha amaliy tadqiqot loyihalari. «Ilg‘or materiallar texnologiyalari» yo‘nalishiga O‘zbekiston tomonidan texnika fanlari mos keladi — yo‘l materiallari (bitum, asfaltbeton, beton) bo‘yicha turk hamkor bilan loyiha uchun qulay. Moliyalashtirish: 1 yillik loyiha — 1 500 BHM gacha, 2 yillik — 3 000 BHM gacha. Arizalar loyiha.ilmiy.uz orqali.",
+   "u": "https://gov.uz/oz/innovation/contest/view/219485"
+  },
+  {
+   "id": "piarc-2027",
+   "kind": "grant",
+   "title": "PIARC mukofotlari 2027 (Butunjahon yo‘l kongressi, Vankuver)",
+   "org": "PIARC — Jahon yo‘l assotsiatsiyasi",
+   "fin": "PIARC",
+   "deadline": "2026-09-30",
+   "issued": "2026-06-02",
+   "desc": "Kongressga yuborilgan barcha maqolalar avtomatik ravishda mukofot tanloviga kiradi; toifalar orasida yosh mutaxassislar va past/o‘rtadan past daromadli mamlakatlar mualliflari bor. Annotatsiyalar qabuli 30.09.2026 da yopilgan; qabul qilinganlar to‘liq maqolani 31.01.2027 gacha topshiradi. Kongress — 4–8.10.2027.",
+   "u": "https://www.piarc.org/en/News-Agenda-PIARC/News/2026-06-02,Call-for-Papers-now-open-for-the-XXVIIIth-World-Road-Congress-Vancouver-2027.htm"
+  },
+  {
+   "id": "irf-fellow",
+   "kind": "grant",
+   "title": "IRF Fellowship — yo‘l sohasidagi magistratura/doktorantura uchun grant",
+   "org": "Xalqaro yo‘l federatsiyasi (IRF)",
+   "fin": "IREF",
+   "deadline": "",
+   "issued": "",
+   "desc": "Avtomobil yo‘llari bilan bog‘liq yo‘nalishda akkreditatsiyalangan universitetda o‘qiyotgan yoki o‘qimoqchi bo‘lgan xorijlik talabalarga bir martalik moliyaviy grant. Har yili qabul qilinadi; muddatlarni IRF saytidan tekshiring.",
+   "u": "https://dev.irf.global/?p=4913"
+  },
+  {
+   "id": "m41-cw",
+   "kind": "tender",
+   "title": "M41 «Bishkek–Dushanbe–Termiz» yo‘li 1525–1622 km uchastkasini rekonstruksiya qilish",
+   "ref": "UZ-CTSIP-10002-CW",
+   "org": "«Avtoyo‘linvest» agentligi",
+   "fin": "Jahon banki (9942-UZ)",
+   "deadline": "",
+   "issued": "2026-06-30",
+   "desc": "Ikki konvertli ochiq tender, oldindan malakasiz. Mavjud yo‘l 27 sm qalinlikdagi sement-beton qoplama bilan qayta quriladi (Termiz va Jarqo‘rg‘on tumanlari).",
+   "u": "https://www.gtai.de/de/trade/usbekistan/ausschreibungen-projekte/bau-strassensanierung-konnektivitaet--2010486"
+  },
+  {
+   "id": "rrrsp-w13",
+   "kind": "tender",
+   "title": "Qoraqalpog‘iston qishloq yo‘llarini tiklash va natijaga asoslangan saqlash (4 lot)",
+   "ref": "RRRSP-W13",
+   "org": "Avtomobil yo‘llari qo‘mitasi",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2026-08-07",
+   "issued": "",
+   "desc": "Qishloq yo‘llari barqarorligi loyihasi doirasida.",
+   "u": "https://www.adb.org/node/1158561"
+  },
+  {
+   "id": "rrrsp-w03",
+   "kind": "tender",
+   "title": "Toshkent viloyati qishloq yo‘llari (2-lot)",
+   "ref": "RRRSP-W03",
+   "org": "Avtomobil yo‘llari qo‘mitasi",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2026-07-24",
+   "issued": "",
+   "desc": "Qishloq yo‘llarini tiklash va natijaga asoslangan saqlash ishlari.",
+   "u": "https://www.adb.org/node/1158596"
+  },
+  {
+   "id": "a373-preq",
+   "kind": "tender",
+   "title": "A373 yo‘lining 0–37 km uchastkasi: pudratchilarni oldindan malakadan o‘tkazish",
+   "ref": "A373-RC",
+   "org": "«Avtoyo‘linvest» agentligi",
+   "fin": "IsDB",
+   "deadline": "2026-06-09",
+   "issued": "2026-05-01",
+   "desc": "Arizalar faqat elektron shaklda, bitta PDF fayl ko‘rinishida qabul qilingan.",
+   "u": "https://hukumat.uz/en/uzavtoyul/sections/view/158992"
+  },
+  {
+   "id": "rrrsp-cw12",
+   "kind": "tender",
+   "title": "Xorazm viloyati qishloq yo‘llari (3 lot)",
+   "ref": "RRRSP-CW12",
+   "org": "Avtomobil yo‘llari qo‘mitasi",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2026-03-27",
+   "issued": "2026-02-20",
+   "desc": "Qishloq yo‘llarini tiklash va natijaga asoslangan saqlash ishlari.",
+   "u": "https://www.adb.org/sites/default/files/tenders/uzb4426-rrrsp-cw12-ifb.pdf"
+  },
+  {
+   "id": "rrrsp-w08",
+   "kind": "tender",
+   "title": "Navoiy viloyati qishloq yo‘llari (3 lot)",
+   "ref": "RRRSP-W08",
+   "org": "Avtomobil yo‘llari qo‘mitasi",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2026-03-19",
+   "issued": "2026-02-12",
+   "desc": "Qishloq yo‘llarini tiklash va natijaga asoslangan saqlash ishlari.",
+   "u": "https://www.adb.org/sites/default/files/tenders/uzb4426-rrrsp-cw08-ifb.pdf"
+  },
+  {
+   "id": "kklrnp-cw01",
+   "kind": "tender",
+   "title": "Xorazm viloyatida 188 km mahalliy yo‘llarni rekonstruksiya qilish",
+   "ref": "KKLRNP-CW-01",
+   "org": "«Avtoyo‘linvest» agentligi",
+   "fin": "AIIB (L0871A)",
+   "deadline": "2026-03-05",
+   "issued": "2026-01-20",
+   "desc": "2-lot: Xiva va Qo‘shko‘pir tumanlarida 56 km; 3-lot: Urganch, Shovot va Gurlan tumanlarida 74 km. Elektron topshirish ruxsat etilmagan.",
+   "u": "https://gov.uz/en/uzavtoyul/sections/view/120007"
+  },
+  {
+   "id": "4r40-preq",
+   "kind": "tender",
+   "title": "4R40 «Dashtobod–Zomin–Baxmal–G‘allaorol» yo‘li: oldindan malaka",
+   "ref": "DG-R-01,02,03",
+   "org": "«Avtoyo‘linvest» agentligi",
+   "fin": "IsDB (UZB-1048)",
+   "deadline": "",
+   "issued": "2026-01-14",
+   "desc": "Xalqaro raqobatli savdo uchun pudratchilarni oldindan malakadan o‘tkazish.",
+   "u": "https://www.isdb.org/project-procurement/node/3605"
+  },
+  {
+   "id": "rrrsp-cw11",
+   "kind": "tender",
+   "title": "Surxondaryo viloyati qishloq yo‘llari (3 lot)",
+   "ref": "RRRSP-CW11",
+   "org": "Avtomobil yo‘llari qo‘mitasi",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2026-01-06",
+   "issued": "2025-12-01",
+   "desc": "Sement-beton qoplamali ichki yo‘llar.",
+   "u": "https://gov.uz/en/uzavtoyul/sections/view/106930"
+  },
+  {
+   "id": "rrrsp-w06",
+   "kind": "tender",
+   "title": "Namangan viloyati qishloq yo‘llari (3 lot)",
+   "ref": "RRRSP-W06",
+   "org": "Avtomobil yo‘llari qo‘mitasi",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2025-12-25",
+   "issued": "2025-11-13",
+   "desc": "Qishloq yo‘llarini tiklash va natijaga asoslangan saqlash ishlari.",
+   "u": "https://www.adb.org/sites/default/files/tenders/4426uzb-rrrsp-cw06-ifb.pdf"
+  }
+ ],
+ "portals": [
+  {
+   "t": "Avtomobil yo‘llari qo‘mitasi — xarid e’lonlari (gov.uz/uzavtoyul)",
+   "u": "https://gov.uz/en/uzavtoyul"
+  },
+  {
+   "t": "OTB — xarid e’lonlari (ADB Tenders)",
+   "u": "https://www.adb.org/business/project-procurement/business-opportunities"
+  },
+  {
+   "t": "Jahon banki — xarid e’lonlari",
+   "u": "https://projects.worldbank.org/en/projects-operations/opportunities"
+  },
+  {
+   "t": "AIIB — loyiha xaridlari",
+   "u": "https://www.aiib.org/en/opportunities/business/project-procurement/index.html"
+  },
+  {
+   "t": "IsDB — loyiha xaridlari",
+   "u": "https://www.isdb.org/project-procurement"
+  },
+  {
+   "t": "YTTB — ECEPP elektron xarid portali",
+   "u": "https://ecepp.ebrd.com"
+  },
+  {
+   "t": "Innovatsion rivojlanish agentligi — tanlovlar",
+   "u": "https://gov.uz/oz/innovation"
+  }
+ ]
+}
