@@ -21805,5 +21805,50 @@
   "fileSize": 0,
   "createdAt": 1795950180886,
   "updatedAt": 1795950180886
+ },
+ {
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 29,
+  "title": "Asphalt Rubber Gap-Graded Mixtures: How-To Document (FHWA-HIF-24-021)",
+  "authors": [
+   "James A. Musselman",
+   "Travis Walbeck",
+   "National Center for Asphalt Technology (NCAT)"
+  ],
+  "kw": [
+   "asfalt-rezina",
+   "rezina maydasi",
+   "eski shinalar",
+   "ARGG",
+   "gap-graded",
+   "bitum modifikatsiyasi",
+   "qoplama ustki qatlami",
+   "TOPS"
+  ],
+  "abs": "FHWA how-to guide (Every Day Counts — Targeted Overlay Pavement Solutions) on asphalt rubber gap-graded (ARGG) mixtures: asphalt-rubber binder with at least 15% ground tire rubber, gap-graded aggregate with stone-on-stone contact, resistance to reflective and thermal cracking, rutting and oxidation. Covers history, terminology, project selection, design, materials and binder specifications (ASTM D6114), mix design criteria of Caltrans, VDOT and MassDOT, production, placement, compaction, acceptance and quality control.",
+  "link": "https://www.fhwa.dot.gov/pavement/tops/pubs/tops_argg_how_to_report.pdf",
+  "tr": {
+   "uz": {
+    "t": "Asfalt-rezina uzlukli granulometriyali (gap-graded) aralashmalar: amaliy qo‘llanma (FHWA, 2024)",
+    "ab": "AQSh Federal avtomobil yo‘llari ma’muriyatining eski avtomobil shinalaridan olingan rezina maydasi qo‘shilgan bitum (kamida 15 %) va uzlukli granulometriyali shag‘al asosidagi asfaltbeton bo‘yicha qo‘llanmasi. Bunday qoplama aks etuvchi va harorat yoriqlariga, iz hosil bo‘lishiga va eskirishga chidamli. Tarixi, atamalar, loyihani tanlash, loyihalash, bog‘lovchiga talablar (ASTM D6114), Kaliforniya, Virjiniya va Massachusets shtatlarining tarkib talablari, ishlab chiqarish, yotqizish, zichlash va sifat nazorati yoritilgan. O‘zbekistonda eski shinalardan rezina-bitum ishlab chiqarish loyihasi muhokama qilinayotgani sababli dolzarb."
+   },
+   "ru": {
+    "t": "Асфальтобетонные смеси прерывистой гранулометрии на асфальт-резиновом вяжущем: практическое руководство (FHWA, 2024)",
+    "ab": "Руководство Федерального управления автодорог США по смесям прерывистой гранулометрии на асфальт-резиновом вяжущем (не менее 15 % резиновой крошки из изношенных шин): устойчивость к отражённым и температурным трещинам, колееобразованию и старению. История, термины, выбор объектов, проектирование, требования к вяжущему (ASTM D6114), критерии составов Caltrans, VDOT и MassDOT, производство, укладка, уплотнение и контроль качества."
+   }
+  },
+  "id": "a20261129-46",
+  "ident": "YR-20261129-46",
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795973377407,
+  "updatedAt": 1795973377407
  }
 ]

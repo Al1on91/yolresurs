@@ -1,65 +1,272 @@
 {
-  "updated": "2026-11-29",
-  "items": [
-    {"id":"cement-concrete","st":"applied","cat":"pave","year":"2023–2027","title":"Sement-beton qoplamali avtomobil yo‘llari",
-     "what":"Asfaltbeton o‘rniga sement-beton plitali qoplama. Og‘ir yuk oqimi va issiq iqlimda iz (koleya) hosil bo‘lishiga chidamli, xizmat muddati uzoq.",
-     "where":["Surxondaryo: 4R105 «Darband–Boysun–Elbayon» (5–70 km) va 4P100 (128–174 km), jami 107,9 km. Qatlamlar: 27 sm M-400 sement-beton, 18 sm M-75 sement bilan mustahkamlangan asos, 20 + 33 sm shag‘al asos. 28.09.2025 holatiga 32,76 km (30 %) qoplama yotqizilgan; qiymati 227,3 mln AQSh dollari (OTB qarzi 183,8 mln).","OTB «Qishloq yo‘llari barqarorligi» loyihasi: taxminan 700 km ichki yo‘l, PQ-157 (15.04.2024), qarz 240 mln AQSh dollari, qurilish 2024–2027.","Qoraqalpog‘iston: A380 «Qo‘ng‘irot–Dovut-ota» uchastkasi to‘liq sement-beton qoplamaga o‘tkaziladi.","2025-yil rejasida 400 km sement-beton yo‘l qurish ko‘zda tutilgan."],
-     "norms":["GOST 26633-2015","GOST 10180-2012","GOST 23732-2011"],
-     "src":[{"t":"Avtomobil yo‘llari qo‘mitasi — Surxondaryo loyihasi (OTB)","u":"https://gov.uz/en/uzavtoyul/sections/view/89723"},{"t":"Avtomobil yo‘llari qo‘mitasi — Sement-beton qoplamali ichki yo‘llar (OTB)","u":"https://gov.uz/ru/uzavtoyul/sections/view/91525"},{"t":"A380 Qo‘ng‘irot–Dovut-ota: ekologik monitoring hisoboti","u":"https://gov.uz/en/uzavtoyul/sections/view/101019"},{"t":"Daryo — 2025-yil yo‘l rejalari","u":"https://daryo.uz/2025/05/14/uzbekistan-to-launch-four-new-road-reconstruction-projects-with-international-backing/"}]},
-    {"id":"sma","st":"normed","cat":"pave","year":"2022","title":"Shag‘al-mastikali asfaltbeton (ShMA / SMA) va polimer-ShMA",
-     "what":"Yirik shag‘al karkasi va bitum-mastika to‘ldiruvchidan iborat qoplama: iz hosil bo‘lishiga va yeyilishga chidamli. O‘zbekistonda O‘zDSt 3610-2022 bilan me’yorlashtirilgan va yangi laboratoriya sinovlari nizomida alohida sinov turi sifatida ko‘rsatilgan.",
-     "where":["Avtomobil yo‘llari ilmiy-tadqiqot institutida O‘zbekistonning yo‘l-iqlim zonalari uchun ShMA xossalari o‘rganilgan (S. Z. Qurbonov, 2022).","Laboratoriya nazorati: qatlam qalinligi, bitum va stabilizator miqdori, granulometrik tarkib, qoldiq g‘ovaklik, suvga chidamlilik — har 3–7 kunda."],
-     "norms":["O‘zDSt 3610-2022","GOST 31015-2002","GOST 12801-98"],
-     "src":[{"t":"Qurbonov S. Z. — ShMA xossalarini O‘zbekiston yo‘l-iqlim zonalari uchun o‘rganish (CAJOTAS, 2022)","u":"https://api.scienceweb.uz/storage/publication_files/2429/5543/63c829324bbd7___Ispaniya%20946-Article%20Text-1758-1-10-20221008.pdf"},{"t":"Lex.uz — Laboratoriya sinovlari nizomi, 1-ilova","u":"https://www.lex.uz/uz/docs/-8340873"}]},
-    {"id":"polymer-asphalt","st":"normed","cat":"pave","year":"2026","title":"Polimer-asfaltbeton qoplamalar",
-     "what":"Bitumga polimer qo‘shib tayyorlangan asfaltbeton: issiqda yumshashga va sovuqda yorilishga chidamliroq. Yangi laboratoriya sinovlari nizomida issiq asfaltbeton bilan birga alohida nazorat qilinadi.",
-     "where":["Nazorat ko‘rsatkichlari: zichlik, qalinlik, siqilishdagi mustahkamlik, suv shimuvchanlik, bitum miqdori, qoldiq g‘ovaklik, zichlash koeffitsiyenti (A va B turlari uchun 0,98–0,99)."],
-     "norms":["GOST 9128-2013","GOST 33133-2014"],
-     "src":[{"t":"Lex.uz — Laboratoriya sinovlari nizomi (Transport vazirligi buyrug‘i, ro‘yxat № 3904)","u":"https://www.lex.uz/uz/docs/-8340873"}]},
-    {"id":"recycling","st":"applied","cat":"repair","year":"2025–2026","title":"Mavjud qoplamani frezalash va joyida qayta ishlash (resayklinj)",
-     "what":"Eski asfaltbeton qoplama frezalanadi yoki joyida maydalanib, yangi asos sifatida qayta ishlatiladi — material va tashish xarajati kamayadi.",
-     "where":["Jizzax, Zafarobod tumani: 4N1226 yo‘li (0–7 km) — PK0+00–PK35+00 oralig‘ida mavjud qoplama joyida qayta ishlangan.","Jizzax, G‘allaorol tumani: 4K237 yo‘li (12–38 km) — 26 km asfaltbeton qoplama frezalangan."],
-     "norms":[],
-     "src":[{"t":"Avtomobil yo‘llari qo‘mitasi — OTB qishloq yo‘llari loyihasi borishi","u":"https://gov.uz/en/uzavtoyul/sections/view/91525"},{"t":"Avtomobil yo‘llari qo‘mitasi — 4K237 yo‘li ishlari","u":"https://gov.uz/en/uzavtoyul/sections/view/151416"}]},
-    {"id":"geotextile","st":"applied","cat":"earth","year":"2025","title":"Geotekstil va geosintetik materiallar",
-     "what":"Grunt va asos qatlamlarini ajratish, mustahkamlash va suvni chiqarish uchun sintetik to‘qima yotqiziladi.",
-     "where":["OTB qishloq yo‘llari loyihasi doirasida 450 g/m² zichlikdagi geotekstil — 14 400 m² yotqizilgan."],
-     "norms":[],
-     "src":[{"t":"Avtomobil yo‘llari qo‘mitasi — OTB qishloq yo‘llari loyihasi borishi","u":"https://gov.uz/en/uzavtoyul/sections/view/91525"}]},
-    {"id":"wim","st":"applied","cat":"digital","year":"2025–2026","title":"Og‘irlik va gabarit nazorati punktlari, intellektual transport tizimi",
-     "what":"Yo‘llarni ortiqcha yuklangan transportdan himoya qilish uchun o‘lchov uskunali nazorat punktlari va idoralararo elektron tizim.",
-     "where":["09.12.2025 holatiga 9 ta og‘irlik nazorati punkti ishlamoqda, 8 tasi tayyorlanmoqda; yana 35 ta ko‘chma va statsionar punkt rejalashtirilgan.","Og‘irlik va gabarit nazorati bo‘yicha idoralararo elektron tizimni ishga tushirish, intellektual transport tizimini joriy etish topshirilgan."],
-     "norms":[],
-     "src":[{"t":"President.uz — yo‘l xo‘jaligi bo‘yicha taqdimot, 09.12.2025","u":"https://president.uz/en/lists/view/8761"}]},
-    {"id":"road-map","st":"applied","cat":"digital","year":"2025","title":"Yo‘llar holati ko‘rsatilgan ochiq elektron xarita",
-     "what":"Avtomobil yo‘llari qo‘mitasi yo‘llar holati va yo‘l bo‘yi infratuzilma obyektlarini ochiq elektron xaritada e’lon qiladi.",
-     "where":["Qo‘mita sayti: «Ochiq elektron xarita» va «Yo‘l bo‘yi infratuzilma obyektlari» bo‘limlari."],
-     "norms":[],
-     "src":[{"t":"Avtomobil yo‘llari qo‘mitasi (gov.uz)","u":"https://gov.uz/ru/uzavtoyul"}]},
-    {"id":"eco-asphalt","st":"proposal","cat":"material","year":"2026","title":"«Eko asfalt»: qayta ishlanmaydigan plastik chiqindilarni bitumga qo‘shish",
-     "what":"Hozir qayta ishlanmayotgan plastik turlari qayta ishlanib, bitum tarkibiga to‘ldiruvchi sifatida qo‘shiladi. Startap mualliflari ma’lumotiga ko‘ra, mustahkamlik oddiy asfaltdan 2–3 baravar yuqori, suv shimuvchanlik taxminan 0,25 % (oddiy asfaltda 1–4 %). Bu ko‘rsatkichlar mustaqil tekshirilmagan.",
-     "where":["Muallif — ekofaol Muqaddam Bekmurodova. Loyiha davlat rahbariga taqdim etilgan.","Chiqindilarni boshqarish va sirkulyar iqtisodiyotni rivojlantirish agentligi plastik morfologiyasini o‘rganish va xalqaro standartlar bo‘yicha laboratoriya sinovlarida yordam beradi."],
-     "norms":[],
-     "src":[{"t":"Chiqindilarni boshqarish agentligi — «Yo‘l qurilishida plastik chiqindilardan foydalaniladi», 09.06.2026","u":"https://gov.uz/oz/sanitation/news/view/175934"},{"t":"Podrobno.uz — «Eko-asfalt» startapi","u":"https://podrobno.uz/cat/obchestvo/plastikovye-otkhody-mogut-stat-osnovoy-dlya-dorog-v-uzbekistane/"}]},
-    {"id":"bio-bitumen","st":"research","cat":"material","year":"2026","title":"Paxta poyasidan bio-moy va bioko‘mir asosidagi asfaltbeton",
-     "what":"Paxta poyasi piroliz qilinib, bio-moy va bioko‘mir olinadi; ular neft bitumining bir qismini almashtiradi. Bio-materiallar ulushini bosqichma-bosqich 15 %, 30 % va 45 % gacha oshirish rejalashtirilgan.",
-     "where":["Samarqand davlat texnika universiteti va Turkiyaning Chukurova universiteti (Adana) qo‘shma loyihasi; byudjeti 2,824 mlrd so‘m."],
-     "norms":[],
-     "src":[{"t":"Daryo — paxta poyasidan asfalt texnologiyasi, 11.08.2026","u":"https://daryo.uz/en/2026/08/11/uzbekistan-develops-asphalt-technology-using-cotton-stalk-waste/"}]},
-    {"id":"rubber-bitumen","st":"proposal","cat":"material","year":"2025","title":"Eski shinalardan rezina bilan modifikatsiyalangan bitum (RMB)",
-     "what":"Eskirgan avtomobil shinalari rezina maydasiga aylantirilib, bitum tarkibiga qo‘shiladi. Vengriya texnologiyasi.",
-     "where":["MOL Group (Vengriya) va SHB Road Invest (O‘zbekiston) Budapeshtda hamkorlik memorandumini imzolagan; loyiha qiymati taxminan 35 mln AQSh dollari."],
-     "norms":[],
-     "src":[{"t":"Podrobno.uz — eski shinalardan bitum ishlab chiqarish","u":"https://podrobno.uz/cat/economic/v-uzbekistane-khotyat-zapustit-proizvodstvo-bituma-iz-starykh-shin/"},{"t":"Anhor.uz — shinalardan yo‘l bitumi","u":"https://anhor.uz/ru/news/dorozhnyj-bitum-iz-shin"}]},
-    {"id":"gossypol-bitumen","st":"research","cat":"material","year":"2019","title":"Gossipol smolasidan neftsiz bitum",
-     "what":"Yog‘-moy korxonalari chiqindisi — gossipol smolasidan bitum olish texnologiyasi. Tajriba namunalari akkreditatsiyalangan laboratoriyalarda sinalgan, ISO 9001 sertifikati olingan.",
-     "where":["Ishlab chiquvchi — Xorazmdagi «Korroziyaga qarshi izolyatsiya ilmiy markazi» (Innovatsion rivojlanish vazirligi startap loyihasi). 2019-yil ma’lumotiga ko‘ra, tannarxi tonnasiga 2,5–2,6 mln so‘m."],
-     "norms":[],
-     "src":[{"t":"Spot.uz — gossipol smolasidan bitum, 25.10.2019","u":"https://www.spot.uz/ru/2019/10/25/bitum/"}]},
-    {"id":"marking","st":"proposal","cat":"safety","year":"2026","title":"Yo‘l belgilash materiallarini mahalliy ishlab chiqarish (STiM, Belarus)",
-     "what":"Belarusning STiM kompaniyasi yo‘l belgilash mashinalari va materiallari (sovuq plastik, termoplastik, bo‘yoq) ishlab chiqaradi.",
-     "where":["Investitsiyalarni jalb etish agentligi va Brest EIZ ma’muriyati STiM ishlab chiqarishini O‘zbekistondagi erkin iqtisodiy zonalardan birida joylashtirishni muhokama qilgan; hamkorlik bitimi imzolangan."],
-     "norms":[],
-     "src":[{"t":"Daryo — STiM yo‘l belgilash ishlab chiqarishi muhokamasi, 16.02.2026","u":"https://daryo.uz/en/2026/02/16/uzbekistan-belarus-discuss-stim-road-marking-facility-in-fez/"}]}
-  ]
+ "updated": "2026-11-29",
+ "items": [
+  {
+   "id": "cement-concrete",
+   "st": "applied",
+   "cat": "pave",
+   "year": "2023–2027",
+   "title": "Sement-beton qoplamali avtomobil yo‘llari",
+   "what": "Asfaltbeton o‘rniga sement-beton plitali qoplama. Og‘ir yuk oqimi va issiq iqlimda iz (koleya) hosil bo‘lishiga chidamli, xizmat muddati uzoq.",
+   "where": [
+    "Surxondaryo: 4R105 «Darband–Boysun–Elbayon» (5–70 km) va 4P100 (128–174 km), jami 107,9 km. Qatlamlar: 27 sm M-400 sement-beton, 18 sm M-75 sement bilan mustahkamlangan asos, 20 + 33 sm shag‘al asos. 28.09.2025 holatiga 32,76 km (30 %) qoplama yotqizilgan; qiymati 227,3 mln AQSh dollari (OTB qarzi 183,8 mln).",
+    "OTB «Qishloq yo‘llari barqarorligi» loyihasi: taxminan 700 km ichki yo‘l, PQ-157 (15.04.2024), qarz 240 mln AQSh dollari, qurilish 2024–2027.",
+    "Qoraqalpog‘iston: A380 «Qo‘ng‘irot–Dovut-ota» uchastkasi to‘liq sement-beton qoplamaga o‘tkaziladi.",
+    "2025-yil rejasida 400 km sement-beton yo‘l qurish ko‘zda tutilgan."
+   ],
+   "norms": [
+    "GOST 26633-2015",
+    "GOST 10180-2012",
+    "GOST 23732-2011"
+   ],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — Surxondaryo loyihasi (OTB)",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/89723"
+    },
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — Sement-beton qoplamali ichki yo‘llar (OTB)",
+     "u": "https://gov.uz/ru/uzavtoyul/sections/view/91525"
+    },
+    {
+     "t": "A380 Qo‘ng‘irot–Dovut-ota: ekologik monitoring hisoboti",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/101019"
+    },
+    {
+     "t": "Daryo — 2025-yil yo‘l rejalari",
+     "u": "https://daryo.uz/2025/05/14/uzbekistan-to-launch-four-new-road-reconstruction-projects-with-international-backing/"
+    }
+   ]
+  },
+  {
+   "id": "sma",
+   "st": "normed",
+   "cat": "pave",
+   "year": "2022",
+   "title": "Shag‘al-mastikali asfaltbeton (ShMA / SMA) va polimer-ShMA",
+   "what": "Yirik shag‘al karkasi va bitum-mastika to‘ldiruvchidan iborat qoplama: iz hosil bo‘lishiga va yeyilishga chidamli. O‘zbekistonda O‘zDSt 3610-2022 bilan me’yorlashtirilgan va yangi laboratoriya sinovlari nizomida alohida sinov turi sifatida ko‘rsatilgan.",
+   "where": [
+    "Avtomobil yo‘llari ilmiy-tadqiqot institutida O‘zbekistonning yo‘l-iqlim zonalari uchun ShMA xossalari o‘rganilgan (S. Z. Qurbonov, 2022).",
+    "Laboratoriya nazorati: qatlam qalinligi, bitum va stabilizator miqdori, granulometrik tarkib, qoldiq g‘ovaklik, suvga chidamlilik — har 3–7 kunda."
+   ],
+   "norms": [
+    "O‘zDSt 3610-2022",
+    "GOST 31015-2002",
+    "GOST 12801-98"
+   ],
+   "src": [
+    {
+     "t": "Qurbonov S. Z. — ShMA xossalarini O‘zbekiston yo‘l-iqlim zonalari uchun o‘rganish (CAJOTAS, 2022)",
+     "u": "https://api.scienceweb.uz/storage/publication_files/2429/5543/63c829324bbd7___Ispaniya%20946-Article%20Text-1758-1-10-20221008.pdf"
+    },
+    {
+     "t": "Lex.uz — Laboratoriya sinovlari nizomi, 1-ilova",
+     "u": "https://www.lex.uz/uz/docs/-8340873"
+    }
+   ]
+  },
+  {
+   "id": "polymer-asphalt",
+   "st": "normed",
+   "cat": "pave",
+   "year": "2026",
+   "title": "Polimer-asfaltbeton qoplamalar",
+   "what": "Bitumga polimer qo‘shib tayyorlangan asfaltbeton: issiqda yumshashga va sovuqda yorilishga chidamliroq. Yangi laboratoriya sinovlari nizomida issiq asfaltbeton bilan birga alohida nazorat qilinadi.",
+   "where": [
+    "Nazorat ko‘rsatkichlari: zichlik, qalinlik, siqilishdagi mustahkamlik, suv shimuvchanlik, bitum miqdori, qoldiq g‘ovaklik, zichlash koeffitsiyenti (A va B turlari uchun 0,98–0,99)."
+   ],
+   "norms": [
+    "GOST 9128-2013",
+    "GOST 33133-2014"
+   ],
+   "src": [
+    {
+     "t": "Lex.uz — Laboratoriya sinovlari nizomi (Transport vazirligi buyrug‘i, ro‘yxat № 3904)",
+     "u": "https://www.lex.uz/uz/docs/-8340873"
+    }
+   ]
+  },
+  {
+   "id": "recycling",
+   "st": "applied",
+   "cat": "repair",
+   "year": "2025–2026",
+   "title": "Mavjud qoplamani frezalash va joyida qayta ishlash (resayklinj)",
+   "what": "Eski asfaltbeton qoplama frezalanadi yoki joyida maydalanib, yangi asos sifatida qayta ishlatiladi — material va tashish xarajati kamayadi.",
+   "where": [
+    "Jizzax, Zafarobod tumani: 4N1226 yo‘li (0–7 km) — PK0+00–PK35+00 oralig‘ida mavjud qoplama joyida qayta ishlangan.",
+    "Jizzax, G‘allaorol tumani: 4K237 yo‘li (12–38 km) — 26 km asfaltbeton qoplama frezalangan."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — OTB qishloq yo‘llari loyihasi borishi",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/91525"
+    },
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — 4K237 yo‘li ishlari",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/151416"
+    }
+   ]
+  },
+  {
+   "id": "geotextile",
+   "st": "applied",
+   "cat": "earth",
+   "year": "2025",
+   "title": "Geotekstil va geosintetik materiallar",
+   "what": "Grunt va asos qatlamlarini ajratish, mustahkamlash va suvni chiqarish uchun sintetik to‘qima yotqiziladi.",
+   "where": [
+    "OTB qishloq yo‘llari loyihasi doirasida 450 g/m² zichlikdagi geotekstil — 14 400 m² yotqizilgan."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — OTB qishloq yo‘llari loyihasi borishi",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/91525"
+    }
+   ]
+  },
+  {
+   "id": "wim",
+   "st": "applied",
+   "cat": "digital",
+   "year": "2025–2026",
+   "title": "Og‘irlik va gabarit nazorati punktlari, intellektual transport tizimi",
+   "what": "Yo‘llarni ortiqcha yuklangan transportdan himoya qilish uchun o‘lchov uskunali nazorat punktlari va idoralararo elektron tizim.",
+   "where": [
+    "09.12.2025 holatiga 9 ta og‘irlik nazorati punkti ishlamoqda, 8 tasi tayyorlanmoqda; yana 35 ta ko‘chma va statsionar punkt rejalashtirilgan.",
+    "Og‘irlik va gabarit nazorati bo‘yicha idoralararo elektron tizimni ishga tushirish, intellektual transport tizimini joriy etish topshirilgan."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "President.uz — yo‘l xo‘jaligi bo‘yicha taqdimot, 09.12.2025",
+     "u": "https://president.uz/en/lists/view/8761"
+    }
+   ]
+  },
+  {
+   "id": "road-map",
+   "st": "applied",
+   "cat": "digital",
+   "year": "2025",
+   "title": "Yo‘llar holati ko‘rsatilgan ochiq elektron xarita",
+   "what": "Avtomobil yo‘llari qo‘mitasi yo‘llar holati va yo‘l bo‘yi infratuzilma obyektlarini ochiq elektron xaritada e’lon qiladi.",
+   "where": [
+    "Qo‘mita sayti: «Ochiq elektron xarita» va «Yo‘l bo‘yi infratuzilma obyektlari» bo‘limlari."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi (gov.uz)",
+     "u": "https://gov.uz/ru/uzavtoyul"
+    }
+   ]
+  },
+  {
+   "id": "eco-asphalt",
+   "st": "proposal",
+   "cat": "material",
+   "year": "2026",
+   "title": "«Eko asfalt»: qayta ishlanmaydigan plastik chiqindilarni bitumga qo‘shish",
+   "what": "Hozir qayta ishlanmayotgan plastik turlari qayta ishlanib, bitum tarkibiga to‘ldiruvchi sifatida qo‘shiladi. Startap mualliflari ma’lumotiga ko‘ra, mustahkamlik oddiy asfaltdan 2–3 baravar yuqori, suv shimuvchanlik taxminan 0,25 % (oddiy asfaltda 1–4 %). Bu ko‘rsatkichlar mustaqil tekshirilmagan.",
+   "where": [
+    "Muallif — ekofaol Muqaddam Bekmurodova. Loyiha davlat rahbariga taqdim etilgan.",
+    "Chiqindilarni boshqarish va sirkulyar iqtisodiyotni rivojlantirish agentligi plastik morfologiyasini o‘rganish va xalqaro standartlar bo‘yicha laboratoriya sinovlarida yordam beradi."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Chiqindilarni boshqarish agentligi — «Yo‘l qurilishida plastik chiqindilardan foydalaniladi», 09.06.2026",
+     "u": "https://gov.uz/oz/sanitation/news/view/175934"
+    },
+    {
+     "t": "Podrobno.uz — «Eko-asfalt» startapi",
+     "u": "https://podrobno.uz/cat/obchestvo/plastikovye-otkhody-mogut-stat-osnovoy-dlya-dorog-v-uzbekistane/"
+    }
+   ]
+  },
+  {
+   "id": "bio-bitumen",
+   "st": "research",
+   "cat": "material",
+   "year": "2026",
+   "title": "Paxta poyasidan bio-moy va bioko‘mir asosidagi asfaltbeton",
+   "what": "Paxta poyasi piroliz qilinib, bio-moy va bioko‘mir olinadi; ular neft bitumining bir qismini almashtiradi. Bio-materiallar ulushini bosqichma-bosqich 15 %, 30 % va 45 % gacha oshirish rejalashtirilgan.",
+   "where": [
+    "Samarqand davlat texnika universiteti va Turkiyaning Chukurova universiteti (Adana) qo‘shma loyihasi; byudjeti 2,824 mlrd so‘m."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Daryo — paxta poyasidan asfalt texnologiyasi, 11.08.2026",
+     "u": "https://daryo.uz/en/2026/08/11/uzbekistan-develops-asphalt-technology-using-cotton-stalk-waste/"
+    }
+   ]
+  },
+  {
+   "id": "rubber-bitumen",
+   "st": "proposal",
+   "cat": "material",
+   "year": "2025",
+   "title": "Eski shinalardan rezina bilan modifikatsiyalangan bitum (RMB)",
+   "what": "Eskirgan avtomobil shinalari rezina maydasiga aylantirilib, bitum tarkibiga qo‘shiladi. Vengriya texnologiyasi.",
+   "where": [
+    "MOL Group (Vengriya) va SHB Road Invest (O‘zbekiston) Budapeshtda hamkorlik memorandumini imzolagan; loyiha qiymati taxminan 35 mln AQSh dollari.",
+    "Xorijiy tajriba: AQShda asfalt-rezina 1960–1970-yillardan qo‘llanadi; Kaliforniyada 2023-yilda yillik yotqizilgan asfaltbetonning taxminan 35 % ini tashkil qilgan (FHWA, 2024). Batafsil — «Yo‘l ensiklopediyasi» maqolasi va katalogdagi FHWA qo‘llanmasida."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Podrobno.uz — eski shinalardan bitum ishlab chiqarish",
+     "u": "https://podrobno.uz/cat/economic/v-uzbekistane-khotyat-zapustit-proizvodstvo-bituma-iz-starykh-shin/"
+    },
+    {
+     "t": "Anhor.uz — shinalardan yo‘l bitumi",
+     "u": "https://anhor.uz/ru/news/dorozhnyj-bitum-iz-shin"
+    },
+    {
+     "t": "FHWA — Asphalt Rubber Gap-Graded Mixtures: How-To Document (2024)",
+     "u": "https://www.fhwa.dot.gov/pavement/tops/pubs/tops_argg_how_to_report.pdf"
+    }
+   ]
+  },
+  {
+   "id": "gossypol-bitumen",
+   "st": "research",
+   "cat": "material",
+   "year": "2019",
+   "title": "Gossipol smolasidan neftsiz bitum",
+   "what": "Yog‘-moy korxonalari chiqindisi — gossipol smolasidan bitum olish texnologiyasi. Tajriba namunalari akkreditatsiyalangan laboratoriyalarda sinalgan, ISO 9001 sertifikati olingan.",
+   "where": [
+    "Ishlab chiquvchi — Xorazmdagi «Korroziyaga qarshi izolyatsiya ilmiy markazi» (Innovatsion rivojlanish vazirligi startap loyihasi). 2019-yil ma’lumotiga ko‘ra, tannarxi tonnasiga 2,5–2,6 mln so‘m."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Spot.uz — gossipol smolasidan bitum, 25.10.2019",
+     "u": "https://www.spot.uz/ru/2019/10/25/bitum/"
+    }
+   ]
+  },
+  {
+   "id": "marking",
+   "st": "proposal",
+   "cat": "safety",
+   "year": "2026",
+   "title": "Yo‘l belgilash materiallarini mahalliy ishlab chiqarish (STiM, Belarus)",
+   "what": "Belarusning STiM kompaniyasi yo‘l belgilash mashinalari va materiallari (sovuq plastik, termoplastik, bo‘yoq) ishlab chiqaradi.",
+   "where": [
+    "Investitsiyalarni jalb etish agentligi va Brest EIZ ma’muriyati STiM ishlab chiqarishini O‘zbekistondagi erkin iqtisodiy zonalardan birida joylashtirishni muhokama qilgan; hamkorlik bitimi imzolangan."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Daryo — STiM yo‘l belgilash ishlab chiqarishi muhokamasi, 16.02.2026",
+     "u": "https://daryo.uz/en/2026/02/16/uzbekistan-belarus-discuss-stim-road-marking-facility-in-fez/"
+    }
+   ]
+  }
+ ]
 }

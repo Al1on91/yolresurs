@@ -2,6 +2,72 @@
  "updated": "2026-11-29",
  "items": [
   {
+   "id": "asphalt-rubber",
+   "title": "Asfalt-rezina: eski shinalardan olingan rezina qo‘shilgan asfaltbeton (ARGG)",
+   "cat": "tech",
+   "ctry": "us",
+   "lead": "Asfalt-rezina — bitum va eski avtomobil shinalaridan olingan rezina maydasining (kamida 15 %) issiqda reaksiyaga kirishtirilgan aralashmasi. Uzlukli (gap-graded) granulometriyali shag‘al bilan birga ishlatilganda yoriqlarga, iz hosil bo‘lishiga va eskirishga chidamli ustki qatlam beradi.",
+   "body": [
+    "Atama. ASTM D8 standartiga ko‘ra asfalt-rezina — bitum, qayta ishlangan shina rezinasi va qo‘shimchalar aralashmasi bo‘lib, unda rezina umumiy massaning kamida 15 % ini tashkil qiladi va issiq bitumda bo‘kib reaksiyaga kirishgan bo‘ladi. Rezina 15 % dan kam bo‘lsa, «rezina bilan modifikatsiyalangan bitum» deyiladi.",
+    "Tarix. Usul 1960–1970-yillarda AQShning Arizona shtatida (Feniks) paydo bo‘lgan; keyin Kaliforniya, Florida, Texas shtatlari ham qo‘llay boshlagan. 2023-yil holatiga Kaliforniya transport departamentida (Caltrans) bunday aralashmalar yillik yotqizilgan hajmning taxminan 35 % ini tashkil qiladi.",
+    "Tuzilishi. Yirik shag‘al o‘zaro tayanib karkas hosil qiladi (yirik fraksiya 70–80 %), oradagi bo‘shliqni asfalt-rezina bog‘lovchi, mayda to‘ldiruvchi va mineral kukun to‘ldiradi. Shu sababli bog‘lovchi oddiy zich asfaltbetondagidan ko‘proq bo‘ladi, bitum pardasi qalinlashadi va qoplama sekinroq eskiradi.",
+    "Rezina olish usullari. Shina xona haroratida maydalanadi (yuzasi g‘adir-budur, bitum bilan yaxshi reaksiyaga kirishadi) yoki suyuq azotda muzlatib sindiriladi (kriogen usul, yuzasi silliq). «Ho‘l» usulda rezina bitumga qo‘shilib, reaksiya uchun ushlab turiladi; «quruq» usulda shag‘alga qo‘shiladi.",
+    "Qo‘llanish sohasi. Asfalt va sement-beton qoplamalar ustidan ta’mirlash qatlami sifatida yoki yangi yo‘lning ustki qatlami sifatida yotqiziladi; qalinligi odatda 30–60 mm. Qalinroq qatlam qo‘shimcha foyda bermaydi, shag‘al asos ustiga to‘g‘ridan-to‘g‘ri yotqizilmaydi. Avtoturargohlarga tavsiya etilmaydi.",
+    "Cheklovlar. Maxsus aralashtirish uskunasi kerakligi uchun tannarx yuqoriroq; Caltrans 1 000 tonnadan kichik loyihalarda va 3 000 fut (taxminan 900 m) dan baland joylarda ishlatmaslikni tavsiya qiladi. Bu O‘zbekistonning tog‘li yo‘llari uchun e’tiborga olinishi kerak.",
+    "Ishlab chiqarish va yotqizish. Bitum 177–218 °C gacha qizdirilib, rezina bilan aralashtiriladi va kamida 45–60 daqiqa reaksiyaga qo‘yiladi; tayyor bog‘lovchi odatda 4 soat ichida ishlatiladi. Aralashma ishlab chiqarish harorati 163 °C atrofida. Havo kamida 10–13 °C bo‘lishi kerak; zichlash qoplama taxminan 80 °C gacha soviguncha tugatiladi. Pnevmatik shinali katoklar ishlatilmaydi — aralashma shinaga yopishadi.",
+    "Loyihalash mezonlari (shtatlar misolida). Superpave giratsion zichlagichida 75–100 aylanish; mineral karkas g‘ovakligi (VMA) kamida 18 %; loyihaviy havo g‘ovakligi 3–5 %; bog‘lovchi miqdori kamida 7,5–7,6 %. Bog‘lovchi ASTM D6114 talablariga javob berishi kerak; 175 °C dagi qovushqoqlik 1 500–5 000 sP.",
+    "O‘zbekiston uchun ahamiyati. Issiq yozda iz hosil bo‘lishiga va yoriqlarga chidamli qoplama, shuningdek eski shinalarni utilizatsiya qilish imkoniyati. Mamlakatda eski shinalardan rezina bilan modifikatsiyalangan bitum ishlab chiqarish loyihasi muhokama qilinmoqda (qarang: «Ilg‘or texnologiyalar reyestri»)."
+   ],
+   "facts": [
+    [
+     "Rezina ulushi",
+     "kamida 15 % (odatda 15–22 %)"
+    ],
+    [
+     "Qatlam qalinligi",
+     "30–60 mm"
+    ],
+    [
+     "Asosiy standart",
+     "ASTM D6114"
+    ],
+    [
+     "VMA",
+     "kamida 18 %"
+    ],
+    [
+     "Havo g‘ovakligi",
+     "3–5 %"
+    ],
+    [
+     "Manba hujjat",
+     "FHWA-HIF-24-021 (2024)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FHWA — Asphalt Rubber Gap-Graded Mixtures: How-To Document (FHWA-HIF-24-021, 2024)",
+     "u": "https://www.fhwa.dot.gov/pavement/tops/pubs/tops_argg_how_to_report.pdf"
+    },
+    {
+     "t": "FHWA — Recycled Tire Rubber: Hybrid GTR Binders and Dry Added GTR (FHWA-HIF-22-011)",
+     "u": "https://rosap.ntl.bts.gov/view/dot/62662/dot_62662_DS1.pdf"
+    },
+    {
+     "t": "VTRC — ARGG overlays over jointed concrete pavements (23-R2)",
+     "u": "https://vtrc.virginia.gov/reports/all-reports/23-r2"
+    }
+   ],
+   "tags": [
+    "asfalt-rezina",
+    "ARGG",
+    "eski shinalar",
+    "rezina maydasi",
+    "FHWA"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
    "id": "bast",
    "title": "BASt — Germaniya Federal yo‘l va transport tadqiqot instituti",
    "cat": "org",
