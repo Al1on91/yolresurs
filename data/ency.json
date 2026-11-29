@@ -1,0 +1,382 @@
+{
+ "updated": "2026-11-29",
+ "items": [
+  {
+   "id": "bast",
+   "title": "BASt — Germaniya Federal yo‘l va transport tadqiqot instituti",
+   "cat": "org",
+   "ctry": "de",
+   "lead": "BASt (Bundesanstalt für Straßen- und Verkehrswesen) — Germaniya Federal transport vazirligiga qarashli, yo‘l qurilishi, transport xavfsizligi va yo‘l texnologiyalari bo‘yicha asosiy davlat tadqiqot instituti.",
+   "body": [
+    "Institut 1951-yilda tashkil etilgan va ishini yo‘l qurilishi tadqiqotlaridan boshlagan. 1965-yilda unga yo‘llarning o‘tkazish qobiliyatini oshirish va harakat xavfsizligi masalalari ham topshirilgan.",
+    "BASt ning ilmiy hisobotlari «Berichte der BASt» seriyasida chiqadi: umumiy (A), ko‘priklar va muhandislik inshootlari (B), transport vositalari texnikasi (F), inson va xavfsizlik (M), yo‘l qurilishi (S) va harakatni boshqarish texnikasi (V) bo‘limlariga ajratilgan.",
+    "Institutning sinov bazasida yo‘l qurilishi namoyish maydoni duraBASt (2017-yildan Kyoln-Ost avtomagistral chorrahasida), FWD va georadar o‘lchash qurilmalari, MLS30 mobil yuk simulyatori, ilashishni o‘lchash qurilmasi, avariya sinovlari zali, haydash simulyatori va yorug‘lik laboratoriyasi bor.",
+    "2026-yilda BASt 75 yilligini nishonladi; 2025-yil faoliyat hisoboti nemis va ingliz tillarida bepul PDF ko‘rinishida chiqqan."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "1951-yil"
+    ],
+    [
+     "Joylashuvi",
+     "Bergish-Gladbax, Germaniya"
+    ],
+    [
+     "Hisobotlar seriyasi",
+     "Berichte der BASt (A, B, F, M, S, V)"
+    ],
+    [
+     "Sinov maydoni",
+     "duraBASt (2017-yildan)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "BASt — sinov qurilmalari",
+     "u": "https://www.bast.de/DE/Forschung/Versuchseinrichtungen/Versuchseinrichtungen_node.html"
+    },
+    {
+     "t": "BASt Jahresbericht 2020 (TIB)",
+     "u": "https://edocs.tib.eu/files/e01fn22/1807308227.pdf"
+    },
+    {
+     "t": "BASt Annual Report 2025",
+     "u": "https://bast.opus.hbz-nrw.de/frontdoor/index/index/docId/3331"
+    }
+   ],
+   "tags": [
+    "BASt",
+    "Germaniya",
+    "ilmiy institut",
+    "sinov laboratoriyasi"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "rosdornii",
+   "title": "ROSDORNII — Rossiya yo‘l ilmiy-tadqiqot instituti",
+   "cat": "org",
+   "ctry": "ru",
+   "lead": "FAU «ROSDORNII» — Rossiya Federal yo‘l agentligi (Rosavtodor) tizimidagi yo‘l sohasi ilmiy-tadqiqot instituti; milliy yo‘l standartlarining asosiy ishlab chiquvchilaridan biri.",
+   "body": [
+    "Institut ilm-fan va innovatsiyalar, qurilish nazorati, yo‘l diagnostikasi, yo‘llarni pasportlash va harakatni tashkil etish loyihalari, sifat monitoringi, sinov laboratoriyasi, intellektual transport tizimlari, malaka oshirish va smeta normalari bilan shug‘ullanadi.",
+    "U yuritadigan davlat axborot tizimi — yo‘l fondi nazorati tizimi (SKDF) — 2025-yil oxirida 39 mingdan ortiq foydalanuvchi va 1,05 mln ga yaqin tasdiqlangan yo‘l pasportiga ega bo‘lgan.",
+    "Yangi va ilg‘or texnologiyalar reyestri (RNNT) 2025-yilda 68 texnologiya, 425 material va 84 konstruksiyani qamragan; eng ko‘p so‘ralgani asfaltbeton (44,2%) bo‘lgan.",
+    "Institut ishlab chiqqan so‘nggi standartlar qatorida GOST R 71999-2025 (aloqa liniyalari), GOST R 72245-2025 (gabarit darvozalari), GOST R 72316-2025 (yer polotnosini georadar bilan tekshirish) va GOST R 72912-2026 (avtobus bekatlari) bor. Institut «Dorogi i mosty» ilmiy to‘plamini chiqaradi."
+   ],
+   "facts": [
+    [
+     "Tizimi",
+     "Rosavtodor (Rossiya)"
+    ],
+    [
+     "Asosiy loyihalar",
+     "SKDF, RNNT"
+    ],
+    [
+     "Nashri",
+     "«Dorogi i mosty» to‘plami"
+    ]
+   ],
+   "src": [
+    {
+     "t": "rosdornii.ru",
+     "u": "https://rosdornii.ru/"
+    },
+    {
+     "t": "ROSDORNII — 2025-yil yakunlari",
+     "u": "https://rosdornii.ru/press-center/itogi-goda/2025/"
+    }
+   ],
+   "tags": [
+    "ROSDORNII",
+    "Rossiya",
+    "GOST",
+    "SKDF"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "road-note-31",
+   "title": "Road Note 31 — tropik mamlakatlar uchun yo‘l to‘shamasi qo‘llanmasi",
+   "cat": "norm",
+   "ctry": "gb",
+   "lead": "Road Note 31 — Britaniya TRL laboratoriyasining issiq iqlimli mamlakatlarda bitum qoplamali yo‘llarni konstruktiv loyihalash bo‘yicha mashhur bepul qo‘llanmasi.",
+   "body": [
+    "Qo‘llanma birinchi marta 1962-yilda chiqqan, so‘ng 1966, 1977 va 1993-yillarda qayta ishlangan. 1993-yilgi 4-nashr TRL ning 30 dan ortiq tropik va subtropik mamlakatdagi tajribasiga tayanadi va hisobiy harakatni 30 mln ekvivalent standart o‘q yukigacha kengaytirgan.",
+    "4-nashrda iqlim, og‘ir o‘q yuklari, material xossalari va qurilish nazoratidagi tafovutlar hamda harakat prognozidagi noaniqlik hisobga olinadi; konstruksiyalar katalogi beriladi.",
+    "2023-yilda chiqqan 5-nashr iqlim o‘zgarishiga chidamlilik va barqarorlikka urg‘u beradi, loyihalashning ayrim bosqichlarini avtomatlashtiradi va harakat diapazonini 30 mln o‘q yukidan yuqoriga kengaytiradi."
+   ],
+   "facts": [
+    [
+     "Muallif",
+     "TRL (Buyuk Britaniya)"
+    ],
+    [
+     "Nashrlar",
+     "1962, 1966, 1977, 1993, 2023"
+    ],
+    [
+     "Narxi",
+     "bepul"
+    ]
+   ],
+   "src": [
+    {
+     "t": "TRL — Road Note 31, 5-nashr",
+     "u": "https://www.trl.co.uk/projects/road-note-31---5th-edition"
+    },
+    {
+     "t": "SWOV — ORN 31 4-nashr tavsifi",
+     "u": "https://swov.nl/en/publicatie/design-bitumen-surfaced-roads-tropical-and-sub-tropical-countries-4th-edition-overseas"
+    }
+   ],
+   "tags": [
+    "TRL",
+    "yo‘l to‘shamasi",
+    "asfalt",
+    "issiq iqlim"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "austroads-agpt",
+   "title": "Austroads qoplamalar texnologiyasi qo‘llanmasi",
+   "cat": "norm",
+   "ctry": "au",
+   "lead": "Austroads Guide to Pavement Technology — Avstraliya va Yangi Zelandiya yo‘l idoralarining yo‘l to‘shamalari bo‘yicha yagona ko‘p qismli qo‘llanmasi; PDF ko‘rinishida bepul.",
+   "body": [
+    "Qo‘llanma kirish (1-qism), to‘shamani konstruktiv loyihalash (2-qism), yuza qoplamalar (3-qism), materiallar (4-qism) va boshqa qismlardan iborat. U amaliyotchilar va talabalar uchun mo‘ljallangan.",
+    "Eng muhim 2-qism yangi qoplamali yo‘l to‘shamalarini loyihalashning asosiy hujjati: 2008-yilda 1-nashri, 2010, 2012, 2017-yillarda keyingi nashrlari chiqqan; 2025-yilda 5-nashr, 2026-yil 14-iyulda 5.2-tahrir e’lon qilingan.",
+    "Austroads usulining nazariy asoslari alohida «Technical Basis» hisobotlarida bayon qilinadi; shtatlar (masalan, Kvinslend) o‘z qo‘shimchalarini chiqaradi."
+   ],
+   "facts": [
+    [
+     "Tashkilot",
+     "Austroads (Avstraliya, Yangi Zelandiya)"
+    ],
+    [
+     "2-qism oxirgi tahriri",
+     "5.2 (14.07.2026)"
+    ],
+    [
+     "Narxi",
+     "bepul PDF"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Austroads — qo‘llanmalar ro‘yxati",
+     "u": "https://austroads.gov.au/infrastructure/pavements/access-the-guide-to-pavement-technology"
+    },
+    {
+     "t": "Austroads — AGPT02",
+     "u": "https://austroads.gov.au/publications/pavement/agpt02"
+    }
+   ],
+   "tags": [
+    "Austroads",
+    "yo‘l to‘shamasi",
+    "Avstraliya"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "fp-specs",
+   "title": "FP — AQSh federal yo‘llarining standart texnik shartlari",
+   "cat": "norm",
+   "ctry": "us",
+   "lead": "FP (Federal Project) Standard Specifications — AQSh Federal avtomagistrallar boshqarmasining federal yerlardagi yo‘l va ko‘prik qurilishi uchun texnik shartlar to‘plami.",
+   "body": [
+    "Hujjat asosan FHWA to‘g‘ridan-to‘g‘ri boshqaradigan loyihalar uchun chiqariladi; uni AQSh O‘rmon xizmati va boshqa federal idoralar ham qo‘llaydi. Nomidagi raqam chiqqan yilni bildiradi: FP-03, FP-14, FP-24.",
+    "Shartnomada ko‘rsatilsa, FP shartnomaning ajralmas qismiga aylanadi va barcha tomonlar uchun majburiy bo‘ladi. Federal xarid qoidalari (FAR, TAR) unga kiritilmaydi, alohida qo‘llanadi.",
+    "Hozirgi FP-24 (2024) FP-14 o‘rnini bosgan; u bilan birga tuzatishlar ro‘yxati va FP-14 bilan taqqoslash jadvali e’lon qilinadi, hududiy bo‘limlar esa qo‘shimcha shartlar kutubxonalarini (LOS) yuritadi."
+   ],
+   "facts": [
+    [
+     "Chiqaruvchi",
+     "FHWA Federal Lands Highway (AQSh)"
+    ],
+    [
+     "Amaldagi nashr",
+     "FP-24 (2024)"
+    ],
+    [
+     "Narxi",
+     "bepul (PDF, Word)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FHWA — Standard Specifications (FP)",
+     "u": "https://highways.dot.gov/federal-lands/specs"
+    },
+    {
+     "t": "ROSA P — FP-24",
+     "u": "https://rosap.ntl.bts.gov/view/dot/77409"
+    }
+   ],
+   "tags": [
+    "FHWA",
+    "texnik shartlar",
+    "AQSh"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "rosa-p",
+   "title": "ROSA P — AQSh transport nashrlarining ochiq arxivi",
+   "cat": "org",
+   "ctry": "us",
+   "lead": "ROSA P (Repository & Open Science Access Portal) — AQSh Transport vazirligi Milliy transport kutubxonasining ochiq repozitoriysi.",
+   "body": [
+    "Repozitoriyda FHWA, NHTSA, universitet transport markazlari, shtat transport departamentlari va boshqa USDOT tuzilmalarining hisobotlari jamlanadi; ular bepul yuklab olinadi.",
+    "Har bir hujjatda nashr raqami, mualliflar, mavzu atamalari va havola beriladi; yangi qo‘shilganlar alohida ro‘yxatda ko‘rsatiladi.",
+    "Platformamiz har chorshanba ROSA P ning yangi hisobotlarini kuzatib, O‘zbekiston uchun foydalilarini katalogga qo‘shadi."
+   ],
+   "facts": [
+    [
+     "Egasi",
+     "USDOT, BTS Milliy transport kutubxonasi"
+    ],
+    [
+     "Narxi",
+     "bepul"
+    ]
+   ],
+   "src": [
+    {
+     "t": "ROSA P",
+     "u": "https://rosap.ntl.bts.gov/"
+    }
+   ],
+   "tags": [
+    "ROSA P",
+    "AQSh",
+    "ochiq repozitoriy"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "dubai-row",
+   "title": "Dubayda yo‘l mintaqasi (right of way) boshqaruvi",
+   "cat": "law",
+   "ctry": "ae",
+   "lead": "Dubayda yo‘l mintaqasi — yo‘l va uning atrofidagi muhandislik tarmoqlari, piyoda yo‘laklari va himoya zonalari — Yo‘llar va transport boshqarmasi (RTA) tomonidan qat’iy ruxsatnoma tizimi bilan boshqariladi.",
+   "body": [
+    "Asosiy hujjat — 2021-yilgi 4-son «Yo‘llarni tartibga solish to‘g‘risida»gi qonun; u 2002-yilgi qonun o‘rnini bosgan va RTA ga yo‘l mintaqasidagi har qanday ishga ruxsat berish vakolatini bergan.",
+    "Ijroiya kengashining 2021-yil 5-dekabrdagi 54-son qaroriga ko‘ra, ruxsatnoma yoki «e’tirozi yo‘q» xatisiz ish taqiqlanadi; favqulodda holatlarda davlat idoralari 24 soat ichida xabar beradi. Ruxsatnoma kamida 1000 dirham turadi va bir yilgacha amal qiladi.",
+    "2025-yilgi 273-son ma’muriy qaror bilan ijro qoidalari tasdiqlangan: ruxsatnomalar RTA elektron tizimi orqali beriladi, har bir ish turi uchun talablar tizimda ko‘rsatiladi."
+   ],
+   "facts": [
+    [
+     "Boshqaruvchi",
+     "RTA, Yo‘l harakati va yo‘llar agentligi"
+    ],
+    [
+     "Asosiy hujjatlar",
+     "Qonun 4/2021; IK qarori 54/2021; MQ 273/2025"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Dubay qonunchilik portali — 54/2021",
+     "u": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Executive%20Council%20Resolution%20No.%20(54)%20of%202021.html"
+    },
+    {
+     "t": "The National (2021)",
+     "u": "https://thenationalnews.com/uae/2021/12/05/dubai-authorities-reiterate-penalties-for-blocking-roads-and-unauthorised-works"
+    }
+   ],
+   "tags": [
+    "Dubay",
+    "yo‘l mintaqasi",
+    "ruxsatnoma",
+    "BAA"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "de-asphalt-regs",
+   "title": "Germaniyaning asfalt me’yorlari tizimi (TL va ZTV Asphalt-StB)",
+   "cat": "norm",
+   "ctry": "de",
+   "lead": "Germaniyada asfalt qoplamalar ikki asosiy hujjat bilan tartibga solinadi: materiallarni yetkazib berish shartlari (TL Asphalt-StB) va qurilish ishlarining shartnoma shartlari (ZTV Asphalt-StB).",
+   "body": [
+    "Ikkala hujjatni yo‘l va transport tadqiqot jamiyati FGSV ishlab chiqadi, Federal transport vazirligi esa ularni «Allgemeines Rundschreiben Straßenbau» (ARS) xatlari bilan federal yo‘llarga joriy etadi; yerlar o‘z buyruqlari bilan qabul qiladi.",
+    "2026-yilda 2007/2013-yilgi tahrirlar o‘rniga yangi nashrlar chiqdi: TL Asphalt-StB 26 va ikki qismli ZTV Asphalt-StB 26 (1-qism — yangi qurilish, 2-qism — mavjud qoplamalarni ta’mirlash).",
+    "Yangi tahrirning asosiy mavzulari — haroratni pasaytirilgan asfalt, aralashmalar va yaroqlilik sinovlariga yangi talablar, qayta ishlangan asfaltdan foydalanish. Hujjatlar FGSV nashriyotida pullik."
+   ],
+   "facts": [
+    [
+     "Ishlab chiquvchi",
+     "FGSV (Germaniya)"
+    ],
+    [
+     "Joriy etish",
+     "Federal ARS xatlari"
+    ],
+    [
+     "Amaldagi tahrir",
+     "TL/ZTV Asphalt-StB 26"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FGSV press-relizi (2026-04-23)",
+     "u": "https://www.fgsv.de/fileadmin/PRESSE/Pressemitteilungen/2026-04-23_TL_ZTV_Asphalt_StB_26.pdf"
+    },
+    {
+     "t": "FORUM Verlag — ZTV Asphalt 2026",
+     "u": "https://www.forum-verlag.com/fachwissen/bau-und-gebaeudemanagement/ztv-asphalt/"
+    }
+   ],
+   "tags": [
+    "FGSV",
+    "asfalt",
+    "Germaniya",
+    "me’yorlar"
+   ],
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "uz-road-law",
+   "title": "O‘zbekistonda «Avtomobil yo‘llari to‘g‘risida»gi qonunlar tarixi",
+   "cat": "law",
+   "ctry": "uz",
+   "lead": "Mustaqillik yillarida O‘zbekistonda avtomobil yo‘llari sohasini tartibga soluvchi uchta asosiy qonun qabul qilingan.",
+   "body": [
+    "Birinchisi — 1992-yil 3-iyuldagi 653-XII-son «Avtomobil yo‘llari to‘g‘risida»gi qonun; u 2007-yil oktabrda o‘z kuchini yo‘qotgan.",
+    "Ikkinchisi — 2007-yil 2-oktabrdagi O‘RQ-117-son qonun; u qariyb 19 yil amal qilgan.",
+    "Uchinchisi — 2026-yil 5-avgustdagi O‘RQ-1162-son yangi qonun: Qonunchilik palatasi uni 2025-yil 23-sentabrda qabul qilgan, Senat 2026-yil 7-aprelda ma’qullagan. Qonunning pullik yo‘llarga oid bobi e’lon qilingandan uch oy o‘tib kuchga kiradi."
+   ],
+   "facts": [
+    [
+     "Amaldagi qonun",
+     "O‘RQ-1162 (05.08.2026)"
+    ],
+    [
+     "Avvalgilari",
+     "653-XII (1992), O‘RQ-117 (2007)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "lex.uz — O‘RQ-1162",
+     "u": "https://lex.uz/mact/8380201"
+    },
+    {
+     "t": "lex.uz — 653-XII",
+     "u": "https://lex.uz/mact/36667"
+    }
+   ],
+   "tags": [
+    "qonun",
+    "O‘zbekiston",
+    "pullik yo‘llar"
+   ],
+   "updated": "2026-11-29"
+  }
+ ]
+}

@@ -1,0 +1,391 @@
+{
+ "updated": "2026-11-29",
+ "items": [
+  {
+   "id": "uz-qmq-30605-upd",
+   "date": "2026-11-01",
+   "kind": "updating",
+   "ctry": "uz",
+   "newCode": "QR 06.05 (tayyorlanmoqda)",
+   "newTitle": "Temir yo‘l, avtomobil yo‘li va gidrotexnika tunnellari; metropolitenlar",
+   "oldCode": "QMQ 3.06.05-98",
+   "what": [
+    "Yangi qurilish reglamenti QR 06.05 tayyorlanmoqda; u QMQ 3.06.05-98 o‘rnini bosadi.",
+    "Hozircha eski QMQ qo‘llanadi."
+   ],
+   "src": {
+    "t": "gov.uz/mc — ShNQ ro‘yxati",
+    "u": "https://gov.uz/ru/mc/pages/shaharsozlik-normalari-va-qoidalari"
+   },
+   "doc": "",
+   "norm": "qmq-3-06-05-98",
+   "yearOnly": true
+  },
+  {
+   "id": "uz-law-1162",
+   "date": "2026-08-05",
+   "kind": "replaced",
+   "ctry": "uz",
+   "newCode": "O‘RQ-1162 (05.08.2026)",
+   "newTitle": "«Avtomobil yo‘llari to‘g‘risida»gi Qonun",
+   "oldCode": "O‘RQ-117 (02.10.2007)",
+   "what": [
+    "2007-yilgi qonun yangi qonun bilan o‘z kuchini yo‘qotadi.",
+    "Qonunchilik palatasi 2025-yil 23-sentabrda qabul qilgan, Senat 2026-yil 7-aprelda ma’qullagan.",
+    "Pullik yo‘llarga oid bob qonun e’lon qilingandan uch oy o‘tib kuchga kiradi."
+   ],
+   "src": {
+    "t": "lex.uz",
+    "u": "https://lex.uz/mact/8380201"
+   },
+   "doc": "",
+   "norm": "law-zru-1162"
+  },
+  {
+   "id": "au-agpt02-52",
+   "date": "2026-07-14",
+   "kind": "replaced",
+   "ctry": "au",
+   "newCode": "Austroads AGPT02-26 (5.2-tahrir)",
+   "newTitle": "Qoplamalar texnologiyasi qo‘llanmasi, 2-qism: to‘shamani konstruktiv loyihalash",
+   "oldCode": "AGPT02-24 (4.4-tahrir)",
+   "what": [
+    "5-nashrga 2017-yildan keyingi tadqiqot natijalari kiritilgan; 5.0-tahrir 2025-yilda, 5.2-tahrir 2026-yil 14-iyulda chiqqan.",
+    "PDF bepul."
+   ],
+   "src": {
+    "t": "Austroads",
+    "u": "https://austroads.gov.au/publications/pavement/agpt02"
+   },
+   "doc": "a20261129-11",
+   "norm": ""
+  },
+  {
+   "id": "de-ztv-asphalt-26",
+   "date": "2026-04-30",
+   "kind": "replaced",
+   "ctry": "de",
+   "newCode": "ZTV Asphalt-StB 26 (1- va 2-qism)",
+   "newTitle": "Asfalt qoplamalar qurilishining qo‘shimcha shartnoma shartlari",
+   "oldCode": "ZTV Asphalt-StB 07/13; ZTV BEA-StB 09/13",
+   "what": [
+    "Endi ikki qism: 1-qism — yangi qurilish (ARS 07/2026), 2-qism — mavjud qoplamalarni ta’mirlash (ARS 11/2026, 30.04.2026).",
+    "Asosiy yangiliklar: haroratni pasaytirilgan asfalt, aralashma va yaroqlilik sinovlariga yangi talablar, qayta ishlangan asfaltdan foydalanish qoidalari."
+   ],
+   "src": {
+    "t": "FORUM Verlag",
+    "u": "https://www.forum-verlag.com/fachwissen/bau-und-gebaeudemanagement/ztv-asphalt/"
+   },
+   "doc": "a20261129-38",
+   "norm": ""
+  },
+  {
+   "id": "de-tl-asphalt-26",
+   "date": "2026-04-23",
+   "kind": "replaced",
+   "ctry": "de",
+   "newCode": "TL Asphalt-StB 26",
+   "newTitle": "Asfalt aralashmalarini yetkazib berishning texnik shartlari",
+   "oldCode": "TL Asphalt-StB 07/13",
+   "what": [
+    "2026-yil 23-aprelda Kyolnda 400 dan ortiq mutaxassis ishtirokidagi kolloqviumda taqdim etilgan.",
+    "To‘liq matn FGSV nashriyotida (pullik)."
+   ],
+   "src": {
+    "t": "FGSV press-relizi",
+    "u": "https://www.fgsv.de/fileadmin/PRESSE/Pressemitteilungen/2026-04-23_TL_ZTV_Asphalt_StB_26.pdf"
+   },
+   "doc": "a20261129-37",
+   "norm": ""
+  },
+  {
+   "id": "ru-52056-2025",
+   "date": "2026-04-01",
+   "kind": "replaced",
+   "ctry": "ru",
+   "newCode": "ГОСТ Р 52056-2025",
+   "newTitle": "Polimer-bitum bog‘lovchilar (SBS asosida). Texnik shartlar",
+   "oldCode": "ГОСТ Р 52056-2003",
+   "what": [
+    "Rosstandartning 2025-yil 8-oktabrdagi 1166-st buyrug‘i bilan tasdiqlangan.",
+    "2026-yil 1-apreldan amalda, muddatidan oldin qo‘llash ruxsat etilgan."
+   ],
+   "src": {
+    "t": "meganorm.ru",
+    "u": "https://meganorm.ru/mega_doc/norm_update_01012026/gost-r_gosudarstvennyj-standart/0/gost_r_52056-2025_natsionalnyy_standart_rossiyskoy.html"
+   },
+   "doc": "a20261129-27",
+   "norm": ""
+  },
+  {
+   "id": "ru-72576-2026",
+   "date": "2026-03-05",
+   "kind": "replaced",
+   "ctry": "ru",
+   "newCode": "ГОСТ Р 72576-2026",
+   "newTitle": "Avtomatik vazn va gabarit nazorati punktlari. Loyihalash talablari",
+   "oldCode": "ПНСТ 663-2022",
+   "what": [
+    "Vaqtinchalik standart PNST 663-2022 doimiy milliy standartga aylantirildi.",
+    "Rosstandartning 2026-yil 5-martdagi 197-st buyrug‘i bilan tasdiqlangan."
+   ],
+   "src": {
+    "t": "meganorm.ru (PDF)",
+    "u": "https://meganorm.ru/Data/871/87159.pdf"
+   },
+   "doc": "a20261126-03",
+   "norm": ""
+  },
+  {
+   "id": "ru-72001-2025",
+   "date": "2025-05-01",
+   "kind": "replaced",
+   "ctry": "ru",
+   "newCode": "ГОСТ Р 72001-2025",
+   "newTitle": "Geosintetik materiallar. Umumiy texnik shartlar",
+   "oldCode": "ПНСТ 503-2020",
+   "what": [
+    "Vaqtinchalik PNST 503-2020 o‘rniga doimiy standart.",
+    "Rosstandartning 2025-yil 26-martdagi 220-st buyrug‘i bilan tasdiqlangan, 2025-yil 1-maydan amalda."
+   ],
+   "src": {
+    "t": "base.garant.ru",
+    "u": "https://base.garant.ru/411824866/"
+   },
+   "doc": "a20261126-07",
+   "norm": ""
+  },
+  {
+   "id": "ru-52766-izm3",
+   "date": "2025-01-01",
+   "kind": "amended",
+   "ctry": "ru",
+   "newCode": "ГОСТ Р 52766-2007 (3-son o‘zgartirish)",
+   "newTitle": "Yo‘l jihozlash elementlari. Umumiy talablar",
+   "oldCode": "",
+   "what": [
+    "I toifali yo‘llarning pullik uchastkalarida harakat jadalligidan qat’i nazar doimiy elektr yoritish majburiy bo‘ldi.",
+    "Kesishmalar, tutashmalar, ko‘priklar va tunnellarni yoritish talablari aniqlashtirildi.",
+    "Rosstandartning 2024-yil 11-noyabrdagi 1633-st buyrug‘i; 2025-yil 1-yanvardan amalda."
+   ],
+   "src": {
+    "t": "ROSDORNII",
+    "u": "https://rosdornii.ru/press-center/news/novosti/aktualizirovany-trebovaniya-k-elementam-obustroystva-avtomobilnykh-dorog-obshchego-polzovaniya-/"
+   },
+   "doc": "a20261129-26",
+   "norm": ""
+  },
+  {
+   "id": "uz-shnq-20502-23",
+   "date": "2024-10-14",
+   "kind": "replaced",
+   "ctry": "uz",
+   "newCode": "ShNQ 2.05.02-23",
+   "newTitle": "Avtomobil yo‘llari. Loyihalash talablari",
+   "oldCode": "ShNQ 2.05.02-07",
+   "what": [
+    "Qurilish vazirligining 2024-yil 23-avgustdagi 01/2-61-son buyrug‘i bilan tasdiqlangan.",
+    "2024-yil 14-oktabrdan kuchga kirgan; 2.05.02-07 TMSITI amaldagi reyestridan chiqarilgan."
+   ],
+   "src": {
+    "t": "tmsiti.uz — ShNQ",
+    "u": "https://www.tmsiti.uz/shnq"
+   },
+   "doc": "",
+   "norm": "tms-shnq-230"
+  },
+  {
+   "id": "uz-qr-0604-23",
+   "date": "2024-09-20",
+   "kind": "replaced",
+   "ctry": "uz",
+   "newCode": "QR 06.04-23",
+   "newTitle": "Ko‘priklar va quvurlar (ishlarni bajarish va qabul qilish)",
+   "oldCode": "ShNQ 3.06.04-14",
+   "what": [
+    "Vazirning 2024-yil 20-sentabrdagi 228-son buyrug‘i bilan tasdiqlangan.",
+    "ShNQ 3.06.04-14 o‘z kuchini yo‘qotgan."
+   ],
+   "src": {
+    "t": "Me’yorlar reyestri (tmsiti.uz)",
+    "u": "https://www.tmsiti.uz/shnq"
+   },
+   "doc": "",
+   "norm": "shnq-3-06-04-19"
+  },
+  {
+   "id": "uz-shnq-20503-22-a",
+   "date": "2024-01-23",
+   "kind": "amended",
+   "ctry": "uz",
+   "newCode": "ShNQ 2.05.03-22",
+   "newTitle": "Ko‘priklar va quvurlar",
+   "oldCode": "",
+   "what": [
+    "Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 23-yanvardagi 17-son buyrug‘i bilan 5¹-bob qo‘shilgan.",
+    "Hujjat o‘zgartirish bilan amalda."
+   ],
+   "src": {
+    "t": "lex.uz",
+    "u": "https://lex.uz/docs/6794603"
+   },
+   "doc": "",
+   "norm": "ayn-4"
+  },
+  {
+   "id": "uz-qr-0603-23",
+   "date": "2024-01-05",
+   "kind": "replaced",
+   "ctry": "uz",
+   "newCode": "QR 06.03-23",
+   "newTitle": "Avtomobil yo‘llari (ishlarni bajarish va qabul qilish)",
+   "oldCode": "ShNQ 3.06.03-08",
+   "what": [
+    "Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 5-yanvardagi 2-son buyrug‘i bilan tasdiqlangan.",
+    "ShNQ 3.06.03-08 shu buyruq bilan o‘z kuchini yo‘qotgan."
+   ],
+   "src": {
+    "t": "Me’yorlar reyestri (tmsiti.uz)",
+    "u": "https://www.tmsiti.uz/shnq"
+   },
+   "doc": "",
+   "norm": "shnq-3-06-03-08"
+  },
+  {
+   "id": "us-fp24",
+   "date": "2024-01-01",
+   "kind": "replaced",
+   "ctry": "us",
+   "newCode": "FP-24",
+   "newTitle": "Federal avtomagistral loyihalarida yo‘l va ko‘prik qurilishining standart texnik shartlari",
+   "oldCode": "FP-14",
+   "what": [
+    "Shartnomada ko‘rsatilsa, barcha tomonlar uchun majburiy bo‘ladi.",
+    "FP-14 bilan bo‘limma-bo‘lim taqqoslash jadvali va tuzatishlar ro‘yxati (2026) e’lon qilingan."
+   ],
+   "src": {
+    "t": "FHWA Federal Lands",
+    "u": "https://highways.dot.gov/federal-lands/specs"
+   },
+   "doc": "a20261129-01",
+   "norm": "",
+   "yearOnly": true
+  },
+  {
+   "id": "us-lrfd10",
+   "date": "2024-01-01",
+   "kind": "replaced",
+   "ctry": "us",
+   "newCode": "AASHTO LRFD BDS, 10-nashr",
+   "newTitle": "Ko‘priklarni LRFD usulida loyihalash spetsifikatsiyalari",
+   "oldCode": "9-nashr (2020)",
+   "what": [
+    "Endi har 3 yilda yangilanadi: 8-nashr 2017, 9-nashr 2020, 10-nashr 2024.",
+    "FHWA uni federal talablarga (23 CFR 625.4) havola orqali kiritgan."
+   ],
+   "src": {
+    "t": "FHWA (23 CFR 625.4 yangilanishi)",
+    "u": "https://highways.dot.gov/media/180151"
+   },
+   "doc": "a20261129-45",
+   "norm": "",
+   "yearOnly": true
+  },
+  {
+   "id": "uz-qr-0607-23",
+   "date": "2023-12-22",
+   "kind": "replaced",
+   "ctry": "uz",
+   "newCode": "QR 06.07-23",
+   "newTitle": "Qalqon usulida kollektor tunnellari bo‘yicha ishlarni bajarish va qabul qilish",
+   "oldCode": "QMQ 3.06.09-98",
+   "what": [
+    "Vazirning 2023-yil 22-dekabrdagi 446-son buyrug‘i bilan tasdiqlangan.",
+    "QMQ 3.06.09-98 o‘z kuchini yo‘qotgan."
+   ],
+   "src": {
+    "t": "Me’yorlar reyestri (tmsiti.uz)",
+    "u": "https://www.tmsiti.uz/shnq"
+   },
+   "doc": "",
+   "norm": "qmq-3-06-09-98"
+  },
+  {
+   "id": "uz-qr-0606-23",
+   "date": "2023-10-31",
+   "kind": "replaced",
+   "ctry": "uz",
+   "newCode": "QR 06.06-23",
+   "newTitle": "Aerodromlar (ishlarni bajarish)",
+   "oldCode": "ShNQ 3.06.06-07",
+   "what": [
+    "Vazirning 2023-yil 31-oktabrdagi 352-son buyrug‘i bilan tasdiqlangan.",
+    "ShNQ 3.06.06-07 o‘z kuchini yo‘qotgan."
+   ],
+   "src": {
+    "t": "Me’yorlar reyestri (tmsiti.uz)",
+    "u": "https://www.tmsiti.uz/shnq"
+   },
+   "doc": "",
+   "norm": "shnq-3-06-06-07"
+  },
+  {
+   "id": "uz-srn-2023",
+   "date": "2023-01-01",
+   "kind": "amended",
+   "ctry": "uz",
+   "newCode": "SRN 4.02.xx (Smeta-resurs normalari)",
+   "newTitle": "Smeta-resurs normalarining majburiyligi bekor qilindi",
+   "oldCode": "ShNQ 4.02.xx",
+   "what": [
+    "Vazirlar Mahkamasining 2022-yil 6-oktabrdagi 577-son qarori bilan 2023-yil 1-yanvardan smeta-resurs normalarining majburiyligi bekor qilingan.",
+    "Ular tavsiyaviy hujjat sifatida qo‘llanadi."
+   ],
+   "src": {
+    "t": "tmsiti.uz — Smeta-resurs normalari",
+    "u": "https://www.tmsiti.uz/shnq"
+   },
+   "doc": "",
+   "norm": "tms-srn-18"
+  },
+  {
+   "id": "ae-ecr54",
+   "date": "2021-12-05",
+   "kind": "replaced",
+   "ctry": "ae",
+   "newCode": "Dubay IK qarori 54/2021",
+   "newTitle": "Yo‘l mintaqasidagi ishlarni tartibga solish",
+   "oldCode": "2009-yil 4-son reglament",
+   "what": [
+    "Ruxsatnoma yoki NOC siz ish taqiqlanadi; favqulodda holatda 24 soat ichida xabar berish.",
+    "Ruxsatnoma kamida 1000 dirham, bir yilgacha; yo‘l mintaqasida qoldirilgan avtomobil evakuatsiya qilinadi."
+   ],
+   "src": {
+    "t": "Dubay qonunchilik portali",
+    "u": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Executive%20Council%20Resolution%20No.%20(54)%20of%202021.html"
+   },
+   "doc": "a20261129-03",
+   "norm": ""
+  },
+  {
+   "id": "ae-law4-2021",
+   "date": "2021-01-01",
+   "kind": "replaced",
+   "ctry": "ae",
+   "newCode": "Dubay qonuni 4/2021",
+   "newTitle": "Dubay amirligida yo‘llarni tartibga solish",
+   "oldCode": "2002-yil 7-son qonun",
+   "what": [
+    "RTA ga yo‘l mintaqasidagi ishlarga ruxsatnoma berish vakolati berildi.",
+    "Erkin zonalar bilan muvofiqlashtirish tartibi kiritildi (JAFZA bilan kelishuv — 2026-yil iyun)."
+   ],
+   "src": {
+    "t": "Dubay qonunchilik portali",
+    "u": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Law%20No.%20(4)%20of%202021%20Regulating%20Roads.html"
+   },
+   "doc": "a20261129-02",
+   "norm": "",
+   "yearOnly": true
+  }
+ ]
+}
