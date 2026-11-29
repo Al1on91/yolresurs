@@ -20610,5 +20610,846 @@
   "fileSize": 0,
   "createdAt": 1795932527884,
   "updatedAt": 1795932527884
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 71999-2025. Дороги автомобильные общего пользования. Линии связи. Требования к размещению",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "aloqa liniyalari",
+   "yo‘l mintaqasi",
+   "линии связи",
+   "ГОСТ Р"
+  ],
+  "abs": "Стандарт введен впервые приказом Росстандарта от 26.03.2025 № 218-ст и действует с 1 мая 2025 г. Устанавливает требования к размещению линий связи в границах полосы отвода и придорожных полос автомобильных дорог общего пользования.",
+  "link": "https://base.garant.ru/411813582/",
+  "tr": {
+   "uz": {
+    "t": "Umumiy foydalanishdagi avtomobil yo‘llari. Aloqa liniyalari. Joylashtirishga qo‘yiladigan talablar (GOST R 71999-2025)",
+    "ab": "Rossiyada birinchi marta qabul qilingan standart: Rosstandartning 2025-yil 26-martdagi 218-st buyrug‘i bilan tasdiqlangan, 2025-yil 1-maydan amalda. Avtomobil yo‘lining yo‘l mintaqasi va yo‘l bo‘yi polosalarida aloqa liniyalari (kabel, optik tolali tarmoqlar)ni joylashtirish talablarini belgilaydi. O‘zbekistonda yo‘l bo‘ylab optik tolali tarmoq va ITS uchun kabel yotqizishni me’yorlashda namuna bo‘ladi."
+   }
+  },
+  "id": "a20261129-22",
+  "ident": "YR-20261129-22",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180862,
+  "updatedAt": 1795950180862
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 72001-2025. Дороги автомобильные общего пользования. Материалы геосинтетические. Общие технические условия",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "geosintetik",
+   "geotekstil",
+   "georeshetka",
+   "геосинтетика"
+  ],
+  "abs": "Утвержден приказом Росстандарта от 26.03.2025 № 220-ст, действует с 1 мая 2025 г. и заменяет предварительный стандарт ПНСТ 503-2020. Устанавливает общие технические условия на геосинтетические материалы для дорожного строительства.",
+  "link": "https://base.garant.ru/411824866/",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari. Geosintetik materiallar. Umumiy texnik shartlar (GOST R 72001-2025)",
+    "ab": "Rosstandartning 2025-yil 26-martdagi 220-st buyrug‘i bilan tasdiqlangan, 2025-yil 1-maydan amalda; avvalgi vaqtinchalik standart PNST 503-2020 o‘rnini bosgan. Yo‘l qurilishida ishlatiladigan geotekstil, georeshetka, geomembrana kabi geosintetik materiallarga umumiy texnik talablarni belgilaydi. O‘zbekistonda geosintetiklardan foydalanish ko‘paymoqda — sifat talablarini solishtirish uchun muhim."
+   }
+  },
+  "id": "a20261129-23",
+  "ident": "YR-20261129-23",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180863,
+  "updatedAt": 1795950180863
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 72245-2025. Дороги автомобильные общего пользования. Ворота габаритные. Общие требования",
+  "authors": [
+   "Rosstandart",
+   "FAU «ROSDORNII»"
+  ],
+  "kw": [
+   "gabarit darvozasi",
+   "yo‘l o‘tkazgich",
+   "габаритные ворота"
+  ],
+  "abs": "Разработан ФАУ «РОСДОРНИИ», утвержден приказом Росстандарта от 28.08.2025 № 943-ст и введен в действие с 1 ноября 2025 г. Устанавливает общие требования к габаритным воротам, ограничивающим проезд транспортных средств по высоте и ширине.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01112025/gost-r_gosudarstvennyj-standart/0/gost_r_72245-2025_natsionalnyy_standart_rossiyskoy.html",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari. Gabarit darvozalari. Umumiy talablar (GOST R 72245-2025)",
+    "ab": "ROSDORNII ishlab chiqqan, Rosstandartning 2025-yil 28-avgustdagi 943-st buyrug‘i bilan tasdiqlangan, 2025-yil 1-noyabrdan amalda. Ko‘prik va yo‘l o‘tkazgichlarni balandligi yoki kengligi oshgan transportdan himoya qiluvchi gabarit darvozalariga talablarni belgilaydi. O‘zbekistonda yo‘l o‘tkazgichlarga yuk mashinalari urilishining oldini olish uchun foydali."
+   }
+  },
+  "id": "a20261129-24",
+  "ident": "YR-20261129-24",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180864,
+  "updatedAt": 1795950180864
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 72316-2025. Дороги автомобильные общего пользования. Земляное полотно. Георадиолокационные методы обследования",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "georadar",
+   "yer polotnosi",
+   "buzmasdan nazorat",
+   "георадар",
+   "NDT"
+  ],
+  "abs": "Новый национальный стандарт вступил в силу 1 декабря 2025 г. При его разработке выполнена программа экспериментов на строящихся дорогах; отработаны подходы сплошного непрерывного неразрушающего контроля основания и каждого слоя грунта, апробированные на объектах Росавтодора в центральном регионе, Поволжье и на Урале.",
+  "link": "https://rosdornii.ru/press-center/press/smi/rosavtodor-odna-iz-klyuchevykh-tseley-vnedreniya-innovatsiy-prodlit-srok-sluzhby-avtomobilnykh-dorog/",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari. Yer polotnosi. Georadiolokatsion tekshirish usullari (GOST R 72316-2025)",
+    "ab": "2025-yil 1-dekabrdan amalda. Yer polotnosi va asos gruntining har bir qatlamini georadar yordamida uzluksiz, buzmasdan nazorat qilish usullarini belgilaydi. Standart Rosavtodorning markaziy hudud, Volgabo‘yi va Uraldagi qurilish obyektlarida sinovdan o‘tkazilgan. O‘zbekistonda yer polotnosi sifatini nazorat qilish va zich bo‘lmagan joylarni topishda zamonaviy usul sifatida muhim."
+   }
+  },
+  "id": "a20261129-25",
+  "ident": "YR-20261129-25",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180865,
+  "updatedAt": 1795950180865
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "Изменение № 3 ГОСТ Р 52766-2007. Дороги автомобильные общего пользования. Элементы обустройства. Общие требования",
+  "authors": [
+   "Rosstandart",
+   "FAU «ROSDORNII»"
+  ],
+  "kw": [
+   "yoritish",
+   "pullik yo‘l",
+   "yo‘l jihozlari",
+   "освещение"
+  ],
+  "abs": "Изменение разработано ФАУ «РОСДОРНИИ», утверждено приказом Росстандарта № 1633-ст от 11.11.2024 и действует с 01.01.2025. Устанавливает обязательность стационарного электрического освещения на платных участках дорог I категории независимо от интенсивности движения и уточняет требования к освещению пересечений, примыканий, мостов и тоннелей.",
+  "link": "https://rosdornii.ru/press-center/news/novosti/aktualizirovany-trebovaniya-k-elementam-obustroystva-avtomobilnykh-dorog-obshchego-polzovaniya-/",
+  "tr": {
+   "uz": {
+    "t": "GOST R 52766-2007 «Yo‘l jihozlash elementlari» ga 3-son o‘zgartirish",
+    "ab": "ROSDORNII ishlab chiqqan, Rosstandartning 2024-yil 11-noyabrdagi 1633-st buyrug‘i bilan tasdiqlangan, 2025-yil 1-yanvardan amalda. I toifali yo‘llarning pullik uchastkalarida harakat jadalligidan qat’i nazar doimiy elektr yoritishni majburiy qiladi; kesishmalar, tutashmalar, ko‘priklar va tunnellarni yoritish talablarini aniqlashtiradi. O‘zbekistonda pullik yo‘llar tarmog‘i rivojlanayotgani uchun bevosita dolzarb."
+   }
+  },
+  "id": "a20261129-26",
+  "ident": "YR-20261129-26",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180866,
+  "updatedAt": 1795950180866
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 52056-2025. Дороги автомобильные общего пользования. Вяжущие полимерно-битумные дорожные на основе блоксополимеров типа стирол-бутадиен-стирол. Технические условия",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "polimer-bitum bog‘lovchi",
+   "PBV",
+   "SBS",
+   "bitum",
+   "ПБВ"
+  ],
+  "abs": "Утвержден приказом Росстандарта от 08.10.2025 № 1166-ст, вводится в действие с 01.04.2026 с правом досрочного применения и заменяет ГОСТ Р 52056-2003. Устанавливает технические условия на полимерно-битумные вяжущие на основе СБС-полимеров.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01012026/gost-r_gosudarstvennyj-standart/0/gost_r_52056-2025_natsionalnyy_standart_rossiyskoy.html",
+  "tr": {
+   "uz": {
+    "t": "SBS polimerlari asosidagi polimer-bitum bog‘lovchilar. Texnik shartlar (GOST R 52056-2025)",
+    "ab": "Rosstandartning 2025-yil 8-oktabrdagi 1166-st buyrug‘i bilan tasdiqlangan; 2026-yil 1-apreldan amalda (muddatidan oldin qo‘llash ruxsat etilgan), 2003-yilgi tahrir o‘rnini bosgan. SBS (stirol-butadien-stirol) polimeri bilan modifikatsiyalangan yo‘l bitumiga texnik talablarni belgilaydi. Issiq iqlimda iz hosil bo‘lishiga chidamli asfalt uchun PBV ishlatayotgan O‘zbekiston uchun asosiy taqqoslash hujjati."
+   }
+  },
+  "id": "a20261129-27",
+  "ident": "YR-20261129-27",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180867,
+  "updatedAt": 1795950180867
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ПНСТ 997-2025. Дороги автомобильные общего пользования. Регламенты технологические. Содержание, правила разработки и утверждения",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "texnologik reglament",
+   "yo‘l ishlari",
+   "ПНСТ"
+  ],
+  "abs": "Предварительный национальный стандарт утвержден приказом Росстандарта от 06.03.2025 № 4-пнст и действует с 01.05.2025 до 01.05.2028. Определяет содержание технологических регламентов на дорожные работы и порядок их разработки и утверждения.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_31052025/list_forma/0/pnst_997-2025_predvaritelnyy_natsionalnyy_standart.html",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari. Texnologik reglamentlar: tarkibi, ishlab chiqish va tasdiqlash qoidalari (PNST 997-2025)",
+    "ab": "Vaqtinchalik milliy standart: 2025-yil 1-maydan 2028-yil 1-maygacha amalda. Yo‘l ishlari uchun texnologik reglament (ish texnologiyasi bayoni) qanday tuzilishi, nimalarni o‘z ichiga olishi va qanday tasdiqlanishini belgilaydi. O‘zbekistonda pudratchilarning texnologik kartalarini tartibga solishda namuna."
+   }
+  },
+  "id": "a20261129-28",
+  "ident": "YR-20261129-28",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180868,
+  "updatedAt": 1795950180868
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "title": "ГОСТ Р 72576-2026. Дороги автомобильные общего пользования. Пункты весового и габаритного контроля транспортных средств автоматические. Требования к проектированию",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "vazn nazorati",
+   "WIM",
+   "AVGK",
+   "ortiqcha yuk",
+   "АПВГК"
+  ],
+  "abs": "Утвержден приказом Росстандарта от 5 марта 2026 г. № 197-ст, введен впервые и действует взамен ПНСТ 663-2022. Устанавливает требования к проектированию автоматических пунктов весового и габаритного контроля (АПВГК) на автомобильных дорогах.",
+  "link": "https://meganorm.ru/Data/871/87159.pdf",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari. Transport vositalarini avtomatik vazn va gabarit nazorati punktlari. Loyihalash talablari (GOST R 72576-2026)",
+    "ab": "Rosstandartning 2026-yil 5-martdagi 197-st buyrug‘i bilan tasdiqlangan, PNST 663-2022 o‘rnini bosgan. Harakatda tortish (WIM) asosidagi avtomatik vazn va gabarit nazorati punktlarini loyihalash talablarini belgilaydi. O‘zbekistonda o‘ta og‘ir yuk mashinalari yo‘llarni tez buzayotgani sababli bu tizimlarni joriy etishda bevosita kerakli hujjat."
+   }
+  },
+  "id": "a20261129-29",
+  "ident": "YR-20261129-29",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180869,
+  "updatedAt": 1795950180869
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ПНСТ 1051-2026. Дороги автомобильные общего пользования. Цифровая модель. Правила векторизации и графического представления",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "raqamli model",
+   "BIM",
+   "raqamlashtirish",
+   "цифровая модель"
+  ],
+  "abs": "Предварительный национальный стандарт утвержден приказом Росстандарта от 05.03.2026 № 8-пнст, действует с 1 апреля 2026 г. до 1 апреля 2029 г.; внесен ТК 418 «Дорожное хозяйство». Устанавливает правила векторизации и графического представления цифровой модели автомобильной дороги.",
+  "link": "https://pravo.ppt.ru/prikaz/rosstandart/n-8-pnst-329257",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari. Raqamli model. Vektorlash va grafik tasvirlash qoidalari (PNST 1051-2026)",
+    "ab": "Vaqtinchalik standart, 2026-yil 1-apreldan 2029-yil 1-aprelgacha amalda. Yo‘lning raqamli modelini (elementlar, belgilar, chiziqlar) vektor ko‘rinishda qanday tuzish va grafik tasvirlashni belgilaydi. O‘zbekistonda yo‘llarni raqamlashtirish va BIM joriy etishda foydali."
+   }
+  },
+  "id": "a20261129-30",
+  "ident": "YR-20261129-30",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180870,
+  "updatedAt": 1795950180870
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ПНСТ 1052-2026. Дороги автомобильные общего пользования. Нежесткие дорожные одежды. Метод безостановочного определения упругого прогиба",
+  "authors": [
+   "Rosstandart",
+   "FAU «ROSDORNII»"
+  ],
+  "kw": [
+   "elastik egilish",
+   "diagnostika",
+   "yo‘l to‘shamasi",
+   "прогиб"
+  ],
+  "abs": "Предварительный национальный стандарт, введен в действие с 1 мая 2026 г. Устанавливает метод определения упругого прогиба нежестких дорожных одежд без остановки измерительного средства (в потоке движения); окончательная редакция подготовлена ФАУ «РОСДОРНИИ» в 2025 г.",
+  "link": "https://pravo.ppt.ru/prikaz/rosstandart/n-9-pnst-329245",
+  "tr": {
+   "uz": {
+    "t": "Egiluvchan yo‘l to‘shamalari. Elastik egilishni to‘xtovsiz aniqlash usuli (PNST 1052-2026)",
+    "ab": "2026-yil 1-maydan amalda bo‘lgan vaqtinchalik standart. Asfalt qoplamali yo‘lning elastik egilishini o‘lchash avtomobilini to‘xtatmasdan, harakat oqimida aniqlash usulini belgilaydi. O‘zbekistonda yo‘llarni diagnostika qilishni tezlashtirish uchun istiqbolli usul."
+   }
+  },
+  "id": "a20261129-31",
+  "ident": "YR-20261129-31",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180871,
+  "updatedAt": 1795950180871
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 72831-2026. Дороги автомобильные временные. Правила проектирования",
+  "authors": [
+   "Rosstandart"
+  ],
+  "kw": [
+   "vaqtinchalik yo‘l",
+   "loyihalash",
+   "временные дороги"
+  ],
+  "abs": "Утвержден приказом Росстандарта от 20 августа 2026 г. № 1006-ст, введен впервые, действует с 1 октября 2026 г. Устанавливает правила проектирования временных автомобильных дорог, в том числе подлежащих переводу в дороги общего пользования.",
+  "link": "https://legalacts.ru/doc/prikaz-rosstandarta-ot-20082026-n-1006-st-ob-utverzhdenii-natsionalnogo/",
+  "tr": {
+   "uz": {
+    "t": "Vaqtinchalik avtomobil yo‘llari. Loyihalash qoidalari (GOST R 72831-2026)",
+    "ab": "Rosstandartning 2026-yil 20-avgustdagi 1006-st buyrug‘i bilan tasdiqlangan, 2026-yil 1-oktabrdan amalda, birinchi marta qabul qilingan. Qurilish, kon va boshqa obyektlarga xizmat qiluvchi vaqtinchalik yo‘llarni, shu jumladan keyin umumiy foydalanishga o‘tkaziladiganlarini loyihalash qoidalarini belgilaydi. O‘zbekistonda yirik qurilishlar uchun vaqtinchalik yo‘llarni me’yorlashda kerakli."
+   }
+  },
+  "id": "a20261129-32",
+  "ident": "YR-20261129-32",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180872,
+  "updatedAt": 1795950180872
+ },
+ {
+  "org": "Rosstandart / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ГОСТ Р 72912-2026. Дороги автомобильные и улицы. Остановочные пункты маршрутных транспортных средств. Общие требования",
+  "authors": [
+   "Rosstandart",
+   "FAU «ROSDORNII»"
+  ],
+  "kw": [
+   "avtobus bekati",
+   "jamoat transporti",
+   "TR TS 014/2011",
+   "остановочные пункты"
+  ],
+  "abs": "Разработан ФАУ «РОСДОРНИИ» по заданию Росавтодора, утвержден приказом Росстандарта от 5 октября 2026 г. № 1269-ст и вступает в силу с 10 ноября 2026 г. Обеспечивает требования ТР ТС 014/2011 «Безопасность автомобильных дорог»: правила безопасного размещения остановок и требования к их доступности и удобству.",
+  "link": "https://www.akm.ru/press/v_rossii_utverdili_novye_pravila_dlya_ostanovok_obshchestvennogo_transporta/?sphrase_id=1194219",
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari va ko‘chalar. Yo‘nalishli transport bekatlari. Umumiy talablar (GOST R 72912-2026)",
+    "ab": "ROSDORNII Rosavtodor topshirig‘i bilan ishlab chiqqan; 2026-yil 10-noyabrdan amalda. Avtobus bekatlarini xavfsiz joylashtirish, ularning qulayligi va imkoniyati cheklangan yo‘lovchilar uchun foydalanish talablarini belgilaydi; Bojxona ittifoqining TR TS 014/2011 «Avtomobil yo‘llari xavfsizligi» reglamentini ta’minlaydi. O‘zbekiston ham EAEU tajribasini kuzatib boradi — bekatlarni loyihalashda bevosita foydali."
+   }
+  },
+  "id": "a20261129-33",
+  "ident": "YR-20261129-33",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180873,
+  "updatedAt": 1795950180873
+ },
+ {
+  "org": "ROSDORNII (Rossiya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "title": "ФАУ «РОСДОРНИИ». Итоги года 2025",
+  "authors": [
+   "FAU «ROSDORNII»"
+  ],
+  "kw": [
+   "ROSDORNII",
+   "SKDF",
+   "texnologiyalar reyestri",
+   "yillik hisobot",
+   "итоги года"
+  ],
+  "abs": "Итоги работы института за 2025 г.: введены ГОСТ Р 71999-2025, ГОСТ Р 72245-2025, ГОСТ Р 72316-2025, разработано 16 проектов национальных стандартов. В ФГИС СКДФ более 39 тыс. пользователей и около 1,05 млн утвержденных паспортов дорог; Реестр новых и наилучших технологий содержит 68 технологий, 425 материалов и 84 конструкции; в 2024 г. использовано около 5,66 млн т вторичных ресурсов на 904 объектах.",
+  "link": "https://rosdornii.ru/press-center/itogi-goda/2025/",
+  "tr": {
+   "uz": {
+    "t": "ROSDORNII ning 2025-yil yakunlari",
+    "ab": "Rossiya yo‘l ilmiy-tadqiqot institutining yillik natijalari: 2025-yilda 3 ta yangi GOST R kuchga kirgan, 16 ta standart loyihasi tayyorlangan. Yo‘l fondi nazorati tizimi (SKDF)da 39 mingdan ortiq foydalanuvchi va 1,05 mln ga yaqin yo‘l pasporti; yangi va ilg‘or texnologiyalar reyestrida 68 texnologiya, 425 material, 84 konstruksiya; 2024-yilda 904 obyektda 5,66 mln t ikkilamchi material ishlatilgan. O‘zbekistondagi Avtomobil yo‘llari ilmiy-tadqiqot instituti uchun faoliyat yo‘nalishlarini solishtirishda yaxshi namuna."
+   }
+  },
+  "id": "a20261129-34",
+  "ident": "YR-20261129-34",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180874,
+  "updatedAt": 1795950180874
+ },
+ {
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "BASt Annual Report 2025 (Berichte der BASt, Reihe A, Heft 54e)",
+  "authors": [
+   "Bundesanstalt für Straßen- und Verkehrswesen"
+  ],
+  "kw": [
+   "BASt",
+   "yillik hisobot",
+   "yo‘l tadqiqotlari",
+   "Germaniya"
+  ],
+  "abs": "English edition of the annual activity report of the German Federal Highway and Transport Research Institute, published on 20 June 2026 in the BASt report series A (No. 54e). It covers road construction, transport infrastructure, safety, digitalisation, intelligent transport systems, automated and connected driving, energy and environment, and marks the institute's 75 years (1951–2026). A German edition (Jahresbericht 2025, Heft A54) is also available as a free PDF.",
+  "link": "https://bast.opus.hbz-nrw.de/frontdoor/index/index/docId/3331",
+  "tr": {
+   "uz": {
+    "t": "Germaniya Federal yo‘l va transport tadqiqot instituti (BASt) — 2025-yil faoliyat hisoboti",
+    "ab": "BASt ning 2026-yil 20-iyunda chiqqan inglizcha yillik hisoboti (nemischasi ham bepul PDF): yo‘l qurilishi, infratuzilma, xavfsizlik, raqamlashtirish, ITS, avtonom va bog‘langan transport, energetika va ekologiya bo‘yicha ishlar; institutning 75 yilligi (1951–2026). O‘zbekiston yo‘l ilmiy-tadqiqot instituti uchun yetakchi Yevropa institutining tuzilishi va ustuvor yo‘nalishlarini o‘rganishga foydali."
+   }
+  },
+  "id": "a20261129-35",
+  "ident": "YR-20261129-35",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180875,
+  "updatedAt": 1795950180875
+ },
+ {
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "PDF",
+  "title": "Brückenstatistik (Stand 01.03.2026)",
+  "authors": [
+   "Bundesanstalt für Straßen- und Verkehrswesen"
+  ],
+  "kw": [
+   "ko‘priklar statistikasi",
+   "ko‘prik holati",
+   "Germaniya",
+   "Brückenstatistik"
+  ],
+  "abs": "BASt bridge statistics for German federal trunk roads as of 1 March 2026 (number, deck area, age and condition grades of road bridges). The Bundestag research service used this edition as its main source on the condition of road bridges in Germany in 2026.",
+  "link": "https://www.bast.de/DE/Publikationen/Statistik/Bruecken/Brueckenstatistik.pdf?__blob=publicationFile&v=7",
+  "tr": {
+   "uz": {
+    "t": "Germaniya federal yo‘llaridagi ko‘priklar statistikasi (2026-yil 1-mart holatiga)",
+    "ab": "BASt ning federal yo‘llardagi ko‘priklar soni, maydoni, yoshi va texnik holati baholari bo‘yicha rasmiy statistikasi. Bundestag ilmiy xizmati 2026-yilda Germaniya ko‘priklari holati haqidagi ma’lumotnomasida aynan shu nashrga tayangan. O‘zbekistonda ko‘priklar inventarizatsiyasi va holat baholash tizimini qurishda namuna."
+   }
+  },
+  "id": "a20261129-36",
+  "ident": "YR-20261129-36",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180876,
+  "updatedAt": 1795950180876
+ },
+ {
+  "org": "FGSV (Germaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "PDF",
+  "title": "TL Asphalt-StB 26 — Technische Lieferbedingungen für Asphaltmischgut für den Bau von Verkehrsflächenbefestigungen, Ausgabe 2026 (FGSV 797)",
+  "authors": [
+   "Forschungsgesellschaft für Straßen- und Verkehrswesen"
+  ],
+  "kw": [
+   "asfalt aralashmasi",
+   "texnik yetkazib berish shartlari",
+   "Germaniya",
+   "TL Asphalt"
+  ],
+  "abs": "New German technical delivery conditions for asphalt mixtures, presented at an introductory colloquium with more than 400 participants in Cologne on 23 April 2026. They replace TL Asphalt-StB 07/13. The full text is a paid FGSV Verlag publication; the link leads to the official FGSV press release.",
+  "link": "https://www.fgsv.de/fileadmin/PRESSE/Pressemitteilungen/2026-04-23_TL_ZTV_Asphalt_StB_26.pdf",
+  "tr": {
+   "uz": {
+    "t": "Germaniya: asfalt aralashmalarini yetkazib berishning texnik shartlari TL Asphalt-StB 26 (pullik)",
+    "ab": "Germaniyada asfalt aralashmalariga qo‘yiladigan yangi texnik talablar; 2007/2013-yilgi tahrir o‘rnini bosgan, 2026-yil 23-aprelda Kyolnda 400 dan ortiq mutaxassis ishtirokida taqdim etilgan. To‘liq matni FGSV nashriyotida pullik — havola rasmiy press-relizga olib boradi, mutaxassislar u yerdan buyurtma berishi mumkin. O‘zbekistonda asfaltbeton me’yorlarini yangilashda Yevropaning eng yangi tajribasi sifatida muhim."
+   }
+  },
+  "id": "a20261129-37",
+  "ident": "YR-20261129-37",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180877,
+  "updatedAt": 1795950180877
+ },
+ {
+  "org": "FGSV (Germaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "title": "ZTV Asphalt-StB 26 — Zusätzliche Technische Vertragsbedingungen und Richtlinien für den Bau von Verkehrsflächenbefestigungen aus Asphalt, Teil 1 (Neubau) und Teil 2 (Bauen im Bestand, Stand März 2026)",
+  "authors": [
+   "Forschungsgesellschaft für Straßen- und Verkehrswesen"
+  ],
+  "kw": [
+   "asfalt qoplama qurilishi",
+   "haroratni pasaytirilgan asfalt",
+   "qayta ishlangan asfalt",
+   "ZTV Asphalt"
+  ],
+  "abs": "The 2026 edition of the German contract conditions for asphalt pavement construction is split into Part 1 (new construction and layers of uniform thickness, FGSV 799/1, introduced for federal roads by ARS 07/2026) and Part 2 (works on existing pavements, ARS 11/2026 of 30 April 2026). Key changes include temperature-reduced asphalt, new requirements for mixtures and suitability tests, and updated rules for reusing reclaimed asphalt. It replaces ZTV Asphalt-StB 07/13; the full text is sold by FGSV Verlag.",
+  "link": "https://www.forum-verlag.com/fachwissen/bau-und-gebaeudemanagement/ztv-asphalt/",
+  "tr": {
+   "uz": {
+    "t": "Germaniya: asfalt qoplamalar qurilishining qo‘shimcha shartnoma shartlari ZTV Asphalt-StB 26 (pullik)",
+    "ab": "Yangi tahrir ikki qismdan iborat: 1-qism — yangi qurilish va bir xil qalinlikdagi qatlamlar (federal yo‘llarga ARS 07/2026 bilan joriy etilgan), 2-qism — mavjud qoplamalarni ta’mirlash (ARS 11/2026, 2026-yil 30-aprel). Asosiy yangiliklar: haroratni pasaytirilgan asfalt, aralashmalar va yaroqlilik sinovlariga yangi talablar, qayta ishlangan asfaltdan foydalanish qoidalari. To‘liq matn FGSV nashriyotida pullik. O‘zbekistonda issiq asfaltdan energiya tejovchi texnologiyalarga o‘tish va RAP ni qayta ishlatishda dolzarb."
+   }
+  },
+  "id": "a20261129-38",
+  "ident": "YR-20261129-38",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180878,
+  "updatedAt": 1795950180878
+ },
+ {
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Our Nation's Highways 2026",
+  "authors": [
+   "FHWA"
+  ],
+  "kw": [
+   "AQSh yo‘l tarmog‘i",
+   "statistika",
+   "FHWA"
+  ],
+  "abs": "FHWA's 2026 edition of its overview publication on the U.S. highway system, archived in the USDOT ROSA P repository.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/93080",
+  "tr": {
+   "uz": {
+    "t": "AQSh avtomagistrallari — 2026",
+    "ab": "FHWA ning AQSh avtomobil yo‘llari tizimi haqidagi umumiy ma’lumotnomasining 2026-yil nashri (tarmoq, harakat, moliyalashtirish ko‘rsatkichlari). Yo‘l tarmog‘i statistikasini qanday taqdim etishga namuna."
+   }
+  },
+  "id": "a20261129-39",
+  "ident": "YR-20261129-39",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180879,
+  "updatedAt": 1795950180879
+ },
+ {
+  "org": "TxDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Artificial Intelligence for Pavement Condition Assessment From 2D/3D Surface Images",
+  "authors": [
+   "TxDOT"
+  ],
+  "kw": [
+   "sun’iy intellekt",
+   "qoplama holati",
+   "diagnostika",
+   "nuqsonlarni aniqlash"
+  ],
+  "abs": "Texas DOT technical summary (2026) of a project that reviewed available datasets and established AI models and practices in the U.S. and other countries, and developed AI-based assessment of pavement condition from 2D and 3D surface images.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/90512",
+  "tr": {
+   "uz": {
+    "t": "2D/3D tasvirlar asosida yo‘l qoplamasi holatini sun’iy intellekt yordamida baholash",
+    "ab": "Texas transport departamentining 2026-yilgi hisoboti: AQSh va boshqa davlatlardagi ma’lumotlar to‘plamlari va AI modellarini o‘rganib, qoplama nuqsonlarini 2D/3D tasvirlardan avtomatik aniqlash usulini ishlab chiqqan. O‘zbekistonda yo‘l diagnostikasini avtomatlashtirishda foydali."
+   }
+  },
+  "id": "a20261129-40",
+  "ident": "YR-20261129-40",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180881,
+  "updatedAt": 1795950180881
+ },
+ {
+  "org": "CTR, Texas universiteti (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Quantify Bridge and Pavement Consumption Due to Permitted Overweight Vehicles [Project Summary Report]",
+  "authors": [
+   "CTR, Texas universiteti"
+  ],
+  "kw": [
+   "o‘ta og‘ir transport",
+   "ortiqcha yuk",
+   "ko‘prik",
+   "yo‘l to‘shamasi"
+  ],
+  "abs": "Project summary (2026) by the Center for Transportation Research, University of Texas at Austin (J. Prozzi et al.), quantifying how much bridge and pavement life is consumed by permitted overweight vehicles.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92742",
+  "tr": {
+   "uz": {
+    "t": "Ruxsatnoma bilan yuradigan o‘ta og‘ir transportning ko‘prik va yo‘l to‘shamasini yeyishini baholash",
+    "ab": "Texas universiteti Transport tadqiqot markazining 2026-yilgi hisoboti (J. Prozzi va boshq.): maxsus ruxsatnoma bilan yuradigan o‘ta og‘ir yuk mashinalari ko‘prik va yo‘l to‘shamasi resursini qancha kamaytirishini hisoblaydi. O‘zbekistonda og‘ir yuk tashish uchun to‘lov va ruxsatnoma narxini asoslashda bevosita foydali."
+   }
+  },
+  "id": "a20261129-41",
+  "ident": "YR-20261129-41",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180882,
+  "updatedAt": 1795950180882
+ },
+ {
+  "org": "ROSA P / USDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Develop Best Practices for Flexible Pavement Repairs",
+  "authors": [
+   "ROSA P / USDOT"
+  ],
+  "kw": [
+   "asfalt ta’miri",
+   "yamoq",
+   "joriy ta’mir"
+  ],
+  "abs": "Final research report published in September 2026 developing best practices for repairs of flexible (asphalt) pavements.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94037",
+  "tr": {
+   "uz": {
+    "t": "Egiluvchan (asfalt) yo‘l to‘shamalarini ta’mirlashning ilg‘or amaliyotlari",
+    "ab": "2026-yil sentabrda chiqqan tadqiqot hisoboti: asfalt qoplamalarni ta’mirlash (yamoq, yoriqlarni berkitish va h.k.) bo‘yicha eng yaxshi usullarni ishlab chiqadi. O‘zbekistonda joriy ta’mir sifatini oshirish uchun foydali."
+   }
+  },
+  "id": "a20261129-42",
+  "ident": "YR-20261129-42",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180883,
+  "updatedAt": 1795950180883
+ },
+ {
+  "org": "Georgia DOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Development of an ML-Based Georgia Pavement Structural Condition Evaluation System (FHWA-GA-26-2304)",
+  "authors": [
+   "Georgia DOT"
+  ],
+  "kw": [
+   "mashinaviy o‘qitish",
+   "konstruktiv holat",
+   "ta’mirni rejalashtirish"
+  ],
+  "abs": "Georgia DOT final report (January 2024 – July 2026) developing a machine-learning system to evaluate the structural condition of interstate pavements, to support more reliable maintenance and rehabilitation planning.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92748",
+  "tr": {
+   "uz": {
+    "t": "Mashinaviy o‘qitish asosida yo‘l to‘shamasining konstruktiv holatini baholash tizimi (Jorjiya)",
+    "ab": "Jorjiya transport departamentining 2026-yilgi yakuniy hisoboti: magistral yo‘llar to‘shamasining konstruktiv holatini mashinaviy o‘qitish yordamida baholab, ta’mir rejalashtirishni ishonchliroq qilish. O‘zbekistonda yo‘l ta’mirini rejalashtirishda AI qo‘llash namunasi."
+   }
+  },
+  "id": "a20261129-43",
+  "ident": "YR-20261129-43",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180884,
+  "updatedAt": 1795950180884
+ },
+ {
+  "org": "Virginia DOT / FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Quantifying Sustainable Pavements in Virginia — FHWA Climate Challenge Study",
+  "authors": [
+   "Virginia DOT / FHWA"
+  ],
+  "kw": [
+   "barqarorlik",
+   "uglerod izi",
+   "yo‘l to‘shamasi"
+  ],
+  "abs": "A February 2026 study under the FHWA Climate Challenge that quantifies the sustainability of pavement practices in Virginia.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/89116",
+  "tr": {
+   "uz": {
+    "t": "Virjiniyada barqaror yo‘l to‘shamalarini miqdoriy baholash (FHWA Climate Challenge)",
+    "ab": "2026-yil fevraldagi tadqiqot: FHWA «Iqlim chaqiruvi» dasturi doirasida yo‘l to‘shamasi texnologiyalarining ekologik ta’sirini (uglerod izi) miqdoriy baholaydi. O‘zbekistonda «yashil» yo‘l qurilishiga o‘tishda foydali."
+   }
+  },
+  "id": "a20261129-44",
+  "ident": "YR-20261129-44",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180885,
+  "updatedAt": 1795950180885
+ },
+ {
+  "org": "AASHTO (AQSh)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "AASHTO LRFD Bridge Design Specifications, 10th Edition (2024)",
+  "authors": [
+   "American Association of State Highway and Transportation Officials"
+  ],
+  "kw": [
+   "ko‘prik loyihalash",
+   "LRFD",
+   "AASHTO",
+   "ko‘prik me’yori"
+  ],
+  "abs": "Catalog record only (paid publication; the full text is sold by AASHTO). The 10th edition was released in 2024; the specifications are now on a three-year cycle (8th edition 2017, 9th 2020, 10th 2024). FHWA has updated its regulation 23 CFR 625.4(d) to incorporate the 10th edition by reference, and bridge software vendors are adding code checks to it.",
+  "link": "https://store.transportation.org/",
+  "tr": {
+   "uz": {
+    "t": "AQSh ko‘priklarini LRFD usulida loyihalash spetsifikatsiyalari, 10-nashr (2024) — pullik",
+    "ab": "Faqat katalog yozuvi: to‘liq matn AASHTO do‘konida pullik. Dunyoda eng keng qo‘llanadigan ko‘prik loyihalash me’yorlaridan biri; 10-nashr 2024-yilda chiqqan, endi har 3 yilda yangilanadi (8-nashr 2017, 9-nashr 2020). AQSh FHWA uni federal talablarga havola orqali kiritgan. O‘zbekistonda ko‘priklarni xalqaro loyihalar bilan solishtirishda mutaxassislar uchun tayanch hujjat."
+   }
+  },
+  "id": "a20261129-45",
+  "ident": "YR-20261129-45",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795950180886,
+  "updatedAt": 1795950180886
  }
 ]
