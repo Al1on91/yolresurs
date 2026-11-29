@@ -513,7 +513,17 @@
   "summary": "Belarusning BeldorNII instituti granulalangan rezina-bitum bog‘lovchisi RBV-G ni O‘zbekistondagi hududiy yo‘llar buyurtmachi xizmatiga taqdim etdi. Material asfaltbeton qorishmalarida yo‘l va aerodrom qoplamalarini qurish va ta’mirlash uchun mo‘ljallangan. Tomonlar tajriba uchastkasi bo‘yicha dastlabki kelishuvga erishdi, dekabrda memorandum imzolanishi kutilmoqda.",
   "source": "SB.by (Belarus segodnya)",
   "url": "https://www.sb.by/articles/v-uzbekistane-planiruyut-postroit-opytnyy-uchastok-dorogi-s-primeneniem-razrabotki-beldornii.html",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "В Узбекистане планируется строительство опытного участка дороги с белорусским резинобитумным вяжущим",
+    "s": "Белорусский институт БелдорНИИ представил службе заказчика территориальных дорог Узбекистана гранулированное резинобитумное вяжущее РБВ-Г. Материал предназначен для строительства и ремонта дорожных и аэродромных покрытий в асфальтобетонных смесях. Стороны достигли предварительной договорённости по опытному участку, подписание меморандума ожидается в декабре."
+   },
+   "en": {
+    "t": "Uzbekistan plans to build a trial road section using a Belarusian rubber-bitumen binder",
+    "s": "Belarus's BeldorNII institute presented its granulated rubber-bitumen binder RBV-G to Uzbekistan's customer service for territorial roads. The material is intended for the construction and repair of road and airfield pavements in asphalt concrete mixtures. The parties reached a preliminary agreement on a trial section, and a memorandum is expected to be signed in December."
+   }
+  }
  },
  {
   "id": "d20261116-02",
@@ -525,7 +535,17 @@
   "summary": "Iqtisodiyot va moliya vazirligi vakili davlat-xususiy sheriklik asosidagi transport loyihalari — pulli avtomagistrallar, xalqaro aeroportlar va temir yo‘l infratuzilmasi taqdimotini o‘tkazdi. O‘zbek delegatsiyasi Proparco, AFD, Bpifrance, Meridiam va Jahon banki vakillari bilan moliyalashtirish masalalarini muhokama qildi.",
   "source": "Nuz.uz",
   "url": "https://nuz.uz/2026/11/13/uzbekistan-predlozhil-evropejskim-investoram-proekty-platnyh-dorog-aeroportov-i-zheleznodorozhnoj-infrastruktury/",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "Узбекистан представил европейским инвесторам проекты платных автомагистралей на форуме InfraWeek-2026 в Париже",
+    "s": "Представитель Министерства экономики и финансов провёл презентацию транспортных проектов на основе государственно-частного партнёрства — платных автомагистралей, международных аэропортов и железнодорожной инфраструктуры. Узбекская делегация обсудила вопросы финансирования с представителями Proparco, AFD, Bpifrance, Meridiam и Всемирного банка."
+   },
+   "en": {
+    "t": "Uzbekistan presents toll motorway projects to European investors at InfraWeek-2026 in Paris",
+    "s": "A representative of the Ministry of Economy and Finance gave a presentation of public-private partnership transport projects — toll motorways, international airports and railway infrastructure. The Uzbek delegation discussed financing with representatives of Proparco, AFD, Bpifrance, Meridiam and the World Bank."
+   }
+  }
  },
  {
   "id": "d20261116-03",
@@ -537,7 +557,17 @@
   "summary": "Vazirlar Mahkamasining 508-son qaroriga ko‘ra, evakuatorga yuklashdan avtomobilni qaytarishgacha bo‘lgan jarayon bitta elektron platformada yuritiladi. Tashish va saqlash narxi kilometr yoki kun uchun 88 ming so‘mdan, umumiy xizmat qiymati esa 1,76 mln so‘mdan oshmaydi. Avtomobil to‘lovdan so‘ng SMS orqali yuboriladigan QR-ruxsatnoma bilan qaytariladi.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/13/car-evacuation",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте с 24 декабря эвакуация автомобилей будет осуществляться через единую электронную систему",
+    "s": "Согласно постановлению Кабинета министров № 508, процесс от погрузки на эвакуатор до возврата автомобиля будет вестись на одной электронной платформе. Стоимость перевозки и хранения не превысит 88 тыс. сумов за километр или сутки, а общая стоимость услуги — 1,76 млн сумов. Автомобиль возвращается после оплаты по QR-разрешению, направляемому по SMS."
+   },
+   "en": {
+    "t": "From 24 December, vehicle towing in Tashkent will be handled through a single electronic system",
+    "s": "Under Cabinet of Ministers Resolution No. 508, the process from loading onto a tow truck to returning the vehicle will be managed on a single electronic platform. The cost of transport and storage will not exceed 88 thousand soums per kilometre or per day, and the total cost of the service will not exceed 1.76 million soums. The vehicle is returned after payment with a QR permit sent by SMS."
+   }
+  }
  },
  {
   "id": "d20261116-04",
@@ -549,7 +579,17 @@
   "summary": "Uchastka umumiy uzunligi 469,5 km bo‘lgan Qandyag‘ash–Maqat pulli avtomagistraliga qo‘shildi. 11–87-km oralig‘ida barcha transport turlari to‘laydi, yengil avtomobil uchun bir yo‘nalishdagi tarif oldindan to‘langanda taxminan 240 tenge. To‘lov 10 ta nazorat arkasi orqali davlat raqamini avtomatik o‘qish yo‘li bilan undiriladi.",
   "source": "Lada.kz",
   "url": "https://www.lada.kz/kazakhstan-news/160809-ofitsialno-novaia-platnaia-doroga-poiavilas-v-kazakhstane-s-15-noiabria.html",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане с 15 ноября стал платным участок дороги Актобе–Кандыагаш протяжённостью 89 км",
+    "s": "Участок включён в платную автомагистраль Кандыагаш–Макат общей протяжённостью 469,5 км. На отрезке 11–87 км платят все виды транспорта, тариф для легкового автомобиля в одном направлении при предоплате составляет около 240 тенге. Плата взимается путём автоматического считывания государственного номера через 10 контрольных арок."
+   },
+   "en": {
+    "t": "89 km section of the Aktobe–Kandyagash road in Kazakhstan becomes a toll road from 15 November",
+    "s": "The section has been added to the Kandyagash–Makat toll motorway with a total length of 469.5 km. Between km 11 and 87 all types of vehicles pay; the one-way prepaid tariff for a passenger car is about 240 tenge. Tolls are collected by automatic number plate recognition through 10 control gantries."
+   }
+  }
  },
  {
   "id": "d20261116-05",
@@ -561,7 +601,17 @@
   "summary": "Kenay yarimorolidagi Sterling shossesida 3 ming tonnadan ortiq po‘lat konstruksiya qirg‘oqda yig‘ilib, to‘rtta 100 tonnalik gidravlik silindr yordamida taxminan sakkiz kunda jarlik bo‘ylab surildi. Ko‘prikning markaziy oralig‘i 134 m, u soydan 87 m balandlikda joylashgan. Inshoot 2030-yilda ochilishi kutilayotgan Cooper Landing aylanma yo‘lining asosiy qismi hisoblanadi.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/13/enerpac-hydraulics-juneau-creek-bridge/",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "На Аляске 283-метровый мост Juneau Creek надвинут над ущельем гидравлическим методом",
+    "s": "На шоссе Стерлинг на полуострове Кенай более 3 тыс. тонн стальных конструкций были собраны на берегу и надвинуты через ущелье с помощью четырёх 100-тонных гидравлических цилиндров примерно за восемь дней. Центральный пролёт моста составляет 134 м, он расположен на высоте 87 м над ручьём. Сооружение является основной частью обхода Cooper Landing, открытие которого ожидается в 2030 году."
+   },
+   "en": {
+    "t": "283-metre Juneau Creek Bridge launched across a canyon in Alaska using hydraulic pushing",
+    "s": "On the Sterling Highway on the Kenai Peninsula, more than 3,000 tonnes of steel structure were assembled on the bank and pushed across the canyon in about eight days using four 100-tonne hydraulic cylinders. The bridge's main span is 134 m and it sits 87 m above the creek. The structure is the main part of the Cooper Landing bypass, expected to open in 2030."
+   }
+  }
  },
  {
   "id": "d20261116-06",
@@ -573,7 +623,17 @@
   "summary": "Yaponiyaning Komatsu kompaniyasi Astec Industries’ga tegishli Roadtec va Carlson brendlarini sotib olishga kelishdi. Roadtec asfalt yotqizgichlar, sovuq frezalash mashinalari va material uzatuvchi mashinalar, Carlson esa yotqizish plitalari (screed) ishlab chiqaradi. Bitim 2027-yilning birinchi choragida yakunlanishi kutilmoqda.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/12/komatsu-to-acquire-roadtec/",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "Komatsu приобретёт производителя асфальтоукладочной техники Roadtec за 75 млн долларов",
+    "s": "Японская компания Komatsu договорилась о приобретении брендов Roadtec и Carlson, принадлежащих Astec Industries. Roadtec производит асфальтоукладчики, дорожные фрезы для холодного фрезерования и перегружатели материала, а Carlson — выглаживающие плиты (screed). Сделку ожидается завершить в первом квартале 2027 года."
+   },
+   "en": {
+    "t": "Komatsu to acquire asphalt paving equipment maker Roadtec for $75 million",
+    "s": "Japan's Komatsu has agreed to acquire the Roadtec and Carlson brands owned by Astec Industries. Roadtec manufactures asphalt pavers, cold milling machines and material transfer vehicles, while Carlson makes paver screeds. The deal is expected to close in the first quarter of 2027."
+   }
+  }
  },
  {
   "id": "d20261116-07",
@@ -585,7 +645,17 @@
   "summary": "10-noyabr kuni so‘nggi po‘lat quti to‘sin o‘rnatilib, Fuszyan provinsiyasidagi Syamin–Kinmen ko‘prigining asosiy dengiz ustidagi qismi konstruktiv jihatdan yakunlandi. Loyiha harakat ochilishidan oldingi so‘nggi bosqichga o‘tdi, ochilish sanasi hali e’lon qilinmagan.",
   "source": "People's Daily Online",
   "url": "https://en.people.cn/n3/2026/1111/c90000-20517839.html",
-  "createdAt": 1794794512904
+  "createdAt": 1794794512904,
+  "tr": {
+   "ru": {
+    "t": "Сомкнут основной морской мост на сямэньском участке моста Сямэнь–Цзиньмэнь",
+    "s": "10 ноября была установлена последняя стальная коробчатая балка, и основная морская часть моста Сямэнь–Цзиньмэнь в провинции Фуцзянь была конструктивно завершена. Проект перешёл на последний этап перед открытием движения, дата открытия пока не объявлена."
+   },
+   "en": {
+    "t": "Main sea bridge on the Xiamen section of the Xiamen–Kinmen Bridge is closed",
+    "s": "On 10 November the last steel box girder was installed, structurally completing the main sea section of the Xiamen–Kinmen Bridge in Fujian province. The project has entered its final stage before opening to traffic; the opening date has not yet been announced."
+   }
+  }
  },
  {
   "id": "d20261117-01",
@@ -597,7 +667,17 @@
   "summary": "Ijtimoiy tarmoqlarda radarlar tezlikni oshirib qayd etayotgani haqidagi xabarlardan so‘ng Yo‘l harakati xavfsizligi xizmati mamlakat bo‘ylab barcha foto-video qayd etish qurilmalarini maxsus jihozlangan avtomobillar yordamida tekshirishni boshladi. Tekshiruvda Milliy metrologiya instituti mutaxassislari qurilmalarning texnik talablarga mosligi va tezlikni o‘lchash aniqligini baholaydi. Kamchiliklar aniqlansa, mas’ul shaxslarga nisbatan qonuniy choralar ko‘rilishi ma’lum qilindi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/16/check/",
-  "createdAt": 1794880981570
+  "createdAt": 1794880981570,
+  "tr": {
+   "ru": {
+    "t": "В Узбекистане проверяется точность всех радаров и устройств фото- и видеофиксации",
+    "s": "После сообщений в социальных сетях о том, что радары фиксируют завышенную скорость, Служба безопасности дорожного движения начала проверку всех устройств фото- и видеофиксации по всей стране с помощью специально оборудованных автомобилей. В ходе проверки специалисты Национального института метрологии оценивают соответствие устройств техническим требованиям и точность измерения скорости. Сообщается, что при выявлении недостатков в отношении ответственных лиц будут приняты меры в соответствии с законом."
+   },
+   "en": {
+    "t": "Accuracy of all radars and photo and video enforcement devices being checked in Uzbekistan",
+    "s": "Following social media reports that radars were recording inflated speeds, the Road Traffic Safety Service began checking all photo and video enforcement devices across the country using specially equipped vehicles. During the inspection, specialists of the National Institute of Metrology assess the devices' compliance with technical requirements and the accuracy of speed measurement. It was announced that if shortcomings are found, legal measures will be taken against those responsible."
+   }
+  }
  },
  {
   "id": "d20261117-02",
@@ -609,7 +689,17 @@
   "summary": "Linden shahridagi 220 metrlik yig‘ma konstruksiyali ko‘prik Prezident Irfaan Ali tomonidan ochildi va sobiq prezident Samuel Xinds nomi berildi. Ko‘prikni China Railway Construction (Caribbean) kompaniyasi 2024-yil aprelidan qurgan, uning ikki tomonida jami 2,5 km bog‘lovchi yo‘llar barpo etildi. Yangi inshoot 1960-yillarda boksit tashish uchun qurilgan bir yo‘lakli eski o‘tish joyining o‘rnini bosadi.",
   "source": "Kaieteur News",
   "url": "https://kaieteurnewsonline.com/2026/11/16/govt-commissions-us35m-samuel-hinds-mackenzie-wismar-bridge/",
-  "createdAt": 1794880981571
+  "createdAt": 1794880981571,
+  "tr": {
+   "ru": {
+    "t": "В Гайане введён в эксплуатацию четырёхполосный мост Маккензи–Висмар через реку Демерара стоимостью 35 млн долларов",
+    "s": "Сборный мост длиной 220 метров в городе Линден открыл президент Ирфаан Али, и ему присвоено имя бывшего президента Сэмюэла Хайндса. Мост строила компания China Railway Construction (Caribbean) с апреля 2024 года, с обеих его сторон сооружено в общей сложности 2,5 км подъездных дорог. Новое сооружение заменяет старый однополосный переход, построенный в 1960-х годах для перевозки бокситов."
+   },
+   "en": {
+    "t": "$35 million four-lane Mackenzie–Wismar bridge over the Demerara River commissioned in Guyana",
+    "s": "The 220-metre prefabricated bridge in Linden was opened by President Irfaan Ali and named after former President Samuel Hinds. The bridge was built by China Railway Construction (Caribbean) from April 2024, and a total of 2.5 km of connecting roads were built on both sides. The new structure replaces an old single-lane crossing built in the 1960s for bauxite transport."
+   }
+  }
  },
  {
   "id": "d20261117-03",
@@ -621,7 +711,17 @@
   "summary": "Bot Construction kompaniyasi 10-shosse va Bovaird Drive ko‘chalarini bo‘lajak 413-avtomagistral ustidan o‘tkazadigan ikki ko‘prikni quradi; Bovaird Drive kengaytirilib, Brampton hududida turli sathli kesishma barpo etiladi. Ontario hukumati magistralning sharqiy qismini loyihalash va qurish hamda 427-shosseni shimolga uzaytirish bo‘yicha takliflar so‘rovini ham e’lon qildi. Tayyor bo‘lgach, 413-magistral 11 ta munitsipal kesishmaga ega bo‘ladi.",
   "source": "ReNew Canada",
   "url": "https://www.renewcanada.net/ontario-awards-contract-for-bridge-construction-on-future-highway-413/",
-  "createdAt": 1794880981572
+  "createdAt": 1794880981572,
+  "tr": {
+   "ru": {
+    "t": "В Онтарио заключён подряд на строительство двух новых мостов над будущей автомагистралью 413",
+    "s": "Компания Bot Construction построит два моста, по которым шоссе 10 и Bovaird Drive пройдут над будущей автомагистралью 413; Bovaird Drive будет расширена, а в районе Брамптона будет сооружена развязка в разных уровнях. Правительство Онтарио также объявило запрос предложений на проектирование и строительство восточной части магистрали и продление шоссе 427 на север. После завершения магистраль 413 будет иметь 11 муниципальных развязок."
+   },
+   "en": {
+    "t": "Contract awarded in Ontario for two new bridges over the future Highway 413",
+    "s": "Bot Construction will build two bridges carrying Highway 10 and Bovaird Drive over the future Highway 413; Bovaird Drive will be widened and a grade-separated interchange will be built in the Brampton area. The Ontario government also issued a request for proposals for the design and construction of the eastern section of the highway and the northward extension of Highway 427. Once complete, Highway 413 will have 11 municipal interchanges."
+   }
+  }
  },
  {
   "id": "d20261117-04",
@@ -633,7 +733,17 @@
   "summary": "“QazAvtoJol” MK boshqaruv raisi Darxan Imanashevning ma’lum qilishicha, beton qoplamali yo‘llarga kimyoviy reagentlar bilan ishlov berish taxminan 1,5 mlrd tengega tushadi, sof tuzdan esa bunday qoplamalarda foydalanib bo‘lmaydi. Shu sababli belgilangan nisbatdagi qum-tuz aralashmasi qo‘llanadi, reagentlar esa muz qatlami 2 mm dan qalin bo‘lgandagina qo‘shiladi. Muzlashga qarshi materiallar uchun qariyb 300 mln tenge ajratilgan.",
   "source": "Kursiv Media Kazakhstan",
   "url": "https://kz.kursiv.media/2026-11-10/cntr-v-gololed-betonnyye-trassy-kazakhstana-posypayut-peskom-s-solyu/",
-  "createdAt": 1794880981573
+  "createdAt": 1794880981573,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане объяснили, почему цементобетонные трассы при гололёде обрабатывают песчано-солевой смесью",
+    "s": "По словам председателя правления НК «КазАвтоЖол» Дархана Иманашева, обработка дорог с бетонным покрытием химическими реагентами обошлась бы примерно в 1,5 млрд тенге, а чистую соль на таких покрытиях применять нельзя. Поэтому используется песчано-солевая смесь в установленной пропорции, а реагенты добавляются только при толщине ледяного слоя более 2 мм. На противогололёдные материалы выделено почти 300 млн тенге."
+   },
+   "en": {
+    "t": "Kazakhstan explains why cement-concrete highways are treated with a sand-salt mix in icy conditions",
+    "s": "According to Darkhan Imanashev, Chairman of the Board of NC KazAvtoZhol, treating concrete-paved roads with chemical reagents would cost about 1.5 billion tenge, and pure salt cannot be used on such pavements. Therefore a sand-salt mixture in a set ratio is applied, and reagents are added only when the ice layer is thicker than 2 mm. Nearly 300 million tenge has been allocated for anti-icing materials."
+   }
+  }
  },
  {
   "id": "d20261118-02",
@@ -645,7 +755,17 @@
   "summary": "Bojxona qo‘mitasi ma’lumotiga ko‘ra, 2025-yil fevralidan ta’mirda bo‘lgan Qozog‘iston chegarasidagi G‘ishtko‘prik posti 2026-yil dekabrida ochilishi rejalashtirilgan; o‘zbek tomonidagi modernizatsiya yakunlangan. Ikkinchi bosqich rekonstruksiyasi o‘tkazilgan Dovut ota posti yaqin kunlarda to‘liq ishga tushadi. Tojikiston chegarasidagi Oybek, Farhod va Bekobod avtomobil bojxona postlarida qurilish boshlanishi kutilmoqda.",
   "source": "Spot.uz",
   "url": "https://spot.uz/oz/2026/11/17/border-post",
-  "createdAt": 1794967372499
+  "createdAt": 1794967372499,
+  "tr": {
+   "ru": {
+    "t": "Автомобильные таможенные посты «Гиштко‘прик» и «Довут ота» открываются после реконструкции",
+    "s": "По данным Таможенного комитета, пост «Гиштко‘прик» на границе с Казахстаном, находящийся на ремонте с февраля 2025 года, планируется открыть в декабре 2026 года; модернизация с узбекской стороны завершена. Пост «Довут ота», прошедший второй этап реконструкции, в ближайшие дни будет полностью введён в эксплуатацию. На автомобильных таможенных постах «Ойбек», «Фархад» и «Бекабад» на границе с Таджикистаном ожидается начало строительства."
+   },
+   "en": {
+    "t": "G'ishtko'prik and Dovut ota road customs posts reopen after reconstruction",
+    "s": "According to the Customs Committee, the G'ishtko'prik post on the border with Kazakhstan, under repair since February 2025, is planned to open in December 2026; modernisation on the Uzbek side has been completed. The Dovut ota post, which underwent the second stage of reconstruction, will be fully commissioned in the coming days. Construction is expected to begin at the Oybek, Farhod and Bekobod road customs posts on the border with Tajikistan."
+   }
+  }
  },
  {
   "id": "d20261118-03",
@@ -657,7 +777,17 @@
   "summary": "Brisben shahar kengashi Story Bridge ko‘prigini 2026-yil 27-dekabrdan 2027-yil 18-yanvargacha umumiy transport uchun yopishini e’lon qildi. Bu davrda shimoliy va janubiy kirish qismlari qayta qoplanadi, ko‘prikda konstruktiv ta’mirlash va gidroizolyatsiya ishlari bajariladi. Ishlar qiymati taxminan 14 mln avstraliya dollari bo‘lib, avtobus yo‘nalishlari vaqtincha boshqa ko‘prik orqali o‘tkaziladi.",
   "source": "ABC News",
   "url": "https://abc.net.au/news/2026-11-17/bus-routes-to-change-during-story-bridge-closure/107395642",
-  "createdAt": 1794967372500
+  "createdAt": 1794967372500,
+  "tr": {
+   "ru": {
+    "t": "Мост Story Bridge в Брисбене закроют на три недели для ремонта стоимостью 14 млн долларов",
+    "s": "Городской совет Брисбена объявил о закрытии моста Story Bridge для общего движения с 27 декабря 2026 года по 18 января 2027 года. В этот период будет обновлено покрытие северного и южного подходов, а на мосту выполнены работы по ремонту конструкций и гидроизоляции. Стоимость работ составляет около 14 млн австралийских долларов, автобусные маршруты временно будут проходить по другому мосту."
+   },
+   "en": {
+    "t": "Brisbane's Story Bridge to close for three weeks for a $14 million repair",
+    "s": "Brisbane City Council announced that the Story Bridge will be closed to general traffic from 27 December 2026 to 18 January 2027. During this period the northern and southern approaches will be resurfaced, and structural repair and waterproofing works will be carried out on the bridge. The works cost about 14 million Australian dollars, and bus routes will temporarily be diverted via another bridge."
+   }
+  }
  },
  {
   "id": "d20261118-04",
@@ -669,7 +799,17 @@
   "summary": "Shri-Lanka Vazirlar Mahkamasi Ruvanpura tezyurar yo‘lining Kahatuduva–Ingiriya qismi, jumladan tizimli transport tuguni qurilishi uchun 11 ta shartnomani tasdiqladi. Shartnomalarning umumiy qiymati QQS bilan birga taxminan 251,37 mlrd Shri-Lanka rupiyasini tashkil etadi. Ishlar Access Engineering, Maga Engineering, NEM Construction kabi mahalliy pudratchilar o‘rtasida taqsimlandi.",
   "source": "Newswire.lk",
   "url": "https://www.newswire.lk/2026/11/17/cabinet-approves-rs-251-billion-in-contracts-for-first-phase-of-ruwanpura-expressway/",
-  "createdAt": 1794967372501
+  "createdAt": 1794967372501,
+  "tr": {
+   "ru": {
+    "t": "Правительство Шри-Ланки одобрило контракты на 251 млрд рупий для первого этапа скоростной дороги Руванпура",
+    "s": "Кабинет министров Шри-Ланки утвердил 11 контрактов на участок Кахатудува–Ингирия скоростной дороги Руванпура, включая строительство системной транспортной развязки. Общая стоимость контрактов с учётом НДС составляет около 251,37 млрд шри-ланкийских рупий. Работы распределены между местными подрядчиками, такими как Access Engineering, Maga Engineering и NEM Construction."
+   },
+   "en": {
+    "t": "Sri Lankan government approves LKR 251 billion contracts for the first phase of the Ruwanpura Expressway",
+    "s": "The Sri Lankan Cabinet of Ministers approved 11 contracts for the Kahathuduwa–Ingiriya section of the Ruwanpura Expressway, including the construction of a system interchange. The total value of the contracts including VAT is about 251.37 billion Sri Lankan rupees. The works were distributed among local contractors such as Access Engineering, Maga Engineering and NEM Construction."
+   }
+  }
  },
  {
   "id": "d20261118-05",
@@ -681,7 +821,17 @@
   "summary": "Hindiston milliy avtomobil yo‘llari boshqarmasi (NHAI) tenderida Ashoka Buildcon kompaniyasi Gujarat shtatidagi Jujuva–Gandeva qismi (154,6–190-km) bo‘yicha eng past narx taklif etgan ishtirokchi deb topildi. Loyiha 8 qatorli kirish nazorat qilinadigan tezyurar yo‘l qurilishini nazarda tutadi, EPC qiymati GSTsiz 1 465 kror rupiya. Qurilish muddati 18 oy, nuqsonlar uchun javobgarlik davri esa 10 yil.",
   "source": "Business Upturn",
   "url": "https://businessupturn.com/business/ashoka-buildcon-wins-rs1-465-crore-nhai-project-for-vadodara-mumbai-expressway/",
-  "createdAt": 1794967372502
+  "createdAt": 1794967372502,
+  "tr": {
+   "ru": {
+    "t": "Ashoka Buildcon предложила самую низкую цену по пакету 35 км скоростной дороги Вадодара–Мумбаи",
+    "s": "На тендере Национального управления автомобильных дорог Индии (NHAI) компания Ashoka Buildcon признана участником, предложившим самую низкую цену по участку Джуджува–Гандева (154,6–190 км) в штате Гуджарат. Проект предусматривает строительство 8-полосной скоростной дороги с контролируемым доступом, стоимость EPC без GST — 1 465 крор рупий. Срок строительства — 18 месяцев, гарантийный период ответственности за дефекты — 10 лет."
+   },
+   "en": {
+    "t": "Ashoka Buildcon submits lowest bid for 35 km package of the Vadodara–Mumbai Expressway",
+    "s": "In a tender by the National Highways Authority of India (NHAI), Ashoka Buildcon was declared the lowest bidder for the Jujuva–Gandeva section (km 154.6–190) in Gujarat. The project involves the construction of an 8-lane access-controlled expressway, with an EPC value of 1,465 crore rupees excluding GST. The construction period is 18 months, and the defect liability period is 10 years."
+   }
+  }
  },
  {
   "id": "d20261119-02",
@@ -693,7 +843,17 @@
   "summary": "Toshkent shahar Yo‘l harakatini tashkil etish markazi Kichik halqa yo‘lidan Katta Xirmontepa ko‘chasigacha bo‘lgan 1,8 km uchastkadagi 7 ta svetofor obyekti ishini o‘zgartirdi. Svetoforlar uchun kunlik alohida rejalar ishlab chiqildi: soat 07:00–10:00 da Kichik halqa yo‘nalishiga, qolgan vaqtda Katta Xirmontepa tomonga ustuvorlik beriladi. Natijada tig‘iz bo‘lmagan vaqtda yo‘l vaqti 6,5 daqiqadan taxminan 4 daqiqagacha qisqardi.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/16/traffic-lights",
-  "createdAt": 1795053799492
+  "createdAt": 1795053799492,
+  "tr": {
+   "ru": {
+    "t": "На улице Фархад в Ташкенте перенастроены семь светофоров",
+    "s": "Центр организации дорожного движения города Ташкента изменил режим работы 7 светофорных объектов на участке длиной 1,8 км от Малой кольцевой дороги до улицы Катта Хирмонтепа. Для светофоров разработаны отдельные суточные планы: с 07:00 до 10:00 приоритет отдаётся направлению Малой кольцевой дороги, в остальное время — направлению Катта Хирмонтепа. В результате в часы без заторов время в пути сократилось с 6,5 до примерно 4 минут."
+   },
+   "en": {
+    "t": "Seven traffic lights retimed on Farkhod Street in Tashkent",
+    "s": "The Tashkent City Traffic Management Centre changed the operation of 7 traffic signal installations on the 1.8 km section from the Small Ring Road to Katta Khirmontepa Street. Separate daily plans were developed for the signals: from 07:00 to 10:00 priority is given to the Small Ring Road direction, and at other times to the Katta Khirmontepa direction. As a result, off-peak travel time fell from 6.5 minutes to about 4 minutes."
+   }
+  }
  },
  {
   "id": "d20261119-03",
@@ -705,7 +865,17 @@
   "summary": "Bosh vazir o‘rinbosari Kanat Bozumbayev deputat so‘roviga javobida respublika va mahalliy yo‘llardagi ko‘priklarni qamrab oluvchi dastur loyihasi kelishilayotganini, uni yil oxirigacha tasdiqlash rejalashtirilganini ma’lum qildi. Mahalliy yo‘llardagi ko‘priklar to‘liq inventarizatsiya va pasportlashtirilib, ma’lumotlar Ko‘prik inshootlarini boshqarish tizimiga kiritiladi. Ta’mirlash, kuchaytirish yoki rekonstruksiya navbati konstruktiv xavf darajasi, harakat jadalligi va ijtimoiy-iqtisodiy ahamiyatga qarab belgilanadi.",
   "source": "Zakon.kz",
   "url": "https://www.zakon.kz/obshestvo/6538778-proveryat-sostoyanie-mostov-novuyu-programmu-razrabatyvayut-v-kazakhstane.html",
-  "createdAt": 1795053799493
+  "createdAt": 1795053799493,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане готовится программа инвентаризации и модернизации мостов на 2027–2031 годы",
+    "s": "Заместитель премьер-министра Канат Бозумбаев в ответе на депутатский запрос сообщил, что согласовывается проект программы, охватывающей мосты на республиканских и местных дорогах, и её планируется утвердить до конца года. Мосты на местных дорогах пройдут полную инвентаризацию и паспортизацию, а данные будут внесены в Систему управления мостовыми сооружениями. Очерёдность ремонта, усиления или реконструкции будет определяться по уровню конструктивного риска, интенсивности движения и социально-экономической значимости."
+   },
+   "en": {
+    "t": "Kazakhstan prepares a 2027–2031 programme for bridge inventory and modernisation",
+    "s": "Deputy Prime Minister Kanat Bozumbayev, responding to a parliamentary inquiry, said that a draft programme covering bridges on national and local roads is being agreed and is planned to be approved by the end of the year. Bridges on local roads will undergo a full inventory and certification, and the data will be entered into the Bridge Structures Management System. The order of repair, strengthening or reconstruction will be determined by the level of structural risk, traffic intensity and socio-economic importance."
+   }
+  }
  },
  {
   "id": "d20261119-04",
@@ -717,7 +887,17 @@
   "summary": "Ulitau viloyatida Jezqazg‘an–Arqalyq–Petropavl trassasining 109 km qismi o‘rtacha ta’mirlanib, 17 ta suv o‘tkazgich quvur almashtirildi va Balg‘a ko‘prigi ta’mirlandi. Abay viloyatida Ayaguz–Tarbag‘atay yo‘lining 66 km uchastkasi ochilib, aholi punktlari orasidagi yo‘l vaqti ikki soatdan 40 daqiqagacha qisqardi. Shuningdek, Semey–RF chegarasi yo‘lining 111 km qismi yangilanib, 10 km to‘siq o‘rnatildi.",
   "source": "Exclusive.kz",
   "url": "https://exclusive.kz/novye-dorogi-gaz-i-proizvodstva-chto-zapustili-v-regionah-kazahstana-za-nedelju/",
-  "createdAt": 1795053799494
+  "createdAt": 1795053799494,
+  "tr": {
+   "ru": {
+    "t": "В областях Казахстана после ремонта открыты сотни километров республиканских дорог",
+    "s": "В Улытауской области выполнен средний ремонт участка трассы Жезказган–Аркалык–Петропавловск протяжённостью 109 км, заменены 17 водопропускных труб и отремонтирован мост Балга. В области Абай открыт участок дороги Аягоз–Тарбагатай длиной 66 км, время в пути между населёнными пунктами сократилось с двух часов до 40 минут. Кроме того, обновлён участок дороги Семей–граница РФ протяжённостью 111 км и установлено 10 км ограждений."
+   },
+   "en": {
+    "t": "Hundreds of kilometres of national roads reopen after repairs in Kazakhstan's regions",
+    "s": "In Ulytau region, a 109 km section of the Zhezkazgan–Arkalyk–Petropavl highway underwent medium repair, 17 culvert pipes were replaced and the Balga bridge was repaired. In Abai region, a 66 km section of the Ayagoz–Tarbagatai road was opened, cutting travel time between settlements from two hours to 40 minutes. In addition, a 111 km section of the Semey–Russian border road was renewed and 10 km of barriers were installed."
+   }
+  }
  },
  {
   "id": "d20261119-06",
@@ -729,7 +909,17 @@
   "summary": "Hallstadt va Bamberg oralig‘ida A70 avtomagistrali ustidagi eski yo‘l o‘tkazgich o‘rniga qurilgan yangi ko‘prik 16-noyabr kuni ochildi. Qurilish 2026-yil iyunida boshlangan, ob-havo sababli ochilish bir haftaga surilgan; Autobahn GmbH ma’lumotiga ko‘ra, ish belgilangan muddat va smeta doirasida bajarildi. Shovqindan himoya, qatorlarni moslashtirish va beshta ko‘prikni almashtirishni o‘z ichiga olgan umumiy loyiha 2028-yilda yakunlanadi.",
   "source": "inFranken.de",
   "url": "https://www.infranken.de/lk/bamberg/a70-bei-hallstadt-neue-bruecke-auf-der-autobahn-fuer-den-verkehr-offen-art-6411655",
-  "createdAt": 1795053799496
+  "createdAt": 1795053799496,
+  "tr": {
+   "ru": {
+    "t": "В Баварии открыт для движения новый мост над автомагистралью A70",
+    "s": "Новый мост, построенный между Хальштадтом и Бамбергом на месте старого путепровода над автомагистралью A70, открыт 16 ноября. Строительство началось в июне 2026 года, открытие было перенесено на неделю из-за погоды; по данным Autobahn GmbH, работы выполнены в установленный срок и в рамках сметы. Общий проект, включающий шумозащиту, корректировку полос движения и замену пяти мостов, будет завершён в 2028 году."
+   },
+   "en": {
+    "t": "New bridge over the A70 motorway opens to traffic in Bavaria",
+    "s": "A new bridge built between Hallstadt and Bamberg to replace the old overpass over the A70 motorway opened on 16 November. Construction began in June 2026, and the opening was postponed by a week due to the weather; according to Autobahn GmbH, the work was completed on schedule and within budget. The overall project, which includes noise protection, lane adjustment and the replacement of five bridges, will be completed in 2028."
+   }
+  }
  },
  {
   "id": "d20261120-01",
@@ -741,7 +931,17 @@
   "summary": "Xorazm viloyat yo‘l boshqarmasi ma’lumotiga ko‘ra, ochilganiga ikki oydan oshgan mamlakatdagi birinchi pulli yo‘ldan kuniga 1,6–1,7 ming, ayrim kunlari 2 minggacha transport harakatlanmoqda. Yangiariq tomonidan uchinchi kirish nuqtasi qo‘shildi; yengil avtomobillar uchun to‘lov 17 600 so‘m, avtobuslar uchun 66 000 so‘m. Yuqori tezlik sababli yo‘l bo‘ylab chorva chiqishining oldini oluvchi maxsus to‘siqlar o‘rnatilmoqda.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/18/urgench-khiva",
-  "createdAt": 1795140178836
+  "createdAt": 1795140178836,
+  "tr": {
+   "ru": {
+    "t": "По платной дороге Ургенч–Хива проезжает до 1,7 тыс. автомобилей в сутки",
+    "s": "По данным Хорезмского областного управления дорог, по первой в стране платной дороге, открытой более двух месяцев назад, ежедневно проезжает 1,6–1,7 тыс., а в отдельные дни до 2 тыс. транспортных средств. Со стороны Янгиарыка добавлена третья точка въезда; плата для легковых автомобилей составляет 17 600 сумов, для автобусов — 66 000 сумов. Из-за высокой скорости движения вдоль дороги устанавливаются специальные ограждения, предотвращающие выход скота."
+   },
+   "en": {
+    "t": "Up to 1,700 vehicles a day use the Urgench–Khiva toll road",
+    "s": "According to the Khorezm regional road administration, the country's first toll road, opened more than two months ago, carries 1,600–1,700 vehicles a day, and up to 2,000 on some days. A third entry point has been added on the Yangiarik side; the toll is 17,600 soums for passenger cars and 66,000 soums for buses. Because of the high speeds, special barriers are being installed along the road to keep livestock off it."
+   }
+  }
  },
  {
   "id": "d20261120-04",
@@ -753,7 +953,17 @@
   "summary": "Qozog‘iston Taraqqiyot banki “QazAvtoJol”ning Ulg‘aysin–Saksaulsk, Beynev–Saksaulsk va Qizilo‘rda–Saksaulsk yo‘llari loyihalarini moliyalashtirishni tasdiqladi; ularning umumiy qiymati qariyb 5 mlrd dollar. Rossiya chegarasidan Shimkentgacha bo‘lgan Ulg‘aysin–Saksaulsk yo‘li (1,63 mlrd dollar) to‘liq bank hisobidan moliyalanadi, uchala yo‘l 2029-yilgacha ishga tushirilishi kerak.",
   "source": "Kursiv.kz",
   "url": "https://kz.kursiv.media/2026-11-19/zhnb-brk-dast-15-mlrd-na-rekonstrukcziyu-avtodorogi/",
-  "createdAt": 1795140178839
+  "createdAt": 1795140178839,
+  "tr": {
+   "ru": {
+    "t": "Банк развития Казахстана одобрил финансирование трёх крупных автодорожных проектов",
+    "s": "Банк развития Казахстана утвердил финансирование проектов «QazAvtoJol» по дорогам Улгайсын–Саксаульск, Бейнеу–Саксаульск и Кызылорда–Саксаульск общей стоимостью почти 5 млрд долларов. Дорога Улгайсын–Саксаульск от границы с Россией до Шымкента (1,63 млрд долларов) будет полностью финансироваться за счёт банка; все три дороги должны быть введены в эксплуатацию до 2029 года."
+   },
+   "en": {
+    "t": "Development Bank of Kazakhstan approves financing for three major road projects",
+    "s": "The Development Bank of Kazakhstan approved financing for QazAvtoJol's Ulgaisyn–Saksaulsk, Beyneu–Saksaulsk and Kyzylorda–Saksaulsk road projects, with a total cost of almost 5 billion dollars. The Ulgaisyn–Saksaulsk road from the Russian border to Shymkent (1.63 billion dollars) will be fully financed by the bank; all three roads are to be commissioned by 2029."
+   }
+  }
  },
  {
   "id": "d20261120-05",
@@ -765,7 +975,17 @@
   "summary": "Kechasi 12 tumanda qor va mayda yomg‘ir yoqqach, viloyat yo‘llariga 50 birlik qor tozalash texnikasi, jumladan 35 ta kombinatsiyalashgan yo‘l mashinasi chiqarildi. Yo‘l xizmatlari jami 400 tonna muzlashga qarshi materialdan foydalandi, ko‘priklar va yo‘l o‘tkazgichlarga alohida e’tibor qaratildi.",
   "source": "SarBC",
   "url": "https://news.sarbc.ru/main/2026/11/19/322515.html",
-  "createdAt": 1795140178840
+  "createdAt": 1795140178840,
+  "tr": {
+   "ru": {
+    "t": "В Саратовской области после первого снега на дороги высыпано 400 тонн противогололёдных материалов",
+    "s": "После того как ночью в 12 районах прошли снег и мелкий дождь, на дороги области вывели 50 единиц снегоуборочной техники, в том числе 35 комбинированных дорожных машин. Дорожные службы использовали в общей сложности 400 тонн противогололёдных материалов; особое внимание уделялось мостам и путепроводам."
+   },
+   "en": {
+    "t": "Saratov region spreads 400 tonnes of de-icing material on roads after the first snow",
+    "s": "After snow and drizzle fell overnight in 12 districts, 50 units of snow-clearing equipment, including 35 combined road maintenance vehicles, were deployed on the region's roads. Road services used a total of 400 tonnes of de-icing material, paying special attention to bridges and overpasses."
+   }
+  }
  },
  {
   "id": "d20261121-01",
@@ -777,7 +997,17 @@
   "summary": "Qirg‘iziston chegarasidagi Uchqo‘rg‘on–Kengsoy bojxona postiga olib boruvchi D-128 yo‘lida kanal ustidan yangi ko‘prik qurildi. Ko‘prik kengligi 9 metrdan 15 metrga oshirildi, asfalt qoplamasi yotqizib bo‘lindi. Tuman yo‘l xo‘jaligi tashkiloti tutash yo‘lni kengaytirish ishlarini yakunlamoqda, yaqin kunlarda harakat ochilishi kutilmoqda.",
   "source": "UzDaily.uz",
   "url": "https://www.uzdaily.uz/ru/v-uzbekistane-zavershaiut-stroitelstvo-mosta-cherez-ferganskii-kanal/",
-  "createdAt": 1795226627227
+  "createdAt": 1795226627227,
+  "tr": {
+   "ru": {
+    "t": "В Учкурганском районе Наманганской области к эксплуатации готовится новый мост через Большой Ферганский канал",
+    "s": "На дороге D-128, ведущей к таможенному посту Учкурган–Кенгсай на границе с Кыргызстаном, построен новый мост через канал. Ширина моста увеличена с 9 до 15 метров, асфальтовое покрытие уже уложено. Районная организация дорожного хозяйства завершает работы по расширению примыкающей дороги; открытие движения ожидается в ближайшие дни."
+   },
+   "en": {
+    "t": "New bridge over the Great Fergana Canal in Uchkurgan district, Namangan, being prepared for operation",
+    "s": "A new bridge over the canal has been built on the D-128 road leading to the Uchkurgan–Kengsay customs post on the Kyrgyz border. The bridge width has been increased from 9 to 15 metres, and the asphalt surfacing has already been laid. The district road maintenance organisation is completing the widening of the adjoining road, and traffic is expected to open in the coming days."
+   }
+  }
  },
  {
   "id": "d20261121-02",
@@ -789,7 +1019,17 @@
   "summary": "16-noyabr kuni Bryusselda Markaziy Osiyo, Janubiy Kavkaz, Turkiya, Ukraina va YeI davlatlari ishtirokida transport bog‘liqligi bo‘yicha ikkinchi vazirlar uchrashuvi bo‘lib o‘tdi. Temir yo‘llar, avtomobil yo‘llari, portlar va chegara punktlarini yangilash, bojxona tartiblarini soddalashtirish ustuvor deb belgilandi. Toshkentdagi investorlar forumida kelishilgan loyihalar qatorida Nukus yaqinidagi A380 xalqaro yo‘li uchastkasini modernizatsiya qilish ham tilga olindi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/ru/2026/11/19/ministerial/",
-  "createdAt": 1795226627228
+  "createdAt": 1795226627228,
+  "tr": {
+   "ru": {
+    "t": "На встрече министров в Брюсселе обсудили модернизацию дорог и пунктов пропуска вдоль Среднего коридора",
+    "s": "16 ноября в Брюсселе состоялась вторая встреча министров по транспортной связанности с участием стран Центральной Азии, Южного Кавказа, Турции, Украины и ЕС. Приоритетными определены обновление железных дорог, автомобильных дорог, портов и пограничных пунктов, а также упрощение таможенных процедур. Среди проектов, согласованных на инвестиционном форуме в Ташкенте, упомянута и модернизация участка международной дороги A380 вблизи Нукуса."
+   },
+   "en": {
+    "t": "Ministerial meeting in Brussels discusses modernising roads and border crossings along the Middle Corridor",
+    "s": "On 16 November, the second ministerial meeting on transport connectivity was held in Brussels with the participation of Central Asia, the South Caucasus, Türkiye, Ukraine and EU states. Upgrading railways, roads, ports and border crossing points and simplifying customs procedures were set as priorities. Among the projects agreed at the investors' forum in Tashkent, the modernisation of a section of the A380 international road near Nukus was also mentioned."
+   }
+  }
  },
  {
   "id": "d20261121-03",
@@ -801,7 +1041,17 @@
   "summary": "Highways Today tahliliga ko‘ra, sanksiyalar, Fors ko‘rfazidagi yetkazib berish uzilishlari va NPZlardagi nosozliklar bitum ishlab chiqarishni qisqartirgan. Germaniyada 2026-yilning birinchi yarmida bitum ishlab chiqarish taxminan 16 foizga kamaygan, Fransiyada narx iyunda tonnasiga 617,5 yevroga yetgan. Yengilroq neft navlaridan bitum chiqishi kamligi ham taqchillikni kuchaytirmoqda.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/18/the-bitumen-supply-crisis/",
-  "createdAt": 1795226627229
+  "createdAt": 1795226627229,
+  "tr": {
+   "ru": {
+    "t": "Дефицит битума в Европе и Азии влияет на цены дорожного строительства",
+    "s": "Согласно анализу Highways Today, санкции, перебои с поставками в Персидском заливе и неисправности на НПЗ сократили производство битума. В Германии в первой половине 2026 года производство битума сократилось примерно на 16 процентов, во Франции цена в июне достигла 617,5 евро за тонну. Дефицит усиливает и низкий выход битума из более лёгких сортов нефти."
+   },
+   "en": {
+    "t": "Bitumen shortage in Europe and Asia is affecting road construction prices",
+    "s": "According to an analysis by Highways Today, sanctions, supply disruptions in the Persian Gulf and refinery outages have reduced bitumen production. In Germany, bitumen production fell by about 16 percent in the first half of 2026, and in France the price reached 617.5 euros per tonne in June. The low bitumen yield from lighter crude grades is also intensifying the shortage."
+   }
+  }
  },
  {
   "id": "d20261121-04",
@@ -813,7 +1063,17 @@
   "summary": "Volxov tumanidagi Pasha–Chasovenskoye–Kayvaksa yo‘lining 27-km da qayta qurilayotgan ko‘prik avvalgisidan 4 metr kengroq bo‘lib, ikki qatorli harakatga mo‘ljallangan. Yuk ko‘tarish qobiliyati 3 tonnadan 100 tonnaga oshirildi, asfalt va tashqi yoritish ishlari tugatildi, to‘siqlar va yo‘l belgilari o‘rnatilmoqda. Ishlar 2025-yil avgustida boshlangan, harakat vaqtinchalik aylanma ko‘prik orqali saqlangan.",
   "source": "Fontanka.ru",
   "url": "https://www.fontanka.ru/2026/11/20/76779446/",
-  "createdAt": 1795226627230
+  "createdAt": 1795226627230,
+  "tr": {
+   "ru": {
+    "t": "Реконструкция моста через реку Кондега в Ленинградской области вышла на завершающий этап",
+    "s": "Перестраиваемый мост на 27-м км дороги Паша–Часовенское–Кайваксы в Волховском районе на 4 метра шире прежнего и рассчитан на двухполосное движение. Грузоподъёмность увеличена с 3 до 100 тонн, работы по асфальтированию и наружному освещению завершены, устанавливаются ограждения и дорожные знаки. Работы начались в августе 2025 года, движение временно осуществлялось по объездному мосту."
+   },
+   "en": {
+    "t": "Reconstruction of the bridge over the Kondega River in Leningrad region reaches its final stage",
+    "s": "The bridge being rebuilt at km 27 of the Pasha–Chasovenskoye–Kayvaksa road in Volkhov district is 4 metres wider than the previous one and designed for two-lane traffic. Its load capacity has been increased from 3 to 100 tonnes, asphalt paving and external lighting have been completed, and barriers and road signs are being installed. Work began in August 2025, with traffic temporarily maintained via a detour bridge."
+   }
+  }
  },
  {
   "id": "d20261121-05",
@@ -825,7 +1085,17 @@
   "summary": "Nyu-Jersi va Delaverni bog‘lovchi ko‘prikning Nyu-Jersi yo‘nalishidagi qismida UHPC Solutions kompaniyasi 46 ta ko‘prik chokini almashtirdi. Sentyabr o‘rtasida boshlangan birinchi bosqich 24-noyabrga rejalashtirilgan edi, biroq to‘rt kun oldin yakunlanib, sakkiz qatorning barchasi ochildi. Ikkinchi bosqich 2027-yil fevralida boshlanadi.",
   "source": "NJ.com (Yahoo News)",
   "url": "https://www.yahoo.com/news/us/articles/major-bridge-project-finished-early-195739712.html",
-  "createdAt": 1795226627231
+  "createdAt": 1795226627231,
+  "tr": {
+   "ru": {
+    "t": "Работы по замене 46 деформационных швов на мосту Delaware Memorial завершены досрочно",
+    "s": "На части моста, соединяющего Нью-Джерси и Делавэр, в направлении Нью-Джерси компания UHPC Solutions заменила 46 мостовых швов. Первый этап, начатый в середине сентября, планировалось завершить к 24 ноября, однако он был закончен на четыре дня раньше, и все восемь полос были открыты. Второй этап начнётся в феврале 2027 года."
+   },
+   "en": {
+    "t": "Replacement of 46 expansion joints on the Delaware Memorial Bridge completed ahead of schedule",
+    "s": "On the New Jersey-bound portion of the bridge connecting New Jersey and Delaware, UHPC Solutions replaced 46 bridge joints. The first phase, which began in mid-September, was scheduled for 24 November but was completed four days early, and all eight lanes were opened. The second phase will begin in February 2027."
+   }
+  }
  },
  {
   "id": "d20261121-06",
@@ -837,7 +1107,17 @@
   "summary": "QazAvtoJol ma’lumotiga ko‘ra, 19-noyabr kuni soat 18:00 dan Astana–Shiderti–Pavlodar–Uspenka yo‘lining Aqmola viloyatidagi 16–200-km lar oralig‘ida harakat cheklandi, Pavlodar viloyatidagi 200–254-km lar oralig‘i esa barcha transport uchun yopildi. Qayta ochilish taxminan 20-noyabr soat 09:00 ga belgilangan, haydovchilar 1403 raqami orqali ma’lumot olishlari mumkin.",
   "source": "Kursiv.media",
   "url": "https://kz.kursiv.media/2026-11-19/lngr-closed-routes-november-19/",
-  "createdAt": 1795226627232
+  "createdAt": 1795226627232,
+  "tr": {
+   "ru": {
+    "t": "Из-за ухудшения погоды на двух участках трассы Астана–Павлодар ограничено движение",
+    "s": "По информации QazAvtoJol, 19 ноября с 18:00 ограничено движение на участке 16–200 км дороги Астана–Шидерты–Павлодар–Успенка в Акмолинской области, а участок 200–254 км в Павлодарской области закрыт для всех видов транспорта. Повторное открытие намечено примерно на 09:00 20 ноября; водители могут получить информацию по номеру 1403."
+   },
+   "en": {
+    "t": "Traffic restricted on two sections of the Astana–Pavlodar highway due to worsening weather",
+    "s": "According to QazAvtoJol, from 18:00 on 19 November traffic was restricted on km 16–200 of the Astana–Shiderty–Pavlodar–Uspenka road in Akmola region, while km 200–254 in Pavlodar region was closed to all vehicles. Reopening is scheduled for approximately 09:00 on 20 November; drivers can get information by calling 1403."
+   }
+  }
  },
  {
   "id": "d20261122-01",
@@ -849,7 +1129,17 @@
   "summary": "Prezident Parkentda investorlar bilan uchrashuvda sifati tekshirilmagan arzon import mahsulotlarini nazorat qilish uchun uchta zamonaviy sinov laboratoriyasi tashkil etilishini ma’lum qildi. Laboratoriyalar joyi bir oy ichida belgilanib, kelgusi yildan ishga tushiriladi. Shuningdek, kelasi yildan davlat hisobidagi qurilishlarda mahalliy materiallarga ustuvorlik beriladi va Yangi Toshkent pudratchilari uchun 200 mln dollarlik kredit liniyasi ochiladi.",
   "source": "President.uz",
   "url": "https://president.uz/oz/lists/view/9879",
-  "createdAt": 1795313111705
+  "createdAt": 1795313111705,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте, Фергане и Самарканде будут созданы три современные лаборатории для испытания строительных материалов",
+    "s": "На встрече с инвесторами в Паркенте Президент сообщил о создании трёх современных испытательных лабораторий для контроля дешёвой импортной продукции непроверенного качества. Места размещения лабораторий будут определены в течение месяца, а заработают они со следующего года. Кроме того, со следующего года на объектах, строящихся за счёт государства, приоритет будет отдаваться местным материалам, а для подрядчиков «Нового Ташкента» будет открыта кредитная линия на 200 млн долларов."
+   },
+   "en": {
+    "t": "Three modern construction materials testing laboratories to be set up in Tashkent, Fergana and Samarkand",
+    "s": "At a meeting with investors in Parkent, the President announced the establishment of three modern testing laboratories to control cheap imported products of unverified quality. The locations of the laboratories will be determined within a month, and they will start operating next year. In addition, from next year priority will be given to local materials in state-funded construction, and a 200 million dollar credit line will be opened for New Tashkent contractors."
+   }
+  }
  },
  {
   "id": "d20261122-02",
@@ -861,7 +1151,17 @@
   "summary": "Osiyo taraqqiyot banki vakili ma’lumotiga ko‘ra, A380 avtomagistralining Qo‘ng‘irot tumanidan Qozog‘iston chegarasigacha bo‘lgan 240 km qismi hamda Beruniy–Qorao‘zak oralig‘idagi 25 km qismi rekonstruksiya qilinmoqda. Ishlar 2027-yilda yakunlanishi rejalashtirilgan. Bank yo‘l bo‘ylab savdo, xizmat ko‘rsatish va ijtimoiy infratuzilmani ham rivojlantirish niyatida.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/20/adb-karakalpakstan/",
-  "createdAt": 1795313111706
+  "createdAt": 1795313111706,
+  "tr": {
+   "ru": {
+    "t": "АБР: участок дороги A380 Кунград–граница Казахстана будет реконструирован в 2027 году",
+    "s": "По информации представителя Азиатского банка развития, реконструируются участок автомагистрали A380 протяжённостью 240 км от Кунградского района до границы с Казахстаном, а также участок 25 км между Беруни и Караузяком. Завершение работ запланировано на 2027 год. Банк также намерен развивать торговую, сервисную и социальную инфраструктуру вдоль дороги."
+   },
+   "en": {
+    "t": "ADB: the Kungrad–Kazakhstan border section of the A380 road to be fully reconstructed in 2027",
+    "s": "According to a representative of the Asian Development Bank, the 240 km section of the A380 highway from Kungrad district to the Kazakhstan border and the 25 km section between Beruniy and Karauzyak are being reconstructed. Completion of the works is planned for 2027. The bank also intends to develop trade, service and social infrastructure along the road."
+   }
+  }
  },
  {
   "id": "d20261122-03",
@@ -873,7 +1173,17 @@
   "summary": "O‘zbekiston–Turkiya biznesni qo‘llab-quvvatlash bo‘yicha oliy darajadagi kengashning birinchi yig‘ilishida Prezident turk investorlarini pulli avtomobil yo‘llari, aeroportlar va logistika markazlari qurilishida ishtirok etishga chaqirdi. Koç Construction, Mimsan va OYAK kompaniyalari Yangi Toshkent loyihasiga qiziqish bildirgan.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/19/turkiye-new-tashkent/",
-  "createdAt": 1795313111707
+  "createdAt": 1795313111707,
+  "tr": {
+   "ru": {
+    "t": "Турецкие компании приглашены к участию в проектах платных автомагистралей в Узбекистане",
+    "s": "На первом заседании Совета высокого уровня по поддержке бизнеса Узбекистан–Турция Президент призвал турецких инвесторов участвовать в строительстве платных автомобильных дорог, аэропортов и логистических центров. Компании Koç Construction, Mimsan и OYAK проявили интерес к проекту «Новый Ташкент»."
+   },
+   "en": {
+    "t": "Turkish companies invited to toll motorway projects in Uzbekistan",
+    "s": "At the first meeting of the Uzbekistan–Türkiye High-Level Business Support Council, the President called on Turkish investors to take part in building toll roads, airports and logistics centres. Koç Construction, Mimsan and OYAK expressed interest in the New Tashkent project."
+   }
+  }
  },
  {
   "id": "d20261122-05",
@@ -885,7 +1195,17 @@
   "summary": "Niderlandiyaning Gaaga shahri bir yilda 507 436 ta yo‘lak plitasini olib tashlab, o‘rniga o‘simlik va maysa ekdi va bu bilan NK Tegelwippen tanlovida uchinchi marta g‘olib bo‘ldi. Plitalarning taxminan 350 mingtasi ko‘cha rekonstruksiyasi va kanalizatsiya almashtirish loyihalarida olingan. Shahar 2027–2028-yillarda ko‘kalamzorlashtirishga yana 6 mln yevro ajratgan.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/18/hague-removes-paving-slabs/",
-  "createdAt": 1795313111709
+  "createdAt": 1795313111709,
+  "tr": {
+   "ru": {
+    "t": "Гаага в 2026 году убрала с улиц более 507 тысяч тротуарных плит и озеленила их",
+    "s": "Нидерландский город Гаага за год убрал 507 436 тротуарных плит, засадив освободившиеся места растениями и газоном, и тем самым в третий раз стал победителем конкурса NK Tegelwippen. Около 350 тысяч плит было убрано в рамках проектов реконструкции улиц и замены канализации. На озеленение в 2027–2028 годах город выделил ещё 6 млн евро."
+   },
+   "en": {
+    "t": "The Hague removed over 507,000 paving tiles from its streets in 2026 and replaced them with greenery",
+    "s": "The Dutch city of The Hague removed 507,436 paving tiles in one year, planting plants and grass in their place, and thereby won the NK Tegelwippen competition for the third time. About 350,000 of the tiles were removed in street reconstruction and sewer replacement projects. The city has allocated another 6 million euros for greening in 2027–2028."
+   }
+  }
  },
  {
   "id": "d20261122-06",
@@ -897,7 +1217,17 @@
   "summary": "Yujno-Saxalinsk–Xolmsk (A-392) federal yo‘lining 4 km li Xolmsk dovoni qismida harakat tiklandi; bu yerda 2019-yilgi ko‘chkidan so‘ng transport vaqtinchalik aylanma yo‘ldan yurgan. Kapital ta’mir davomida 1 mln kub metrdan ortiq grunt olib tashlandi, qiyalik mustahkamlandi, 5 ta yangi quvur o‘tkazgich qurildi va 4 tasi ta’mirlandi. Burilish radiusi kengaytirilib, ko‘tarilish qiyaligi kamaytirildi.",
   "source": "PrimaMedia",
   "url": "https://primamedia.ru/news/2688007/",
-  "createdAt": 1795313111710
+  "createdAt": 1795313111710,
+  "tr": {
+   "ru": {
+    "t": "На Сахалине дорогу на Холмском перевале, закрытую из-за оползня, открыли на год раньше срока",
+    "s": "Движение восстановлено на 4-километровом участке Холмского перевала федеральной дороги Южно-Сахалинск–Холмск (А-392), где после оползня 2019 года транспорт временно ходил по объездной дороге. В ходе капитального ремонта было удалено более 1 млн кубометров грунта, укреплён откос, построено 5 новых водопропускных труб и отремонтировано 4. Радиус поворота увеличен, а продольный уклон подъёма уменьшен."
+   },
+   "en": {
+    "t": "Sakhalin reopens the Kholmsk Pass road, closed by a landslide, a year ahead of schedule",
+    "s": "Traffic has been restored on the 4 km Kholmsk Pass section of the Yuzhno-Sakhalinsk–Kholmsk (A-392) federal road, where after a 2019 landslide vehicles had temporarily used a detour. During the major repair, more than 1 million cubic metres of soil were removed, the slope was stabilised, 5 new culverts were built and 4 were repaired. The curve radius was widened and the uphill gradient reduced."
+   }
+  }
  },
  {
   "id": "d20261122-07",
@@ -909,7 +1239,17 @@
   "summary": "Yaponiya Yer, infratuzilma, transport va turizm vazirligi (MLIT) yo‘l hududida ajratilgan maxsus yuk polosasida toza energiyada ishlaydigan uchuvchisiz avtomatik transport vositalari harakatlanadigan yangi tizimni sinovdan o‘tkazmoqda. Sinovlar 28-oktabrdan 18-dekabrgacha NILIM (Tsukuba), Narita xalqaro aeroporti va kompaniyalar maydonlarida Taisei, Shimizu, Kajima kompaniyalari hamda Chiba prefekturasi boshchiligida o‘tkaziladi. Loyiha logistika inqirozini yumshatish va uglerod neytralligiga erishishga qaratilgan.",
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/road01_hh_002159.html",
-  "createdAt": 1795348239407
+  "createdAt": 1795348239407,
+  "tr": {
+   "ru": {
+    "t": "В Японии проходят полевые испытания «автоматизированной логистической дороги» в аэропорту Нарита и в Цукубе",
+    "s": "Министерство земли, инфраструктуры, транспорта и туризма Японии (MLIT) испытывает новую систему, в которой беспилотные автоматические транспортные средства на чистой энергии движутся по выделенной грузовой полосе в пределах дороги. Испытания проводятся с 28 октября по 18 декабря на площадках NILIM (Цукуба), международного аэропорта Нарита и компаний под руководством компаний Taisei, Shimizu, Kajima и префектуры Тиба. Проект направлен на смягчение логистического кризиса и достижение углеродной нейтральности."
+   },
+   "en": {
+    "t": "Japan conducts field tests of an “automated logistics road” at Narita Airport and in Tsukuba",
+    "s": "Japan's Ministry of Land, Infrastructure, Transport and Tourism (MLIT) is testing a new system in which driverless automated vehicles powered by clean energy run on a dedicated freight lane within the road area. The tests are being held from 28 October to 18 December at NILIM (Tsukuba), Narita International Airport and company sites, led by Taisei, Shimizu and Kajima as well as Chiba Prefecture. The project aims to ease the logistics crisis and achieve carbon neutrality."
+   }
+  }
  },
  {
   "id": "d20261122-08",
@@ -921,7 +1261,17 @@
   "summary": "Yunnan provinsiyasidagi Venshan–Mengzi temir yo‘lida uzunligi 789,71 m, yer sathidan balandligi 118 m gacha bo‘lgan Nanxi daryosi katta ko‘prigining eng baland — 105 metrli 9-tayanchi qurib bitkazildi. Tayanch ichi yuqori mustahkam beton bilan to‘ldirilgan po‘lat quvurlardan yig‘ilgan fazoviy panjara konstruksiya bo‘lib, Xitoy temir yo‘l qurilishida birinchi marta qo‘llanmoqda. Quruvchilar fikricha, bu yechim beton va po‘latni 30–50 foiz tejaydi va seysmik barqarorlikni oshiradi.",
   "source": "Xinhua (Telegram: Мосты Китая)",
   "url": "https://www.xinhuanet.com/politics/20261113/327d186617094771b05537cf4c12119e/c.html",
-  "createdAt": 1795348239408
+  "createdAt": 1795348239408,
+  "tr": {
+   "ru": {
+    "t": "В Китае впервые построена 105-метровая решётчатая опора для железнодорожного моста",
+    "s": "На железной дороге Вэньшань–Мэнцзы в провинции Юньнань завершено строительство самой высокой, 105-метровой опоры № 9 большого моста через реку Наньси длиной 789,71 м и высотой над землёй до 118 м. Опора представляет собой пространственную решётчатую конструкцию из стальных труб, заполненных высокопрочным бетоном, и впервые применяется в железнодорожном строительстве Китая. По мнению строителей, это решение экономит бетон и сталь на 30–50 процентов и повышает сейсмическую устойчивость."
+   },
+   "en": {
+    "t": "China builds its first 105-metre lattice pier for a railway bridge",
+    "s": "On the Wenshan–Mengzi railway in Yunnan province, the tallest pier — the 105-metre pier No. 9 — of the Nanxi River Grand Bridge, 789.71 m long and up to 118 m above the ground, has been completed. The pier is a spatial lattice structure assembled from steel tubes filled with high-strength concrete and is being used for the first time in China's railway construction. According to the builders, this solution saves 30–50 percent of concrete and steel and increases seismic stability."
+   }
+  }
  },
  {
   "id": "d20261122-09",
@@ -933,7 +1283,17 @@
   "summary": "Qo‘mita rais o‘rinbosari Obid Adilov 21-noyabr kuni Farg‘ona viloyati, Qo‘qon shahrida aholi bilan sayyor qabul o‘tkazdi. Qabulda 20 ga yaqin murojaat qabul qilindi; ular asosan yo‘llarni ta’mirlash, yo‘l chiziqlari va piyodalar yo‘laklariga oid. Murojaatlar tezkor ko‘rib chiqilib, amaliy yechim uchun mas’ullarga topshirildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90012",
-  "createdAt": 1795350000001
+  "createdAt": 1795350000001,
+  "tr": {
+   "ru": {
+    "t": "Комитет автомобильных дорог провёл выездной приём в Коканде: поступило около 20 обращений",
+    "s": "Заместитель председателя комитета Обид Адилов 21 ноября провёл выездной приём граждан в городе Коканд Ферганской области. На приёме было принято около 20 обращений, в основном касающихся ремонта дорог, дорожной разметки и пешеходных тротуаров. Обращения были оперативно рассмотрены и переданы ответственным лицам для практического решения."
+   },
+   "en": {
+    "t": "Committee for Roads holds a field reception in Kokand: about 20 appeals received",
+    "s": "Deputy Chairman of the Committee Obid Adilov held a field reception for residents in the city of Kokand, Fergana region, on 21 November. About 20 appeals were received, mainly concerning road repairs, road markings and pedestrian sidewalks. The appeals were promptly reviewed and handed over to the responsible officials for practical solutions."
+   }
+  }
  },
  {
   "id": "d20261122-10",
@@ -945,7 +1305,17 @@
   "summary": "Hindiston yo‘l transporti vaziri Nitin Gadkari Faridobod va Palval hududlarida Dehli–Agra yo‘lagi bo‘yicha loyihalarni ma’qulladi. Loyihalar uchta temir yo‘l ustidan o‘tuvchi ko‘prik, to‘rtta estakada va to‘rtta transport yer osti o‘tish joyini o‘z ichiga oladi; umumiy qiymati 11,24 mlrd rupiya.",
   "source": "Megaproject",
   "url": "https://megaproject.com/news/roadandbridge/gadkari-approves-rs-11-24-bn-delhi-agra-road-projects",
-  "createdAt": 1795350000002
+  "createdAt": 1795350000002,
+  "tr": {
+   "ru": {
+    "t": "В Индии одобрены проекты мостов и путепроводов на коридоре Дели–Агра стоимостью 11,24 млрд рупий",
+    "s": "Министр автомобильного транспорта Индии Нитин Гадкари одобрил проекты по коридору Дели–Агра в районах Фаридабад и Палвал. Проекты включают три моста над железной дорогой, четыре эстакады и четыре транспортных подземных перехода; общая стоимость — 11,24 млрд рупий."
+   },
+   "en": {
+    "t": "India approves bridge and overpass projects worth 11.24 billion rupees on the Delhi–Agra corridor",
+    "s": "India's Road Transport Minister Nitin Gadkari approved projects on the Delhi–Agra corridor in the Faridabad and Palwal areas. The projects include three railway overbridges, four flyovers and four vehicular underpasses; the total cost is 11.24 billion rupees."
+   }
+  }
  },
  {
   "id": "d20261122-11",
@@ -957,7 +1327,17 @@
   "summary": "Gilbert shahridagi yangi Ocotillo ko‘prigi qurilishi taxminan 116 mln dollarga tushdi, loyihalash, ruxsatnomalar va elektr tarmoqlarini ko‘prik ichiga ko‘chirish uchun yana 16 mln dollar sarflandi. Ko‘prik dekabrda harakatga ochiladi, undan oldin 21-noyabr kuni aholiga piyoda o‘tib ko‘rish imkoni berildi.",
   "source": "12News (Yahoo News)",
   "url": "https://www.yahoo.com/news/articles/gilbert-ocotillo-bridge-opens-december-025111626.html",
-  "createdAt": 1795350000003
+  "createdAt": 1795350000003,
+  "tr": {
+   "ru": {
+    "t": "В Аризоне в декабре откроется мост Ocotillo длиной почти одна миля",
+    "s": "Строительство нового моста Ocotillo в городе Гилберт обошлось примерно в 116 млн долларов, ещё 16 млн долларов было потрачено на проектирование, разрешения и перенос электросетей внутрь моста. Мост откроется для движения в декабре, а до этого, 21 ноября, жителям дали возможность пройти по нему пешком."
+   },
+   "en": {
+    "t": "Nearly one-mile-long Ocotillo Bridge in Arizona to open in December",
+    "s": "Construction of the new Ocotillo Bridge in the town of Gilbert cost about 116 million dollars, with another 16 million dollars spent on design, permits and relocating power lines inside the bridge. The bridge will open to traffic in December; before that, on 21 November, residents were given the opportunity to walk across it."
+   }
+  }
  },
  {
   "id": "d20261123-01",
@@ -969,7 +1349,17 @@
   "summary": "Toshkent shahar yo‘l harakatini tashkil etish markazi Qumariq ko‘chasidagi tartibga solinmagan, har yo‘nalishda ikki qatorli o‘tish joyida yorug‘lik bilan proyeksiya qilinadigan “zebra”ni sinovdan o‘tkazmoqda; natija yaxshi bo‘lsa, boshqa tumanlarga ham joriy etilishi mumkin. Gazeta.uz va mutaxassislar bunday yechim piyodalarni ko‘rinarli qilmasligini ta’kidlab, svetofor, xavfsizlik orolchalari, yaqinlashish joylarini yoritish va qatnov qismini toraytirish kabi choralarni tavsiya qildi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/22/crossings/",
-  "createdAt": 1795399479573
+  "createdAt": 1795399479573,
+  "tr": {
+   "ru": {
+    "t": "На улице Кумарик в Ташкенте испытывают проекционную «световую зебру» на пешеходном переходе",
+    "s": "Центр организации дорожного движения города Ташкента испытывает проецируемую светом «зебру» на нерегулируемом переходе улицы Кумарик с двумя полосами в каждом направлении; при хорошем результате решение может быть внедрено и в других районах. Gazeta.uz и специалисты отметили, что такое решение не делает пешеходов заметнее, и рекомендовали такие меры, как светофор, островки безопасности, освещение подходов и сужение проезжей части."
+   },
+   "en": {
+    "t": "Projected “light zebra” pedestrian crossing being tested on Qumariq Street in Tashkent",
+    "s": "The Tashkent City Traffic Management Center is testing a light-projected “zebra” at an unsignalized crossing on Qumariq Street with two lanes in each direction; if the results are good, it may be introduced in other districts as well. Gazeta.uz and experts noted that such a solution does not make pedestrians more visible and recommended measures such as traffic lights, refuge islands, lighting of the approaches and narrowing of the carriageway."
+   }
+  }
  },
  {
   "id": "d20261123-02",
@@ -981,7 +1371,17 @@
   "summary": "Avtomobil yo‘llari qo‘mitasi ma’lumotiga ko‘ra, Norin tumani markazida piyodalarning yo‘ldan xavfsiz va qulay o‘tishi uchun zamonaviy yer usti ko‘prigi qurilmoqda. Loyiha haqida “Namangan haqiqati” gazetasi “Xavfsizlik va qulaylik — ustuvor” sarlavhali maqola chop etdi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90001",
-  "createdAt": 1795399479574
+  "createdAt": 1795399479574,
+  "tr": {
+   "ru": {
+    "t": "В центре Нарынского района Наманганской области строится современный надземный пешеходный мост",
+    "s": "По информации Комитета автомобильных дорог, в центре Нарынского района строится современный надземный мост для безопасного и удобного перехода пешеходов через дорогу. О проекте газета «Наманган ҳақиқати» опубликовала статью под заголовком «Безопасность и удобство — в приоритете»."
+   },
+   "en": {
+    "t": "Modern pedestrian overpass under construction in the centre of Norin district, Namangan region",
+    "s": "According to the Committee for Roads, a modern pedestrian overpass is being built in the centre of Norin district so that pedestrians can cross the road safely and conveniently. The newspaper “Namangan haqiqati” published an article about the project titled “Safety and convenience are the priority”."
+   }
+  }
  },
  {
   "id": "d20261123-03",
@@ -993,7 +1393,17 @@
   "summary": "G4216 Ibin–Panzhixua tezyurar yo‘lining Jinsha daryosi ustidagi 1140 metrli osma ko‘prigi (asosiy oraliq 1060 m, po‘lat fermali, to‘rt qatorli, hisobiy tezlik 80 km/soat) 20-noyabrda asosiy ishlar bo‘yicha yakunlandi. Ko‘prik har biri 35 tonnali 72 ta yuk mashinasi bilan sinovdan o‘tdi va barcha ko‘rsatkichlar loyiha talablariga mos keldi.",
   "source": "Kaiping News (Tencent News)",
   "url": "https://news.qq.com/rain/a/20261121A03ZHJ00",
-  "createdAt": 1795399479575
+  "createdAt": 1795399479575,
+  "tr": {
+   "ru": {
+    "t": "Завершено строительство 1060-метрового висячего моста через реку Цзиньша, связывающего Сычуань и Юньнань",
+    "s": "Висячий мост длиной 1140 метров через реку Цзиньша на скоростной дороге G4216 Ибинь–Паньчжихуа (основной пролёт 1060 м, стальная ферма, четыре полосы, расчётная скорость 80 км/ч) 20 ноября завершён по основным работам. Мост прошёл испытания 72 грузовиками массой по 35 тонн каждый, и все показатели соответствовали проектным требованиям."
+   },
+   "en": {
+    "t": "Construction of the 1,060-metre Jinsha River suspension bridge linking Sichuan and Yunnan completed",
+    "s": "The 1,140-metre suspension bridge over the Jinsha River on the G4216 Yibin–Panzhihua expressway (main span 1,060 m, steel truss, four lanes, design speed 80 km/h) completed its main works on 20 November. The bridge was load-tested with 72 trucks of 35 tonnes each, and all indicators met the design requirements."
+   }
+  }
  },
  {
   "id": "d20261123-04",
@@ -1005,7 +1415,17 @@
   "summary": "21-noyabr kuni Smirna yaqinida I-285 ning janubiy yo‘nalishidagi barcha qatorlar ko‘prik ustidagi chok (header joint) nosozligi sabab yopildi. GDOT konstruksiyaga xavf yo‘qligini ma’lum qildi; pudratchilar shu kechasi vaqtinchalik ta’mir o‘tkazdi, doimiy ta’mir dekabr boshida boshlanadi.",
   "source": "FOX 5 Atlanta",
   "url": "https://www.fox5atlanta.com/news/i-285-bridge-separates-causing-closures-traffic-delays-smyrna-police",
-  "createdAt": 1795399479576
+  "createdAt": 1795399479576,
+  "tr": {
+   "ru": {
+    "t": "В Джорджии проблема с деформационным швом на мосту автомагистрали I-285 через реку Чаттахучи привела к закрытию дороги",
+    "s": "21 ноября у Смирны все полосы южного направления I-285 были закрыты из-за неисправности шва (header joint) на мосту. GDOT сообщил, что угрозы для конструкции нет; подрядчики в ту же ночь выполнили временный ремонт, постоянный ремонт начнётся в начале декабря."
+   },
+   "en": {
+    "t": "Expansion joint problem on I-285 bridge over the Chattahoochee River closes road in Georgia",
+    "s": "On 21 November near Smyrna, all southbound lanes of I-285 were closed due to a header joint failure on the bridge. GDOT stated that there was no danger to the structure; contractors carried out a temporary repair that night, and permanent repairs will begin in early December."
+   }
+  }
  },
  {
   "id": "d20261123-05",
@@ -1017,7 +1437,17 @@
   "summary": "INRIX Signal Analytics platformasi Arity kompaniyasining o‘n millionlab haydovchilar harakat ma’lumotlari bilan birlashtirildi, natijada ko‘plab chorrahalarda kuzatuvlar soni kamida to‘rt barobar oshadi. Bu muhandislarga kechikishlar, to‘xtashlar va svetofor rejimi samaradorligini yo‘l bo‘yi datchiklarisiz ham baholash imkonini beradi.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/19/inrix-arity-analytics/",
-  "createdAt": 1795399479577
+  "createdAt": 1795399479577,
+  "tr": {
+   "ru": {
+    "t": "INRIX и Arity расширили анализ сигналов на более чем 310 тысячах регулируемых перекрёстков в США",
+    "s": "Платформа INRIX Signal Analytics объединена с данными о движении десятков миллионов водителей компании Arity, в результате чего на многих перекрёстках число наблюдений возрастёт как минимум в четыре раза. Это позволяет инженерам оценивать задержки, остановки и эффективность режимов светофоров даже без придорожных датчиков."
+   },
+   "en": {
+    "t": "INRIX and Arity expand signal analysis to more than 310,000 signalised intersections in the US",
+    "s": "The INRIX Signal Analytics platform has been combined with Arity's movement data from tens of millions of drivers, increasing the number of observations at many intersections at least fourfold. This enables engineers to assess delays, stops and the effectiveness of signal timing even without roadside sensors."
+   }
+  }
  },
  {
   "id": "d20261123-06",
@@ -1029,7 +1459,17 @@
   "summary": "Aosta vodiysidagi Val Ferret’da 2061 metr balandlikdagi Rifugio Elena boshpanasiga olib boruvchi yo‘lni ikki qor ko‘chkisi 3–4 metr qalinlikda to‘sib qo‘ydi. 10 tonnalik Yanmar SV100 ekskavatori bilan yo‘l uch kunda qayta ochildi.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/21/yanmar-sv100-clears-alpine-access-road/",
-  "createdAt": 1795399479578
+  "createdAt": 1795399479578,
+  "tr": {
+   "ru": {
+    "t": "В итальянских Альпах дорогу, перекрытую лавиной, расчистили экскаватором за три дня",
+    "s": "В Валь-Ферре в долине Аоста две лавины перекрыли слоем толщиной 3–4 метра дорогу, ведущую к приюту Rifugio Elena на высоте 2061 метр. С помощью 10-тонного экскаватора Yanmar SV100 дорога была вновь открыта за три дня."
+   },
+   "en": {
+    "t": "Avalanche-blocked road in the Italian Alps cleared by excavator in three days",
+    "s": "In Val Ferret in the Aosta Valley, two avalanches blocked the road to the Rifugio Elena hut at an altitude of 2,061 metres with a layer 3–4 metres thick. The road was reopened in three days using a 10-tonne Yanmar SV100 excavator."
+   }
+  }
  },
  {
   "id": "d20261123-07",
@@ -1041,7 +1481,17 @@
   "summary": "MLIT va Milliy politsiya agentligi qoshidagi xavfsiz va qulay velosiped muhiti qo‘mitasi 24-noyabrda onlayn yig‘ilish o‘tkazadi. Kun tartibida 2025-moliya yili natijalari, velosiped siyosati yo‘nalishi va qo‘llanmalarni qayta ko‘rib chiqish masalalari bor.",
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/road01_hh_002170.html",
-  "createdAt": 1795399479579
+  "createdAt": 1795399479579,
+  "tr": {
+   "ru": {
+    "t": "В Японии начинается пересмотр руководства по развитию сети велосипедных дорог",
+    "s": "Комитет по безопасной и комфортной велосипедной среде при MLIT и Национальном полицейском агентстве 24 ноября проведёт онлайн-заседание. В повестке — итоги 2025 финансового года, направления велосипедной политики и пересмотр руководств."
+   },
+   "en": {
+    "t": "Japan to begin revising guidelines for developing cycling road networks",
+    "s": "The committee on a safe and comfortable cycling environment under MLIT and the National Police Agency will hold an online meeting on 24 November. The agenda includes the results of fiscal year 2025, the direction of cycling policy and revision of the guidelines."
+   }
+  }
  },
  {
   "id": "d20261124-01",
@@ -1053,7 +1503,17 @@
   "summary": "Filialda 60 tonna texnik tuz, 100 tonna qum va 70 tonna sovuq asfalt zaxirasi yaratildi. Tuz sepuvchi, traktor, ag‘dargich, yuklagich, ekskavator va greyderlardan iborat 11 ta maxsus texnika shay holatga keltirildi, 27 nafar ishchi esa isitish va tibbiy vositalar bilan ta’minlangan yotoqxonaga joylashtirildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90017",
-  "createdAt": 1795485724896
+  "createdAt": 1795485724896,
+  "tr": {
+   "ru": {
+    "t": "Бухарский филиал кластера «Узйулкуприк» подготовился к осенне-зимнему сезону",
+    "s": "В филиале создан запас из 60 тонн технической соли, 100 тонн песка и 70 тонн холодного асфальта. Приведены в готовность 11 единиц специальной техники, включая солеразбрасыватели, тракторы, отвалы, погрузчики, экскаваторы и грейдеры, а 27 рабочих размещены в общежитии, обеспеченном отоплением и медицинскими средствами."
+   },
+   "en": {
+    "t": "Bukhara branch of the “O‘zyo‘lko‘prik” cluster prepares for the autumn–winter season",
+    "s": "The branch has created stocks of 60 tonnes of technical salt, 100 tonnes of sand and 70 tonnes of cold asphalt. Eleven units of special equipment, including salt spreaders, tractors, blades, loaders, excavators and graders, have been made ready, and 27 workers have been accommodated in a dormitory provided with heating and medical supplies."
+   }
+  }
  },
  {
   "id": "d20261124-02",
@@ -1065,7 +1525,17 @@
   "summary": "Avtomobil yo‘llari qo‘mitasining Markaziy sinov laboratoriyasi mutaxassislari yo‘l qurilishi uchun qumning haqiqiy zichligini — g‘ovaklarsiz, faqat zarrachalar hajmiga nisbatan — sinovdan o‘tkazdi. Sinov tartibi mutaxassis tomonidan videoda tushuntirib berildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90026",
-  "createdAt": 1795485724897
+  "createdAt": 1795485724897,
+  "tr": {
+   "ru": {
+    "t": "В Центральной испытательной лаборатории определена истинная плотность песка, используемого в дорожном строительстве",
+    "s": "Специалисты Центральной испытательной лаборатории Комитета автомобильных дорог провели испытание истинной плотности песка для дорожного строительства — без пор, только по отношению к объёму частиц. Порядок испытания разъяснён специалистом в видео."
+   },
+   "en": {
+    "t": "Central Testing Laboratory determines the true density of sand used in road construction",
+    "s": "Specialists of the Central Testing Laboratory of the Committee for Roads tested the true density of sand for road construction — without voids, relative only to the volume of the particles. The test procedure was explained by a specialist in a video."
+   }
+  }
  },
  {
   "id": "d20261124-03",
@@ -1077,7 +1547,17 @@
   "summary": "Xovos tumanidagi 20V021 raqamli mahalliy ahamiyatdagi yo‘lning 13–14-kilometrlarida asfaltbeton qoplama yotqizish ishlari olib borilmoqda. Ishlar harakat xavfsizligi va qulayligini oshirish, aholi uchun yo‘l sharoitini yaxshilashga qaratilgan.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90038",
-  "createdAt": 1795485724898
+  "createdAt": 1795485724898,
+  "tr": {
+   "ru": {
+    "t": "На местной дороге 20V021 в Хавастском районе Сырдарьинской области укладывается асфальтобетонное покрытие",
+    "s": "На 13–14 километрах дороги местного значения № 20V021 в Хавастском районе ведутся работы по укладке асфальтобетонного покрытия. Работы направлены на повышение безопасности и удобства движения, улучшение дорожных условий для населения."
+   },
+   "en": {
+    "t": "Asphalt concrete surfacing being laid on local road 20V021 in Khovos District, Syrdarya Region",
+    "s": "Works to lay asphalt concrete surfacing are under way at kilometres 13–14 of local road No. 20V021 in Khovos District. The works aim to improve traffic safety and convenience and road conditions for the population."
+   }
+  }
  },
  {
   "id": "d20261124-04",
@@ -1089,7 +1569,17 @@
   "summary": "Ulitau viloyatidagi 208 km lik uchastka ochilishi bilan janubiy va markaziy hududlarni bog‘lovchi trassa to‘liq yangilandi, yo‘l vaqti ikki baravar qisqarishi kutilmoqda. Qurilishda qariyb 1,3 mln tonna asfaltbeton ishlatildi, 4 ta ko‘prik, 78 ta quvur va 18 ta chorva o‘tish joyi barpo etildi.",
   "source": "Zakon.kz",
   "url": "https://www.zakon.kz/sobytiia/6539639-v-kazakhstane-otkryli-trassu-svyazyvayushchuyu-yuzhnye-i-tsentralnye-regiony.html",
-  "createdAt": 1795485724899
+  "createdAt": 1795485724899,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане полностью завершена реконструкция 400-километровой дороги Кызылорда–Жезказган",
+    "s": "С открытием участка протяжённостью 208 км в Улытауской области трасса, связывающая южные и центральные регионы, полностью обновлена; ожидается, что время в пути сократится вдвое. При строительстве использовано около 1,3 млн тонн асфальтобетона, построены 4 моста, 78 труб и 18 скотопрогонов."
+   },
+   "en": {
+    "t": "Reconstruction of the 400 km Kyzylorda–Zhezkazgan road fully completed in Kazakhstan",
+    "s": "With the opening of a 208 km section in Ulytau Region, the highway connecting the southern and central regions has been fully renewed, and travel time is expected to be halved. About 1.3 million tonnes of asphalt concrete were used in construction, and 4 bridges, 78 culverts and 18 livestock crossings were built."
+   }
+  }
  },
  {
   "id": "d20261124-05",
@@ -1101,7 +1591,17 @@
   "summary": "10-noyabr kuni 5500 tonnalik suzuvchi kran yordamida 3318 tonnalik so‘nggi po‘lat quti bloki 29- va 30-tayanchlar orasiga o‘rnatildi. Loyihaning asosiy inshooti — oralig‘i 928 metr bo‘lgan besh oraliqli Lyuudyan osma ko‘prigi; dengiz yo‘nalishini 2026-yil oxirigacha ochish rejalashtirilgan.",
   "source": "Мосты Китая (Telegram)",
   "url": "https://t.me/mostyCN/906",
-  "createdAt": 1795485724900
+  "createdAt": 1795485724900,
+  "tr": {
+   "ru": {
+    "t": "На мосту Сямэнь–Цзиньмэнь полностью сомкнуты пролётные строения",
+    "s": "10 ноября с помощью плавучего крана грузоподъёмностью 5500 тонн между опорами 29 и 30 установлен последний стальной коробчатый блок массой 3318 тонн. Основное сооружение проекта — пятипролётный висячий мост Лююйдянь с пролётом 928 метров; открытие морского направления запланировано до конца 2026 года."
+   },
+   "en": {
+    "t": "Superstructure spans fully closed on the Xiamen–Kinmen Bridge",
+    "s": "On 10 November, a 5,500-tonne floating crane installed the last 3,318-tonne steel box segment between piers 29 and 30. The project's main structure is the five-span Liuwudian suspension bridge with a 928-metre span; the sea section is scheduled to open by the end of 2026."
+   }
+  }
  },
  {
   "id": "d20261124-06",
@@ -1113,7 +1613,17 @@
   "summary": "MLIT 25-noyabrda yo‘l egallash (senyo) tizimi bo‘yicha ekspertlar kichik qo‘mitasining uchinchi onlayn yig‘ilishini o‘tkazadi. Unda iyulda e’lon qilingan Yo‘llar to‘g‘risidagi qonun o‘zgarishlari asosida yo‘l ostidagi inshootlarni saqlash-ta’mirlash bo‘yicha kelishuvlar muhokama qilinadi; qo‘mita kanalizatsiya sababli yo‘l cho‘kishi hodisalaridan so‘ng tuzilgan.",
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/road01_hh_002171.html",
-  "createdAt": 1795485724901
+  "createdAt": 1795485724901,
+  "tr": {
+   "ru": {
+    "t": "В Японии объявлено 3-е заседание подкомитета экспертов по системе занятия дорог",
+    "s": "MLIT 25 ноября проведёт третье онлайн-заседание подкомитета экспертов по системе занятия дорог (сэнъё). На нём будут обсуждаться соглашения о содержании и ремонте сооружений под дорогами на основе изменений в Закон о дорогах, объявленных в июле; подкомитет создан после случаев проседания дорог из-за канализации."
+   },
+   "en": {
+    "t": "Japan announces 3rd meeting of expert subcommittee on road occupancy system",
+    "s": "MLIT will hold the third online meeting of the expert subcommittee on the road occupancy (senyo) system on 25 November. It will discuss agreements on maintenance and repair of facilities beneath roads based on the amendments to the Road Act announced in July; the subcommittee was set up after road subsidence incidents caused by sewers."
+   }
+  }
  },
  {
   "id": "d20261124-07",
@@ -1125,7 +1635,17 @@
   "summary": "Ikki yildan ortiq davom etgan ishlar natijasida ko‘prik velosiped yo‘laklari, kengaytirilgan piyodalar yo‘lagi, LED yoritish va aylanma chorraha bilan qayta qurildi. Ko‘prik ostidagi yo‘laklar va ko‘kalamzorlashtirish ishlari bahorda yakunlanadi.",
   "source": "WDBJ7",
   "url": "https://wdbj7.com/2026/11/23/wasena-businesses-prepare-bridge-reopening",
-  "createdAt": 1795485724902
+  "createdAt": 1795485724902,
+  "tr": {
+   "ru": {
+    "t": "В городе Роанок (штат Вирджиния) реконструирован мост Wasena 1938 года, открытие 30 ноября",
+    "s": "В результате работ, продолжавшихся более двух лет, мост реконструирован с велосипедными дорожками, расширенным тротуаром, светодиодным освещением и кольцевым перекрёстком. Работы по дорожкам под мостом и озеленению будут завершены весной."
+   },
+   "en": {
+    "t": "1938 Wasena Bridge in Roanoke, Virginia, rebuilt and opening on 30 November",
+    "s": "After more than two years of work, the bridge has been rebuilt with bike lanes, a widened sidewalk, LED lighting and a roundabout. Paths under the bridge and landscaping will be completed in the spring."
+   }
+  }
  },
  {
   "id": "d20261125-01",
@@ -1137,7 +1657,17 @@
   "summary": "Qoraqalpog‘iston Respublikasining Beruniy tumanida A380 avtomagistralining 632-kilometridan Beruniy shahriga boruvchi D154 (4R171a) yo‘lining 3–5-kilometrlik qismida qurilish-ta’mirlash ishlari olib borilmoqda. Yo‘l kengligi 10 metrdan 15 metrgacha oshiriladi, tungi yoritish va piyodalar yo‘laklari ham barpo etiladi. Bu o‘tkazuvchanlikni va harakat xavfsizligini oshirishi kutilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90045",
-  "createdAt": 1795572218060
+  "createdAt": 1795572218060,
+  "tr": {
+   "ru": {
+    "t": "В Берунийском районе дорога D154 расширяется с 10 до 15 метров",
+    "s": "В Берунийском районе Республики Каракалпакстан ведутся строительно-ремонтные работы на участке 3–5 км дороги D154 (4R171a), ведущей от 632-го километра автомагистрали A380 к городу Беруни. Ширина дороги будет увеличена с 10 до 15 метров, также будут устроены ночное освещение и пешеходные дорожки. Ожидается, что это повысит пропускную способность и безопасность движения."
+   },
+   "en": {
+    "t": "Road D154 in Beruniy District being widened from 10 to 15 metres",
+    "s": "In Beruniy District of the Republic of Karakalpakstan, construction and repair works are under way on the 3–5 km section of road D154 (4R171a), which runs from kilometre 632 of the A380 highway to the city of Beruniy. The road width will be increased from 10 to 15 metres, and night lighting and pedestrian walkways will also be built. This is expected to improve capacity and traffic safety."
+   }
+  }
  },
  {
   "id": "d20261125-02",
@@ -1149,7 +1679,17 @@
   "summary": "Farg‘ona viloyatida mahalla ichki yo‘llarini ta’mirlash va asfaltlash davom etmoqda: Buvayda tumanining Tepalik mahallasida aholi va homiylar mablag‘i hisobiga qariyb 6 km yo‘l asfaltlandi, Quva tumanining Sultonobod mahallasida “Tashabbusli byudjet” doirasida 3 km dan ortiq yo‘l yotqizildi. Soykeldi mahallasida 3,4 km yo‘lni ta’mirlash uchun 1,6 mlrd so‘mdan ortiq ajratilgan, So‘x tumanining olti mahallasida esa jami 23,3 km yo‘l asfaltlandi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90071",
-  "createdAt": 1795572218061
+  "createdAt": 1795572218061,
+  "tr": {
+   "ru": {
+    "t": "В махаллях Ферганской области заасфальтированы десятки километров внутренних дорог",
+    "s": "В Ферганской области продолжается ремонт и асфальтирование внутриквартальных дорог махаллей: в махалле Тепалик Бувайдинского района за счёт средств населения и спонсоров заасфальтировано почти 6 км дороги, в махалле Султанабад Кувинского района в рамках «Инициативного бюджета» уложено более 3 км дороги. На ремонт 3,4 км дороги в махалле Сойкелди выделено более 1,6 млрд сумов, а в шести махаллях Сохского района заасфальтировано в общей сложности 23,3 км дорог."
+   },
+   "en": {
+    "t": "Dozens of kilometres of internal roads paved in mahallas of Fergana Region",
+    "s": "Repair and asphalt paving of internal mahalla roads continues in Fergana Region: in the Tepalik mahalla of Buvayda District, almost 6 km of road were paved with funds from residents and sponsors, and in the Sultonobod mahalla of Quva District more than 3 km of road were laid under the “Initiative Budget”. More than 1.6 billion soums were allocated to repair 3.4 km of road in the Soykeldi mahalla, while a total of 23.3 km of roads were paved in six mahallas of Sokh District."
+   }
+  }
  },
  {
   "id": "d20261125-03",
@@ -1161,7 +1701,17 @@
   "summary": "Chilonzor tumanida Bunyodkor va Naqqoshlik ko‘chalari oralig‘ida Anhor kanalining 1,7 km qismida yangi dam olish hududi barpo etilmoqda. Loyihada kanalning ikki qirg‘og‘ini bog‘lovchi uchta ko‘prik, jami 3,4 km velosiped va piyodalar yo‘lagi hamda 500 dan ortiq ko‘chat ko‘zda tutilgan. Kanal o‘zanining 500 metrdan ortiq qismida beton ishlari yakunlangan, hudud 2027-yil may oyida ochilishi rejalashtirilgan.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/24/anhor/",
-  "createdAt": 1795572218062
+  "createdAt": 1795572218062,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте вдоль канала Анхор строится 1,7-километровая набережная с тремя мостами",
+    "s": "В Чиланзарском районе на участке канала Анхор протяжённостью 1,7 км между улицами Бунёдкор и Наккошлик создаётся новая зона отдыха. Проектом предусмотрены три моста, соединяющие оба берега канала, в общей сложности 3,4 км велосипедных и пешеходных дорожек, а также более 500 саженцев. На участке русла канала протяжённостью более 500 метров бетонные работы завершены, открытие территории запланировано на май 2027 года."
+   },
+   "en": {
+    "t": "1.7 km promenade with three bridges under construction along the Ankhor Canal in Tashkent",
+    "s": "In Chilanzar District, a new recreation area is being built along a 1.7 km section of the Ankhor Canal between Bunyodkor and Naqqoshlik streets. The project includes three bridges connecting the two banks of the canal, a total of 3.4 km of cycle and pedestrian paths and more than 500 saplings. Concrete works have been completed on more than 500 metres of the canal bed, and the area is scheduled to open in May 2027."
+   }
+  }
  },
  {
   "id": "d20261125-04",
@@ -1173,7 +1723,17 @@
   "summary": "Adliya vazirligi alifbodagi o‘zgarishlarni sohalarda qo‘llash bo‘yicha hukumat qarori loyihasini muhokamaga qo‘ydi. Loyihaga ko‘ra, 2027-yildan boshlab yo‘l belgilari, ko‘rsatkichlar va joy nomlari yozuvlari, shuningdek aeroport, vokzal va jamoat transportidagi yozuvlar reja asosida bosqichma-bosqich yangilanadi. Ijrochilar qatorida Transport vazirligi va Avtomobil yo‘llari qo‘mitasi ham ko‘rsatilgan.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/23/inscription/",
-  "createdAt": 1795572218063
+  "createdAt": 1795572218063,
+  "tr": {
+   "ru": {
+    "t": "Предложен поэтапный перевод дорожных знаков и указателей на новый узбекский алфавит",
+    "s": "Министерство юстиции вынесло на обсуждение проект постановления правительства о применении изменений в алфавите в различных сферах. Согласно проекту, с 2027 года надписи на дорожных знаках, указателях и названиях населённых пунктов, а также надписи в аэропортах, на вокзалах и в общественном транспорте будут поэтапно обновляться по плану. Среди исполнителей указаны также Министерство транспорта и Комитет автомобильных дорог."
+   },
+   "en": {
+    "t": "Phased transition of road signs and direction signs to the new Uzbek alphabet proposed",
+    "s": "The Ministry of Justice put up for discussion a draft government resolution on applying the alphabet changes across sectors. Under the draft, from 2027 inscriptions on road signs, direction signs and place names, as well as inscriptions at airports, stations and on public transport, will be updated step by step according to a plan. The Ministry of Transport and the Committee for Roads are also listed among the implementing bodies."
+   }
+  }
  },
  {
   "id": "d20261125-05",
@@ -1185,7 +1745,17 @@
   "summary": "Jiangsi provinsiyasining Nanchang shahrida Gan daryosining janubiy tarmog‘i ustidan o‘tgan 1827 metrli Jiangjunzhou ko‘prigi 24-noyabrda topshirish-qabul sinovidan o‘tib, sinov ekspluatatsiyasiga kirdi. Asosiy oralig‘i 225 metr bo‘lgan ushbu ko‘prik orqa vantlarsiz vantli ko‘priklar orasida eng katta oraliqqa va eng baland kompozit konstruksiyali qiya pilonga ega deb e’tirof etilmoqda.",
   "source": "Nanchang Daily / ifeng.com",
   "url": "https://jx.ifeng.com/c/8yJkFzEWPTv",
-  "createdAt": 1795572218064
+  "createdAt": 1795572218064,
+  "tr": {
+   "ru": {
+    "t": "Мост Цзянцзюньчжоу в Наньчане принят с двумя мировыми рекордами",
+    "s": "В городе Наньчан провинции Цзянси мост Цзянцзюньчжоу длиной 1827 метров через южный рукав реки Гань 24 ноября прошёл приёмо-сдаточные испытания и введён в пробную эксплуатацию. Этот мост с основным пролётом 225 метров признаётся имеющим наибольший пролёт среди вантовых мостов без задних вант и самый высокий наклонный пилон композитной конструкции."
+   },
+   "en": {
+    "t": "Jiangjunzhou Bridge in Nanchang accepted with two world records",
+    "s": "In Nanchang, Jiangxi Province, the 1,827-metre Jiangjunzhou Bridge over the southern branch of the Gan River passed acceptance tests on 24 November and entered trial operation. With a main span of 225 metres, the bridge is recognised as having the largest span among cable-stayed bridges without back stays and the tallest inclined pylon of composite construction."
+   }
+  }
  },
  {
   "id": "d20261125-06",
@@ -1197,7 +1767,17 @@
   "summary": "Xitoyning 210-milliy yo‘li Si’an aylanma qismida Veyxe daryosi ustidagi 2202 metrli ko‘prik konstruktiv tutashtirildi, chap tomondagi qatnov qismining asosiy konstruksiyasi shakllandi. Ko‘prik 396 ta suv osti qoziq va 20 ta yirik rostverkka tayanadi; olti tasmali, hisobiy tezligi 80 km/soat. Umumiy uzunligi 60,11 km bo‘lgan yo‘l ishga tushgach, Gaolindan Chan’angacha yo‘l vaqti 1 soat 50 daqiqadan 45 daqiqagacha qisqaradi.",
   "source": "Xi'an Evening News / hsw.cn",
   "url": "https://news.hsw.cn/system/2026/1124/1976549.shtml",
-  "createdAt": 1795572218065
+  "createdAt": 1795572218065,
+  "tr": {
+   "ru": {
+    "t": "Мост Вэйхэ длиной 2,2 км на объездной дороге Сиань конструктивно сомкнут",
+    "s": "На сианьском объездном участке национальной дороги 210 в Китае конструктивно сомкнут мост длиной 2202 метра через реку Вэйхэ, сформирована основная конструкция левой проезжей части. Мост опирается на 396 подводных свай и 20 крупных ростверков; он шестиполосный, расчётная скорость 80 км/ч. После ввода в эксплуатацию дороги общей протяжённостью 60,11 км время в пути от Гаолина до Чанъаня сократится с 1 часа 50 минут до 45 минут."
+   },
+   "en": {
+    "t": "2.2 km Weihe Bridge on the Xi'an bypass structurally closed",
+    "s": "On the Xi'an bypass section of China's National Highway 210, the 2,202-metre bridge over the Weihe River was structurally closed, and the main structure of the left carriageway has been formed. The bridge rests on 396 underwater piles and 20 large pile caps; it has six lanes and a design speed of 80 km/h. Once the road with a total length of 60.11 km opens, travel time from Gaoling to Chang'an will be cut from 1 hour 50 minutes to 45 minutes."
+   }
+  }
  },
  {
   "id": "d20261125-07",
@@ -1209,7 +1789,17 @@
   "summary": "Cheboksari shahridagi Moskva ko‘prigida pudratchi asosiy qurilish-montaj ishlarini muddatidan oldin yakunlagani sababli 24-noyabrga o‘tar kechasi to‘liq transport harakati tiklandi. Yakuniy bosqichda suv qochirish lotoklarini almashtirish va beton sirtlarini ta’mirlash ishlari qoldi. Bu ishlar ko‘prikni yopmasdan, faqat tungi vaqtda qisman tasma cheklovlari bilan bajariladi.",
   "source": "Cheboksari shahar ma’muriyati",
   "url": "https://mosk.cap.ru/news/2026/11/24/v-cheboksarah-dosrochno-o",
-  "createdAt": 1795572218066
+  "createdAt": 1795572218066,
+  "tr": {
+   "ru": {
+    "t": "Движение по Московскому мосту в Чебоксарах после ремонта полностью открыто досрочно",
+    "s": "На Московском мосту в Чебоксарах в ночь на 24 ноября восстановлено полное движение транспорта, поскольку подрядчик досрочно завершил основные строительно-монтажные работы. На завершающем этапе остались замена водоотводных лотков и ремонт бетонных поверхностей. Эти работы будут выполняться без закрытия моста, только в ночное время с частичными ограничениями полос."
+   },
+   "en": {
+    "t": "Traffic on Moscow Bridge in Cheboksary fully reopened ahead of schedule after repairs",
+    "s": "Full traffic was restored on the Moscow Bridge in Cheboksary on the night of 24 November after the contractor completed the main construction and installation works ahead of schedule. Replacement of drainage trays and repair of concrete surfaces remain for the final stage. These works will be carried out without closing the bridge, only at night with partial lane restrictions."
+   }
+  }
  },
  {
   "id": "d20261125-08",
@@ -1221,7 +1811,17 @@
   "summary": "Osiyo taraqqiyot banki Tojikistonda transport loyihalarini tayyorlash mexanizmi uchun 20 mln dollargacha imtiyozli moliyalashni ma’qulladi, shundan 5 mln dollari grant hisoblanadi. Mablag‘ texnik-iqtisodiy asoslash, muhandislik loyihalari va ekologik baholashga sarflanadi; birinchi bo‘lib Dushanbedagi Somoniy shohko‘chasi bo‘ylab 7 km lik elektr avtobuslar uchun ustuvor yo‘lak loyihalanadi. 2027–2030-yillarda avtomobil yo‘llari, chegara o‘tish joylari va logistika loyihalarini tayyorlash ham rejalashtirilgan.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/11/24/adb-tajikistan-transport-infrastructure/",
-  "createdAt": 1795572218067
+  "createdAt": 1795572218067,
+  "tr": {
+   "ru": {
+    "t": "АБР выделил до 20 млн долларов на подготовку транспортных проектов в Таджикистане",
+    "s": "Азиатский банк развития одобрил льготное финансирование механизма подготовки транспортных проектов в Таджикистане в размере до 20 млн долларов, из которых 5 млн долларов составляет грант. Средства будут направлены на технико-экономическое обоснование, инженерное проектирование и экологическую оценку; первым будет спроектирована приоритетная полоса протяжённостью 7 км для электробусов вдоль проспекта Сомони в Душанбе. На 2027–2030 годы также запланирована подготовка проектов автомобильных дорог, пунктов пересечения границы и логистики."
+   },
+   "en": {
+    "t": "ADB allocates up to $20 million to prepare transport projects in Tajikistan",
+    "s": "The Asian Development Bank approved concessional financing of up to $20 million for a transport project preparation facility in Tajikistan, of which $5 million is a grant. The funds will go to feasibility studies, engineering designs and environmental assessments; the first to be designed is a 7 km priority lane for electric buses along Somoni Avenue in Dushanbe. Preparation of road, border crossing and logistics projects is also planned for 2027–2030."
+   }
+  }
  },
  {
   "scope": "local",
@@ -1233,7 +1833,17 @@
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90112",
   "id": "d20261126-01",
-  "createdAt": 1795658510947
+  "createdAt": 1795658510947,
+  "tr": {
+   "ru": {
+    "t": "В Кашкадарье в лаборатории проверяется качество асфальтобетонного покрытия на 4–41-км дороги D147",
+    "s": "Кашкадарьинский филиал Центральной испытательной лаборатории определяет показатели качества асфальтобетонного покрытия на участке 4–41-го километров автомобильной дороги D147. Из мелкозернистого горячего асфальтобетона, уложенного подрядчиком Карши ЙМФДМ, отобраны керны, которые после лабораторных испытаний будут переданы в аналитический отдел."
+   },
+   "en": {
+    "t": "Quality of asphalt concrete pavement on km 4–41 of road D147 being tested in the laboratory in Kashkadarya",
+    "s": "The Kashkadarya branch of the Central Testing Laboratory is determining the quality indicators of the asphalt concrete pavement on the 4–41 km section of road D147. Core samples were taken from the fine-grained hot asphalt concrete laid by the contractor Qarshi YMFDM and, after laboratory testing, will be submitted to the analysis department."
+   }
+  }
  },
  {
   "scope": "local",
@@ -1245,7 +1855,17 @@
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90100",
   "id": "d20261126-02",
-  "createdAt": 1795658510948
+  "createdAt": 1795658510948,
+  "tr": {
+   "ru": {
+    "t": "В Багдадском районе после обращения жителей нанесён пешеходный переход у школы № 49",
+    "s": "На выездном приёме заместителя председателя Комитета автомобильных дорог Обида Адилова в Ферганской области жители махалли Кушчинор попросили организовать пешеходный переход на 2-м километре дороги государственного значения 40V 047 вблизи школы № 49. После обращения подразделение дорожного хозяйства Багдадского района нанесло разметку перехода."
+   },
+   "en": {
+    "t": "Pedestrian crossing marked near School No. 49 in Bagdad District following residents' request",
+    "s": "At an off-site reception held in Fergana Region by Obid Adilov, Deputy Chairman of the Committee for Roads, residents of the Qo‘shchinor mahalla asked for a pedestrian crossing to be arranged at the 2nd kilometre of the state road 40V 047 near School No. 49. Following the request, the Bagdad District road maintenance unit marked the crossing."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -1257,7 +1877,17 @@
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/road01_hh_002172.html",
   "id": "d20261126-03",
-  "createdAt": 1795658510949
+  "createdAt": 1795658510949,
+  "tr": {
+   "ru": {
+    "t": "Япония распространит программу зимней безопасности школьных маршрутов на 16 снежных районов",
+    "s": "MLIT распространяет этой зимой на 16 снежных районов опыт координационных советов, объединяющих владельцев дорог, школы, местные органы власти и полицию, который прошлой зимой был апробирован в 8 районах. Меры включают выявление опасных в зимний период мест, уборку снега до того, как учащиеся пойдут в школу (вместе с тротуарами), превентивную уборку при ожидании сильного снегопада и установку снеготаялок."
+   },
+   "en": {
+    "t": "Japan to expand winter school route safety programme to 16 snowy areas",
+    "s": "This winter, MLIT is extending to 16 snowy areas the experience of coordination councils bringing together road administrators, schools, local authorities and police, which was piloted in 8 areas last winter. Measures include identifying winter hazard spots, clearing snow (including sidewalks) before students go to school, pre-emptive clearing when heavy snow is expected, and installing snow-melting equipment."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -1269,7 +1899,17 @@
   "source": "OPB",
   "url": "https://www.opb.org/article/2026/11/25/abernethy-bridge-oregon-move-first-look/",
   "id": "d20261126-04",
-  "createdAt": 1795658510950
+  "createdAt": 1795658510950,
+  "tr": {
+   "ru": {
+    "t": "Проезжая часть северного направления моста Abernethy в Орегоне сдвинута на 7 футов к югу",
+    "s": "На мосту Abernethy автомагистрали I-205 через реку Уилламетт в выходные проезжая часть северного направления была поднята и смещена на 7 футов (около 2,1 м) к югу. Проект, реализуемый с 2022 года, предусматривает расширение моста под будущую дополнительную полосу и повышение его сейсмостойкости: новые опоры заглублены до коренных пород на глубину 200 футов. Стоимость проекта выросла с первоначальных 495 млн долларов до 697 млн долларов."
+   },
+   "en": {
+    "t": "Northbound deck of Oregon's Abernethy Bridge shifted 7 feet south",
+    "s": "Over the weekend, the northbound deck of the Abernethy Bridge carrying the I-205 freeway over the Willamette River was lifted and shifted 7 feet (about 2.1 m) to the south. The project, under way since 2022, aims to widen the bridge for a future additional lane and improve its seismic resilience: new piers have been taken down to bedrock at a depth of 200 feet. The project cost has risen from an initial 495 million dollars to 697 million dollars."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -1281,7 +1921,17 @@
   "source": "ИЖ1.ру",
   "url": "https://izh1.ru/text/gorod/2026/11/25/76789220/",
   "id": "d20261126-05",
-  "createdAt": 1795658510951
+  "createdAt": 1795658510951,
+  "tr": {
+   "ru": {
+    "t": "В Удмуртии на новом мосту через реку Позим открыто движение в тестовом режиме",
+    "s": "В Удмуртии на новом мосту через реку Позим в тестовом режиме запущено движение автомобилей; на мост уложено два слоя асфальта, основная проезжая часть заасфальтирована на 70 процентов. Путепровод через железную дорогу готов на 65 процентов, строятся два надземных пешеходных перехода с лифтами и транспортные развязки; полностью завершить реконструкцию планируется в 2027 году."
+   },
+   "en": {
+    "t": "Traffic opens in test mode on the new bridge over the Pozim River in Udmurtia",
+    "s": "In Udmurtia, vehicle traffic has been launched in test mode on the new bridge over the Pozim River; two layers of asphalt have been laid on the bridge, and 70 percent of the main carriageway has been paved. The overpass over the railway is 65 percent complete, and two pedestrian overpasses with lifts and traffic interchanges are under construction; full completion of the reconstruction is planned for 2027."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -1293,7 +1943,17 @@
   "source": "Мосты Китая (Telegram)",
   "url": "https://t.me/mostyCN/919",
   "id": "d20261126-06",
-  "createdAt": 1795658510952
+  "createdAt": 1795658510952,
+  "tr": {
+   "ru": {
+    "t": "1281-метровый вантовый мост Седжингкат в Сараваке сдан в пробную эксплуатацию",
+    "s": "В малайзийском штате Саравак в пробном режиме открыт мост Седжингкат, построенный при участии китайских компаний. Вантовый мост арфовой схемы длиной 1281,2 м связывает территорию планируемого глубоководного порта с новым международным аэропортом Кучинга."
+   },
+   "en": {
+    "t": "1,281-metre Sejingkat cable-stayed bridge in Sarawak handed over for trial operation",
+    "s": "The Sejingkat Bridge, built with the participation of Chinese companies in the Malaysian state of Sarawak, has opened on a trial basis. The 1,281.2 m harp-type cable-stayed bridge links the area of the planned deep-water port with Kuching's new international airport."
+   }
+  }
  },
  {
   "id": "d20261127-01",
@@ -1305,7 +1965,17 @@
   "summary": "“O‘zyo‘lko‘prik” klasteri M39b Toshkent halqa avtomobil yo‘lining 42–47-km qismida to‘rtta yer usti piyodalar o‘tish joyini barpo etmoqda. Ulardan ikkitasi tayyor, qolgan ikkitasida ishlar davom etmoqda. 45,5-km dagi o‘tish joyida metall konstruksiya va zinapoyalar pardozlanib, lift o‘rnatilmoqda, yo‘lakka travertin plitalar yotqizishga tayyorgarlik ko‘rilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90128",
-  "createdAt": 1795745071581
+  "createdAt": 1795745071581,
+  "tr": {
+   "ru": {
+    "t": "На 42–47-км Ташкентской кольцевой дороги строятся четыре надземных пешеходных перехода",
+    "s": "Кластер «Узйулкуприк» сооружает четыре надземных пешеходных перехода на 42–47-км участке Ташкентской кольцевой автомобильной дороги M39b. Два из них готовы, на остальных двух работы продолжаются. На переходе на 45,5-км ведётся отделка металлоконструкций и лестниц, устанавливается лифт, идёт подготовка к укладке травертиновых плит на проход."
+   },
+   "en": {
+    "t": "Four pedestrian overpasses under construction on km 42–47 of the Tashkent Ring Road",
+    "s": "The “O‘zyo‘lko‘prik” cluster is building four pedestrian overpasses on the 42–47 km section of the M39b Tashkent Ring Road. Two of them are complete, and work continues on the remaining two. At the crossing at km 45.5, the steel structure and stairs are being finished, a lift is being installed, and preparations are under way to lay travertine slabs on the walkway."
+   }
+  }
  },
  {
   "id": "d20261127-02",
@@ -1317,7 +1987,17 @@
   "summary": "Uchko‘prik tumani yo‘llardan foydalanish korxonasida 2026–2027-yillar kuz-qish mavsumiga tayyorgarlik o‘rganildi. Zaxirada 281 m³ qum (reja 275), 100 tonna tuz (reja bajarilgan) va 150 tonna sovuq asfalt (reja 140) bor. Yo‘l belgilari, chiziqlar va piyodalar o‘tish joylari ham tekshirilib, aniqlangan kamchiliklarni bartaraf etish topshirildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90129",
-  "createdAt": 1795745071582
+  "createdAt": 1795745071582,
+  "tr": {
+   "ru": {
+    "t": "В Учкуприкском районе Ферганы запасы песка, соли и холодного асфальта на зимний сезон собраны сверх плана",
+    "s": "На Учкуприкском предприятии по эксплуатации дорог проверена подготовка к осенне-зимнему сезону 2026–2027 годов. В запасе 281 м³ песка (план 275), 100 тонн соли (план выполнен) и 150 тонн холодного асфальта (план 140). Также проверены дорожные знаки, разметка и пешеходные переходы, поручено устранить выявленные недостатки."
+   },
+   "en": {
+    "t": "Sand, salt and cold asphalt stocks for winter exceed plan in Uchkuprik District, Fergana",
+    "s": "Preparations for the 2026–2027 autumn-winter season were reviewed at the Uchkuprik District road maintenance enterprise. Stocks include 281 m³ of sand (plan 275), 100 tonnes of salt (plan met) and 150 tonnes of cold asphalt (plan 140). Road signs, markings and pedestrian crossings were also inspected, and instructions were given to eliminate the identified deficiencies."
+   }
+  }
  },
  {
   "id": "d20261127-03",
@@ -1329,7 +2009,17 @@
   "summary": "Avtomobil yo‘llari qo‘mitasi rahbariyati Farg‘ona viloyatida o‘tkazgan sayyor qabulda aholi Buvayda tumanidagi 40V128 yo‘lining 2–3-km qismida piyodalar yo‘lakchasi qurishni so‘ragan edi. Murojaatdan so‘ng Buvayda yo‘llardan foydalanish korxonasi 0,4 km uzunlikdagi piyodalar yo‘lakchasini barpo etdi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90121",
-  "createdAt": 1795745071583
+  "createdAt": 1795745071583,
+  "tr": {
+   "ru": {
+    "t": "В Бувайдинском районе по обращению жителей вдоль дороги 40V128 построен пешеходный тротуар длиной 0,4 км",
+    "s": "На выездном приёме, проведённом руководством Комитета автомобильных дорог в Ферганской области, жители попросили построить пешеходный тротуар на 2–3-км участке дороги 40V128 в Бувайдинском районе. После обращения Бувайдинское предприятие по эксплуатации дорог построило пешеходный тротуар длиной 0,4 км."
+   },
+   "en": {
+    "t": "0.4 km sidewalk built along road 40V128 in Buvayda District following residents' request",
+    "s": "At an off-site reception held by the leadership of the Committee for Roads in Fergana Region, residents asked for a sidewalk to be built on the 2–3 km section of road 40V128 in Buvayda District. Following the request, the Buvayda road maintenance enterprise built a 0.4 km long sidewalk."
+   }
+  }
  },
  {
   "id": "d20261127-04",
@@ -1341,7 +2031,17 @@
   "summary": "Xan daryosi ustidan o‘tadigan Jianghan o‘ninchi ko‘prigida 26-noyabr kuni asosiy ko‘prikning birinchi po‘lat qutili arka segmenti joyiga ko‘tarildi va qurilish arka bosqichiga o‘tdi. Umumiy trassa uzunligi taxminan 4123 m, daryo ustidagi asosiy ko‘prik 855 m, asosiy oraliq 380 m bo‘lib, bu Xubey provinsiyasidagi birinchi shunday bir oraliqli po‘lat arkali ko‘prik. Ko‘prik 2027-yilda ochilishi va Changfeng hamda Gutian ko‘priklaridagi yuklamani kamaytirishi kutilmoqda.",
   "source": "Guangming Online (gmw.cn)",
   "url": "https://m.gmw.cn/2026-11/26/content_1304589608.htm",
-  "createdAt": 1795745071584
+  "createdAt": 1795745071584,
+  "tr": {
+   "ru": {
+    "t": "На Десятом мосту Цзянхань в Ухане установлен первый стальной арочный блок",
+    "s": "26 ноября на Десятом мосту Цзянхань через реку Ханьшуй на место был поднят первый стальной коробчатый арочный сегмент главного моста, и строительство перешло к арочному этапу. Общая длина трассы около 4123 м, главный мост через реку — 855 м, главный пролёт — 380 м; это первый подобный однопролётный стальной арочный мост в провинции Хубэй. Ожидается, что мост откроется в 2027 году и снизит нагрузку на мосты Чанфэн и Гутянь."
+   },
+   "en": {
+    "t": "First steel arch segment installed on the Tenth Jianghan Bridge in Wuhan",
+    "s": "On 26 November, the first steel box arch segment of the main bridge of the Tenth Jianghan Bridge over the Han River was lifted into place, and construction moved to the arch stage. The total route length is about 4,123 m, the main bridge over the river is 855 m and the main span is 380 m, making it the first such single-span steel arch bridge in Hubei Province. The bridge is expected to open in 2027 and to relieve the load on the Changfeng and Gutian bridges."
+   }
+  }
  },
  {
   "id": "d20261127-05",
@@ -1353,7 +2053,17 @@
   "summary": "Belorechensk–Giaginskaya–Drujba yo‘lidagi Ulka daryosi ustidagi ko‘prikning texnik holati avariya oldi deb baholangan edi. Ta’mir davomida harakat uchun vaqtinchalik ko‘prik qurilib, eski inshoot buzildi, tayanchlar uchun yangi poydevor va rigellar quyildi, oraliq to‘sinlari o‘rnatildi hamda yangi asfalt va trotuar bloklari yotqizildi.",
   "source": "ЯСНО (yasnonews.ru)",
   "url": "https://yasnonews.ru/news/obchestvo/100615_v_adygee_otkryli_obnovlennyy_most_ch/",
-  "createdAt": 1795745071585
+  "createdAt": 1795745071585,
+  "tr": {
+   "ru": {
+    "t": "В Адыгее после капитального ремонта открыт мост через реку Улька, находившийся в предаварийном состоянии",
+    "s": "Техническое состояние моста через реку Улька на дороге Белореченск–Гиагинская–Дружба было оценено как предаварийное. В ходе ремонта для движения построили временный мост, старое сооружение демонтировали, залили новые фундаменты и ригели опор, установили пролётные балки, а также уложили новый асфальт и тротуарные блоки."
+   },
+   "en": {
+    "t": "Ulka River bridge in Adygea, previously in pre-emergency condition, reopens after major repairs",
+    "s": "The technical condition of the bridge over the Ulka River on the Belorechensk–Giaginskaya–Druzhba road had been assessed as pre-emergency. During the repairs, a temporary bridge was built for traffic, the old structure was demolished, new foundations and pier cap beams were cast, span girders were installed, and new asphalt and sidewalk blocks were laid."
+   }
+  }
  },
  {
   "id": "d20261127-06",
@@ -1365,7 +2075,17 @@
   "summary": "Kolumbiya shahridagi 1957-yilda qurilgan yo‘l o‘tkazgich buzilib, I-70 da har yo‘nalishda uch qatorli harakatga moslab va balandroq gabarit bilan qayta qurildi. Taxminan olti oy yopiq turgan ko‘prik 24-noyabr kuni ochildi; piyodalar o‘tish joylari, bezakli yoritish va to‘siqlar ham ko‘zda tutilgan. Ish MoDOT ning Rocheport–Columbia I-70 ni kengaytirish loyihasining bir qismi.",
   "source": "KOMU 8",
   "url": "https://www.komu.com/news/columbia/modot-opens-new-providence-road-bridge-over-i-70/article_4ce33ae6-f626-49fe-bc3b-6e532c4ffe9e.html",
-  "createdAt": 1795745071586
+  "createdAt": 1795745071586,
+  "tr": {
+   "ru": {
+    "t": "В Миссури мост Providence Road над I-70 перестроен и открыт через шесть месяцев",
+    "s": "Путепровод в городе Колумбия, построенный в 1957 году, был снесён и перестроен с более высоким габаритом с учётом движения по три полосы в каждом направлении на I-70. Мост, закрытый около шести месяцев, открылся 24 ноября; предусмотрены также пешеходные переходы, декоративное освещение и ограждения. Работы являются частью проекта MoDOT по расширению I-70 на участке Rocheport–Columbia."
+   },
+   "en": {
+    "t": "Providence Road bridge over I-70 in Missouri reopens after six-month rebuild",
+    "s": "The overpass in the city of Columbia, built in 1957, was demolished and rebuilt with higher clearance to accommodate three lanes of traffic in each direction on I-70. The bridge, closed for about six months, opened on 24 November; pedestrian crossings, decorative lighting and barriers are also provided. The work is part of MoDOT's Rocheport–Columbia I-70 widening project."
+   }
+  }
  },
  {
   "id": "d20261127-07",
@@ -1377,7 +2097,17 @@
   "summary": "Pensilvaniya transport departamenti shimoliy-markaziy mintaqada 81 ta loyihaga 212 mln dollar yo‘naltirilganini ma’lum qildi; 2-okrugda taxminan 431 mil yo‘l asfaltlandi va 58 ko‘prik tiklandi yoki almashtirildi. Shtat bo‘yicha yanvar–oktabrda 3992 mil yo‘l, jumladan 1231 mil asfalt yaxshilandi, 506 ko‘prik ta’mirlash yoki almashtirishga belgilandi. Kelgusi 18 oyda tezkor loyihalarga 775 mln dollar ajratiladi.",
   "source": "GantNews",
   "url": "https://gantnews.com/2026/11/25/penndot-highlight-accomplishments-of-2026-construction-season-in-its-north-central-region/",
-  "createdAt": 1795745071587
+  "createdAt": 1795745071587,
+  "tr": {
+   "ru": {
+    "t": "PennDOT: в Пенсильвании в январе–октябре 2026 года улучшено 3992 мили дорог, 506 мостов взяты в ремонт",
+    "s": "Департамент транспорта Пенсильвании сообщил, что в северо-центральном регионе на 81 проект направлено 212 млн долларов; в округе 2 заасфальтировано около 431 мили дорог и восстановлено или заменено 58 мостов. По штату в январе–октябре улучшено 3992 мили дорог, в том числе 1231 миля асфальта, 506 мостов назначены к ремонту или замене. В ближайшие 18 месяцев на ускоренные проекты будет выделено 775 млн долларов."
+   },
+   "en": {
+    "t": "PennDOT: 3,992 miles of roads improved and 506 bridges taken up for repair in Pennsylvania in January–October 2026",
+    "s": "The Pennsylvania Department of Transportation reported that 212 million dollars were allocated to 81 projects in the north-central region; in District 2 about 431 miles of roads were paved and 58 bridges were rehabilitated or replaced. Statewide, 3,992 miles of roads, including 1,231 miles of asphalt, were improved in January–October, and 506 bridges were designated for repair or replacement. Over the next 18 months, 775 million dollars will be allocated to accelerated projects."
+   }
+  }
  },
  {
   "id": "d20261128-01",
@@ -1389,7 +2119,17 @@
   "summary": "2,7 gektarlik markazda I–V toifadagi yo‘l uchastkalari va 75 turdagi yo‘l elementlari namoyish etiladigan o‘quv poligoni, asfaltbeton, sementbeton, inert materiallar va bitumni o‘rganadigan uchta laboratoriya hamda “Vaqt magistrali” muzeyi bor. Vaziyat markazi RAMS tizimi orqali 42,4 ming km yo‘l holatini baholaydi, WIM tarozi tizimi va pulli yo‘llardagi to‘lovlarni onlayn kuzatadi; A-373 yo‘lining Qamchiq dovonidagi 100 km qismi real vaqtda nazorat qilinadi. Markazda 15 nafar olim va 5 nafar tadqiqotchi ishlaydi.",
   "source": "President.uz",
   "url": "https://president.uz/oz/lists/view/9900",
-  "createdAt": 1795831481422
+  "createdAt": 1795831481422,
+  "tr": {
+   "ru": {
+    "t": "Президент осмотрел новый научно-практический центр Комитета автомобильных дорог",
+    "s": "В центре площадью 2,7 гектара имеются учебный полигон с участками дорог I–V категорий и 75 видами дорожных элементов, три лаборатории для исследования асфальтобетона, цементобетона, инертных материалов и битума, а также музей «Магистраль времени». Ситуационный центр с помощью системы RAMS оценивает состояние 42,4 тыс. км дорог, в онлайн-режиме контролирует систему весового контроля WIM и оплату на платных дорогах; 100-км участок дороги A-373 на перевале Камчик контролируется в реальном времени. В центре работают 15 учёных и 5 исследователей."
+   },
+   "en": {
+    "t": "President inspects the Committee for Roads' new research and practice centre",
+    "s": "The 2.7-hectare centre includes a training ground displaying road sections of categories I–V and 75 types of road elements, three laboratories studying asphalt concrete, cement concrete, aggregates and bitumen, and the “Highway of Time” museum. The situation centre assesses the condition of 42.4 thousand km of roads through the RAMS system and monitors the WIM weighing system and toll road payments online; a 100 km section of the A-373 road on the Kamchik Pass is monitored in real time. The centre employs 15 scientists and 5 researchers."
+   }
+  }
  },
  {
   "id": "d20261128-02",
@@ -1401,7 +2141,17 @@
   "summary": "Transport-logistika sohasidagi investorlar bilan uchrashuvda so‘nggi o‘n yilda yo‘l sohasiga 80 trln so‘m yo‘naltirilgani, 7 ming km yo‘l qayta qurilib, 125 ming km ta’mirlangani aytildi. Hozir 5,6 mlrd dollarlik beshta loyiha doirasida 593 km pulli yo‘l qurilmoqda, investorlarga 4 mlrd dollarlik 131 ta hududiy yo‘l va ko‘prik loyihasi taklif etilgan. Keyingi yildan xalqaro ahamiyatdagi yo‘llarni qurish va rekonstruksiya qilishda polimer bitum va geotekstil qo‘llash standartlarga kiritilib, majburiy bo‘ladi.",
   "source": "President.uz",
   "url": "https://president.uz/oz/lists/view/9903",
-  "createdAt": 1795831481423
+  "createdAt": 1795831481423,
+  "tr": {
+   "ru": {
+    "t": "Со следующего года полимерно-модифицированный битум и геотекстиль станут обязательными при строительстве международных дорог",
+    "s": "На встрече с инвесторами в сфере транспорта и логистики было сообщено, что за последние десять лет в дорожную отрасль направлено 80 трлн сумов, реконструировано 7 тыс. км и отремонтировано 125 тыс. км дорог. Сейчас в рамках пяти проектов стоимостью 5,6 млрд долларов строится 593 км платных дорог, инвесторам предложен 131 региональный проект дорог и мостов на 4 млрд долларов. Со следующего года применение полимерно-модифицированного битума и геотекстиля при строительстве и реконструкции дорог международного значения будет включено в стандарты и станет обязательным."
+   },
+   "en": {
+    "t": "Polymer-modified bitumen and geotextiles to become mandatory in international road construction from next year",
+    "s": "At a meeting with transport and logistics investors, it was reported that 80 trillion soums have been invested in the road sector over the past decade, with 7 thousand km of roads reconstructed and 125 thousand km repaired. Currently 593 km of toll roads are being built under five projects worth 5.6 billion dollars, and 131 regional road and bridge projects worth 4 billion dollars have been offered to investors. From next year, the use of polymer-modified bitumen and geotextiles in the construction and reconstruction of roads of international importance will be included in the standards and become mandatory."
+   }
+  }
  },
  {
   "id": "d20261128-03",
@@ -1413,7 +2163,17 @@
   "summary": "Toshkent viloyati Chirchiq tumanida Qibray shahrini aylanib o‘tuvchi D 028 yo‘li bilan Chirchiq shahriga boruvchi D 012d yo‘lining 32-km qismi kesishmasida tunnel quriladi. Pudratchi — “O‘zyo‘lko‘prik” klasteri, loyihachi — “Yo‘l-loyiha byurosi” MChJ. Hozir ikkinchi uchastkada tuproq ishlari va tunnel devorlarini barpo etish davom etmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90188",
-  "createdAt": 1795831481424
+  "createdAt": 1795831481424,
+  "tr": {
+   "ru": {
+    "t": "В Чирчикском районе строится тоннельное сооружение на пересечении дорог D 028 и D 012d",
+    "s": "В Чирчикском районе Ташкентской области на пересечении дороги D 028, обходящей город Кибрай, с 32-км участком дороги D 012d, ведущей в город Чирчик, будет построен тоннель. Подрядчик — кластер «Узйулкуприк», проектировщик — ООО «Йул-лойиха бюроси». Сейчас на втором участке продолжаются земляные работы и возведение стен тоннеля."
+   },
+   "en": {
+    "t": "Tunnel structure under construction at the junction of roads D 028 and D 012d in Chirchik District",
+    "s": "In Chirchik District of Tashkent Region, a tunnel will be built at the intersection of road D 028, which bypasses the city of Kibray, with the 32nd km section of road D 012d leading to the city of Chirchik. The contractor is the “O‘zyo‘lko‘prik” cluster and the designer is “Yo‘l-loyiha byurosi” LLC. Earthworks and construction of the tunnel walls are currently under way on the second section."
+   }
+  }
  },
  {
   "id": "d20261128-04",
@@ -1425,7 +2185,17 @@
   "summary": "Farg‘ona viloyatidagi umumiy foydalanishdagi yo‘llarning harakat jadal va chiziqlari yeyilib ketgan qismlarida yo‘l chiziqlari yangilanmoqda. Ishlar ayniqsa tunda va ob-havo yomon, tuman tushadigan paytlarda haydovchilar va piyodalar xavfsizligini oshirishga qaratilgan.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90203",
-  "createdAt": 1795831481425
+  "createdAt": 1795831481425,
+  "tr": {
+   "ru": {
+    "t": "В Ферганской области обновляется стёршаяся дорожная разметка",
+    "s": "На участках автомобильных дорог общего пользования Ферганской области с интенсивным движением, где разметка стёрлась, она обновляется. Работы направлены на повышение безопасности водителей и пешеходов, особенно в ночное время, в плохую погоду и при тумане."
+   },
+   "en": {
+    "t": "Worn road markings being repainted in Fergana Region",
+    "s": "Road markings are being renewed on sections of public roads in Fergana Region with heavy traffic where the markings have worn away. The work aims to improve the safety of drivers and pedestrians, especially at night, in bad weather and in fog."
+   }
+  }
  },
  {
   "id": "d20261128-05",
@@ -1437,7 +2207,17 @@
   "summary": "MLIT 2025-yil kuzida o‘tkazilgan avtomobillar qatnovi boshlanish va yakun nuqtalari (OD) so‘rovining dastlabki natijalarini chop etdi. Onlayn javob berish ulushi 38 foizdan 57 foizga oshgan; safarlarning taxminan 30 foizi shaxsiy, yana 30 foizi ishga borish-kelish bilan bog‘liq. Yengil avtomobillarda o‘rtacha yo‘lovchilar soni kamaymoqda, yuk mashinalarida esa deyarli o‘zgarmagan.",
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/road01_hh_002174.html",
-  "createdAt": 1795831481426
+  "createdAt": 1795831481426,
+  "tr": {
+   "ru": {
+    "t": "Япония опубликовала предварительные итоги национального обследования дорожного движения 2025 года",
+    "s": "MLIT опубликовало предварительные результаты обследования начальных и конечных пунктов (OD) поездок автомобилей, проведённого осенью 2025 года. Доля онлайн-ответов выросла с 38 до 57 процентов; около 30 процентов поездок — личные, ещё 30 процентов связаны с поездками на работу и обратно. Среднее число пассажиров в легковых автомобилях снижается, а в грузовых автомобилях практически не изменилось."
+   },
+   "en": {
+    "t": "Japan releases preliminary results of its 2025 national road traffic survey",
+    "s": "MLIT has published preliminary results of the vehicle origin-destination (OD) survey conducted in autumn 2025. The share of online responses rose from 38 to 57 percent; about 30 percent of trips are private and another 30 percent are commuting trips. Average occupancy of passenger cars is declining, while that of trucks has remained almost unchanged."
+   }
+  }
  },
  {
   "id": "d20261128-06",
@@ -1449,7 +2229,17 @@
   "summary": "Xitoyning Anxoy provinsiyasida Maanshan Yangtszi daryosi ustidagi avtomobil-temiryo‘l ko‘prigiga olib boruvchi umumiy uzunligi 9,8 km bo‘lgan avtomobil kirish yo‘llari qurilishi davom etmoqda. Uch pilonli vantli ko‘prik o‘z turidagi eng katta oraliqlarga ega va Chaoxu–Maanshan shaharlararo temir yo‘lining asosiy qismi hisoblanadi.",
   "source": "Мосты Китая (Telegram)",
   "url": "https://t.me/mostyCN/921",
-  "createdAt": 1795831481427
+  "createdAt": 1795831481427,
+  "tr": {
+   "ru": {
+    "t": "В Аньхое строятся подъездные дороги протяжённостью 9,8 км к автомобильно-железнодорожному мосту Мааньшань через Янцзы",
+    "s": "В китайской провинции Аньхой продолжается строительство автомобильных подъездных дорог общей протяжённостью 9,8 км к автомобильно-железнодорожному мосту Мааньшань через реку Янцзы. Трёхпилонный вантовый мост имеет крупнейшие пролёты среди сооружений своего типа и является ключевой частью междугородной железной дороги Чаоху–Мааньшань."
+   },
+   "en": {
+    "t": "9.8 km of approach roads to the Ma'anshan Yangtze road-rail bridge under construction in Anhui",
+    "s": "In China's Anhui Province, construction continues on road approaches with a total length of 9.8 km leading to the Ma'anshan road-rail bridge over the Yangtze River. The three-pylon cable-stayed bridge has the largest spans of its type and is a key part of the Chaohu–Ma'anshan intercity railway."
+   }
+  }
  },
  {
   "id": "d20261128-07",
@@ -1461,6 +2251,16 @@
   "summary": "Buzuluk tumanidagi Panika qishlog‘ida Borovka daryosi ustidagi ko‘prik federal mablag‘lar hisobiga kapital ta’mirlanib, harakat uchun ochildi. Ko‘prik 2024-yilgi toshqinda jiddiy shikastlangan, ta’mir ishlari 2026-yil bahorida boshlangan. Inshoot oltita aholi punktini bog‘laydi.",
   "source": "RIA56",
   "url": "https://ria56.ru/posts/v-buzulukskom-rajone-torzhestvenno-otkryli-obnovlyonnyj-most-cherez-reku-borovku/",
-  "createdAt": 1795831481428
+  "createdAt": 1795831481428,
+  "tr": {
+   "ru": {
+    "t": "В Оренбургской области после ремонта открыт мост через реку Боровка, повреждённый паводком 2024 года",
+    "s": "В селе Паника Бузулукского района мост через реку Боровка капитально отремонтирован за счёт федеральных средств и открыт для движения. Мост был серьёзно повреждён паводком 2024 года, ремонтные работы начались весной 2026 года. Сооружение связывает шесть населённых пунктов."
+   },
+   "en": {
+    "t": "Borovka River bridge in Orenburg Region, damaged in the 2024 flood, reopens after repairs",
+    "s": "The bridge over the Borovka River in the village of Panika, Buzuluk District, has undergone major repairs funded by federal money and is open to traffic. The bridge was seriously damaged in the 2024 flood; repair work began in spring 2026. The structure connects six settlements."
+   }
+  }
  }
 ]
