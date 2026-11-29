@@ -2,6 +2,24 @@
  "updated": "2026-11-29",
  "items": [
   {
+   "id": "uz-lab-nizom-3904",
+   "date": "2026-10-22",
+   "kind": "new",
+   "ctry": "uz",
+   "newCode": "Nizom № 3904",
+   "newTitle": "Avtomobil yo‘llarini qurish, rekonstruksiya qilish va ta’mirlashda laboratoriya sinovlarini amalga oshirish to‘g‘risidagi nizom (Transport vazirligi buyrug‘i № 4, 22.06.2026)",
+   "oldCode": "",
+   "what": [
+    "Pudratchi doimiy laboratoriya nazoratini ta’minlaydi; o‘z laboratoriyasi bo‘lmasa, shartnoma asosida jalb qiladi.",
+    "Ishlarni qabul qilishda buyurtmachi akkreditatsiyalangan va pudratchiga aloqasi yo‘q laboratoriyani jalb qiladi.",
+    "1-ilovada 7 turdagi ish uchun sinov ko‘rsatkichlari, davriyligi va standartlari belgilangan; sinov bayonnomalari «e-akkreditatsiya» tizimida ro‘yxatdan o‘tkaziladi."
+   ],
+   "src": {
+    "t": "Lex.uz — nizom matni",
+    "u": "https://www.lex.uz/uz/docs/-8340873"
+   }
+  },
+  {
    "id": "uz-qmq-30605-upd",
    "date": "2026-11-01",
    "kind": "updating",

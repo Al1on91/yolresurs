@@ -1,0 +1,39 @@
+{
+  "updated": "2026-11-29",
+  "reg": {
+    "title": "Avtomobil yo‘llarini qurish, rekonstruksiya qilish va ta’mirlashda laboratoriya sinovlarini amalga oshirish to‘g‘risidagi nizom",
+    "meta": [["Qabul qilgan","Transport vazirligi, 22.06.2026 yildagi 4-son buyruq"],["Ro‘yxatdan o‘tgan","Adliya vazirligi, 18.07.2026, № 3904"],["Kuchga kirgan","22.10.2026"],["Kelishilgan","Qurilish va uy-joy kommunal xo‘jaligi vazirligi, Qurilish nazorati inspeksiyasi, Texnik jihatdan tartibga solish agentligi"]],
+    "rules": [
+      "Pudratchi bajarilayotgan ishlarni doimiy laboratoriya nazoratida ushlab turadi: o‘z sinov laboratoriyasi bo‘lmasa, shartnoma asosida boshqa laboratoriyani jalb qiladi.",
+      "Ishlar har bir bosqichda sinovdan o‘tkaziladi; bosqichma-bosqich sinovlarning to‘liqligi va xolisligini pudratchining texnik nazoratchisi ta’minlaydi.",
+      "Buyurtmachi ishlarni qabul qilishda akkreditatsiyalangan sinov laboratoriyasini «Davlat xaridlari to‘g‘risida»gi qonun asosida jalb qiladi.",
+      "Buyurtmachi pudratchining laboratoriyasidan yoki pudratchi jalb qilgan laboratoriyadan foydalana olmaydi (manfaatlar to‘qnashuvi istisno qilinadi).",
+      "Natijalar bo‘yicha nizo bo‘lsa, dastlabki sinovlarda qatnashmagan akkreditatsiyalangan laboratoriya qayta sinov o‘tkazadi.",
+      "Akkreditatsiyalangan laboratoriyalarning sinov bayonnomalari «e-akkreditatsiya» axborot tizimida ro‘yxatdan o‘tkaziladi (ishlab chiqarish ichidagi laboratoriyalar bundan mustasno).",
+      "Ish jurnallari va reyestrlar yozma va elektron shaklda yuritiladi; sinov bayonnomasi nizomning 2-ilovasidagi shaklda rasmiylashtiriladi."
+    ],
+    "src": [{"t":"Lex.uz — nizomning to‘liq matni","u":"https://www.lex.uz/uz/docs/-8340873"},{"t":"UzA — Avtomobil yo‘llari qurilishida laboratoriya nazorati tartibi belgilandi","u":"https://uza.uz/ar/posts/opredelen-poryadok-provedeniya-laboratornogo-kontrolya-pri-stroitelstve-avtomobilnyx-dorog_884809"},{"t":"Podrobno.uz — yo‘llar sifatini tekshirishning yangi tartibi","u":"https://podrobno.uz/cat/obchestvo/v-uzbekistane-vveli-novyy-poryadok-proverki-kachestva-dorog/"}]
+  },
+  "tests": [
+    {"w":"Yer ishlari (ko‘tarma va o‘yma)","k":"Qatlam qalinligi, bir jinsliligi, sho‘rlanish, namlik, zichlik","f":"Ish davomida","n":["GOST 25100-2020","GOST 30416-2020","GOST 28622-2012","GOST 23161-2012","GOST 5180-2015","GOST 30672-2019"]},
+    {"w":"Noorganik bog‘lovchilar bilan mustahkamlangan gruntlar, sanoat chiqindilaridan asoslar","k":"Granulometrik tarkib, plastiklik soni, maydalanish darajasi, siqilishdagi mustahkamlik, sovuqbardoshlik, zichlash koeffitsiyenti","f":"Har ish kunida kamida 1 marta","n":["GOST 5180-2015","GOST 25100-2020","GOST 23558-94","GOST 30491-2012"]},
+    {"w":"Organik bog‘lovchilar bilan ishlov berilgan asos va qoplamalar","k":"Qorishma harorati, siqilishdagi mustahkamlik, qovushqoqlik, granulometrik tarkib, suvga chidamlilik","f":"Har ish kunida kamida 1 marta","n":["GOST 18659-2005","GOST 33048-2014","GOST 8269.0-2025","GOST 33028-2014","GOST 32818-2014"]},
+    {"w":"Asfaltbeton asos va qoplamalar (issiq va polimer-asfaltbeton)","k":"Qalinlik, zichlik, granulometrik tarkib; qoplamada qo‘shimcha: siqilishdagi mustahkamlik, suv shimuvchanlik, tekislik, yopishish, bitum miqdori, qoldiq g‘ovaklik, zichlash koeffitsiyenti","f":"Asos — har qatlam; qoplama — 3–7 kunda","n":["GOST 33133-2014","GOST 9128-2013"]},
+    {"w":"Shag‘al-mastikali asfaltbeton (ShMA) va polimer-ShMA","k":"Qalinlik, bitum va stabilizator miqdori, granulometrik tarkib, bog‘lovchining yopishishi, uzoq chidamlilik, qoldiq g‘ovaklik, suvga chidamlilik","f":"3–7 kunda","n":["O‘zDSt 3610-2022","GOST 31015-2002","GOST 12801-98"]},
+    {"w":"Sement-beton qoplama va asoslar","k":"Qalinlik, siqilish va egilishdagi mustahkamlik, sovuqbardoshlik, suv o‘tkazmaslik, tekislik, zichlik, yopishish","f":"Har ish kunida; 7–28 sutkada","n":["GOST 26633-2015","GOST 30515-2013","GOST 23732-2011","GOST 8267-93","GOST 8736-2014","GOST 24211-2008","GOST 30459-2008","GOST 10180-2012"]},
+    {"w":"Asfaltbeton qoplamani ta’mirlash","k":"Qalinlik, suv shimuvchanlik, granulometrik tarkib, bitum miqdori, qoldiq g‘ovaklik, zichlash koeffitsiyenti","f":"3–7 kunda","n":["GOST 9128-2013"]}
+  ],
+  "sampling": [
+    "Yer ishlari: har qatlamda kamida 3 nuqta; balandligi 3 m gacha ko‘tarmada nuqtalar orasi kamida 200 m, balandroq ko‘tarmada kamida 50 m.",
+    "Qoplama namunalari: kengligi 7 m dan tor qoplamada har 1 km ga 3 ta, kengroq qoplamada har 7 000 m² ga 3 ta namuna (kern).",
+    "Uchta namunadan biri talabga javob bermasa, o‘sha joydan yana 3 ta namuna olinadi.",
+    "Zichlash koeffitsiyenti (K) kamida: A va B turidagi asfaltbeton — pastki qatlam 0,98, ustki qatlam 0,99; V, G, D turlari — 0,98; sovuq asfaltbeton — 0,96; piyoda yo‘laklari, trotuarlar, maydonlar, velosiped yo‘llari — 0,93 (ShMA bundan mustasno)."
+  ],
+  "orgs": [
+    {"n":"«Avtomobil yo‘llari qo‘mitasi markaziy sinov laboratoriyasi» davlat muassasasi","d":"Avtomobil yo‘llari qo‘mitasi tasarrufidagi markaziy sinov laboratoriyasi.","u":"https://gov.uz/ru/uzavtoyul/departments/subordinate"},
+    {"n":"«Avtomobil yo‘llari ilmiy-tadqiqot instituti» davlat muassasasi","d":"Yo‘l materiallari va konstruksiyalarini ilmiy o‘rganish, me’yoriy hujjatlar ishlab chiqish.","u":"https://gov.uz/ru/uzavtoyul/departments/subordinate"},
+    {"n":"«Avtomobil yo‘llarining texnik holati va yo‘l harakati xavfsizligini tahlil qilish markazi» davlat muassasasi","d":"Yo‘llarning texnik holatini tahlil qilish va harakat xavfsizligi.","u":"https://gov.uz/ru/uzavtoyul/departments/subordinate"},
+    {"n":"«O‘zbekiston akkreditatsiya markazi» davlat muassasasi","d":"Sinov laboratoriyalarini akkreditatsiyadan o‘tkazadi (O‘z DSt ISO/IEC 17025). Akkreditatsiyalangan laboratoriyalar ro‘yxatini shu yerdan tekshirish mumkin.","u":"https://gov.uz/oz/standart/activity_page/akkreditatsiya"},
+    {"n":"«O‘zbekiston ilmiy sinov va sifat nazorati markazi» davlat muassasasi (UzTest)","d":"Texnik jihatdan tartibga solish agentligi tizimidagi sinov markazi.","u":"https://gov.uz/oz/standart/departments/subordinate"}
+  ]
+}
