@@ -110,5 +110,103 @@
   "url": "https://www.tandfonline.com",
   "desc": "Yo‘l va transport jurnallari; qisman pullik",
   "order": 16
+ },
+ {
+  "id": "l-dmrb",
+  "title": "Standards for Highways — DMRB va MCHW (Buyuk Britaniya)",
+  "url": "https://standardsforhighways.co.uk/dmrb",
+  "desc": "Avtomagistral va ko‘priklarni loyihalash me’yorlari, shartnoma spetsifikatsiyalari",
+  "order": 17
+ },
+ {
+  "id": "l-austroads",
+  "title": "Austroads — qoplamalar texnologiyasi qo‘llanmalari (Avstraliya)",
+  "url": "https://austroads.gov.au/infrastructure/pavements/access-the-guide-to-pavement-technology",
+  "desc": "Yo‘l to‘shamasi, materiallar, yuza qoplamalar — bepul PDF",
+  "order": 18
+ },
+ {
+  "id": "l-rosap",
+  "title": "ROSA P — AQSh Transport vazirligi ochiq repozitoriysi",
+  "url": "https://rosap.ntl.bts.gov/",
+  "desc": "FHWA, NHTSA, universitet transport markazlari hisobotlari",
+  "order": 19
+ },
+ {
+  "id": "l-fhwa-res",
+  "title": "FHWA — tadqiqot va texnologiyalar (AQSh)",
+  "url": "https://highways.dot.gov/research",
+  "desc": "Turner-Fairbank markazi tadqiqotlari, Public Roads jurnali",
+  "order": 20
+ },
+ {
+  "id": "l-fhwa-hsm",
+  "title": "FHWA — Yo‘l xavfsizligi qo‘llanmasi (HSM) bo‘yicha materiallar",
+  "url": "https://safety.fhwa.dot.gov/rsdp/hsm.aspx",
+  "desc": "Xavfsizlikni miqdoriy baholash usullari",
+  "order": 21
+ },
+ {
+  "id": "l-bast",
+  "title": "BASt — Germaniya Federal yo‘l tadqiqot instituti hisobotlari",
+  "url": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte_node.html",
+  "desc": "«Berichte der BASt» seriyasi, sinov qurilmalari",
+  "order": 22
+ },
+ {
+  "id": "l-fgsv",
+  "title": "FGSV — Germaniya yo‘l me’yorlari (Regelwerk)",
+  "url": "https://www.fgsv.de/regelwerk",
+  "desc": "RAA, RAL, RStO, ZTV va boshqa texnik qoidalar",
+  "order": 23
+ },
+ {
+  "id": "l-rosdornii",
+  "title": "ROSDORNII — normativ-texnik hujjatlar ro‘yxati (Rossiya)",
+  "url": "https://rosdornii.ru/documents/perechen-normativno-tekhnicheskikh-dokumentov-i-pravovykh-aktov/perechen-normativno-tekhnicheskikh-dokumentov/",
+  "desc": "ODM, GOST, PNST; «Dorogi i mosty» jurnali",
+  "order": 24
+ },
+ {
+  "id": "l-trafikverket",
+  "title": "Trafikverket — nashrlar va me’yoriy hujjatlar (Shvetsiya)",
+  "url": "https://bransch.trafikverket.se/tjanster/publikationer-och-styrande-dokument/",
+  "desc": "VGU, TRVK va boshqa talablar",
+  "order": 25
+ },
+ {
+  "id": "l-lta",
+  "title": "LTA — loyihalash mezonlari va spetsifikatsiyalar (Singapur)",
+  "url": "https://www.lta.gov.sg/content/ltagov/en/industry_innovations/industry_matters/development_construction_specifications_resources/Transport_Infrastructure_Design_Criteria_and_Specifications.html",
+  "desc": "Civil Design Criteria, yo‘l elementlari standart detallari",
+  "order": 26
+ },
+ {
+  "id": "l-rta",
+  "title": "RTA Dubay — yo‘l va harakat qonunchiligi (BAA)",
+  "url": "https://www.rta.ae/wps/portal/rta/ae/home/open-data/traffic-road-legislations",
+  "desc": "Yo‘l mintaqasi, Salik, velosiped, belgilar — PDF",
+  "order": 27
+ },
+ {
+  "id": "l-trl",
+  "title": "TRL — nashrlar (Buyuk Britaniya)",
+  "url": "https://www.trl.co.uk/publications",
+  "desc": "Yo‘l xavfsizligi, qoplamalar, Road Note 31",
+  "order": 28
+ },
+ {
+  "id": "l-crow",
+  "title": "CROW — bilimlar bazasi (Niderlandiya)",
+  "url": "https://kennisbank.crow.nl/Guest",
+  "desc": "Infratuzilma, harakat, jamoat joylari bo‘yicha qo‘llanmalar",
+  "order": 29
+ },
+ {
+  "id": "l-pwri",
+  "title": "PWRI — Yaponiya Jamoat ishlari tadqiqot instituti natijalari",
+  "url": "https://www.pwri.go.jp/eng/results/report/index.html",
+  "desc": "Ko‘priklar, tunnellar, yo‘l texnologiyasi bo‘yicha hisobotlar",
+  "order": 30
  }
 ]

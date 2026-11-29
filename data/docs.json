@@ -19889,5 +19889,726 @@
   "fileSize": 0,
   "createdAt": 1,
   "updatedAt": 1
+ },
+ {
+  "org": "FHWA (AQSh)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Standard Specifications for Construction of Roads and Bridges on Federal Highway Projects (FP-24)",
+  "authors": [
+   "Federal Highway Administration, Office of Federal Lands Highway"
+  ],
+  "kw": [
+   "texnik shartlar",
+   "yo‘l qurilishi",
+   "ko‘prik qurilishi",
+   "FP-24",
+   "спецификации"
+  ],
+  "abs": "The FP-24 is issued primarily for constructing roads and bridges on Federal Highway projects under the direct administration of the Federal Highway Administration and is also used by the U.S. Forest Service and other Federal agencies. It replaces the FP-14. When designated in a contract, the FP-24 becomes part of the contract and binding upon all parties; FAR and TAR acquisition regulations also apply but are not included. An errata list (updated in 2026) and a section-by-section comparison with FP-14 are published alongside it.",
+  "link": "https://highways.dot.gov/federal-lands/specs/fp-24.pdf",
+  "tr": {
+   "uz": {
+    "t": "Federal avtomagistral loyihalarida yo‘l va ko‘priklar qurilishining standart texnik shartlari (FP-24)",
+    "ab": "AQSh Federal avtomagistrallar boshqarmasi (FHWA) to‘g‘ridan-to‘g‘ri boshqaradigan loyihalarda yo‘l va ko‘prik qurilishi uchun asosiy texnik shartlar to‘plami; AQSh O‘rmon xizmati va boshqa federal idoralar ham qo‘llaydi. 2024-yilgi nashr FP-14 o‘rnini bosgan. Shartnomada ko‘rsatilsa, FP-24 shartnomaning ajralmas qismiga aylanadi va barcha tomonlar uchun majburiy bo‘ladi. Hujjat bilan birga 2026-yilda yangilangan tuzatishlar ro‘yxati va FP-14 bilan bo‘limma-bo‘lim taqqoslash jadvali e’lon qilingan. O‘zbekistonda yo‘l qurilishi texnik shartlarini (yer ishlari, asoslar, asfalt va sement-beton qoplamalar, ko‘priklar, materiallar) xalqaro amaliyot bilan solishtirish uchun foydali."
+   }
+  },
+  "id": "a20261129-01",
+  "ident": "YR-20261129-01",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527863,
+  "updatedAt": 1795932527863
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Law No. (4) of 2021 Regulating Roads in the Emirate of Dubai",
+  "authors": [
+   "Hukmdor Muhammad ibn Roshid Al Maktum"
+  ],
+  "kw": [
+   "yo‘llar to‘g‘risidagi qonun",
+   "yo‘l mintaqasi",
+   "right of way",
+   "Dubay"
+  ],
+  "abs": "Law No. (4) of 2021 replaced Law No. (7) of 2002 as the main road law of Dubai. It defines roads, operational facilities and the right of way, and assigns the Roads and Transport Authority (RTA) responsibilities including issuing permits for any works within rights of way. It sets obligations for contracting parties to complete and maintain road and right-of-way works according to applicable legislation and specifications, and provides for coordination with free zones and special development zones; RTA has since signed implementing agreements with developers and free-zone authorities (e.g., JAFZA in 2026).",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Law%20No.%20(4)%20of%202021%20Regulating%20Roads.html",
+  "tr": {
+   "uz": {
+    "t": "Dubay amirligida yo‘llarni tartibga solish to‘g‘risidagi 2021-yil 4-son Qonun",
+    "ab": "Dubayning yo‘llar to‘g‘risidagi asosiy qonuni; 2002-yilgi 7-son qonun o‘rnini bosgan. Yo‘l, yo‘l inshootlari va yo‘l mintaqasi (right of way) tushunchalarini belgilaydi, Yo‘llar va transport boshqarmasiga (RTA) yo‘l mintaqasidagi har qanday ishlarga ruxsatnoma berish vakolatini beradi. Pudratchi va quruvchilarga yo‘l va yo‘l mintaqasidagi ishlarni amaldagi qonunchilik va texnik shartlarga muvofiq bajarish hamda saqlash majburiyatini yuklaydi; erkin iqtisodiy zonalar bilan muvofiqlashtirish tartibini nazarda tutadi. Rasmiy matn Dubay qonunchilik portalida (ingliz tilida). O‘zbekistonning yangi «Avtomobil yo‘llari to‘g‘risida»gi qonuni bilan solishtirish uchun qiziqarli."
+   }
+  },
+  "id": "a20261129-02",
+  "ident": "YR-20261129-02",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527864,
+  "updatedAt": 1795932527864
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Executive Council Resolution No. (54) of 2021 Regulating Work in the Right of Way in the Emirate of Dubai",
+  "authors": [
+   "Dubay Ijroiya kengashi"
+  ],
+  "kw": [
+   "yo‘l mintaqasi",
+   "right of way",
+   "ruxsatnoma",
+   "muhandislik tarmoqlari"
+  ],
+  "abs": "Issued on 5 December 2021, the resolution places the Traffic and Roads Agency of RTA in charge of overseeing the right of way and surrounding protection zones. Any work there is prohibited without a permit or no-objection certificate; in emergencies government entities must notify the agency within 24 hours. Permits cost at least AED 1,000 and are valid for up to one year, commercial use of the right of way requires prior approval, and vehicles parked on the right of way may be towed or impounded with a 25% administrative fee. It repealed Regulation No. (4) of 2009 and took effect 90 days after issuance.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Executive%20Council%20Resolution%20No.%20(54)%20of%202021.html",
+  "tr": {
+   "uz": {
+    "t": "Dubay amirligida yo‘l mintaqasida ishlarni tartibga solish to‘g‘risidagi Ijroiya kengashining 2021-yil 54-son qarori",
+    "ab": "2021-yil 5-dekabrda qabul qilingan. Yo‘l mintaqasi va uning atrofidagi himoya zonalarini nazorat qilishni RTA ning Yo‘l harakati va yo‘llar agentligiga yuklaydi. Ruxsatnoma yoki «e’tirozi yo‘q» xatisiz bu hududda har qanday ish taqiqlanadi; favqulodda holatlarda davlat idoralari 24 soat ichida xabar berishi shart. Ruxsatnoma narxi kamida 1000 dirham, amal qilish muddati bir yilgacha; yo‘l mintaqasidan tijorat maqsadida foydalanish oldindan ruxsat talab qiladi; mintaqada qoldirilgan avtomobillar evakuatsiya qilinadi va 25% ma’muriy to‘lov undiriladi. Muhandislik tarmoqlarini yotqizish, qazish ishlarini tartibga solish bo‘yicha amaliy namuna."
+   }
+  },
+  "id": "a20261129-03",
+  "ident": "YR-20261129-03",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527865,
+  "updatedAt": 1795932527865
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Administrative Resolution No. (273) of 2025 Issuing the Implementing Bylaw of Executive Council Resolution No. (54) of 2021 Regulating Works in the Right of Way",
+  "authors": [
+   "RTA Bosh direktori"
+  ],
+  "kw": [
+   "yo‘l mintaqasi",
+   "ijro qoidalari",
+   "NOC",
+   "qazish ishlari"
+  ],
+  "abs": "The bylaw implements Executive Council Resolution No. (54) of 2021. It defines works in the right of way, including constructing utility lines within the right of way or its airspace, implementing traffic diversions and travelling with special vehicles during prohibited times, and defines permits issued through the RTA electronic system for excavation, permanent construction or laying utility lines within a right of way or protection zone. Requirements for no-objection certificates are set per type of work on the system.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20(273)%20of%202025%20Regulating%20Works%20in%20the%20Right%20of%20Way.html",
+  "tr": {
+   "uz": {
+    "t": "Yo‘l mintaqasidagi ishlar to‘g‘risidagi 54-son qarorning ijro qoidalarini tasdiqlash haqida 2025-yil 273-son ma’muriy qaror",
+    "ab": "2021-yil 54-son qarorni amalga oshirish tartibi. Yo‘l mintaqasidagi ishlar qatoriga muhandislik tarmoqlarini yer ostida va havo bo‘shlig‘ida o‘tkazish, transport oqimini vaqtincha aylanma yo‘lga burish, taqiqlangan vaqtda maxsus transport bilan harakatlanishni kiritadi. Qazish, doimiy inshoot qurish va tarmoq yotqizish uchun ruxsatnomalar RTA elektron tizimi orqali beriladi; har bir ish turi uchun «e’tirozi yo‘q» guvohnomasi talablari tizimda ko‘rsatiladi. Elektron ruxsatnoma tizimi tajribasi sifatida foydali."
+   }
+  },
+  "id": "a20261129-04",
+  "ident": "YR-20261129-04",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527866,
+  "updatedAt": 1795932527866
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Administrative Resolution No. (603) of 2021 Issuing the Implementing Bylaw of Law No. (6) of 2006 Concerning Contribution of Beneficiaries to the Cost of Roads and Public Transport Contracts",
+  "authors": [
+   "RTA Bosh direktori"
+  ],
+  "kw": [
+   "harakatga ta’sirni baholash",
+   "TIS",
+   "quruvchi ulushi",
+   "yo‘l qurilishi xarajatlari"
+  ],
+  "abs": "The bylaw implements the Dubai law on contribution of beneficiaries (developers) to the cost of roads and public transport. It regulates the submission of Traffic Impact Studies to the Traffic and Roads Agency based on clear and specific standards, and the determination of the estimated amount of the beneficiary's contribution to road and public transport contracts.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Administrative%20Resolution%20No.%20(603)%20of%202021%20Issuing%20the%20Implementing%20Bylaw%20of%20Law%20No.%20(6)%20of%202006.html",
+  "tr": {
+   "uz": {
+    "t": "Quruvchilarning yo‘l va jamoat transporti xarajatlaridagi ulushi to‘g‘risidagi qonunning ijro qoidalari (2021-yil 603-son)",
+    "ab": "Yangi binolar va majmualar quruvchilari atrofdagi yo‘l va jamoat transporti xarajatlariga qanday ulush qo‘shishini belgilaydi. Harakatga ta’sirni baholash tadqiqotlarini (Traffic Impact Study) aniq standartlar asosida tayyorlash va RTA ga topshirish tartibini hamda quruvchi ulushini hisoblashni tartibga soladi. Shaharsozlikda yo‘l infratuzilmasini moliyalashtirish mexanizmi sifatida o‘rganishga arziydi."
+   }
+  },
+  "id": "a20261129-05",
+  "ident": "YR-20261129-05",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527867,
+  "updatedAt": 1795932527867
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2020,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Administrative Resolution No. (112) of 2020 Approving Rules and Procedures for Calculating the Cost of Repair of Roads Affected by Accidents in Dubai",
+  "authors": [
+   "Dubay hukumati / RTA"
+  ],
+  "kw": [
+   "avariya zarari",
+   "yo‘l elementlari ta’miri",
+   "to‘siq"
+  ],
+  "abs": "Official legislation published by the Roads and Transport Authority (RTA) of Dubai in its open data section on traffic and road legislations; the English PDF is downloadable from the RTA page.",
+  "link": "https://www.rta.ae/wps/portal/rta/ae/home/open-data/traffic-road-legislations",
+  "tr": {
+   "uz": {
+    "t": "Dubayda avariyadan zarar ko‘rgan yo‘l elementlarini ta’mirlash qiymatini hisoblash qoidalari (2020-yil 112-son)",
+    "ab": "Yo‘l-transport hodisasida shikastlangan yo‘l elementlari (to‘siqlar, belgilar, yoritish ustunlari va boshqalar) ta’mirining qiymatini hisoblash va aybdordan undirish qoidalari. 2006-yil 2-son reglamentni rivojlantiradi. PDF RTA ning ochiq qonunchilik sahifasida."
+   }
+  },
+  "id": "a20261129-06",
+  "ident": "YR-20261129-06",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527868,
+  "updatedAt": 1795932527868
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Executive Council Resolution No. 13 of 2022 Regulating the Use of Cycles in the Emirate of Dubai",
+  "authors": [
+   "Dubay hukumati / RTA"
+  ],
+  "kw": [
+   "velosiped",
+   "elektr samokat",
+   "mikromobillik"
+  ],
+  "abs": "Official legislation published by the Roads and Transport Authority (RTA) of Dubai in its open data section on traffic and road legislations; the English PDF is downloadable from the RTA page.",
+  "link": "https://www.rta.ae/wps/portal/rta/ae/home/open-data/traffic-road-legislations",
+  "tr": {
+   "uz": {
+    "t": "Dubayda velosiped va elektr samokatlardan foydalanishni tartibga solish to‘g‘risidagi 2022-yil 13-son qaror",
+    "ab": "Velosiped, elektr samokat va boshqa shaxsiy harakat vositalaridan yo‘llarda foydalanish qoidalari; 2022-yil 654-son ma’muriy qaror bilan ijro qoidalari tasdiqlangan. Mikromobillik infratuzilmasini me’yorlash tajribasi. PDF RTA ning ochiq qonunchilik sahifasida."
+   }
+  },
+  "id": "a20261129-07",
+  "ident": "YR-20261129-07",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527869,
+  "updatedAt": 1795932527869
+ },
+ {
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Administrative Resolution No. (27) of 2022 Approving Requirements, Standards and Rules for Installing Supplementary Information Signs in Dubai",
+  "authors": [
+   "Dubay hukumati / RTA"
+  ],
+  "kw": [
+   "yo‘l belgilari",
+   "axborot belgilari",
+   "yo‘naltiruvchi belgilar"
+  ],
+  "abs": "Official legislation published by the Roads and Transport Authority (RTA) of Dubai in its open data section on traffic and road legislations; the English PDF is downloadable from the RTA page.",
+  "link": "https://www.rta.ae/wps/portal/rta/ae/home/open-data/traffic-road-legislations",
+  "tr": {
+   "uz": {
+    "t": "Dubayda qo‘shimcha axborot belgilarini o‘rnatish talablari va standartlari (2022-yil 27-son)",
+    "ab": "Yo‘llarda obyektlarga (savdo markazlari, mehmonxonalar, kasalxonalar va h.k.) yo‘naltiruvchi qo‘shimcha axborot belgilarini o‘rnatish talablari, standartlari va ariza tartibi; 2013-yil 23-son qarorni rivojlantiradi. PDF RTA ning ochiq qonunchilik sahifasida."
+   }
+  },
+  "id": "a20261129-08",
+  "ident": "YR-20261129-08",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527870,
+  "updatedAt": 1795932527870
+ },
+ {
+  "org": "TRL (Buyuk Britaniya)",
+  "cat": "guide",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Road Note 31 (5th Edition): A guide to the design of surfaced roads in tropical and sub-tropical regions",
+  "authors": [
+   "TRL / FCDO High Volume Transport"
+  ],
+  "kw": [
+   "qoplama konstruksiyasi",
+   "iqlimga chidamlilik",
+   "ORN 31"
+  ],
+  "abs": "A revised and updated version of the Road Note 31 pavement design manual, published in 2023 with a focus on climate resilience and sustainability. It takes advantage of new technologies, methods and materials to make roads in low- and lower-middle-income countries more affordable, efficient and resilient, automates parts of the pavement design process and extends the design traffic range beyond 30 million equivalent standard axles.",
+  "link": "https://www.trl.co.uk/projects/road-note-31---5th-edition",
+  "tr": {
+   "uz": {
+    "t": "Road Note 31 (5-nashr): tropik va subtropik hududlarda qoplamali yo‘llarni loyihalash qo‘llanmasi",
+    "ab": "Mashhur ORN 31 ning 2023-yilgi yangi nashri. Iqlim o‘zgarishiga chidamlilik va barqarorlikka urg‘u beradi; yangi materiallar va usullar hisobiga yo‘llarni arzonroq va ishonchliroq qilishni maqsad qiladi. Loyihalashning ayrim bosqichlari avtomatlashtirilgan, hisobiy harakat diapazoni 30 mln ekvivalent o‘q yukidan yuqoriga kengaytirilgan."
+   }
+  },
+  "id": "a20261129-09",
+  "ident": "YR-20261129-09",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527872,
+  "updatedAt": 1795932527872
+ },
+ {
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2019,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Civil Design Criteria for Road and Rail Transit Systems (E/GD/09/106/A2)",
+  "authors": [
+   "Land Transport Authority, Engineering Group"
+  ],
+  "kw": [
+   "loyihalash mezonlari",
+   "ko‘prik",
+   "tunnel",
+   "estakada"
+  ],
+  "abs": "The Civil Design Criteria (CDC) contain requirements for the design and detailing of all civil engineering works for the Land Transport Authority of Singapore. Revision A2 (September 2019) covers general obligations and standards, alignment, loads, trackwork, structures including road bridges, vehicular viaducts, underpasses, flyovers and pedestrian overhead bridges, tunnels, instrumentation, materials and workmanship requirements, flood protection and lighting.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/building_works_restricted_activities_in_railway_protection_zone/pdf/EGD09106A2_Overall.pdf",
+  "tr": {
+   "uz": {
+    "t": "Yo‘l va relsli transport tizimlari uchun fuqarolik inshootlarini loyihalash mezonlari (LTA CDC, A2)",
+    "ab": "Singapur Quruqlik transporti boshqarmasining barcha fuqarolik inshootlarini (yo‘l ko‘priklari, estakadalar, yo‘l o‘tkazgichlar, piyoda ko‘priklari, tunnellar) loyihalash va konstruktiv ishlab chiqish talablari. 2019-yilgi A2 tahriri: umumiy talablar va standartlar, trassa, yuklar, inshootlar, asbob-uskunali monitoring, materiallar, suv toshqinidan himoya va yoritish boblari. Shahar ko‘priklari va estakadalarini loyihalashda solishtirish uchun."
+   }
+  },
+  "id": "a20261129-10",
+  "ident": "YR-20261129-10",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527873,
+  "updatedAt": 1795932527873
+ },
+ {
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Guide to Pavement Technology Part 2: Pavement Structural Design (AGPT02-26)",
+  "authors": [
+   "Austroads Ltd"
+  ],
+  "kw": [
+   "yo‘l to‘shamasi",
+   "qoplama konstruksiyasi",
+   "asfalt",
+   "sement-beton"
+  ],
+  "abs": "The primary reference for designing new sealed road pavements in Australia and New Zealand, covering flexible pavements of unbound granular materials, flexible pavements with bound layers, and rigid pavements. Edition 5 incorporates research completed since the 2017 update; edition 5.2 was published on 14 July 2026. Austroads publications are free to download.",
+  "link": "https://austroads.gov.au/publications/pavement/agpt02",
+  "tr": {
+   "uz": {
+    "t": "Qoplamalar texnologiyasi qo‘llanmasi, 2-qism: Yo‘l to‘shamasini konstruktiv loyihalash (AGPT02-26)",
+    "ab": "Avstraliya va Yangi Zelandiyada yangi qoplamali yo‘l to‘shamalarini loyihalashning asosiy qo‘llanmasi: bog‘lanmagan shag‘alli, bog‘langan qatlamli egiluvchan va qattiq (sement-beton) to‘shamalar. 5-nashrga 2017-yildan keyingi tadqiqot natijalari kiritilgan; 5.2 tahriri 2026-yil 14-iyulda chiqqan. Austroads nashrlari bepul yuklab olinadi."
+   }
+  },
+  "id": "a20261129-11",
+  "ident": "YR-20261129-11",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527874,
+  "updatedAt": 1795932527874
+ },
+ {
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Guide to Pavement Technology Part 1: Introduction to Pavement Technology (AGPT01-25)",
+  "authors": [
+   "Austroads Ltd"
+  ],
+  "kw": [
+   "yo‘l to‘shamasi",
+   "qoplama materiallari"
+  ],
+  "abs": "Provides general information regarding the purpose and function of pavements, pavement types and their components, pavement materials and the types of pavements commonly in use in Australia and New Zealand.",
+  "link": "https://austroads.gov.au/infrastructure/pavements/access-the-guide-to-pavement-technology",
+  "tr": {
+   "uz": {
+    "t": "Qoplamalar texnologiyasi qo‘llanmasi, 1-qism: Kirish (AGPT01-25)",
+    "ab": "Yo‘l to‘shamalarining vazifasi, turlari va qatlamlari, materiallari hamda Avstraliya va Yangi Zelandiyada keng qo‘llanadigan konstruksiyalar haqida umumiy ma’lumot beruvchi kirish qismi (3.0-nashr, 2025-yil noyabr)."
+   }
+  },
+  "id": "a20261129-12",
+  "ident": "YR-20261129-12",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527875,
+  "updatedAt": 1795932527875
+ },
+ {
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Guide to Pavement Technology Part 3: Pavement Surfacings (AGPT03-25)",
+  "authors": [
+   "Austroads Ltd"
+  ],
+  "kw": [
+   "sirt ishlov berish",
+   "asfalt",
+   "yuza qoplama"
+  ],
+  "abs": "Part 3 of the Austroads Guide to Pavement Technology on pavement surfacings such as sprayed seals and asphalt surfacings; edition 2.0 published on 10 October 2025.",
+  "link": "https://austroads.gov.au/infrastructure/pavements/access-the-guide-to-pavement-technology",
+  "tr": {
+   "uz": {
+    "t": "Qoplamalar texnologiyasi qo‘llanmasi, 3-qism: Yuza qoplamalar (AGPT03-25)",
+    "ab": "Yuza qoplamalar (sirt ishlov berish, asfalt qoplamalar) tanlash va loyihalash bo‘yicha qism, 2.0-nashr (2025-yil oktabr)."
+   }
+  },
+  "id": "a20261129-13",
+  "ident": "YR-20261129-13",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527876,
+  "updatedAt": 1795932527876
+ },
+ {
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Guide to Pavement Technology Part 4: Pavement Materials (AGPT04-25)",
+  "authors": [
+   "Austroads Ltd"
+  ],
+  "kw": [
+   "materiallar",
+   "shag‘al",
+   "bitum"
+  ],
+  "abs": "Provides an overview of the criteria by which pavement materials should be assessed in order to meet the needs of contemporary road pavements; edition 2.0 published on 8 October 2025.",
+  "link": "https://austroads.gov.au/infrastructure/pavements/access-the-guide-to-pavement-technology",
+  "tr": {
+   "uz": {
+    "t": "Qoplamalar texnologiyasi qo‘llanmasi, 4-qism: Yo‘l to‘shamasi materiallari (AGPT04-25)",
+    "ab": "Zamonaviy yo‘l to‘shamalari talablariga javob berishi uchun materiallarni baholash mezonlari sharhi, 2.0-nashr (2025-yil oktabr)."
+   }
+  },
+  "id": "a20261129-14",
+  "ident": "YR-20261129-14",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527877,
+  "updatedAt": 1795932527877
+ },
+ {
+  "org": "Austroads (Avstraliya)",
+  "cat": "report",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Technical Basis of Austroads Guide to Pavement Technology Part 2: Pavement Structural Design (AP-T356-21)",
+  "authors": [
+   "Austroads Ltd"
+  ],
+  "kw": [
+   "yo‘l to‘shamasi",
+   "o‘q yuki",
+   "grunt asos"
+  ],
+  "abs": "Documents the technical basis of the 2010, 2012 and 2017 editions of the Austroads Guide to Pavement Technology Part 2: Pavement Structural Design, covering axle loads, bituminous and cemented materials and subgrade; free PDF.",
+  "link": "https://austroads.gov.au/publications/pavement/ap-t356-21",
+  "tr": {
+   "uz": {
+    "t": "Austroads 2-qism (to‘shamani konstruktiv loyihalash) ning texnik asoslari (AP-T356-21)",
+    "ab": "Austroads to‘shama loyihalash usulining (2010, 2012, 2017-nashrlar) nazariy va eksperimental asoslarini tushuntiruvchi hisobot: o‘q yuklari, bitumli va sementli materiallar, grunt asos. Usulni chuqur o‘rganmoqchi bo‘lgan muhandis va tadqiqotchilar uchun."
+   }
+  },
+  "id": "a20261129-15",
+  "ident": "YR-20261129-15",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527878,
+  "updatedAt": 1795932527878
+ },
+ {
+  "org": "Queensland TMR (Avstraliya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Pavement Design Supplement: Supplement to Part 2: Pavement Structural Design of the Austroads Guide to Pavement Technology",
+  "authors": [
+   "Department of Transport and Main Roads, Queensland"
+  ],
+  "kw": [
+   "yo‘l to‘shamasi",
+   "regional qo‘shimcha"
+  ],
+  "abs": "Published by Queensland Transport and Main Roads in February 2026, this supplement clarifies, adds to or modifies the pavement design principles of Austroads Guide to Pavement Technology Part 2 (2025 edition) for use on Queensland state-controlled roads.",
+  "link": "https://www.tmr.qld.gov.au/_/media/busind/techstdpubs/pavements/pavement_design_supplement/pavementdesignsupplement.pdf",
+  "tr": {
+   "uz": {
+    "t": "Austroads 2-qismiga Kvinslend shtati qo‘shimchasi: yo‘l to‘shamasini loyihalash",
+    "ab": "Kvinslend Transport va avtomagistrallar departamentining 2026-yil fevral nashri: Austroads 2-qismidagi (2025) loyihalash tamoyillarini shtat yo‘llari uchun aniqlashtiradi, to‘ldiradi yoki o‘zgartiradi. Milliy me’yorga mintaqaviy qo‘shimcha qanday tuzilishiga yaxshi namuna."
+   }
+  },
+  "id": "a20261129-16",
+  "ident": "YR-20261129-16",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527879,
+  "updatedAt": 1795932527879
+ },
+ {
+  "org": "Trafikverket (Shvetsiya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "sv",
+  "ftype": "PDF",
+  "title": "VGU – Vägars och gators utformning. Krav (TRVINFRA-00396, remissversion 0.9)",
+  "authors": [
+   "Trafikverket"
+  ],
+  "kw": [
+   "yo‘l geometriyasi",
+   "ko‘cha loyihalash",
+   "VGU"
+  ],
+  "abs": "VGU describes requirements and advice for the design of the finished road or street facility. Its requirements are mandatory within Trafikverket and advisory for municipalities, and the document is updated continuously based on new knowledge. This consultation version 0.9 (published 1 July 2024, 682 pages) belongs to Trafikverket's infrastructure regulations (TRVINFRA).",
+  "link": "https://bransch.trafikverket.se/contentassets/a0cd02aa9edc466aa43707d2066a33c5/remiss_vgu_2024.pdf",
+  "tr": {
+   "uz": {
+    "t": "VGU – yo‘l va ko‘chalarni loyihalash talablari (Shvetsiya, 2024-yil muhokama tahriri)",
+    "ab": "Shvetsiya transport boshqarmasining yo‘l va shahar ko‘chalari geometriyasi hamda xossalariga qo‘yiladigan talablari va tavsiyalari. Trafikverket uchun majburiy, munitsipalitetlar uchun tavsiyaviy; yangi bilimlar asosida doimiy yangilanadi. 2024-yil 1-iyulda e’lon qilingan 0.9 muhokama tahriri 682 betdan iborat. «Nol o‘lim» (Vision Zero) yondashuvini yo‘l loyihasida qo‘llashni o‘rganish uchun."
+   }
+  },
+  "id": "a20261129-17",
+  "ident": "YR-20261129-17",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527880,
+  "updatedAt": 1795932527880
+ },
+ {
+  "org": "Trafikverket (Shvetsiya)",
+  "cat": "guide",
+  "year": 2021,
+  "lang": "sv",
+  "ftype": "PDF",
+  "title": "VGU-guiden: Vägars och gators utformning – utformningsprocess (publ. 2021:107)",
+  "authors": [
+   "Trafikverket",
+   "Sveriges Kommuner och Regioner"
+  ],
+  "kw": [
+   "yo‘l loyihalash jarayoni",
+   "ko‘cha loyihalash",
+   "VGU"
+  ],
+  "abs": "A guide jointly published by Trafikverket and the Swedish Association of Local Authorities and Regions explaining how to apply VGU in the design process for both state roads and municipal streets (publication 2021:107, ISBN 978-91-7725-870-4).",
+  "link": "https://primarvardskvalitet.skr.se/download/18.5627773817e39e979ef5c48a/1642491297944/7725-870-4.pdf",
+  "tr": {
+   "uz": {
+    "t": "VGU qo‘llanmasi: yo‘l va ko‘chalarni loyihalash jarayoni (Shvetsiya, 2021)",
+    "ab": "Trafikverket va Shvetsiya munitsipalitetlar assotsiatsiyasining qo‘shma qo‘llanmasi: VGU talablarini davlat yo‘llari va shahar ko‘chalari loyihalash jarayonida qanday qo‘llashni bosqichma-bosqich tushuntiradi."
+   }
+  },
+  "id": "a20261129-18",
+  "ident": "YR-20261129-18",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527881,
+  "updatedAt": 1795932527881
+ },
+ {
+  "org": "BTS / USDOT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "title": "Transportation Statistics Annual Report 2025",
+  "authors": [
+   "Bureau of Transportation Statistics"
+  ],
+  "kw": [
+   "transport statistikasi",
+   "AQSh",
+   "yillik hisobot"
+  ],
+  "abs": "The annual report of the U.S. Bureau of Transportation Statistics summarising the state of the U.S. transportation system, published in the ROSA P repository of USDOT-published products.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/88515",
+  "tr": {
+   "uz": {
+    "t": "AQSh transport statistikasi yillik hisoboti — 2025",
+    "ab": "AQSh Transport statistikasi byurosining transport tizimi holati haqidagi yillik hisoboti; USDOT nashrlarining ochiq arxivi ROSA P da joylashgan. Transport statistikasini qanday yig‘ish va taqdim etish bo‘yicha namuna."
+   }
+  },
+  "id": "a20261129-19",
+  "ident": "YR-20261129-19",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527882,
+  "updatedAt": 1795932527882
+ },
+ {
+  "org": "QCC Abu-Dabi (BAA)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "title": "Abu Dhabi Emirate Guideline for Infrastructure Services Standards (ISGL) — list of standards",
+  "authors": [
+   "Abu Dhabi Quality and Conformity Council"
+  ],
+  "kw": [
+   "infratuzilma standartlari",
+   "Abu-Dabi"
+  ],
+  "abs": "The Abu Dhabi Quality and Conformity Council publishes the list of documents of the Abu Dhabi Emirate Guideline for Infrastructure Services Standards (ISGL), alongside lists of Abu Dhabi Specifications (ADS), Technical Reports (ADTR) and Guidelines (ADG), on its open data and publications page.",
+  "link": "https://jawdah.qcc.abudhabi.ae/en/Registration/QCCServices/Services/STD/ISGL-List.pdf",
+  "tr": {
+   "uz": {
+    "t": "Abu-Dabi amirligi infratuzilma xizmatlari standartlari qo‘llanmasi (ISGL) — standartlar ro‘yxati",
+    "ab": "Abu-Dabi Sifat va muvofiqlik kengashi chiqargan infratuzilma xizmatlari standartlari ro‘yxati. Kengash shuningdek Abu-Dabi spetsifikatsiyalari (ADS), texnik hisobotlar (ADTR) va qo‘llanmalar (ADG) ro‘yxatlarini e’lon qiladi. Ko‘rsatilgan yil — ro‘yxat ko‘rib chiqilgan sana."
+   }
+  },
+  "id": "a20261129-20",
+  "ident": "YR-20261129-20",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527883,
+  "updatedAt": 1795932527883
+ },
+ {
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "WEB",
+  "title": "i-Construction BIM/CIM Portal (NILIM Information Platform Division)",
+  "authors": [
+   "National Institute for Land and Infrastructure Management"
+  ],
+  "kw": [
+   "BIM",
+   "CIM",
+   "raqamlashtirish",
+   "i-Construction"
+  ],
+  "abs": "The Information Platform Division of Japan's NILIM researches how information technology can make infrastructure projects more efficient across their lifecycle, from design to maintenance, working with the i-Construction and BIM/CIM initiatives. Its portal gathers BIM/CIM guidelines, standards and procedures, and research on road management including Digital Road Map data.",
+  "link": "http://www.nilim.go.jp/lab/qbg/bimcim/bimcimindex.html",
+  "tr": {
+   "uz": {
+    "t": "Yaponiya i-Construction BIM/CIM portali (NILIM Axborot platformasi bo‘limi)",
+    "ab": "Yaponiya Yer va infratuzilmani boshqarish milliy institutining axborot texnologiyalari bo‘limi portali: infratuzilma obyektlarini loyihalashdan saqlashgacha raqamli boshqarish, BIM/CIM qo‘llanmalari, standartlari va tartiblari, raqamli yo‘l xaritasi. O‘zbekistonda yo‘l sohasida BIM joriy etish uchun tayanch manba."
+   }
+  },
+  "id": "a20261129-21",
+  "ident": "YR-20261129-21",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1795932527884,
+  "updatedAt": 1795932527884
  }
 ]
