@@ -1,0 +1,14 @@
+{
+  "updated": "2026-11-29",
+  "meta": {
+    "title": "Yangi O‘zbekistonda yillar va yo‘llar",
+    "type": {"uz":"Ijtimoiy-siyosiy va ijtimoiy-iqtisodiy jurnal","ru":"Общественно-политический и социально-экономический журнал","en":"Socio-political and socio-economic journal"},
+    "publisher": {"uz":"Avtomobil yo‘llari ilmiy-tadqiqot instituti","ru":"Научно-исследовательский институт автомобильных дорог","en":"Road Research Institute of Uzbekistan"},
+    "freq": {"uz":"Har chorakda — yiliga 4 ta son","ru":"Ежеквартально — 4 номера в год","en":"Quarterly — 4 issues a year"},
+    "lang": {"uz":"O‘zbek tili","ru":"Узбекский язык","en":"Uzbek"},
+    "about": {"uz":"Jurnal O‘zbekiston avtomobil yo‘llari sohasidagi islohotlar, qurilish va rekonstruksiya loyihalari, yo‘l xo‘jaligi tarixi, soha mutaxassislari va ilmiy-amaliy yangiliklarni yoritadi.","ru":"Журнал освещает реформы в дорожной отрасли Узбекистана, проекты строительства и реконструкции, историю дорожного хозяйства, специалистов отрасли и научно-практические новости.","en":"The journal covers reforms in Uzbekistan’s road sector, construction and reconstruction projects, road-sector history, the people of the industry and applied research news."}
+  },
+  "issues": [
+    {"id":"2025-1","no":1,"year":2025,"cover":"img/journal/2025-1.jpg","thumb":"img/journal/2025-1-sm.jpg","pdf":"","pages":0,"toc":[]}
+  ]
+}

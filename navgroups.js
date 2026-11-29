@@ -34,7 +34,7 @@ nav.main .ng-menu a.on{background:var(--surface2)}
     items.forEach(([k,i])=>{const a=mk(k,i);m.appendChild(a)});
     w.append(b,m);return w};
   const home=A("home"),news=A("news"),adm=A("admin"),admE=nav.querySelector("#admEntry");
-  const lib=group("lib","ng_lib",[["catalog"],["intl"],["ency","nav_ency"],["tech","nav_tech"],["opendata","nav_od"],["projects","nav_prj"]]);
+  const lib=group("lib","ng_lib",[["catalog"],["intl"],["ency","nav_ency"],["journal","nav_jr"],["tech","nav_tech"],["opendata","nav_od"],["projects","nav_prj"]]);
   const norm=group("norm","ng_norm",[["norms","nav_norms2"],["changes","nav_chg"],["labs","nav_labs"],["glossary","nav_gl"]]);
   const edu=group("edu","ng_edu",[["lectures","nav_lec"],["quiz","qz_h"]]);
   const com=group("com","ng_com",[["experts"],["qa"],["tenders","nav_tnd"],["upload"]]);
