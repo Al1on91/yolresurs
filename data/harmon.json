@@ -1,0 +1,1186 @@
+{
+ "updated": "2026-11-30",
+ "country": {
+  "code": "de",
+  "name": "Germaniya",
+  "status": "Pilot davlat"
+ },
+ "intro": "Xorijiy ilg‘or me’yorlarni O‘zbekiston sharoitiga moslashtirish: hujjatlar reyestri, holati, O‘zbekiston me’yorlari bilan funksional taqqoslash va atamalar. Birinchi (pilot) davlat — Germaniya.",
+ "insight": "O‘zbekiston Yevropa (EN) standartlariga o‘tishni allaqachon boshlagan: 2024–2025-yillarda EN 12697 (kamida 5 qism), EN 13108 (5- va 6-qism), EN 1317-2, EN 13249 va EN 13252 O‘zMSt sifatida qabul qilingan. Germaniyaning asfaltbeton me’yorlari (TL/TP Asphalt-StB, TL AG-StB) ham shu EN turkumiga tayanadi — shuning uchun moslashtirish uchun tayyor asos bor.",
+ "license": "FGSV hujjatlari pullik va mualliflik huquqi bilan himoyalangan. Bu yerda faqat hujjat ma’lumotlari, rasmiy havolalar, bepul rasmiy e’lonlar (ARS, federal yerlar e’lonlari) va institutning o‘z tahlili beriladi. To‘liq matn va uning tarjimasi joylanmaydi.",
+ "disclaimer": "Taqqoslash funksional xarakterga ega va hujjatlarning to‘liq ekvivalentligini anglatmaydi. Ilmiy xulosalar va tavsiyalar faqat institut mutaxassislari tasdiqlaganidan keyin «Tasdiqlangan» holatiga o‘tadi.",
+ "groups": [
+  {
+   "id": "design",
+   "t": "I. Loyihalash"
+  },
+  {
+   "id": "pave",
+   "t": "II. Yo‘l to‘shamasi"
+  },
+  {
+   "id": "build",
+   "t": "III. Qurilish va materiallar"
+  },
+  {
+   "id": "test",
+   "t": "IV. Laboratoriya sinovlari"
+  },
+  {
+   "id": "maint",
+   "t": "V. Saqlash va suv qochirish"
+  },
+  {
+   "id": "safety",
+   "t": "VI. Harakat xavfsizligi"
+  }
+ ],
+ "stages": [
+  {
+   "id": "planned",
+   "t": "Rejalashtirilgan"
+  },
+  {
+   "id": "analysis",
+   "t": "Qiyosiy tahlilda"
+  },
+  {
+   "id": "lab",
+   "t": "Laboratoriya sinovida"
+  },
+  {
+   "id": "draft",
+   "t": "Loyiha tayyor"
+  },
+  {
+   "id": "approved",
+   "t": "Tasdiqlangan"
+  },
+  {
+   "id": "partial",
+   "t": "Qisman qabul qilingan (EN orqali)"
+  }
+ ],
+ "docs": [
+  {
+   "id": "raa",
+   "grp": "design",
+   "code": "RAA 2008",
+   "de": "Richtlinien für die Anlage von Autobahnen",
+   "uz": "Avtomagistrallarni loyihalash bo‘yicha yo‘riqnoma",
+   "ed": "2008 (FGSV 202)",
+   "intro": "ARS 07/2009",
+   "lic": "paid-en",
+   "uzA": [
+    "ShNQ 2.05.02-23"
+   ],
+   "prio": 7,
+   "note": "Rasmiy inglizcha tarjimasi bor — katalogda: YR-2026-0207.",
+   "src": [
+    {
+     "t": "DIN Media — FGSV 202, RAA 2008",
+     "u": "https://www.din.de/en/getting-involved/standards-committees/nabau/publications/wdc-beuth:din21:110107822"
+    },
+    {
+     "t": "FGSV — Betriebsdienst regelwerk ro‘yxati (ARS 07/2009)",
+     "u": "https://www.fgsv.de/fileadmin/Dokumente_Regelwerke/Regelwerk_Betriebsdienst_01.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "ral",
+   "grp": "design",
+   "code": "RAL 2012",
+   "de": "Richtlinien für die Anlage von Landstraßen",
+   "uz": "Shahar tashqarisidagi avtomobil yo‘llarini loyihalash",
+   "ed": "2012 (FGSV 201)",
+   "intro": "ARS 08/2013",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.05.02-23"
+   ],
+   "prio": 7,
+   "note": "RAS-Q, RAS-L, RAS-K-1 o‘rnini bosgan; loyiha sinflari (EKL) tizimi.",
+   "src": [
+    {
+     "t": "DIN Media — FGSV 201, RAL 2012",
+     "u": "https://www.dinmedia.de/en/technical-rule/fgsv-201/189770128"
+    },
+    {
+     "t": "Bavariya — RAL o‘rnini bosgan hujjatlar",
+     "u": "https://www.verkuendung-bayern.de/amtsblatt/dokument/allmbl-2013-11-368/"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rast",
+   "grp": "design",
+   "code": "RASt 06",
+   "de": "Richtlinien für die Anlage von Stadtstraßen",
+   "uz": "Shahar ko‘chalarini loyihalash",
+   "ed": "2006",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.07.06-24"
+   ],
+   "prio": null,
+   "note": "Shahar ko‘chalari uchun; O‘zbekistonda ShNQ 2.07.06-24 bilan taqqoslanadi.",
+   "src": [
+    {
+     "t": "Bremen — amaldagi yo‘riqnomalar ro‘yxati",
+     "u": "https://www.finanzen.bremen.de/sixcms/media.php/13/%C3%9Cbersicht%20Richtlinien.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rin",
+   "grp": "design",
+   "code": "RIN 2008",
+   "de": "Richtlinien für integrierte Netzgestaltung",
+   "uz": "Transport tarmoqlarini kompleks rejalashtirish",
+   "ed": "2008 (FGSV 121)",
+   "intro": "ARS 21/2008",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.05.02-23"
+   ],
+   "prio": null,
+   "note": "Yo‘l tarmog‘ini funksional toifalash; mahalliy to‘g‘ridan-to‘g‘ri analog yo‘q.",
+   "src": [
+    {
+     "t": "TRID — RIN qo‘llash bo‘yicha ko‘rsatmalar",
+     "u": "https://trid.trb.org/View/1579447"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rsto",
+   "grp": "pave",
+   "code": "RStO 12/24",
+   "de": "Richtlinien für die Standardisierung des Oberbaus von Verkehrsflächen",
+   "uz": "Yo‘l to‘shamasi konstruksiyalarini standartlashtirish",
+   "ed": "2012, 2024-yil tahriri",
+   "intro": "ARS 02/2024 (30.01.2024)",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.05.02-23",
+    "ShNQ 2.01.01-22"
+   ],
+   "prio": 1,
+   "note": "Pilot hujjat. 2024-yil tahririda barqarorlikka oid ko‘rsatmalar va boshqa me’yorlardagi o‘zgarishlar kiritilgan.",
+   "src": [
+    {
+     "t": "Bavariya — RStO 12/24 e’loni",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_B_14482/true"
+    },
+    {
+     "t": "ARS 02/2024 matni (Bavariya, PDF)",
+     "u": "https://bauministerium.bayern.de/assets/stmi/vum/strasse/planung/49_bekanntmachung_rsto12-24_2024-04-25.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rdo-a",
+   "grp": "pave",
+   "code": "RDO Asphalt 09/24",
+   "de": "Richtlinien für die rechnerische Dimensionierung des Oberbaus von Verkehrsflächen in Asphaltbauweise",
+   "uz": "Asfaltbeton yo‘l to‘shamasini hisoblash",
+   "ed": "2009, 2024-yil tahriri",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.05.02-23"
+   ],
+   "prio": null,
+   "note": "Hujjatda «RDO Asphalt» deb berilgan; amaldagisi — 2024-yil tahriri (09/24).",
+   "src": [
+    {
+     "t": "Brandenburg — me’yorlardagi o‘zgarishlar ro‘yxati, 2025",
+     "u": "https://www.ls.brandenburg.de/sixcms/media.php/9/Ver%C3%A4nderungen%20aktuell%2009_2025_Stand_2025_09_08.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rdo-b",
+   "grp": "pave",
+   "code": "RDO Beton 09",
+   "de": "Richtlinien für die rechnerische Dimensionierung von Betondecken im Oberbau von Verkehrsflächen",
+   "uz": "Sement-beton yo‘l to‘shamasini hisoblash",
+   "ed": "2009",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.05.02-23"
+   ],
+   "prio": null,
+   "note": "Bajarilishi ZTV RDO Beton-StB 20 orqali shartnomaga kiritiladi.",
+   "src": [
+    {
+     "t": "Brandenburg — ZTV RDO Beton-StB 20 kiritilishi",
+     "u": "https://bravors.brandenburg.de/de/verwaltungsvorschriften-251426"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "ztv-e",
+   "grp": "build",
+   "code": "ZTV E-StB 17",
+   "de": "Zusätzliche Technische Vertragsbedingungen und Richtlinien für Erdarbeiten im Straßenbau",
+   "uz": "Yo‘l qurilishida yer ishlari",
+   "ed": "2017 (FGSV 599)",
+   "intro": "ARS 17/2017 (26.09.2017)",
+   "lic": "paid",
+   "uzA": [
+    "QR 06.03-23",
+    "O‘zMSt ISO 17892 (1–4, 12-qismlar)"
+   ],
+   "prio": 6,
+   "note": "Gruntlarni «bir jinsli hududlar» (Homogenbereiche) bo‘yicha tasniflash joriy etilgan.",
+   "src": [
+    {
+     "t": "Bavariya — ZTV E-StB 17 e’loni",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_I_1236-0"
+    },
+    {
+     "t": "Brandenburg — ARS 17/2017",
+     "u": "https://bravors.brandenburg.de/verwaltungsvorschriften/ztv_e_stb_17"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "ztv-a1",
+   "grp": "build",
+   "code": "ZTV Asphalt-StB 26, 1-qism",
+   "de": "ZTV … Verkehrsflächenbefestigungen aus Asphalt, Teil 1: Neubau und Bau von Schichten in gleichmäßiger Dicke",
+   "uz": "Asfaltbeton qoplamalarni qurish (yangi qurilish)",
+   "ed": "2026 (FGSV 799/1)",
+   "intro": "ARS 08/2026 (25.03.2026)",
+   "lic": "paid",
+   "uzA": [
+    "QR 06.03-23",
+    "Nizom № 3904"
+   ],
+   "prio": 2,
+   "note": "Katalogda: YR-20261129-38. ZTV Asphalt-StB 07/13 o‘rnini bosgan.",
+   "src": [
+    {
+     "t": "FGSV — TL va ZTV Asphalt-StB 26 nashri, 23.04.2026",
+     "u": "https://www.fgsv.de/fileadmin/PRESSE/Pressemitteilungen/2026-04-23_TL_ZTV_Asphalt_StB_26.pdf"
+    },
+    {
+     "t": "Forum Verlag — ZTV Asphalt 2026 o‘zgarishlari",
+     "u": "https://www.forum-verlag.com/fachwissen/bau-und-gebaeudemanagement/ztv-asphalt/"
+    }
+   ],
+   "doc": "YR-20261129-38",
+   "stage": "planned"
+  },
+  {
+   "id": "tl-a",
+   "grp": "build",
+   "code": "TL Asphalt-StB 26",
+   "de": "Technische Lieferbedingungen für Asphaltmischgut für den Bau von Verkehrsflächenbefestigungen",
+   "uz": "Asfaltbeton qorishmalariga texnik talablar",
+   "ed": "2026",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt 692:2025",
+    "O‘zDSt 3610-2022",
+    "O‘zMSt EN 13108-5:2024",
+    "O‘zMSt EN 13108-6:2024"
+   ],
+   "prio": 3,
+   "note": "Katalogda: YR-20261129-37. EN 13108 tizimiga asoslangan.",
+   "src": [
+    {
+     "t": "FGSV — TL va ZTV Asphalt-StB 26 nashri",
+     "u": "https://www.fgsv.de/fileadmin/PRESSE/Pressemitteilungen/2026-04-23_TL_ZTV_Asphalt_StB_26.pdf"
+    }
+   ],
+   "doc": "YR-20261129-37",
+   "stage": "planned"
+  },
+  {
+   "id": "ztv-b",
+   "grp": "build",
+   "code": "ZTV Beton-StB 26",
+   "de": "ZTV … Tragschichten mit hydraulischen Bindemitteln und Fahrbahndecken aus Beton",
+   "uz": "Sement-beton qoplamalar va gidravlik bog‘lovchili asoslarni qurish",
+   "ed": "2026",
+   "intro": "2026-yilda e’lon qilingan",
+   "lic": "paid",
+   "uzA": [
+    "QR 06.03-23",
+    "O‘zMSt 653:2025"
+   ],
+   "prio": null,
+   "note": "Diqqat: hujjatda eski «07» nashri nazarda tutilgan; amaldagisi — ZTV Beton-StB 26 (07 o‘rnini bosgan).",
+   "src": [
+    {
+     "t": "Shlezvig-Golshteyn — ZTV Beton-StB 26 kiritilishi (2026)",
+     "u": "https://transparenz.schleswig-holstein.de/dataset/fbb851c2-a8da-4300-8bb7-667e5bd31866/resource/f992057c-e557-45d5-898e-90bbe3d7c69f/download/erlass-13_2026.pdf"
+    },
+    {
+     "t": "Brandenburg — ZTV Beton-StB 07 o‘rniga 26",
+     "u": "https://bravors.brandenburg.de/de/verwaltungsvorschriften-263039"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "tl-b",
+   "grp": "build",
+   "code": "TL Beton-StB 26",
+   "de": "Technische Lieferbedingungen für Baustoffe und Baustoffgemische für Tragschichten mit hydraulischen Bindemitteln und Fahrbahndecken aus Beton",
+   "uz": "Sement-beton qoplama materiallariga talablar",
+   "ed": "2026",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt 653:2025"
+   ],
+   "prio": null,
+   "note": "ZTV Beton-StB 26 bilan birga qo‘llanadi.",
+   "src": [
+    {
+     "t": "Shlezvig-Golshteyn — ZTV/TL Beton-StB 26",
+     "u": "https://transparenz.schleswig-holstein.de/dataset/fbb851c2-a8da-4300-8bb7-667e5bd31866/resource/f992057c-e557-45d5-898e-90bbe3d7c69f/download/erlass-13_2026.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "tl-g",
+   "grp": "build",
+   "code": "TL Gestein-StB 04/23",
+   "de": "Technische Lieferbedingungen für Gesteinskörnungen im Straßenbau",
+   "uz": "Yo‘l qurilishi uchun mineral materiallar (chaqiq tosh, qum) talablari",
+   "ed": "2004, 2023-yil tahriri",
+   "intro": "ARS 17/2023 (03.07.2023)",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt 735:2025",
+    "O‘zMSt 738:2025"
+   ],
+   "prio": null,
+   "note": "2023-yil tahririda ikkilamchi (ersatz) qurilish materiallari qoidalari hisobga olingan.",
+   "src": [
+    {
+     "t": "Bavariya — TL Gestein-StB 04/23 e’loni",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_B_13942/true"
+    },
+    {
+     "t": "Baden-Vyurtemberg — ARS 17/2023 (PDF)",
+     "u": "https://vm.baden-wuerttemberg.de/fileadmin/redaktion/m-mvi/intern/Dateien/MobiZ/Technische_Lieferbedingungen_f%C3%BCr_Gesteinsk%C3%B6rnungen_im_Stra%C3%9Fenbau__TL-Gestein-StB_04-23___ARS_17-2023__Az._2-3945-76.1.24_vom_23.08.2023.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "ztv-sob",
+   "grp": "build",
+   "code": "ZTV SoB-StB 20",
+   "de": "ZTV … Bau von Schichten ohne Bindemittel im Straßenbau",
+   "uz": "Bog‘lovchisiz asos qatlamlarini qurish",
+   "ed": "2020 (FGSV 698)",
+   "intro": "ARS 23/2020",
+   "lic": "paid",
+   "uzA": [
+    "QR 06.03-23",
+    "O‘zMSt 735:2025"
+   ],
+   "prio": null,
+   "note": "TL SoB-StB 20 (FGSV 697) bilan birga qo‘llanadi.",
+   "src": [
+    {
+     "t": "Bavariya — ZTV SoB-StB 20 e’loni",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_B_13944/true"
+    },
+    {
+     "t": "Brandenburg — ZTV SoB-StB 20 kiritilishi",
+     "u": "https://bravors.brandenburg.de/de/verwaltungsvorschriften-251986"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "tl-ag",
+   "grp": "build",
+   "code": "TL AG-StB 26",
+   "de": "Technische Lieferbedingungen für Asphaltgranulat",
+   "uz": "Qayta ishlatiladigan asfaltbeton (asfalt granulati) talablari",
+   "ed": "2026",
+   "intro": "ARS 13/2026 (27.05.2026)",
+   "lic": "paid",
+   "uzA": [],
+   "prio": 5,
+   "note": "TL AG-StB 09 o‘rnini bosgan; ShMA ustki qatlamda asfalt granulatidan foydalanishga ruxsat berilgan. O‘zbekistonda to‘g‘ridan-to‘g‘ri analog yo‘q — bo‘shliq.",
+   "src": [
+    {
+     "t": "Bavariya — TL AG-StB 26 e’loni",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_B_15837/true"
+    },
+    {
+     "t": "ARS 13/2026 matni (PDF)",
+     "u": "https://www.verkuendung-bayern.de/files/baymbl/2026/400/anhang/Anlage.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "tp-a",
+   "grp": "test",
+   "code": "TP Asphalt-StB",
+   "de": "Technische Prüfvorschriften für Asphalt",
+   "uz": "Asfaltbetonni laboratoriyada sinash usullari (turkum)",
+   "ed": "ko‘p qismli turkum",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt EN 12697 (1, 2, 10, 19, 26-qismlar)",
+    "Nizom № 3904"
+   ],
+   "prio": 4,
+   "note": "Ko‘p qismlari EN 12697 usullariga tayanadi.",
+   "src": [
+    {
+     "t": "FGSV Verlag katalogi",
+     "u": "https://www.fgsv-verlag.de/"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "tp-bf",
+   "grp": "test",
+   "code": "TP BF-StB",
+   "de": "Technische Prüfvorschriften für Boden und Fels im Straßenbau",
+   "uz": "Grunt va tog‘ jinslarini sinash usullari (turkum)",
+   "ed": "ko‘p qismli turkum",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt ISO 17892 (1–4, 12)",
+    "O‘zMSt 651:2025",
+    "O‘zMSt 782:2025",
+    "O‘zMSt 784:2025"
+   ],
+   "prio": null,
+   "note": "",
+   "src": [
+    {
+     "t": "FGSV Verlag katalogi",
+     "u": "https://www.fgsv-verlag.de/"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "en12697",
+   "grp": "test",
+   "code": "DIN EN 12697",
+   "de": "Asphalt — Prüfverfahren",
+   "uz": "Bitumli aralashmalar — sinov usullari (Yevropa standartlari turkumi)",
+   "ed": "EN turkumi",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt EN 12697-1:2024",
+    "O‘zMSt EN 12697-2:2024",
+    "O‘zMSt EN 12697-10:2024",
+    "O‘zMSt EN 12697-19:2024",
+    "O‘zMSt EN 12697-26"
+   ],
+   "prio": null,
+   "stage": "partial",
+   "note": "Germaniyaga xos emas — umumevropa (CEN) standarti. O‘zbekistonda kamida 5 ta qismi O‘zMSt EN sifatida qabul qilingan.",
+   "src": [
+    {
+     "t": "DIN Media",
+     "u": "https://www.dinmedia.de/"
+    }
+   ]
+  },
+  {
+   "id": "en13108",
+   "grp": "test",
+   "code": "DIN EN 13108",
+   "de": "Asphaltmischgut — Mischgutanforderungen",
+   "uz": "Asfaltbeton qorishmalariga talablar (Yevropa standartlari turkumi)",
+   "ed": "EN turkumi",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt EN 13108-5:2024",
+    "O‘zMSt EN 13108-6:2024"
+   ],
+   "prio": null,
+   "stage": "partial",
+   "note": "Umumevropa standarti; TL Asphalt-StB va TL AG-StB shu turkum asosida (TL AG-StB EN 13108-8 ni joriy etadi). O‘zbekistonda 5- va 6-qismlar qabul qilingan.",
+   "src": [
+    {
+     "t": "Bavariya — TL AG-StB 09 EN 13108-8 ni joriy etishi",
+     "u": "https://www.gesetze-bayern.de//Content/Document/BayVV_913_I_1225/true"
+    }
+   ]
+  },
+  {
+   "id": "ztv-a2",
+   "grp": "maint",
+   "code": "ZTV Asphalt-StB 26, 2-qism",
+   "de": "ZTV … aus Asphalt, Teil 2: Bauen im Bestand – Instandhaltung, Instandsetzung und Erneuerung",
+   "uz": "Asfaltbeton yo‘llarni saqlash, ta’mirlash va yangilash",
+   "ed": "Mart 2026",
+   "intro": "ARS 11/2026 (30.04.2026)",
+   "lic": "paid",
+   "uzA": [
+    "QR 06.03-23"
+   ],
+   "prio": 2,
+   "note": "ZTV BEA-StB 09/13 o‘rnini bosgan; frezalash ishlari aniqlashtirilgan, bog‘lovchi uchun yangi sinov usullari kiritilgan.",
+   "src": [
+    {
+     "t": "Shlezvig-Golshteyn — ARS 11/2026 kiritilishi",
+     "u": "https://transparenz.schleswig-holstein.de/dataset/7d677e1d-b2ee-48d3-8db2-566185350c7d/resource/54e40d8d-7232-49e3-bed0-e5f246743fa4/download/erlass-12_2026.pdf"
+    },
+    {
+     "t": "Bavariya — e’lon",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_B_15825/true"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "eemi",
+   "grp": "maint",
+   "code": "E EMI 2012",
+   "de": "Empfehlungen für das Erhaltungsmanagement von Innerortsstraßen",
+   "uz": "Shahar ichidagi ko‘chalarni saqlashni boshqarish bo‘yicha tavsiyalar",
+   "ed": "2012",
+   "intro": "",
+   "lic": "paid",
+   "uzA": [],
+   "prio": null,
+   "note": "Diqqat: faqat shahar ichidagi ko‘chalar uchun. Avtomobil yo‘llari uchun boshqa hujjat tanlash kerak — institut aniqlaydi.",
+   "src": [
+    {
+     "t": "TH OWL — E EMI 2012 qo‘llanishi",
+     "u": "https://www.th-owl.de/elsa/download/7711/7712/8.DVT-2017_V-02_KOEHLER-Erhaltung-Pflaster.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rews",
+   "grp": "maint",
+   "code": "REwS 21",
+   "de": "Richtlinien für die Entwässerung von Straßen",
+   "uz": "Avtomobil yo‘llarida suv qochirish tizimlarini loyihalash",
+   "ed": "2021",
+   "intro": "ARS 06/2022 (04.03.2022)",
+   "lic": "paid",
+   "uzA": [
+    "ShNQ 2.05.02-23",
+    "O‘zMSt EN 13252:2025",
+    "O‘zMSt 650:2025"
+   ],
+   "prio": null,
+   "note": "RAS-Ew 2005 o‘rnini bosgan; shahar tashqarisidagi yo‘llar uchun.",
+   "src": [
+    {
+     "t": "Bavariya — REwS e’loni",
+     "u": "https://www.gesetze-bayern.de/Content/Document/BayVV_913_B_13389-0"
+    },
+    {
+     "t": "Bavariya — ARS 06/2022 (PDF)",
+     "u": "https://www.bauministerium.bayern.de/assets/stmi/vum/strasse/planung/49_bekanntmachung_rews2021_20221103.pdf"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rsas",
+   "grp": "safety",
+   "code": "RSAS 2019",
+   "de": "Richtlinien für das Sicherheitsaudit von Straßen",
+   "uz": "Avtomobil yo‘llari xavfsizligi auditi",
+   "ed": "2019",
+   "intro": "ARS 04/2019 (26.02.2019)",
+   "lic": "paid",
+   "uzA": [],
+   "prio": null,
+   "note": "ESAS 2002 o‘rnini bosgan; mavjud yo‘llar auditi ham kiritilgan. O‘zbekistonda alohida audit me’yori yo‘q — bo‘shliq.",
+   "src": [
+    {
+     "t": "Bavariya — RSAS kiritilishi (PDF)",
+     "u": "https://www.bauministerium.bayern.de/assets/stmi/vum/strasse/planung/49_einfuehrung_rsas_20190913.pdf"
+    },
+    {
+     "t": "BASt — Road safety audit",
+     "u": "https://www.bast.de/EN/Traffic_Engineering/Subjects/v1-sicherheitsaudit.html"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rps",
+   "grp": "safety",
+   "code": "RPS 2009",
+   "de": "Richtlinien für passiven Schutz an Straßen durch Fahrzeug-Rückhaltesysteme",
+   "uz": "Transport vositalarini ushlab qoluvchi himoya to‘siqlari",
+   "ed": "2009",
+   "intro": "ARS 28/2010",
+   "lic": "paid",
+   "uzA": [
+    "O‘zMSt EN 1317-2:2024",
+    "O‘zMSt 745:2025",
+    "O‘zMSt 828:2025"
+   ],
+   "prio": null,
+   "note": "",
+   "src": [
+    {
+     "t": "Brandenburg — RPS 2009 kiritilishi",
+     "u": "https://bravors.brandenburg.de/verwaltungsvorschriften/rps_2009"
+    }
+   ],
+   "stage": "planned"
+  },
+  {
+   "id": "rsa",
+   "grp": "safety",
+   "code": "RSA 21",
+   "de": "Richtlinien für die verkehrsrechtliche Sicherung von Arbeitsstellen an Straßen",
+   "uz": "Yo‘lda ish olib borilayotgan joylarda harakat xavfsizligi",
+   "ed": "2021 (FGSV 370)",
+   "intro": "ARS 24/2021 (08.11.2021)",
+   "lic": "paid",
+   "uzA": [],
+   "prio": null,
+   "note": "RSA 95 o‘rnini bosgan; shahar, shahar tashqarisi va avtomagistrallar uchun namunaviy sxemalar.",
+   "src": [
+    {
+     "t": "Bavariya — RSA 21 e’loni",
+     "u": "https://www.verkuendung-bayern.de/baymbl/2022-598/"
+    },
+    {
+     "t": "Brandenburg — RSA 21 kiritilishi",
+     "u": "https://bravors.brandenburg.de/verwaltungsvorschriften/rsa_21"
+    }
+   ],
+   "stage": "planned"
+  }
+ ],
+ "matrix": [
+  {
+   "a": "Avtomobil yo‘llarini loyihalash",
+   "de": [
+    "RAA 2008",
+    "RAL 2012",
+    "RIN 2008"
+   ],
+   "uz": [
+    "ShNQ 2.05.02-23"
+   ],
+   "n": "Geometrik elementlar, ko‘ndalang profil, kesishmalar. RIN uchun mahalliy analog yo‘q."
+  },
+  {
+   "a": "Shahar ko‘chalari",
+   "de": [
+    "RASt 06"
+   ],
+   "uz": [
+    "ShNQ 2.07.06-24"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Yo‘l to‘shamasi konstruksiyasi",
+   "de": [
+    "RStO 12/24",
+    "RDO Asphalt 09/24",
+    "RDO Beton 09"
+   ],
+   "uz": [
+    "ShNQ 2.05.02-23",
+    "ShNQ 2.01.01-22"
+   ],
+   "n": "To‘shamani hisoblash bo‘yicha mahalliy hujjat institut tomonidan aniqlashtirilishi kerak; iqlim ma’lumotlari — ShNQ 2.01.01-22."
+  },
+  {
+   "a": "Yer ishlari va gruntlar",
+   "de": [
+    "ZTV E-StB 17",
+    "TP BF-StB"
+   ],
+   "uz": [
+    "QR 06.03-23",
+    "O‘zMSt ISO 17892",
+    "O‘zMSt 651/782/784/743:2025"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Asfaltbeton qurilishi va materiallari",
+   "de": [
+    "ZTV Asphalt-StB 26 (1-qism)",
+    "TL Asphalt-StB 26"
+   ],
+   "uz": [
+    "QR 06.03-23",
+    "O‘zMSt 692:2025",
+    "O‘zDSt 3610-2022",
+    "O‘zMSt EN 13108-5/-6:2024"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Asfaltbetonni sinash",
+   "de": [
+    "TP Asphalt-StB",
+    "DIN EN 12697"
+   ],
+   "uz": [
+    "O‘zMSt EN 12697 (5 qism)",
+    "Nizom № 3904"
+   ],
+   "n": "O‘zbekiston EN 12697 qismlarini allaqachon qabul qilgan."
+  },
+  {
+   "a": "Sement-beton qoplamalar",
+   "de": [
+    "ZTV Beton-StB 26",
+    "TL Beton-StB 26"
+   ],
+   "uz": [
+    "QR 06.03-23",
+    "O‘zMSt 653:2025"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Mineral materiallar va bog‘lovchisiz asoslar",
+   "de": [
+    "TL Gestein-StB 04/23",
+    "ZTV SoB-StB 20"
+   ],
+   "uz": [
+    "O‘zMSt 735:2025",
+    "O‘zMSt 738:2025"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Eski asfaltbetondan qayta foydalanish",
+   "de": [
+    "TL AG-StB 26"
+   ],
+   "uz": [],
+   "n": "Bo‘shliq: mahalliy me’yor yo‘q."
+  },
+  {
+   "a": "Saqlash va ta’mirlash",
+   "de": [
+    "ZTV Asphalt-StB 26 (2-qism)",
+    "E EMI 2012"
+   ],
+   "uz": [
+    "QR 06.03-23"
+   ],
+   "n": "Ta’mirlash texnologiyasi bo‘yicha alohida mahalliy me’yor yo‘q."
+  },
+  {
+   "a": "Suv qochirish",
+   "de": [
+    "REwS 21"
+   ],
+   "uz": [
+    "ShNQ 2.05.02-23",
+    "O‘zMSt EN 13252:2025",
+    "O‘zMSt 650:2025"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Himoya to‘siqlari",
+   "de": [
+    "RPS 2009"
+   ],
+   "uz": [
+    "O‘zMSt EN 1317-2:2024",
+    "O‘zMSt 745:2025",
+    "O‘zMSt 828:2025"
+   ],
+   "n": ""
+  },
+  {
+   "a": "Xavfsizlik auditi",
+   "de": [
+    "RSAS 2019"
+   ],
+   "uz": [],
+   "n": "Bo‘shliq: alohida audit me’yori yo‘q."
+  },
+  {
+   "a": "Yo‘lda ishlar joyini to‘sish",
+   "de": [
+    "RSA 21"
+   ],
+   "uz": [],
+   "n": "Bo‘shliq: namunaviy sxemalar to‘plami yo‘q."
+  }
+ ],
+ "terms": [
+  {
+   "de": "Oberbau",
+   "uz": "yo‘l to‘shamasi",
+   "ru": "дорожная одежда",
+   "en": "pavement structure"
+  },
+  {
+   "de": "Asphaltdeckschicht",
+   "uz": "asfaltbeton qoplamaning ustki qatlami",
+   "ru": "верхний слой асфальтобетонного покрытия",
+   "en": "asphalt surface course"
+  },
+  {
+   "de": "Asphaltbinderschicht",
+   "uz": "asfaltbetonning bog‘lovchi (oraliq) qatlami",
+   "ru": "нижний (связующий) слой покрытия",
+   "en": "asphalt binder course"
+  },
+  {
+   "de": "Asphalttragschicht",
+   "uz": "asfaltbeton asos qatlami",
+   "ru": "асфальтобетонный слой основания",
+   "en": "asphalt base course"
+  },
+  {
+   "de": "Frostschutzschicht",
+   "uz": "muzlashdan himoya qatlami",
+   "ru": "морозозащитный слой",
+   "en": "frost protection layer"
+  },
+  {
+   "de": "Schottertragschicht",
+   "uz": "chaqiq tosh asos qatlami",
+   "ru": "щебёночный слой основания",
+   "en": "crushed stone base course"
+  },
+  {
+   "de": "Planum",
+   "uz": "yer poyining ustki yuzasi",
+   "ru": "поверхность земляного полотна",
+   "en": "formation level"
+  },
+  {
+   "de": "Untergrund",
+   "uz": "tabiiy grunt asos",
+   "ru": "грунтовое основание",
+   "en": "subsoil"
+  },
+  {
+   "de": "Unterbau",
+   "uz": "yer poyi (ko‘tarma)",
+   "ru": "земляное полотно (насыпь)",
+   "en": "embankment"
+  },
+  {
+   "de": "Splittmastixasphalt (SMA)",
+   "uz": "shag‘al-mastikali asfaltbeton (ShMA)",
+   "ru": "щебёночно-мастичный асфальтобетон (ЩМА)",
+   "en": "stone mastic asphalt"
+  },
+  {
+   "de": "Gussasphalt",
+   "uz": "quyma asfalt",
+   "ru": "литой асфальт",
+   "en": "mastic asphalt"
+  },
+  {
+   "de": "Asphaltgranulat",
+   "uz": "asfalt granulati (frezalangan eski asfaltbeton)",
+   "ru": "асфальтовый гранулят",
+   "en": "reclaimed asphalt"
+  },
+  {
+   "de": "Belastungsklasse (Bk)",
+   "uz": "yuklama sinfi",
+   "ru": "класс нагрузки",
+   "en": "load class"
+  },
+  {
+   "de": "Verformungsmodul Ev2",
+   "uz": "deformatsiya moduli Ev2 (shtamp sinovi)",
+   "ru": "модуль деформации Ev2",
+   "en": "strain modulus Ev2"
+  },
+  {
+   "de": "Verdichtungsgrad",
+   "uz": "zichlash darajasi (koeffitsiyenti)",
+   "ru": "коэффициент уплотнения",
+   "en": "degree of compaction"
+  },
+  {
+   "de": "Hohlraumgehalt",
+   "uz": "qoldiq g‘ovaklik",
+   "ru": "остаточная пористость",
+   "en": "air void content"
+  },
+  {
+   "de": "Erstprüfung",
+   "uz": "dastlabki (tarkibni tanlash) sinovi",
+   "ru": "первичное испытание (подбор состава)",
+   "en": "initial type testing"
+  },
+  {
+   "de": "Eigenüberwachung",
+   "uz": "pudratchining o‘z nazorati",
+   "ru": "самоконтроль подрядчика",
+   "en": "contractor self-monitoring"
+  },
+  {
+   "de": "Kontrollprüfung",
+   "uz": "buyurtmachining nazorat sinovi",
+   "ru": "контрольное испытание заказчика",
+   "en": "control testing"
+  },
+  {
+   "de": "Homogenbereich",
+   "uz": "bir jinsli grunt hududi",
+   "ru": "однородный участок грунта",
+   "en": "homogeneous soil zone"
+  },
+  {
+   "de": "Entwässerung",
+   "uz": "suv qochirish",
+   "ru": "водоотвод",
+   "en": "drainage"
+  },
+  {
+   "de": "Fahrzeug-Rückhaltesystem",
+   "uz": "transport vositasini ushlab qoluvchi tizim (to‘siq)",
+   "ru": "удерживающая система",
+   "en": "vehicle restraint system"
+  },
+  {
+   "de": "Sicherheitsaudit",
+   "uz": "xavfsizlik auditi",
+   "ru": "аудит безопасности",
+   "en": "road safety audit"
+  },
+  {
+   "de": "Arbeitsstelle",
+   "uz": "yo‘lda ish olib borilayotgan joy",
+   "ru": "место производства работ",
+   "en": "work zone"
+  },
+  {
+   "de": "Allgemeines Rundschreiben Straßenbau (ARS)",
+   "uz": "Federal transport vazirligining yo‘l qurilishi bo‘yicha umumiy aylanma xati (me’yorni kiritish hujjati)",
+   "ru": "общий циркуляр по дорожному строительству",
+   "en": "general road construction circular"
+  },
+  {
+   "de": "Regelwerk",
+   "uz": "me’yoriy-texnik hujjatlar tizimi",
+   "ru": "свод технических правил",
+   "en": "technical regulations"
+  }
+ ],
+ "pilot": {
+  "code": "RStO 12/24",
+  "vs": [
+   "ShNQ 2.05.02-23",
+   "ShNQ 2.01.01-22"
+  ],
+  "facts": [
+   [
+    "To‘liq nomi",
+    "Richtlinien für die Standardisierung des Oberbaus von Verkehrsflächen, Ausgabe 2012/Fassung 2024"
+   ],
+   [
+    "Kiritilgan",
+    "BMV ARS 02/2024, 30.01.2024"
+   ],
+   [
+    "Nashriyot",
+    "FGSV Verlag (pullik)"
+   ],
+   [
+    "2024-yil tahriri",
+    "Tahririy aniqliklar, boshqa me’yorlardagi hisob-kitobga oid o‘zgarishlar, barqarorlik bo‘yicha ko‘rsatmalar"
+   ]
+  ],
+  "criteria": [
+   [
+    "Transport yuklamasi sinflari",
+    "Mahalliy transport statistikasi va WIM punktlari ma’lumotlari asosida qayta baholash"
+   ],
+   [
+    "Qatlamlar qalinligi",
+    "Hisob-kitob va laboratoriya natijalari bilan asoslash"
+   ],
+   [
+    "Muzlashdan himoya",
+    "Hududiy iqlim ko‘rsatkichlari (ShNQ 2.01.01-22) asosida belgilash; tog‘li hududlarga alohida e’tibor"
+   ],
+   [
+    "Issiqlikka chidamlilik",
+    "Yuqori haroratda iz hosil bo‘lishiga chidamli materiallarni sinash"
+   ],
+   [
+    "Gruntning yuk ko‘tarish qobiliyati",
+    "Mahalliy gruntlar (sho‘rlangan, lyoss, qumli) bo‘yicha tajriba"
+   ],
+   [
+    "Materiallar xususiyatlari",
+    "Mahalliy kon va zavod mahsulotlarini tekshirish"
+   ],
+   [
+    "Iqtisodiy samaradorlik",
+    "Yo‘lning butun xizmat davri xarajatlarini hisoblash"
+   ]
+  ],
+  "result": "«Avtomobil yo‘llari to‘shamalarining namunaviy konstruksiyalarini loyihalash bo‘yicha uslubiy tavsiyalar» loyihasi (taklif qilinayotgan nom; hozircha tasdiqlangan normativ emas).",
+  "steps": [
+   [
+    "Rasmiy nashrni sotib olish",
+    "planned"
+   ],
+   [
+    "Atamalar lug‘ati va texnik tarjima (ichki foydalanish)",
+    "planned"
+   ],
+   [
+    "ShNQ 2.05.02-23 bilan bandma-band taqqoslash",
+    "planned"
+   ],
+   [
+    "Mahalliy gruntlar va materiallarni sinash",
+    "planned"
+   ],
+   [
+    "Tajriba-sinov uchastkasi",
+    "planned"
+   ],
+   [
+    "Uslubiy tavsiyalar loyihasi",
+    "planned"
+   ]
+  ]
+ },
+ "project": {
+  "name": "GER-UZ ROAD STANDARD",
+  "full": "Germaniya Federativ Respublikasining avtomobil yo‘llari sohasidagi ilg‘or normativ-texnik hujjatlarini O‘zbekiston Respublikasining tabiiy-iqlim, geologik, transport-ekspluatatsion va iqtisodiy sharoitlariga moslashtirish hamda milliy normativ hujjatlar tizimiga integratsiya qilish",
+  "status": "Taklif — institutning 2027-yilgi ilmiy-tadqiqot ishlari rejasiga kiritish va FGSV bilan xalqaro hamkorlik loyihasi sifatida shakllantirish ko‘rib chiqilmoqda. Rasmiy tasdiqlanmagan.",
+  "goal": "Germaniya standartlarini shunchaki tarjima qilish emas, balki ularni O‘zbekistonning amaldagi ShNQ, QR, O‘zDSt va O‘zMSt hujjatlari bilan bandma-band taqqoslash, mahalliy iqlim, geologik sharoit, transport yuklamasi, qurilish materiallari va iqtisodiy imkoniyatlarga moslashtirish.",
+  "mech": [
+   [
+    "Hujjatlarni xarid qilish va yig‘ish",
+    "Rasmiy nashrlar, amaldagi tahrirlar, ilovalar va litsenziyalar"
+   ],
+   [
+    "Professional texnik tarjima",
+    "Nemischa–o‘zbekcha–ruscha terminologik lug‘at"
+   ],
+   [
+    "Bandma-band qiyosiy tahlil",
+    "Germaniya va O‘zbekiston normativlari o‘rtasidagi farqlar"
+   ],
+   [
+    "Ilmiy asoslash",
+    "Iqlim, grunt, transport yuklamalari va materiallarni o‘rganish"
+   ],
+   [
+    "Laboratoriya sinovlari",
+    "Mahalliy materiallarning yangi talablarga muvofiqligi"
+   ],
+   [
+    "Tajriba-sinov uchastkalari",
+    "Turli yo‘l-iqlim sharoitlarida konstruksiyalarni sinash"
+   ],
+   [
+    "Normativ hujjat loyihasi",
+    "Talablar, hisoblash usullari, jadvallar va chizmalar"
+   ],
+   [
+    "Ekspertiza va tasdiqlash",
+    "Vakolatli tashkilotlar bilan kelishish"
+   ],
+   [
+    "Raqamli bazaga joylash",
+    "Tasdiqlangan hujjatlarni platforma orqali taqdim etish"
+   ]
+  ],
+  "units": [
+   [
+    "Xalqaro standartlarni uyg‘unlashtirish",
+    "Germaniya tashkilotlari bilan hamkorlik, standartlarni olish va uyg‘unlashtirish"
+   ],
+   [
+    "Normativ hujjatlar",
+    "Bandma-band tahlil va yangi normativ loyihasini ishlab chiqish"
+   ],
+   [
+    "Ilmiy-tadqiqot va sinov laboratoriyasi",
+    "Materiallar, grunt va konstruksiyalarni sinash"
+   ],
+   [
+    "Innovatsiya",
+    "Yangi texnologiyalarni tajriba-sinovdan o‘tkazish"
+   ],
+   [
+    "Elektron bazani yuritish",
+    "Raqamli reyestr va qiyosiy tahlil moduli"
+   ],
+   [
+    "Ta’lim",
+    "Yangi normativlar asosida malaka oshirish kurslari"
+   ]
+  ],
+  "climate": [
+   "Asfaltbetonning yuqori haroratda deformatsiyalanishi va iz hosil bo‘lishi",
+   "Bitumning harorat ta’sirida eskirishi",
+   "Sutkalik va mavsumiy harorat o‘zgarishlari",
+   "Tog‘li hududlarda muzlash va erish",
+   "Hududlar kesimida yo‘l-iqlim zonalarini aniqlashtirish",
+   "Sho‘rlangan, lyoss (cho‘kuvchan) va qumli gruntlar",
+   "Seysmik hududlar"
+  ],
+  "legal": "«Standartlashtirish to‘g‘risida»gi O‘RQ-800-son Qonun xorijiy standartlarni belgilangan tartibda qo‘llash imkonini beradi; FGSV texnik yo‘riqnomalarini qabul qilish shakli hujjat turiga qarab alohida belgilanishi kerak.",
+  "legalSrc": "https://www.lex.uz/uz/docs/-6270526"
+ },
+ "watch": [
+  {
+   "t": "BMV — amaldagi ARS ro‘yxati va yo‘riqnomalar (Informations-Plattform Bundesfernstraßen)",
+   "u": "https://www.bmv.de/SharedDocs/DE/Artikel/StB/bundesfernstrassen-richtlinien-rundschreiben/bundesfernstrassen-richtlinien-rundschreiben-uebersicht.html"
+  },
+  {
+   "t": "BMV — ARS arxivi (yillar bo‘yicha)",
+   "u": "https://www.bmv.de/SharedDocs/DE/Artikel/StB/bundesfernstrassen-richtlinien-rundschreiben/archiv-ars-allgemeine-rundschreiben-strassenbau.html"
+  },
+  {
+   "t": "Bavariya — yo‘l loyihalash me’yorlari sahifasi",
+   "u": "https://stmb.bayern.de/vum/strasse/planung/regelwerke/index.php"
+  },
+  {
+   "t": "FGSV Verlag — hujjatlar katalogi (pullik)",
+   "u": "https://www.fgsv-verlag.de/"
+  },
+  {
+   "t": "BASt — Federal avtomobil yo‘llari instituti",
+   "u": "https://www.bast.de/"
+  }
+ ]
+}
