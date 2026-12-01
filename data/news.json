@@ -9,7 +9,17 @@
   "source": "president.uz",
   "url": "https://president.uz/oz/lists/view/9739",
   "createdAt": 1793480000001,
-  "id": "l01"
+  "id": "l01",
+  "tr": {
+   "ru": {
+    "t": "В Самарканде строится мост через Карадарью, соединяющий центр города с массивом «Ширин»",
+    "s": "Во время визита в Самаркандскую область Президент ознакомился с ходом строительства нового современного моста через Карадарью. Мост напрямую соединит центр города с массивом «Ширин»."
+   },
+   "en": {
+    "t": "Bridge over the Karadarya linking Samarkand city centre with the Shirin district under construction",
+    "s": "During a visit to Samarkand region, the President reviewed progress on the construction of a new modern bridge over the Karadarya. The bridge will directly connect the city centre with the Shirin residential area."
+   }
+  }
  },
  {
   "scope": "local",
@@ -21,7 +31,17 @@
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/09/08/first-toll-road/",
   "createdAt": 1793480000002,
-  "id": "l02"
+  "id": "l02",
+  "tr": {
+   "ru": {
+    "t": "Открыта первая в Узбекистане платная дорога — трасса Ургенч–Хива",
+    "s": "По данным Комитета автомобильных дорог, четырёхполосная трасса протяжённостью 35 км соединила аэропорт Ургенча с Хивой. Время в пути сократилось с 45–50 минут примерно до 15–17 минут; плата взимается безостановочно, в электронном виде."
+   },
+   "en": {
+    "t": "Uzbekistan's first toll road, the Urgench–Khiva highway, opened",
+    "s": "According to the Committee for Roads, the 35 km four-lane highway links Urgench airport with Khiva. Travel time has been cut from 45–50 minutes to about 15–17 minutes; tolls are collected electronically without stopping."
+   }
+  }
  },
  {
   "scope": "local",
@@ -33,7 +53,17 @@
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/08/14/roads/",
   "createdAt": 1793480000003,
-  "id": "l03"
+  "id": "l03",
+  "tr": {
+   "ru": {
+    "t": "Подписана новая редакция Закона «Об автомобильных дорогах»",
+    "s": "Новый закон разделяет дороги на дороги общего пользования, внутренние и ведомственные и определяет Комитет автомобильных дорог единым заказчиком по строительству и ремонту. Глава о платных дорогах вступает в силу через три месяца после опубликования, закон 2007 года утрачивает силу."
+   },
+   "en": {
+    "t": "New version of the Law \"On Highways\" signed",
+    "s": "The new law divides roads into public, internal and departmental roads and designates the Committee for Roads as the single client for construction and repair. The chapter on toll roads enters into force three months after publication, and the 2007 law is repealed."
+   }
+  }
  },
  {
   "scope": "local",
@@ -45,7 +75,17 @@
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/07/27/tashkent-samarkand/",
   "createdAt": 1793480000004,
-  "id": "l04"
+  "id": "l04",
+  "tr": {
+   "ru": {
+    "t": "Платная дорога Ташкент–Самарканд: покрытие из монолитного бетона, 85% проекта — иностранные инвестиции",
+    "s": "По словам председателя Комитета автомобильных дорог, основную часть мегапроекта стоимостью около 2,2 млрд долларов финансируют иностранные инвесторы. Покрытие новой магистрали будет из монолитного бетона; ожидается, что она значительно снизит себестоимость грузоперевозок."
+   },
+   "en": {
+    "t": "Tashkent–Samarkand toll road: monolithic concrete pavement, 85% of the project foreign-funded",
+    "s": "According to the chairman of the Committee for Roads, most of the megaproject, worth about $2.2 billion, is financed by foreign investors. The new highway will have a monolithic concrete pavement and is expected to significantly reduce the cost of freight transport."
+   }
+  }
  },
  {
   "scope": "local",
@@ -57,7 +97,17 @@
   "source": "stat.uz",
   "url": "https://stat.uz/en/press-center/news-of-committee/69430-zbekistonda-yarim-jilda-192-trln-s-mlik-urilish-ishlari-bazharildi-4",
   "createdAt": 1793480000005,
-  "id": "l05"
+  "id": "l05",
+  "tr": {
+   "ru": {
+    "t": "За полгода выполнено строительных работ на 192 трлн сумов",
+    "s": "По данным Национального комитета по статистике, в январе–июне 2026 года объём строительных работ превысил 192 трлн сумов, увеличившись на 13,8% по сравнению с аналогичным периодом прошлого года. Практически все работы приходятся на негосударственный сектор."
+   },
+   "en": {
+    "t": "Construction work worth 192 trillion soums completed in six months",
+    "s": "According to the National Statistics Committee, construction work in January–June 2026 exceeded 192 trillion soums, up 13.8% on the same period last year. Almost all of the work was carried out by the non-state sector."
+   }
+  }
  },
  {
   "scope": "local",
@@ -69,7 +119,17 @@
   "source": "Kun.uz",
   "url": "https://kun.uz/news/2026/05/27/toshkent-samarqand-pulli-yolini-qurish-tenderida-xitoy-kompaniyasi-golib-boldi-acde02",
   "createdAt": 1793480000006,
-  "id": "l06"
+  "id": "l06",
+  "tr": {
+   "ru": {
+    "t": "Тендер на строительство платной дороги Ташкент–Самарканд выиграла китайская компания",
+    "s": "Министр транспорта в телеинтервью сообщил, что победителем тендера на строительство платной дороги протяжённостью 282 км стала китайская компания. Начало строительства планировалось на июль 2026 года."
+   },
+   "en": {
+    "t": "Chinese company wins tender to build the Tashkent–Samarkand toll road",
+    "s": "In a television interview, the Minister of Transport said that a Chinese company had won the tender to build the 282 km toll road. Construction was planned to begin in July 2026."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -81,7 +141,17 @@
   "source": "The National",
   "url": "https://thenationalnews.com/news/uae/2026/10/30/construction-starts-on-two-new-bridges-on-dubais-palm-jumeirah",
   "createdAt": 1793480000011,
-  "id": "f01"
+  "id": "f01",
+  "tr": {
+   "ru": {
+    "t": "В Дубае на острове Палм-Джумейра начато строительство двух новых пешеходных мостов",
+    "s": "По данным Управления дорог и транспорта Дубая (RTA), мосты будут обслуживать около 16 тысяч жителей и являются частью программы повышения безопасности пешеходов. Одновременно открывается завершающий мост длиной более 1 км на развязке Всемирного торгового центра."
+   },
+   "en": {
+    "t": "Construction of two new pedestrian bridges begins on Palm Jumeirah in Dubai",
+    "s": "According to Dubai's Roads and Transport Authority (RTA), the bridges will serve about 16,000 residents and are part of a pedestrian safety programme. At the same time, the final bridge, over 1 km long, at the World Trade Centre roundabout is being opened."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -93,7 +163,17 @@
   "source": "Arab News",
   "url": "https://www.arabnews.com/node/2649972/saudi-arabia",
   "createdAt": 1793480000012,
-  "id": "f02"
+  "id": "f02",
+  "tr": {
+   "ru": {
+    "t": "Саудовская Аравия за полгода открыла более 900 км новых дорог",
+    "s": "Главное управление дорог Саудовской Аравии в первой половине 2026 года ввело в эксплуатацию более 900 км новых дорог в рамках 40 проектов. В регионах Мекки и Медины расширен контроль за соблюдением Саудовского дорожного кодекса."
+   },
+   "en": {
+    "t": "Saudi Arabia opened over 900 km of new roads in six months",
+    "s": "Saudi Arabia's Roads General Authority commissioned more than 900 km of new roads under 40 projects in the first half of 2026. Monitoring of compliance with the Saudi Road Code has been expanded in the Makkah and Madinah regions."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -105,7 +185,17 @@
   "source": "MEED",
   "url": "https://guest.meed.com/?p=17865",
   "createdAt": 1793480000013,
-  "id": "f03"
+  "id": "f03",
+  "tr": {
+   "ru": {
+    "t": "В Саудовской Аравии объявлен тендер на устройство второй проезжей части дороги Дирия–Афиф",
+    "s": "Заказчик проекта — Главное управление дорог; срок контракта — 47 месяцев с начала строительства. Консультантом проекта выбрана местная инжиниринговая компания."
+   },
+   "en": {
+    "t": "Tender announced in Saudi Arabia to dual the Diriyah–Afif road",
+    "s": "The project client is the Roads General Authority; the contract period is 47 months from the start of construction. A local engineering company has been selected as project consultant."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -117,7 +207,17 @@
   "source": "Interfax-Kazakhstan",
   "url": "https://m.interfax.kz/en/news/80985",
   "createdAt": 1793480000014,
-  "id": "f04"
+  "id": "f04",
+  "tr": {
+   "ru": {
+    "t": "В Казахстане начата реконструкция магистрали Жезказган–Караганда",
+    "s": "Пресс-служба премьер-министра Казахстана сообщила о начале реконструкции важного направления, связывающего столицу с южными регионами."
+   },
+   "en": {
+    "t": "Reconstruction of the Zhezkazgan–Karaganda highway begins in Kazakhstan",
+    "s": "The press service of Kazakhstan's Prime Minister announced the start of reconstruction of an important route linking the capital with the southern regions."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -129,7 +229,17 @@
   "source": "primeminister.kz",
   "url": "https://primeminister.kz/en/news/realizaciia-porucenii-prezidenta-bolee-11-tys-km-dorog-postroiat-i-otremontiruiut-v-kazaxstane-v-2026-godu-30926",
   "createdAt": 1793480000015,
-  "id": "f05"
+  "id": "f05",
+  "tr": {
+   "ru": {
+    "t": "Казахстан в 2026 году построит и отремонтирует более 11 тыс. км дорог",
+    "s": "Согласно плану Министерства транспорта, работы охватят республиканскую и местную сеть; предусмотрены модернизация 33 пунктов пропуска через границу и запуск единой цифровой системы e-Joldar в дорожной отрасли."
+   },
+   "en": {
+    "t": "Kazakhstan to build and repair over 11,000 km of roads in 2026",
+    "s": "According to the Ministry of Transport's plan, the works will cover the national and local networks; modernisation of 33 border crossing points and the launch of a unified e-Joldar digital system for the road sector are planned."
+   }
+  }
  },
  {
   "scope": "foreign",
@@ -141,7 +251,17 @@
   "source": "DonanımHaber",
   "url": "https://www.donanimhaber.com/suruculere-gece-soku-kopru-ve-otoyollara-zam-1-temmuz--207519",
   "createdAt": 1793480000016,
-  "id": "f06"
+  "id": "f06",
+  "tr": {
+   "ru": {
+    "t": "В Турции повышена плата за проезд по автомагистралям и мостам",
+    "s": "Главное управление автомобильных дорог Турции (KGM) объявило новые тарифы с 1 июля: плата за проезд по мосту Османгази повышена, а на двух мостах в Стамбуле цена не изменилась."
+   },
+   "en": {
+    "t": "Motorway and bridge tolls raised in Türkiye",
+    "s": "Türkiye's General Directorate of Highways (KGM) announced new tariffs from 1 July: the toll for the Osmangazi Bridge has increased, while the price on two bridges in Istanbul is unchanged."
+   }
+  }
  },
  {
   "id": "d20261101-01",
@@ -153,7 +273,17 @@
   "source": "UzDaily.uz",
   "summary": "Vazirlar Mahkamasining 2026-yil 29-oktyabrdagi 596-son qaroriga ko‘ra, chorrahaga 50 metr va burilish joyiga 20 metr qolganda 1.1 va 1.3 chiziqlarini kesib o‘tganlik uchun bayonnoma rasmiylashtirilmaydi. Avtomatik foto-video tizimlar endi xavfsizlik kamarini taqmagan haydovchi va yo‘lovchilarni ham qayd eta oladi. 5.43 “Radar” belgisi radar ishlash zonasida hamda undan 250–500 metr oldin o‘rnatilishi shart.",
   "title": "1-noyabrdan yo‘l chiziqlari, radar belgisi va xavfsizlik kamari bo‘yicha qoidalar o‘zgardi",
-  "url": "https://www.uzdaily.uz/ru/v-uzbekistane-izmeniat-poriadok-fiksatsii-narushenii-dorozhnoi-razmetki/"
+  "url": "https://www.uzdaily.uz/ru/v-uzbekistane-izmeniat-poriadok-fiksatsii-narushenii-dorozhnoi-razmetki/",
+  "tr": {
+   "ru": {
+    "t": "С 1 ноября изменились правила, касающиеся дорожной разметки, знака «Радар» и ремня безопасности",
+    "s": "Согласно постановлению Кабинета Министров № 596 от 29 октября 2026 года, протокол не составляется за пересечение линий разметки 1.1 и 1.3 за 50 метров до перекрёстка и за 20 метров до места поворота. Автоматические фото- и видеосистемы теперь могут фиксировать также водителей и пассажиров, не пристёгнутых ремнём безопасности. Знак 5.43 «Радар» должен устанавливаться в зоне работы радара, а также за 250–500 метров до неё."
+   },
+   "en": {
+    "t": "Rules on road markings, the \"Radar\" sign and seat belts changed from 1 November",
+    "s": "Under Cabinet of Ministers Resolution No. 596 of 29 October 2026, no report is drawn up for crossing lines 1.1 and 1.3 within 50 metres of an intersection and 20 metres of a turning point. Automatic photo and video systems can now also record drivers and passengers not wearing seat belts. Sign 5.43 \"Radar\" must be installed in the radar operating zone and 250–500 metres before it."
+   }
+  }
  },
  {
   "id": "d20261101-02",
@@ -165,7 +295,17 @@
   "source": "Spot.uz",
   "summary": "Toshkent shahar Kengashining 30-oktyabrdagi qaroriga binoan 1-noyabrdan “A” toifali avtobus yo‘laklarida yengil avtomobillar harakati va to‘xtashiga qarshi reydlar kuchaytiriladi. 15-dekabrgacha avtobuslarning old qismiga qoidabuzarlikni avtomatik qayd etuvchi mobil kameralar o‘rnatilib, IIV yagona bazasiga ulanadi. Yil oxirigacha shaharda 30 dan ortiq “A” yo‘lak tashkil etilishi rejalashtirilgan.",
   "title": "Toshkentda avtobus yo‘laklarini egallagan avtomobillarga qarshi nazorat kuchaytiriladi",
-  "url": "https://spot.uz/oz/2026/10/31/separate-lane"
+  "url": "https://spot.uz/oz/2026/10/31/separate-lane",
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте усилят контроль за автомобилями, занимающими автобусные полосы",
+    "s": "Согласно решению Ташкентского городского Кенгаша от 30 октября, с 1 ноября усиливаются рейды против движения и остановки легковых автомобилей на автобусных полосах категории «A». До 15 декабря на передней части автобусов будут установлены мобильные камеры, автоматически фиксирующие нарушения и подключённые к единой базе МВД. До конца года в городе планируется организовать более 30 полос «A»."
+   },
+   "en": {
+    "t": "Enforcement against cars occupying bus lanes to be stepped up in Tashkent",
+    "s": "Under a decision of the Tashkent City Council of 30 October, raids against cars driving and stopping in category \"A\" bus lanes are being intensified from 1 November. By 15 December, mobile cameras that automatically record violations will be installed on the front of buses and connected to the unified database of the Ministry of Internal Affairs. More than 30 \"A\" lanes are planned in the city by the end of the year."
+   }
+  }
  },
  {
   "id": "d20261101-03",
@@ -177,7 +317,17 @@
   "source": "Trend.Az",
   "summary": "Ust-Kamenogorsk–Katon-Qarag‘ay–Raxmanov buloqlari yo‘nalishidagi avtomobil yo‘lida yetti oraliq va sakkiz tayanchli, balandligi 45 metrgacha bo‘lgan yangi ko‘prik foydalanishga topshirildi. Shu bilan birga yo‘lning 28 km lik qismi qayta qurildi. Ishlarda 135 nafar mutaxassis va 65 birlik texnika qatnashgan, ochilishda Birinchi bosh vazir o‘rinbosari Nurlibek Naliyev ishtirok etdi.",
   "title": "Sharqiy Qozog‘istonda Pixtovka daryosi ustidan 175 metrlik tog‘ ko‘prigi ochildi",
-  "url": "https://www.trend.az/casia/kazakhstan/4241249.html"
+  "url": "https://www.trend.az/casia/kazakhstan/4241249.html",
+  "tr": {
+   "ru": {
+    "t": "В Восточном Казахстане открыт 175-метровый горный мост через реку Пихтовка",
+    "s": "На автодороге Усть-Каменогорск–Катон-Карагай–Рахмановские ключи введён в эксплуатацию новый мост с семью пролётами и восемью опорами высотой до 45 метров. Одновременно реконструирован участок дороги протяжённостью 28 км. В работах участвовали 135 специалистов и 65 единиц техники, в открытии принял участие первый заместитель премьер-министра Нурлыбек Налибаев."
+   },
+   "en": {
+    "t": "175-metre mountain bridge over the Pikhtovka River opened in East Kazakhstan",
+    "s": "A new bridge with seven spans and eight piers up to 45 metres high has been commissioned on the Ust-Kamenogorsk–Katon-Karagay–Rakhmanov Springs road. At the same time, a 28 km section of the road was reconstructed. 135 specialists and 65 units of machinery took part in the works, and First Deputy Prime Minister Nurlybek Nalibayev attended the opening."
+   }
+  }
  },
  {
   "id": "d20261101-04",
@@ -189,7 +339,17 @@
   "source": "AASHTO Journal",
   "summary": "Janubiy Dakota transport departamenti 22-oktyabrda shtatdagi eng uzun ko‘prik bo‘ladigan Platte–Winner ko‘prigi uchun poydevor qo‘yish marosimini o‘tkazdi. 290 million dollarlik yangi ko‘prik 2027–2031-yillarda quriladi va 100 yillik xizmat muddatiga mo‘ljallangan. Qurilish davomida 60 yillik eski ko‘prik ochiq qoladi.",
   "title": "Janubiy Dakotada Missuri daryosi ustidan 290 mln dollarlik Platte–Winner ko‘prigi loyihasi boshlandi",
-  "url": "https://aashtojournal.transportation.org/south-dakota-dot-kicks-off-platte-winner-bridge-project/"
+  "url": "https://aashtojournal.transportation.org/south-dakota-dot-kicks-off-platte-winner-bridge-project/",
+  "tr": {
+   "ru": {
+    "t": "В Южной Дакоте начат проект моста Platte–Winner через Миссури стоимостью 290 млн долларов",
+    "s": "22 октября Департамент транспорта Южной Дакоты провёл церемонию закладки фундамента моста Platte–Winner, который станет самым длинным мостом штата. Новый мост стоимостью 290 млн долларов будет построен в 2027–2031 годах и рассчитан на 100-летний срок службы. Во время строительства 60-летний старый мост останется открытым."
+   },
+   "en": {
+    "t": "$290 million Platte–Winner bridge project over the Missouri River launched in South Dakota",
+    "s": "On 22 October the South Dakota Department of Transportation held a groundbreaking ceremony for the Platte–Winner bridge, which will be the longest bridge in the state. The new $290 million bridge will be built in 2027–2031 and is designed for a 100-year service life. The 60-year-old existing bridge will remain open during construction."
+   }
+  }
  },
  {
   "id": "trb-20240530-01",
@@ -201,7 +361,17 @@
   "source": "TRB NCHRP IDEA",
   "summary": "NCHRP IDEA 243-loyihasi yakuniy hisobotida georadar namlik ma'lumotlari va sun'iy intellekt asosidagi yoriq xaritalarini birlashtirgan ko‘prik qoplamasi zaiflik indeksi tavsiflangan. Usul 23 ta ko‘prikda sinab ko‘rildi va muhofaza ishlari zarur bo‘lgan joylarni erta aniqlashga yordam beradi.",
   "title": "AQShda ko‘prik qoplamalaridagi erta yoriqlarni georadar va sun'iy intellekt bilan aniqlash usuli taklif qilindi",
-  "url": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP243.pdf"
+  "url": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP243.pdf",
+  "tr": {
+   "ru": {
+    "t": "В США предложен метод выявления ранних трещин в мостовом полотне с помощью георадара и искусственного интеллекта",
+    "s": "В итоговом отчёте проекта NCHRP IDEA 243 описан индекс уязвимости мостового полотна, объединяющий данные георадара о влажности и карты трещин на основе искусственного интеллекта. Метод испытан на 23 мостах и помогает на ранней стадии выявлять места, где необходимы защитные работы."
+   },
+   "en": {
+    "t": "Method proposed in the US to detect early cracking in bridge decks using ground-penetrating radar and AI",
+    "s": "The final report of NCHRP IDEA project 243 describes a bridge deck vulnerability index combining ground-penetrating radar moisture data with AI-based crack maps. The method was tested on 23 bridges and helps identify early where protective work is needed."
+   }
+  }
  },
  {
   "id": "d20261109-01",
@@ -213,7 +383,17 @@
   "summary": "Prezident Buxoro viloyatini rivojlantirishga bag‘ishlangan yig‘ilishda Turkmaniston chegarasidagi Olot tumanida yangi ko‘prik va yo‘l infratuzilmasi uchun o‘z zaxirasidan 25 mlrd so‘m ajratishni topshirdi. Transport vazirligiga ko‘ra, Yomonjar kanali ustidagi 1978-yilda qurilgan ko‘prik eskirgan, yangisi har yo‘nalishda kamida ikki qatorli bo‘ladi. 2026-yilning yanvar–oktabr oylarida postdan 243 mingdan ortiq transport vositasi o‘tgan.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/05/olot-bridge/",
-  "createdAt": 1794189650914
+  "createdAt": 1794189650914,
+  "tr": {
+   "ru": {
+    "t": "На новый мост у пограничного поста Алат выделено 25 млрд сумов",
+    "s": "На совещании, посвящённом развитию Бухарской области, Президент поручил выделить из своего резерва 25 млрд сумов на новый мост и дорожную инфраструктуру в Алатском районе на границе с Туркменистаном. По данным Министерства транспорта, построенный в 1978 году мост через канал Ёмонжар устарел, новый будет иметь не менее двух полос в каждом направлении. В январе–октябре 2026 года через пост прошло более 243 тысяч транспортных средств."
+   },
+   "en": {
+    "t": "25 billion soums allocated for a new bridge at the Olot border post",
+    "s": "At a meeting on the development of Bukhara region, the President instructed that 25 billion soums be allocated from his reserve for a new bridge and road infrastructure in Olot district on the border with Turkmenistan. According to the Ministry of Transport, the bridge over the Yomonjar canal built in 1978 is outdated; the new one will have at least two lanes in each direction. In January–October 2026, more than 243,000 vehicles passed through the post."
+   }
+  }
  },
  {
   "id": "d20261109-02",
@@ -225,7 +405,17 @@
   "summary": "Samarqand va Buxoro o‘rtasida sement-beton qoplamali pulli avtomagistral qurilishi rejalashtirilmoqda, bu yo‘l vaqtini taxminan 5 soatdan 1,5 soatga qisqartiradi; yonida tezyurar temir yo‘l ham ko‘zda tutilgan. Bundan tashqari, 2027-yildan M-37 yo‘lining 69 km qismi 200 mln dollarga rekonstruksiya qilinib, Buxoro atrofida 4,5 km aylanma yo‘l quriladi. A-380 yo‘lini rekonstruksiya qilish 2026-yilda yakunlanishi kerak.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/ru/2026/11/04/toll-road-samarkand-bukhara/",
-  "createdAt": 1794189650914
+  "createdAt": 1794189650914,
+  "tr": {
+   "ru": {
+    "t": "Планируется строительство платной цементобетонной дороги между Самаркандом и Бухарой",
+    "s": "Между Самаркандом и Бухарой планируется строительство платной автомагистрали с цементобетонным покрытием, которая сократит время в пути примерно с 5 до 1,5 часа; рядом предусмотрена и высокоскоростная железная дорога. Кроме того, с 2027 года будет реконструирован участок дороги M-37 протяжённостью 69 км стоимостью 200 млн долларов, а вокруг Бухары построена объездная дорога длиной 4,5 км. Реконструкция дороги A-380 должна завершиться в 2026 году."
+   },
+   "en": {
+    "t": "Toll cement-concrete road planned between Samarkand and Bukhara",
+    "s": "A toll highway with cement-concrete pavement is planned between Samarkand and Bukhara, cutting travel time from about 5 hours to 1.5 hours; a high-speed railway is also envisaged alongside it. In addition, from 2027 a 69 km section of the M-37 road will be reconstructed for $200 million, and a 4.5 km bypass will be built around Bukhara. Reconstruction of the A-380 road is due to be completed in 2026."
+   }
+  }
  },
  {
   "id": "d20261109-03",
@@ -237,7 +427,17 @@
   "summary": "Santa-Barbara va San-Luis-Obispo okruglarini bog‘lovchi 1-shossedagi Santa-Mariya daryosi ko‘prigini almashtirish loyihasi qiymati 33 mln dollar. Mart oyida boshlangan ishlarda to‘sinlar o‘rnatib bo‘lindi, endi drenaj tizimlari qurilmoqda. Eski ko‘prik zamonaviy talablarga javob bermaydi; yangi ko‘prik 2030-yil bahorida ishga tushib, eskisi buziladi.",
   "source": "KCLU",
   "url": "https://www.kclu.org/2026-11-02/new-bridge-connecting-santa-barbara-and-san-luis-obispo-counties-reaches-construction-milestone",
-  "createdAt": 1794189650914
+  "createdAt": 1794189650914,
+  "tr": {
+   "ru": {
+    "t": "В Калифорнии установлены балки нового моста через реку Санта-Мария",
+    "s": "Стоимость проекта замены моста через реку Санта-Мария на шоссе 1, соединяющем округа Санта-Барбара и Сан-Луис-Обиспо, — 33 млн долларов. В ходе работ, начатых в марте, балки уже установлены, сейчас сооружаются дренажные системы. Старый мост не отвечает современным требованиям; новый мост будет введён в эксплуатацию весной 2030 года, а старый — снесён."
+   },
+   "en": {
+    "t": "Girders of the new bridge over the Santa Maria River installed in California",
+    "s": "The project to replace the Santa Maria River bridge on Highway 1, linking Santa Barbara and San Luis Obispo counties, costs $33 million. In works that began in March, the girders have been installed and drainage systems are now being built. The old bridge does not meet modern requirements; the new bridge will open in spring 2030 and the old one will be demolished."
+   }
+  }
  },
  {
   "id": "d20261109-04",
@@ -249,7 +449,17 @@
   "summary": "Janubiy Berlingtonda Interstate 89 yo‘lining 14-chiqishi ustidan piyodalar va velosipedchilar uchun ko‘prik qurilishi iyul oxirida boshlangan. Joriy bosqich Uilliston-Roud va University Mall hududini bog‘laydi. Ko‘prik 2028-yilda tugashi, shahar uni yil bo‘yi saqlashi va tunda yoritishi kutilmoqda.",
   "source": "VTDigger",
   "url": "https://vtdigger.org/2026/11/06/construction-of-the-south-burlington-walk-bike-bridge-advances-at-exit-14/",
-  "createdAt": 1794189650914
+  "createdAt": 1794189650914,
+  "tr": {
+   "ru": {
+    "t": "В Вермонте строится пешеходно-велосипедный мост через автомагистраль I-89",
+    "s": "В конце июля в Саут-Берлингтоне началось строительство моста для пешеходов и велосипедистов над съездом 14 Interstate 89. Текущий этап соединит Уиллистон-роуд и район University Mall. Ожидается, что мост будет завершён в 2028 году, а город будет содержать его круглый год и освещать ночью."
+   },
+   "en": {
+    "t": "Pedestrian and bicycle bridge over I-89 under construction in Vermont",
+    "s": "Construction of a bridge for pedestrians and cyclists over Exit 14 of Interstate 89 in South Burlington began at the end of July. The current phase will connect Williston Road and the University Mall area. The bridge is expected to be completed in 2028, and the city is to maintain it year-round and light it at night."
+   }
+  }
  },
  {
   "id": "trb-20240819-01",
@@ -261,7 +471,17 @@
   "summary": "NCHRP IDEA 244-loyihasi yakuniy hisobotida avtomatlashtirilgan SSMini pressiometr va uning asosidagi grunt zichlash sifat nazorati standarti loyihasi tavsiflangan. Usul qum va loy gruntlarda 230 dan ortiq sinov bilan tekshirildi.",
   "source": "TRB NCHRP IDEA",
   "url": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP244.pdf",
-  "createdAt": 1794296525576
+  "createdAt": 1794296525576,
+  "tr": {
+   "ru": {
+    "t": "В США подготовлен проект стандарта контроля качества уплотнения грунта малым прессиометром",
+    "s": "В итоговом отчёте проекта NCHRP IDEA 244 описаны автоматизированный прессиометр SSMini и основанный на нём проект стандарта контроля качества уплотнения грунта. Метод проверен более чем 230 испытаниями на песчаных и глинистых грунтах."
+   },
+   "en": {
+    "t": "Draft US standard for soil compaction quality control with a small pressuremeter prepared",
+    "s": "The final report of NCHRP IDEA project 244 describes the automated SSMini pressuremeter and a draft standard for soil compaction quality control based on it. The method was verified by more than 230 tests in sandy and clayey soils."
+   }
+  }
  },
  {
   "id": "trb-20240101-01",
@@ -273,7 +493,17 @@
   "summary": "NCHRP IDEA 236-loyihasida RAP tarkibidagi bitumning qancha qismi ishlashini yuvib elash orqali baholash usuli ishlab chiqildi. To‘qqiz RAP manbasida faol ulush odatda 60% atrofida bo‘ldi, buni hisobga olgan aralashmalar yoriqqa chidamliroq chiqdi.",
   "source": "TRB NCHRP IDEA",
   "url": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP236.pdf",
-  "createdAt": 1794296525576
+  "createdAt": 1794296525576,
+  "tr": {
+   "ru": {
+    "t": "Предложен простой метод определения активной доли старого битума в переработанном асфальте",
+    "s": "В проекте NCHRP IDEA 236 разработан метод оценки того, какая часть битума в составе RAP работает, путём отмывки и просеивания. Для девяти источников RAP активная доля обычно составляла около 60%; смеси, учитывающие это, оказались более трещиностойкими."
+   },
+   "en": {
+    "t": "Simple method proposed to determine the active fraction of aged binder in recycled asphalt",
+    "s": "NCHRP IDEA project 236 developed a method to estimate how much of the binder in RAP is working, by washing and sieving. For nine RAP sources the active fraction was typically about 60%, and mixtures that accounted for this proved more crack-resistant."
+   }
+  }
  },
  {
   "id": "trb-20230501-01",
@@ -285,7 +515,17 @@
   "summary": "NCHRP IDEA 234-loyihasida quyoshni kuzatuvchi panellar kuchli shamolda qor to‘sig‘iga aylanadigan qurilma sinaldi. U kuniga 7,5–15 kVt·soat energiya berdi va qorni yog‘och to‘siq kabi ushlab qoldi.",
   "source": "TRB NCHRP IDEA",
   "url": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP234.pdf",
-  "createdAt": 1794296525576
+  "createdAt": 1794296525576,
+  "tr": {
+   "ru": {
+    "t": "В Вайоминге снегозадерживающий щит с солнечными панелями прошёл 15-месячные полевые испытания",
+    "s": "В проекте NCHRP IDEA 234 испытано устройство, в котором следящие за солнцем панели при сильном ветре превращаются в снегозадерживающий щит. Оно вырабатывало 7,5–15 кВт·ч энергии в сутки и задерживало снег так же, как деревянный щит."
+   },
+   "en": {
+    "t": "Solar-panel snow fence completes 15-month field test in Wyoming",
+    "s": "NCHRP IDEA project 234 tested a device in which sun-tracking panels turn into a snow fence in strong winds. It produced 7.5–15 kWh of energy per day and retained snow as well as a wooden fence."
+   }
+  }
  },
  {
   "id": "d20261111-01",
@@ -297,7 +537,17 @@
   "summary": "A380 avtomagistralining Nukus va Urganch oralig‘idagi 25 km qismi ikki qatordan to‘rt qatorga kengaytirilmoqda, ish taxminan 90 foizga bajarilgan va 2026-yil oxirigacha yakunlanishi kutilmoqda. Loyiha qiymati 48,7 mln dollar bo‘lib, Osiyo taraqqiyot banki dasturiga kiradi; kunlik transport oqimi 6–7 mingdan 14–15 ming avtomobilgacha oshishi taxmin qilinmoqda. Dasturning umumiy byudjeti 383,4 mln dollar (274,2 mln dollari ATB krediti).",
   "source": "Euronews",
   "url": "https://www.euronews.com/2026/11/04/key-central-asian-highway-expands-on-trade-route-from-china-towards-europe",
-  "createdAt": 1794424860355
+  "createdAt": 1794424860355,
+  "tr": {
+   "ru": {
+    "t": "В Каракалпакстане участок Нукус–Ургенч дороги A380 расширяется до четырёх полос",
+    "s": "Участок автомагистрали A380 между Нукусом и Ургенчем протяжённостью 25 км расширяется с двух до четырёх полос, работы выполнены примерно на 90% и, как ожидается, завершатся до конца 2026 года. Стоимость проекта — 48,7 млн долларов, он входит в программу Азиатского банка развития; суточная интенсивность движения, по прогнозам, вырастет с 6–7 тысяч до 14–15 тысяч автомобилей. Общий бюджет программы — 383,4 млн долларов (274,2 млн долларов — кредит АБР)."
+   },
+   "en": {
+    "t": "Nukus–Urgench section of the A380 road in Karakalpakstan being widened to four lanes",
+    "s": "A 25 km section of the A380 highway between Nukus and Urgench is being widened from two to four lanes; work is about 90% complete and is expected to be finished by the end of 2026. The project costs $48.7 million and is part of an Asian Development Bank programme; daily traffic is projected to grow from 6–7 thousand to 14–15 thousand vehicles. The programme's total budget is $383.4 million ($274.2 million of it an ADB loan)."
+   }
+  }
  },
  {
   "id": "d20261111-02",
@@ -309,7 +559,17 @@
   "summary": "Toshkentda Ko‘kcha darvoza ko‘chasining 7 km uchastkasidagi 16 ta svetofor yagona tizimga ulandi, shu sababli ruxsat etilgan tezlikda harakatlangan haydovchi ketma-ket yashil chiroqqa duch keladi. Tizim soat 07:00–17:00 da shahar markaziga, 17:00–24:00 da markazdan chiqish tomonga ishlaydi. Harakat markazi ma’lumotiga ko‘ra, yo‘l vaqti o‘rtacha 40 foizga (taxminan 8 daqiqaga) qisqargan, biroq bu ko‘rsatkich yuklama kam vaqtlarga tegishli.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/03/green-light",
-  "createdAt": 1794424860355
+  "createdAt": 1794424860355,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте на улице Кукча дарвоза запущена система «Зелёная волна»",
+    "s": "В Ташкенте 16 светофоров на 7-километровом участке улицы Кукча дарвоза объединены в единую систему, благодаря чему водитель, движущийся с разрешённой скоростью, проезжает подряд на зелёный сигнал. Система работает с 07:00 до 17:00 в направлении центра города, с 17:00 до 24:00 — в направлении выезда из центра. По данным центра организации движения, время в пути сократилось в среднем на 40% (примерно на 8 минут), однако этот показатель относится к периодам низкой нагрузки."
+   },
+   "en": {
+    "t": "\"Green wave\" system launched on Kukcha Darvoza Street in Tashkent",
+    "s": "In Tashkent, 16 traffic lights on a 7 km stretch of Kukcha Darvoza Street have been linked into a single system, so a driver travelling at the permitted speed meets consecutive green lights. The system operates towards the city centre from 07:00 to 17:00 and away from the centre from 17:00 to 24:00. According to the traffic centre, travel time has been reduced by 40% on average (about 8 minutes), though this figure applies to periods of low traffic."
+   }
+  }
  },
  {
   "id": "d20261111-03",
@@ -321,7 +581,17 @@
   "summary": "Janubiy Dakota transport departamenti xabariga ko‘ra, Sisseton yaqinida Kichik Minnesota daryosi ustidagi 127-shossedagi ko‘prik almashtirilib, 6-noyabrda harakatga ochildi. Ishlar davomida yangi quti shaklidagi suv o‘tkazgichlar o‘rnatilib, eski ko‘prik almashtirildi. Loyiha qiymati 7,7 mln dollar, pudratchi Young Gun Construction.",
   "source": "SDDOT",
   "url": "https://dot.sd.gov/inside-sddot/media/press-releases/sd-highway-127-reopens-to-traffic-following-bridge-replacement-project-near-sisseton/",
-  "createdAt": 1794424860355
+  "createdAt": 1794424860355,
+  "tr": {
+   "ru": {
+    "t": "В Южной Дакоте заменён мост на шоссе 127 у Сиссетона, движение восстановлено",
+    "s": "По сообщению Департамента транспорта Южной Дакоты, мост на шоссе 127 через реку Литл-Миннесота у Сиссетона заменён и 6 ноября открыт для движения. В ходе работ были установлены новые коробчатые водопропускные трубы, заменившие старый мост. Стоимость проекта — 7,7 млн долларов, подрядчик — Young Gun Construction."
+   },
+   "en": {
+    "t": "Highway 127 bridge near Sisseton, South Dakota replaced and traffic restored",
+    "s": "According to the South Dakota Department of Transportation, the Highway 127 bridge over the Little Minnesota River near Sisseton has been replaced and opened to traffic on 6 November. During the works, new box culverts were installed, replacing the old bridge. The project cost $7.7 million; the contractor was Young Gun Construction."
+   }
+  }
  },
  {
   "id": "d20261111-04",
@@ -333,7 +603,17 @@
   "summary": "Kanadaning Alberta provinsiyasida Kalgaridan g‘arbda joylashgan 8-shossedagi Stu Hart yodgorlik ko‘prigining sharqqa qaragan qatnov qismi 10-noyabr kuni haydovchilar uchun ochildi. Maqola matni to‘liq olinmagani sababli loyiha qiymati va muddatlari haqida ma’lumot keltirilmadi.",
   "source": "CTV News",
   "url": "https://www.ctvnews.ca/calgary/article/stu-hart-memorial-bridge-opens-on-highway-8-west-of-calgary/",
-  "createdAt": 1794424860355
+  "createdAt": 1794424860355,
+  "tr": {
+   "ru": {
+    "t": "На мосту Стю Харта на шоссе 8 у Калгари открыто движение в восточном направлении",
+    "s": "В канадской провинции Альберта 10 ноября для водителей открыта проезжая часть восточного направления мемориального моста Стю Харта на шоссе 8 к западу от Калгари. Поскольку текст статьи не был получен полностью, сведения о стоимости и сроках проекта не приводятся."
+   },
+   "en": {
+    "t": "Eastbound lanes open on the Stu Hart bridge on Highway 8 near Calgary",
+    "s": "In the Canadian province of Alberta, the eastbound carriageway of the Stu Hart Memorial Bridge on Highway 8 west of Calgary opened to drivers on 10 November. Because the full text of the article was not obtained, information on the project's cost and timeline is not given."
+   }
+  }
  },
  {
   "id": "d20261110-04",
@@ -345,7 +625,17 @@
   "summary": "Transport vaziri Nurlan Sauranbayevning ma’lum qilishicha, vazirliklar va «QazMunayGaz» bitumni tashish va saqlash tizimini xatlovdan o‘tkazib, polimer-modifikatsiyalangan bitumdan kengroq foydalanishni taklif qildi. CASPI BITUM va Pavlodar neft-kimyo zavodlari 50/70, 70/100 markali va modifikatsiyalangan bitum ishlab chiqarishga tayyor. Shuningdek, tor fraksiyali chaqiq tosh, buzmaydigan sinov usullari va iqlimni hisobga oluvchi yangilangan standartlar taklif etildi.",
   "source": "Trend",
   "url": "https://www.trend.az/casia/kazakhstan/4241828.html",
-  "createdAt": 1794276144253
+  "createdAt": 1794276144253,
+  "tr": {
+   "ru": {
+    "t": "Казахстан планирует повысить качество битума в дорожном строительстве и перейти на полимерно-модифицированный битум",
+    "s": "По словам министра транспорта Нурлана Сауранбаева, министерства и «КазМунайГаз» провели инвентаризацию системы транспортировки и хранения битума и предложили шире использовать полимерно-модифицированный битум. Заводы CASPI BITUM и Павлодарский нефтехимический готовы выпускать битум марок 50/70, 70/100 и модифицированный битум. Также предложены щебень узких фракций, неразрушающие методы испытаний и обновлённые стандарты с учётом климата."
+   },
+   "en": {
+    "t": "Kazakhstan plans to improve bitumen quality in road construction and switch to polymer-modified bitumen",
+    "s": "According to Transport Minister Nurlan Sauranbayev, the ministries and KazMunayGas have inventoried the bitumen transport and storage system and proposed wider use of polymer-modified bitumen. The CASPI BITUM and Pavlodar petrochemical plants are ready to produce 50/70 and 70/100 grade and modified bitumen. Narrow-fraction crushed stone, non-destructive testing methods and updated climate-sensitive standards were also proposed."
+   }
+  }
  },
  {
   "id": "d20261110-05",
@@ -357,7 +647,17 @@
   "summary": "Qozog‘iston Bosh vazirining birinchi o‘rinbosari Nurlibek Nalibayev avgustda boshlangan Orol–Kaspiy magistrali qurilishi 2028-yil oxirida yakunlanishini ma’lum qildi; yo‘l yuk yetkazish muddatini uch kungacha qisqartiradi. Ko‘kshetov–Petropavl qismini kengaytirish 2027-yilning birinchi yarmida boshlanadi. Endi mamlakatdagi barcha yo‘llar Transport vazirligi tasarrufiga o‘tdi.",
   "source": "Trend",
   "url": "https://www.trend.az/casia/kazakhstan/4242673.html",
-  "createdAt": 1794276144253
+  "createdAt": 1794276144253,
+  "tr": {
+   "ru": {
+    "t": "Автомагистраль Арал–Каспий будет построена до конца 2028 года",
+    "s": "Первый заместитель премьер-министра Казахстана Нурлыбек Налибаев сообщил, что строительство магистрали Арал–Каспий, начатое в августе, завершится в конце 2028 года; дорога сократит сроки доставки грузов до трёх дней. Расширение участка Кокшетау–Петропавловск начнётся в первой половине 2027 года. Теперь все дороги страны перешли в ведение Министерства транспорта."
+   },
+   "en": {
+    "t": "Aral–Caspian highway to be completed by the end of 2028",
+    "s": "Kazakhstan's First Deputy Prime Minister Nurlybek Nalibayev announced that construction of the Aral–Caspian highway, which began in August, will be completed at the end of 2028; the road will cut cargo delivery times to three days. Widening of the Kokshetau–Petropavl section will begin in the first half of 2027. All roads in the country have now been transferred to the Ministry of Transport."
+   }
+  }
  },
  {
   "id": "d20261110-06",
@@ -369,7 +669,17 @@
   "summary": "Ayova shtatidagi Lansing shahrini Viskonsin bilan bog‘lovchi, uzunligi 1 700 futdan (520 m dan) ortiq yangi ko‘prik 6-noyabrda harakat uchun ochilishi e’lon qilindi — dastlab bu 2027-yil bahoriga rejalashtirilgan edi. Ko‘prik eski Black Hawk ko‘prigi o‘rnini egallaydi, kengroq tasmalar va 8 futlik yelkalarga ega. Daryo kema yo‘lagi kengligi 650 futdan 750 futgacha oshdi.",
   "source": "The Waterways Journal",
   "url": "https://www.waterwaysjournal.net/2026/11/04/new-lansing-mississippi-river-bridge-opening-set/",
-  "createdAt": 1794276144253
+  "createdAt": 1794276144253,
+  "tr": {
+   "ru": {
+    "t": "Новый мост Лансинг через Миссисипи открыт досрочно",
+    "s": "Объявлено, что новый мост длиной более 1 700 футов (более 520 м), соединяющий город Лансинг в штате Айова с Висконсином, откроется для движения 6 ноября — первоначально это планировалось на весну 2027 года. Мост заменяет старый мост Black Hawk и имеет более широкие полосы и 8-футовые обочины. Ширина судового хода реки увеличилась с 650 до 750 футов."
+   },
+   "en": {
+    "t": "New Lansing bridge over the Mississippi opens ahead of schedule",
+    "s": "It was announced that the new bridge, more than 1,700 feet (over 520 m) long, linking the town of Lansing, Iowa with Wisconsin, would open to traffic on 6 November — originally planned for spring 2027. The bridge replaces the old Black Hawk Bridge and has wider lanes and 8-foot shoulders. The river's navigation channel width has increased from 650 to 750 feet."
+   }
+  }
  },
  {
   "id": "d20261110-07",
@@ -381,7 +691,17 @@
   "summary": "Alabama transport departamenti Kusa daryosi ustidagi Highway 77 ko‘prigini almashtirish shartnomasini to‘rt ishtirokchi orasida eng arzon taklif bergan Scott Bridge Company’ga topshirdi. Yangi ko‘prik 910 fut uzunlikda va 36 fut kenglikda bo‘lib, ikki 12 futlik tasma va 6 futlik yelkalarga ega bo‘ladi. Qurilish 2027-yil boshida boshlanib, 2029-yil oxirida yakunlanishi kutilmoqda.",
   "source": "WEIS Radio",
   "url": "https://weisradio.com/2026/11/09/gilberts-ferry-bridge-replacement-contract/",
-  "createdAt": 1794276144253
+  "createdAt": 1794276144253,
+  "tr": {
+   "ru": {
+    "t": "В Алабаме подписан контракт на 22,1 млн долларов на замену 87-летнего моста Gilbert's Ferry",
+    "s": "Департамент транспорта Алабамы передал контракт на замену моста Highway 77 через реку Куса компании Scott Bridge Company, предложившей наименьшую цену среди четырёх участников. Новый мост будет длиной 910 футов и шириной 36 футов, с двумя 12-футовыми полосами и 6-футовыми обочинами. Строительство начнётся в начале 2027 года и, как ожидается, завершится в конце 2029 года."
+   },
+   "en": {
+    "t": "$22.1 million contract signed in Alabama to replace the 87-year-old Gilbert's Ferry bridge",
+    "s": "The Alabama Department of Transportation awarded the contract to replace the Highway 77 bridge over the Coosa River to Scott Bridge Company, the lowest of four bidders. The new bridge will be 910 feet long and 36 feet wide, with two 12-foot lanes and 6-foot shoulders. Construction will begin in early 2027 and is expected to be completed at the end of 2029."
+   }
+  }
  },
  {
   "id": "d20261113-01",
@@ -393,7 +713,17 @@
   "summary": "IIV vazirining 502-son buyrug‘i Adliya vazirligidan ro‘yxatdan o‘tdi va 2027-yil 7-yanvardan kuchga kiradi. Ishlarning aksariyati «Ma’muriy amaliyot» moduli orqali elektron ko‘riladi, joyida jarima undirish taqiqlanadi, kamera qayd etgan qoidabuzarlik 48 soat ichida markazga yetib kelmasa ish yopiladi. Jarimani 15 kunda to‘laganda 50%, 30 kunda 70% chegirma beriladi; har bir qoidabuzarlik uchun 2 tagacha ball yoziladi va yilida 12 balldan oshsa ish sudga oshiriladi.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/10/traffic-violations",
-  "createdAt": 1794516377534
+  "createdAt": 1794516377534,
+  "tr": {
+   "ru": {
+    "t": "Утверждён новый порядок рассмотрения нарушений правил дорожного движения",
+    "s": "Приказ министра внутренних дел № 502 зарегистрирован Министерством юстиции и вступает в силу с 7 января 2027 года. Большинство дел будет рассматриваться в электронном виде через модуль «Административная практика», взыскание штрафов на месте запрещается, дело закрывается, если зафиксированное камерой нарушение не поступит в центр в течение 48 часов. При уплате штрафа в течение 15 дней предоставляется скидка 50%, в течение 30 дней — 70%; за каждое нарушение начисляется до 2 баллов, и при превышении 12 баллов в год дело передаётся в суд."
+   },
+   "en": {
+    "t": "New procedure for handling traffic violations approved",
+    "s": "Order No. 502 of the Minister of Internal Affairs has been registered by the Ministry of Justice and takes effect on 7 January 2027. Most cases will be handled electronically through the \"Administrative Practice\" module, collecting fines on the spot is prohibited, and a case is closed if a camera-recorded violation does not reach the centre within 48 hours. Paying a fine within 15 days gives a 50% discount, within 30 days 70%; up to 2 points are recorded per violation, and if more than 12 points are accumulated in a year the case is referred to court."
+   }
+  }
  },
  {
   "id": "d20261113-02",
@@ -405,7 +735,17 @@
   "summary": "BRT tarmog‘ini kengaytirish doirasida Shota Rustaveli (6,5 km), Shahrisabz (3,2 km), Amir Temur shoh ko‘chasi (7,6 km) va Yangi Sergeli (5,5 km) qismlaridan iborat ajratilgan yo‘lak quriladi. Loyihada kattalashtirilgan platformali bekatlar, yangilangan svetofor va yoritish, kuzatuv kameralari hamda avtobus kelishini ko‘rsatuvchi elektron tablolar ko‘zda tutilgan. Chorrahalarda jamoat transportiga svetofor ustuvorligi beriladi.",
   "source": "NUZ.uz",
   "url": "https://nuz.uz/2026/11/12/v-tashkente-avtobusnyj-koridor-soedinit-sergeli-i-yunusabad/",
-  "createdAt": 1794516377534
+  "createdAt": 1794516377534,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте создаётся 22,7-километровая автобусная полоса, связывающая Сергели и Юнусабад",
+    "s": "В рамках расширения сети BRT будет построена выделенная полоса из участков по улицам Шота Руставели (6,5 км), Шахрисабз (3,2 км), Амира Темура (7,6 км) и Янги Сергели (5,5 км). Проектом предусмотрены остановки с увеличенными платформами, обновлённые светофоры и освещение, камеры видеонаблюдения, а также электронные табло, показывающие прибытие автобусов. На перекрёстках общественному транспорту будет предоставлен светофорный приоритет."
+   },
+   "en": {
+    "t": "22.7 km bus lane linking Sergeli and Yunusabad being created in Tashkent",
+    "s": "As part of the BRT network expansion, a dedicated lane will be built consisting of sections on Shota Rustaveli (6.5 km), Shahrisabz (3.2 km), Amir Temur (7.6 km) and Yangi Sergeli (5.5 km) streets. The project includes stops with enlarged platforms, upgraded traffic lights and lighting, surveillance cameras and electronic displays showing bus arrivals. Public transport will be given signal priority at intersections."
+   }
+  }
  },
  {
   "id": "d20261113-03",
@@ -417,7 +757,17 @@
   "summary": "Poytaxt markazini janubiy qismi bilan bog‘laydigan, umumiy uzunligi qariyb 1,9 km bo‘lgan ikkita yo‘l qismi qurilmoqda. Ikkinchi qismda besh tasmali yo‘l, daryo ustidan 130 metrdan ortiq ko‘prik va yo‘l o‘tkazgich bunyod etiladi; ko‘prik tayanchlari va tirgak devorlari qurilish bosqichida. Qurilish muddati va qiymati hozircha e’lon qilinmagan.",
   "source": "Asia-Plus",
   "url": "https://asiaplus.news/2026/11/12/v-dushanbe-stroyat-novye-dorogi-most-i-puteprovod-dlya-razgruzki-prospekta-sherozi/",
-  "createdAt": 1794516377534
+  "createdAt": 1794516377534,
+  "tr": {
+   "ru": {
+    "t": "В Душанбе для разгрузки проспекта Шерози строятся новые дороги и 130-метровый мост",
+    "s": "Строятся два участка дороги общей протяжённостью почти 1,9 км, соединяющие центр столицы с её южной частью. На втором участке будут сооружены пятиполосная дорога, мост через реку длиной более 130 метров и путепровод; опоры моста и подпорные стены находятся на стадии строительства. Сроки и стоимость строительства пока не объявлены."
+   },
+   "en": {
+    "t": "New roads and a 130-metre bridge being built in Dushanbe to relieve Sherozi Avenue",
+    "s": "Two road sections with a total length of almost 1.9 km connecting the capital's centre with its southern part are under construction. The second section will include a five-lane road, a bridge over the river more than 130 metres long and an overpass; the bridge piers and retaining walls are under construction. The construction timeline and cost have not yet been announced."
+   }
+  }
  },
  {
   "id": "d20261113-04",
@@ -429,7 +779,17 @@
   "summary": "Moliya vaziri 2027-yil budjetini taqdim etar ekan, uzunligi 198,7 km bo‘lgan olti tasmali tezyurar yo‘l uchun maxsus hisobda 2,2 mlrd dollar va 9 mlrd sedi to‘planganini ma’lum qildi. Muhandislik hisob-kitobiga ko‘ra qurilish 2,98 mlrd dollarga tushadi — avvalgi 4 mlrd dollarlik prognozdan ancha kam. Xalqaro tender yil oxirigacha yakunlanib, shundan so‘ng pudratchilar tanlanadi; yo‘l 10 mln dan ortiq aholini bog‘laydi.",
   "source": "MyJoyOnline",
   "url": "https://myjoyonline.com/government-secures-about-us3bn-for-accra-kumasi-expressway",
-  "createdAt": 1794516377534
+  "createdAt": 1794516377534,
+  "tr": {
+   "ru": {
+    "t": "Гана собрала почти 3 млрд долларов на скоростную дорогу Аккра–Кумаси",
+    "s": "Представляя бюджет на 2027 год, министр финансов сообщил, что на специальном счёте для шестиполосной скоростной дороги протяжённостью 198,7 км накоплено 2,2 млрд долларов и 9 млрд седи. По инженерным расчётам строительство обойдётся в 2,98 млрд долларов — значительно меньше прежнего прогноза в 4 млрд долларов. Международный тендер завершится до конца года, после чего будут выбраны подрядчики; дорога свяжет более 10 млн жителей."
+   },
+   "en": {
+    "t": "Ghana raises nearly $3 billion for the Accra–Kumasi expressway",
+    "s": "Presenting the 2027 budget, the finance minister announced that $2.2 billion and 9 billion cedis have been accumulated in a dedicated account for the 198.7 km six-lane expressway. According to engineering estimates, construction will cost $2.98 billion — much less than the previous forecast of $4 billion. The international tender will be completed by the end of the year, after which contractors will be selected; the road will connect more than 10 million people."
+   }
+  }
  },
  {
   "id": "d20261113-05",
@@ -441,7 +801,17 @@
   "summary": "Yangi Buxoro xalqaro aeroportini DXSh asosida qurish tenderida Turkiyaning Limak İnşaat va Qatarning Hamad Bin Khalid Contracting kompaniyalari konsorsiumi g‘olib bo‘ldi. Loyiha doirasida aeroportgacha 23,8 km uzunlikdagi yo‘l quriladi, unda 2 ta yo‘l o‘tkazgich, 9 ta yer osti o‘tish joyi va 8 ta ko‘prik nazarda tutilgan. Konsessiya muddati qurilish bilan birga 23 yil.",
   "source": "Spot.uz",
   "url": "https://www.spot.uz/oz/2026/11/12/new-bukhara-airport",
-  "createdAt": 1794535395500
+  "createdAt": 1794535395500,
+  "tr": {
+   "ru": {
+    "t": "К новому аэропорту Бухары будет построена дорога длиной 23,8 км, 8 мостов и 2 путепровода",
+    "s": "Тендер на строительство нового международного аэропорта Бухары на основе ГЧП выиграл консорциум турецкой Limak İnşaat и катарской Hamad Bin Khalid Contracting. В рамках проекта будет построена дорога к аэропорту протяжённостью 23,8 км, на которой предусмотрены 2 путепровода, 9 подземных переходов и 8 мостов. Срок концессии вместе со строительством — 23 года."
+   },
+   "en": {
+    "t": "23.8 km road, 8 bridges and 2 overpasses to be built to the new Bukhara airport",
+    "s": "The PPP tender to build the new Bukhara International Airport was won by a consortium of Türkiye's Limak İnşaat and Qatar's Hamad Bin Khalid Contracting. The project includes a 23.8 km road to the airport with 2 overpasses, 9 underpasses and 8 bridges. The concession term, including construction, is 23 years."
+   }
+  }
  },
  {
   "id": "d20261113-06",
@@ -453,7 +823,17 @@
   "summary": "Qirg‘iziston Transport vazirligi ma’lumotiga ko‘ra, yil boshidan 1 903 km yo‘l asfaltlangan, reja esa 1 500 km dan ortiq edi. Mavsumda 40 ming tonnadan ortiq bitum xarid qilingan, 13 mingdan ziyod yo‘l belgisi o‘rnatilgan. Bishkek–Kant yo‘lining 5 km qismida eski qoplamani qayta ishlash usuli sinab ko‘rilgan.",
   "source": "Open.kg",
   "url": "https://open.kg/en/news/exclusive/137616-s-nachala-2026-goda-zaasfaltirovano-19-tys-km-dorog-na-735-km-bolshe-proshlogo-goda-mintrans.html",
-  "createdAt": 1794535395501
+  "createdAt": 1794535395501,
+  "tr": {
+   "ru": {
+    "t": "В Кыргызстане в 2026 году заасфальтировано 1 900 км дорог — на 735 км больше, чем в прошлом году",
+    "s": "По данным Министерства транспорта Кыргызстана, с начала года заасфальтировано 1 903 км дорог при плане более 1 500 км. За сезон закуплено более 40 тыс. тонн битума, установлено свыше 13 тыс. дорожных знаков. На участке дороги Бишкек–Кант протяжённостью 5 км опробован метод переработки старого покрытия."
+   },
+   "en": {
+    "t": "Kyrgyzstan paved 1,900 km of roads in 2026 — 735 km more than last year",
+    "s": "According to Kyrgyzstan's Ministry of Transport, 1,903 km of roads have been paved since the start of the year against a plan of over 1,500 km. More than 40,000 tonnes of bitumen were purchased during the season and over 13,000 road signs installed. A method of recycling the old pavement was trialled on a 5 km section of the Bishkek–Kant road."
+   }
+  }
  },
  {
   "id": "d20261113-07",
@@ -465,7 +845,17 @@
   "summary": "“Hayot uchun infratuzilma” milliy loyihasi doirasida 2026-yilda 19 ming km dan ortiq mintaqaviy va mahalliy yo‘llar qurilishi, rekonstruksiyasi yoki ta’mirlanishi rejalashtirilgan. To‘qqiz oyda 3 ming km dan ortiq yo‘l foydalanishga topshirilgan, mintaqaviy yo‘llarning 57,32 foizi me’yoriy holatga keltirilgan. Shuningdek, umumiy uzunligi 30 ming pogon metrdan ortiq 400 ga yaqin ko‘prik inshooti ustida ish olib borilmoqda.",
   "source": "Rossiyskaya gazeta",
   "url": "https://rg.ru/2026/11/12/sviazyvaia-sela.html",
-  "createdAt": 1794535395502
+  "createdAt": 1794535395502,
+  "tr": {
+   "ru": {
+    "t": "В России в 2026 году ремонтируется более 19 тыс. км региональных и местных дорог",
+    "s": "В рамках национального проекта «Инфраструктура для жизни» в 2026 году запланированы строительство, реконструкция или ремонт более 19 тыс. км региональных и местных дорог. За девять месяцев введено в эксплуатацию более 3 тыс. км дорог, 57,32% региональных дорог приведены в нормативное состояние. Кроме того, ведутся работы почти на 400 мостовых сооружениях общей протяжённостью более 30 тыс. погонных метров."
+   },
+   "en": {
+    "t": "Over 19,000 km of regional and local roads being repaired in Russia in 2026",
+    "s": "Under the national project \"Infrastructure for Life\", more than 19,000 km of regional and local roads are planned to be built, reconstructed or repaired in 2026. In nine months more than 3,000 km of roads were commissioned, and 57.32% of regional roads have been brought to standard condition. Work is also under way on nearly 400 bridge structures with a total length of more than 30,000 linear metres."
+   }
+  }
  },
  {
   "id": "d20261113-08",
@@ -477,7 +867,17 @@
   "summary": "Rosavtodor va “Avtodor” GK 2026-yilda taxminan 5 800 km federal yo‘lni qurish, rekonstruksiya qilish va ta’mirlashni rejalashtirgan, shundan 183 km yangi qurilish. Yil oxirigacha 23 ta aylanma yo‘l bitkazilishi, 14 ming pogon metrdan ortiq sun’iy inshootlar foydalanishga topshirilishi kutilmoqda. 2030-yilga borib federal yo‘llarning kamida 85 foizini me’yoriy holatga keltirish maqsad qilingan.",
   "source": "Rossiyskaya gazeta",
   "url": "https://rg.ru/2026/11/12/na-polnoj-skorosti.html",
-  "createdAt": 1794535395503
+  "createdAt": 1794535395503,
+  "tr": {
+   "ru": {
+    "t": "5 800 км строительства и ремонта на федеральных дорогах России в 2026 году",
+    "s": "Росавтодор и ГК «Автодор» запланировали в 2026 году строительство, реконструкцию и ремонт около 5 800 км федеральных дорог, из них 183 км — новое строительство. До конца года ожидается завершение 23 обходов и ввод в эксплуатацию более 14 тыс. погонных метров искусственных сооружений. К 2030 году поставлена цель привести в нормативное состояние не менее 85% федеральных дорог."
+   },
+   "en": {
+    "t": "5,800 km of construction and repair on Russia's federal roads in 2026",
+    "s": "Rosavtodor and the Avtodor State Company planned to build, reconstruct and repair about 5,800 km of federal roads in 2026, of which 183 km is new construction. By the end of the year, 23 bypasses are expected to be completed and more than 14,000 linear metres of engineering structures commissioned. The goal is to bring at least 85% of federal roads to standard condition by 2030."
+   }
+  }
  },
  {
   "id": "trb-20261115-01",
@@ -489,7 +889,17 @@
   "summary": "AQShning NCHRP IDEA dasturi 242-loyiha yakuniy hisobotini e’lon qildi: asfaltbeton dinamik moduli sun’iy intellekt va arzon yuklash ramasi yordamida o‘lchanadi. Usul qimmat servogidravlik uskunaga ehtiyojni kamaytirib, qoplamani loyihalash uchun zarur E* ko‘rsatkichini kundalik nazoratga olib kirishni maqsad qiladi.",
   "source": "TRB NCHRP IDEA",
   "url": "https://trb.org/Main/Blurbs/183321.aspx",
-  "createdAt": 1794714323228
+  "createdAt": 1794714323228,
+  "tr": {
+   "ru": {
+    "t": "NCHRP IDEA: испытание IDEAL-E* для определения динамического модуля асфальтобетона на недорогом оборудовании",
+    "s": "Программа NCHRP IDEA (США) опубликовала итоговый отчёт по проекту 242: динамический модуль асфальтобетона измеряется с помощью искусственного интеллекта и недорогой нагрузочной рамы. Метод направлен на снижение потребности в дорогостоящем сервогидравлическом оборудовании и внедрение необходимого для проектирования покрытия показателя E* в повседневный контроль."
+   },
+   "en": {
+    "t": "NCHRP IDEA: IDEAL-E* test determines the dynamic modulus of asphalt concrete on low-cost equipment",
+    "s": "The US NCHRP IDEA programme has published the final report of project 242: the dynamic modulus of asphalt concrete is measured using artificial intelligence and a low-cost loading frame. The method aims to reduce the need for expensive servo-hydraulic equipment and bring the E* parameter required for pavement design into routine quality control."
+   }
+  }
  },
  {
   "id": "trb-20261115-02",
@@ -501,7 +911,17 @@
   "summary": "NCHRP IDEA 239-loyihasida ko‘prik qoplamasi sirtining dielektrik xossasini TDR usulida o‘lchaydigan datchik asosida muzlashni oldindan ogohlantiruvchi tizim yaratildi. Tizim haydovchilar va qishki saqlash xizmatlariga muz paydo bo‘lishi haqida o‘z vaqtida xabar berishga mo‘ljallangan.",
   "source": "TRB NCHRP IDEA",
   "url": "https://trb.org/Main/Blurbs/183313.aspx",
-  "createdAt": 1794714323229
+  "createdAt": 1794714323229,
+  "tr": {
+   "ru": {
+    "t": "Система оповещения о гололёде на мостах в реальном времени — итоговый отчёт NCHRP IDEA 239",
+    "s": "В рамках проекта NCHRP IDEA 239 создана система раннего оповещения о гололёде на основе датчика, измеряющего диэлектрические свойства поверхности покрытия мостового полотна методом TDR. Система предназначена для своевременного информирования водителей и служб зимнего содержания о появлении льда."
+   },
+   "en": {
+    "t": "Real-time icing warning system for bridges — NCHRP IDEA 239 final report",
+    "s": "Under NCHRP IDEA project 239, an early icing warning system was developed based on a sensor that measures the dielectric properties of the bridge deck surface using the TDR method. The system is intended to give drivers and winter maintenance services timely warning of ice formation."
+   }
+  }
  },
  {
   "id": "d20261116-01",
@@ -2273,7 +2693,17 @@
   "summary": "Qozog‘iston bilan chegaradagi “G‘ishtko‘prik” o‘tkazish punkti qariyb ikki yillik rekonstruksiyadan so‘ng 25-noyabrda qayta ochildi. Hudud 6 gektardan 9 gektarga kengaytirildi, yengil avtomobillarni ko‘rikdan o‘tkazish yo‘laklari 4 tadan 18 taga, kunlik o‘tkazish quvvati 750 tadan 3 ming avtomobilga, avtobuslar uchun 70 tadan 400 taga yetdi. Bojxona ma’lumotiga ko‘ra, bir kishini rasmiylashtirish vaqti 30 daqiqadan 5–10 daqiqagacha qisqargan.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/29/gishtkoprik/",
-  "createdAt": 1795957198166
+  "createdAt": 1795957198166,
+  "tr": {
+   "ru": {
+    "t": "Реконструированный пограничный пост «Гишткуприк» сможет пропускать 3 тысячи легковых автомобилей в сутки",
+    "s": "Пункт пропуска «Гишткуприк» на границе с Казахстаном вновь открылся 25 ноября после почти двухлетней реконструкции. Территория расширена с 6 до 9 гектаров, число полос досмотра легковых автомобилей увеличено с 4 до 18, суточная пропускная способность — с 750 до 3 тысяч автомобилей, для автобусов — с 70 до 400. По данным таможни, время оформления одного человека сократилось с 30 минут до 5–10 минут."
+   },
+   "en": {
+    "t": "Reconstructed Gishtkuprik border post can now handle 3,000 cars a day",
+    "s": "The Gishtkuprik crossing point on the border with Kazakhstan reopened on 25 November after almost two years of reconstruction. The site was expanded from 6 to 9 hectares, car inspection lanes increased from 4 to 18, daily capacity from 750 to 3,000 cars, and for buses from 70 to 400. According to customs, processing time per person has been reduced from 30 minutes to 5–10 minutes."
+   }
+  }
  },
  {
   "id": "d20261129-02",
@@ -2285,7 +2715,17 @@
   "summary": "Ikki davlatning savdo va transport sohasidagi ishchi guruhlari sement, klinker, magnetit, ohaktosh va lyoss tashiydigan yuk avtomobillarini o‘zaro kelishilgan bepul ruxsatnomalar kvotasi doirasida yo‘l yig‘imlaridan ozod qilishga kelishdi. Ushbu yuklarni Tojikiston hududi orqali tashuvchilardan terminal yig‘imlari ham olinmaydi. Tomonlar qo‘shma “yo‘l xaritasi”ni tasdiqlash va idoralararo axborot almashinuvi mexanizmini yaratishga ham kelishib oldi.",
   "source": "Yuz.uz",
   "url": "https://yuz.uz/ru/news/uzbekistan-i-tadjikistan-dogovorilis-s-1-dekabrya-otmenit-dorojne-i-terminalne-sbor-dlya-perevozchikov-ryada-gruzov",
-  "createdAt": 1795957198167
+  "createdAt": 1795957198167,
+  "tr": {
+   "ru": {
+    "t": "Узбекистан и Таджикистан с 1 декабря отменяют дорожные и терминальные сборы для отдельных строительных грузов",
+    "s": "Рабочие группы двух стран в сфере торговли и транспорта договорились освободить грузовые автомобили, перевозящие цемент, клинкер, магнетит, известняк и лёсс, от дорожных сборов в пределах взаимно согласованной квоты бесплатных разрешений. С перевозчиков, доставляющих эти грузы через территорию Таджикистана, также не будут взиматься терминальные сборы. Стороны также договорились утвердить совместную «дорожную карту» и создать механизм межведомственного обмена информацией."
+   },
+   "en": {
+    "t": "Uzbekistan and Tajikistan to scrap road and terminal fees for certain construction cargoes from 1 December",
+    "s": "The two countries' trade and transport working groups agreed to exempt trucks carrying cement, clinker, magnetite, limestone and loess from road fees within a mutually agreed quota of free permits. Carriers transporting these goods through Tajikistan will also not be charged terminal fees. The parties also agreed to approve a joint \"roadmap\" and set up a mechanism for inter-agency information exchange."
+   }
+  }
  },
  {
   "id": "d20261129-03",
@@ -2297,7 +2737,17 @@
   "summary": "Toshkent shahar hokimligi Yangi yil tadbirlariga tayyorgarlikning birinchi bosqichi sifatida Istiqlol ko‘chasining Buyuk Turon ko‘chasidan Zarafshon ko‘chasigacha bo‘lgan qismida hamda Buyuk Turon ko‘chasining Istiqlol ko‘chasi bilan kesishmasidan Yoshlar ijodiyoti saroyigacha bo‘lgan qismida avtotransport harakatini vaqtincha cheklaydi. Cheklov 2026-yil 30-noyabrdan 2027-yil 10-yanvargacha amal qiladi, ikkinchi bosqich haqida keyinroq xabar beriladi. Haydovchilarga yo‘nalishni oldindan rejalashtirish tavsiya etildi.",
   "source": "Yuz.uz",
   "url": "https://yuz.uz/ru/news/v-tashkente-vremenno-ogranichat-dvijenie-transporta-na-dvux-ulitsax-v-svyazi-s-podgotovkoy-k-novogodnim-meropriyatiyam",
-  "createdAt": 1795957198168
+  "createdAt": 1795957198168,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте с 30 ноября по 10 января будет ограничено движение транспорта на улицах Истиклол и Буюк Турон",
+    "s": "Хокимият города Ташкента в качестве первого этапа подготовки к новогодним мероприятиям временно ограничивает движение автотранспорта на участке улицы Истиклол от улицы Буюк Турон до улицы Зарафшон, а также на участке улицы Буюк Турон от пересечения с улицей Истиклол до Дворца творчества молодёжи. Ограничение действует с 30 ноября 2026 года по 10 января 2027 года, о втором этапе будет сообщено позднее. Водителям рекомендовано заранее планировать маршрут."
+   },
+   "en": {
+    "t": "Traffic on Istiqlol and Buyuk Turon streets in Tashkent to be restricted from 30 November to 10 January",
+    "s": "As the first stage of preparations for New Year events, the Tashkent city khokimiyat is temporarily restricting vehicle traffic on Istiqlol Street from Buyuk Turon Street to Zarafshon Street and on Buyuk Turon Street from its intersection with Istiqlol Street to the Palace of Youth Creativity. The restriction applies from 30 November 2026 to 10 January 2027; the second stage will be announced later. Drivers are advised to plan their routes in advance."
+   }
+  }
  },
  {
   "id": "d20261129-08",
@@ -2309,7 +2759,17 @@
   "summary": "Anxoy provinsiyasining Bengbu shahrida Yan’an yo‘li Xuayxe ko‘prigi 29-noyabrda rasman harakatga ochildi. Ikki pilonli, ikki tekislikli vantli ko‘prikning asosiy oralig‘i 420 metr bo‘lib, bu Xuayxe daryosi havzasidagi eng katta ko‘rsatkichdir; umumiy uzunligi 2733 metr, qatnov qismi kengligi 41 metr. Ko‘prik shaharning ikki tumanini bog‘lab, daryo ustidan o‘tadigan beshinchi inshootga aylandi.",
   "source": "Chinanews (中新网)",
   "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739640.shtml",
-  "createdAt": 1795957198173
+  "createdAt": 1795957198173,
+  "tr": {
+   "ru": {
+    "t": "В Бэнбу открыт вантовый мост с наибольшим пролётом в бассейне реки Хуайхэ",
+    "s": "В городе Бэнбу провинции Аньхой 29 ноября официально открыто движение по мосту Яньаньлу через Хуайхэ. Основной пролёт двухпилонного вантового моста с двумя плоскостями вант составляет 420 метров — это наибольший показатель в бассейне реки Хуайхэ; общая длина — 2733 метра, ширина проезжей части — 41 метр. Мост соединил два района города и стал пятым сооружением, пересекающим реку."
+   },
+   "en": {
+    "t": "Cable-stayed bridge with the longest span in the Huai River basin opened in Bengbu",
+    "s": "In Bengbu, Anhui Province, the Yan'an Road Huaihe Bridge officially opened to traffic on 29 November. The main span of the two-pylon, double-plane cable-stayed bridge is 420 metres, the largest in the Huai River basin; its total length is 2,733 metres and the carriageway width 41 metres. The bridge links two city districts and has become the fifth structure crossing the river."
+   }
+  }
  },
  {
   "id": "d20261129-09",
@@ -2321,7 +2781,17 @@
   "summary": "RTA Al-Qudra yo‘li va Shayx Zoid bin Hamdan Al Nahyon ko‘chasi kesishmasida umumiy uzunligi 2660 metr bo‘lgan 750, 900 va 500 metrli uchta ko‘prik hamda ikkita halqasimon pandusni ishga tushirdi. Chorrahaning o‘tkazish quvvati soatiga 7800 dan 19400 avtomobilgacha (150 foiz) oshib, barcha yo‘nalishlarda to‘xtashlar bartaraf etildi. Butun loyiha bo‘yicha yo‘l vaqti 70 foizga qisqarishi va 400 mingdan ortiq aholiga xizmat qilishi aytildi.",
   "source": "The National",
   "url": "https://www.thenationalnews.com/news/uae/2026/11/29/congestion-to-be-reduced-as-new-bridges-and-ramps-open-in-dubai/",
-  "createdAt": 1795957198174
+  "createdAt": 1795957198174,
+  "tr": {
+   "ru": {
+    "t": "В Дубае на пересечении с дорогой Аль-Кудра открыты три новых моста и два кольцевых съезда",
+    "s": "RTA ввело в эксплуатацию на пересечении дороги Аль-Кудра и улицы шейха Зайеда бин Хамдана Аль Нахайяна три моста длиной 750, 900 и 500 метров общей протяжённостью 2660 метров, а также два кольцевых съезда. Пропускная способность пересечения выросла с 7800 до 19 400 автомобилей в час (на 150%), остановки во всех направлениях устранены. Сообщается, что по всему проекту время в пути сократится на 70% и он будет обслуживать более 400 тысяч жителей."
+   },
+   "en": {
+    "t": "Three new bridges and two loop ramps opened at the Al Qudra Road intersection in Dubai",
+    "s": "The RTA opened three bridges 750, 900 and 500 metres long, with a total length of 2,660 metres, and two loop ramps at the intersection of Al Qudra Road and Sheikh Zayed bin Hamdan Al Nahyan Street. The intersection's capacity increased from 7,800 to 19,400 vehicles per hour (150%), and stops in all directions were eliminated. The whole project is said to reduce travel time by 70% and serve more than 400,000 residents."
+   }
+  }
  },
  {
   "id": "d20261129-10",
@@ -2333,7 +2803,17 @@
   "summary": "May oyidan beri qisman yopiq bo‘lgan Petropavlovsk ko‘prigi Zadneprovye tumanidagi ko‘chalar ta’miridan so‘ng yana avtomobillar uchun to‘liq ochildi. Butun uzunlik bo‘ylab uch qatlam asfalt yotqizilib, yo‘l chiziqlari chizildi; ish zonasida hali 200 ga yaqin tayanch o‘rnatilishi kerak. Svetoforlar va doimiy belgilar tramvay kontakt tarmog‘i va yoritish ustunlari o‘rnatilgach joylashtiriladi.",
   "source": "NewsRoom24",
   "url": "https://newsroom24.ru/smolensk/news/transport/2026/news_383368/",
-  "createdAt": 1795957198175
+  "createdAt": 1795957198175,
+  "tr": {
+   "ru": {
+    "t": "В Смоленске восстановлено двустороннее движение автомобилей по Петропавловскому мосту через Днепр",
+    "s": "Частично закрытый с мая Петропавловский мост после ремонта улиц в Заднепровском районе вновь полностью открыт для автомобилей. По всей длине уложены три слоя асфальта и нанесена разметка; в зоне работ ещё предстоит установить около 200 опор. Светофоры и постоянные знаки будут установлены после монтажа трамвайной контактной сети и опор освещения."
+   },
+   "en": {
+    "t": "Two-way car traffic restored on Petropavlovsky bridge over the Dnieper in Smolensk",
+    "s": "Partially closed since May, the Petropavlovsky bridge has fully reopened to cars after street repairs in Zadneprovye district. Three layers of asphalt were laid along its entire length and road markings applied; about 200 poles still have to be installed in the work zone. Traffic lights and permanent signs will be placed after the tram overhead contact network and lighting poles are installed."
+   }
+  }
  },
  {
   "id": "d20261129-11",
@@ -2345,7 +2825,17 @@
   "summary": "Selixino–Nikolayevsk-na-Amure yo‘lining 59-kilometridagi ko‘prik “Hayot uchun infratuzilma” milliy loyihasi doirasida 2025-yil dekabrdan qayta qurilmoqda. Oralig‘i 48,56 metr, kirish yo‘llari bilan birga qayta qurilgan qism 285 metr; balkalar, tayanchlar, deformatsiya choklari va po‘lat tolali betondan qoplama tayyor. Qolgan ishlar — yo‘l yoqasi, ruxlangan to‘siqlar va belgilar o‘rnatish — dekabr o‘rtasida yakunlanadi.",
   "source": "AmurMedia",
   "url": "https://amurmedia.ru/news/2696728/",
-  "createdAt": 1795957198176
+  "createdAt": 1795957198176,
+  "tr": {
+   "ru": {
+    "t": "Реконструкция моста через реку Горная в Хабаровском крае выполнена на 98%",
+    "s": "Мост на 59-м километре дороги Селихино–Николаевск-на-Амуре перестраивается с декабря 2025 года в рамках национального проекта «Инфраструктура для жизни». Пролёт — 48,56 метра, реконструированный участок вместе с подходами — 285 метров; балки, опоры, деформационные швы и покрытие из сталефибробетона готовы. Оставшиеся работы — обустройство обочин, установка оцинкованных ограждений и знаков — завершатся в середине декабря."
+   },
+   "en": {
+    "t": "Reconstruction of the bridge over the Gornaya river in Khabarovsk Krai 98% complete",
+    "s": "The bridge at km 59 of the Selikhino–Nikolayevsk-on-Amur road has been under reconstruction since December 2025 as part of the national project \"Infrastructure for Life\". The span is 48.56 metres and the reconstructed section including approaches is 285 metres; the beams, piers, expansion joints and steel-fibre-reinforced concrete surfacing are complete. The remaining work — shoulders, galvanised barriers and signs — will be finished in mid-December."
+   }
+  }
  },
  {
   "id": "d20261129-12",
@@ -2357,7 +2847,17 @@
   "summary": "Turkiya transport vaziri Abdulkadir Uralog‘lu Boyabat tumanidagi 8,7 km lik ajratilgan, issiq asfalt qoplamali aylanma yo‘lni ochdi; loyiha ikki darajali chorraha va 4,2 km bog‘lovchi yo‘lni ham o‘z ichiga oladi. Yo‘l tranzit va og‘ir transportni shahar markazidan chiqarib, tig‘iz soatlarda shahardan o‘tish vaqtini 20 daqiqadan ortiqdan 5 daqiqaga tushirdi. Vazir yillik tejamni 434 mln lira va 2500 tonna CO2 deb baholadi.",
   "source": "Yeni Şafak",
   "url": "https://yenisafak.com/galeri/gundem/yeni-guzergah-devreye-girdi-artik-sadece-5-dakika-surecek-4877620",
-  "createdAt": 1795957198177
+  "createdAt": 1795957198177,
+  "tr": {
+   "ru": {
+    "t": "В Синопе открыта 8,7-километровая объездная дорога Бояабата, проезд через город сократился до 5 минут",
+    "s": "Министр транспорта Турции Абдулкадир Уралоглу открыл в районе Бояабат объездную дорогу протяжённостью 8,7 км с разделёнными проезжими частями и горячим асфальтовым покрытием; проект включает также двухуровневую развязку и соединительную дорогу длиной 4,2 км. Дорога вывела транзитный и тяжёлый транспорт из центра города, сократив время проезда через город в часы пик с более чем 20 до 5 минут. Министр оценил годовую экономию в 434 млн лир и 2500 тонн CO2."
+   },
+   "en": {
+    "t": "8.7 km Boyabat bypass opened in Sinop, cutting the trip through town to 5 minutes",
+    "s": "Türkiye's transport minister Abdulkadir Uraloğlu opened an 8.7 km divided bypass with hot asphalt surfacing in Boyabat district; the project also includes a grade-separated interchange and a 4.2 km connecting road. The road has moved transit and heavy traffic out of the town centre, cutting peak-hour travel time through the town from over 20 minutes to 5 minutes. The minister estimated annual savings at 434 million lira and 2,500 tonnes of CO2."
+   }
+  }
  },
  {
   "id": "d20261129-13",
@@ -2369,7 +2869,17 @@
   "summary": "Kvanju shahridagi 3,42 km lik qism to‘rt qatorli yo‘lga kengaytirildi, loyiha qiymati 173,1 mlrd von, qurilish 2019-yil fevralda boshlangan. Tig‘iz soatlarda 20 daqiqa ketadigan masofa taxminan 5 daqiqaga qisqarishi kutilmoqda. Bu Kyonggi provinsiyasining yo‘l chiziqlari uchun yorug‘lik qaytarish talabini qariyb ikki baravar oshirgan yangi standarti qo‘llangan birinchi loyiha.",
   "source": "Aju Business Daily (아주경제)",
   "url": "https://www.ajunews.com/view/20261129134401622",
-  "createdAt": 1795957198178
+  "createdAt": 1795957198178,
+  "tr": {
+   "ru": {
+    "t": "Участок Дочок–Сильчон местной дороги № 98 в провинции Кёнгидо полностью откроется 30 ноября",
+    "s": "Участок протяжённостью 3,42 км в городе Кванджу расширен до четырёх полос, стоимость проекта — 173,1 млрд вон, строительство началось в феврале 2019 года. Ожидается, что путь, занимающий в часы пик 20 минут, сократится примерно до 5 минут. Это первый проект, в котором применён новый стандарт провинции Кёнгидо, почти вдвое повысивший требования к световозвращению дорожной разметки."
+   },
+   "en": {
+    "t": "Dochok–Silchon section of Local Road 98 in Gyeonggi Province to fully open on 30 November",
+    "s": "The 3.42 km section in Gwangju city has been widened to four lanes; the project cost 173.1 billion won and construction began in February 2019. A trip taking 20 minutes at peak hours is expected to be cut to about 5 minutes. It is the first project to apply Gyeonggi Province's new standard, which nearly doubled the retroreflectivity requirement for road markings."
+   }
+  }
  },
  {
   "id": "d20261129-14",
@@ -2381,7 +2891,17 @@
   "summary": "Poytaxt rivojlantirish idorasi (CDA) ma’lumotiga ko‘ra, Fayzobod–Gulberg oralig‘idagi uch qatorli ikki yo‘nalishli servis yo‘lida bir necha uchastkada bir vaqtda ishlar olib borilmoqda. Qurilayotgan yer osti o‘tish joyining barcha 153 qoziq va plitasi tayyor, A va B panduslarining tirak devorlari hamda ko‘prik va drenaj uchun sakkizta quvur o‘tkazgich yakunlanmoqda. Yo‘l Islomobod ekspress yo‘lidagi tirbandlikni kamaytirishi kutilmoqda.",
   "source": "The Nation",
   "url": "https://www.nation.com.pk/29-Nov-2026/expressway-service-road-project-44pc-complete",
-  "createdAt": 1795957198179
+  "createdAt": 1795957198179,
+  "tr": {
+   "ru": {
+    "t": "В Исламабаде построено 44% 8,5-километровой сервисной дороги вдоль скоростной дороги Express",
+    "s": "По данным Управления развития столицы (CDA), на трёхполосной двусторонней сервисной дороге между Файзабадом и Гульбергом работы ведутся одновременно на нескольких участках. Все 153 сваи и плиты строящегося подземного перехода готовы, завершаются подпорные стены пандусов A и B, а также восемь водопропускных труб для моста и дренажа. Ожидается, что дорога снизит заторы на скоростной дороге Исламабад Express."
+   },
+   "en": {
+    "t": "44% of the 8.5 km Expressway service road built in Islamabad",
+    "s": "According to the Capital Development Authority (CDA), work is under way simultaneously on several sections of the three-lane, two-way service road between Faizabad and Gulberg. All 153 piles and slabs of the underpass under construction are complete, and the retaining walls of ramps A and B as well as eight culverts for the bridge and drainage are being finished. The road is expected to reduce congestion on the Islamabad Expressway."
+   }
+  }
  },
  {
   "id": "d20261129-04",
@@ -2393,7 +2913,17 @@
   "summary": "Qonunga ko‘ra, mast holda transport boshqarishni takrorlaganlik uchun Jinoyat kodeksining 261-1-moddasi bo‘yicha 1 yildan 2 yilgacha ozodlikdan mahrum qilish nazarda tutiladi, voyaga yetmaganga transport boshqaruvini topshirish uchun yangi 261-3-modda kiritiladi. Tezlikni 40 km/soatdan ortiq oshirganlik uchun jarimalar ko‘payadi: 80 km/soatdan ortiq oshirilganda 65 BHM jarima va 6 oyga huquqdan mahrum qilish belgilanadi. Qonun Prezident imzolaganidan keyin kuchga kiradi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/ru/2026/11/28/pdd/",
-  "createdAt": 1795957198169
+  "createdAt": 1795957198169,
+  "tr": {
+   "ru": {
+    "t": "Сенат одобрил закон об ужесточении наказаний за грубые нарушения правил дорожного движения",
+    "s": "Согласно закону, за повторное управление транспортным средством в состоянии опьянения по статье 261-1 Уголовного кодекса предусматривается лишение свободы от 1 до 2 лет, вводится новая статья 261-3 за передачу управления транспортным средством несовершеннолетнему. Увеличиваются штрафы за превышение скорости более чем на 40 км/ч: при превышении более чем на 80 км/ч устанавливается штраф в 65 БРВ и лишение права управления на 6 месяцев. Закон вступит в силу после подписания Президентом."
+   },
+   "en": {
+    "t": "Senate approves law toughening penalties for serious traffic violations",
+    "s": "Under the law, repeated drunk driving under Article 261-1 of the Criminal Code is punishable by 1 to 2 years' imprisonment, and a new Article 261-3 is introduced for handing over control of a vehicle to a minor. Fines for exceeding the speed limit by more than 40 km/h are increased: exceeding it by more than 80 km/h carries a fine of 65 BCVs and a 6-month driving ban. The law will enter into force after being signed by the President."
+   }
+  }
  },
  {
   "id": "d20261129-05",
@@ -2405,7 +2935,17 @@
   "summary": "Avtomobil yo‘llari qo‘mitasi raisi Jamshid Tursunovning so‘zlariga ko‘ra, taxminan o‘n yil oldin yo‘llarning qariyb 70 foizi ta’mir talab bo‘lgan, yil oxiriga borib bu ko‘rsatkich 19 foiz atrofida bo‘ladi. Aholi murojaatlari ham o‘zgargan: endi asfaltdan ko‘ra piyodalar yo‘lakchasi, ko‘cha yoritgichi va sun’iy notekisliklar so‘ralmoqda. Yil oxirigacha har bir viloyat va tuman hokimi bilan birgalikda yo‘l tarmog‘ini rivojlantirishning 2–3 yillik dasturlari tayyorlanadi.",
   "source": "Kun.uz",
   "url": "https://kun.uz/kr/news/2026/11/28/tamirtalab-yollarimiz-20-foizgacha-avtomobil-yollari-qomitasi-raisi-62553",
-  "createdAt": 1795957198170
+  "createdAt": 1795957198170,
+  "tr": {
+   "ru": {
+    "t": "Доля автомобильных дорог, требующих ремонта, за десять лет снизилась с 70% до 19%",
+    "s": "По словам председателя Комитета автомобильных дорог Джамшида Турсунова, около десяти лет назад почти 70% дорог требовали ремонта, а к концу года этот показатель составит около 19%. Изменились и обращения населения: теперь чаще просят не асфальт, а пешеходные тротуары, уличное освещение и искусственные неровности. До конца года совместно с хокимами каждой области и района будут подготовлены 2–3-летние программы развития дорожной сети."
+   },
+   "en": {
+    "t": "Share of roads in need of repair fell from 70% to 19% in ten years",
+    "s": "According to Jamshid Tursunov, chairman of the Committee for Roads, about ten years ago nearly 70% of roads needed repair, and by the end of the year the figure will be around 19%. Public requests have also changed: people now ask for sidewalks, street lighting and speed bumps rather than asphalt. By the end of the year, 2–3-year road network development programmes will be prepared together with the khokims of every region and district."
+   }
+  }
  },
  {
   "id": "d20261129-06",
@@ -2417,7 +2957,17 @@
   "summary": "Vazirlar Mahkamasining atmosfera havosi sifati yomonlashishi oqibatlarini kamaytirish bo‘yicha qaror loyihasi jamoatchilik muhokamasiga qo‘yildi. Loyihaga ko‘ra, havo sifati yomonlashgan davrlarda og‘ir yuk avtomobillari viloyat va shahar markazlarida vaqtincha cheklanishi yoki aylanma yo‘llarga yo‘naltirilishi, zarur bo‘lsa davlat raqamining juft-toqligiga qarab harakat tartibi joriy etilishi mumkin. Elektromobillar va maxsus transport bu cheklovdan ozod etiladi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/11/28/havo-sifati/",
-  "createdAt": 1795957198171
+  "createdAt": 1795957198171,
+  "tr": {
+   "ru": {
+    "t": "Предложено не допускать тяжёлые грузовики в центры городов в дни загрязнения воздуха",
+    "s": "На общественное обсуждение вынесен проект постановления Кабинета Министров о снижении последствий ухудшения качества атмосферного воздуха. Согласно проекту, в периоды ухудшения качества воздуха движение тяжёлых грузовых автомобилей в центрах областей и городов может временно ограничиваться или перенаправляться на объездные дороги, а при необходимости — вводиться порядок движения по чётности государственного номера. Электромобили и специальный транспорт освобождаются от этого ограничения."
+   },
+   "en": {
+    "t": "Proposal to bar heavy trucks from city centres on days of air pollution",
+    "s": "A draft Cabinet of Ministers resolution on mitigating the effects of deteriorating air quality has been put up for public discussion. Under the draft, during periods of poor air quality heavy trucks may be temporarily restricted in regional and city centres or diverted to bypass roads, and if necessary an odd-even licence plate traffic scheme may be introduced. Electric vehicles and special-purpose vehicles are exempt from the restriction."
+   }
+  }
  },
  {
   "id": "d20261129-15",
@@ -2429,7 +2979,17 @@
   "summary": "Turkiya transport vaziri ishtirokida Qora dengiz sohilidagi Turkeli tumani markazini aylanib o‘tuvchi 2,1 km lik to‘rt qatorli, issiq bitumli asfalt qoplamali yo‘l harakatga ochildi. Vazir ma’lumotiga ko‘ra, yo‘l yiliga taxminan 25 mln lira tejash va 117 tonna uglerod chiqindisini kamaytirish imkonini beradi. Loyiha Kastamonu–Sinop g‘arbiy sohil yo‘nalishining o‘tkazish quvvatini ham oshiradi.",
   "source": "Sabah (AA)",
   "url": "https://www.sabah.com.tr/gundem/2026/11/28/bakan-uraloglu-turkeli-sehir-gecisini-15-dakikaya-dusurduk",
-  "createdAt": 1795957198180
+  "createdAt": 1795957198180,
+  "tr": {
+   "ru": {
+    "t": "В районе Тюркели (Синоп) открыт 2,1-километровый городской обход: время проезда сократилось с 10 до 1,5 минуты",
+    "s": "При участии министра транспорта Турции открыто движение по четырёхполосной дороге протяжённостью 2,1 км с горячим битумным асфальтовым покрытием, огибающей центр района Тюркели на побережье Чёрного моря. По словам министра, дорога позволит ежегодно экономить около 25 млн лир и сократить выбросы углерода на 117 тонн. Проект также повышает пропускную способность западного прибрежного направления Кастамону–Синоп."
+   },
+   "en": {
+    "t": "2.1 km urban bypass opened in Türkeli district of Sinop: crossing time cut from 10 to 1.5 minutes",
+    "s": "With the participation of Türkiye's transport minister, a 2.1 km four-lane road with hot bituminous asphalt surfacing bypassing the centre of Türkeli district on the Black Sea coast was opened to traffic. According to the minister, the road will save about 25 million lira a year and reduce carbon emissions by 117 tonnes. The project also increases the capacity of the Kastamonu–Sinop western coastal route."
+   }
+  }
  },
  {
   "id": "d20261129-16",
@@ -2441,7 +3001,17 @@
   "summary": "Qozog‘iston Transport vazirligi ma’lumotiga ko‘ra, bu yil 388 ta loyiha bo‘yicha 2,4 ming km mahalliy yo‘llarda ishlar olib borilib, 2,3 ming km qismida ishlar yakuniy bosqichda. Eng katta hajm Jetisu (281 km), Qarag‘anda (240 km), Aqto‘be (225 km), Turkiston (204 km) va Shimoliy Qozog‘iston (187 km) viloyatlariga to‘g‘ri keldi. Turistik obyektlarga olib boruvchi yo‘llar, jumladan Ulitovdagi 19,5 km lik yo‘l ham ta’mirlanmoqda.",
   "source": "Qozog‘iston Transport vazirligi (gov.kz)",
   "url": "https://www.gov.kz/org/transport/press/news/details/1338760?lang=ru",
-  "createdAt": 1795957198181
+  "createdAt": 1795957198181,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане в 2026 году в рамках 388 проектов отремонтировано 2,4 тыс. км местных дорог",
+    "s": "По данным Министерства транспорта Казахстана, в этом году по 388 проектам велись работы на 2,4 тыс. км местных дорог, на 2,3 тыс. км работы находятся на завершающей стадии. Наибольший объём пришёлся на Жетысускую (281 км), Карагандинскую (240 км), Актюбинскую (225 км), Туркестанскую (204 км) и Северо-Казахстанскую (187 км) области. Ремонтируются также дороги к туристическим объектам, в том числе дорога протяжённостью 19,5 км в Уральске (Улитовка)."
+   },
+   "en": {
+    "t": "Kazakhstan repaired 2,400 km of local roads under 388 projects in 2026",
+    "s": "According to Kazakhstan's Ministry of Transport, work was carried out this year on 2,400 km of local roads under 388 projects, with 2,300 km at the final stage. The largest volumes were in Zhetysu (281 km), Karaganda (240 km), Aktobe (225 km), Turkestan (204 km) and North Kazakhstan (187 km) regions. Roads leading to tourist sites are also being repaired, including a 19.5 km road in Ulitovo."
+   }
+  }
  },
  {
   "id": "d20261129-17",
@@ -2453,7 +3023,17 @@
   "summary": "A4 avtomagistralidagi 1971-yilda qurilgan 705 metrli Wiehltal ko‘prigining po‘lat qoplamasida jiddiy yoriqlar bor, shu sababli og‘ir yuk mashinalariga taqiq qo‘yilgan. Autobahn GmbH ma’lumotiga ko‘ra, sentyabr oxiridan noyabr boshigacha taqiq muntazam buzilgan, shuning uchun ko‘prik oldida og‘ir transportni ajratib yuboruvchi to‘siq tizimi qurilib, 2026-yil oxirigacha ishga tushiriladi. Ustki qurilmani kuchaytirish 2027-yil boshida boshlanib, ikki yil davom etadi.",
   "source": "NEWS-on-Tour.de",
   "url": "https://www.news-on-tour.de/347177/wiehltalbruecke-lkw-ersatzneubau/",
-  "createdAt": 1795957198182
+  "createdAt": 1795957198182,
+  "tr": {
+   "ru": {
+    "t": "По мосту Wiehltal в Германии, несмотря на запрет, еженедельно проезжало 178–267 грузовиков тяжелее 44 тонн",
+    "s": "На стальном настиле 705-метрового моста Wiehltal на автомагистрали A4, построенного в 1971 году, имеются серьёзные трещины, поэтому для тяжёлых грузовиков введён запрет. По данным Autobahn GmbH, с конца сентября по начало ноября запрет регулярно нарушался, поэтому перед мостом сооружается барьерная система, отделяющая тяжёлый транспорт, которая будет введена в эксплуатацию до конца 2026 года. Усиление пролётного строения начнётся в начале 2027 года и продлится два года."
+   },
+   "en": {
+    "t": "Despite a ban, 178–267 trucks heavier than 44 tonnes crossed Germany's Wiehltal bridge every week",
+    "s": "The steel deck of the 705-metre Wiehltal bridge on the A4 motorway, built in 1971, has serious cracks, so heavy trucks have been banned. According to Autobahn GmbH, the ban was regularly violated from the end of September to early November, so a barrier system diverting heavy traffic is being built in front of the bridge and will be commissioned by the end of 2026. Strengthening of the superstructure will begin in early 2027 and last two years."
+   }
+  }
  },
  {
   "id": "d20261129-18",
@@ -2465,7 +3045,17 @@
   "summary": "Buy tumanining Dor qishlog‘idagi ko‘prikda oraliq qurilmasi va qoplama almashtirildi, to‘siqlar va panjaralar o‘rnatilib, kirish yo‘llari tuzatildi. Qariyb 30 yil oldin qurilgan inshootda shu paytgacha faqat qoplama almashtirish va kosmetik ta’mir qilingan edi. Viloyat ma’muriyatiga ko‘ra, ko‘prik endi keyingi kapital ta’mirgacha yana 30 yil xizmat qiladi.",
   "source": "Prospect (k1news)",
   "url": "https://prospect.com.ru/news/7206343/v-kostromskoj-oblasti-posle-remonta-otkryli-novyj-most.html",
-  "createdAt": 1795957198183
+  "createdAt": 1795957198183,
+  "tr": {
+   "ru": {
+    "t": "В Костромской области завершён капитальный ремонт 30-летнего моста через реку Ундога",
+    "s": "На мосту в деревне Дор Буйского района заменены пролётное строение и покрытие, установлены ограждения и перила, отремонтированы подходы. На сооружении, построенном почти 30 лет назад, до сих пор проводились лишь замена покрытия и косметический ремонт. По данным администрации области, мост теперь прослужит ещё 30 лет до следующего капитального ремонта."
+   },
+   "en": {
+    "t": "30-year-old bridge over the Udgoda river in Kostroma region completes major repairs",
+    "s": "On the bridge in the village of Dor, Buy district, the span structure and surfacing were replaced, barriers and railings installed, and the approaches repaired. Built almost 30 years ago, the structure had until now only had its surfacing replaced and cosmetic repairs. According to the regional administration, the bridge will now serve another 30 years until the next major repair."
+   }
+  }
  },
  {
   "id": "d20261129-19",
@@ -2477,7 +3067,17 @@
   "summary": "Fishevaya Gora bulog‘iga olib boruvchi yangi vantli piyodalar ko‘prigi demontaj qilingan eski osma ko‘prik o‘rnida qurildi va piyodalar uchun ochildi. Qabul komissiyasi kichik kamchiliklarni aniqladi, biroq tuman rahbariyatiga ko‘ra ular xavfsizlikka ta’sir qilmaydi.",
   "source": "АБН 24",
   "url": "https://abnews.ru/szfo/news/lenobl/2026/11/28/v-tihvinskom-rajone-otkryli-novyj-most-k-rodniku-na-fishevoj-gore",
-  "createdAt": 1795957198184
+  "createdAt": 1795957198184,
+  "tr": {
+   "ru": {
+    "t": "В Тихвинском районе Ленинградской области вместо старого подвесного моста открыт вантовый пешеходный мост",
+    "s": "Новый вантовый пешеходный мост, ведущий к роднику Фишева Гора, построен на месте демонтированного старого подвесного моста и открыт для пешеходов. Приёмочная комиссия выявила мелкие недочёты, однако, по словам руководства района, они не влияют на безопасность."
+   },
+   "en": {
+    "t": "Cable-stayed pedestrian bridge opened in place of an old suspension bridge in Tikhvin district, Leningrad region",
+    "s": "A new cable-stayed pedestrian bridge leading to the Fisheva Gora spring was built in place of the dismantled old suspension bridge and opened to pedestrians. The acceptance commission identified minor defects, but according to the district administration they do not affect safety."
+   }
+  }
  },
  {
   "id": "d20261129-07",
@@ -2489,7 +3089,17 @@
   "summary": "Transport-logistika sohasi investorlari bilan uchrashuvda xalqaro moliya institutlari bilan 6,5 mlrd dollarlik yo‘l infratuzilmasi loyihalari amalga oshirilayotgani ma’lum qilindi. 2027-yilda Surxondaryodagi M-41 (97 km, Jahon banki), Qashqadaryodagi A-380 (100 km, OTB), Sirdaryodagi A-373 (37 km, IsTB) hamda Buxoro va Navoiydagi M-37 (69 km, AIIB) yo‘llarini qayta qurish boshlanadi. Shuningdek, YeTTB bilan Urganch–Tuproqqal’a yo‘li loyihasi ishga tushirilgan.",
   "source": "Kun.uz",
   "url": "https://kun.uz/kr/news/2026/11/27/tortta-yirik-avtomobil-yolini-rekonstruktsiya-qilish-boshlanadi-62487",
-  "createdAt": 1795957198172
+  "createdAt": 1795957198172,
+  "tr": {
+   "ru": {
+    "t": "В 2027 году совместно с международными финансовыми институтами будут реконструированы 303 км четырёх крупных дорог",
+    "s": "На встрече с инвесторами транспортно-логистической отрасли сообщено, что совместно с международными финансовыми институтами реализуются проекты дорожной инфраструктуры на 6,5 млрд долларов. В 2027 году начнётся реконструкция дорог M-41 в Сурхандарье (97 км, Всемирный банк), A-380 в Кашкадарье (100 км, АБР), A-373 в Сырдарье (37 км, ИсБР) и M-37 в Бухаре и Навои (69 км, АБИИ). Кроме того, с ЕБРР запущен проект дороги Ургенч–Тупроккала."
+   },
+   "en": {
+    "t": "303 km of four major roads to be reconstructed with international financial institutions in 2027",
+    "s": "At a meeting with transport and logistics investors it was announced that road infrastructure projects worth $6.5 billion are being implemented with international financial institutions. In 2027, reconstruction will begin on the M-41 in Surkhandarya (97 km, World Bank), the A-380 in Kashkadarya (100 km, ADB), the A-373 in Syrdarya (37 km, IsDB) and the M-37 in Bukhara and Navoi (69 km, AIIB). A project for the Urgench–Tuprokkala road has also been launched with the EBRD."
+   }
+  }
  },
  {
   "id": "d20261129-20",
@@ -2501,6 +3111,16 @@
   "summary": "Shandong Hi-Speed Group sarmoyasida qurilgan Szinan–Dun’e magistralining 21,7 km lik Siyxe–Dun’e qismi va 94,7 km lik Szinan–Ninszin magistrali 27-noyabrda harakatga ochildi. Ikkala yo‘l ham ikki yo‘nalishda olti qatorli bo‘lib, hisobiy tezligi 120 km/soat. Yo‘llarda mos ravishda 2 va 7 ta to‘lov punkti joylashgan.",
   "source": "The Paper (澎湃新闻)",
   "url": "https://thepaper.cn/newsDetail_forward_34576176",
-  "createdAt": 1795957198185
+  "createdAt": 1795957198185,
+  "tr": {
+   "ru": {
+    "t": "В Шаньдуне открыты две шестиполосные скоростные автомагистрали общей протяжённостью более 116 км",
+    "s": "27 ноября открыто движение по участку Сыхэ–Дунъэ протяжённостью 21,7 км магистрали Цзинань–Дунъэ и по магистрали Цзинань–Нинцзинь протяжённостью 94,7 км, построенным на инвестиции Shandong Hi-Speed Group. Обе дороги имеют по шесть полос в двух направлениях, расчётная скорость — 120 км/ч. На дорогах расположены соответственно 2 и 7 пунктов взимания платы."
+   },
+   "en": {
+    "t": "Two six-lane expressways with a total length of over 116 km opened in Shandong",
+    "s": "On 27 November, the 21.7 km Sihe–Dong'e section of the Jinan–Dong'e expressway and the 94.7 km Jinan–Ningjin expressway, built with investment from Shandong Hi-Speed Group, were opened to traffic. Both roads have six lanes in two directions and a design speed of 120 km/h. The roads have 2 and 7 toll stations respectively."
+   }
+  }
  }
 ]
