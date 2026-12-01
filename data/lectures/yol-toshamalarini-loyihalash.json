@@ -1,0 +1,960 @@
+{
+ "id": "yol-toshamalarini-loyihalash",
+ "title": "Avtomobil yo‘llarining qattiq va qattiq bo‘lmagan yo‘l to‘shamalarini loyihalash",
+ "subject": "Avtomobil yo‘llarini loyihalash",
+ "date": "2026-12-01",
+ "checked": "2026-12-01",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "yo‘l to‘shamasi",
+  "qattiq to‘shama",
+  "qattiq bo‘lmagan to‘shama",
+  "sement-beton qoplama",
+  "asfaltbeton",
+  "hisobiy yuk",
+  "ilashish koeffitsiyenti",
+  "ShNQ 2.05.02-23"
+ ],
+ "src": {
+  "r": {
+   "s": "ShNQ 2.05.02-23",
+   "t": "ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 23-avgustdagi 01/2-61-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7205692",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l to‘shamasi — avtomobil yo‘lining transport yukini bevosita qabul qiladigan, uni yo‘l poyiga tarqatib uzatadigan va harakat xavfsizligi uchun zarur sirt xususiyatlarini ta’minlaydigan ko‘p qatlamli konstruksiyasi. Yo‘l qurilishi xarajatlarining katta qismi aynan to‘shamaga to‘g‘ri keladi, yo‘ldan foydalanish davridagi ta’mirlar ham asosan to‘sham qatlamlari bilan bog‘liq. Shu sababli to‘shamani to‘g‘ri tanlash va hisoblash yo‘lning uzoq xizmat qilishi, tekisligi va tejamkorligini belgilaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida yo‘l to‘shamalarini loyihalash talablari amaldagi **ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»** shaharsozlik normalari va qoidalarining 9-bobida belgilangan. Bob besh paragrafdan iborat: asosiy talablar, qattiq yo‘l to‘shamalari, qattiq bo‘lmagan yo‘l to‘shamalari, qo‘shimcha qatlamlar va yo‘l cheti tasmalari hamda to‘shamalar uchun materiallar. Ushbu ma’ruzada shu bob talablari ketma-ket ko‘rib chiqiladi; barcha raqamli qiymatlar me’yorning tegishli bandi yoki jadvali bilan keltiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga to‘shama turlari va ularni tanlash mezonlarini, qattiq va qattiq bo‘lmagan to‘shamalarni hisoblash tamoyillarini, qatlamlarning eng kam qalinliklarini, muzlashga qarshi va drenaj qatlamlarini, materiallarga qo‘yiladigan talablarni hamda qoplamaning g‘adir-budurligi bo‘yicha me’yoriy talablarni tushuntirish va ulardan amaliy loyihalashda foydalanish ko‘nikmasini shakllantirishdir.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruza «Avtomobil yo‘llarining yo‘l poyini loyihalash» mavzusining davomi hisoblanadi: yo‘l poyi va to‘shama me’yor bo‘yicha yagona tizim sifatida ishlaydi, shuning uchun to‘shamaning muzlashga chidamliligini tekshirishda yo‘l poyining ishchi qatlami bo‘yicha talablarga havolalar uchraydi. Ma’ruza oxiridagi nazorat savollari mavzuni mustaqil takrorlash uchun mo‘ljallangan.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l to‘shamasiga qo‘yiladigan asosiy talablar va uning turlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorga ko‘ra yo‘l transport inshooti sifatidagi talablarga, uning to‘shamasi esa umumiy talablarga javob berishi kerak; aynan shu talablar to‘shamani loyihalashni belgilaydi hamda qoplama yuzasining tekisligi va g‘adir-budurligini ta’minlaydi [[r|305-band]]. Qoplamaning yeyilish qatlami to‘shamaning umumiy qalinligini hisoblashda unga qo‘shib hisoblanadi [[r|306-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘shama va qoplama turini tanlashda quyidagilar hisobga olinadi [[r|307-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "transport-foydalanish talablari;",
+    "yo‘l toifasi;",
+    "harakat jadalligi va tarkibi;",
+    "hududning iqlim sharoitlari;",
+    "muhandislik-geologik sharoitlar;",
+    "sanitariya-gigiyena talablari."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘shama bir yoki bir nechta qatlamdan iborat bo‘lishi mumkin [[r|308-band]]. Yuklarga qarshilik ko‘rsatish xususiyati va iqlim ta’siriga munosabatiga ko‘ra to‘shamalar ikki guruhga bo‘linadi: **qattiq** va **qattiq bo‘lmagan** to‘shamalar [[r|309-band]]. To‘shama turlari, qoplamaning asosiy ko‘rinishlari va ularni qo‘llash sohasi me’yorning 40-jadvalida berilgan [[r|310-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yo‘l to‘shamasi turlari va qoplamalarning asosiy ko‘rinishlari (40-jadval asosida, qisqartirilgan)",
+   "head": [
+    "To‘shama turi",
+    "Qoplamaning asosiy ko‘rinishlari"
+   ],
+   "rows": [
+    [
+     "Mukammal (kapital)",
+     "quyma sement-beton; temir-beton yoki armobeton va yig‘ma beton; asfaltbeton, chaqiq tosh-mastikali va dispers mustahkamlangan asfaltbeton"
+    ],
+    [
+     "Yengillashtirilgan",
+     "asfaltbeton; bog‘lovchilar bilan ishlov berilgan chaqiq tosh, shag‘al va qumli materiallar"
+    ],
+    [
+     "O‘tuvchi",
+     "chaqiq tosh va chaqiq toshli shag‘al; bog‘lovchilar bilan ishlov berilgan gruntlar va mustahkamligi kam materiallar"
+    ],
+    [
+     "Oddiy",
+     "qo‘shimchalar bilan mustahkamlangan yoki yaxshilangan gruntlar"
+    ]
+   ],
+   "src": "r|310-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Mukammal to‘shamalar I–IV va Ic–IIIc toifali yo‘llarda qo‘llaniladi [[r|310-band]]. Yengillashtirilgan, o‘tuvchi va oddiy to‘shamalar esa past toifali yo‘llarda hamda yo‘llarni ikki bosqichli qurishning birinchi bosqichida qo‘llaniladi; har bir tur uchun tegishli bandlar 40-jadvalda ko‘rsatilgan [[r|310-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "To‘shamaning umumiy qalinligi va alohida qatlamlarining qalinligi butun konstruksiyaning mustahkamligi va muzlashga chidamliligini ta’minlashi kerak [[r|311-band]]. Demak, qalinlik ikki mezon bo‘yicha — mustahkamlik hisobi va muzlashga chidamlilik tekshiruvi bo‘yicha aniqlanadi va kattasi qabul qilinadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Amaliy nuqtai nazardan to‘shama tanlash bir nechta variantni solishtirishni talab qiladi: bir xil mustahkamlikka turli materiallar va qatlamlar kombinatsiyasi bilan erishish mumkin. Me’yor turni tanlashda sanitariya-gigiyena talablarini ham alohida omil sifatida ko‘rsatadi [[r|307-band]] — bu aholi punktlari yaqinida chang va shovqin hosil qilmaydigan qoplamalarni afzal ko‘rishni anglatadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Hisobiy yuk va harakatni hisobiy yukka keltirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘shamani mustahkamlikka hisoblash uchun har ikki yo‘nalishdagi harakat istiqboldagi jadallik asosida eng ko‘p yuklangan qatnov tasmasidagi ekvivalent hisobiy yukka keltiriladi [[r|312-band]]. Yengil avtomobillardan tashqari barcha transport vositalari hisobiy yukka keltiriladi [[r|313-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Juda og‘ir yuklarni hisobiy yukka keltirish faqat IV toifali yo‘llarda va faqat ikki shart bir vaqtda bajarilganda ruxsat etiladi: keltirilgan yuk hisobiy yukdan **20 foizdan** ortiq bo‘lmasligi va bunday transport vositalarining ulushi **5 foizdan** oshmasligi kerak [[r|314-band]]. Ko‘p tasmali yo‘llarda butun qatnov qismi eng katta hisobiy yuk uchun loyihalanadi [[r|315-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Harakatni hisobiy yukka keltirish qoidalari",
+   "head": [
+    "Qoida",
+    "Me’yoriy talab"
+   ],
+   "rows": [
+    [
+     "Hisob qaysi tasma uchun bajariladi",
+     "eng ko‘p yuklangan qatnov tasmasi, istiqboldagi jadallik bo‘yicha"
+    ],
+    [
+     "Qaysi transport hisobga olinadi",
+     "yengil avtomobillardan tashqari barchasi"
+    ],
+    [
+     "Juda og‘ir yukni keltirishga ruxsat",
+     "faqat IV toifa; ortiqcha yuk ≤ 20 %; ulushi ≤ 5 %"
+    ],
+    [
+     "Ko‘p tasmali yo‘l",
+     "butun qatnov qismi eng katta hisobiy yukka"
+    ]
+   ],
+   "src": "r|314-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** IV toifali yo‘lda og‘ir transport vositasining keltirilgan yuki hisobiy yukdan 15 foizga ortiq, bunday vositalarning harakat oqimidagi ulushi esa 4 foiz. Ikkala shart (ortiqcha yuk 20 foizdan, ulush 5 foizdan oshmaydi) bajariladi, shuning uchun bu vositalarni hisobiy yukka keltirish mumkin [[r|314-band]]. Agar ulush 7 foiz bo‘lsa, shart buziladi va to‘shama og‘irroq hisobiy yukka loyihalanishi kerak bo‘ladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bu qoidaning mazmuni shundaki, kam sonli og‘ir vositalar ta’siri hisobiy yukka keltirish orqali «yoyib» hisobga olinadi, lekin ular ko‘payib ketsa yoki yuk juda katta bo‘lsa, bu usul to‘shamaning tez buzilishiga olib kelishi mumkin. Shu bois me’yor ruxsatni faqat eng past jadallikli IV toifa bilan cheklaydi [[r|314-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qattiq to‘shamalar: sement-beton qoplamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qattiq to‘shamalarga quyidagilar kiradi [[r|316-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "quyma sement-beton qoplamalar;",
+    "sement-beton asosdagi asfaltbeton qoplamalar;",
+    "temir-beton, armobeton yoki beton plitalardan yig‘ma qoplamalar."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Beton qoplama qalinligi asos turiga qarab hisoblanadi, lekin 41-jadvalda keltirilgan qiymatlardan kam bo‘lmasligi kerak [[r|317-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Beton qoplamaning eng kichik qalinligi, cm (41-jadval)",
+   "head": [
+    "Asos turi",
+    "I",
+    "II",
+    "III",
+    "IV, Ic–IIIc"
+   ],
+   "rows": [
+    [
+     "Beton, tosh materiallardan va noorganik bog‘lovchilar bilan ishlov berilgan gruntlardan",
+     "26",
+     "25–26",
+     "19–20",
+     "17–19"
+    ],
+    [
+     "Chaqiq tosh va chaqiq tosh qo‘shilgan shag‘al",
+     "–",
+     "–",
+     "21*",
+     "20*"
+    ]
+   ],
+   "src": "r|317-band",
+   "k": 1
+  },
+  {
+   "t": "note",
+   "x": "41-jadval izohlariga ko‘ra kichik qiymatlar harakat jadalligi kam bo‘lgan yo‘llarda qabul qilinadi; «*» belgili qiymatlarga tegishli texnik-iqtisodiy asoslanganda yo‘l qo‘yiladi [[r|317-band]].",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Choklar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sement-beton qoplamada ko‘ndalang va bo‘ylama choklar loyihalanadi; ko‘ndalang choklar kengayish, siqilish va ishchi choklarga bo‘linadi, bo‘ylama va ko‘ndalang choklar to‘g‘ri burchak ostida kesishadi [[r|318-band]]. Ko‘ndalang choklar orasidagi masofa I, II, III, Ic, IIc toifali yo‘llarda **5 m**, IIIc va IV toifali yo‘llarda **4 m** qilib olinadi; qoplama kengligi **4,5 m** dan ortiq bo‘lsa, bo‘ylama chok qilinadi; I, II, III, Ic, IIc toifali yo‘llarda deformatsiya choklariga shtirlar o‘rnatiladi [[r|319-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Sement-beton qoplamadagi choklarni joylashtirish sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" width=\"640\" height=\"250\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"640\" height=\"250\" fill=\"#fff\"/><rect x=\"40\" y=\"50\" width=\"520\" height=\"120\" fill=\"#e6e6e6\" stroke=\"#444\"/><line x1=\"40\" y1=\"110\" x2=\"560\" y2=\"110\" stroke=\"#c0392b\" stroke-width=\"2\" stroke-dasharray=\"8 4\"/><line x1=\"144\" y1=\"50\" x2=\"144\" y2=\"170\" stroke=\"#2b6ca3\" stroke-width=\"2\"/><line x1=\"248\" y1=\"50\" x2=\"248\" y2=\"170\" stroke=\"#2b6ca3\" stroke-width=\"2\"/><line x1=\"352\" y1=\"50\" x2=\"352\" y2=\"170\" stroke=\"#2b6ca3\" stroke-width=\"2\"/><line x1=\"456\" y1=\"50\" x2=\"456\" y2=\"170\" stroke=\"#2b6ca3\" stroke-width=\"2\"/><line x1=\"40\" y1=\"190\" x2=\"144\" y2=\"190\" stroke=\"#2b6ca3\"/><line x1=\"40\" y1=\"184\" x2=\"40\" y2=\"196\" stroke=\"#2b6ca3\"/><line x1=\"144\" y1=\"184\" x2=\"144\" y2=\"196\" stroke=\"#2b6ca3\"/><text x=\"44\" y=\"208\" fill=\"#2b6ca3\">5 m (I–III, Ic, IIc)</text><text x=\"44\" y=\"224\" fill=\"#2b6ca3\">4 m (IIIc, IV)</text><text x=\"300\" y=\"104\" fill=\"#c0392b\">bo‘ylama chok</text><text x=\"300\" y=\"132\" fill=\"#c0392b\">(kenglik 4,5 m dan ortiq bo‘lsa)</text><text x=\"150\" y=\"40\" fill=\"#2b6ca3\">ko‘ndalang choklar (bo‘ylama chokka to‘g‘ri burchak ostida)</text><line x1=\"580\" y1=\"50\" x2=\"580\" y2=\"170\" stroke=\"#444\"/><text x=\"586\" y=\"114\">B</text></svg>",
+   "src": "r|319-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asosi B12,5 va undan yuqori sinfli hamda M150 va undan yuqori markali betondan bo‘lgan asoslarda bo‘ylama va ko‘ndalang siqilish-cho‘zilish choklari qilinadi [[r|323-band]]. Beton qoplama va asos orasiga zichligi **450 g/m²** dan kam bo‘lmagan polipropilen tolali noto‘qima geotekstil yotqiziladi [[r|324-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Beton sinflari va sovuqqa chidamlilik markalari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Sement-beton qoplamalar va asoslar uchun GOST 26633-2015 bo‘yicha og‘ir va mayda donali beton qo‘llaniladi va u 43-jadval talablariga javob berishi kerak; asoslar uchun O‘z DSt 3074-16 bo‘yicha zichlab yotqiziladigan betondan foydalanishga ruxsat beriladi [[r|356-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Qoplama va asos betonining eng kichik sinflari (43-jadval)",
+   "head": [
+    "Yo‘l toifasi",
+    "Qo‘llanishi",
+    "Egilishdagi cho‘zilish sinfi, Btb",
+    "Siqilish sinfi, B"
+   ],
+   "rows": [
+    [
+     "I, II",
+     "qoplama",
+     "4,0",
+     "B30"
+    ],
+    [
+     "III",
+     "qoplama",
+     "3,6",
+     "B27,5"
+    ],
+    [
+     "IV, Ic–IIIc",
+     "qoplama",
+     "3,2",
+     "B25"
+    ],
+    [
+     "I–IV, Ic–IIIc",
+     "asos",
+     "1,2",
+     "–"
+    ]
+   ],
+   "src": "r|356-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Sovuqqa chidamlilik bo‘yicha eng kichik marka eng sovuq oyning o‘rtacha haroratiga bog‘liq: I va II toifali yo‘llarning qoplama betoni uchun F100, F150 va F200, barcha toifadagi asos betoni uchun F25 va F50 markalari belgilangan; eng sovuq oyning o‘rtacha harorati ShNQ 2.01.01-22 bo‘yicha olinadi [[r|356-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** II toifali yo‘lda qatnov qismi kengligi 7,5 m bo‘lgan quyma sement-beton qoplama loyihalanmoqda. Kenglik 4,5 m dan katta bo‘lgani uchun bo‘ylama chok qilinadi; ko‘ndalang choklar har 5 m da joylashtiriladi va deformatsiya choklariga shtirlar o‘rnatiladi [[r|319-band]]. Asos betondan bo‘lsa, qoplama qalinligi 41-jadvalga ko‘ra 25–26 cm dan kam olinmaydi [[r|317-band]], qoplama betoni esa kamida B30 siqilish sinfiga ega bo‘lishi kerak [[r|356-band]].",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Asfaltbeton qoplamali qattiq to‘shamalar va yig‘ma plitali qoplamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asfaltbeton qoplamaning yorilishiga qarshi turishi uchun harakat jadalligi sutkasiga **10000** keltirilgan donadan katta bo‘lganda beton asos va asfaltbeton qalinligi hisoblab aniqlanadi. Mavjud beton ustiga asfaltbeton yotqizilganda ko‘ndalang va bo‘ylama choklar loyihalanadi; choklar kengligi siqilish choklari uchun **15 mm**, kengayish choklari uchun **20 mm**, bo‘ylama choklar uchun **10 mm** [[r|321-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asfaltbeton qoplamali qattiq to‘shamalarda yoriqlar hosil bo‘lishini sekinlashtirish uchun geosintetik armaturalovchi materiallar — georeshyotkalar va geokompozitlar qo‘llanishi mumkin; ularning katak o‘lchami **40×40 mm** dan oshmasligi kerak [[r|322-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Beton asosdagi asfaltbeton qoplama: asosiy raqamli talablar",
+   "head": [
+    "Ko‘rsatkich",
+    "Qiymat"
+   ],
+   "rows": [
+    [
+     "Beton asos va asfaltbeton qalinligi hisoblanadigan jadallik",
+     "10000 keltirilgan dona/sutkadan katta"
+    ],
+    [
+     "Siqilish chokining kengligi",
+     "15 mm"
+    ],
+    [
+     "Kengayish chokining kengligi",
+     "20 mm"
+    ],
+    [
+     "Bo‘ylama chokning kengligi",
+     "10 mm"
+    ],
+    [
+     "Geosintetik to‘r katagi",
+     "40×40 mm dan oshmaydi"
+    ]
+   ],
+   "src": "r|321-band",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Yig‘ma plitali qoplamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yig‘ma temir-beton plitali qoplamalar iqlim sharoiti murakkab yoki yo‘l poyining barqarorligini ta’minlash qiyin bo‘lgan joylarda, masalan, baland ko‘tarmalarda loyihalanadi [[r|320-band]]. Teng mustahkamlikdagi muqobil konstruksiya uchun mahalliy materiallar bo‘lmagan joylarda ular texnik-iqtisodiy asoslash bilan qabul qilinadi [[r|325-band]]. Yig‘ma plitalar o‘z og‘irligi, g‘ildirak yuki va ko‘tarish yuklariga yoriq hosil bo‘lmasligi sharti bilan hisoblanadi [[r|326-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "IIIc va IV toifali yo‘llarda yig‘ma qoplama ostidagi asos qumdan bo‘lsa, geotekstil qatlamlar qoplamaning har ikki tomonidan **0,5 m** ga, ko‘ndalang choklardan esa qiyaliklar tomon **0,75 m** ga chiqarib yotqiziladi [[r|327-band]]. Kengligi **1,5 m** dan katta plitalarda choklar va qoplama chetlari ostiga kengligi kamida **0,75 m** bo‘lgan tasmalar yotqiziladi; asoslanganda bunday konstruksiya III toifali yo‘llarda ham loyihalanishi mumkin [[r|328-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "I–III va Ic–IIc toifali yo‘llarda balandligi **3 m** dan ortiq tosh to‘kmali ko‘tarmalarda, temir yo‘l ustidan o‘tuvchi yo‘l o‘tkazgichlar oldidagi **200 m** uchastkada hamda notekis cho‘kish kutiladigan joylarda armaturali (to‘r bilan armaturalangan) sement-beton qoplamalar loyihalanadi [[r|329-band]].",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Qattiq to‘shamalarni hisoblash tamoyillari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Quyma sement-beton qoplama qalinligi transport vositalarining umumiy yuki, uning takrorlanishi va harorat ta’siri bo‘yicha hisoblanadi [[r|330-band]]. Qattiq asos qalinligi har bir qatlam uchun chegaraviy muvozanat (siljish) sharti bo‘yicha tekshiriladi; III va IV toifali yo‘llarda qattiq to‘shamalar elastiklik chegarasidan tashqarida ishlashi mumkin va ular uchun asosni siljishga tekshirish talab qilinmaydi [[r|331-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Asos qalinligi ikki davr uchun alohida hisoblanadi — qurilish davri (qurilish transporti yuki) va foydalanish davri uchun, va ikki natijadan kattasi qabul qilinadi [[r|332-band]]. Bu talab ayniqsa og‘ir qurilish texnikasi asos ustidan uzoq vaqt harakatlanadigan holatlar uchun muhim.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Sement-beton asosdagi asfaltbeton qoplama ikki shart bo‘yicha tekshiriladi: eng sovuq oyda asfaltbetonning yoriqqa chidamliligi va takroriy yuklar ta’sirida qoplama hamda asosning toliqish mustahkamligi [[r|333-band]]. Bundan tashqari, asfaltbeton qoplama va sement-beton asos asfaltbetonning elastiklik moduli eng kichik bo‘ladigan issiq yoz oylari uchun ham tekshiriladi [[r|334-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Qattiq to‘shamalarni hisoblash shartlari",
+   "head": [
+    "Element",
+    "Hisob yoki tekshiruv sharti"
+   ],
+   "rows": [
+    [
+     "Quyma sement-beton qoplama",
+     "umumiy yuk, uning takrorlanishi va harorat"
+    ],
+    [
+     "Qattiq asos",
+     "har bir qatlam bo‘yicha chegaraviy muvozanat (siljish); III–IV toifada talab qilinmaydi"
+    ],
+    [
+     "Asos qalinligi",
+     "qurilish va foydalanish davrlari uchun, kattasi qabul qilinadi"
+    ],
+    [
+     "Beton asosdagi asfaltbeton",
+     "eng sovuq oyda yoriqqa chidamlilik; takroriy yukda toliqish"
+    ],
+    [
+     "Asfaltbeton va beton asos",
+     "issiq yoz oylari (asfaltbeton moduli eng kichik)"
+    ]
+   ],
+   "src": "r|333-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘rinib turibdiki, me’yor qattiq to‘shamani bir vaqtning o‘zida mexanik (yuk va uning takrorlanishi) hamda harorat ta’siriga tekshirishni talab qiladi. Qishda asfaltbeton mo‘rt bo‘lib, beton asosdagi choklar ustida yoriq paydo bo‘lishi mumkin, yozda esa uning bikrligi pasayib, yuk asosga ko‘proq uzatiladi — shu sababli ikki mavsum alohida tekshiriladi [[r|333-band]] [[r|334-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qattiq bo‘lmagan to‘shamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I va II toifali yo‘llarda qattiq bo‘lmagan to‘shamalar qoldiq deformatsiyalar birinchi kapital ta’mir yoki rekonstruksiyagacha buzilishga olib kelmaydigan qilib loyihalanadi [[r|335-band]]. III–IV toifali va iqtisodiy yo‘llarda esa to‘planadigan qoldiq deformatsiyalar hisobga olinadi va qatnov qismi ruxsat etilgan tekislik darajasiga loyihalanadi [[r|336-band]]. IV toifali yo‘llarda qurilish xarajatlarini kamaytirish uchun to‘shamalarni mavsumiy yuk cheklovlarini (zaif mavsumda og‘ir transport va harakatni cheklash) hisobga olgan holda loyihalashga yo‘l qo‘yiladi [[r|337-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qattiq bo‘lmagan to‘shamali qatnov tasmalari qisqa muddatli takroriy yuklar ta’siriga mustahkamlikka tekshiriladi; yuk ta’siri davomiyligi **0,1 s** deb qabul qilinadi va shu davomiylikka mos elastiklik moduli olinadi [[r|338-band]]. To‘xtash joylari va yo‘l chetlari to‘shamalari kamida **10 min** davom etadigan uzoq muddatli yukka, yukning qaytarilishini hisobga olmasdan tekshiriladi [[r|339-band]]. Jamoat transporti bekatlari, kesishmalar va temir yo‘l kesishmalariga yaqinlashish joylaridagi to‘shamalar ham qisqa muddatli takroriy, ham uzoq muddatli yukka tekshiriladi va mustahkam konstruksiyalar qabul qilinadi [[r|340-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qisqa muddatli yukda qattiq bo‘lmagan to‘shama uchta mustahkamlik mezoni bo‘yicha tekshiriladi [[r|341-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ol",
+   "x": [
+    "butun konstruksiyaning elastik egilishi;",
+    "grunt va bog‘lanmagan (sochiluvchan) qatlamlardagi siljish;",
+    "bog‘lovchi bilan ishlov berilgan tosh va grunt qatlamlaridagi egilishdagi cho‘zilish."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzoq muddatli yukda bog‘lanmagan qatlamlar siljishga tekshiriladi [[r|341-band]]. Hisobda ko‘p qatlamli elastik tizim nazariyasi qo‘llaniladi va qatlamlar orasidagi bog‘lanishning eng noqulay holati qabul qilinadi; ikki va uch qatlamli hisob modellaridan foydalanishga ruxsat beriladi [[r|342-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Mustahkamlik hisobi natijasidan qat’i nazar, zichlangan qatlamlarning qalinligi 42-jadvalda keltirilgan qiymatlardan kam bo‘lmasligi kerak [[r|343-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Zichlangan holatdagi qatlamlarning eng kichik qalinligi, cm (42-jadval)",
+   "head": [
+    "Qoplama yoki qatlam materiali",
+    "Qalinlik, cm"
+   ],
+   "rows": [
+    [
+     "Yirik donali asfaltbeton",
+     "7"
+    ],
+    [
+     "Mayda donali asfaltbeton",
+     "4"
+    ],
+    [
+     "Qumli asfaltbeton",
+     "3"
+    ],
+    [
+     "Bosib zichlanadigan beton",
+     "15"
+    ],
+    [
+     "Organik bog‘lovchilar bilan ishlov berilgan chaqiq tosh (shag‘al)",
+     "8"
+    ],
+    [
+     "Organik bog‘lovchilar bilan singdirish usulida ishlov berilgan chaqiq tosh",
+     "8"
+    ],
+    [
+     "Bog‘lovchisiz chaqiq tosh va shag‘al — qumli asosda",
+     "15"
+    ],
+    [
+     "Bog‘lovchisiz chaqiq tosh va shag‘al — mustahkam asosda (tosh yoki mustahkamlangan grunt)",
+     "8"
+    ],
+    [
+     "Organik yoki noorganik bog‘lovchilar bilan ishlov berilgan materiallar va gruntlar",
+     "10"
+    ]
+   ],
+   "src": "r|343-band",
+   "k": 1
+  },
+  {
+   "t": "note",
+   "x": "42-jadval izohlari: konstruktiv qatlam qalinligi har qanday mineral qatlamdagi eng yirik tosh o‘lchamidan kamida 1,5 marta katta bo‘lishi kerak; gil va qumoq gruntlar ustiga yotqiziladigan tosh materiallar ostida qalinligi kamida 10 cm bo‘lgan qum, shag‘al, mustahkamlangan grunt yoki boshqa suvga chidamli qatlam qilinadi [[r|343-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Qattiq bo‘lmagan to‘shama qatlamlarining eng kichik qalinliklari (42-jadval), cm",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"640\" height=\"260\" fill=\"#fff\"/><line x1=\"220\" y1=\"20\" x2=\"220\" y2=\"230\" stroke=\"#444\"/><rect x=\"220\" y=\"28\" width=\"98\" height=\"18\" fill=\"#555\"/><text x=\"10\" y=\"42\">Yirik donali asfaltbeton</text><text x=\"324\" y=\"42\">7</text><rect x=\"220\" y=\"54\" width=\"56\" height=\"18\" fill=\"#555\"/><text x=\"10\" y=\"68\">Mayda donali asfaltbeton</text><text x=\"282\" y=\"68\">4</text><rect x=\"220\" y=\"80\" width=\"42\" height=\"18\" fill=\"#555\"/><text x=\"10\" y=\"94\">Qumli asfaltbeton</text><text x=\"268\" y=\"94\">3</text><rect x=\"220\" y=\"106\" width=\"210\" height=\"18\" fill=\"#7a5c2e\"/><text x=\"10\" y=\"120\">Bosib zichlanadigan beton</text><text x=\"436\" y=\"120\">15</text><rect x=\"220\" y=\"132\" width=\"112\" height=\"18\" fill=\"#2b6ca3\"/><text x=\"10\" y=\"146\">Organik bog‘l. chaqiq tosh</text><text x=\"338\" y=\"146\">8</text><rect x=\"220\" y=\"158\" width=\"210\" height=\"18\" fill=\"#b08d57\"/><text x=\"10\" y=\"172\">Chaqiq tosh — qumli asosda</text><text x=\"436\" y=\"172\">15</text><rect x=\"220\" y=\"184\" width=\"112\" height=\"18\" fill=\"#b08d57\"/><text x=\"10\" y=\"198\">Chaqiq tosh — mustahkam asosda</text><text x=\"338\" y=\"198\">8</text><rect x=\"220\" y=\"210\" width=\"140\" height=\"18\" fill=\"#6a8f3a\"/><text x=\"10\" y=\"224\">Bog‘lovchili materiallar, gruntlar</text><text x=\"366\" y=\"224\">10</text></svg>",
+   "src": "r|343-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Mustahkamlik hisobi bo‘yicha mayda donali asfaltbetonning ustki qatlami uchun 3 cm qalinlik yetarli chiqdi. Biroq 42-jadvalga ko‘ra bu material uchun eng kichik qalinlik 4 cm, shuning uchun loyihada kamida 4 cm qabul qilinadi [[r|343-band]]. Xuddi shunday, qumli asos ustidagi bog‘lovchisiz chaqiq tosh qatlami hisob natijasidan qat’i nazar 15 cm dan yupqa olinmaydi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "k": 3,
+   "x": "**Misol.** Asos qatlami 40–70 mm li asosiy fraksiyali chaqiq toshdan loyihalanmoqda. 42-jadval izohiga ko‘ra konstruktiv qatlam qalinligi eng yirik tosh o‘lchamidan kamida 1,5 marta katta bo‘lishi kerak: 1,5 × 70 mm = 105 mm. Agar qatlam qumli asos ustida bo‘lsa, jadval bo‘yicha bog‘lovchisiz chaqiq tosh uchun eng kichik qalinlik 15 cm bo‘lgani sababli, ikki talabdan kattasi — 15 cm qabul qilinadi [[r|343-band]]. Agar bu qatlam gil yoki qumoq grunt ustiga yotqizilsa, uning ostida qalinligi kamida 10 cm bo‘lgan suvga chidamli qatlam ham ko‘zda tutiladi [[r|343-band]]."
+  },
+  {
+   "t": "p",
+   "x": "Qoldiq deformatsiyalarga bo‘lgan yondashuvdagi farq yo‘l toifasining iqtisodiy ma’nosini aks ettiradi: yuqori toifali yo‘llarda to‘shama kapital ta’mirgacha buzilmasdan ishlashi kerak [[r|335-band]], past toifalarda esa ma’lum darajadagi notekislikka yo‘l qo‘yilib, qurilish arzonlashtiriladi [[r|336-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Muzlashga qarshi, issiqlik izolyatsiyalovchi va drenaj qatlamlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Mavsumiy muzlaydigan gruntlarda mustahkamlikdan tashqari yo‘l poyi va to‘shamaning muzlashga yetarli chidamliligini ta’minlovchi ko‘pchishga qarshi choralar ko‘riladi [[r|344-band]]. Quyidagi hollarda ko‘pchishga qarshi choralar talab qilinmaydi [[r|345-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "muzlash chuqurligi **0,6 m** dan kam bo‘lgan tumanlarda;",
+    "yo‘l poyining ishchi qatlami me’yorning 229–235-bandlari talablariga javob berganda;",
+    "mustahkamlik bo‘yicha talab qilinadigan to‘shama qalinligi muzlash chuqurligining **2/3** qismidan oshganda."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "345-band shartlariga javob bermaydigan qatnov qismlarida ko‘pchishga qarshi choralar 251–252-bandlarga muvofiq ko‘riladi [[r|346-band]]. Issiqlik izolyatsiyalovchi qatlam qalinligi issiqlik-texnik hisob bilan — muzlashning to‘liq oldini olish yoki muzlash chuqurligini ruxsat etilgan chegarada saqlash sharti bilan — aniqlanadi [[r|347-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Ko‘pchishga qarshi choralar zarurligini aniqlash tartibi (345-band)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" width=\"640\" height=\"260\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"640\" height=\"260\" fill=\"#fff\"/><rect x=\"20\" y=\"20\" width=\"250\" height=\"40\" fill=\"#eef3f8\" stroke=\"#2b6ca3\"/><text x=\"30\" y=\"45\">Muzlash chuqurligi 0,6 m dan kammi?</text><rect x=\"20\" y=\"90\" width=\"250\" height=\"40\" fill=\"#eef3f8\" stroke=\"#2b6ca3\"/><text x=\"30\" y=\"108\">Ishchi qatlam 229–235-bandlarga</text><text x=\"30\" y=\"123\">javob beradimi?</text><rect x=\"20\" y=\"160\" width=\"250\" height=\"40\" fill=\"#eef3f8\" stroke=\"#2b6ca3\"/><text x=\"30\" y=\"178\">To‘shama qalinligi muzlash</text><text x=\"30\" y=\"193\">chuqurligining 2/3 qismidan oshadimi?</text><line x1=\"145\" y1=\"60\" x2=\"145\" y2=\"90\" stroke=\"#444\"/><line x1=\"145\" y1=\"130\" x2=\"145\" y2=\"160\" stroke=\"#444\"/><text x=\"152\" y=\"80\">yo‘q</text><text x=\"152\" y=\"150\">yo‘q</text><line x1=\"270\" y1=\"40\" x2=\"380\" y2=\"110\" stroke=\"#444\"/><line x1=\"270\" y1=\"110\" x2=\"380\" y2=\"110\" stroke=\"#444\"/><line x1=\"270\" y1=\"180\" x2=\"380\" y2=\"110\" stroke=\"#444\"/><text x=\"300\" y=\"70\">ha</text><text x=\"310\" y=\"104\">ha</text><text x=\"300\" y=\"160\">ha</text><rect x=\"380\" y=\"90\" width=\"240\" height=\"40\" fill=\"#e9f5e1\" stroke=\"#6a8f3a\"/><text x=\"390\" y=\"115\">Choralar talab qilinmaydi</text><line x1=\"145\" y1=\"200\" x2=\"145\" y2=\"225\" stroke=\"#444\"/><text x=\"152\" y=\"218\">yo‘q</text><rect x=\"20\" y=\"225\" width=\"420\" height=\"28\" fill=\"#fbeaea\" stroke=\"#c0392b\"/><text x=\"30\" y=\"244\">Choralar 251–252-bandlar bo‘yicha (346-band)</text></svg>",
+   "src": "r|345-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Gil, lyoss va changsimon qumli yo‘l poyilarida ishchi qatlam namlanishning 3-sxemasi bo‘yicha loyihalanadi; donador (g‘ovak) asoslar va qo‘shimcha qatlamlar ostida drenaj qurilmali suv yutuvchi qatlam ko‘zda tutiladi [[r|348-band]]. Asos yoki qo‘shimcha qatlamlar bog‘lovchi bilan ishlov berilgan grunt yoki toshdan bo‘lganda ham ularni quritish uchun suv yutuvchi qatlam kerak bo‘ladi [[r|349-band]]. Drenaj qatlamining qalinligi, filtrlash koeffitsiyenti va donadorlik tarkibi suv kelishi, uni chetlatish usuli va suv omillari bo‘yicha hisoblanadi [[r|350-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Muzlash chuqurligi 0,9 m bo‘lgan hududda mustahkamlik hisobi bo‘yicha to‘shama qalinligi 0,65 m chiqdi. Muzlash chuqurligining 2/3 qismi 0,6 m; to‘shama qalinligi undan katta, demak 345-bandning uchinchi shartiga ko‘ra ko‘pchishga qarshi qo‘shimcha choralar talab qilinmaydi [[r|345-band]]. Agar to‘shama qalinligi 0,5 m bo‘lganda va ishchi qatlam 229–235-bandlarga javob bermaganda, 251–252-bandlar bo‘yicha choralar ko‘rilishi kerak bo‘lardi [[r|346-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Drenaj va muzlashdan himoya qatlamlarining materiallariga qo‘yiladigan talablar ham raqamli: qo‘shimcha asos qatlamlaridagi aralashmalarning filtrlash koeffitsiyenti kamida **1 m/sutka** [[r|377-band]], muzlashdan himoya qatlamlariniki esa kamida **0,2 m/soat** bo‘lishi kerak [[r|380-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l chetlarini mustahkamlash va ajratuvchi tasmalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l chetlarining to‘shamalari harakat jadalligining kamida **1/3** qismiga yoki tez to‘planadigan qoldiq deformatsiyani istisno etadigan boshqa yukka tekshiriladi [[r|351-band]]. Yo‘l chetining mustahkamlangan tasmasi (**0,5–0,75 m**) va to‘xtash tasmasi (**2,5 m**) qatnov qismidan rangi bilan ajralib turadigan sement-beton yoki asfaltbeton qoplama bilan yoxud bog‘lovchi bilan ishlov berilgan mahalliy tosh materiallari bilan, asosan **25–45 mm** li yirik chaqiq tosh qo‘llab mustahkamlanadi [[r|352-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l chetining qolgan yuzasi chaqiq tosh, shag‘al, shlak yoki boshqa mahalliy sochiluvchan materiallar bilan mustahkamlanadi; material harakat, yo‘l poyi va iqlim sharoitiga qarab tanlanadi [[r|353-band]]. Bo‘ylama nishabligi **30 ‰** dan ortiq, ko‘tarma balandligi **4,0 m** dan yuqori bo‘lgan uchastkalarda hamda botiq egri chiziqlarda yo‘l cheti va ko‘tarma qiyaliklarida suvni yig‘ib chetlatuvchi bo‘ylama novlar yoki boshqa inshootlar qilinadi [[r|354-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ajratuvchi tasmalar qatnov qismlariga tutashtiriladi; ajratuvchi tasmaning qolgan qismiga maysa ekiladi, butalar esa qatnov qismi chetidan kamida **1,75 m** masofada o‘tqaziladi [[r|355-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Yo‘l cheti elementlari (sxema, me’yoriy o‘lchamlar bilan)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 220\" width=\"640\" height=\"220\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"640\" height=\"220\" fill=\"#fff\"/><rect x=\"20\" y=\"100\" width=\"260\" height=\"20\" fill=\"#555\"/><text x=\"100\" y=\"92\">qatnov qismi</text><rect x=\"280\" y=\"100\" width=\"50\" height=\"20\" fill=\"#c9a227\"/><rect x=\"330\" y=\"100\" width=\"170\" height=\"20\" fill=\"#999\"/><polygon points=\"500,100 600,100 620,180 500,180\" fill=\"#efe4cf\" stroke=\"#7a5c2e\"/><rect x=\"500\" y=\"100\" width=\"70\" height=\"20\" fill=\"#d9c49a\"/><line x1=\"280\" y1=\"140\" x2=\"330\" y2=\"140\" stroke=\"#c0392b\"/><line x1=\"280\" y1=\"134\" x2=\"280\" y2=\"146\" stroke=\"#c0392b\"/><line x1=\"330\" y1=\"134\" x2=\"330\" y2=\"146\" stroke=\"#c0392b\"/><text x=\"262\" y=\"160\" fill=\"#c0392b\">0,5–0,75 m</text><text x=\"250\" y=\"176\" fill=\"#c0392b\">mustahkamlangan tasma</text><line x1=\"330\" y1=\"60\" x2=\"500\" y2=\"60\" stroke=\"#2b6ca3\"/><line x1=\"330\" y1=\"54\" x2=\"330\" y2=\"66\" stroke=\"#2b6ca3\"/><line x1=\"500\" y1=\"54\" x2=\"500\" y2=\"66\" stroke=\"#2b6ca3\"/><text x=\"370\" y=\"52\" fill=\"#2b6ca3\">to‘xtash tasmasi 2,5 m</text><text x=\"505\" y=\"96\">qolgan qism:</text><text x=\"505\" y=\"200\">chaqiq tosh, shag‘al</text></svg>",
+   "src": "r|352-band",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l to‘shamalari uchun materiallar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asfaltbeton aralashmalar va organik bog‘lovchi bilan ishlov berilgan tosh materiallar qoplamalar uchun 43- va 44-jadvallar bo‘yicha qabul qilinadi [[r|357-band]], asoslar uchun esa 45-jadval bo‘yicha [[r|358-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Asfaltbeton qoplamaning ustki qatlami uchun materiallar (44-jadval asosida, qisqartirilgan)",
+   "head": [
+    "Yo‘l toifasi",
+    "Ustki qatlam materiali"
+   ],
+   "rows": [
+    [
+     "I, II",
+     "I markali A, B, G turdagi zich va o‘ta zich issiq asfaltbeton; polimer asfaltbeton; maxsus tolali va chaqiq tosh-mastikali asfaltbeton"
+    ],
+    [
+     "III va Ic–IIIc",
+     "I va II markali A, B, V, G, D turdagi zich issiq asfaltbeton; I markali Bx, Vx, Gx turdagi sovuq asfaltbeton"
+    ],
+    [
+     "IV va IVc",
+     "A, B, V, G, D turdagi zich issiq asfaltbeton; Bx, Vx, Gx, Dx turdagi sovuq asfaltbeton"
+    ]
+   ],
+   "src": "r|357-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I va II toifali yo‘llarda pastki qatlam uchun I markali g‘ovak issiq asfaltbeton aralashmalar qo‘llaniladi [[r|357-band]]. 44-jadval izohiga ko‘ra asfaltbeton GOST 9128-2013, chaqiq tosh-mastikali asfaltbeton GOST 31015-2002 yoki O‘z DSt 3610:22, maxsus tolali asfaltbeton O‘z DSt 3609:22 bo‘yicha qabul qilinadi; bir qatlamli qoplamalarda ustki qatlam materiallari ishlatiladi [[r|357-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Noorganik bog‘lovchilar bilan ishlov berilgan chaqiq tosh va qumli materiallar GOST 23558-94 va 46-jadval talablariga javob berishi kerak [[r|359-band]]. Mineral bog‘lovchilar bilan mustahkamlangan gruntlar 47-jadval bo‘yicha [[r|360-band]], ikki xil bog‘lovchi bilan mustahkamlangan gruntlar 48-jadval bo‘yicha [[r|361-band]], organik bog‘lovchilar (bitum emulsiyasi, suyuq bitum) bilan mustahkamlangan gruntlar 49-jadval bo‘yicha qabul qilinadi [[r|362-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Mineral bog‘lovchilar bilan mustahkamlangan gruntlar ko‘rsatkichlari (47-jadval)",
+   "head": [
+    "Ko‘rsatkich",
+    "I sinf",
+    "II sinf",
+    "III sinf"
+   ],
+   "rows": [
+    [
+     "Suvga to‘yingan namunaning siqilishdagi mustahkamligi, MPa",
+     "6,0–4,0",
+     "4,0–2,0",
+     "2,0–1,0"
+    ],
+    [
+     "Egilishdagi cho‘zilish mustahkamligi, MPa, kamida",
+     "1,0",
+     "0,6",
+     "0,2"
+    ],
+    [
+     "Sovuqqa chidamlilik koeffitsiyenti, kamida",
+     "0,75",
+     "0,7",
+     "0,65"
+    ]
+   ],
+   "src": "r|360-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "47-jadval izohiga ko‘ra portlandsement yoki kulli portlandsement bilan mustahkamlangan gruntlar uchun qiymatlar 28 sutkalik, sekin qotadigan bog‘lovchilar va sement-grunt qorishmalari uchun esa 90 sutkalik namunalarga tegishli [[r|360-band]]. Ikki xil bog‘lovchi bilan mustahkamlangan gruntlarda (48-jadval) siqilishdagi mustahkamlik I sinf uchun 4,0–2,5 MPa, II sinf uchun 2,5–1,5 MPa, III sinf uchun 1,5–1,0 MPa, sovuqqa chidamlilik koeffitsiyenti esa mos ravishda kamida 0,85; 0,8 va 0,7 [[r|361-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yupqa (**3–5 cm**) bitum-mineral qoplama yoki ikki qavatli sirt ishlovi loyihalanganda pastki qatlamlar uchun 50-jadval bo‘yicha mustahkamlangan gruntlar ko‘zda tutiladi [[r|363-band]]. Mustahkamlangan gruntlarning muzlash-erishga chidamliligi 52-jadval bo‘yicha sinaladi [[r|365-band]]: masalan, ikki qatlamli asfaltbeton qoplama ostidagi asosning yuqori qatlami yoki quyma sement-beton ostidagi asos uchun 10 sikl, yig‘ma temir-beton plitalar ostidagi asos uchun 5 sikl, muzlash harorati −5 °C [[r|365-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Chaqiq tosh va shag‘al materiallari",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qum-sement qorishmasi bilan bog‘langan chaqiq tosh asoslarida **40–70 (70–120) mm** va **5–40 mm** li chaqiq tosh ishlatiladi [[r|366-band]]; qum-sement qorishmasining xossalari va sarfi GOST 23558-94 va 54-jadvalga javob berishi kerak [[r|367-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Qum-sement qorishmasi ko‘rsatkichlari (54-jadval)",
+   "head": [
+    "Ko‘rsatkich",
+    "I–II",
+    "III, Ic–IIIc",
+    "IV–V, Vc"
+   ],
+   "rows": [
+    [
+     "Qum-sementning siqilishdagi mustahkamlik markasi",
+     "60–100",
+     "60–75",
+     "40–60"
+    ],
+    [
+     "Mustahkamlash chuqurligi, cm",
+     "10–15",
+     "5–10",
+     "5–10"
+    ],
+    [
+     "Qorishma sarfi, m³ / 100 m²",
+     "4–9",
+     "3–6",
+     "3–6"
+    ]
+   ],
+   "src": "r|367-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Zichlanadigan chaqiq tosh qoplama va asoslari uchun asosiy fraksiya 40–70 va 70–120 mm, to‘ldiruvchi 20–40, 10–20 va 5–10 mm (GOST 8267-93, GOST 3344-83) yoki asosiy fraksiya 45–63 va 63–90 mm, to‘ldiruvchi 22,4–45, 11,2–22,4 va 4–11,2 mm (GOST 32703-2014, GOST 32826-2014) olinadi [[r|368-band]]. To‘ldiruvchining mustahkamligi asosiy toshnikidan bir marka past bo‘lishi mumkin; markasi 400 va undan past karbonatli chaqiq tosh asos qatlamlarida to‘ldiruvchisiz qo‘llaniladi [[r|369-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Silliq donalari 50 % dan ortiq va markasi 800 va undan yuqori bo‘lgan shag‘alga kamida 25 % maydalangan shag‘al qo‘shiladi [[r|372-band]]. IV va IVc toifali yo‘llarning chaqiq tosh qoplamalarida yassi va ignasimon donalar umumiy og‘irlikning 15 % idan, I–III va Ic–IIIc toifali yo‘llar asoslarida esa 35 % idan oshmasligi kerak [[r|373-band]]. Chaqiq tosh va shag‘alning suvga chidamliligi qoplamalar uchun kamida 1-marka, asoslar uchun kamida 2-marka bo‘ladi [[r|374-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "I–III toifali yo‘llarda asosning qo‘shimcha qatlamlari uchun chaqiq toshning mustahkamlik markasi kamida 200 (shag‘al va shag‘alli chaqiq tosh uchun 400) bo‘lishi kerak [[r|378-band]]. GOST 8736-2014 ga javob beradigan qumlar suv o‘tkazuvchi va muzlashdan himoya qatlamlarida qo‘shimcha sinovsiz ishlatilishi mumkin, agar 0,16 mm li donalar umumiy og‘irlikning 25 % idan, chang va gil zarralari 5 % dan oshmasa; bunda eng katta zichlikdagi filtrlash koeffitsiyenti kamida 1 m/soat bo‘lishi kerak [[r|379-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Qum-shag‘al aralashmalarining donadorlik tarkibi: elakdagi to‘la qoldiq, % (57-jadval)",
+   "head": [
+    "Elak, mm",
+    "70",
+    "40",
+    "20",
+    "10",
+    "5",
+    "2,5",
+    "0,63",
+    "0,16",
+    "0,05"
+   ],
+   "rows": [
+    [
+     "1-aralashma",
+     "0",
+     "10–20",
+     "20–40",
+     "25–65",
+     "40–75",
+     "70–85",
+     "70–90",
+     "90–95",
+     "97–100"
+    ],
+    [
+     "2-aralashma",
+     "0",
+     "0–5",
+     "0–10",
+     "10–40",
+     "30–70",
+     "45–80",
+     "60–85",
+     "75–92",
+     "97–100"
+    ]
+   ],
+   "src": "r|376-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qo‘shimcha qatlamlar uchun qum-shag‘al (qum-chaqiq tosh) aralashmalari GOST 25607-2009 va 57-jadvalga javob berishi kerak [[r|376-band]]. Materiallar bo‘yicha talablarning ko‘pligi tasodifiy emas: to‘shamaning hisobiy mustahkamligi faqat har bir qatlam materiali loyihada qabul qilingan xossalarga ega bo‘lgandagina ta’minlanadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "k": 3,
+   "x": "Zich qorishmali chaqiq tosh va shag‘al qoplamalari hamda asoslari GOST 25607-2009 ga javob berishi kerak: qoplamalar uchun 3- va 5-raqamli, asoslar uchun 1-, 2-, 4-, 6- va 7-raqamli aralashmalar qo‘llaniladi [[r|370-band]]; aralashmadagi tosh mustahkamlik va sovuqqa chidamlilik markalari bo‘yicha 56-jadvalga javob beradi [[r|371-band]]. Toshning yumshash ko‘rsatkichi qoplamalar uchun kamida Pl-I, I–III va Ic–IIIc toifali yo‘llar asoslari uchun kamida Pl-2, IV va IVc toifali yo‘llar uchun kamida Pl-3 bo‘lishi kerak [[r|375-band]]."
+  },
+  {
+   "t": "p",
+   "k": 3,
+   "x": "Organik bog‘lovchilar bilan mustahkamlangan gruntlar (49-jadval) uchun qoplama yoki asosning yuqori qatlamida suvga to‘yingan namunaning 20 °C dagi siqilishdagi mustahkamligi 1,2 MPa, 50 °C dagi mustahkamligi kamida 0,7 MPa, egilishdagi cho‘zilish mustahkamligi kamida 0,6 MPa (asosning pastki qatlamida 0,4 MPa), bo‘kishi hajmning 5,0 % idan oshmasligi, sovuqqa chidamlilik koeffitsiyenti esa kamida 0,6 bo‘lishi kerak [[r|362-band]]. Jadval izohiga ko‘ra bu qiymatlar 7 sutkalik, sovuqqa chidamlilik koeffitsiyenti esa 28 sutkalik namunalarga tegishli [[r|362-band]]."
+  },
+  {
+   "t": "h2",
+   "x": "Qoplamaning tekisligi va g‘adir-budurligi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qoplama yuzasi hisobiy tezlik va harakat xavfsizligi uchun vaqt o‘tishi bilan ham yetarli darajada tekis va g‘adir-budur bo‘lishi kerak; qatnov qismi va asos tekisligidagi hamda qatlamlar zichligidagi ruxsat etilgan chetlanishlar QR 06.03-23 bo‘yicha olinadi [[r|381-band]]. G‘adir-budur qoplamalar uchun harakat ta’sirida silliqlanishga chidamli tosh ishlatiladi, shunda ilashish koeffitsiyenti barqaror va yuqori bo‘lib qoladi [[r|382-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I–III va Ic–IIc toifali yo‘llar uchun talab qilinadigan ilashish koeffitsiyenti ho‘l qoplamadagi harakat sharoitiga qarab 58-jadvalda belgilangan [[r|383-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Talab qilinadigan ilashish koeffitsiyenti (58-jadval)",
+   "head": [
+    "Harakat sharoiti",
+    "Yo‘l uchastkasining tavsifi",
+    "Ilashish koeffitsiyenti"
+   ],
+   "rows": [
+    [
+     "Yengil",
+     "to‘g‘ri uchastkalar yoki radiusi 1000 m va undan katta egri chiziqlar; nishablik 30 ‰ gacha; yuklanish darajasi 0,3 gacha",
+     "0,45"
+    ],
+    [
+     "Qiyin",
+     "rejadagi radiusi 250–1000 m egri chiziqlar; 30–60 ‰ li ko‘tarilish va qiyaliklar; toraygan qatnov qismlari; yuklanish darajasi 0,3–0,5",
+     "0,5"
+    ],
+    [
+     "Xavfli",
+     "ko‘rinish cheklangan uchastkalar; bir sathdagi kesishmalar; yuklanish darajasi 0,5 dan katta",
+     "0,6"
+    ]
+   ],
+   "src": "r|383-band",
+   "k": 1
+  },
+  {
+   "t": "note",
+   "x": "58-jadval izohiga ko‘ra ilashish koeffitsiyenti PKRS-2 dinamometrik tirkamasi bilan o‘lchanadi; boshqa asboblar natijalari PKRS-2 qiymatlariga keltiriladi [[r|383-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Harakat sharoitiga ko‘ra talab qilinadigan ilashish koeffitsiyenti (58-jadval)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 240\" width=\"560\" height=\"240\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"560\" height=\"240\" fill=\"#fff\"/><line x1=\"60\" y1=\"200\" x2=\"520\" y2=\"200\" stroke=\"#444\"/><line x1=\"60\" y1=\"20\" x2=\"60\" y2=\"200\" stroke=\"#444\"/><rect x=\"110\" y=\"65\" width=\"90\" height=\"135\" fill=\"#6a8f3a\"/><rect x=\"240\" y=\"50\" width=\"90\" height=\"150\" fill=\"#c9a227\"/><rect x=\"370\" y=\"20\" width=\"90\" height=\"180\" fill=\"#c0392b\"/><text x=\"140\" y=\"58\">0,45</text><text x=\"272\" y=\"43\">0,5</text><text x=\"402\" y=\"14\">0,6</text><text x=\"130\" y=\"218\">yengil</text><text x=\"262\" y=\"218\">qiyin</text><text x=\"392\" y=\"218\">xavfli</text><text x=\"70\" y=\"236\">I–III va Ic–IIc toifali yo‘llar, ho‘l qoplama</text></svg>",
+   "src": "r|383-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "58-jadvaldagi ilashishga markasi kamida **1000** bo‘lgan chaqiq tosh bilan g‘adir-budur sirt hosil qilish, markasi 1000 dan past bo‘lmagan tosh va burchakli qum qo‘shilgan A, G, B turdagi asfaltbeton qo‘llash yoki sement-beton sirtiga maxsus ishlov berish orqali erishiladi [[r|384-band]]. III, IV va Ic–IIIc toifali yo‘llarning harakati yengil uchastkalarida V va D turdagi asfaltbetondan foydalanish mumkin; ular velosiped va piyoda yo‘lkalari, bekat maydonchalari, yoqilg‘i quyish shoxobchalari va dam olish maydonchalari uchun ham mos [[r|385-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Shovqinli ko‘ndalang tasmalar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Xavfli uchastkalardan oldin (**250–300 m** da) **25–35 mm** li chaqiq tosh bilan sirt ishlovi qilingan ko‘ndalang «shovqinli» tasmalar quriladi, ularning bo‘rtish balandligi **10–12 mm** [[r|386-band]]. Tasma kengligi **5–7 m**; tasmalar orasidagi masofa **30 m** dan boshlanib, **10–15 m** gacha kamayadi; tasmalar orasidagi yuza xavfli sharoit darajasiga mos g‘adir-budur qilinadi [[r|387-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Xavfli uchastka oldidagi shovqinli ko‘ndalang tasmalar (sxema)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 200\" width=\"640\" height=\"200\" font-family=\"Arial, sans-serif\" font-size=\"12\"><rect width=\"640\" height=\"200\" fill=\"#fff\"/><rect x=\"20\" y=\"70\" width=\"600\" height=\"60\" fill=\"#e6e6e6\" stroke=\"#444\"/><rect x=\"60\" y=\"70\" width=\"14\" height=\"60\" fill=\"#7a5c2e\"/><rect x=\"200\" y=\"70\" width=\"14\" height=\"60\" fill=\"#7a5c2e\"/><rect x=\"300\" y=\"70\" width=\"14\" height=\"60\" fill=\"#7a5c2e\"/><rect x=\"370\" y=\"70\" width=\"14\" height=\"60\" fill=\"#7a5c2e\"/><rect x=\"420\" y=\"70\" width=\"14\" height=\"60\" fill=\"#7a5c2e\"/><rect x=\"560\" y=\"60\" width=\"60\" height=\"80\" fill=\"#fbeaea\" stroke=\"#c0392b\"/><text x=\"566\" y=\"104\" fill=\"#c0392b\">xavfli</text><text x=\"566\" y=\"118\" fill=\"#c0392b\">uchastka</text><line x1=\"74\" y1=\"150\" x2=\"200\" y2=\"150\" stroke=\"#2b6ca3\"/><text x=\"104\" y=\"166\" fill=\"#2b6ca3\">30 m dan</text><line x1=\"384\" y1=\"150\" x2=\"420\" y2=\"150\" stroke=\"#2b6ca3\"/><text x=\"356\" y=\"166\" fill=\"#2b6ca3\">10–15 m gacha</text><text x=\"40\" y=\"58\">tasma kengligi 5–7 m, bo‘rtish 10–12 mm</text><line x1=\"60\" y1=\"185\" x2=\"560\" y2=\"185\" stroke=\"#c0392b\"/><text x=\"200\" y=\"198\" fill=\"#c0392b\">250–300 m (xavfli uchastkagacha)</text><text x=\"460\" y=\"58\">harakat yo‘nalishi →</text></svg>",
+   "src": "r|387-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** II toifali yo‘lda radiusi 600 m bo‘lgan egri chiziq va undan oldin 45 ‰ li qiyalik bor. Bu uchastka 58-jadvalga ko‘ra «qiyin» sharoitga kiradi (radius 250–1000 m, nishablik 30–60 ‰), demak ho‘l qoplamaning ilashish koeffitsiyenti kamida 0,5 bo‘lishi kerak [[r|383-band]]. Ko‘rinishi cheklangan yoki bir sathdagi kesishmaga yaqinlashuvchi uchastkada esa talab 0,6 ga ko‘tariladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.02-23 ning 9-bobi yo‘l to‘shamasini yo‘l poyi bilan birga ishlaydigan, mustahkamlik va muzlashga chidamlilik bo‘yicha hisoblanadigan konstruksiya sifatida belgilaydi. To‘shamalar qattiq va qattiq bo‘lmagan turlarga bo‘linadi [[r|309-band]]; ularning har biri uchun hisob tamoyillari, qatlamlarning eng kichik qalinligi va materiallarga talablar alohida berilgan. Harakat istiqboldagi jadallik bo‘yicha eng yuklangan tasmadagi hisobiy yukka keltiriladi [[r|312-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qattiq to‘shamalarda beton qoplama qalinligi 41-jadvaldan kam bo‘lmasligi, choklar esa toifaga qarab 5 m yoki 4 m oralig‘ida joylashtirilishi kerak [[r|317-band]] [[r|319-band]]. Qattiq bo‘lmagan to‘shamalar qisqa muddatli yukda uch mezon bo‘yicha tekshiriladi va qatlam qalinliklari 42-jadvaldan kam olinmaydi [[r|341-band]] [[r|343-band]]. Muzlashga qarshi choralar 345-banddagi shartlar bajarilmagan hollarda ko‘riladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Harakat xavfsizligi nuqtai nazaridan eng muhim talablardan biri — ho‘l qoplamaning harakat sharoitiga mos ilashish koeffitsiyenti (0,45; 0,5 yoki 0,6) [[r|383-band]]. Loyihachi har bir qarorni me’yorning tegishli bandi bilan asoslashi va faqat amaldagi tahrirdagi hujjatdan foydalanishi lozim.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Keyingi mavzularda yo‘l to‘shamalarini qurish texnologiyasi va sifat nazorati, xususan, tekislik va zichlik bo‘yicha ruxsat etilgan chetlanishlar (QR 06.03-23) alohida ko‘rib chiqiladi [[r|381-band]].",
+   "k": 3
+  }
+ ],
+ "questions": [
+  "Yo‘l to‘shamasi va qoplama turini tanlashda qaysi omillar hisobga olinadi?",
+  "Yuklarga qarshilik ko‘rsatishiga ko‘ra to‘shamalar qaysi turlarga bo‘linadi?",
+  "Harakat hisobiy yukka qanday keltiriladi va qaysi transport vositalari hisobga olinmaydi?",
+  "IV toifali yo‘lda juda og‘ir yuklarni hisobiy yukka keltirish qaysi shartlarda mumkin?",
+  "Beton asosdagi sement-beton qoplamaning eng kichik qalinligi I va III toifali yo‘llarda qancha?",
+  "Sement-beton qoplamada ko‘ndalang choklar orasidagi masofa qanday belgilanadi? Bo‘ylama chok qachon qilinadi?",
+  "Mavjud beton ustiga asfaltbeton yotqizilganda choklar kengligi qanday bo‘ladi?",
+  "Qattiq bo‘lmagan to‘shamalar qisqa muddatli yukda qaysi uchta mezon bo‘yicha tekshiriladi?",
+  "Qisqa muddatli va uzoq muddatli yuk ta’siri davomiyligi qanday qabul qilinadi?",
+  "Mayda donali asfaltbeton va bosib zichlanadigan beton qatlamlarining eng kichik qalinligi qancha?",
+  "Qaysi hollarda ko‘pchishga qarshi choralar talab qilinmaydi?",
+  "Yo‘l chetining mustahkamlangan va to‘xtash tasmalari kengligi va ularni mustahkamlash usuli qanday?",
+  "I va II toifali yo‘llarda qoplama betonining eng kichik sinflari qanday?",
+  "Harakat sharoitiga qarab talab qilinadigan ilashish koeffitsiyenti qanday va u qanday asbob bilan o‘lchanadi?",
+  "Xavfli uchastkalar oldidagi shovqinli ko‘ndalang tasmalarning parametrlari qanday?"
+ ]
+}

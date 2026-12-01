@@ -1,5 +1,5 @@
 {
- "v": "2026-11-29",
+ "v": "2026-12-01",
  "items": [
   {
    "id": "kesishma-va-tutashmalar",
@@ -58,6 +58,36 @@
     "10": 2066,
     "15": 3656,
     "20": 4940
+   }
+  },
+  {
+   "id": "yol-toshamalarini-loyihalash",
+   "title": "Avtomobil yo‘llarining qattiq va qattiq bo‘lmagan yo‘l to‘shamalarini loyihalash",
+   "subject": "Avtomobil yo‘llarini loyihalash",
+   "date": "2026-12-01",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "yo‘l to‘shamasi",
+    "qattiq to‘shama",
+    "qattiq bo‘lmagan to‘shama",
+    "sement-beton qoplama",
+    "asfaltbeton",
+    "hisobiy yuk",
+    "ilashish koeffitsiyenti",
+    "ShNQ 2.05.02-23"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 2057,
+    "15": 3674,
+    "20": 4974
    }
   }
  ]

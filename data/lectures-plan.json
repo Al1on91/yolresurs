@@ -12,8 +12,8 @@
    "id": "s02",
    "topic": "Avtomobil yo‘llarining qattiq va qattiq bo‘lmagan yo‘l to‘shamalarini loyihalash",
    "basis": "ShNQ 2.05.02-23, 9-bob (lex.uz 7205692)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "yol-toshamalarini-loyihalash"
   },
   {
    "id": "s03",
@@ -89,6 +89,13 @@
    "id": "s13",
    "topic": "«Avtomobil yo‘llari to‘g‘risida»gi Qonun (O‘RQ-1162): asosiy qoidalar",
    "basis": "O‘RQ-1162 (lex.uz/mact/8380201)",
+   "status": "queued",
+   "lecture": ""
+  },
+  {
+   "id": "s14",
+   "topic": "Yo‘l harakati qoidalari: yo‘l loyihachisi va yo‘l xo‘jaligi xodimlari uchun asosiy talablar",
+   "basis": "Yo‘l harakati qoidalari (VMQ-172, 12.04.2022)",
    "status": "queued",
    "lecture": ""
   }
@@ -254,7 +261,16 @@
   "r03",
   "r04",
   "r05",
-  "r06"
+  "r06",
+  "a20261130-01",
+  "a20261130-02",
+  "a20261130-03",
+  "a20261130-04",
+  "a20261130-05",
+  "a20261130-06",
+  "a20261130-07",
+  "a20261130-08",
+  "a20261130-09"
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-01"
 }
