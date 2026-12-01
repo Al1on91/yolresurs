@@ -22631,5 +22631,630 @@
   "fileSize": 0,
   "createdAt": 1796005740867,
   "updatedAt": 1796005740867
+ },
+ {
+  "id": "a20261201-01",
+  "ident": "YR-20261201-01",
+  "title": "ВСП РК 3.1.3-001-2026 «Типовые конструкции дорожных одежд при среднем ремонте автомобильных дорог»",
+  "authors": [
+   "АО «КаздорНИИ»",
+   "Комитет автомобильных дорог МТ РК"
+  ],
+  "org": "KazdorNII / Avtomobil yo‘llari qo‘mitasi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l to‘shamasi",
+   "o‘rta ta’mir",
+   "tipik konstruksiyalar",
+   "дорожная одежда",
+   "средний ремонт",
+   "pavement strengthening"
+  ],
+  "abs": "Ведомственный свод правил утверждён приказом Председателя Комитета автомобильных дорог МТ РК № 99 от 14.10.2026, разработчик — АО «КаздорНИИ». Устанавливает требования к выбору конструктивных решений по усилению дорожных одежд при среднем ремонте: критерии прочности (коэффициент Кн), минимальные модули упругости и толщины слоёв, выбор марок битума по климатическим зонам. В обязательном приложении А — более 35 таблиц типовых конструкций для капитальных, облегчённых и переходных покрытий.",
+  "link": "https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%92%D0%A1%D0%9F_%D0%A0%D0%9A_3.1.3-001-2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ВСП РК 3.1.3-001-2026 «O‘rta ta’mirda avtomobil yo‘llari to‘shamalarining tipik konstruksiyalari»",
+    "ab": "Qozog‘iston Avtomobil yo‘llari qo‘mitasining 2026-yil 14-oktabrdagi 99-son buyrug‘i bilan tasdiqlangan, KazdorNII ishlab chiqqan yangi idoraviy qoidalar to‘plami. Unda o‘rta ta’mirda yo‘l to‘shamasini kuchaytirish zarurati mustahkamlik koeffitsienti Kн orqali aniqlanadi, toifalar bo‘yicha minimal elastiklik modullari (masalan, I toifa kapital qoplama uchun 230 MPa) va qatlam qalinliklari berilgan; bitum markasi iqlim zonasiga qarab tanlanadi, ShMA, mikrosyurfeysing va polimer-asfaltbeton qo‘llanadi. A ilovada 35 dan ortiq tipik konstruksiya jadvali bor. O‘zbekistonda ham o‘rta ta’mir hajmi katta, shuning uchun bunday tayyor konstruksiyalar katalogi loyihalashni tezlashtirish uchun namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526525,
+  "updatedAt": 1796092526525
+ },
+ {
+  "id": "a20261201-02",
+  "ident": "YR-20261201-02",
+  "title": "ВНЦ РК 9.1.3-004-2025 «Сборник элементных сметных норм расхода ресурсов для технического обслуживания комплекса автоматизированных средств измерительных (АСИ)»",
+  "authors": [
+   "АО «КаздорНИИ»",
+   "Комитет автомобильных дорог МТ РК"
+  ],
+  "org": "KazdorNII / Avtomobil yo‘llari qo‘mitasi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakatda tortish",
+   "WIM",
+   "avtomatlashtirilgan o‘lchash vositalari",
+   "смета",
+   "весовой контроль",
+   "weigh-in-motion",
+   "overload control"
+  ],
+  "abs": "Сборник утверждён приказом Председателя Комитета автомобильных дорог МТ РК № 119 от 18.11.2025, разработчик — АО «КаздорНИИ». Содержит ресурсные сметные нормы (трудозатраты, машины, материалы) на техническое обслуживание комплексов автоматизированного весогабаритного контроля: тензометрических и пьезоэлектрических датчиков взвешивания в движении (WIM), индуктивных петель, информационных табло, камер распознавания номеров и шкафов управления.",
+  "link": "https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%92%D0%9D%D0%A6_%D0%A0%D0%9A_%D0%90%D0%A1%D0%98.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ВНЦ РК 9.1.3-004-2025 «Avtomatlashtirilgan o‘lchash vositalari (AO‘V) majmuasiga texnik xizmat ko‘rsatish uchun resurs sarfi smeta normalari to‘plami»",
+    "ab": "Qozog‘iston Avtomobil yo‘llari qo‘mitasining 2025-yil 18-noyabrdagi 119-son buyrug‘i bilan tasdiqlangan smeta normalari. Hujjat yo‘lga o‘rnatilgan harakatdagi tortish (WIM) tizimlari — piezoelektrik va tenzometrik datchiklar, induktiv halqalar, axborot tablolari, raqam taniydigan kameralar va boshqaruv shkaflariga texnik xizmat ko‘rsatish uchun mehnat, mashina vaqti va material sarfini belgilaydi. O‘zbekistonda og‘ir yuk avtomobillarining ortiqcha yuklanishini nazorat qilish tizimlari joriy etilayotgani sababli, bunday uskunalarni ekspluatatsiya qilish xarajatlarini rejalashtirishda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526526,
+  "updatedAt": 1796092526526
+ },
+ {
+  "id": "a20261201-03",
+  "ident": "YR-20261201-03",
+  "title": "ВН РК 9.3.1-001-2026 «Методика расчета норматива финансирования на содержание и благоустройство улично-дорожной сети столицы и городов республиканского значения в летний и зимний периоды»",
+  "authors": [
+   "АО «КаздорНИИ»",
+   "Комитет автомобильных дорог МТ РК"
+  ],
+  "org": "KazdorNII / Avtomobil yo‘llari qo‘mitasi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "shahar ko‘chalari",
+   "saqlash",
+   "moliyalashtirish normativi",
+   "содержание УДС",
+   "тариф",
+   "road maintenance financing"
+  ],
+  "abs": "Ведомственный норматив утверждён приказом Председателя Комитета автомобильных дорог МТ РК № 112 от 10.11.2026, разработчик — АО «КаздорНИИ». Устанавливает ресурсный порядок расчёта тарифов на летнее и зимнее содержание улично-дорожной сети Астаны и городов республиканского значения: потребность в труде, машинах и материалах умножается на сметные цены, тарифы ежегодно индексируются и утверждаются местными исполнительными органами.",
+  "link": "https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%92%D0%9D_%D0%A0%D0%9A_9.3.1-001-2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ВН РК 9.3.1-001-2026 «Poytaxt va respublika ahamiyatidagi shaharlar ko‘cha-yo‘l tarmog‘ini yozgi va qishki davrda saqlash va obodonlashtirish uchun moliyalashtirish normativini hisoblash metodikasi»",
+    "ab": "2026-yil 10-noyabrda (112-son buyruq) tasdiqlangan yangi metodika shahar ko‘chalarini yozda va qishda saqlash tariflarini resurs usulida hisoblash tartibini belgilaydi: ishchi kuchi, texnika va material ehtiyoji smeta narxlariga ko‘paytiriladi, tarif QQSsiz hisoblanib, har yili qurilish narxlari indeksi bo‘yicha qayta ko‘rib chiqiladi. Toshkent va viloyat markazlarida ko‘cha-yo‘l tarmog‘ini saqlash mablag‘larini asoslash uchun tayyor uslubiy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526527,
+  "updatedAt": 1796092526527
+ },
+ {
+  "id": "a20261201-04",
+  "ident": "YR-20261201-04",
+  "title": "ВН РК 4.1.4-001-2026 «Определение стоимости консультационных услуг при реализации займовых проектов»",
+  "authors": [
+   "АО «КаздорНИИ»",
+   "Комитет автомобильных дорог МТ РК"
+  ],
+  "org": "KazdorNII / Avtomobil yo‘llari qo‘mitasi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "konsalting xizmatlari",
+   "qarz loyihalari",
+   "texnik nazorat",
+   "консультационные услуги",
+   "займовые проекты",
+   "IFI-funded projects"
+  ],
+  "abs": "Ведомственный норматив утверждён приказом Председателя Комитета автомобильных дорог МТ РК № 107 от 29.10.2026 и заменяет ВСП РК 4.1.4-001-2024. Определяет роли и квалификационные требования к консультантам (управление проектом, технический надзор, финансово-технический аудит, институциональное развитие) и методику расчёта стоимости их услуг в проектах, финансируемых МФИ, на основе средних ставок по контрактам с 2009 года.",
+  "link": "https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%92%D0%9D_%D0%A0%D0%9A_4.1.4-001-2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ВН РК 4.1.4-001-2026 «Qarz loyihalarini amalga oshirishda konsultatsiya xizmatlari qiymatini aniqlash»",
+    "ab": "2026-yil 29-oktabrda tasdiqlangan va 2024-yilgi ВСП РК 4.1.4-001-2024 o‘rnini bosgan norma xalqaro moliya institutlari kreditlari hisobidan quriladigan yo‘llarda loyiha boshqaruvi, qurilish nazorati va institutsional rivojlanish konsultantlariga qo‘yiladigan malaka talablari hamda ularning xizmat narxini hisoblash usulini beradi (2009-yildan beri tuzilgan shartnomalar bo‘yicha o‘rtacha stavkalar, ~10% kutilmagan xarajatlar). O‘zbekistonda ham ADB, Jahon banki, AIIB yo‘l loyihalari ko‘p — konsultantlar narxini asoslashda qiyosiy material."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526528,
+  "updatedAt": 1796092526528
+ },
+ {
+  "id": "a20261201-05",
+  "ident": "YR-20261201-05",
+  "title": "ВНЦ РК 9.2.1-004-2025 «Сборник сметных цен в текущем уровне на эксплуатацию дорожно-строительных машин и механизмов, используемых при среднем, текущем ремонте и содержании автомобильных дорог»",
+  "authors": [
+   "АО «КаздорНИИ»",
+   "Комитет автомобильных дорог МТ РК"
+  ],
+  "org": "KazdorNII / Avtomobil yo‘llari qo‘mitasi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l qurilish mashinalari",
+   "smeta narxlari",
+   "mashina-soat",
+   "сметные цены",
+   "дорожная техника",
+   "machine-hour rates"
+  ],
+  "abs": "Сборник утверждён приказом Комитета автомобильных дорог МТ РК № 133 от 25.12.2025 взамен одноимённого издания 2024 г.; разработчик — АО «КаздорНИИ». Приводит сметную стоимость машино-часа дорожно-строительных машин (полная, прямые затраты, зарплата машиниста) в ценах декабря 2025 г. по 20 регионам и городам Казахстана для ресурсного метода определения стоимости ремонта и содержания дорог.",
+  "link": "https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%92%D0%9D%D0%A6_%D0%A0%D0%9A_9.2.1-004-2025.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ВНЦ РК 9.2.1-004-2025 «Avtomobil yo‘llarini o‘rta va joriy ta’mirlash hamda saqlashda yo‘l qurilish mashinalaridan foydalanishning joriy narxlardagi smeta narxlari to‘plami»",
+    "ab": "2025-yil 25-dekabrda (133-son buyruq) tasdiqlangan to‘plam yo‘l qurilish mashinalari va mexanizmlarining bir mashina-soatlik smeta narxini 2025-yil dekabr narxlarida, Qozog‘istonning 20 ta hududi bo‘yicha alohida beradi; mashinalar yer ishlari, beton, ko‘tarish-tashish, yo‘l saqlash va boshqa guruhlarga bo‘lingan. O‘zbekistondagi yo‘l ta’miri smetalarini qo‘shni davlat narx darajasi bilan solishtirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526529,
+  "updatedAt": 1796092526529
+ },
+ {
+  "id": "a20261201-06",
+  "ident": "YR-20261201-06",
+  "title": "ВНЦ РК 9.1.3-003-2024 «Сборник сметных норм на работы по среднему и текущему ремонту, содержанию, озеленению, диагностике и паспортизации автомобильных дорог общего пользования…» (Выпуск 2. Изменения и дополнения, 2025)",
+  "authors": [
+   "Комитет автомобильных дорог МТ РК"
+  ],
+  "org": "KazdorNII / Avtomobil yo‘llari qo‘mitasi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "smeta normalari",
+   "joriy ta’mir",
+   "diagnostika",
+   "сметные нормы",
+   "ЩМА",
+   "тоннели",
+   "estimate norms"
+  ],
+  "abs": "Выпуск 2 «Изменения и дополнения» к сборнику сметных норм утверждён приказом Председателя Комитета автомобильных дорог МТ РК № 126 от 12.12.2025. Вводит раздел нормативных ссылок, новые нормы на содержание светофоров, тоннелей и санитарно-гигиенических объектов, пересматривает нормы на ремонт и окраску металлических ограждений, работы по асфальтобетонным и ЩМА-покрытиям.",
+  "link": "https://new-shop.ksm.kz/media/egfntd/ntdgo/%D0%92%D0%9D%D0%A6_%D0%A0%D0%9A_9.1.3-003-2024.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ВНЦ РК 9.1.3-003-2024 yo‘llarni o‘rta va joriy ta’mirlash, saqlash, ko‘kalamzorlashtirish, diagnostika va pasportlash smeta normalari to‘plami (2-nashr, o‘zgartirish va qo‘shimchalar, 2025)",
+    "ab": "2025-yil 12-dekabrdagi 126-son buyruq bilan kiritilgan o‘zgartirishlar svetoforlar va avtoyo‘l tunnellarini saqlash uchun yangi smeta normalarini, metall to‘siqlarni ta’mirlash va bo‘yash, asfaltbeton va ShMA qoplamalari bo‘yicha qayta ko‘rib chiqilgan normalarni qo‘shadi. Tunnel va svetofor saqlash normalari O‘zbekistonda tog‘li yo‘llar (Qamchiq) va shahar tarmog‘i uchun dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526530,
+  "updatedAt": 1796092526530
+ },
+ {
+  "id": "a20261201-07",
+  "ident": "YR-20261201-07",
+  "title": "Karayolları Genel Müdürlüğü 2025 Faaliyet Raporu",
+  "authors": [
+   "Karayolları Genel Müdürlüğü"
+  ],
+  "org": "KGM (Turkiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yillik hisobot",
+   "yo‘l tarmog‘i",
+   "ko‘priklar",
+   "tunnellar",
+   "годовой отчёт",
+   "annual report"
+  ],
+  "abs": "Annual activity report of Turkey's General Directorate of Highways for 2025 (in Turkish). The network reached 68,510 km including 3,796 km of motorways; in 2025 KGM built 319 km of divided roads, 175 bridges (21.3 km) and 26 tunnels (57.2 km), with total spending of 439.9 billion TL. It also reports 56 completed R&D projects and 29 improved black spots.",
+  "link": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/MerkezBirimler/Kurumsal/FaaliyetRaporu/2025Faaliyet.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turkiya Avtomobil yo‘llari bosh boshqarmasi (KGM) 2025-yil faoliyat hisoboti",
+    "ab": "Hisobotga ko‘ra 2025-yil oxirida KGM tarmog‘i 68 510 km (shundan 3 796 km avtomagistral) bo‘lgan; yil davomida 319 km ikki qatnov qismli yo‘l, umumiy uzunligi 21,3 km bo‘lgan 175 ta ko‘prik va 57,2 km uzunlikdagi 26 ta tunnel qurilgan, 23 ta tarixiy ko‘prik tiklangan, 69 ta ilmiy-tadqiqot loyihasidan 56 tasi yakunlangan. Xarajatlar 439,9 mlrd lirani tashkil etgan. Hisobot yo‘l agentligining yillik ko‘rsatkichlar tizimi va DXSh loyihalari tajribasini o‘rganish uchun O‘zbekiston Avtomobil yo‘llari qo‘mitasiga foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526531,
+  "updatedAt": 1796092526531
+ },
+ {
+  "id": "a20261201-08",
+  "ident": "YR-20261201-08",
+  "title": "2025 Yılı Trafik Kazalarına Ait Özet Bilgiler",
+  "authors": [
+   "Karayolları Genel Müdürlüğü, Trafik Güvenliği Dairesi Başkanlığı"
+  ],
+  "org": "KGM (Turkiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l-transport hodisalari",
+   "statistika",
+   "yo‘l harakati xavfsizligi",
+   "ДТП",
+   "статистика аварийности",
+   "road crash statistics"
+  ],
+  "abs": "KGM summary of 2025 road crash statistics (Turkish, issued June 2026). On the KGM state and provincial network there were 55,394 fatal and injury crashes, 3,167 deaths (incl. 30-day deaths) and 99,237 injured, i.e. 32.39 crashes and 1.85 deaths per 100 million vehicle-km. The document provides breakdowns by road type, cause and time.",
+  "link": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Trafik/Trafik-kaza-ozetbilgi.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turkiya: 2025-yildagi yo‘l-transport hodisalari bo‘yicha qisqacha ma’lumotlar (KGM)",
+    "ab": "KGM tarmog‘ida 2025-yilda 55 394 ta o‘lim yoki jarohat bilan yakunlangan YTH, 3 167 nafar halok bo‘lgan (30 kunlik muddatni hisobga olgan holda) va 99 237 nafar jarohatlangan; 100 mln avtomobil-km ga 32,39 ta hodisa va 1,85 ta o‘lim to‘g‘ri keladi. Statistika yo‘l turi, sabablar va vaqt bo‘yicha taqsimlangan. O‘zbekistonda yo‘l harakati xavfsizligini avtomobil-km ga nisbatan baholash uslubini joriy etish uchun yaxshi qiyosiy manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526532,
+  "updatedAt": 1796092526532
+ },
+ {
+  "id": "a20261201-09",
+  "ident": "YR-20261201-09",
+  "title": "On İkinci Kalkınma Planı (2024-2028) Karayolu Ulaştırması Özel İhtisas Komisyonu Raporu",
+  "authors": [
+   "T.C. Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı"
+  ],
+  "org": "SBB (Turkiya)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "rivojlanish rejasi",
+   "avtomobil transporti",
+   "intellektual transport tizimlari",
+   "стратегия",
+   "дорожный транспорт",
+   "highway transport policy"
+  ],
+  "abs": "Special expertise commission report on highway transport prepared for Turkey's Twelfth Development Plan 2024–2028 (Turkish, Ankara 2023). It reviews the state of the road network and sets long-term and 2028 targets and policies: completing missing motorway links and ring roads, wider ITS deployment, climate-resilient materials, life-cycle and emissions-based pavement selection, and research priorities in safety, demand forecasting and AI.",
+  "link": "https://www.sbb.gov.tr/wp-content/uploads/2025/08/Karayolu-Ulastirmasi-Ozel-Ihtisas-Komisyonu-Raporu_01082025.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turkiya 12-rivojlanish rejasi (2024–2028): Avtomobil transporti bo‘yicha maxsus ekspert komissiyasi hisoboti",
+    "ab": "Turkiya Prezidenti huzuridagi Strategiya va byudjet boshqarmasi tayyorlagan hisobot avtomobil yo‘llari sohasining holatini tahlil qilib, 2028-yilgacha maqsad va siyosatlarni belgilaydi: avtomagistral tarmog‘idagi uzilishlarni yopish, aylanma yo‘llar, intellektual transport tizimlarini kengaytirish, iqlimga chidamli materiallar va qoplamani hayotiy sikl xarajati hamda chiqindilar bo‘yicha tanlash, xavfsizlik va sun’iy intellekt bo‘yicha tadqiqotlar. O‘zbekistonda yo‘l sohasi strategiyasini ishlab chiqishda tuzilma va ko‘rsatkichlar namunasi sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526533,
+  "updatedAt": 1796092526533
+ },
+ {
+  "id": "a20261201-10",
+  "ident": "YR-20261201-10",
+  "title": "Administrative Resolution No. (654) of 2022 Issuing the Implementing Bylaw of Executive Council Resolution No. (13) of 2022 Regulating the Use of Cycles in the Emirate of Dubai",
+  "authors": [
+   "Roads and Transport Authority (RTA), Dubai"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "velosiped yo‘laklari",
+   "elektr samokat",
+   "mikromobillik",
+   "велодорожки",
+   "электросамокаты",
+   "micromobility"
+  ],
+  "abs": "Implementing bylaw issued by the RTA Director General for Dubai's 2022 cycle regulation. It defines where pedal cycles, e-bikes and e-scooters may ride (cycle lanes, internal roads up to 60 km/h; e-scooters on lanes limited to 20 km/h), introduces a rider's permit (minimum age 16, online RTA training), and sets technical and rider requirements; it repeals Administrative Resolution No. 468 of 2019.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2022/Administrative%20Resolution%20No.%20(654)%20of%202022%20Issuing%20the%20Implementing%20Bylaw.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubay: velosiped va elektr samokatlardan foydalanishni tartibga solish to‘g‘risidagi 2022-yilgi 13-son qarorning ijro nizomi (RTA, 654-son ma’muriy qaror)",
+    "ab": "Nizom velosiped va elektr velosipedlar qaysi yo‘llarda (velo yo‘laklar, tezligi 60 km/soatgacha bo‘lgan ichki yo‘llar), elektr samokatlar esa faqat tezlik chegarasi 20 km/soat bo‘lgan yo‘laklarda harakatlanishini belgilaydi, 16 yoshdan va onlayn o‘qishdan keyin beriladigan haydovchi ruxsatnomasini joriy etadi hamda texnik va xavfsizlik talablarini qo‘yadi. Toshkent va boshqa shaharlarda elektr samokatlar ko‘payib borayotgani sababli mikromobillikni tartibga solish uchun tayyor huquqiy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526534,
+  "updatedAt": 1796092526534
+ },
+ {
+  "id": "a20261201-11",
+  "ident": "YR-20261201-11",
+  "title": "Executive Council Resolution No. (1) of 2025 Amending Executive Council Resolution No. (19) of 2010 Approving the Fees and Fines Prescribed by the Traffic Toll Law in the Emirate of Dubai",
+  "authors": [
+   "Executive Council of the Emirate of Dubai"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "pullik yo‘l",
+   "o‘zgaruvchan tarif",
+   "Salik",
+   "платные дороги",
+   "динамический тариф",
+   "congestion pricing"
+  ],
+  "abs": "Resolution issued on 30 January 2025 and effective 31 January 2025 introducing variable road toll charges for Dubai's Salik gates: AED 6 in weekday peak hours, AED 4 off-peak and all day on Sundays, with no charge between 1:00 and 6:00 a.m. The RTA sets peak hours with Executive Council approval; tag fees remain AED 50.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Executive%20Council%20Resolution%20No.%20(1)%20of%202025%20Traffic%20Toll%20Law%20in%20the%20Emirate%20of%20Dubai.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubay Ijroiya kengashining 2025-yilgi 1-son qarori: pullik yo‘l (Salik) to‘lovlarini o‘zgaruvchan tarifga o‘tkazish",
+    "ab": "2025-yil 31-yanvardan Dubayda pullik yo‘l darvozalarida o‘zgaruvchan tarif joriy etildi: ish kunlari tig‘iz soatlarda 6 dirham, boshqa vaqtda va yakshanba kunlari 4 dirham, tungi soat 1:00–6:00 oralig‘ida to‘lov olinmaydi. Bu tirbandlikni narx orqali boshqarish (congestion pricing) amaliyoti bo‘lib, O‘zbekistonda pullik avtomagistrallar va shahar tirbandligini boshqarish konsepsiyalarini ishlab chiqishda foydali misol."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526535,
+  "updatedAt": 1796092526535
+ },
+ {
+  "id": "a20261201-12",
+  "ident": "YR-20261201-12",
+  "title": "Executive Council Resolution No. (46) of 2025 Amending Executive Council Resolution No. (5) of 2016 Regulating Car Parks in the Emirate of Dubai",
+  "authors": [
+   "Executive Council of the Emirate of Dubai"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtoturargohlar",
+   "to‘xtash haqi",
+   "tig‘iz soatlar",
+   "парковки",
+   "платная парковка",
+   "parking pricing"
+  ],
+  "abs": "Resolution issued on 4 July 2025 (effective from 1 April 2025) replacing the definitions and fee schedules of Dubai's 2016 car park regulation. It introduces premium car parks, peak-hour and event-based parking fees, and new schedules for on-street, off-street and multi-storey parking (e.g. AED 3 per hour off-peak vs AED 6 per hour in premium parks at peak times).",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Executive%20Council%20Resolution%20No.%20%2846%29%20of%202025%20Regulating%20Car%20Parks.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubay Ijroiya kengashining 2025-yilgi 46-son qarori: avtoturargohlarni tartibga solish qoidalariga o‘zgartirishlar",
+    "ab": "Qaror Dubaydagi avtoturargohlar uchun “premium” toifasini, tig‘iz soatlar va tadbirlar vaqtidagi oshirilgan to‘lovlarni hamda ko‘cha bo‘yi, ko‘chadan tashqari va ko‘p qavatli turargohlar uchun yangi tarif jadvallarini joriy etadi (masalan, oddiy soatda 3, premium turargohda tig‘iz soatda 6 dirham). Toshkentda pullik to‘xtash joylarini rivojlantirish va shahar ko‘chalarini tirbandlikdan xalos qilishda qiyosiy tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526536,
+  "updatedAt": 1796092526536
+ },
+ {
+  "id": "a20261201-13",
+  "ident": "YR-20261201-13",
+  "title": "Emirate of Abu Dhabi Road Safety Audit Manual (TR-540), Second Edition",
+  "authors": [
+   "Department of Municipalities and Transport (DMT), Abu Dhabi",
+   "Abu Dhabi Quality and Conformity Council (QCC)"
+  ],
+  "org": "DMT / QCC Abu-Dabi (BAA)",
+  "cat": "guide",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi auditi",
+   "loyiha bosqichlari",
+   "auditorlar",
+   "аудит безопасности",
+   "безопасность дорожного движения",
+   "road safety audit"
+  ],
+  "abs": "Second edition (2023) of Abu Dhabi's road safety audit manual, replacing the 2018 edition. It applies to all changes to the emirate's road network and covers audit stages 0–4 (feasibility to post-opening crash monitoring at 12 and 36 months), road safety inspections and work zone audits, auditor independence, qualification and CPD, and a report template; the procedure is based on UK HD 19/15 with local additions.",
+  "link": "https://jawdah.qcc.abudhabi.ae/en/Registration/QCCServices/Services/STD/ISGL/ISGL-LIST/TR-540.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Abu-Dabi amirligi yo‘l xavfsizligi auditi qo‘llanmasi (TR-540), 2-nashr, 2023",
+    "ab": "Qo‘llanma Abu-Dabi yo‘l tarmog‘idagi har qanday loyiha uchun yo‘l xavfsizligi auditini 0–4 bosqichlarda (texnik-iqtisodiy asoslashdan foydalanishga topshirilgandan keyin 12 va 36 oylik avariya monitoringigacha) o‘tkazish tartibini, mavjud yo‘llarni tekshirish va ish zonalari auditini belgilaydi; audit guruhi kamida ikki kishidan iborat va loyihachilardan mustaqil bo‘lishi, auditorlar malaka va doimiy kasbiy rivojlanish talablariga javob berishi shart. O‘zbekistonda yo‘l xavfsizligi auditini majburiy qilish va tartibini ishlab chiqish uchun to‘liq tayyor namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526537,
+  "updatedAt": 1796092526537
+ },
+ {
+  "id": "a20261201-14",
+  "ident": "YR-20261201-14",
+  "title": "Abu Dhabi Guidelines for Road Engineering Design (2022 update) — QCC approval announcement",
+  "authors": [
+   "Abu Dhabi Quality and Conformity Council (QCC)",
+   "Department of Municipalities and Transport"
+  ],
+  "org": "QCC Abu-Dabi (BAA)",
+  "cat": "guide",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l loyihalash",
+   "shahar ko‘chalari",
+   "standartlar",
+   "проектирование дорог",
+   "руководство",
+   "road design guideline"
+  ],
+  "abs": "Official Abu Dhabi Media Office announcement (7 July 2022) that the QCC Permanent Technical Committee approved the updated Abu Dhabi Guidelines for Road Engineering Design. Developed with DMT, the three municipalities, the Integrated Transport Centre and industry partners, the update aligns with international best practice and gives a unified approach to design studies, reports and road plans for urban streets and secondary roads. The link leads to the announcement, not the full text.",
+  "link": "https://www.mediaoffice.abudhabi/en/infrastructure/qcc-approves-abu-dhabi-guideline-for-road-engineering-design-update-for-safe-unified-road-network-operations",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Abu-Dabi avtomobil yo‘llarini muhandislik loyihalash bo‘yicha yo‘riqnomasi (2022-yilgi yangilangan nashr) — tasdiqlanganlik haqida rasmiy xabar",
+    "ab": "2022-yil 7-iyulda Abu-Dabi Sifat va muvofiqlik kengashi yo‘llarni muhandislik loyihalash yo‘riqnomasining yangilangan nashrini tasdiqlagan; u shahar ko‘chalari va ikkinchi darajali yo‘llar uchun loyiha tadqiqotlari, hisobotlar va chizmalarni yagona yondashuvda tayyorlashni ta’minlaydi hamda ekspluatatsiya xarajatlarini kamaytirishga qaratilgan. Havola e’longa olib boradi, to‘liq matn emas. O‘zbekistonda ShNQ 2.05.02 ni yangilash jarayonida xalqaro tajriba sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526538,
+  "updatedAt": 1796092526538
+ },
+ {
+  "id": "a20261201-15",
+  "ident": "YR-20261201-15",
+  "title": "Bazalt tolali mahalliy barqarorlashtiruvchi qo‘shimcha asosidagi ChMA qoplamasining g‘ildirak izi chuqurligiga chidamliligi bo‘yicha fundamental tadqiqotlar",
+  "authors": [
+   "Kurbonov Salohiddin Ziyadullayevich"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ChMA",
+   "bazalt tola",
+   "g‘ildirak izi",
+   "ЩМА",
+   "колееобразование",
+   "rutting",
+   "stone mastic asphalt"
+  ],
+  "abs": "Maqolada mahalliy barqarorlashtiruvchi qo‘shimcha va bazalt tolasi bilan tayyorlangan chaqiqtosh-mastikali asfaltbeton (ChMA) qoplamasining g‘ildirak izi hosil bo‘lishiga chidamliligi oddiy asfaltbeton bilan taqqoslangan: o‘rtacha iz chuqurligi mos ravishda 3,02 va 4,52 mm. Iz chuqurligi elastiklik moduli bilan kuchli teskari bog‘liq (r = −0,97…−0,99), regressiya modellari R² = 0,926 va 0,962 ni ko‘rsatgan. TKTI respublika konferensiyasi materiallari (2026-yil 3–4-noyabr).",
+  "link": "https://zenodo.org/records/24426886",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526539,
+  "updatedAt": 1796092526539
+ },
+ {
+  "id": "a20261201-16",
+  "ident": "YR-20261201-16",
+  "title": "Hududiy tarmoqlangan avtomobil yo‘llari muhandislik inshootlari kompleksini loyihalash va qurish algoritmini ishlab chiqish",
+  "authors": [
+   "Norinov Muhammadyunus",
+   "Zikrayev Akmaljon"
+  ],
+  "org": "TIMEU Farg‘ona kampusi (O‘zbekiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l tarmog‘i",
+   "algoritm",
+   "ko‘p mezonli baholash",
+   "дорожная сеть",
+   "планирование",
+   "road network planning"
+  ],
+  "abs": "Maqolada hududiy yo‘l tarmog‘i va uning muhandislik inshootlarini loyihalashga tizimli yondashuv taklif qilinadi: iqtisodiy zonalar bo‘yicha transport talabi baholanadi, tarmoq graf sifatida modellashtiriladi va har bir uchastka erishuvchanlik, ishonchlilik va qurilish narxi bo‘yicha ko‘p mezonli baholanib, bosqichma-bosqich qurilish rejasi tuziladi. Shartli hududda umumiy erishuvchanlik indeksi 27–35% oshgani ko‘rsatilgan. “Al-Farg‘oniy avlodlari” jurnali, 2025, 1(4).",
+  "link": "https://zenodo.org/records/17971807",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526540,
+  "updatedAt": 1796092526540
+ },
+ {
+  "id": "a20261201-17",
+  "ident": "YR-20261201-17",
+  "title": "Yo‘l qurilishi materiallari I, II: o‘quv-uslubiy majmua (60730800 – Yo‘l muhandisligi)",
+  "authors": [
+   "Abdurazaqov M."
+  ],
+  "org": "Namangan muhandislik-qurilish instituti (O‘zbekiston)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l qurilish materiallari",
+   "bitum",
+   "chaqiqtosh",
+   "o‘quv majmua",
+   "дорожно-строительные материалы",
+   "road materials"
+  ],
+  "abs": "Namangan muhandislik-qurilish instituti Transport fakulteti “Yo‘l muhandisligi” bakalavriat yo‘nalishi talabalari uchun tayyorlangan o‘quv-uslubiy majmua (2024). Unda yo‘l qurilish materiallari va ularning xossalari, to‘ldiruvchilar, bitum va organik bog‘lovchilar, tog‘ jinslari, gruntni zichlash texnikasi, sifat nazorati va laboratoriya sinovlari bo‘yicha mavzular hamda nazorat savollari keltirilgan.",
+  "link": "https://api.ziyonet.uz/uploads/books/10001253/snfSBdud85AUGmx.pdf",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796092526541,
+  "updatedAt": 1796092526541
  }
 ]
