@@ -23256,5 +23256,235 @@
   "fileSize": 0,
   "createdAt": 1796092526541,
   "updatedAt": 1796092526541
+ },
+ {
+  "id": "a20261201-18",
+  "ident": "YR-20261201-18",
+  "title": "Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai",
+  "authors": [
+   "Government of Dubai",
+   "Roads and Transport Authority (RTA)"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtonom transport",
+   "uchuvchisiz avtomobil",
+   "yo‘l harakati qonunchiligi",
+   "беспилотные автомобили",
+   "autonomous vehicles",
+   "RTA",
+   "Dubai"
+  ],
+  "abs": "Dubai law issued on 6 April 2023 establishing the legal framework for autonomous vehicles on public roads. It empowers the RTA to set technical and safety standards, designate permitted roads, routes and speed limits and develop supporting infrastructure; vehicles must be licensed and operators hold permits. The operator is liable for damage, and fines range from AED 500 to AED 20,000 (up to AED 50,000 for repeat offences).",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2023/Law%20No.%20(9)%20of%202023%20Regulating%20the%20Operation%20of%20Autonomous%20Vehicles.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubay amirligida avtonom (uchuvchisiz) transport vositalaridan foydalanishni tartibga solish to‘g‘risidagi 2023-yil 9-son Qonun",
+    "ab": "Qonun 2023-yil 6-aprelda qabul qilingan bo‘lib, uchuvchisiz avtomobillarning umumiy yo‘llarda harakatlanishi uchun huquqiy asos yaratadi. RTA texnik va xavfsizlik standartlarini tasdiqlaydi, ruxsat etilgan yo‘llar, marshrutlar va tezlik chegaralarini belgilaydi hamda zarur infratuzilmani rivojlantiradi; har bir avtonom transport RTA litsenziyasiga, operator esa ruxsatnomaga ega bo‘lishi shart. Zarar uchun operator javob beradi, jarimalar 500 dan 20 000 dirhamgacha (takroriy holatda 50 000 gacha). O‘zbekistonda raqamli va aqlli yo‘llar, avtonom transport sinovlari uchun me’yoriy baza yaratishda tayyor namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796095395527,
+  "updatedAt": 1796095395527
+ },
+ {
+  "id": "a20261201-19",
+  "ident": "YR-20261201-19",
+  "title": "Administrative Resolution No. (939) of 2025 Issuing the Implementing Bylaw of Law No. (9) of 2023 Regulating the Operation of Autonomous Vehicles in the Emirate of Dubai",
+  "authors": [
+   "Roads and Transport Authority (RTA)"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtonom transport",
+   "ijro nizomi",
+   "litsenziyalash",
+   "texnik ko‘rik",
+   "беспилотный транспорт",
+   "autonomous vehicles bylaw",
+   "RTA"
+  ],
+  "abs": "RTA implementing bylaw issued on 10 November 2025 for the 2023 Dubai autonomous vehicles law. It defines AV categories (light and heavy vehicles, buses, equipment, motorcycles) and sets requirements for certification, safety, infrastructure, licensing, technical inspection and permits. Operators must report malfunctions, stay within RTA-designated lanes and zones and obtain RTA approval before modifying the driving system.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2025/Administrative%20Resolution%20No.%20(939)%20of%202025%20Issuing%20the%20Operation%20of%20Autonomous%20Vehicles.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubayda avtonom transport vositalari to‘g‘risidagi 2023-yil 9-son Qonunning ijro nizomini tasdiqlash haqida RTA ning 2025-yil 939-son ma’muriy qarori",
+    "ab": "2025-yil 10-noyabrda chiqarilgan nizom avtonom transport toifalarini (yengil va og‘ir avtomobillar, avtobuslar, texnika, mototsikllar) belgilaydi hamda sertifikatlash, xavfsizlik, infratuzilma, litsenziyalash, texnik ko‘rik va ruxsatnomalar talablarini o‘rnatadi. Operatorlar nosozliklar haqida RTA ga xabar berishi, faqat RTA belgilagan bo‘laklar va hududlarda harakatlanishi, boshqaruv tizimini o‘zgartirish uchun esa oldindan ruxsat olishi shart. Qonun va uning ijro nizomi birgalikda o‘rganilsa, O‘zbekistonda avtonom transportni bosqichma-bosqich joriy etish tartibini ishlab chiqishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796095395528,
+  "updatedAt": 1796095395528
+ },
+ {
+  "id": "a20261201-20",
+  "ident": "YR-20261201-20",
+  "title": "Administrative Resolution No. (363) of 2026 Concerning the Rules and Criteria for Designating Peak Hours, Premium Public Car Park Locations, Event Locations and Public Car Parks Adjacent Thereto",
+  "authors": [
+   "Roads and Transport Authority (RTA)"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtoturargoh",
+   "pik soatlar",
+   "to‘xtash joyi to‘lovi",
+   "harakatni boshqarish",
+   "платные парковки",
+   "parking pricing",
+   "peak hours"
+  ],
+  "abs": "RTA resolution of 18 May 2026 defining peak hours for public parking fees (Mon–Sat 8–10 a.m. and 4–8 p.m., with separate Ramadan hours) and criteria for premium car parks, e.g. within 700 m of public transport or next to an arterial road operating at 70% of design capacity with 70% occupancy. It also lists major events whose adjacent car parks are charged and sets the procedure for amending the rules.",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Administrative%20Resolution%20No.%20%28363%29%20of%202026%20Concerning%20the%20Rules%20and%20Criteria%20for%20Designating%20Peak%20Hours.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubayda pik soatlar, premium jamoat avtoturargohlari va tadbirlar yonidagi turargohlarni belgilash qoidalari va mezonlari to‘g‘risida RTA ning 2026-yil 363-son ma’muriy qarori",
+    "ab": "2026-yil 18-mayda qabul qilingan qaror jamoat avtoturargohlari uchun pik soatlarni (dushanba–shanba 8:00–10:00 va 16:00–20:00, Ramazonda alohida jadval) belgilaydi. Premium turargoh mezonlari: jamoat transportidan 700 m radiusda bo‘lish, yonidagi magistral yo‘l loyiha o‘tkazuvchanligining 70 % iga yuklangan va turargoh bandligi 70 % dan yuqori bo‘lishi. Bu talabga asoslangan (dinamik) to‘xtash narxlarini belgilashning aniq namunasi bo‘lib, Toshkent va boshqa shaharlarda tirbandlikni boshqarish va parkovka siyosatini ishlab chiqishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796095395529,
+  "updatedAt": 1796095395529
+ },
+ {
+  "id": "a20261201-21",
+  "ident": "YR-20261201-21",
+  "title": "Приказ Министра транспорта РК от 5 декабря 2025 года № 421 «О внесении изменений и дополнений в приказ и.о. Министра по инвестициям и развитию РК от 26 марта 2015 года № 316 „Об утверждении Правил государственного учета автомобильных дорог“»",
+  "authors": [
+   "Министерство транспорта Республики Казахстан",
+   "Комитет автомобильных дорог"
+  ],
+  "org": "Qozog‘iston Respublikasi",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘llarni davlat hisobi",
+   "pasportlashtirish",
+   "mobil laboratoriya",
+   "учет автомобильных дорог",
+   "паспортизация",
+   "road inventory",
+   "Kazakhstan"
+  ],
+  "abs": "Приказ № 421 от 5 декабря 2025 г. (рег. МЮ РК № 37554 от 08.12.2025, действующий) изменяет Правила государственного учета автомобильных дорог. Введено понятие «паспортизация автомобильных дорог»; технический учет построенных и реконструированных дорог проводится не позднее одного года после утверждения акта приемки, а паспорта дорог формируются по данным мобильной лаборатории.",
+  "link": "https://zakon.uchet.kz/rus/docs/V2500037554",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston Transport vazirining 2025-yil 5-dekabrdagi 421-son buyrug‘i: «Avtomobil yo‘llarini davlat hisobiga olish qoidalari»ga o‘zgartish va qo‘shimchalar",
+    "ab": "Buyruq (Adliya vazirligida 2025-yil 8-dekabrda 37554-son bilan ro‘yxatga olingan, amalda) yo‘llarni davlat hisobiga olish qoidalariga «avtomobil yo‘llarini pasportlashtirish» tushunchasini kiritadi. Yangi qurilgan va rekonstruksiya qilingan yo‘llar qabul dalolatnomasi tasdiqlangandan keyin ko‘pi bilan bir yil ichida texnik hisobga olinishi, yo‘l pasportlari esa mobil laboratoriya ma’lumotlari asosida shakllantirilishi belgilandi. O‘zbekistonda yo‘llarni raqamli inventarizatsiya qilish va diagnostika tizimini yangilashda qo‘shni davlat tajribasi sifatida muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796095395530,
+  "updatedAt": 1796095395530
+ },
+ {
+  "id": "a20261201-22",
+  "ident": "YR-20261201-22",
+  "title": "Yol, Köprü, Tünel, Bitümlü Kaplamalar, Bakım ve Trafik İşlerine Ait 2026 Yılı Birim Fiyat Listesi",
+  "authors": [
+   "Karayolları Genel Müdürlüğü — Program ve İzleme Dairesi Başkanlığı"
+  ],
+  "org": "KGM (Turkiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "birlik narxlar",
+   "smeta",
+   "yo‘l qurilishi narxi",
+   "ko‘prik va tunnel",
+   "единичные расценки",
+   "unit price list",
+   "KGM"
+  ],
+  "abs": "Official KGM schedule of unit prices for road, bridge, tunnel, bituminous pavement, maintenance and traffic works, valid from 1 January 2026. Each item has a code, description, unit and price in Turkish lira, covering machinery hourly rates, aggregates, concrete, excavation and haulage formulas, tunnels, drainage, guardrails and surfacing; a cover letter sets 2026 base prices for items not on the national list.",
+  "link": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/MerkezBirimler/ProgramIzlemeDairesiBaskanligi/2026YiliBirimFiyatListesi.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l, ko‘prik, tunnel, bitumli qoplamalar, saqlash va harakat ishlari bo‘yicha 2026-yil birlik narxlari ro‘yxati (KGM, Turkiya)",
+    "ab": "Turkiya Avtomobil yo‘llari bosh boshqarmasining 2026-yil 1-yanvardan amal qiluvchi rasmiy birlik narxlari ro‘yxati. Har bir pozitsiya uchun kod, ish tavsifi, o‘lchov birligi va lira hisobidagi narx berilgan: mashina-soat narxlari, chaqiq tosh va inert materiallar, beton, qazish va tashish formulalari, tunnel ishlari, drenaj, to‘siqlar va qoplamalar. O‘zbekistonda yo‘l ishlari smeta normalarini xalqaro amaliyot bilan solishtirish va ish turlari tasnifini takomillashtirishda foydali manba (til — turkcha)."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796095395531,
+  "updatedAt": 1796095395531
+ },
+ {
+  "id": "a20261201-23",
+  "ident": "YR-20261201-23",
+  "title": "Trafik İşaretleme Standartlarında Yapılan Değişiklikler İle Standart Kapsamına Alınan ve Kodu Değişen Trafik İşaret Levhaları (2025)",
+  "authors": [
+   "Karayolları Genel Müdürlüğü"
+  ],
+  "org": "KGM (Turkiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l belgilari",
+   "harakat belgilash standarti",
+   "piyodalar o‘tish joyi",
+   "elektr skuter",
+   "дорожные знаки",
+   "traffic signs",
+   "KGM"
+  ],
+  "abs": "KGM page (2025) publishing the amendments to the Turkish traffic marking standards: traffic signs newly brought into the standard and signs whose codes have changed. It provides the revised sign sheets as PDFs for built-up areas (Meskun Mahal), pedestrian crossings (Yaya Geçidi) and electric scooters with their drawings.",
+  "link": "https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikIsaret2025.aspx",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turkiya harakatni belgilash standartlariga kiritilgan o‘zgarishlar: standartga yangi kiritilgan va kodi o‘zgargan yo‘l belgilari (2025)",
+    "ab": "KGM ning 2025-yilgi sahifasida harakatni tashkil etish standartlariga kiritilgan o‘zgarishlar e’lon qilingan: yangi qo‘shilgan va kodi o‘zgartirilgan yo‘l belgilari. Aholi punktlari, piyodalar o‘tish joylari hamda elektr skuterlar uchun belgilar va ularning chizmalari alohida PDF fayllarda berilgan. Elektr samokatlar ko‘payayotgan O‘zbekiston shaharlarida yo‘l belgilari va O‘zDSt standartlarini yangilashda qiyosiy material sifatida dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796095395532,
+  "updatedAt": 1796095395532
  }
 ]
