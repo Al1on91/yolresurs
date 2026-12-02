@@ -19,15 +19,15 @@
    "id": "s03",
    "topic": "Avtomobil yo‘llarining rejasi, bo‘ylama va ko‘ndalang kesimlarini loyihalash",
    "basis": "ShNQ 2.05.02-23, 6-bob (lex.uz 7205692)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "yol-rejasi-va-kesimlari"
   },
   {
    "id": "s04",
    "topic": "Yo‘l jihozlari, to‘siqlar va harakat xavfsizligini ta’minlash",
    "basis": "ShNQ 2.05.02-23, 4- va 11-boblar (lex.uz 7205692)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "yol-jihozlari-va-xavfsizlik"
   },
   {
    "id": "s05",
@@ -272,5 +272,5 @@
   "a20261130-08",
   "a20261130-09"
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }

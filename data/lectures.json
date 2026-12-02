@@ -1,5 +1,5 @@
 {
- "v": "2026-12-01",
+ "v": "2026-12-02",
  "items": [
   {
    "id": "kesishma-va-tutashmalar",
@@ -31,6 +31,35 @@
    }
   },
   {
+   "id": "yol-jihozlari-va-xavfsizlik",
+   "title": "Yo‘l jihozlari, to‘siqlar va harakat xavfsizligini ta’minlash",
+   "subject": "Avtomobil yo‘llarini loyihalash",
+   "date": "2026-12-02",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "harakat xavfsizligi",
+    "yo‘l to‘siqlari",
+    "yo‘lni yoritish",
+    "signal ustunchalari",
+    "yo‘l belgilari va chiziqlari",
+    "piyodalar o‘tish joylari",
+    "ShNQ 2.05.02-23"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 2025,
+    "15": 3641,
+    "20": 4900
+   }
+  },
+  {
    "id": "yol-poyini-loyihalash",
    "title": "Avtomobil yo‘llarining yo‘l poyini (yer to‘shamasini) loyihalash",
    "subject": "Avtomobil yo‘llarini loyihalash",
@@ -58,6 +87,35 @@
     "10": 2066,
     "15": 3656,
     "20": 4940
+   }
+  },
+  {
+   "id": "yol-rejasi-va-kesimlari",
+   "title": "Avtomobil yo‘llarining rejasi, bo‘ylama va ko‘ndalang kesimlarini loyihalash",
+   "subject": "Avtomobil yo‘llarini loyihalash",
+   "date": "2026-12-02",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "hisobiy tezlik",
+    "ko‘ndalang kesim",
+    "viraj",
+    "o‘tish egrisi",
+    "bo‘ylama profil",
+    "ko‘rinish masofasi",
+    "ShNQ 2.05.02-23"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 1912,
+    "15": 3571,
+    "20": 5126
    }
   },
   {

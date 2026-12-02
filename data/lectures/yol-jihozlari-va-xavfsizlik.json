@@ -1,0 +1,1017 @@
+{
+ "id": "yol-jihozlari-va-xavfsizlik",
+ "title": "Yo‘l jihozlari, to‘siqlar va harakat xavfsizligini ta’minlash",
+ "subject": "Avtomobil yo‘llarini loyihalash",
+ "date": "2026-12-02",
+ "checked": "2026-12-02",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "harakat xavfsizligi",
+  "yo‘l to‘siqlari",
+  "yo‘lni yoritish",
+  "signal ustunchalari",
+  "yo‘l belgilari va chiziqlari",
+  "piyodalar o‘tish joylari",
+  "ShNQ 2.05.02-23"
+ ],
+ "src": {
+  "r": {
+   "s": "ShNQ 2.05.02-23",
+   "t": "ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 23-avgustdagi 01/2-61-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7205692",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘li faqat yo‘l poyi va qoplamadan iborat emas. Haydovchi yo‘lni belgilar, chiziqlar, to‘siqlar, signal ustunchalari va yoritish orqali «o‘qiydi». Shu vositalar unga qaysi tezlikda harakatlanish, qayerda burilish, qayerda to‘xtash kerakligini oldindan aytib turadi, xato qilganda esa oqibatini yengillashtiradi. Shuning uchun yo‘l jihozlari va harakat xavfsizligini ta’minlash tadbirlari loyihaning ajralmas qismi hisoblanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu masalalar amaldagi **ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»** shaharsozlik normalari va qoidalarida tartibga solingan. Uning 4-bobi «Harakat xavfsizligi va uni tashkil qilish» deb nomlanadi va loyiha yechimlariga qo‘yiladigan umumiy talablar, xavflilikni baholash, belgilar va chiziqlar sxemalari hamda yo‘llarni yoritishni qamrab oladi [[r|25-band]]–[[r|43-band]]. 11-bob «Yo‘lni jihozlash va himoyalovchi yo‘l inshootlari» esa to‘siqlar, yo‘naltiruvchi qurilmalar, yo‘l belgilari va chiziqlari, shuningdek ko‘chki va qum ko‘chishidan himoya inshootlariga bag‘ishlangan [[r|393-band]]–[[r|420-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ushbu ma’ruzada loyiha yechimlari qanday xavfsizlik talablariga javob berishi, yo‘l qayerda va qanday yoritilishi, to‘siqlarning guruhlari, ularni o‘rnatish shartlari va turlari, piyodalar uchun to‘siqlar va o‘tish joylari, signal ustunchalari hamda yo‘lni tabiiy xavflardan himoyalash ko‘rib chiqiladi. Barcha raqamli qiymatlar me’yorning tegishli bandi ko‘rsatilgan holda beriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga yo‘l jihozlarini tanlash va joylashtirishning me’yoriy asoslarini tushuntirish, ularni yo‘l toifasi, harakat jadalligi va joy sharoitiga qarab asoslash ko‘nikmasini shakllantirishdir.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Harakat xavfsizligiga qo‘yiladigan umumiy talablar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor loyiha yechimlari oldiga to‘rtta asosiy vazifa qo‘yadi: avtomobillarning hisobiy tezlikda xavfsiz va qulay harakatlanishi; haydovchining kutganiga mos, bir xil harakat sharoitlari; kesishma va tutashmalarning xavfsiz joylashuvi; g‘ildirak shinasining qoplama bilan yetarli ilashishi [[r|25-band]]. Bu vazifalar o‘zaro bog‘liq: masalan, qoplama sirpanchiq bo‘lsa, hisobiy tezlikda xavfsiz harakat ta’minlanmaydi, kutilmagan keskin egrilik esa haydovchining bir xil sharoitga bo‘lgan ishonchini buzadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shu vazifalarni bajarish uchun loyihada bir qator masalalar albatta yechilishi kerak [[r|26-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "noqulay mavsumlarda xavfsizlik — reja va bo‘ylama kesimdagi egriliklar, qiyaliklar hamda qoplamaning ilashish xususiyatlarini yaxshilash orqali;",
+    "favqulodda vaziyatda avtomobilni xavfsiz to‘xtatish imkoniyati;",
+    "I–II toifali yo‘llarda avariyadan saqlovchi chiqish yo‘llarini yoritish tizimi bilan ta’minlash;",
+    "yo‘lni yoritish, ko‘rinishni ta’minlash, yo‘l jihozlari, belgilar joylashuvi va chiziqlar sxemasi;",
+    "to‘siqlar va yo‘naltiruvchi qurilmalarni joylashtirish sxemasi;",
+    "yo‘nalish ko‘rsatkich sxemalari, avtomatlashtirilgan tizimlar va svetoforlarni joriy etish;",
+    "kesishma va tutashmalar, sun’iy inshootlar, dam olish maydonchalari, to‘xtash joylari, avtobus bekatlari va servis binolarini xavfsiz joylashtirish va jihozlash."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyiha yechimlari maxsus uslubiy ko‘rsatmalar asosida baholanadi; bunda harakat tezligi, xavfsizlik, yo‘lning o‘tkazuvchanligi, tashish xarajatlari va haydash qulayligi hisobga olinadi [[r|27-band]]. Demak, xavfsizlik alohida emas, balki iqtisodiy va texnik ko‘rsatkichlar bilan birga baholanadi: eng arzon yechim har doim ham eng maqbul bo‘lavermaydi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Harakat xavfsizligiga oid asosiy talablar va ularning manbai",
+   "head": [
+    "Talab",
+    "Mazmuni",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Loyiha maqsadlari",
+     "Hisobiy tezlikda xavfsiz harakat, bir xil sharoit, xavfsiz kesishmalar, yetarli ilashish",
+     "[[r|25-band]]"
+    ],
+    [
+     "Loyiha tarkibi",
+     "Yoritish, ko‘rinish, belgilar va chiziqlar sxemasi, to‘siqlar, svetoforlar",
+     "[[r|26-band]]"
+    ],
+    [
+     "Baholash",
+     "Tezlik, xavfsizlik, o‘tkazuvchanlik, xarajatlar, qulaylik",
+     "[[r|27-band]]"
+    ],
+    [
+     "Tezlik grafigi",
+     "Reja va bo‘ylama kesim o‘lchamlariga qarab tezlik o‘zgarishi",
+     "[[r|28-band]]"
+    ],
+    [
+     "Xavflilik",
+     "Nisbiy avariya yoki xavfsizlik koeffitsienti",
+     "[[r|29-band]]"
+    ],
+    [
+     "Belgilar va chiziqlar",
+     "GOST 23457-86 bo‘yicha sxema",
+     "[[r|30-band]]"
+    ]
+   ],
+   "src": "r|25-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avariyadan saqlovchi chiqish yo‘llari — tormozi ishdan chiqqan avtomobil uzun qiyalikda to‘xtay oladigan maxsus qism. Ular kechasi ham ko‘rinishi uchun I–II toifali yo‘llarda yoritish tizimi bilan jihozlanadi [[r|26-band]]. Bunday yechim baland tog‘ yo‘llarida, uzun tushishlarda ayniqsa muhimdir.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bir xil harakat sharoiti talabi amaliyotda «yo‘lning izchilligi» deb ham ataladi. Masalan, uzun to‘g‘ri qismdan keyin keladigan kichik radiusli egrilik haydovchi uchun kutilmagan bo‘ladi: u tezlikni o‘z vaqtida pasaytirmaydi. Shuning uchun loyihada qo‘shni elementlar o‘lchamlari bir-biriga mos tanlanadi, mos kelmagan joylar esa belgilar, chiziqlar, signal ustunchalari va yoritish bilan qo‘shimcha ajratib ko‘rsatiladi [[r|25-band]], [[r|26-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xavflilikni baholash va tezlik grafigi",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l elementlarining o‘lchamlari xavfsizlik, qulaylik va bir-biriga mosligi nuqtai nazaridan kompyuterda hisoblash yoki dala kuzatuvlari orqali baholanganda, alohida avtomobil tezligining reja va bo‘ylama kesim o‘lchamlariga qarab o‘zgarish grafigi tuziladi [[r|28-band]]. Bu grafikda tezlik keskin pasayadigan joylar darhol ko‘zga tashlanadi — aynan shu joylar odatda yo‘l-transport hodisalari to‘planadigan uchastkalardir.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qismining xavflilik darajasi nisbiy avariya koeffitsienti yoki xavfsizlik koeffitsienti ko‘rsatkichlari bilan baholanadi; yakuniy avariya koeffitsientini hisoblashda yo‘l sharoitlarini aks ettiruvchi xususiy koeffitsientlar ham kiritiladi [[r|29-band]]. Turli sharoitlarda o‘tkazuvchanlik ham baholanadi: uning eng katta qiymati mahalliy kamaytiruvchi koeffitsientlarni hisobga olgan holda MShN 25-05 ga muvofiq aniqlanadi [[r|29-band]].",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "xususiy avariya koeffitsientlari — har bir omil (egrilik radiusi, qiyalik, qatnov qismi kengligi, ko‘rinish masofasi va boshqalar) ta’sirini alohida ifodalaydi;",
+    "yakuniy avariya koeffitsienti — xususiy koeffitsientlarning birgalikdagi ta’sirini ko‘rsatadi va uchastkalarni xavflilik darajasi bo‘yicha solishtirish imkonini beradi;",
+    "xavfsizlik koeffitsienti — qo‘shni uchastkalardagi tezliklar nisbati orqali yo‘lning izchilligini baholaydi."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Baholash natijasida xavfli deb topilgan uchastkalarda geometrik elementlarni yaxshilash, agar buning imkoni bo‘lmasa — jihozlar bilan xavfni kamaytirish choralari ko‘riladi: tezlikni cheklash belgilari, yo‘naltiruvchi qurilmalar, to‘siqlar, yoritish va yorqin rangli qoplamalar [[r|26-band]], [[r|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Amaliy jihatdan tezlik grafigi loyihalovchi uchun «diagnostika vositasi» vazifasini bajaradi. Grafik bo‘yicha qo‘shni uchastkalarda tezlik keskin farq qiladigan joylar aniqlanadi, so‘ng ular uchun alohida yechim ishlab chiqiladi. Shu tarzda xavfsizlik choralari butun yo‘l bo‘ylab bir tekis emas, balki eng zarur joylarda jamlanadi, bu esa mablag‘dan samarali foydalanishga imkon beradi [[r|27-band]], [[r|28-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l belgilari, chiziqlar va yorqin rangli qoplamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihada yo‘l belgilarini o‘rnatish joylari, o‘rnatish usuli, belgilar joylashuvi va yo‘l chiziqlari sxemasi ishlab chiqiladi; harakatni boshqarish vositalarini joylashtirish sxemasi GOST 23457-86 ga muvofiq tuziladi [[r|30-band]]. 11-bobda bu talab yana bir bor takrorlanadi: yo‘l belgilari GOST 23457-86 bo‘yicha joylashtiriladi, ularning texnik tavsiflari O‘z DSt 3283:2019 ga, belgilar tayanchlari esa GOST 25459-82 va amaldagi namunaviy loyihalarga muvofiq bo‘lishi kerak [[r|412-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l chiziqlari ham GOST 23457-86 bo‘yicha qo‘llanadi, chiziq elementlari esa O‘z DSt 3419-22 talablariga mos bo‘lishi kerak [[r|413-band]]. Shunday qilib, belgilar va chiziqlarning «qayerda» qo‘llanishini GOST 23457-86, «qanday» bo‘lishini esa milliy standartlar belgilaydi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yo‘l belgilari va chiziqlariga oid me’yoriy hujjatlar",
+   "head": [
+    "Jihoz",
+    "Qo‘llash qoidalari",
+    "Texnik talablar",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Yo‘l belgilari",
+     "GOST 23457-86",
+     "O‘z DSt 3283:2019",
+     "[[r|412-band]]"
+    ],
+    [
+     "Belgilar tayanchlari",
+     "—",
+     "GOST 25459-82, namunaviy loyihalar",
+     "[[r|412-band]]"
+    ],
+    [
+     "Yo‘l chiziqlari",
+     "GOST 23457-86",
+     "O‘z DSt 3419-22",
+     "[[r|413-band]]"
+    ],
+    [
+     "Harakatni boshqarish vositalari sxemasi",
+     "GOST 23457-86",
+     "—",
+     "[[r|30-band]]"
+    ]
+   ],
+   "src": "r|412-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Umumiy foydalanishdagi yo‘llarda reklama joylashtirishga yo‘l qo‘yiladi, ammo faqat harakat xavfsizligi ta’minlangan sharoitda [[r|31-band]]. Reklama haydovchi diqqatini chalg‘itmasligi, belgilarni to‘smasligi va ko‘rinishni cheklamasligi kerak.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "To‘siqlar qoplama fonida yomon ko‘rinadigan joylarda **yorqin rangli qoplamalar** qo‘llanadi [[r|32-band]]. Ular haydovchining diqqatini xavfli joyga oldindan qaratadi. Me’yor bunday joylar sifatida quyidagilarni sanaydi [[r|32-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "«zebra» turidagi piyodalar o‘tish joylari;",
+    "avtobus bekatlari;",
+    "tezlikni o‘zgartirish tasmalari;",
+    "ko‘tarilishdagi qo‘shimcha tasmalar;",
+    "to‘xtash tasmalari;",
+    "tunnel va yo‘l o‘tkazgichlar ostidagi qatnov qismi;",
+    "temir yo‘l kesishmalari;",
+    "kichik ko‘priklar;",
+    "to‘siqlar qoplama fonida yomon ko‘rinadigan boshqa joylar."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Aholi punktlarida nogironligi bo‘lgan shaxslar va keksalar uchun transport va piyodalar yo‘laklari ShNQ 2.07.01-23 hamda ShNQ 2.07.02-22 ga muvofiq loyihalanadi [[r|32-band]]. Bu talab piyodalar o‘tish joylari, bekatlar va yo‘laklarning barcha foydalanuvchilar uchun qulay bo‘lishini ta’minlaydi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Belgilar va chiziqlar sxemasini tuzishda ularning bir-birini to‘ldirishiga e’tibor beriladi: chiziq haydovchiga tasmani va harakat traektoriyasini ko‘rsatadi, belgi esa talab yoki ogohlantirishni aniq ifodalaydi. Belgi tayanchlarining o‘zi ham to‘siq bo‘lishi mumkinligi sababli ular qatnov qismiga yaqin joylashganda to‘siqlar bilan himoyalanadi [[r|396-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yorqin rangli qoplama qo‘llanadigan joylarning umumiy jihati shundaki, ularda harakat sharoiti o‘zgaradi: tezlik pasayadi, oqimga yangi avtomobillar qo‘shiladi yoki undan ajraladi, piyoda paydo bo‘ladi. Rangli qoplama bu o‘zgarishni haydovchiga belgi va chiziqlardan oldinroq sezdiradi [[r|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtomobil yo‘llarini sun’iy yoritish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kechasi yoqiladigan elektr yoritgichlar aholi punktlari chegarasida, katta ko‘priklarda, avtobus bekatlarida, I va II toifali yo‘llarning o‘zaro va temir yo‘llar bilan kesishmalarida, transport yechimining barcha bog‘lovchi tarmoq tugunlarida va ularga kelish joylarida kamida 250 m masofada, shuningdek halqasimon kesishmalarda ko‘zda tutiladi [[r|33-band]]. Yoritiladigan qismlar orasidagi masofa 250 m dan kam bo‘lsa, yo‘lni uzluksiz yoritish tashkil qilinadi [[r|33-band]]. Bu talab haydovchi ko‘zining yorug‘ va qorong‘i qismlar almashinuviga qayta-qayta moslashishiga yo‘l qo‘ymaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Aholi punktlaridan tashqarida qoplamaning yoritilganligi (ravshanligi) quyidagicha bo‘lishi kerak [[r|34-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Aholi punktlaridan tashqarida qoplamaning o‘rtacha ravshanligi",
+   "head": [
+    "Yo‘l qismi",
+    "Ravshanlik, kd/m²"
+   ],
+   "rows": [
+    [
+     "Katta va o‘rta ko‘priklarda, I toifali yo‘l uchun",
+     "0,8"
+    ],
+    [
+     "II toifali yo‘l uchun",
+     "0,6"
+    ],
+    [
+     "Transport yechimlarining bog‘lovchi tarmoqlarida",
+     "0,4"
+    ]
+   ],
+   "src": "r|34-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l bilan bir sathli kesishmalarda yoritgichlar temir yo‘l transportida mehnatni muhofaza qilish qoidalaridagi sun’iy yoritish me’yorlariga javob berishi kerak [[r|35-band]]. Avtomobil yo‘llari qismlaridagi yoritish umuman ShNQ 2.04.18-22 ga muvofiq loyihalanadi [[r|38-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Yoritgich tayanchlarini joylashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yoritgich tayanchlari yo‘l poyidan tashqarida o‘rnatiladi; qatnov qismi chetidan tayanchning eng yaqin chetigacha bo‘lgan masofa kamida 1,75 m bo‘lishi kerak [[r|36-band]]. Tayanchlar suv oqizish ariqlari yoki yo‘l bo‘yi kyuvetlari orqasiga qo‘yiladi, kengligi 5 m dan kam bo‘lmagan ajratish tasmalarida esa to‘siqlar bilan birga o‘rnatiladi [[r|37-band]]. Tayanch — qattiq to‘siq, unga urilish og‘ir oqibatlarga olib keladi; shuning uchun uni qatnov qismidan uzoqlashtirish yoki to‘siq bilan himoyalash asosiy talab hisoblanadi.",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Yoritgich tayanchlarini joylashtirish sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 340\" width=\"820\" height=\"340\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"340\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Yoritgich tayanchlari: ko‘ndalang kesim (sxematik)</text>\n<rect x=\"60\" y=\"230\" width=\"230\" height=\"16\" fill=\"#9aa7b5\"/>\n<rect x=\"290\" y=\"230\" width=\"120\" height=\"16\" fill=\"#cfe9d9\"/>\n<rect x=\"410\" y=\"230\" width=\"230\" height=\"16\" fill=\"#9aa7b5\"/>\n<text x=\"175\" y=\"268\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">Qatnov qismi</text>\n<text x=\"350\" y=\"268\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">Ajratish tasmasi</text>\n<text x=\"525\" y=\"268\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">Qatnov qismi</text>\n<line x1=\"350\" y1=\"230\" x2=\"350\" y2=\"90\" stroke=\"#0d5aa7\" stroke-width=\"5\"/>\n<line x1=\"350\" y1=\"92\" x2=\"300\" y2=\"80\" stroke=\"#0d5aa7\" stroke-width=\"4\"/><line x1=\"350\" y1=\"92\" x2=\"400\" y2=\"80\" stroke=\"#0d5aa7\" stroke-width=\"4\"/>\n<rect x=\"318\" y=\"208\" width=\"10\" height=\"22\" fill=\"#c0392b\"/><rect x=\"372\" y=\"208\" width=\"10\" height=\"22\" fill=\"#c0392b\"/>\n<text x=\"350\" y=\"300\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c0392b\">kenglik ≥ 5 m: tayanch to‘siqlar bilan birga</text>\n<line x1=\"640\" y1=\"200\" x2=\"640\" y2=\"246\" stroke=\"#556476\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n<path d=\"M640,246 L690,246 L705,262 L720,246 L760,246\" fill=\"none\" stroke=\"#556476\" stroke-width=\"2\"/>\n<line x1=\"745\" y1=\"246\" x2=\"745\" y2=\"110\" stroke=\"#0d5aa7\" stroke-width=\"5\"/>\n<line x1=\"745\" y1=\"112\" x2=\"700\" y2=\"100\" stroke=\"#0d5aa7\" stroke-width=\"4\"/>\n<line x1=\"640\" y1=\"200\" x2=\"745\" y2=\"200\" stroke=\"#c0392b\" stroke-width=\"2\"/>\n<polygon points=\"640,200 650,195 650,205\" fill=\"#c0392b\"/><polygon points=\"745,200 735,195 735,205\" fill=\"#c0392b\"/>\n<text x=\"692\" y=\"192\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\">≥ 1,75 m</text>\n<text x=\"705\" y=\"290\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">ariq / kyuvet</text>\n<text x=\"705\" y=\"306\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">orqasida</text>\n</svg>",
+   "src": "r|36-band, 37-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Kechki vaqtda yoritishni kamaytirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kechasi tashqi yoritishni yoritgichlarning yarmini o‘chirish orqali kamaytirishga ruxsat beriladi: 300 m dan uzun qismlarda, ko‘prik va tunnellarga yaqinlashishda, avtomobil va temir yo‘l kesishmalariga yaqinlashishda [[r|39-band]]. Biroq ayrim joylarda yoritgichlarni o‘chirish taqiqlanadi, chunki ular ko‘rinish cheklangan yoki piyoda bilan to‘qnashuv xavfi yuqori bo‘lgan joylardir.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Yoritgichlarni o‘chirishga yo‘l qo‘yilmaydigan joylar",
+   "head": [
+    "Joy",
+    "Shart"
+   ],
+   "rows": [
+    [
+     "Ketma-ket joylashgan yoritgichlar",
+     "ikkitasini birga o‘chirish mumkin emas; tarmoqlanish va qo‘shilish joylarida ham"
+    ],
+    [
+     "Bo‘ylama kesimdagi qavariq egrilik cho‘qqisi",
+     "radiusi 300 m dan kam bo‘lsa"
+    ],
+    [
+     "Piyodalar yo‘laklari",
+     "barcha hollarda"
+    ],
+    [
+     "Jamoat transporti bekatlari",
+     "barcha hollarda"
+    ],
+    [
+     "Rejadagi egriliklar",
+     "radiusi 100 m dan kichik bo‘lsa"
+    ]
+   ],
+   "src": "r|39-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yoritish tarmog‘i yaqin aholi punktining elektr taqsimlash tarmog‘idan yoki yaqin sanoat korxonalari tarmoqlaridan ta’minlanadi, boshqaruv esa yo‘l yaqinidagi dispetcherlik punktidan markazlashtirilgan holda amalga oshiriladi [[r|40-band]], [[r|42-band]]. Temir yo‘l kesishmalarida, agar shu uchastkada bo‘ylama elektr ta’minoti yoki elektr blokirovka tarmoqlari bo‘lsa, yoritish asosan temir yo‘l tarmoqlaridan quvvatlanadi [[r|41-band]]. Texnik-iqtisodiy jihatdan asoslangan hollarda muqobil elektr energiyasi manbalaridan foydalanishga yo‘l qo‘yiladi [[r|43-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: uzluksiz yoritish zarurligini aniqlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Aholi punktidan tashqarida II toifali yo‘lda ikkita avtobus bekati joylashgan, ularning yoritiladigan qismlari orasidagi masofa 180 m. Bekatlarda yoritish majburiy [[r|33-band]]. Yoritiladigan qismlar orasidagi masofa 250 m dan kam bo‘lgani uchun ular orasidagi uchastka ham yoritiladi, ya’ni uzluksiz yoritish tashkil etiladi [[r|33-band]]. Qoplamaning ravshanligi II toifali yo‘l uchun 0,6 kd/m² dan kam bo‘lmasligi kerak [[r|34-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Agar bekatlar orasidagi uchastka uzunligi 300 m dan oshsa, kechasi u yerdagi yoritgichlarning yarmini o‘chirish mumkin, ammo bekatlar va piyodalar yo‘laklari ustidagi yoritgichlar o‘chirilmaydi, ketma-ket ikki yoritgich ham birga o‘chirilmaydi [[r|39-band]]. Tayanchlar qatnov qismi chetidan kamida 1,75 m uzoqlikda, kyuvet orqasida joylashtiriladi [[r|36-band]], [[r|37-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "To‘siqlar: guruhlari va o‘rnatish shartlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Harakatni tashkil etuvchi yo‘l jihozlari — to‘siqlar, belgilar, chiziqlar, yo‘naltiruvchi qurilmalar, yoritish, svetoforlar va harakatni avtomatlashtirilgan boshqarish vositalari — ko‘kalamzorlashtirish va kichik me’moriy shakllar bilan uyg‘un holda loyihalanadi [[r|393-band]]. Ular ichida to‘siqlar avtomobil yo‘ldan chiqib ketganda halokat oqibatini to‘g‘ridan-to‘g‘ri kamaytiradigan yagona vosita hisoblanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘siqlar vazifasiga ko‘ra ikki guruhga bo‘linadi [[r|394-band]]. **I guruh** to‘siqlari avtomobilning xavfli joylarda, ko‘prik va yo‘l o‘tkazgichlarda yo‘ldan chiqib ketishiga, qarama-qarshi oqimga o‘tib ketishiga va yirik inshootlarga urilishiga yo‘l qo‘ymaydi. Ularga to‘xtatuvchi turdagi to‘siqlar (balandligi kamida 0,75 m) va g‘ildirak to‘sgich parapetlar (balandligi kamida 0,6 m) kiradi [[r|394-band]]. **II guruh** to‘siqlari piyodalar harakatini tartibga soladi va hayvonlarning qatnov qismiga chiqishiga to‘sqinlik qiladi; ular 0,8–1,5 m balandlikdagi panjara yoki sim to‘r ko‘rinishida bo‘ladi [[r|394-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "To‘siq guruhlari va ularning balandligi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 320\" width=\"820\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"320\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">To‘siqlarning eng kichik balandligi</text>\n<line x1=\"40\" y1=\"250\" x2=\"780\" y2=\"250\" stroke=\"#556476\" stroke-width=\"3\"/>\n<rect x=\"100\" y=\"175\" width=\"12\" height=\"75\" fill=\"#556476\"/><rect x=\"80\" y=\"180\" width=\"80\" height=\"22\" fill=\"#0d5aa7\"/>\n<text x=\"120\" y=\"275\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">To‘xtatuvchi to‘siq</text>\n<text x=\"120\" y=\"292\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0d5aa7\">≥ 0,75 m</text>\n<rect x=\"290\" y=\"190\" width=\"70\" height=\"60\" fill=\"#9aa7b5\"/>\n<text x=\"325\" y=\"275\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">G‘ildirak to‘sgich parapet</text>\n<text x=\"325\" y=\"292\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0d5aa7\">≥ 0,6 m</text>\n<text x=\"215\" y=\"60\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">I guruh</text>\n<line x1=\"60\" y1=\"70\" x2=\"380\" y2=\"70\" stroke=\"#0b3a6e\" stroke-width=\"1.5\"/>\n<g stroke=\"#2e7d32\" stroke-width=\"3\">\n<line x1=\"500\" y1=\"100\" x2=\"500\" y2=\"250\"/><line x1=\"720\" y1=\"100\" x2=\"720\" y2=\"250\"/>\n<line x1=\"500\" y1=\"100\" x2=\"720\" y2=\"100\"/><line x1=\"500\" y1=\"175\" x2=\"720\" y2=\"175\"/></g>\n<g stroke=\"#2e7d32\" stroke-width=\"1.5\">\n<line x1=\"540\" y1=\"100\" x2=\"540\" y2=\"250\"/><line x1=\"580\" y1=\"100\" x2=\"580\" y2=\"250\"/><line x1=\"620\" y1=\"100\" x2=\"620\" y2=\"250\"/><line x1=\"660\" y1=\"100\" x2=\"660\" y2=\"250\"/><line x1=\"700\" y1=\"100\" x2=\"700\" y2=\"250\"/></g>\n<text x=\"610\" y=\"275\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">Panjara yoki sim to‘r</text>\n<text x=\"610\" y=\"292\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#2e7d32\">0,8 — 1,5 m</text>\n<text x=\"610\" y=\"60\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">II guruh</text>\n<line x1=\"470\" y1=\"70\" x2=\"750\" y2=\"70\" stroke=\"#0b3a6e\" stroke-width=\"1.5\"/>\n</svg>",
+   "src": "r|394-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I guruh to‘siqlari I–IV va Ic–IIIc toifali yo‘llarning yoqasida quyidagi hollarda o‘rnatiladi [[r|395-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "I guruh to‘siqlari o‘rnatiladigan asosiy holatlar",
+   "head": [
+    "Holat",
+    "Shart",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Ko‘tarma qiyaligi 1:3 va undan tik",
+     "Ko‘tarma balandligi 59-jadvaldagi qiymatdan kam emas",
+     "[[r|395-band]]"
+    ],
+    [
+     "Yo‘l temir yo‘l, chuqurligi 2 m va undan ortiq suv kanali, jar yoki tog‘ darasiga parallel",
+     "Istiqboldagi jadallik ≥ 4000 dona/sutka — chetdan 25 m gacha; < 4000 — 15 m gacha bo‘lgan masofada",
+     "[[r|395-band]]"
+    ],
+    [
+     "Ko‘tarma qiyaligi 1:3 dan tik",
+     "Istiqboldagi jadallik kamida 4000 dona/sutka",
+     "[[r|395-band]]"
+    ],
+    [
+     "Murakkab ko‘p sathli transport yechimlari",
+     "—",
+     "[[r|395-band]]"
+    ],
+    [
+     "Inshootlarga yaqinlashish",
+     "Ko‘tarma 3 m va undan baland yoki inshoot oralig‘i 10 m dan ortiq; to‘siq inshoot uchlaridan har tomonga kamida 18 m",
+     "[[r|395-band]]"
+    ]
+   ],
+   "src": "r|395-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi chetidan 4 m dan kam masofada joylashgan belgi, aloqa liniyasi va yoritish tayanchlari to‘siqlar bilan himoyalanadi [[r|396-band]]. I guruh to‘siqlari yo‘l poyi chetidan to‘siqning bikrligiga qarab 0,5 m dan ko‘pi bilan 0,85 m gacha masofada o‘rnatiladi [[r|396-band]]: bikr to‘siq urilganda kam deformatsiyalanadi, egiluvchan to‘siq esa ko‘proq egiladi va orqasida bo‘sh joy talab qiladi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "I guruh to‘siqlari talab qilinadigan ko‘tarmaning eng kichik balandligi, m",
+   "head": [
+    "Yo‘l qismi",
+    "Bo‘ylama qiyalik, ‰",
+    "Jadallik 2000 dona/sutka ustuni",
+    "Jadallik 1000 dona/sutka ustuni"
+   ],
+   "rows": [
+    [
+     "To‘g‘ri qism yoki radiusi 600 m dan katta egrilik, radiusi 600 m dan kichik egrilikning ichki tomoni (tushishda yoki undan keyin)",
+     "40 gacha",
+     "3,0",
+     "4,0"
+    ],
+    [
+     "Xuddi shu",
+     "40 va undan ortiq",
+     "2,5",
+     "3,5"
+    ],
+    [
+     "Radiusi 600 m dan kichik egrilikning tashqi tomoni (tushishda yoki undan keyin)",
+     "40 gacha",
+     "2,5",
+     "3,5"
+    ],
+    [
+     "Algebraik farqi 50 ‰ va undan ortiq qiyaliklarni tutashtiruvchi botiq egrilik",
+     "—",
+     "2,5",
+     "3,5"
+    ],
+    [
+     "Radiusi 600 m dan kichik egrilikning tashqi tomoni (tushishda yoki undan keyin)",
+     "40 va undan ortiq",
+     "2,0",
+     "3,0"
+    ]
+   ],
+   "src": "r|395-band, 59-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinadiki, harakat jadalligi qancha yuqori, egrilik qancha keskin va qiyalik qancha katta bo‘lsa, to‘siq shuncha past ko‘tarmada ham talab qilinadi. Bu mantiqan tushunarli: bunday sharoitda avtomobilning yo‘ldan chiqib ketish ehtimoli ortadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "To‘siqlarni loyihalashda istiqboldagi 5-yilga mo‘ljallangan harakat jadalligi qabul qilinadi [[r|400-band]]. Ko‘prik, yo‘l o‘tkazgich va tonnelli o‘tish joylarining yo‘l poyi bilan tutashgan joylarida I guruh to‘siqlari GOST 23457-86 bo‘yicha, tutashgan joydan kamida 30 m masofada o‘rnatiladi; bu talab yo‘lning temir yo‘l bilan kesishgan joylariga ham taalluqli [[r|183-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l temir yo‘l, suv kanali yoki jarga parallel o‘tganda to‘siq zarurligi xavfli obyektgacha bo‘lgan masofa va jadallikka qarab aniqlanadi. Masalan, chuqurligi 2 m dan ortiq kanal yo‘l chetidan 20 m da joylashgan bo‘lsa, istiqboldagi jadallik 4000 dona/sutka va undan ko‘p bo‘lganda to‘siq kerak bo‘ladi (chegara 25 m), jadallik kam bo‘lganda esa talab qilinmaydi (chegara 15 m) [[r|395-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: to‘siq zarurligini aniqlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "III toifali yo‘lning to‘g‘ri qismida ko‘tarma balandligi 3,2 m, qiyaligi 1:3, bo‘ylama qiyalik 30 ‰. Istiqboldagi jadallik 59-jadvalning 2000 dona/sutka ustuniga to‘g‘ri keladi deb faraz qilaylik. Bu sharoit uchun eng kichik balandlik 3,0 m [[r|395-band]]; 3,2 m bundan katta, demak yo‘l yoqasida I guruh to‘siqlari o‘rnatiladi. Agar jadallik 1000 dona/sutka ustuniga mos kelsa, chegaraviy balandlik 4,0 m bo‘ladi va bu shart bo‘yicha to‘siq talab qilinmaydi [[r|395-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Endi shu yo‘l oralig‘i 12 m bo‘lgan ko‘prikka yaqinlashadi deylik. Inshoot oralig‘i 10 m dan ortiq bo‘lgani uchun ko‘tarma past bo‘lsa ham to‘siq o‘rnatiladi va u ko‘prik uchlaridan har tomonga kamida 18 m davom ettiriladi [[r|395-band]]. Yaqin atrofdagi yoritish tayanchi qatnov qismi chetidan 3 m da joylashgan bo‘lsa, u ham to‘siq bilan himoyalanadi, chunki bu masofa 4 m dan kam [[r|396-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "To‘siq turlari va ajratuvchi tasmadagi to‘siqlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l yoqasiga o‘rnatiladigan to‘siq turi yo‘l toifasi, rejadagi egrilik radiusi va to‘siqning egrilikning ichki yoki tashqi tomonida joylashuviga qarab tanlanadi [[r|397-band]]. Chegaraviy radius sifatida 600 m qabul qilingan. Me’yorda bir tomonlama energiya yutuvchi metall to‘siqlar (ustunchalar qadami 1, 2, 3 yoki 4 m), bikr metall, metall taxtali, temir-beton (ustunchalar qadami 1,25 yoki 2,5 m), trosli to‘siqlar, tog‘li joylardagi I–IV va Ic–IIIc toifali yo‘llar uchun esa parapet turidagi to‘siqlar nazarda tutilgan [[r|397-band]]. Ustunchalar qadami kichik bo‘lsa, to‘siq bikrroq bo‘ladi va kichik radiusli egrilikning tashqi tomoni kabi eng xavfli joylarga mos keladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "I toifali yo‘llarning ajratuvchi tasmasida I guruh to‘siqlari 60-jadval bo‘yicha o‘rnatiladi; tasma o‘qida xavfli to‘siqlar bo‘lsa, to‘siq qatnov qismi chetidan kamida 1 m masofada joylashtiriladi [[r|398-band]]. Ajratuvchi tasma kengligi 3 m dan ortiq bo‘lsa — ikki tomonlama metall to‘siqlar, 3 m va undan kam bo‘lsa — parapet turidagi temir-beton to‘siqlar qo‘llanadi [[r|399-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "I toifali yo‘lning ajratuvchi tasmasida to‘siq o‘rnatiladigan istiqboldagi jadallik, dona/sutka",
+   "head": [
+    "Ikki yo‘nalishdagi tasmalar soni",
+    "Tasmada xavfli to‘siqlar",
+    "Tasma kengligi 3–4 m",
+    "Tasma kengligi 5–6 m"
+   ],
+   "rows": [
+    [
+     "4",
+     "yo‘q",
+     "30000",
+     "40000"
+    ],
+    [
+     "4",
+     "bor",
+     "20000",
+     "30000"
+    ],
+    [
+     "6",
+     "yo‘q",
+     "40000",
+     "60000"
+    ],
+    [
+     "6",
+     "bor",
+     "30000",
+     "50000"
+    ]
+   ],
+   "src": "r|398-band, 60-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Trosli to‘siqlarni I va II toifali yo‘llarda qo‘llashga yo‘l qo‘yilmaydi [[r|401-band]]. Parapet to‘siqlarni alohida bloklar ko‘rinishida qurish mumkin emas; juda murakkab tog‘ sharoitida asoslangan holda parapet to‘siq kamida 50 m uzunlikda, oralig‘i 10 m dan oshmagan holda quriladi [[r|402-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Metall energiya yutuvchi to‘siqlar ko‘prik to‘siqlariga ulanadigan joyda ustunchalar qadami 1 m gacha kamaytiriladi, bir xil qadamli qism uzunligi 8 m ga teng bo‘lishi lozim [[r|403-band]]. Shu tarzda yo‘l to‘sig‘ining bikrligi ko‘prik to‘sig‘i bikrligiga silliq o‘tadi va avtomobil ko‘prik to‘sig‘ining boshlanishiga «qadalib» qolmaydi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va yo‘l o‘tkazgich oraliq qurilmalaridan yo‘l poyiga o‘tish joylarida to‘siq tuzilishi oraliq qurilmadagi to‘siqqa mos qabul qilinadi, to‘siq balkalari orasidagi deformatsiya choklari sirpanuvchi qilib bajariladi [[r|404-band]]. Ajratuvchi tasmada ikki bir tomonlama metall to‘siq tutashganda, shuningdek ular tutashma chegarasida ulanganda tutashtirish radiusi 1 m dan kam bo‘lmaydi [[r|404-band]]. To‘siq chizig‘i rejada o‘zgarishi kerak bo‘lsa, o‘tish kamida 10:1 nisbatda bajariladi [[r|405-band]] — keskin sinish avtomobilni yo‘lga qaytarish o‘rniga uni to‘xtatib qo‘yishi mumkin.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "To‘siq turini tanlashda faqat bir mezon emas, balki bir nechta omil birgalikda baholanadi: yo‘l toifasi, egrilik radiusi va to‘siqning egrilikka nisbatan joylashuvi [[r|397-band]], ajratuvchi tasma kengligi [[r|399-band]], istiqboldagi 5-yil jadalligi [[r|400-band]]. Masalan, I va II toifali yo‘llarda trosli to‘siq umuman qo‘llanmaydi [[r|401-band]], tog‘li joylarda esa parapet turidagi to‘siqlar afzal ko‘riladi [[r|397-band]]. Tanlangan to‘siq inshootlarga yaqinlashishda ko‘prik to‘sig‘i bilan uzluksiz tutashtiriladi [[r|403-band]], [[r|404-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ajratuvchi tasmadagi to‘siq",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "To‘rt tasmali I toifali yo‘lning ajratuvchi tasmasi kengligi 5 m, tasmada yoritish tayanchlari joylashgan (xavfli to‘siq bor). 60-jadval bo‘yicha bu holda to‘siq istiqboldagi jadallik 30000 dona/sutka bo‘lganda talab qilinadi [[r|398-band]]. Tasma kengligi 3 m dan ortiq bo‘lgani uchun ikki tomonlama metall to‘siq qo‘llanadi [[r|399-band]], yoritish tayanchlari esa kengligi 5 m dan kam bo‘lmagan tasmada to‘siqlar bilan birga o‘rnatiladi [[r|37-band]]. To‘siq qatnov qismi chetidan kamida 1 m masofada joylashtiriladi [[r|398-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Piyodalar uchun to‘siqlar va o‘tish joylari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**II guruh** to‘siqlari quyidagi joylarda o‘rnatiladi [[r|406-band]]: I toifali yo‘llarning ajratuvchi tasmasida piyodalar yo‘lagi bo‘lgan avtobus bekatlarida — bekatning butun uzunligi bo‘ylab va uning har bir uchidan kamida 20 m masofada; panjara ko‘rinishidagi to‘siqlar hoshiya toshining old yuzasidan kamida 0,3 m masofada. Ajratuvchi tasma o‘qida yo‘l o‘tkazgich, yoritish va belgi tayanchlari bo‘lsa, sim to‘rlar qatnov qismi chetidan kamida 1 m, panjarali to‘siqlar esa kamida 0,5 m masofada joylashtiriladi [[r|406-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘llarida piyodalar o‘tish joylari bir sathda yoki turli sathlarda loyihalanishi mumkin; turli sathli o‘tish joylari yo‘l ostidan yoki ustidan o‘tadi, baland ko‘tarmalarda esa yer osti o‘tish joylari loyihalanadi [[r|146-band]]. Avtomagistrallarda va yuqori tezlikli yo‘llarda bir sathli piyodalar o‘tish joylari qurilmaydi [[r|149-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Turli sathli piyodalar o‘tish joylari Ib toifali yo‘llarda piyodalar jadalligi soatiga 100 va undan ko‘p kishini, II toifali yo‘llarda esa soatiga 250 va undan ko‘p kishini tashkil etganda loyihalanadi; ular piyodalar uchun himoya to‘siqlari bilan jihozlanadi [[r|148-band]], [[r|154-band]], [[r|155-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "II guruh to‘siqlarining vazifasi avtomobilni ushlab qolish emas, balki piyodani belgilangan o‘tish joyiga yo‘naltirishdir. Bekatda avtobusdan tushgan yo‘lovchi ko‘pincha yo‘lni eng qisqa yo‘l bilan kesib o‘tishga harakat qiladi; panjara bekat uchlaridan kamida 20 m davom etgani uchun bunday harakat imkonsiz bo‘ladi va piyoda o‘tish joyidan foydalanishga majbur bo‘ladi [[r|406-band]]. Xuddi shu sababli turli sathli o‘tish joylari ham himoya to‘siqlari bilan jihozlanadi [[r|155-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Piyodalar o‘tish joylariga oid asosiy talablar",
+   "head": [
+    "Talab",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Turli sathli o‘tish joyi — Ib toifali yo‘l",
+     "≥ 100 kishi/soat",
+     "[[r|148-band]]"
+    ],
+    [
+     "Turli sathli o‘tish joyi — II toifali yo‘l",
+     "≥ 250 kishi/soat",
+     "[[r|148-band]]"
+    ],
+    [
+     "Yer osti o‘tish joyidagi pandus kengligi",
+     "1,0 m",
+     "[[r|147-band]]"
+    ],
+    [
+     "Asosiy o‘tish joylarida hoshiya toshi balandligi",
+     "≤ 0,05 m",
+     "[[r|135-band]]"
+    ],
+    [
+     "Bekatdagi II guruh to‘sig‘i bekat uchlaridan",
+     "≥ 20 m",
+     "[[r|406-band]]"
+    ],
+    [
+     "Panjarali to‘siqdan hoshiya toshigacha",
+     "≥ 0,3 m",
+     "[[r|406-band]]"
+    ]
+   ],
+   "src": "r|148-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yer osti piyodalar o‘tish joylarida nogironlar aravachasidan foydalanuvchilar uchun 1,0 m kenglikdagi pandus loyihalanadi; pandus qurish imkoni bo‘lmasa, zinapoyalar uchun ko‘tarish moslamalari ko‘zda tutiladi [[r|147-band]]. Zinapoyali o‘tish joylarida aravacha va bolalar aravachasi uchun tekis pandus ham bo‘lishi kerak [[r|143-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar yo‘laklari va asosiy o‘tish joylari qatnov qismiga tutashgan joylarda hoshiya toshining balandligi 0,05 m dan oshmasligi kerak, ikkinchi darajali o‘tish joylari esa qatnov qismi bilan bir sathda quriladi [[r|135-band]]. Ko‘zi ojizlar uchun yo‘laklarda, o‘tish joylarida, zinapoya va panduslar oldida kontrast rangli ogohlantiruvchi va yo‘naltiruvchi taktil qoplamalar qo‘llanadi [[r|145-band]]. Shuningdek, «zebra» turidagi o‘tish joylari yorqin rangli qoplama bilan ajratiladi [[r|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: o‘tish joyi turini tanlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "II toifali yo‘l qishloq markazini kesib o‘tadi; kuzatuv va istiqbol hisob-kitobi bo‘yicha yo‘lni kesib o‘tuvchi piyodalar soni eng gavjum soatda 310 kishini tashkil etadi. 310 kishi soatiga 250 kishidan ko‘p, demak turli sathli — yer osti yoki yer usti — o‘tish joyi loyihalanadi va u piyodalar uchun to‘siqlar bilan jihozlanadi [[r|148-band]]. Yo‘l baland ko‘tarmada o‘tsa, yer osti o‘tish joyi afzal [[r|146-band]]; unda 1,0 m kenglikdagi pandus ko‘zda tutiladi [[r|147-band]]. Agar shu jadallik Ib toifali yo‘lda kuzatilsa ham turli sathli o‘tish joyi talab qilinadi, chunki u yerda chegara 100 kishi/soat [[r|148-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘naltiruvchi qurilmalar: signal ustunchalari va orolchalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I toifali yo‘llarda, shuningdek II–IV toifali yo‘llarning xavfli qismlarida, agar yoritish va I guruh to‘siqlari talab qilinmasa, 0,75–0,8 m balandlikdagi signal ustunchalari ko‘rinishidagi yo‘naltiruvchi qurilmalar o‘rnatiladi [[r|407-band]]. Signal ustunchalari kechasi va yomon ob-havoda yo‘l chetini va egrilik shaklini ko‘rsatadi, haydovchiga harakat traektoriyasini oldindan tanlash imkonini beradi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "II–IV va Ic–IIIc toifali yo‘llarning yoqasida signal ustunchalari quyidagi hollarda o‘rnatiladi [[r|408-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Signal ustunchalarini o‘rnatish holatlari",
+   "head": [
+    "Joy",
+    "Shart",
+    "Joylashtirish"
+   ],
+   "rows": [
+    [
+     "Bo‘ylama kesimdagi egriliklar",
+     "Ko‘tarma balandligi ≥ 2 m, jadallik ≥ 2000 dona/sutka",
+     "Har tomonda 3 tadan, 61-jadval bo‘yicha"
+    ],
+    [
+     "Rejadagi egriliklar",
+     "Ko‘tarma balandligi ≥ 1 m",
+     "Jadval bo‘yicha"
+    ],
+    [
+     "To‘g‘ri qismlar",
+     "Ko‘tarma balandligi ≥ 2 m, jadallik ≥ 2000 dona/sutka",
+     "Har 50 m da"
+    ],
+    [
+     "Botqoq yoki chuqurligi 1–2 m suv havzasi yonidan o‘tish",
+     "Yo‘l ulardan 15 m dan kam masofada",
+     "Har 10 m da"
+    ],
+    [
+     "Ko‘prik va yo‘l o‘tkazgichlar",
+     "—",
+     "Inshootdan oldin va keyin har tomonda 3 tadan, har 10 m da"
+    ],
+    [
+     "Diametri 1,5 m va undan katta quvurlar",
+     "—",
+     "Quvur o‘qida har tomonda 1 tadan, oldin va keyin 3 tadan, har 10 m da"
+    ],
+    [
+     "Diametri 1,5 m dan kam quvurlar",
+     "—",
+     "1 tadan"
+    ]
+   ],
+   "src": "r|408-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Aholi punktlarida ko‘tarma balandligi 1 m dan kam bo‘lgan joylarda, shuningdek ustidagi ko‘tarma balandligi 1 m dan kam bo‘lgan, bosh devorli quvurlar ustida ham signal ustunchalari o‘rnatiladi [[r|409-band]]. Aholi punktlarida, ajratuvchi tasma boshlanishida, tunnel tirgak devorlari yon tomonlari oldida va ko‘tarilgan yo‘naltiruvchi hamda xavfsizlik orolchalarida yoritiladigan ustunchalar qo‘yiladi; yoritiladigan belgi yoki svetofor bo‘lgan joylarda ular talab qilinmaydi [[r|410-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Oqimlarni yo‘nalishlar bo‘yicha ajratuvchi yo‘naltiruvchi orolchalar qatnov qismidan 0,15–0,2 m balandlikda bajariladi [[r|410-band]]. I toifali yo‘llarda to‘siqlar bo‘lmagan joylarda qarama-qarshi oqimlar orasida butun uzunlik bo‘ylab har 50 m da signal ustunchalari o‘rnatiladi; ustunchalar yo‘l yoqasining qoplamasiz chetida, 0,35 m masofada joylashtiriladi [[r|411-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Ko‘prik oldidagi signal ustunchalari (bir tomon uchun)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 260\" width=\"820\" height=\"260\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"260\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Ko‘prik va yo‘l o‘tkazgich oldi va orqasida: 3 tadan ustuncha, har 10 m da</text>\n<rect x=\"20\" y=\"110\" width=\"780\" height=\"60\" fill=\"#d7dee7\"/>\n<line x1=\"20\" y1=\"140\" x2=\"800\" y2=\"140\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"14 10\"/>\n<rect x=\"320\" y=\"100\" width=\"180\" height=\"80\" fill=\"#9aa7b5\" opacity=\"0.6\"/>\n<text x=\"410\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" fill=\"#222\">Ko‘prik</text>\n<g fill=\"#c0392b\"><rect x=\"146\" y=\"88\" width=\"8\" height=\"18\"/><rect x=\"216\" y=\"88\" width=\"8\" height=\"18\"/><rect x=\"286\" y=\"88\" width=\"8\" height=\"18\"/>\n<rect x=\"526\" y=\"88\" width=\"8\" height=\"18\"/><rect x=\"596\" y=\"88\" width=\"8\" height=\"18\"/><rect x=\"666\" y=\"88\" width=\"8\" height=\"18\"/></g>\n<g stroke=\"#0d5aa7\" stroke-width=\"1.5\"><line x1=\"150\" y1=\"70\" x2=\"220\" y2=\"70\"/><line x1=\"220\" y1=\"70\" x2=\"290\" y2=\"70\"/><line x1=\"530\" y1=\"70\" x2=\"600\" y2=\"70\"/><line x1=\"600\" y1=\"70\" x2=\"670\" y2=\"70\"/></g>\n<text x=\"185\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">10 m</text><text x=\"255\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">10 m</text>\n<text x=\"565\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">10 m</text><text x=\"635\" y=\"64\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">10 m</text>\n<text x=\"220\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3 ta ustuncha</text><text x=\"600\" y=\"230\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">3 ta ustuncha</text>\n<text x=\"410\" y=\"250\" font-size=\"12\" text-anchor=\"middle\" fill=\"#556476\">Ustuncha balandligi 0,75 — 0,8 m</text>\n</svg>",
+   "src": "r|408-band, 407-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bo‘ylama kesimdagi egriliklarda ustunchalar orasidagi masofa egrilik radiusiga bog‘liq: radius qancha kichik bo‘lsa, ustunchalar shuncha zich joylashtiriladi [[r|408-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Bo‘ylama kesimdagi egriliklarda signal ustunchalari orasidagi masofa, m",
+   "head": [
+    "Egrilik radiusi, m",
+    "Egrilik chegarasida",
+    "Egrilikka kirish: boshidan 1-gacha",
+    "1-dan 2-gacha",
+    "2-dan 3-gacha"
+   ],
+   "rows": [
+    [
+     "100",
+     "5",
+     "8",
+     "17",
+     "34"
+    ],
+    [
+     "200",
+     "7",
+     "12",
+     "23",
+     "47"
+    ],
+    [
+     "300",
+     "9",
+     "15",
+     "30",
+     "50"
+    ],
+    [
+     "400",
+     "11",
+     "17",
+     "33",
+     "50"
+    ],
+    [
+     "500",
+     "12",
+     "19",
+     "37",
+     "50"
+    ],
+    [
+     "1000",
+     "17",
+     "27",
+     "50",
+     "50"
+    ],
+    [
+     "2000",
+     "25",
+     "40",
+     "50",
+     "50"
+    ],
+    [
+     "3000",
+     "31",
+     "47",
+     "50",
+     "50"
+    ],
+    [
+     "4000",
+     "35",
+     "50",
+     "50",
+     "50"
+    ],
+    [
+     "5000",
+     "40",
+     "50",
+     "50",
+     "50"
+    ],
+    [
+     "6000",
+     "45",
+     "50",
+     "50",
+     "50"
+    ],
+    [
+     "8000",
+     "50",
+     "50",
+     "50",
+     "50"
+    ]
+   ],
+   "src": "r|408-band, 61-jadval",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ustunchalar sonini hisoblash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "III toifali yo‘lda kichik ko‘prik joylashgan. Ko‘prikdan oldin va keyin yo‘lning har ikki tomonida 3 tadan ustuncha har 10 m da o‘rnatiladi [[r|408-band]]. Demak, bitta ko‘prik uchun: 3 ta × 2 (oldin va keyin) × 2 (ikki tomon) = 12 ta signal ustunchasi. Agar ko‘prik o‘rniga diametri 1,5 m bo‘lgan quvur bo‘lsa, unga quvur o‘qida har tomonda yana 1 tadan ustuncha qo‘shiladi va jami 14 ta bo‘ladi [[r|408-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Radiusi 1000 m bo‘lgan qavariq egrilikda (ko‘tarma 2,5 m, jadallik 2400 dona/sutka) ustunchalar egrilik chegarasida har 17 m da, egrilikka kirishda esa boshidan birinchisigacha 27 m, keyingi oraliqlarda 50 m dan qo‘yiladi [[r|408-band, 61-jadval]]. Agar o‘sha yo‘lda yoritish yoki I guruh to‘siqlari loyihalangan bo‘lsa, signal ustunchalari me’yor bo‘yicha majburiy hisoblanmaydi [[r|407-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘lni tabiiy xavflardan himoyalash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Barcha yo‘llar ekologik tamoyillarga rioya qilgan holda, tabiiy havo aylanishini saqlab, qo‘shni hududlarni shovqindan himoya qilib va mahalliy sharoitni aks ettiruvchi ko‘kalamzorlashtirish bilan loyihalanadi [[r|414-band]]. Yo‘llar va inshootlar yondosh jarliklar, qor ko‘chkilari, yuvilish va qum ko‘chishidan geotexnik tadbirlar va maxsus ko‘kalamzorlashtirish majmuasi yordamida, mahalliy tajribani hisobga olib himoyalanadi [[r|415-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tog‘li hududlarda qor ko‘chkisidan himoyalash uchun quyidagi chora-tadbirlar qo‘llanadi [[r|416-band]]:",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "ushlab qoluvchi va yo‘naltiruvchi to‘siqlar, ajratuvchi inshootlar, ayvonlar va galereyalar qurish;",
+    "qiyaliklarda qorni sirpanishga qarshi qurilmalar bilan mustahkamlash;",
+    "qor to‘sgichlar o‘rnatish va to‘planadigan qor hajmini kamaytiruvchi devorlar qurish;",
+    "foydalanish davrida va ko‘chki xavfi bo‘lgan boshqa vaqtlarda xavfli qismlardagi qorni tozalash."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qum ko‘chishidan himoyalash tadbirlari ta’siriga ko‘ra to‘rt guruhga bo‘linadi (63-jadval): I guruh — yer yuzasidagi shamol tezligini pasaytiradi va qumni ushlab qoladi; II guruh — zarrachalar bog‘lanishini oshirib, qum harakatining oldini oladi; III guruh — to‘planish havzasini kichraytiradi va shamol-qum oqimini to‘xtatadi; IV guruh — shamol tezligini oshirib, qumni yo‘ldan tezroq o‘tkazib yuboradi [[r|417-band]]. Mustahkamlash tasmasining kengligi yo‘lga yiliga yotqiziladigan qum hajmi va mexanik himoya o‘lchamlariga qarab 64-jadval bo‘yicha belgilanadi [[r|418-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Qum manbalari yaqinidagi himoya tasmalarining kengligi",
+   "head": [
+    "Tasma",
+    "Kengligi, m"
+   ],
+   "rows": [
+    [
+     "Yo‘l yaqinidagi qum manbalarida himoya tasmasi",
+     "50 dan 500 gacha (joy sharoitiga qarab)"
+    ],
+    [
+     "Yo‘l bo‘yidagi tekislangan tasma",
+     "20 dan 50 gacha va undan ortiq"
+    ],
+    [
+     "Tekislangan tasmadan tashqaridagi mustahkamlangan zona",
+     "25 dan 150 gacha va undan ortiq"
+    ]
+   ],
+   "src": "r|420-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qiyaliklar, yo‘l yoqalari, o‘yma va ko‘tarmalar, rezervlar gil tuproq, chaqiq tosh, yirik qum, shag‘al, mahalliy cho‘p-butalar yoki bog‘langan va to‘qilgan qamish kabi materiallar bilan himoyalanadi [[r|419-band]]. Himoya tasmalarining tashqi chegaralari joyda ko‘rinib turishi yoki belgilar bilan belgilanishi kerak; alohida ko‘chma qumlarda yo‘l bo‘yi tasmalari shamol esadigan tomonda yoki yo‘lning ikkala tomonida quriladi [[r|420-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Himoya tadbirlari harakat xavfsizligi bilan bevosita bog‘liq: qatnov qismiga qum uyilishi yoki ko‘chki tushishi tasmalarni toraytiradi, qoplamaning ilashishini kamaytiradi va ko‘rinishni yomonlashtiradi. Shuning uchun bunday hududlarda himoya inshootlari yo‘l jihozlari bilan birgalikda, yagona tizim sifatida loyihalanadi [[r|393-band]], [[r|415-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: qum ko‘chishi xavfi bo‘lgan uchastka",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Cho‘l hududidan o‘tuvchi yo‘l yaqinida ko‘chma qum manbai joylashgan. Avvalo qum manbaiga nisbatan himoya tasmasi ajratiladi; uning kengligi joy sharoitiga qarab 50 m dan 500 m gacha belgilanadi [[r|420-band]]. Yo‘l bo‘yida 20–50 m va undan keng tekislangan tasma, undan tashqarida esa 25–150 m va undan keng mustahkamlangan zona quriladi [[r|420-band]]. Mustahkamlash uchun mahalliy materiallar — gil tuproq, shag‘al, qamish yoki cho‘p-butalardan foydalaniladi [[r|419-band]], mustahkamlash tasmasining aniq kengligi esa yillik qum hajmiga qarab 64-jadval bo‘yicha olinadi [[r|418-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.02-23 da harakat xavfsizligi loyiha yechimlarining asosiy mezoni sifatida qaraladi. Loyiha hisobiy tezlikda xavfsiz va qulay harakatni, bir xil harakat sharoitini va yetarli ilashishni ta’minlashi [[r|25-band]], xavfli uchastkalar esa tezlik grafigi va avariya koeffitsientlari yordamida aniqlanishi kerak [[r|28-band]], [[r|29-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yoritish aholi punktlari, katta ko‘priklar, bekatlar, muhim kesishmalar va transport yechimlarida majburiy; yoritilgan qismlar orasi 250 m dan kam bo‘lsa, yo‘l uzluksiz yoritiladi [[r|33-band]]. To‘siqlar ikki guruhga bo‘linadi: I guruh avtomobilni yo‘lda ushlab qoladi, II guruh piyodalar va hayvonlar harakatini tartibga soladi [[r|394-band]]; ularni o‘rnatish ko‘tarma balandligi, qiyalik, egrilik radiusi va harakat jadalligiga bog‘liq [[r|395-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Signal ustunchalari, yo‘naltiruvchi orolchalar, belgilar va chiziqlar haydovchiga yo‘lni oldindan «o‘qish» imkonini beradi [[r|407-band]]–[[r|413-band]], piyodalar o‘tish joylari esa jadallikka qarab bir yoki turli sathda loyihalanadi [[r|148-band]]. Muhandis bu vositalarni alohida emas, balki yagona tizim sifatida, yo‘l toifasi va joy sharoitiga mos ravishda tanlashi lozim.",
+   "k": 1
+  }
+ ],
+ "questions": [
+  "ShNQ 2.05.02-23 ga ko‘ra loyiha yechimlari qanday asosiy xavfsizlik vazifalarini bajarishi kerak?",
+  "Loyihada harakat xavfsizligi bo‘yicha qaysi masalalar albatta yechilishi lozim?",
+  "Tezlik grafigi nima uchun tuziladi va undan qanday foydalaniladi?",
+  "Yo‘l qismining xavflilik darajasi qaysi ko‘rsatkichlar bilan baholanadi?",
+  "Yorqin rangli qoplamalar qaysi joylarda qo‘llanadi?",
+  "Qaysi joylarda kechasi yo‘l yoritilishi shart va qachon uzluksiz yoritish tashkil qilinadi?",
+  "Aholi punktlaridan tashqarida qoplama ravshanligi yo‘l qismiga qarab qanday me’yorlangan?",
+  "Yoritgich tayanchlari qatnov qismiga nisbatan qanday joylashtiriladi?",
+  "Kechasi yoritgichlarni o‘chirish qaysi joylarda taqiqlanadi?",
+  "To‘siqlar qanday guruhlarga bo‘linadi va ularning eng kichik balandligi qancha?",
+  "I guruh to‘siqlari qanday hollarda o‘rnatiladi? Inshootlarga yaqinlashishda to‘siq qancha masofaga davom ettiriladi?",
+  "I toifali yo‘lning ajratuvchi tasmasida to‘siq turi qanday tanlanadi?",
+  "Turli sathli piyodalar o‘tish joylari qanday piyodalar jadalligida loyihalanadi?",
+  "Signal ustunchalari qaysi hollarda o‘rnatiladi va ularning balandligi qancha?",
+  "Qor ko‘chkisi va qum ko‘chishidan himoyalashning qanday usullari mavjud?"
+ ]
+}

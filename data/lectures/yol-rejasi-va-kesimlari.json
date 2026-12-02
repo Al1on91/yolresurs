@@ -1,0 +1,1401 @@
+{
+ "id": "yol-rejasi-va-kesimlari",
+ "title": "Avtomobil yo‘llarining rejasi, bo‘ylama va ko‘ndalang kesimlarini loyihalash",
+ "subject": "Avtomobil yo‘llarini loyihalash",
+ "date": "2026-12-02",
+ "checked": "2026-12-02",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "hisobiy tezlik",
+  "ko‘ndalang kesim",
+  "viraj",
+  "o‘tish egrisi",
+  "bo‘ylama profil",
+  "ko‘rinish masofasi",
+  "ShNQ 2.05.02-23"
+ ],
+ "src": {
+  "r": {
+   "s": "ShNQ 2.05.02-23",
+   "t": "ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 23-avgustdagi 01/2-61-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7205692",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘lining geometriyasi — uning rejadagi yo‘nalishi, bo‘ylama profili va ko‘ndalang kesimi — harakat xavfsizligini, tezlikni, yo‘lning o‘tkazuvchanligini va qurilish narxini birdaniga belgilaydi. Bir marta qurilgan yo‘l poyi va sun’iy inshootlarni keyinchalik o‘zgartirish juda qimmat, shuning uchun geometrik elementlarni loyiha bosqichida to‘g‘ri tanlash yo‘l muhandisi uchun eng mas’uliyatli vazifalardan biridir. Xato tanlangan egri radiusi yoki keskin nishablik yo‘l xizmat qiladigan butun muddat davomida avariyalar va ortiqcha yonilg‘i sarfi manbai bo‘lib qoladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu talablar amaldagi **ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»** shaharsozlik normalari va qoidalarining 6-bobida — «Asosiy texnik talablar va transport-foydalanish ko‘rsatkichlari» bobida jamlangan. Bob beshta paragrafdan iborat: hisobiy tezlik va og‘irliklar; yo‘l ko‘ndalang kesimining asosiy o‘lchamlari; reja va bo‘ylama kesim; landshaftli loyihalash; velosiped yo‘lkalari va piyodalar yo‘lkalari.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ushbu ma’ruzada hisobiy tezliklar, ko‘ndalang kesim elementlari (harakat tasmasi, yo‘l yoqasi, ajratuvchi tasma), ko‘ndalang nishabliklar va virajlar, egri chiziqlarda qatnov qismini kengaytirish, bo‘ylama nishabliklar va vertikal egrilar, ko‘rinish masofalari, o‘tish egrilari, serpantinlar hamda reja va profil uyg‘unligi ko‘rib chiqiladi. Barcha me’yoriy qiymatlar hujjatning tegishli bandiga havola bilan beriladi.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Hisobiy tezlik va hisobiy yuklamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l geometriyasini loyihalashning boshlang‘ich parametri — **hisobiy tezlik**. Reja va bo‘ylama kesim elementlarining barcha chegaraviy qiymatlari — eng kichik radiuslar, eng katta nishabliklar, ko‘rinish masofalari — aynan hisobiy tezlikka bog‘lab beriladi. Me’yorga ko‘ra hisobiy tezliklar yo‘l toifasiga qarab 5-jadval bo‘yicha qabul qilinadi; past-baland va tog‘li joylardagi pasaytirilgan tezliklar esa faqat mahalliy sharoitni hisobga olgan texnik-iqtisodiy asoslash bo‘lsa, yo‘lning aniq qismi uchun qo‘llaniladi [[r|55-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Hisobiy tezliklar, km/soat",
+   "head": [
+    "Yo‘l toifasi",
+    "Asosiy",
+    "Past-baland joyda ruxsat etilgan",
+    "Tog‘li joyda ruxsat etilgan"
+   ],
+   "rows": [
+    [
+     "Ia",
+     "150",
+     "120",
+     "80"
+    ],
+    [
+     "Ib",
+     "120",
+     "100",
+     "60"
+    ],
+    [
+     "II",
+     "120",
+     "100",
+     "60"
+    ],
+    [
+     "III",
+     "100",
+     "80",
+     "50"
+    ],
+    [
+     "IV",
+     "80",
+     "60",
+     "40"
+    ],
+    [
+     "V",
+     "60",
+     "40",
+     "30"
+    ],
+    [
+     "Ic",
+     "70",
+     "50",
+     "30"
+    ],
+    [
+     "IIc",
+     "60",
+     "40",
+     "30"
+    ],
+    [
+     "IIIc",
+     "40",
+     "40",
+     "30"
+    ],
+    [
+     "IVc",
+     "30",
+     "30",
+     "20"
+    ]
+   ],
+   "src": "r|55-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinib turibdiki, Ia toifali avtomagistrallar uchun asosiy hisobiy tezlik eng yuqori — 150 km/soat, xo‘jalik yo‘llarining eng quyi IVc toifasi uchun esa asosiy tezlik 30 km/soat, tog‘li joyda 20 km/soat [[r|55-band]]. «c» harfi bilan belgilangan toifalar qishloq xo‘jaligi korxonalarining ichki (xo‘jalik) yo‘llariga tegishli.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l bo‘ylab hisobiy tezlik keskin o‘zgarmasligi kerak: qo‘shni qismlardagi hisobiy tezliklar bir-biridan 20 foizdan ko‘pga farq qilmasligi lozim [[r|56-band]]. Bu talab haydovchining kutilmagan vaziyatga tushib qolishining oldini oladi: masalan, 120 km/soatli uchastkadan keyin darhol 60 km/soatli tog‘ uchastkasi boshlansa, haydovchi tezlikni o‘z vaqtida pasaytira olmasligi mumkin. Shuning uchun bunday hollarda oraliq tezlikli o‘tish uchastkalari loyihalanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l to‘shamasining mustahkamligini hisoblash uchun hisobiy yuklamalar ham shu paragrafda belgilangan. Eng og‘ir yakka o‘qqa tushadigan hisobiy yuklama I–II toifali yo‘llar uchun 130 kN (13 tk), III–V toifali yo‘llar uchun 100 kN (10 tk), barcha toifadagi xo‘jalik yo‘llari uchun ham 100 kN (10 tk) qabul qilinadi [[r|57-band]]. To‘shama mustahkamligi shu yuklamalar bo‘yicha va me’yorning 9-bobi talablariga muvofiq hisoblanadi [[r|58-band]].",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘ndalang kesimning asosiy o‘lchamlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘ndalang kesim — yo‘lning o‘qiga perpendikulyar tekislikdagi kesimi. Uning asosiy elementlari: **qatnov qismi** (bir yoki bir nechta harakat tasmasidan iborat), **yo‘l yoqalari**, ular tarkibidagi **chekka tasma** va **mustahkamlangan qism**, ko‘p tasmali yo‘llarda esa qarama-qarshi yo‘nalishlarni ajratib turadigan **markaziy ajratuvchi tasma**. Bu elementlar umumiy kengligi **yo‘l poyining kengligini** tashkil qiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I–V toifali umumiy foydalanishdagi yo‘llar (avtomagistral, tezkor va oddiy yo‘llar) ko‘ndalang kesim elementlarining o‘lchamlari 6-jadval, xo‘jalik yo‘llariniki esa 7-jadval bo‘yicha qabul qilinadi [[r|59-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "I–V toifali yo‘llar ko‘ndalang kesim elementlarining o‘lchamlari",
+   "head": [
+    "Element",
+    "Ia",
+    "Ib",
+    "II",
+    "III",
+    "IV",
+    "V"
+   ],
+   "rows": [
+    [
+     "Harakat tasmalarining umumiy soni",
+     "4 va ortiq",
+     "4 va ortiq",
+     "2",
+     "2",
+     "2",
+     "1"
+    ],
+    [
+     "Harakat tasmasi kengligi, m",
+     "3,75",
+     "3,75",
+     "3,75",
+     "3,5",
+     "3,0",
+     "4,5"
+    ],
+    [
+     "Yo‘l yoqasi kengligi, m",
+     "3,75",
+     "3,75",
+     "3,75",
+     "2,5",
+     "2,0",
+     "1,75"
+    ],
+    [
+     "Yo‘l yoqasidagi chekka tasma kengligi, m",
+     "0,75",
+     "0,75",
+     "0,75",
+     "0,5",
+     "0,5",
+     "–"
+    ],
+    [
+     "Yo‘l yoqasining mustahkamlangan qismi, m",
+     "2,5",
+     "2,5",
+     "2,5",
+     "1,5",
+     "1,0",
+     "–"
+    ],
+    [
+     "Markaziy ajratuvchi tasmaning eng kam kengligi (to‘siqsiz), m",
+     "6,0",
+     "5,0",
+     "–",
+     "–",
+     "–",
+     "–"
+    ],
+    [
+     "Yo‘l poyining kengligi, m",
+     "28,5 va ortiq",
+     "27,5 va ortiq",
+     "15,0",
+     "12,0",
+     "10,0",
+     "8,0"
+    ]
+   ],
+   "src": "r|59-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldagi qiymatlar o‘zaro bog‘langan. Masalan, II toifali yo‘lda ikkita 3,75 m li harakat tasmasi va ikkita 3,75 m li yo‘l yoqasi bor: 2 × 3,75 + 2 × 3,75 = 15,0 m, bu yo‘l poyining jadvaldagi kengligiga teng [[r|59-band]]. III toifali yo‘lda 2 × 3,5 + 2 × 2,5 = 12,0 m, IV toifali yo‘lda 2 × 3,0 + 2 × 2,0 = 10,0 m chiqadi. V toifali yo‘l bir tasmali bo‘lib, qatnov qismi 4,5 m, yo‘l yoqalari 1,75 m dan, jami 8,0 m [[r|59-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "II toifali yo‘lning ko‘ndalang kesimi (o‘lchamlar, m)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">II toifali yo‘l: yo‘l poyi kengligi 15,0 m</text>\n<polygon points=\"40,170 110,140 710,140 780,170\" fill=\"#e9e2d0\" stroke=\"#8a7a55\"/>\n<rect x=\"110\" y=\"128\" width=\"150\" height=\"12\" fill=\"#c9d8c5\" stroke=\"#5f7d58\"/>\n<rect x=\"260\" y=\"124\" width=\"300\" height=\"16\" fill=\"#6b7280\" stroke=\"#374151\"/>\n<rect x=\"560\" y=\"128\" width=\"150\" height=\"12\" fill=\"#c9d8c5\" stroke=\"#5f7d58\"/>\n<rect x=\"230\" y=\"128\" width=\"30\" height=\"12\" fill=\"#f3d27a\" stroke=\"#9a6200\"/>\n<rect x=\"560\" y=\"128\" width=\"30\" height=\"12\" fill=\"#f3d27a\" stroke=\"#9a6200\"/>\n<line x1=\"410\" y1=\"118\" x2=\"410\" y2=\"146\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n<g stroke=\"#0d5aa7\" stroke-width=\"1.5\">\n<line x1=\"110\" y1=\"95\" x2=\"260\" y2=\"95\"/><line x1=\"260\" y1=\"95\" x2=\"410\" y2=\"95\"/><line x1=\"410\" y1=\"95\" x2=\"560\" y2=\"95\"/><line x1=\"560\" y1=\"95\" x2=\"710\" y2=\"95\"/>\n<line x1=\"110\" y1=\"88\" x2=\"110\" y2=\"102\"/><line x1=\"260\" y1=\"88\" x2=\"260\" y2=\"102\"/><line x1=\"410\" y1=\"88\" x2=\"410\" y2=\"102\"/><line x1=\"560\" y1=\"88\" x2=\"560\" y2=\"102\"/><line x1=\"710\" y1=\"88\" x2=\"710\" y2=\"102\"/>\n<line x1=\"110\" y1=\"215\" x2=\"710\" y2=\"215\"/><line x1=\"110\" y1=\"208\" x2=\"110\" y2=\"222\"/><line x1=\"710\" y1=\"208\" x2=\"710\" y2=\"222\"/>\n</g>\n<g font-size=\"14\" text-anchor=\"middle\" fill=\"#0f1c2d\">\n<text x=\"185\" y=\"85\">yo‘l yoqasi 3,75</text><text x=\"335\" y=\"85\">tasma 3,75</text><text x=\"485\" y=\"85\">tasma 3,75</text><text x=\"635\" y=\"85\">yo‘l yoqasi 3,75</text>\n<text x=\"410\" y=\"240\">yo‘l poyi 15,0</text>\n</g>\n<g font-size=\"12.5\" fill=\"#9a6200\"><text x=\"160\" y=\"190\">chekka tasma 0,75</text><text x=\"560\" y=\"190\">chekka tasma 0,75</text></g>\n<text x=\"410\" y=\"275\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#556476\">Yo‘l yoqasining mustahkamlangan qismi 2,5 m (chekka tasmani o‘z ichiga oladi)</text>\n</svg>",
+   "src": "r|59-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l yoqasining mustahkamlangan qismi va ajratuvchi tasma qatnov qismidan qoplamasi, rangi yoki tashqi ko‘rinishi bilan farq qilishi yoki chiziq bilan ajratilishi kerak; yo‘l yoqasi esa unda harakatlanadigan va to‘xtaydigan avtomobillar yukini ko‘tara oladigan mustahkamlikda bo‘lishi lozim [[r|61-band]]. Demak, yo‘l yoqasi faqat «qo‘shimcha kenglik» emas: u majburiy to‘xtash, ta’mirlash texnikasini joylashtirish va qatnov qismi chetini yemirilishdan himoyalash vazifasini bajaradi.",
+   "k": 1
+  },
+  {
+   "t": "h2",
+   "x": "Harakat tasmalari soni va qo‘shimcha tasmalar",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "I toifali yo‘llarda harakat tasmalari soni harakat jadalligi va joyning relyefiga qarab 8-jadval bo‘yicha belgilanadi; ko‘p tasmali qatnov qismi yo‘nalish variantlarini taqqoslash orqali asoslanishi kerak [[r|62-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "I toifali yo‘llarda harakat tasmalari soni",
+   "head": [
+    "Joy relyefi",
+    "Harakat jadalligi, keltirilgan dona/sutka",
+    "Tasmalar soni"
+   ],
+   "rows": [
+    [
+     "Tekis va past-baland",
+     "14000 – 40000",
+     "4"
+    ],
+    [
+     "Tekis va past-baland",
+     "40000 – 80000",
+     "6"
+    ],
+    [
+     "Tekis va past-baland",
+     "80000 dan ortiq",
+     "8"
+    ],
+    [
+     "Tog‘li",
+     "14000 – 34000",
+     "4"
+    ],
+    [
+     "Tog‘li",
+     "34000 – 70000",
+     "6"
+    ],
+    [
+     "Tog‘li",
+     "70000 dan ortiq",
+     "8"
+    ]
+   ],
+   "src": "r|62-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Uzun ko‘tarilishlarda og‘ir yuk avtomobillari sekinlashib, yengil avtomobillar oqimini to‘sib qo‘yadi. Shuning uchun aralash harakatli II, III va Ic–IIc toifali yo‘llarda (II toifada birinchi besh yilda erishiladigan jadallik 4000 keltirilgan dona/sutkadan ortiq bo‘lganda) uzunligi 1 km dan ortiq va nishabligi 30 ‰ dan katta yoki uzunligi 0,5 km dan ortiq va nishabligi 40 ‰ dan katta ko‘tarilishlarda yuk avtomobillari uchun qo‘shimcha tasma quriladi; uning kengligi butun uzunlik bo‘yicha 3,5 m [[r|63-band]]. Qo‘shimcha tasmaning ko‘tarilish tugaganidan keyingi uzunligi 9-jadval bo‘yicha qabul qilinadi [[r|64-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘tarilish tugaganidan keyin qo‘shimcha tasmaning uzunligi",
+   "head": [
+    "Ko‘tarilishdagi jadallik, keltirilgan dona/sutka",
+    "4000",
+    "5000",
+    "6500",
+    "8000 va ortiq"
+   ],
+   "rows": [
+    [
+     "Tasmaning ko‘tarilish chegarasidan keyingi uzunligi, m",
+     "50",
+     "100",
+     "150",
+     "200"
+    ]
+   ],
+   "src": "r|64-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi kengligi o‘zgaradigan joyda (masalan, qo‘shimcha tasma boshlanishi yoki tugashida) o‘tish bo‘lagi ikkita teskari egri yordamida loyihalanadi, ularning radiuslari va o‘tish uzunligi 10-jadvalda berilgan [[r|65-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Qatnov qismi kengligi o‘zgaradigan o‘tish bo‘laklari",
+   "head": [
+    "Hisobiy tezlik, km/soat",
+    "Teskari egrilar radiuslari, m",
+    "O‘tish bo‘lagi uzunligi, m"
+   ],
+   "rows": [
+    [
+     "120",
+     "1400/1000",
+     "250"
+    ],
+    [
+     "100",
+     "1000/700",
+     "210"
+    ],
+    [
+     "80",
+     "650/450",
+     "170"
+    ],
+    [
+     "60",
+     "350/250",
+     "130"
+    ],
+    [
+     "40",
+     "160/100",
+     "80"
+    ]
+   ],
+   "src": "r|65-band",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘ndalang nishabliklar va virajlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi yuzasidan suvni tez chiqarish uchun ko‘ndalang nishablik beriladi. Barcha yo‘llarning to‘g‘ri qismlarida, shuningdek radiusi I toifali yo‘llarda 3000 m va undan katta, boshqa toifalarda 2000 m va undan katta bo‘lgan egrilarda ko‘ndalang kesim **ikki nishabli** (o‘rtadan ikki tomonga) qilinadi [[r|82-band]]. Kichikroq radiusli egrilarda esa **bir nishabli** kesim — **viraj** loyihalanadi [[r|83-band]]. Qatnov qismining ko‘ndalang nishabligi tasmalar soni va yo‘l-iqlim mintaqasiga qarab 13-jadval bo‘yicha belgilanadi [[r|84-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l yoqasining nishabligi qatnov qismi nishabligidan kattaroq bo‘lishi kerak, chunki uning yuzasi g‘adir-budurroq va suv sekinroq oqadi. Ikki nishabli kesimda yo‘l yoqasi nishabligi qatnov qismi nishabligidan 10–30 ‰ ga katta qabul qilinadi; mustahkamlash turiga qarab u bog‘lovchi bilan ishlov berilganda 30–40 ‰, chaqiq tosh, shag‘al, tosh yoki beton plitalar bilan mustahkamlanganda 40–60 ‰, chim bilan qoplanganda 50–60 ‰ bo‘ladi [[r|85-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Virajda markazdan qochma kuchning bir qismi qatnov qismining ichkariga qiyaligi bilan muvozanatlanadi. Virajlardagi ko‘ndalang nishablik egri radiusiga qarab 14-jadval bo‘yicha qabul qilinadi; bir tomonga burilgan egrilar orasida to‘g‘ri qism bo‘lmasa yoki u qisqa bo‘lsa, bir nishabli kesim uzluksiz davom ettiriladi [[r|87-band]]. Jadval izohiga ko‘ra, nishablikning kichik qiymatlari katta radiuslarga mos keladi [[r|87-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Virajlarda qatnov qismining ko‘ndalang nishabligi, ‰",
+   "head": [
+    "Rejadagi egri radiusi, m",
+    "Asosiy (I–IV toifa)",
+    "Tez-tez yaxmalak bo‘ladigan joylarda",
+    "Xo‘jalik yo‘llarida"
+   ],
+   "rows": [
+    [
+     "3000–1000 (I toifa)",
+     "20–30",
+     "–",
+     "20–30"
+    ],
+    [
+     "2000–1000 (II–IV toifa)",
+     "20–30",
+     "–",
+     "20–30"
+    ],
+    [
+     "1000–800",
+     "30–40",
+     "–",
+     "20–40"
+    ],
+    [
+     "800–700",
+     "30–40",
+     "20",
+     "30–40"
+    ],
+    [
+     "700–650",
+     "40–50",
+     "20",
+     "40"
+    ],
+    [
+     "650–600",
+     "50–60",
+     "20",
+     "40"
+    ],
+    [
+     "600–500",
+     "60",
+     "20–30",
+     "40"
+    ],
+    [
+     "500–450",
+     "60",
+     "30–40",
+     "40"
+    ],
+    [
+     "450–400",
+     "60",
+     "40–60",
+     "40"
+    ],
+    [
+     "400 va kam",
+     "60",
+     "60",
+     "40"
+    ]
+   ],
+   "src": "r|87-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Virajda yo‘l yoqasining ko‘ndalang nishabligi qatnov qismi nishabligi bilan bir xil olinadi; yo‘l yoqasining ikki nishabli kesimdagi me’yoriy nishabligidan qatnov qismi nishabligiga o‘tish virajga o‘tish boshlanishidan 10 m oldin bajariladi [[r|90-band]]. Ikki nishabli kesimdan bir nishabli kesimga o‘tish o‘tish egrisi uzunligida, u bo‘lmasa egriga tutashgan, o‘tish egrisi uzunligiga teng to‘g‘ri qismda amalga oshiriladi; I toifali yo‘llarda virajlar har bir yo‘nalishdagi qatnov qismi uchun alohida nishabliklar bilan loyihalanadi [[r|89-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Virajga o‘tishda qatnov qismining tashqi cheti asta-sekin ko‘tariladi va natijada unda qo‘shimcha bo‘ylama nishablik paydo bo‘ladi. Bu qo‘shimcha nishablik loyihaviy bo‘ylama nishablikka nisbatan I va II toifali yo‘llarda 5 ‰ dan, Ic, IIc, III, IV, V toifali yo‘llarda tekis joyda 10 ‰ dan, tog‘li joyda 20 ‰ dan, IIIc va IVc toifali yo‘llarda 20 ‰ dan oshmasligi kerak [[r|91-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Virajga o‘tishda tashqi chetning ruxsat etilgan qo‘shimcha bo‘ylama nishabligi",
+   "head": [
+    "Yo‘l toifasi va joy",
+    "Qo‘shimcha nishablik, ‰ dan oshmasin"
+   ],
+   "rows": [
+    [
+     "I va II",
+     "5"
+    ],
+    [
+     "Ic, IIc, III, IV, V — tekis joyda",
+     "10"
+    ],
+    [
+     "Ic, IIc, III, IV, V — tog‘li joyda",
+     "20"
+    ],
+    [
+     "IIIc va IVc — tekis va tog‘li joyda",
+     "20"
+    ]
+   ],
+   "src": "r|91-band",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: virajga o‘tish uzunligini tekshirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "III toifali yo‘lda (tasma 3,5 m [[r|59-band]]) radiusi 500 m bo‘lgan egri loyihalanmoqda. 14-jadvalga ko‘ra viraj nishabligi 60 ‰ [[r|87-band]]. Soddalashtirish uchun ikki nishabli kesimdan gorizontal kesimga o‘tish allaqachon bajarilgan deb olaylik. Qatnov qismi o‘q atrofida aylantirilsa, tashqi chet o‘qqa nisbatan 0 dan +60 ‰ gacha ko‘tariladi: 3,5 × 0,060 = 0,21 m.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tekis joyda III toifa uchun qo‘shimcha bo‘ylama nishablik 10 ‰ dan oshmasligi kerak [[r|91-band]]. Demak, bu bosqich uchun o‘tish uzunligi kamida 0,21 / 0,010 = 21 m bo‘lishi lozim. 500 m radius uchun o‘tish egrisining eng kichik uzunligi 110 m [[r|105-band]], bu 21 m dan ancha katta — virajga o‘tishni o‘tish egrisi chegarasida bemalol joylashtirish mumkin, qo‘shimcha nishablik esa 0,21 / 110 ≈ 1,9 ‰ ni tashkil qiladi.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Egri chiziqlarda qatnov qismini kengaytirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil egri bo‘ylab harakatlanganda uning orqa g‘ildiraklari old g‘ildiraklariga nisbatan egrining ichki tomoniga suriladi, shuning uchun avtomobil to‘g‘ri qismdagiga qaraganda kengroq yo‘lakni egallaydi. Bu ta’sir radius kichrayishi va avtomobil bazasi uzayishi bilan kuchayadi. Uni qoplash uchun kichik radiusli egrilarda qatnov qismi kengaytiriladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Rejadagi egri radiusi 1000 m va undan kam bo‘lganda qatnov qismining ichki tomoni yo‘l yoqasi hisobidan kengaytiriladi; bunda qolgan yo‘l yoqasi kengligi I va II toifali yo‘llarda kamida 1,5 m, qolgan yo‘llarda kamida 1,0 m bo‘lishi kerak [[r|92-band]]. Yo‘l yoqasi yetarli bo‘lmasa, yo‘l poyi tegishlicha kengaytiriladi; kengaytirish o‘tish egrisi boshidan uning uzunligiga proporsional ravishda bajarilib, aylanma egri boshlanishida to‘liq qiymatga yetadi [[r|94-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ikki tasmali yo‘l uchun to‘liq kengaytirish qiymatlari 15-jadvalda avtomobil va avtopoyezdlarning old bamperidan orqa o‘qigacha bo‘lgan masofasiga qarab berilgan. To‘rt va undan ortiq tasmali yo‘llarda bu qiymatlar tasmalar soniga mos ravishda oshiriladi, bir tasmali yo‘llarda esa ikki marta kamaytiriladi [[r|95-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ikki tasmali yo‘lda qatnov qismini to‘liq kengaytirish qiymati, m",
+   "head": [
+    "Rejadagi radius, m",
+    "Avtomobillar 7 m va kam, avtopoyezdlar 11 m va kam",
+    "Avtopoyezd 13 m",
+    "Avtopoyezd 15 m",
+    "Avtopoyezd 18 m"
+   ],
+   "rows": [
+    [
+     "1000",
+     "–",
+     "–",
+     "–",
+     "0,4"
+    ],
+    [
+     "850",
+     "–",
+     "0,4",
+     "0,4",
+     "0,5"
+    ],
+    [
+     "650",
+     "0,4",
+     "0,5",
+     "0,5",
+     "0,7"
+    ],
+    [
+     "575",
+     "0,5",
+     "0,6",
+     "0,6",
+     "0,8"
+    ],
+    [
+     "425",
+     "0,5",
+     "0,7",
+     "0,7",
+     "0,9"
+    ],
+    [
+     "325",
+     "0,6",
+     "0,8",
+     "0,9",
+     "1,1"
+    ],
+    [
+     "225",
+     "0,8",
+     "1,0",
+     "1,0",
+     "1,5"
+    ],
+    [
+     "140",
+     "0,9",
+     "1,4",
+     "1,5",
+     "2,2"
+    ],
+    [
+     "95",
+     "1,1",
+     "1,8",
+     "2,0",
+     "3,0"
+    ],
+    [
+     "80",
+     "1,2",
+     "2,0",
+     "2,3",
+     "3,5"
+    ],
+    [
+     "70",
+     "1,3",
+     "2,2",
+     "2,5",
+     "–"
+    ],
+    [
+     "60",
+     "1,4",
+     "2,8",
+     "3,0",
+     "–"
+    ],
+    [
+     "50",
+     "1,5",
+     "3,0",
+     "3,5",
+     "–"
+    ],
+    [
+     "40",
+     "1,8",
+     "3,5",
+     "–",
+     "–"
+    ],
+    [
+     "30",
+     "2,2",
+     "–",
+     "–",
+     "–"
+    ]
+   ],
+   "src": "r|95-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadval izohlariga ko‘ra, oqimda qishloq xo‘jaligi mashinalari va traktor poyezdlari 5 foizdan ko‘p bo‘lsa va radius 250–650 m bo‘lsa, birinchi ustun qiymatlari 0,1–0,7 m ga oshiriladi; radius 250 m va undan kichik bo‘lsa, egri hududida yo‘l yoqasi butun kengligi bo‘yicha mustahkamlanadi [[r|95-band]]. Qatnov qismini 2–3 m dan ko‘proq kengaytirishni talab qiladigan egrilarni qabul qilishning maqsadga muvofiqligi kengaytirish talab qilinmaydigan kattaroq radiusli variant bilan taqqoslab asoslanishi kerak [[r|97-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: kengaytirishni hisoblash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "III toifali ikki tasmali yo‘lda radiusi 325 m bo‘lgan egri loyihalanmoqda, hisobiy transport — uzunligi 15 m gacha bo‘lgan avtopoyezdlar. 15-jadvaldan to‘liq kengaytirish 0,9 m [[r|95-band]]. Radius 1000 m dan kichik bo‘lgani uchun kengaytirish ichki tomonda yo‘l yoqasi hisobidan bajariladi [[r|92-band]]. III toifa yo‘l yoqasi 2,5 m [[r|59-band]]; kengaytirishdan keyin 2,5 – 0,9 = 1,6 m qoladi, bu talab qilingan 1,0 m dan katta [[r|92-band]] — yo‘l poyini kengaytirish shart emas.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Agar shu yo‘lda radius 140 m bo‘lsa, kengaytirish 1,5 m bo‘ladi [[r|95-band]], qolgan yo‘l yoqasi 1,0 m — chegaraviy qiymatga teng. Radius 250 m dan kichik bo‘lgani sababli yo‘l yoqasi egri hududida butun kengligi bo‘yicha mustahkamlanadi [[r|95-band]]. 18 m li avtopoyezdlar uchun esa 140 m radiusda kengaytirish 2,2 m ga yetadi va yo‘l yoqasi 0,3 m ga tushib qoladi — bu holda yo‘l poyini kengaytirish talab etiladi [[r|94-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Bo‘ylama profil: nishabliklar va vertikal egrilar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bo‘ylama profil — yo‘l o‘qi bo‘ylab olingan vertikal kesim. U loyiha chizig‘ining nishabliklari va ularni tutashtiruvchi vertikal egrilardan iborat. Nishablik promille (‰) da, ya’ni har 1000 m gorizontal masofaga to‘g‘ri keladigan balandlik o‘zgarishi metrlarida ifodalanadi: 40 ‰ — 1 km da 40 m ko‘tarilish.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Chegaraviy ruxsat etilgan normalar 5-jadvaldagi yo‘l toifasi bo‘yicha hisobiy tezlikka mos ravishda 16-jadvaldan olinadi [[r|100-band]]. 16-jadvalda hisobiy tezlikka qarab eng katta bo‘ylama nishablik, eng kichik ko‘rinish masofalari va reja hamda bo‘ylama kesimdagi egrilarning eng kichik radiuslari jamlangan.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Eng katta bo‘ylama nishabliklar va vertikal egrilarning eng kichik radiuslari",
+   "head": [
+    "Hisobiy tezlik, km/soat",
+    "Eng katta bo‘ylama nishablik, ‰",
+    "Qavariq egri radiusi, m",
+    "Botiq egri radiusi (asosiy), m",
+    "Botiq egri radiusi (tog‘li joy), m"
+   ],
+   "rows": [
+    [
+     "150",
+     "30",
+     "30000",
+     "8000",
+     "4000"
+    ],
+    [
+     "120",
+     "40",
+     "15000",
+     "5000",
+     "2500"
+    ],
+    [
+     "100",
+     "50",
+     "10000",
+     "3000",
+     "1500"
+    ],
+    [
+     "80",
+     "60",
+     "5000",
+     "2000",
+     "1000"
+    ],
+    [
+     "70",
+     "60",
+     "4000",
+     "2000",
+     "800"
+    ],
+    [
+     "60",
+     "70",
+     "2500",
+     "1500",
+     "600"
+    ],
+    [
+     "50",
+     "80",
+     "1500",
+     "1200",
+     "400"
+    ],
+    [
+     "40",
+     "90",
+     "1000",
+     "1000",
+     "300"
+    ],
+    [
+     "30",
+     "100",
+     "600",
+     "600",
+     "200"
+    ],
+    [
+     "20",
+     "100",
+     "400",
+     "400",
+     "100"
+    ]
+   ],
+   "src": "r|100-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Profil sinish nuqtasida nishabliklarning algebraik farqi I va II toifali yo‘llarda 5 ‰ va undan ko‘p, Ic, IIc va III toifali yo‘llarda 10 ‰ va undan ko‘p, IIIc, IVc va IV toifali yo‘llarda 20 ‰ va undan ko‘p bo‘lsa, sinish vertikal egrilar bilan tutashtirilishi kerak [[r|98-band]]. Algebraik farq kichik bo‘lsa, loyiha qadami — sinish nuqtalari orasidagi masofa I–II toifali yo‘llarda 100–150 m, III–IV toifali va xo‘jalik yo‘llarida 50–100 m qabul qilinadi [[r|99-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Bo‘ylama profilda vertikal egrilar va ularni qo‘llash chegaralari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 320\" width=\"820\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"320\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Profil sinishlarini vertikal egrilar bilan tutashtirish</text>\n<path d=\"M30,230 L200,150\" stroke=\"#9aa3ad\" stroke-width=\"2\" stroke-dasharray=\"6,4\" fill=\"none\"/>\n<path d=\"M200,150 L330,210\" stroke=\"#9aa3ad\" stroke-width=\"2\" stroke-dasharray=\"6,4\" fill=\"none\"/>\n<path d=\"M330,210 L520,110\" stroke=\"#9aa3ad\" stroke-width=\"2\" stroke-dasharray=\"6,4\" fill=\"none\"/>\n<path d=\"M30,230 L140,178 Q200,150 260,178 L285,189 Q330,210 390,178 L520,110 L790,110\" stroke=\"#0d5aa7\" stroke-width=\"4\" fill=\"none\"/>\n<circle cx=\"200\" cy=\"150\" r=\"4\" fill=\"#b42318\"/><circle cx=\"330\" cy=\"210\" r=\"4\" fill=\"#b42318\"/>\n<g font-size=\"14\" fill=\"#0f1c2d\" text-anchor=\"middle\">\n<text x=\"200\" y=\"135\">qavariq egri</text><text x=\"330\" y=\"240\">botiq egri</text>\n<text x=\"85\" y=\"185\">+i1</text><text x=\"270\" y=\"160\">–i2</text><text x=\"450\" y=\"135\">+i3</text>\n</g>\n<rect x=\"560\" y=\"160\" width=\"240\" height=\"130\" rx=\"8\" fill=\"#e8f0fb\" stroke=\"#0d5aa7\"/>\n<text x=\"680\" y=\"182\" font-size=\"13.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Egri talab etiladi, agar |i1 – i2|:</text>\n<g font-size=\"13\" fill=\"#0f1c2d\"><text x=\"575\" y=\"207\">I, II toifa — 5 ‰ va ko‘p</text>\n<text x=\"575\" y=\"230\">Ic, IIc, III — 10 ‰ va ko‘p</text>\n<text x=\"575\" y=\"253\">IIIc, IVc, IV — 20 ‰ va ko‘p</text>\n<text x=\"575\" y=\"278\" fill=\"#556476\">(98-band)</text></g>\n</svg>",
+   "src": "r|98-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Agar joy sharoiti 98-band talablarini bajarishga imkon bermasa yoki ularni bajarish qurilish narxi va yer ishlari hajmini keskin oshirsa, me’yorning 14–15-bandlarini hisobga olgan holda texnik-iqtisodiy taqqoslash asosida kamaytirilgan qiymatlarni qabul qilishga yo‘l qo‘yiladi [[r|100-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: vertikal egrini tanlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "III toifali yo‘lda (asosiy hisobiy tezlik 100 km/soat [[r|55-band]]) +25 ‰ li ko‘tarilish –15 ‰ li tushish bilan almashadi. Algebraik farq 25 – (–15) = 40 ‰; bu III toifa uchun chegara bo‘lgan 10 ‰ dan katta, demak sinish qavariq vertikal egri bilan tutashtiriladi [[r|98-band]]. 100 km/soat tezlikda qavariq egrining eng kichik radiusi 10000 m [[r|100-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Vertikal egri uzunligi taxminan K = R × (i1 – i2) formulasi bilan topiladi: K = 10000 × 0,040 = 400 m. Tangens uzunligi T = K / 2 = 200 m, egri cho‘qqisidagi biseksa (balandlik tuzatmasi) esa B = T² / (2R) = 200² / 20000 = 2,0 m. Shu nuqtada loyiha belgisi siniq chiziqdagidan 2,0 m pastda bo‘ladi. Agar loyihada nishabliklar 25 ‰ va 20 ‰ bo‘lsa (farq 5 ‰), III toifa uchun egri talab qilinmaydi — u faqat I va II toifali yo‘llarda majburiy bo‘lardi [[r|98-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Tog‘li joylardagi alohida talablar",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tog‘li joyning ayrim murakkab sharoitlarida uzunligi 500 m gacha bo‘lgan qismlarda asoslash bilan va 14-bandni hisobga olib eng katta bo‘ylama nishabliklarni 16-jadvaldagiga nisbatan ko‘pi bilan 20 ‰ ga oshirishga ruxsat beriladi [[r|102-band]]. Tog‘li va past-baland joylarda ko‘tarilish va tushish yo‘nalishlari alohida loyihalanadigan I toifali yo‘llarda tushishdagi nishablik ko‘tarilishdagidan katta bo‘lishi mumkin, lekin farq 20 ‰ dan oshmasligi kerak [[r|103-band]]. Tunnelga yaqinlashish qismida portaldan 250 m masofada bo‘ylama nishablik 45 ‰ dan oshmasligi lozim [[r|104-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Rejada kichik radiusli qismlarda eng katta bo‘ylama nishabliklar 16-jadvaldagiga nisbatan 18-jadval bo‘yicha kamaytiriladi [[r|106-band]]. Egrida avtomobilning harakatga qarshiligi ortadi, viraj nishabligi bilan bo‘ylama nishablik qo‘shilib, natijaviy nishablik xavfli darajaga yetishi mumkin — shu sababli bunday kamaytirish zarur.",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Kichik radiusli egrilarda eng katta bo‘ylama nishablikni kamaytirish",
+   "head": [
+    "Rejadagi egri radiusi, m",
+    "50",
+    "45",
+    "40",
+    "35",
+    "30"
+   ],
+   "rows": [
+    [
+     "Nishablikni kamaytirishning eng kichik qiymati, ‰",
+     "10",
+     "15",
+     "20",
+     "25",
+     "30"
+    ]
+   ],
+   "src": "r|106-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tog‘li sharoitda uzluksiz nishablikli uzun qismlar uzunligi nishablik qiymatiga qarab belgilanadi va 19-jadvaldagi qiymatlardan oshmasligi kerak [[r|108-band]]. Jadvaldan ko‘rinib turibdiki, dengiz sathidan balandlik ortgan sari ruxsat etilgan uzunlik qisqaradi: siyrak havoda dvigatel quvvati pasayadi va tormozlar ko‘proq qiziydi.",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Tog‘li sharoitda uzluksiz nishablikli qismning eng katta uzunligi, m",
+   "head": [
+    "Bo‘ylama nishablik, ‰",
+    "1000 m balandlikda",
+    "2000 m",
+    "3000 m",
+    "4000 m"
+   ],
+   "rows": [
+    [
+     "60",
+     "2500",
+     "2200",
+     "1800",
+     "1500"
+    ],
+    [
+     "70",
+     "2200",
+     "1900",
+     "1600",
+     "1300"
+    ],
+    [
+     "80",
+     "2000",
+     "1600",
+     "1500",
+     "1100"
+    ],
+    [
+     "90",
+     "1500",
+     "1200",
+     "1000",
+     "–"
+    ]
+   ],
+   "src": "r|108-band",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘rinish masofalari va rejadagi egrilar radiuslari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Haydovchi yo‘lda to‘siqni ko‘rib, tormozlab, unga yetmasdan to‘xtay olishi kerak. Shu talabdan **to‘xtash uchun ko‘rinish masofasi** kelib chiqadi. Ikki tasmali yo‘llarda qarama-qarshi kelayotgan avtomobillar bir-birini o‘z vaqtida ko‘rishi uchun **qarama-qarshi harakatlanayotgan avtomobillar uchun ko‘rinish masofasi** ham me’yorlanadi. Ikkala qiymat ham hisobiy tezlikka qarab 16-jadvaldan olinadi [[r|100-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘xtash uchun eng kichik ko‘rinish masofasi qatnov qismidan 1,2 m balandlikdagi haydovchi ko‘zidan tasmaning o‘rtasida joylashgan balandligi 0,2 m va undan katta buyumni ko‘ra olishini ta’minlashi kerak [[r|100-band]]. Bu sxema qavariq vertikal egrilarning radiusini belgilashda asosiy hisobiy holat hisoblanadi: egri qanchalik keskin bo‘lsa, haydovchi ko‘zi va to‘siq orasidagi ko‘rish chizig‘ini yo‘l yuzasi shunchalik tezroq to‘sib qo‘yadi.",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "To‘xtash uchun ko‘rinish masofasini aniqlash sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 280\" width=\"820\" height=\"280\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"280\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Qavariq egrida to‘xtash uchun ko‘rinish</text>\n<path d=\"M30,220 Q410,90 790,220\" stroke=\"#374151\" stroke-width=\"5\" fill=\"none\"/>\n<rect x=\"90\" y=\"160\" width=\"46\" height=\"22\" rx=\"4\" fill=\"#0d5aa7\"/>\n<line x1=\"120\" y1=\"160\" x2=\"120\" y2=\"140\" stroke=\"#b42318\" stroke-width=\"2\"/>\n<circle cx=\"120\" cy=\"140\" r=\"4\" fill=\"#b42318\"/>\n<rect x=\"690\" y=\"168\" width=\"14\" height=\"14\" fill=\"#9a6200\"/>\n<line x1=\"120\" y1=\"140\" x2=\"697\" y2=\"168\" stroke=\"#b42318\" stroke-width=\"1.8\" stroke-dasharray=\"7,4\"/>\n<g font-size=\"13.5\" fill=\"#0f1c2d\">\n<text x=\"60\" y=\"128\">ko‘z balandligi 1,2 m</text>\n<text x=\"640\" y=\"200\">buyum 0,2 m</text>\n</g>\n<line x1=\"120\" y1=\"245\" x2=\"697\" y2=\"245\" stroke=\"#0d5aa7\" stroke-width=\"1.5\"/>\n<line x1=\"120\" y1=\"238\" x2=\"120\" y2=\"252\" stroke=\"#0d5aa7\" stroke-width=\"1.5\"/><line x1=\"697\" y1=\"238\" x2=\"697\" y2=\"252\" stroke=\"#0d5aa7\" stroke-width=\"1.5\"/>\n<text x=\"410\" y=\"268\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0d5aa7\">to‘xtash uchun eng kichik ko‘rinish masofasi (16-jadval)</text>\n</svg>",
+   "src": "r|100-band",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘rinish masofalari va rejadagi egrilarning eng kichik radiuslari",
+   "head": [
+    "Hisobiy tezlik, km/soat",
+    "To‘xtash uchun ko‘rinish, m",
+    "Qarama-qarshi avtomobillar uchun ko‘rinish, m",
+    "Rejadagi radius (asosiy), m",
+    "Rejadagi radius (tog‘li joy), m"
+   ],
+   "rows": [
+    [
+     "150",
+     "300",
+     "–",
+     "1200",
+     "1000"
+    ],
+    [
+     "120",
+     "250",
+     "450",
+     "800",
+     "600"
+    ],
+    [
+     "100",
+     "200",
+     "350",
+     "600",
+     "400"
+    ],
+    [
+     "80",
+     "150",
+     "250",
+     "300",
+     "250"
+    ],
+    [
+     "70",
+     "100",
+     "200",
+     "200",
+     "150"
+    ],
+    [
+     "60",
+     "85",
+     "170",
+     "150",
+     "125"
+    ],
+    [
+     "50",
+     "75",
+     "130",
+     "100",
+     "100"
+    ],
+    [
+     "40",
+     "55",
+     "110",
+     "60",
+     "60"
+    ],
+    [
+     "30",
+     "45",
+     "90",
+     "30",
+     "30"
+    ],
+    [
+     "20",
+     "25",
+     "50",
+     "30",
+     "30"
+    ]
+   ],
+   "src": "r|100-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ko‘rinish zonasini hisoblash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "IV toifali yo‘lda (asosiy hisobiy tezlik 80 km/soat [[r|55-band]]) rejadagi egri radiusi 300 m — bu shu tezlik uchun eng kichik ruxsat etilgan qiymat [[r|100-band]]. To‘xtash uchun ko‘rinish masofasi S = 150 m [[r|100-band]]. Ko‘rish chizig‘i ichki tasma o‘qi bo‘yicha o‘tadi deb, uning radiusini taxminan 300 m deb olsak, tozalanadigan zona kengligi z ≈ S² / (8R) = 150² / (8 × 300) ≈ 9,4 m ni tashkil qiladi. Demak, egri ichki tomonida tasma o‘qidan taxminan 9,4 m kenglikdagi zonada ko‘rishni to‘sadigan butalar, o‘yma qiyaligi yoki inshootlar bo‘lmasligi kerak [[r|107-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "O‘tish egrilari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "To‘g‘ri chiziqdan bevosita aylana egriga o‘tilganda egrilik birdaniga noldan 1/R gacha sakraydi va avtomobilga markazdan qochma kuch keskin ta’sir qiladi. Haydovchi esa rulni bir lahzada burib bo‘lmaydi va amalda o‘zi egri chiziq chizadi, bu esa qo‘shni tasmaga chiqib ketishga olib keladi. **O‘tish egrisi** egrilikni asta-sekin o‘zgartiradi; uning uzunligida viraj nishabligi va qatnov qismi kengaytirilishi ham bosqichma-bosqich hosil qilinadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Rejadagi egri radiusi 2000 m va undan kam bo‘lganda, kelish yo‘llarining barcha toifalari uchun esa radius 400 m va undan kam bo‘lganda o‘tish egrilari loyihalanadi; ularning eng kichik uzunligi 17-jadval bo‘yicha qabul qilinadi [[r|105-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "O‘tish egrilarining eng kichik uzunligi",
+   "head": [
+    "Aylanma egri radiusi, m",
+    "O‘tish egrisi uzunligi, m"
+   ],
+   "rows": [
+    [
+     "30",
+     "30"
+    ],
+    [
+     "50",
+     "35"
+    ],
+    [
+     "60",
+     "40"
+    ],
+    [
+     "80",
+     "45"
+    ],
+    [
+     "100",
+     "50"
+    ],
+    [
+     "150",
+     "60"
+    ],
+    [
+     "200",
+     "70"
+    ],
+    [
+     "250",
+     "80"
+    ],
+    [
+     "300",
+     "90"
+    ],
+    [
+     "400",
+     "100"
+    ],
+    [
+     "500",
+     "110"
+    ],
+    [
+     "600–1000",
+     "120"
+    ],
+    [
+     "1000–2000",
+     "130"
+    ]
+   ],
+   "src": "r|105-band",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "O‘tish egrisi bo‘ylab egrilik, viraj va kengaytirishning o‘zgarishi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">To‘g‘ri qism → o‘tish egrisi → aylanma egri</text>\n<line x1=\"60\" y1=\"200\" x2=\"780\" y2=\"200\" stroke=\"#9aa3ad\" stroke-width=\"1.5\"/>\n<path d=\"M60,200 L250,200 L500,90 L780,90\" stroke=\"#0d5aa7\" stroke-width=\"4\" fill=\"none\"/>\n<line x1=\"250\" y1=\"60\" x2=\"250\" y2=\"215\" stroke=\"#556476\" stroke-dasharray=\"5,4\"/>\n<line x1=\"500\" y1=\"60\" x2=\"500\" y2=\"215\" stroke=\"#556476\" stroke-dasharray=\"5,4\"/>\n<g font-size=\"14\" text-anchor=\"middle\" fill=\"#0f1c2d\">\n<text x=\"155\" y=\"230\">to‘g‘ri qism</text><text x=\"375\" y=\"230\">o‘tish egrisi L</text><text x=\"640\" y=\"230\">aylanma egri R</text>\n<text x=\"155\" y=\"190\">egrilik 0</text><text x=\"640\" y=\"80\">egrilik 1/R, to‘liq viraj, to‘liq kengaytirish</text>\n</g>\n<text x=\"375\" y=\"125\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\" transform=\"rotate(-24 375 125)\">proporsional o‘sish</text>\n<text x=\"410\" y=\"262\" font-size=\"13\" text-anchor=\"middle\" fill=\"#556476\">R ≤ 2000 m bo‘lganda o‘tish egrisi majburiy; L — 17-jadval bo‘yicha (105-band)</text>\n<text x=\"410\" y=\"282\" font-size=\"13\" text-anchor=\"middle\" fill=\"#556476\">Kengaytirish o‘tish egrisi boshidan proporsional, aylanma egri boshida to‘liq (94-band)</text>\n</svg>",
+   "src": "r|94, 105-bandlar",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: o‘tish egrisini tanlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "II toifali yo‘lda radiusi 600 m bo‘lgan egri loyihalanmoqda. Radius 2000 m dan kichik, shuning uchun o‘tish egrilari majburiy [[r|105-band]]. 17-jadvalga ko‘ra 600–1000 m radius uchun o‘tish egrisining eng kichik uzunligi 120 m [[r|105-band]]. Viraj nishabligi 14-jadval bo‘yicha 600–500 m oralig‘ida 60 ‰ [[r|87-band]]. Radius 1000 m dan kichik bo‘lgani uchun qatnov qismi kengaytiriladi: 7 m gacha bo‘lgan avtomobillar uchun 650 m radiusda 0,4 m, 575 m radiusda 0,5 m [[r|95-band]]; 600 m uchun xavfsizlik tomoniga yaxlitlab 0,5 m qabul qilamiz. Bu kengaytirish 120 m uzunlikda noldan 0,5 m gacha bir tekis oshiriladi [[r|94-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tog‘ yo‘llari va serpantinlar",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tog‘li sharoitda II–IV toifali yo‘llar yo‘nalishini keskin o‘zgartirish zarur bo‘lsa, serpantin qurishga yo‘l qo‘yiladi [[r|101-band]]. Serpantin — burilish burchagi juda katta bo‘lgan, qiyalikda zigzag shaklida joylashadigan egri bo‘lib, u tik yonbag‘irda balandlikni nisbatan qisqa masofada yig‘ish imkonini beradi. Serpantinlar 20-jadval talablari asosida loyihalanadi [[r|113-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Serpantin elementlarining o‘lchamlari",
+   "head": [
+    "Element",
+    "30 km/soat",
+    "20 km/soat",
+    "15 km/soat"
+   ],
+   "rows": [
+    [
+     "Rejadagi egrilarning eng kichik radiusi, m",
+     "30",
+     "20",
+     "15"
+    ],
+    [
+     "Virajdagi ko‘ndalang nishablik, ‰",
+     "60",
+     "60",
+     "60"
+    ],
+    [
+     "O‘tish egrisi uzunligi, m",
+     "30",
+     "25",
+     "20"
+    ],
+    [
+     "Qatnov qismini kengaytirish, m",
+     "2,2",
+     "3,0",
+     "3,5"
+    ],
+    [
+     "Serpantin chegarasidagi eng katta bo‘ylama nishablik, ‰",
+     "30",
+     "35",
+     "40"
+    ]
+   ],
+   "src": "r|113-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Jadval izohiga ko‘ra, radiusi 30 m dan kichik serpantinlar faqat IV toifali yo‘llarda va uzunligi 11 m dan ortiq avtopoyezdlar harakati taqiqlangan holdagina qo‘llaniladi [[r|113-band]]. Bir serpantinning tutashtiruvchi egrisi oxiridan keyingisining boshigacha bo‘lgan masofa imkon qadar katta, lekin II–III toifali yo‘llarda kamida 400 m, IV toifali yo‘llarda kamida 300 m bo‘lishi kerak [[r|114-band]]. Serpantinda qatnov qismini tashqi chetidan 0,5 m kengaytirishga ruxsat beriladi, qolgan kengaytirish ichki chet hisobidan va yo‘l poyini qo‘shimcha kengaytirish orqali bajariladi [[r|115-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Reja va profil uyg‘unligi (landshaftli loyihalash)",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Reja, bo‘ylama profil va ko‘ndalang kesim elementlarining har biri alohida me’yorga mos kelishi yetarli emas: haydovchi yo‘lni uch o‘lchovli fazoda, perspektivada ko‘radi. Shuning uchun yo‘l o‘qi, reja, bo‘ylama va ko‘ndalang kesim elementlari bir-biri bilan va atrofdagi landshaft bilan uyg‘unlashgan, ravon fazoviy chiziq sifatida loyihalanadi; ularning harakat sharoiti va yo‘lning tashqi ko‘rinishiga ta’siri baholanadi, ko‘rinishni baholash uchun yo‘lning perspektiv tasvirlari quriladi [[r|116-band]]. I–II toifali yo‘llarda nishabliklar, reja va profil egrilari «cho‘kma» yoki «botiq» hosil qiladigan tarzda ustma-ust tushmasligi kerak [[r|116-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Reja va bo‘ylama profil egrilari birgalikda joylashtiriladi: reja egrilari profil egrilaridan 100–150 m uzunroq bo‘lishi, egrilar cho‘qqilarining siljishi esa kichik egri uzunligining to‘rtdan biridan oshmasligi kerak [[r|117-band]]. Reja egrisining oxiri profil egrisining boshlanishiga to‘g‘ri kelmasligi, ular orasidagi masofa kamida 150 m bo‘lishi lozim [[r|118-band]]. Agar nishabligi 30 ‰ dan katta tushish oxirida uzunligi 500 m dan ortiq reja egrisi joylashsa, uning radiusi 16-jadvaldagiga nisbatan 1,5 barobar oshiriladi va tushish oxiridagi botiq egri bilan muvofiqlashtiriladi [[r|118-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Reja va profil egrilarini muvofiqlashtirish",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Reja egrisi profil egrisini «o‘rab» olishi kerak</text>\n<text x=\"30\" y=\"80\" font-size=\"14\" font-weight=\"700\" fill=\"#0f1c2d\">Reja</text>\n<line x1=\"80\" y1=\"90\" x2=\"780\" y2=\"90\" stroke=\"#9aa3ad\" stroke-width=\"1.5\"/>\n<rect x=\"210\" y=\"78\" width=\"400\" height=\"24\" rx=\"4\" fill=\"#e8f0fb\" stroke=\"#0d5aa7\"/>\n<text x=\"410\" y=\"95\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0d5aa7\">reja egrisi</text>\n<text x=\"30\" y=\"170\" font-size=\"14\" font-weight=\"700\" fill=\"#0f1c2d\">Profil</text>\n<line x1=\"80\" y1=\"180\" x2=\"780\" y2=\"180\" stroke=\"#9aa3ad\" stroke-width=\"1.5\"/>\n<rect x=\"270\" y=\"168\" width=\"280\" height=\"24\" rx=\"4\" fill=\"#fff5df\" stroke=\"#9a6200\"/>\n<text x=\"410\" y=\"185\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#9a6200\">profil egrisi</text>\n<g stroke=\"#556476\" stroke-dasharray=\"4,3\"><line x1=\"210\" y1=\"102\" x2=\"210\" y2=\"225\"/><line x1=\"270\" y1=\"192\" x2=\"270\" y2=\"225\"/><line x1=\"550\" y1=\"192\" x2=\"550\" y2=\"225\"/><line x1=\"610\" y1=\"102\" x2=\"610\" y2=\"225\"/></g>\n<g stroke=\"#0d5aa7\" stroke-width=\"1.5\"><line x1=\"210\" y1=\"220\" x2=\"270\" y2=\"220\"/><line x1=\"550\" y1=\"220\" x2=\"610\" y2=\"220\"/></g>\n<g font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\"><text x=\"240\" y=\"242\">uzunroq</text><text x=\"580\" y=\"242\">uzunroq</text></g>\n<text x=\"410\" y=\"270\" font-size=\"13\" text-anchor=\"middle\" fill=\"#556476\">Reja egrisi profil egrisidan 100–150 m uzun; cho‘qqilar siljishi kichik egri uzunligining 1/4 qismidan oshmasin (117-band)</text>\n</svg>",
+   "src": "r|117-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Rejadagi to‘g‘ri qismlarning uzunligi 21-jadval bo‘yicha cheklanadi; qo‘shni kichik egrilar orasidagi to‘g‘ri qismlarning umumiy uzunligi ham cheklanishi kerak [[r|119-band]]. Juda uzun to‘g‘ri qism haydovchini toliqtiradi, diqqatni susaytiradi, tunda esa qarama-qarshi faralarning ko‘zni qamashtirishini kuchaytiradi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Rejadagi to‘g‘ri qismning chegaraviy uzunligi, m",
+   "head": [
+    "Yo‘l toifasi",
+    "Tekis joyda",
+    "Past-baland joyda"
+   ],
+   "rows": [
+    [
+     "I",
+     "3500–5000",
+     "2000–3000"
+    ],
+    [
+     "II–III",
+     "2000–3500",
+     "1500–2000"
+    ],
+    [
+     "IV–V",
+     "1500–2000",
+     "1500"
+    ]
+   ],
+   "src": "r|119-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Rejadagi kichik burilish burchaklarida aylanma egrining eng kichik radiusi 22-jadval bo‘yicha aniqlanadi [[r|121-band]]. Kichik burchakli burilishda kichik radius qo‘llansa, egri juda qisqa bo‘lib qoladi va haydovchiga yo‘l «singan» bo‘lib ko‘rinadi; katta radius esa egrini yetarlicha uzun va ko‘zga ravon qiladi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Kichik burilish burchaklarida aylanma egrining eng kichik radiusi",
+   "head": [
+    "Burilish burchagi, grad",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7–8"
+   ],
+   "rows": [
+    [
+     "Eng kichik radius, m",
+     "30000",
+     "20000",
+     "10000",
+     "6000",
+     "5000",
+     "3000",
+     "2500"
+    ]
+   ],
+   "src": "r|121-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Rejada bir tomonga burilgan ikki egri orasida qisqa to‘g‘ri qism qoldirilmasligi kerak: to‘g‘ri qism 100 m dan qisqa bo‘lsa, ikki egri bitta katta radiusli egri bilan almashtiriladi, 100–300 m bo‘lsa, to‘g‘ri qism uzun o‘tish egrisi bilan almashtiriladi [[r|122-band]]. To‘g‘ri qism I va II toifali yo‘llarda 700 m dan, III, IV, Ic, IIc toifali yo‘llarda 300 m dan uzun bo‘lsagina mustaqil trassa elementi sifatida qo‘llanishi mumkin [[r|122-band]]. Bo‘ylama profilda ham uzun to‘g‘ri qismlar qo‘llanilmaydi, ularning eng katta uzunligi 23-jadval bo‘yicha botiq egri radiusi va nishabliklarning algebraik farqiga qarab belgilanadi [[r|123-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: kichik burilish burchagidagi egri",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "II toifali yo‘l trassasi 3° ga buriladi. 22-jadvalga ko‘ra radius kamida 10000 m bo‘lishi kerak [[r|121-band]], garchi 120 km/soat tezlik uchun eng kichik radius atigi 800 m bo‘lsa ham [[r|100-band]]. Tangens uzunligi T = R × tg(α/2) = 10000 × tg 1,5° ≈ 262 m, egri uzunligi K = R × α (radianda) = 10000 × 0,0524 ≈ 524 m. Agar 800 m radius olinganida egri atigi 42 m bo‘lardi va haydovchi uni yo‘lning singan joyi deb qabul qilardi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Velosiped yo‘lkalari va piyodalar yo‘lkalari",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "6-bobning oxirgi paragrafi yo‘l bo‘ylab himoyasiz ishtirokchilar — velosipedchilar va piyodalar harakatini tashkil etishga bag‘ishlangan. Velosiped yo‘lkalarining asosiy o‘lchamlari 24-jadval bo‘yicha qabul qilinadi [[r|125-band]], ularning qoplamasi asfalt-beton, beton yoki bog‘lovchi bilan ishlov berilgan toshdan qattiq qilinadi [[r|126-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Velosiped yo‘lkalarining asosiy o‘lchamlari (tanlangan qatorlar)",
+   "head": [
+    "Ko‘rsatkich",
+    "Yangi qurilishda tavsiya etiladi",
+    "Cheklangan sharoitda eng kichigi"
+   ],
+   "rows": [
+    [
+     "Hisobiy tezlik, km/soat",
+     "25",
+     "15"
+    ],
+    [
+     "Qatnov qismi kengligi, bir tasma, bir yo‘nalish, m",
+     "1,0",
+     "0,75"
+    ],
+    [
+     "Qatnov qismi kengligi, ikki tasma, bir yo‘nalish, m",
+     "1,75",
+     "1,50"
+    ],
+    [
+     "Qatnov qismi kengligi, ikki tasma, qarama-qarshi yo‘nalish, m",
+     "2,50",
+     "2,00"
+    ],
+    [
+     "Rejadagi eng kichik radius, virajsiz, m",
+     "50",
+     "15"
+    ],
+    [
+     "Rejadagi eng kichik radius, virajli, m",
+     "20",
+     "10"
+    ],
+    [
+     "Vertikal egri radiusi, qavariq / botiq, m",
+     "500 / 150",
+     "400 / 100"
+    ],
+    [
+     "Eng katta bo‘ylama nishablik, ‰",
+     "60",
+     "70"
+    ],
+    [
+     "Ko‘ndalang nishablik, ‰",
+     "20",
+     "20"
+    ],
+    [
+     "Balandlik bo‘yicha gabarit, m",
+     "2,50",
+     "2,25"
+    ]
+   ],
+   "src": "r|125-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar yo‘lkasining kengligi eng ko‘p piyodalar oqimiga bog‘liq: eng kichik kenglik 0,75 m; soatiga 10–100 kishi bo‘lganda 1,5 m, har qo‘shimcha 100 kishi uchun 0,75 m ga oshiriladi [[r|133-band]]. Nogironligi bo‘lgan shaxslar, keksalar va bolalar aravachasi bilan yuruvchilar ko‘p bo‘ladigan joylarda yo‘lka kengligi kamida 2,4 m, tuman markazlarida kamida 3,6 m bo‘ladi [[r|134-band]]. Yo‘lkaning ko‘ndalang nishabligi 10–15 ‰, cheklangan sharoit va rekonstruksiyada 25 ‰ gacha qabul qilinadi [[r|138-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.02-23 ning 6-bobi yo‘l geometriyasini yagona tizim sifatida me’yorlaydi. Boshlang‘ich parametr — yo‘l toifasi bo‘yicha tanlanadigan hisobiy tezlik [[r|55-band]]. Undan 16-jadval orqali eng katta bo‘ylama nishablik, ko‘rinish masofalari, rejadagi va vertikal egrilarning eng kichik radiuslari kelib chiqadi [[r|100-band]]; ko‘ndalang kesim o‘lchamlari esa toifa bo‘yicha 6- va 7-jadvallardan olinadi [[r|59-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kichik radiusli egrilarda uchta qo‘shimcha chora birgalikda qo‘llanadi: viraj (ko‘ndalang nishablik 14-jadval bo‘yicha) [[r|87-band]], qatnov qismini kengaytirish (15-jadval) [[r|95-band]] va o‘tish egrisi (17-jadval) [[r|105-band]]. Ularning barchasi o‘tish egrisi uzunligida bosqichma-bosqich hosil qilinadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Nihoyat, alohida me’yorlarga javob beradigan elementlar ham fazoviy uyg‘unlikda bo‘lishi shart: reja egrisi profil egrisini qamrab olishi, qo‘shni radiuslar 1,3 barobardan ko‘p farq qilmasligi, kichik burilish burchaklarida katta radiuslar qo‘llanishi kerak [[r|117-band]] [[r|120-band]] [[r|121-band]]. Yo‘l muhandisi har bir yechimni avvalo xavfsizlik, so‘ngra iqtisodiy samaradorlik nuqtai nazaridan asoslashi lozim.",
+   "k": 1
+  }
+ ],
+ "questions": [
+  "Hisobiy tezlik qanday tanlanadi va past-baland hamda tog‘li joylardagi pasaytirilgan tezliklar qachon qo‘llaniladi?",
+  "Qo‘shni yo‘l qismlarida hisobiy tezliklar qanchaga farq qilishi mumkin va bu talab nima uchun kerak?",
+  "I–II va III–V toifali yo‘llar to‘shamasini hisoblash uchun qanday o‘q yuklamalari qabul qilinadi?",
+  "II va III toifali yo‘llar ko‘ndalang kesimining asosiy elementlari va ularning kengliklarini ayting.",
+  "I toifali yo‘llarda harakat tasmalari soni qanday belgilanadi? Tekis va tog‘li joy uchun chegaralar qanday farq qiladi?",
+  "Qaysi hollarda ko‘tarilishlarda yuk avtomobillari uchun qo‘shimcha tasma quriladi va uning kengligi qancha?",
+  "Qanday radiuslarda ikki nishabli ko‘ndalang kesim saqlanadi, qachon viraj loyihalanadi?",
+  "Yaxmalak tez-tez bo‘ladigan joylarda viraj nishabligi nima uchun kamaytiriladi?",
+  "Virajga o‘tishda qatnov qismi tashqi chetining qo‘shimcha bo‘ylama nishabligi qanday cheklanadi?",
+  "Egri chiziqlarda qatnov qismi qanday radiusdan boshlab va qaysi hisobidan kengaytiriladi?",
+  "Bo‘ylama profil sinishlarida qachon vertikal egrilar majburiy bo‘ladi?",
+  "To‘xtash uchun ko‘rinish masofasi qanday hisobiy sxema bo‘yicha aniqlanadi?",
+  "O‘tish egrilari qachon loyihalanadi va ularning uzunligi qanday tanlanadi?",
+  "Reja va profil egrilarini muvofiqlashtirishga qanday talablar qo‘yiladi?",
+  "Kichik burilish burchaklarida nima uchun katta radiuslar talab qilinadi?"
+ ]
+}
