@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-02",
  "items": [
   {
    "id": "asphalt-rubber",
@@ -443,6 +443,306 @@
     "pullik yo‘llar"
    ],
    "updated": "2026-11-29"
+  },
+  {
+   "id": "piarc",
+   "title": "PIARC — Jahon yo‘l assotsiatsiyasi",
+   "cat": "org",
+   "ctry": "xx",
+   "lead": "PIARC (World Road Association, fransuzcha AIPCR) — yo‘llar va yo‘l transporti bo‘yicha bilim va tajriba almashadigan, davlatlar a’zo bo‘lgan eng qadimgi xalqaro yo‘l tashkiloti.",
+   "body": [
+    "Assotsiatsiya 1909-yilda Parijda o‘tgan birinchi xalqaro yo‘l kongressidan keyin tuzilgan. Bugun uning qarorgohi Parij yonidagi La Defans biznes tumanida joylashgan.",
+    "PIARC sayti ma’lumotiga ko‘ra, 2024-yilda tashkilotning 128 ta a’zo hukumati bo‘lgan, a’zolari esa 140 dan ortiq mamlakatda. O‘zbekiston ham a’zo hukumatlar ro‘yxatida bor.",
+    "Har to‘rt yilda bir a’zo mamlakatda Jahon yo‘l kongressi o‘tkaziladi: 27-kongress 2023-yil oktabrda Pragada bo‘lgan, 28-kongress 2027-yil 4–8-oktabrda Vankuverda (Kanada) rejalashtirilgan. 1969-yildan buyon har to‘rt yilda yo‘llarni qishki saqlash kongressi ham o‘tkaziladi; 17-si 2026-yil martida Fransiyaning Shamberi shahrida bo‘lib o‘tdi.",
+    "Tashkilot ishi 2024–2027-yillarga mo‘ljallangan strategik reja asosida to‘rt yo‘nalish bo‘yicha texnik qo‘mitalarda olib boriladi: yo‘l boshqaruvi, harakatchanlik, xavfsizlik va barqarorlik, bardoshli infratuzilma. PIARC «Routes/Roads» choraklik jurnalini, Yo‘l xavfsizligi qo‘llanmasini (2025-yilda yangilangan), aktivlarni boshqarish, tunnellar va ITS qo‘llanmalarini hamda ko‘p tilli Yo‘l lug‘atini chiqaradi."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "1909-yil, Parij"
+    ],
+    [
+     "Qarorgohi",
+     "La Defans, Fransiya"
+    ],
+    [
+     "A’zo hukumatlar",
+     "128 ta (2024), O‘zbekiston ham a’zo"
+    ],
+    [
+     "Strategik reja",
+     "2024–2027"
+    ],
+    [
+     "Navbatdagi Jahon yo‘l kongressi",
+     "2027-yil, Vankuver"
+    ]
+   ],
+   "src": [
+    {
+     "t": "PIARC — About PIARC",
+     "u": "https://www.piarc.org/en/PIARC-Association-Roads-and-Road-Transportation/about-piarc"
+    },
+    {
+     "t": "PIARC — Government members",
+     "u": "https://www.piarc.org/en/PIARC-Association-Roads-and-Road-Transportation/members/Governements-Members"
+    },
+    {
+     "t": "PIARC — World Road Congresses",
+     "u": "https://www.piarc.org/en/activities/World-Road-Congresses-World-Road-Association"
+    },
+    {
+     "t": "Wikipedia — World Road Association",
+     "u": "https://en.wikipedia.org/wiki/World_Road_Association"
+    }
+   ],
+   "tags": [
+    "PIARC",
+    "xalqaro tashkilot",
+    "Jahon yo‘l kongressi",
+    "yo‘l xavfsizligi"
+   ],
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "fhwa",
+   "title": "FHWA — AQSh Federal avtomagistrallar boshqarmasi",
+   "cat": "org",
+   "ctry": "us",
+   "lead": "FHWA (Federal Highway Administration) — AQSh Transport departamenti tarkibidagi, mamlakat avtomagistral tizimini loyihalash, qurish va saqlashni moliyalashtiradigan va texnik jihatdan qo‘llab-quvvatlaydigan federal agentlik.",
+   "body": [
+    "Agentlik ildizi 1893-yil oktabrda AQSh Qishloq xo‘jaligi departamentida ochilgan Yo‘llarni o‘rganish idorasiga (Office of Road Inquiry) borib taqaladi. Keyinchalik u Jamoat yo‘llari idorasi (1905), Jamoat yo‘llari byurosi (1915) va Jamoat yo‘llari ma’muriyati (1939) deb atalgan. 1967-yil 1-aprelda Transport departamenti ish boshlaganda u Federal avtomagistrallar boshqarmasiga aylandi.",
+    "FHWA ning asosiy yo‘nalishlari — shtatlarga yordam beruvchi Federal-aid avtomagistral dasturi, federal va qabila yerlaridagi yo‘llar dasturi (Federal Lands Highway) hamda tadqiqot va texnologiyalar. Federal yo‘l loyihalari uchun FP texnik shartlari (joriy nashri FP-24, 2024) aynan Federal Lands Highway tomonidan chiqariladi.",
+    "Agentlikning tadqiqot markazi — Virjiniya shtati MakLin shahridagi Terner-Ferbenk avtomagistral tadqiqot markazi (TFHRC). Uning yeri 1938-yilda sotib olingan, birinchi binolari 1950-yilda foydalanishga topshirilgan; hozir unda 15 ta laboratoriya bor. FHWA 1989-yilda SHRP doirasida boshlangan uzoq muddatli qoplama ko‘rsatkichlari dasturi (LTPP) ga ham rahbarlik qiladi.",
+    "FHWA yo‘l belgilari va harakatni boshqarish vositalari bo‘yicha milliy qo‘llanma — MUTCD ni chiqaradi; uning joriy versiyasi 2025-yil dekabrdagi 1-o‘zgartirishli 11-nashr. Agentlikning «Our Nation’s Highways 2026» nashriga ko‘ra, Milliy avtomagistral tizimi (NHS) 221 568 milya yo‘lni o‘z ichiga oladi."
+   ],
+   "facts": [
+    [
+     "Tarixiy ildizi",
+     "1893-yil (Office of Road Inquiry)"
+    ],
+    [
+     "FHWA nomi bilan",
+     "1967-yil 1-apreldan"
+    ],
+    [
+     "Qarorgohi",
+     "Vashington, AQSh Transport departamenti"
+    ],
+    [
+     "Tadqiqot markazi",
+     "TFHRC, MakLin (15 laboratoriya)"
+    ],
+    [
+     "Asosiy hujjatlar",
+     "MUTCD 11-nashr, FP-24"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FHWA — About FHWA",
+     "u": "https://highways.fhwa.dot.gov/about/about-fhwa"
+    },
+    {
+     "t": "FHWA — Highway History",
+     "u": "https://www.fhwa.dot.gov/highwayhistory/index.cfm"
+    },
+    {
+     "t": "TFHRC — Facility Overview",
+     "u": "https://highways.dot.gov/turner-fairbank-highway-research-center/facility-overview"
+    },
+    {
+     "t": "MUTCD — 11th Edition",
+     "u": "https://mutcd.fhwa.dot.gov/kno_11th_Edition.htm"
+    }
+   ],
+   "tags": [
+    "FHWA",
+    "AQSh",
+    "federal agentlik",
+    "MUTCD",
+    "LTPP"
+   ],
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "trb-nchrp",
+   "title": "TRB va NCHRP — AQSh transport tadqiqotlari kengashi va kooperativ avtomagistral tadqiqot dasturi",
+   "cat": "org",
+   "ctry": "us",
+   "lead": "TRB (Transportation Research Board) — AQSh Milliy fanlar, muhandislik va tibbiyot akademiyalari tarkibidagi transport tadqiqotlari bo‘linmasi; NCHRP esa u boshqaradigan, shtatlar moliyalashtiradigan amaliy avtomagistral tadqiqot dasturi.",
+   "body": [
+    "TRB 1920-yilda Milliy fanlar akademiyasi tomonidan dastlab avtomagistral tadqiqotlari bo‘yicha milliy maslahat kengashi sifatida tuzilgan. Kengash har yanvarda Vashingtonda yillik yig‘ilish o‘tkazadi; 2020-yilgi yig‘ilishga 14 mingga yaqin mutaxassis kutilgan.",
+    "NCHRP 1962-yil 19-iyunda imzolangan uch tomonlama kelishuv asosida yaratilgan. Dastur AASHTO ga a’zo shtatlar mablag‘i hisobidan ishlaydi, TRB uni boshqaradi, FHWA esa texnik yordam beradi. Natijalar loyiha hisobotlari, sintez hisobotlari, tadqiqot natijalari dayjestlari, huquqiy dayjestlar va faqat veb-hujjatlar ko‘rinishida chop etiladi.",
+    "NCHRP IDEA (Innovations Deserving Exploratory Analysis) dasturi avtomagistrallarni loyihalash, qurish, xavfsizlik, saqlash va boshqarish bo‘yicha yangi g‘oyalarni sinab ko‘rishni qo‘llab-quvvatlaydi. Takliflar yiliga ikki marta ko‘rib chiqiladi, loyihalar odatda bir-ikki yil davom etadi. AvtoyulResurs kutubxonasidagi AQSh hujjatlarining katta qismi aynan TRB/NCHRP va NCHRP IDEA hisobotlaridir.",
+    "TRB transport tadqiqotlari bo‘yicha TRID bibliografik bazasini ham yuritadi. 2011-yilda TRB ning TRIS bazasi va xalqaro ITRD yozuvlari birlashtirilib yaratilgan bu baza 1,5 milliondan ortiq yozuvni o‘z ichiga oladi."
+   ],
+   "facts": [
+    [
+     "TRB tashkil etilgan",
+     "1920-yil"
+    ],
+    [
+     "NCHRP tashkil etilgan",
+     "1962-yil 19-iyun"
+    ],
+    [
+     "NCHRP moliyalashtiruvchisi",
+     "AASHTO ga a’zo shtatlar"
+    ],
+    [
+     "TRID bazasi",
+     "1,5 mln dan ortiq yozuv"
+    ]
+   ],
+   "src": [
+    {
+     "t": "TRB — NCHRP Overview",
+     "u": "https://trb.org/NCHRP/NCHRPOverview.aspx"
+    },
+    {
+     "t": "National Academies — TRB centennial (2020)",
+     "u": "https://www.nationalacademies.org/news/worlds-largest-gathering-of-transportation-research-professionals-jan-12-16-transportation-research-board-celebrates-centennial"
+    },
+    {
+     "t": "TRB — About IDEA",
+     "u": "https://trb.org/IDEAProgram/AboutIDEA.aspx"
+    },
+    {
+     "t": "TRB — About TRID",
+     "u": "https://www.trb.org/InformationServices/AboutTRID.aspx"
+    }
+   ],
+   "tags": [
+    "TRB",
+    "NCHRP",
+    "NCHRP IDEA",
+    "AQSh",
+    "tadqiqot dasturi"
+   ],
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "kgm-turkiya",
+   "title": "KGM — Turkiya Avtomobil yo‘llari bosh boshqarmasi",
+   "cat": "org",
+   "ctry": "tr",
+   "lead": "KGM (Karayolları Genel Müdürlüğü) — Turkiya Transport va infratuzilma vazirligiga qarashli, davlat va viloyat yo‘llari hamda avtomagistrallarni quradigan va saqlaydigan davlat tashkiloti.",
+   "body": [
+    "KGM 1950-yil 1-martda tashkil etilgan, qarorgohi Anqarada. 2007-yil 30-avgustdan Transport va infratuzilma vazirligiga biriktirilgan; hozirgi tuzilishi va vazifalari 2010-yilda qabul qilingan 6001-son qonun bilan belgilangan.",
+    "Tashkilotning 2024–2028-yillar strategik rejasiga ko‘ra, KGM mamlakat bo‘ylab 17 ta mintaqaviy boshqarma orqali ishlaydi. KGM statistikasiga ko‘ra, 2025-yil oxirida u boshqaradigan tarmoq 68 517 km ni tashkil etgan: 3 796 km avtomagistral, 30 789 km davlat yo‘li va 33 932 km viloyat yo‘li.",
+    "Yo‘l ishlari uchun asosiy texnik hujjat — Karayolu Teknik Şartnamesi; uning 2023-yilgi nashri (KTŞ/2023) 2023-yil 27-dekabrdan amal qiladi va KTŞ-2013 o‘rnini egallagan. Tadqiqot va ishlanmalar boshqarmasi qoshida beton, bitumli bog‘lovchilar, grunt va stabilizatsiya, mineralogiya-petrografiya va boshqa materiallar laboratoriyalari ishlaydi.",
+    "KGM saytida dunyodagi eng uzun oraliqli osma ko‘priklardan biri — asosiy oralig‘i 2 023 m bo‘lgan 1915-yil Chanaqqal’a ko‘prigi (Malkara–Chanaqqal’a avtomagistrali) va 2019-yil 4-avgustda ochilgan Istanbul–Izmir avtomagistrali loyihalari tasvirlangan. AvtoyulResurs kutubxonasida KGM ning o‘nlab hujjatlari mavjud."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "1950-yil 1-mart"
+    ],
+    [
+     "Qarorgohi",
+     "Anqara"
+    ],
+    [
+     "Mintaqaviy boshqarmalar",
+     "17 ta"
+    ],
+    [
+     "Tarmoq (2025-yil oxiri)",
+     "68 517 km, shu jumladan 3 796 km avtomagistral"
+    ],
+    [
+     "Texnik shartlar",
+     "KTŞ/2023"
+    ]
+   ],
+   "src": [
+    {
+     "t": "KGM — History",
+     "u": "https://kgm.gov.tr/Sayfalar/KGM/SiteEng/Root/Gdh/GdhHistory.aspx"
+    },
+    {
+     "t": "KGM — Karayolu Ulaşım İstatistikleri 2025",
+     "u": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Yayinlar/YayinPdf/KarayoluUlasimIstatistikleri2025.pdf"
+    },
+    {
+     "t": "KGM Ar-Ge Dairesi — 2023 Yılı Birim Faaliyet Raporu",
+     "u": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/Baskanliklar/BaskanliklarTeknikArastirma/2023%20Yılı%20Birim%20Faaliyet%20Raporu.pdf"
+    },
+    {
+     "t": "KGM — Stratejik Plan 2024–2028",
+     "u": "https://www.kgm.gov.tr/SiteCollectionDocuments/KGMdocuments/MerkezBirimler/Kurumsal/StratejikPlan/strateji(2024-2028).pdf"
+    }
+   ],
+   "tags": [
+    "KGM",
+    "Turkiya",
+    "yo‘l boshqarmasi",
+    "KTŞ",
+    "avtomagistral"
+   ],
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "nilim-pwri",
+   "title": "NILIM va PWRI — Yaponiyaning yo‘l tadqiqot institutlari",
+   "cat": "org",
+   "ctry": "jp",
+   "lead": "NILIM (Yer va infratuzilmani boshqarish milliy instituti) — Yaponiya MLIT vazirligining infratuzilma siyosati bo‘yicha milliy tadqiqot instituti; PWRI (Jamoat ishlari tadqiqot instituti) esa yo‘l, ko‘prik va tunnel texnologiyalari bilan shug‘ullanuvchi milliy ilmiy-tadqiqot agentligi.",
+   "body": [
+    "PWRI 1921-yil mayda Ichki ishlar vazirligining yo‘l materiallarini sinash bo‘limi sifatida tashkil topgan, 1922-yilda Tokiodagi Qurilish laboratoriyasiga aylantirilgan va 1979-yilda Tsukuba ilm shahriga ko‘chirilgan. 2015-yil aprelidan u «milliy ilmiy-tadqiqot agentligi» maqomiga ega; 2006-yilda unga Xokkaydo qurilish tadqiqot instituti qo‘shilgan.",
+    "NILIM 2001-yil 1-aprelda vazirliklar islohoti davomida PWRI, Qurilish tadqiqot instituti hamda Port va aeroport tadqiqot institutining siyosatga oid bo‘limlari birlashtirilib tuzilgan. Institut Tsukubadagi ikki ofis va Yokosuka ofisida ishlaydi.",
+    "NILIM da yo‘l inshootlari bo‘limi (ko‘priklar, poydevor va tunnellar, qoplama va yer ishlari, seysmik xavf) va yo‘l harakati bo‘limi (yo‘llar, xavfsizlik, atrof-muhit, ITS) bor. Ishlar «Technical Note of NILIM» va «Research Report of NILIM» seriyalarida chop etiladi; masalan, mavjud ko‘priklarni seysmik kuchaytirish bo‘yicha texnik qayd shular jumlasidan.",
+    "PWRI tarkibida qoplamalarni oqilona boshqarish bo‘yicha qoplama tadqiqot guruhi, yo‘l tunnellarini loyihalash va saqlash bo‘yicha tunnel guruhi hamda 2008-yilda tuzilgan, yo‘l ko‘priklari xavfsizligiga ixtisoslashgan CAESAR markazi ishlaydi."
+   ],
+   "facts": [
+    [
+     "PWRI ildizi",
+     "1921-yil may"
+    ],
+    [
+     "NILIM tashkil etilgan",
+     "2001-yil 1-aprel"
+    ],
+    [
+     "Joylashuvi",
+     "Tsukuba va Yokosuka"
+    ],
+    [
+     "Vazirlik",
+     "MLIT (Yaponiya)"
+    ],
+    [
+     "Ko‘prik markazi",
+     "CAESAR (2008)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "NILIM — Outline 2017",
+     "u": "https://www.nilim.go.jp/english/about/nilim2017e.pdf"
+    },
+    {
+     "t": "NILIM — 20 Years of History",
+     "u": "https://www.nilim.go.jp/english/20th_history/pdf_en/0-1en.pdf"
+    },
+    {
+     "t": "PWRI — History",
+     "u": "https://www.pwri.go.jp/eng/about/history/history-pwri.html"
+    },
+    {
+     "t": "PWRI — Outline",
+     "u": "https://www.pwri.go.jp/eng/about/index.html"
+    }
+   ],
+   "tags": [
+    "NILIM",
+    "PWRI",
+    "Yaponiya",
+    "ilmiy institut",
+    "ko‘priklar"
+   ],
+   "updated": "2026-12-02"
   }
  ]
 }
