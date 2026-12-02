@@ -25044,5 +25044,422 @@
   "fileSize": 0,
   "createdAt": 1796178928501,
   "updatedAt": 1796178928501
+ },
+ {
+  "id": "trbidea-030",
+  "ident": "TRB-IDEA-030",
+  "title": "Fiber-Reinforced Polymer Honeycomb Short Span Bridge for Rapid Installation",
+  "authors": [
+   "Jerry D. Plunkett",
+   "Kansas Structural Composites, Inc."
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "kompozit ko‘prik",
+   "FRP",
+   "asalari uyasi panel",
+   "tez montaj",
+   "kichik oraliqli ko‘prik"
+  ],
+  "abs": "The project designed a short-span highway bridge made of fiber-reinforced polymer honeycomb sandwich panels that can be placed on existing abutments within hours. Panels were analysed against HS-25 loading, load-tested in three- and four-point bending, and a 23 ft 3 in span, 27 ft 9 in wide bridge was installed over No-Name Creek near Russell, Kansas, in November 1996. Panels carried up to 42.5 kip in tests without structural damage and the bridge was opened after about a day and a half of work.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP030_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tez almashtiriladigan kompozit ko‘prik №1",
+    "ab": "Eski ko‘priklarni almashtirish uzoq vaqt oladi va qimmatga tushadi, shuning uchun loyihada shisha tolali polimer (FRP) asalari uyasimon sendvich panellardan yig‘iladigan, mavjud tayanchlarga bir necha soatda o‘rnatiladigan kichik oraliqli ko‘prik ishlab chiqildi. Panellar AASHTO HS-25 yuklamasi bo‘yicha hisoblandi va sinovlarda 42,5 kip (≈19 t) gacha yuklamani strukturaviy shikastlanishsiz ko‘tardi. Oralig‘i 23 fut 3 dyuym (≈7,1 m), eni 27 fut 9 dyuym (≈8,5 m) bo‘lgan uch panelli ko‘prik 1996-yil noyabrida Kanzas shtatidagi soy ustiga o‘rnatildi va taxminan bir yarim kunlik ishdan so‘ng harakat ochildi. O‘zbekistondagi qishloq yo‘llaridagi kichik, eskirgan ko‘priklarni tez almashtirish va yengil, korroziyaga chidamli materiallarni qo‘llash uchun bu tajriba foydali namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-031",
+  "ident": "TRB-IDEA-031",
+  "title": "Cost-Effective Microwave Sensing of Highway Road Conditions",
+  "authors": [
+   "Robert F. Kubichek",
+   "Suzanne Yoakum-Stover",
+   "University of Wyoming"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1998,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishki yo‘l holati",
+   "mikroto‘lqinli datchik",
+   "muz va qor",
+   "yo‘l meteorologiyasi",
+   "naqshni tanish"
+  ],
+  "abs": "Embedded road-weather sensors are expensive, so the project tested a low-cost active microwave system at 2 and 10 GHz that classifies the road surface from reflected signals using pattern-recognition. Field data from spring 1997 gave 88–95% correct classification of dry, wet and snowy pavement, but slush was recognised only 16–48% of the time and depth of accumulation could not be measured. Estimated production cost was $2,000–6,000 versus $20,000–50,000+ for embedded systems.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP031_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l holatini mikroto‘lqinli usulda arzon aniqlash",
+    "ab": "Yo‘l qoplamasidagi qor, muz va namlikni aniqlaydigan qoplamaga o‘rnatiladigan datchiklar har biri 20–50 ming dollardan qimmat bo‘lgani uchun loyihada arzon, kontaktsiz mikroto‘lqinli tizim sinaldi. Qurilma 2 va 10 GGs chastotada yo‘lga signal yuboradi, qaytgan signalni esa naqshni tanish (k-yaqin qo‘shni) usuli bilan tahlil qilib, qoplama holatini tasniflaydi. 1997-yil bahoridagi dala sinovlarida quruq, nam va qorli yo‘l 88–95% hollarda to‘g‘ri aniqlandi, lekin qor-suv aralashmasi (shalcha) faqat 16–48% hollarda tanildi, qor qalinligini o‘lchash maqsadiga esa erishilmadi; seriyali ishlab chiqarish narxi 2–6 ming dollar deb baholandi. O‘zbekistonning tog‘li dovonlari (masalan, Qamchiq) va shimoliy hududlaridagi qishki yo‘l xizmati uchun arzon yo‘l holati monitoringi g‘oyasi sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-032",
+  "ident": "TRB-IDEA-032",
+  "title": "Testing and Trial Deployment of a Cost-Effective and Real-Time Asphalt Pavement Quality Indicator System",
+  "authors": [
+   "Peter Sawchuk",
+   "Robert Sovik",
+   "TransTech Systems, Inc."
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfalt zichligi",
+   "PQI",
+   "sifat nazorati",
+   "yadroviy zichlik o‘lchagich",
+   "kernlar"
+  ],
+  "abs": "The project field-tested a capacitance-based Pavement Quality Indicator (PQI) that measures asphalt density without cores or a nuclear gauge. At six sites, 1,080 PQI readings were compared with 180 cores and 360 nuclear readings; at the I-74 site 58% of PQI readings fell within ±2 lb/ft³ of core density versus 3% for the nuclear gauge. A PQI reading takes under 5 seconds and the device weighs under 10 lb, though joints and rough surfaces remained problematic.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP032_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplama sifatini real vaqtda ko‘rsatuvchi arzon tizimni sinash va joriy etish",
+    "ab": "Asfalt qoplamaning zichligi odatda kern (namuna) kesib olib yoki litsenziya talab qiladigan yadroviy o‘lchagich bilan aniqlanadi, bu esa sekin va noqulay. Loyihada elektr sig‘imiga asoslangan, radioaktiv manbasiz «Asfalt qoplama sifati indikatori» (PQI) uchta prototipda oltita yo‘l obyektida sinaldi: 180 ta kern, 360 ta yadroviy va 1080 ta PQI o‘lchovi solishtirildi. I-74 yo‘lida PQI ko‘rsatkichlarining 58 foizi kern zichligidan ±2 funt/fut³ chegarada bo‘ldi, yadroviy asbobda esa bu ko‘rsatkich atigi 3% edi; bitta PQI o‘lchovi 5 soniyadan kam vaqt oladi va asbob 10 funtdan (≈4,5 kg) yengil. O‘zbekiston yo‘l qurilishida asfalt zichlanishini joyida, tez va radiatsiyasiz nazorat qilish laboratoriya va sifat nazorati xizmatlari uchun dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-033",
+  "ident": "TRB-IDEA-033",
+  "title": "Evaluation of a New Rehabilitation Technology for Bridge Piers with Composite Materials",
+  "authors": [
+   "Roberto Lopez-Anido",
+   "Hota V.S. GangaRao",
+   "Udaya B. Halabe",
+   "West Virginia University"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1999,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik tayanchi",
+   "FRP o‘rama",
+   "chidamlilik",
+   "ishqoriy muhit",
+   "ultratovush nazorati"
+  ],
+  "abs": "The study evaluated glass/aramid-epoxy FRP wraps used to rehabilitate deteriorated concrete bridge piers, focusing on their durability. Wrapped concrete cylinders and FRP coupons were aged in alkaline solutions, hot water, dry heat and freeze-thaw for up to 8,000 hours, then tested in compression and tension and inspected ultrasonically; a field demonstration was done on an I-77 overpass in West Virginia. Wrapping increased strength and ductility, but moisture at high temperature (pH 12.4 at 150°F) clearly reduced strength after 1,000–1,500 hours.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP033_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kompozit materiallar bilan ko‘prik tayanchlarini tiklashning yangi texnologiyasini baholash",
+    "ab": "Yemirilgan beton ko‘prik tayanchlarini tiklash uchun ularni shisha yoki aramid tolali epoksid kompozit (FRP) bilan o‘rash usuli qo‘llanadi, ammo bunday o‘ramaning og‘ir sharoitdagi chidamliligi noma’lum edi. Loyihada o‘ralgan beton silindrlar va kompozit namunalar ishqoriy eritmalarda (pH 9,4–12,4), issiq suvda, quruq issiqda va muzlash-erishda 1000 dan 8000 soatgacha sun’iy eskirtirildi, so‘ng siqilish va cho‘zilishga sinaldi hamda ultratovush bilan tekshirildi; G‘arbiy Virjiniyadagi I-77 yo‘l o‘tkazgichida dala namoyishi o‘tkazildi. O‘rash betonning mustahkamligi va plastikligini oshirdi, lekin yuqori harorat (150°F ≈ 65°C) va namlik birgalikda eng zararli bo‘lib, pH 12,4 eritmada 1000–1500 soatdan keyin mustahkamlik sezilarli pasaydi; ultratovush signal energiyasi esa yakuniy mustahkamlik bilan bog‘liq chiqdi. Issiq iqlim va sho‘r, ishqoriy tuproqli O‘zbekistonda ko‘prik tayanchlarini kompozit bilan kuchaytirishda bu natijalar material tanlash va xizmat muddatini baholash uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-034",
+  "ident": "TRB-IDEA-034",
+  "title": "The Highway Guardrail Infrastructure: Safer Terminal Design",
+  "authors": [
+   "James F. Wilson",
+   "Nayer A. El-Esnawy",
+   "Duke University"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "to‘siq",
+   "yo‘l to‘sig‘i uchi",
+   "yo‘l xavfsizligi",
+   "plastik sharnir",
+   "to‘qnashuv sinovi"
+  ],
+  "abs": "Guardrail end terminals can spear into vehicles in head-on or shallow-angle impacts. The project developed a plastic-hinge failure theory for curved, corrugated, tapered steel cantilever terminals, checked it with finite-element models, and tested half-scale models statically and in low-speed (about 5 mph) head-on car impacts. Buckling occurred at predictable points along the terminal, meeting the first-year goals, while a dynamic impact theory was left for future work.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP034_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l to‘siqlari infratuzilmasi: xavfsizroq uch qismi konstruksiyasi",
+    "ab": "Yo‘l chetidagi metall to‘siqlarning uchlari (terminallari) avtomobil to‘g‘ridan-to‘g‘ri yoki kichik burchak ostida urilganda kabinaga sanchilib kirishi mumkin. Loyihada egilgan, to‘lqinsimon, uchiga qarab torayadigan po‘lat terminal uchun plastik sharnir (bukilish nuqtasi) nazariyasi ishlab chiqildi, chekli elementlar modeli bilan tekshirildi va yarim masshtabli modellar statik hamda ≈5 mil/soat tezlikdagi avtomobil to‘qnashuvlarida sinaldi. Statik sinovda bukilish mahkamlangan uchdan uchinchi nuqtada, to‘qnashuvlarda esa uzunlikning taxminan uchdan ikki qismida yuz berdi, ya’ni terminal oldindan belgilangan joyda xavfsiz bukilishi mumkinligi ko‘rsatildi; dinamik zarba nazariyasi keyingi bosqichga qoldirildi. O‘zbekiston magistral yo‘llarida to‘siqlarni o‘rnatish ko‘payayotgani sababli ularning uchlarini xavfsiz loyihalash yo‘l harakati xavfsizligi uchun dolzarb masala."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-038",
+  "ident": "TRB-IDEA-038",
+  "title": "Paint Removal from Steel Structures (Phase II)",
+  "authors": [
+   "Rudolf Keller",
+   "EMEC Consultants"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1998,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bo‘yoqni olib tashlash",
+   "po‘lat ko‘prik",
+   "qo‘rg‘oshinli bo‘yoq",
+   "elektrokimyoviy usul",
+   "korroziyadan himoya"
+  ],
+  "abs": "Removing lead-based paint from steel bridges normally needs heavy containment to stop toxic dust. The ElectroStrip process debonds paint electrochemically using magnet-held pads with electrolyte and a cathodic current, followed by washing. In a May 1998 demonstration on an I-66 overpass in Virginia about 800 ft² was treated at the target rate of 40 ft²/hour with average removal of 78% (70–90%), and the method was judged ready for projects up to about 5,000 ft².",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP038_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Po‘lat konstruksiyalardan bo‘yoqni olib tashlash (2-bosqich)",
+    "ab": "Eski po‘lat ko‘priklardagi qo‘rg‘oshinli bo‘yoqni qumoqim bilan tozalash zaharli chang chiqaradi va qimmat to‘siq-qobiq talab qiladi. Loyihada «ElectroStrip» elektrokimyoviy usuli sinaldi: magnit bilan yopishtiriladigan elektrolitli yostiqchalar orqali katod toki yuborilib, bo‘yoq metalldan ajratiladi, so‘ng yuvib olinadi. 1998-yil mayida Virjiniyadagi I-66 yo‘l o‘tkazgichida taxminan 800 fut² (≈74 m²) yuza ishlov berildi, soatiga 40 fut² maqsadli tezlikka erishildi, bo‘yoqning o‘rtacha 78% (70–90%) qismi ko‘chirildi va usul ≈5000 fut² gacha bo‘lgan obyektlar uchun deyarli raqobatbardosh deb baholandi. O‘zbekistondagi sovet davrida qurilgan po‘lat ko‘priklarni qayta bo‘yash va korroziyadan himoyalashda changsiz, ekologik xavfsiz tozalash usullari uchun foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-040",
+  "ident": "TRB-IDEA-040",
+  "title": "Estimating Truck Attributes from Bridge Strain Data Using Neural Networks",
+  "authors": [
+   "Ian Flood",
+   "University of Florida"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1999,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakatda tortish (WIM)",
+   "neyron tarmoq",
+   "ko‘prik deformatsiyasi",
+   "yuk mashinasi",
+   "o‘q yuklamasi"
+  ],
+  "abs": "Bridge weigh-in-motion systems rely on tape switches that fail under heavy traffic and alert drivers. The project trained two-level neural networks on 4,131 simulated bridge strain records to classify truck type and estimate axle loads, spacings and speed without switches. Truck type was classified with about 89% average accuracy (76.1% for the hardest class), and the EHAM network trained roughly 430 times faster than the RGIN network with similar accuracy.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP040_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik deformatsiya ma’lumotlari asosida harakatdagi yuk mashinasi yuklamasini aniqlash",
+    "ab": "Ko‘prik orqali harakatdagi yuk mashinalarini tortish (WIM) tizimlari yo‘lga yopishtiriladigan lenta datchiklarga tayanadi, ular og‘ir harakatda tez buziladi va haydovchilarni ogohlantirib, ma’lumotni buzadi. Loyihada datchiksiz yondashuv sinaldi: ko‘prik to‘sinlaridagi deformatsiya egri chiziqlaridan ikki bosqichli neyron tarmoq avval yuk mashinasi turini aniqlaydi, so‘ng o‘q yuklamalari, o‘qlar orasidagi masofa va tezlikni baholaydi; tarmoqlar 80–112 km/soat tezlikdagi 4131 ta modellashtirilgan egri chiziqda o‘qitildi. Mashina turi o‘rtacha ≈89% aniqlikda tasniflandi (eng qiyin sinfda 76,1%), EHAM tarmog‘i RGIN bilan bir xil aniqlikda, lekin taxminan 430 marta tezroq o‘qitildi. O‘zbekiston yo‘llarida ortiqcha yuklangan yuk mashinalari qoplamani va ko‘priklarni tez buzayotgani uchun mavjud ko‘priklardan foydalanib arzon yuk nazoratini tashkil qilish g‘oyasi dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-041",
+  "ident": "TRB-IDEA-041",
+  "title": "Asphalt Cement Testing with the Duomorph Asphalt Rheology Tester (DART)",
+  "authors": [
+   "J. Mallela",
+   "S.H. Carpenter",
+   "University of Illinois at Urbana-Champaign"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2000,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "reologiya",
+   "Superpave",
+   "pyezokeramik datchik",
+   "bog‘lovchi sinovi"
+  ],
+  "abs": "The project examined whether a piezoceramic 'duomorph' bending gauge embedded in asphalt can measure binder stiffness (G*) and phase angle as required by Superpave. A standardised 25 mm gauge was modelled by finite elements and tested on AC-10, AC-40 and PAV-aged AC-20 binders against a dynamic shear rheometer. The device was sensitive to G* and phase angle with repeatability COV of about 2–3%, but its usable range was limited to roughly 40–45 °C and needed improved data reduction.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP041_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Duomorph asfalt reologiyasini sinash qurilmasi",
+    "ab": "Bitumning (asfalt bog‘lovchisining) qattiqligi va elastikligini Superpave talablari bo‘yicha baholash uchun odatda qimmat dinamik siljish reometri (DSR) ishlatiladi. Loyihada bitum ichiga joylanadigan, kuchlanish berilganda egiladigan 25 mm li pyezokeramik «duomorf» plastinka — DART asbobi sinaldi va AC-10, AC-40 hamda PAV usulida eskirtirilgan AC-20 bitumlarida DSR natijalari bilan solishtirildi. Asbob bitumning kompleks siljish moduli (G*) va faza burchagiga sezgir ekani, takroriylik variatsiya koeffitsiyenti 2,3–3,1% ekani ko‘rsatildi, ammo ishlash diapazoni taxminan 40–45 °C bilan cheklandi va ma’lumotlarni qayta ishlash usulini takomillashtirish zarurligi aniqlandi. Issiq yozda qoplama harorati juda yuqori bo‘ladigan O‘zbekistonda bitum sifatini arzon va tez nazorat qiluvchi laboratoriya asboblari yo‘l laboratoriyalari salohiyatini oshirish uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-042",
+  "ident": "TRB-IDEA-042",
+  "title": "Dual Core FTDM Fiber Optic WIM System",
+  "authors": [
+   "Ramesh B. Malla",
+   "Norman W. Garrick",
+   "University of Connecticut"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2000,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakatda tortish (WIM)",
+   "optik tola",
+   "g‘ildirak yuklamasi",
+   "datchik",
+   "yuk nazorati"
+  ],
+  "abs": "The project developed a low-cost weigh-in-motion sensor in which wheel loads bend a dual-core optical fibre through a pin-and-spring device, reducing the light transmitted in the inner core. Laboratory loading and passenger-car tests at about 5 mph showed signal changes closely related to load (R = 0.99 in a three-pin set-up between 50 and 850 lb). The prototype showed promise for measuring load magnitude and location, but hysteresis, low signal and dynamic-to-static conversion still needed work.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP042_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ikki o‘zakli optik tolali harakatda tortish (WIM) tizimi",
+    "ab": "Yo‘ldagi yuk mashinalarining g‘ildirak yuklamasini harakatda o‘lchaydigan (WIM) datchiklar qimmat, shuning uchun loyihada ikki o‘zakli optik tolaga asoslangan arzon datchik ishlab chiqildi. G‘ildirak bosimi shtift va prujina orqali tolani egadi, natijada ichki o‘zakdan o‘tayotgan yorug‘lik kamayadi: 36 mm egilish radiusida yorug‘lik 10%, 7 mm da 50% ga tushdi. Laboratoriyada va ≈5 mil/soat tezlikda o‘tgan yengil avtomobil bilan o‘tkazilgan sinovlarda signal yuklama bilan juda yaqin bog‘liq bo‘ldi (uch shtiftli sxemada 50–850 funt oralig‘ida R = 0,99); prototip yuklama kattaligi va joyini aniqlashda katta salohiyat ko‘rsatdi, ammo gisterezis, signal kuchsizligi va dinamik yuklamani statikka o‘tkazish masalalari hal qilinmay qoldi. O‘zbekiston yo‘llarida ortiqcha yuk tashishni nazorat qilish uchun arzon tortish datchiklari qoplama va ko‘priklarni saqlashda katta ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-043",
+  "ident": "TRB-IDEA-043",
+  "title": "Robotic System for Underwater Bridge Inspection and Scour Evaluation",
+  "authors": [
+   "James E. DeVault",
+   "William B. Hudson",
+   "Mustaque Hossain",
+   "Kansas State University"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1998,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik tayanchi",
+   "suv osti tekshiruvi",
+   "yuvilish (skour)",
+   "robot",
+   "videokuzatuv"
+  ],
+  "abs": "Underwater inspection of bridge piers for scour usually needs divers, which is costly and hazardous. The project built a pair of tethered wheeled robots carrying a video camera and lights, and tested them in a 1,500-gallon tank at turbidity from 0 to 60 NTU, adding a clear-water bag for murkier water. Video inspection proved viable at low to moderate turbidity; the estimated system cost of $25,000–50,000 would break even after about 30 hours of diver work at $1,200/hour.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP043_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarni suv ostida tekshirish va yuvilishni baholash uchun robot tizimi",
+    "ab": "Daryo ustidagi ko‘prik tayanchlari atrofida suv tuproqni yuvib ketishi (skour) ko‘priklar qulashining asosiy sabablaridan biri, ammo uni suv ostida tekshirish uchun g‘avvoslar kerak va bu qimmat hamda xavfli. Loyihada video kamera va chiroq o‘rnatilgan, kabel bilan boshqariladigan ikki g‘ildirakli robot yaratildi va 1500 gallonli (≈5,7 m³) hovuzda suv loyqaligi 0–60 NTU bo‘lgan sharoitda 200 dan ortiq tasvir varianti yozib olindi; loyqa suv uchun kamera oldiga toza suvli xalta qo‘yish ham sinaldi. Past va o‘rta loyqalikda video tekshiruv amalda mumkinligi isbotlandi; tizim narxi 25–50 ming dollar bo‘lib, soatiga 1200 dollarlik g‘avvos xizmatiga nisbatan ≈30 soat ishda o‘zini oqlashi hisoblandi. Amudaryo, Sirdaryo va tog‘ daryolari kabi loyqa suvli daryolar ustidagi O‘zbekiston ko‘priklarida tayanch yuvilishini xavfsiz kuzatish uchun bu yondashuv foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-044",
+  "ident": "TRB-IDEA-044",
+  "title": "Roller Mountable Asphalt Pavement Quality Indicator",
+  "authors": [
+   "Edward J. Jaselskis",
+   "Hsiu C. Han",
+   "Iowa State University"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 1999,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfalt zichlanishi",
+   "katok",
+   "mikroto‘lqinli datchik",
+   "sifat nazorati",
+   "kontaktsiz o‘lchov"
+  ],
+  "abs": "The project tried to give roller operators real-time, non-contact asphalt density readings using a differential microwave reflection sensor mounted on the roller, supported by dielectric measurements from 100 Hz to 12 GHz. Laboratory work showed reflection variance falling as density increased, with a minimum near 93% of Rice density, but two hot-mix field tests in Ames, Iowa could not reproduce the trend. The results were inconclusive and a redesigned cart and antenna were recommended.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/archive/studies/idea/finalreports/highway/NCHRP044_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplama sifatini real vaqtda o‘lchovchi mikroto‘lqinli sensor",
+    "ab": "Asfaltni zichlash paytida katok haydovchisi qoplama yetarlicha zichlanganini real vaqtda bilmaydi, zichlik esa keyinroq kern yoki yadroviy asbob bilan tekshiriladi. Loyihada katokka o‘rnatiladigan, yuzaga tegmasdan ishlaydigan differensial mikroto‘lqinli qaytish datchigi sinaldi va asfalt namunalarining dielektrik xossalari 100 Gs–12 GGs oralig‘ida o‘rganildi. Laboratoriyada zichlik oshgani sari qaytgan signal tebranishi kamaygani, minimum Rice zichligining ≈93% atrofida bo‘lgani aniqlandi; mikroto‘lqin 8 GGs da ≈12–14 sm, 30 GGs da ≈4 sm chuqurlikka kiradi, lekin Ayova shtatidagi ikki dala sinovida bu qonuniyat takrorlanmadi va natija «aniq emas» deb topildi. O‘zbekistonda asfalt qoplamalarning tez buzilishiga ko‘pincha yetarli zichlanmaslik sabab bo‘lgani uchun katokda zichlikni uzluksiz nazorat qilish g‘oyasi va uning qiyinchiliklarini bilish foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
  }
 ]
