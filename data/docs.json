@@ -23930,5 +23930,724 @@
   "fileSize": 0,
   "createdAt": 1796095395532,
   "updatedAt": 1796095395532
+ },
+ {
+  "id": "a20261202-01",
+  "ident": "YR-20261202-01",
+  "title": "Og‘ir neft gudronlari asosida kolloid va ekspluatatsion xossalari yaxshilangan yo‘l bitumlari olish texnologiyasi",
+  "authors": [
+   "Abdullayeva Shoxista Shuxratovna"
+  ],
+  "org": "Buxoro davlat texnika universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l bitumi",
+   "neft gudroni",
+   "kolloid xossalar",
+   "bitum texnologiyasi",
+   "дорожный битум",
+   "road bitumen"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 02.00.11 – Kolloid va membrana kimyosi. Himoya Buxoro davlat texnika universiteti huzuridagi DSc.03/2025.27.12.T.16.05 raqamli Ilmiy kengashda 2026-yil 19-iyun kuni soat 10:00 da belgilangan (e’lon UzA da 2026-yil 8-iyunda chop etilgan). Havola UzA dagi rasmiy himoya e’loniga olib boradi; ish og‘ir neft gudronidan xossalari yaxshilangan yo‘l bitumi olishga bag‘ishlangan va mahalliy asfaltbeton sifati uchun muhim.",
+  "link": "https://uza.uz/ar/posts/abdullayeva-shoxista-shuxratovnaning-texnika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida_867721",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928483,
+  "updatedAt": 1796178928483
+ },
+ {
+  "id": "a20261202-02",
+  "ident": "YR-20261202-02",
+  "title": "Balanced Mix Design—a 1-Year Reality Check on Quality Control Testing and State DOT Adoption (FHWA/LA.26/723)",
+  "authors": [
+   "Huang, Kai",
+   "Huang, Baoshan"
+  ],
+  "org": "LTRC / Louisiana DOTD (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "muvozanatlashgan aralashma loyihasi",
+   "BMD",
+   "asfaltbeton",
+   "sifat nazorati",
+   "сбалансированное проектирование смесей",
+   "balanced mix design"
+  ],
+  "abs": "Synthesis of Balanced Mix Design implementation in US states, based on a literature review, a survey of 36 state DOTs and follow-up with 8 southeastern DOTs; it catalogues more than 170 state BMD studies. Recommends standardised performance tests, variability-based QA/QC limits, practical long-term ageing surrogates and stepwise relaxation of volumetric requirements.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/91167",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Muvozanatlashgan aralashma loyihasi (BMD): sifat nazorati sinovlari va shtatlarda joriy etilishining 1 yillik tahlili",
+    "ab": "Luiziana transport tadqiqot markazi (2026) AQSh shtatlarida asfaltbetonni “muvozanatlashgan loyihalash” (BMD) usuliga o‘tish tajribasini umumlashtirgan: 36 ta shtat DOT so‘rovi va 170 dan ortiq shtat tadqiqoti tahlil qilingan. Hisobotda unumdorlik sinovlarini standartlashtirish, sifat nazorati chegaralarini o‘zgaruvchanlikka qarab belgilash, uzoq muddatli eskirishni soddalashtirilgan sinovlar bilan baholash va hajmiy talablarni bosqichma-bosqich yumshatish tavsiya etiladi. O‘zbekistonda asfaltbetonni faqat hajmiy ko‘rsatkichlar bilan emas, balki yoriqbardoshlik va iz hosil bo‘lishiga sinov orqali qabul qilishga o‘tishda tayyor yo‘l xaritasi bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928484,
+  "updatedAt": 1796178928484
+ },
+ {
+  "id": "a20261202-03",
+  "ident": "YR-20261202-03",
+  "title": "Local Calibration of AASHTOWare Pavement ME Design Coefficients for VDOT's Upgrade to Web-Based Software for New Pavement Design (VTRC 27-R05)",
+  "authors": [
+   "Turochy, Elizabeth",
+   "Ahmed, Mesbah",
+   "Nair, Harikrishnan"
+  ],
+  "org": "VTRC / Virginia DOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "mexanistik-empirik loyihalash",
+   "Pavement ME",
+   "mahalliy kalibrlash",
+   "yo‘l to‘shamasi",
+   "калибровка моделей",
+   "pavement design"
+  ],
+  "abs": "Virginia DOT is moving from desktop Pavement ME 2.2.6 to the web-based version 3 and needed new local calibration. Distress models for flexible, semi-rigid and continuously reinforced concrete pavements were recalibrated against measured performance from the pavement management system; jointed plain concrete was excluded for lack of sites. Recommends adopting the new coefficients, user training and periodic recalibration.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/93286",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Pavement ME mexanistik-empirik loyihalash koeffitsiyentlarini Virjiniya sharoitiga mahalliy kalibrlash",
+    "ab": "Virjiniya transport tadqiqot kengashi (2026-yil avgust) yo‘l to‘shamalarini mexanistik-empirik loyihalash dasturining yangi veb-versiyasiga o‘tish uchun shikastlanish modellarini mahalliy ma’lumotlar asosida qayta kalibrladi: egiluvchan, yarim qattiq va uzluksiz armaturalangan beton qoplamalar uchun koeffitsiyentlar yo‘l holati bazasidagi o‘lchovlar bilan solishtirilgan. Yangi koeffitsiyentlarni joriy etish, mutaxassislarni o‘qitish va davriy qayta kalibrlash tavsiya qilingan. O‘zbekistonda ME-loyihalashga o‘tilsa, modellarni mahalliy iqlim va transport yuklamasiga moslash metodikasi aynan shunday bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928485,
+  "updatedAt": 1796178928485
+ },
+ {
+  "id": "a20261202-04",
+  "ident": "YR-20261202-04",
+  "title": "Increasing Asphalt Recycling to Reduce Paving Costs, Improve Pavement Longevity, and Reduce Environmental Impact (FHWA-OR-RD-27-04)",
+  "authors": [
+   "Sukhija, Mayank",
+   "Coleri, Erdem"
+  ],
+  "org": "Oregon DOT / Oregon State University (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "RAP",
+   "asfalt qayta ishlash",
+   "rejuvenator",
+   "iliq asfalt",
+   "переработка асфальта",
+   "asphalt recycling"
+  ],
+  "abs": "Oregon limits reclaimed asphalt pavement (RAP) to about 30% of the mix. The study tested rejuvenators, warm-mix additives, higher binder content and binder grade bumping, including RAP source and in-plant variability. Performance depended on binder content, RAP content and binder grade, and a suitable strategy could allow about 10% more RAP than the current limit.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92761",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilishi xarajatlarini kamaytirish va ekologik ta’sirni pasaytirish uchun asfaltni qayta ishlashni ko‘paytirish",
+    "ab": "Oregon transport departamenti va Oregon davlat universiteti (2026) qayta ishlangan asfalt granulyati (RAP) ulushini hozirgi ~30% chegaradan oshirish yo‘llarini sinadi: rejuvenatorlar, iliq aralashma qo‘shimchalari, bitum miqdorini oshirish va bitum markasini pasaytirish. Natijalarga ko‘ra to‘g‘ri tanlangan strategiya RAP ulushini yana taxminan 10% ga oshirish imkonini beradi, unumdorlik esa bitum miqdori, RAP ulushi va bitum markasiga bog‘liq. O‘zbekistonda eski qoplamani frezalashdan chiqqan materialni qayta ishlatish bitum va shag‘al tejashning asosiy manbai bo‘lgani uchun bu tajriba bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928486,
+  "updatedAt": 1796178928486
+ },
+ {
+  "id": "a20261202-05",
+  "ident": "YR-20261202-05",
+  "title": "Evaluating the Potential Use of Traffic Speed Deflection Device-Based Pavement Structural Data for Asphalt Pavements in VDOT's Pavement Management Processes (VTRC 26-R17)",
+  "authors": [
+   "Katicha, Samer W.",
+   "Flintsch, Gerardo W.",
+   "Murekye, Angello"
+  ],
+  "org": "VTRC / Virginia Tech (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "TSDD",
+   "egilish o‘lchovi",
+   "yo‘l holatini boshqarish",
+   "qoldiq resurs",
+   "прогиб",
+   "pavement management"
+  ],
+  "abs": "Evaluates adding structural data from a traffic speed deflection device to Virginia DOT treatment selection for asphalt pavements. About 4,250 lane-miles (1,690 interstate, 2,560 primary) of more than 7,000 tested were analysed, computing an effective structural number and remaining structural life (RSTL). RSTL thresholds then adjust the recommended rehabilitation category.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/87492",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Harakat tezligida egilishni o‘lchash qurilmasi (TSDD) ma’lumotlarini asfalt yo‘llarni boshqarishda qo‘llash imkoniyatlari",
+    "ab": "Virjiniya tadqiqot kengashi (2025) harakat oqimidan to‘xtamay egilishni o‘lchaydigan TSDD qurilmasi ma’lumotlarini ta’mir turini tanlashga qo‘shishni baholadi: 7000 dan ortiq polosa-milya o‘lchangan, ~4250 polosa-milya tahlil qilinib, samarali konstruktiv son va qoldiq konstruktiv resurs hisoblangan. Qoldiq resurs chegaralari asosida tavsiya qilingan ta’mir toifasi yuzaki holat bilan birga konstruktiv holatni ham hisobga oladigan qilib tuzatiladi. O‘zbekistonda yo‘l diagnostikasini tezkor uskunalar bilan modernizatsiya qilishda namunali yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928487,
+  "updatedAt": 1796178928487
+ },
+ {
+  "id": "a20261202-06",
+  "ident": "YR-20261202-06",
+  "title": "Assessing Condition of Rehabilitated Concrete Pavement With Slab Fracturing and Asphalt Overlay Using Distributed Fiber Optic Sensors (CTIPS-26-006)",
+  "authors": [
+   "Lu, Pan",
+   "Huang, Ying",
+   "Xu, Lyuang"
+  ],
+  "org": "CTIPS UTC / North Dakota State University (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "optik tolali sensor",
+   "aks ettirilgan yoriqlar",
+   "beton qoplama",
+   "asfalt qatlami",
+   "оптоволоконные датчики",
+   "reflective cracking"
+  ],
+  "abs": "Reflective cracking in asphalt-overlaid concrete pavements shortens service life and is hard to detect early. The project combined OFDR distributed fibre-optic sensing, three-point bending tests and ABAQUS finite-element modelling; cracks started at a notch in the concrete and propagated into the overlay. Sensor strain concentrations and the predicted crack path matched laboratory observations, supporting the method for structural health monitoring.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/93447",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Taqsimlangan optik tolali sensorlar yordamida plitalari sindirilib asfalt bilan qoplangan beton yo‘lning holatini baholash",
+    "ab": "Shimoliy Dakota davlat universiteti (2026) eski beton qoplama ustidan yotqizilgan asfaltda paydo bo‘ladigan “aks ettirilgan” yoriqlarni erta aniqlash uchun taqsimlangan optik tolali sensorlarni laboratoriyada sinadi va natijalarni chekli elementlar modeli bilan solishtirdi. Sensorlar qayd etgan deformatsiya to‘planishlari va model bashorat qilgan yoriq yo‘li tajriba bilan mos kelgan. O‘zbekistonda eski sement-beton yo‘llarni asfalt bilan qoplash keng qo‘llanilgani sababli, bunday monitoring texnologiyasi istiqbolli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928488,
+  "updatedAt": 1796178928488
+ },
+ {
+  "id": "a20261202-07",
+  "ident": "YR-20261202-07",
+  "title": "Assessment of Long-Term Performance of Louisiana Asphalt Pavements (FHWA/LA.25/711)",
+  "authors": [
+   "Mohammad, Louay N.",
+   "Akentuna, Moses",
+   "Boateng, Kwadwo Ampadu",
+   "Pant, Shasank"
+  ],
+  "org": "LTRC / Louisiana DOTD (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt qoplama",
+   "uzoq muddatli ko‘rsatkichlar",
+   "rezina qo‘shilgan bitum",
+   "iliq asfalt",
+   "BMD mezonlari",
+   "long-term performance"
+  ],
+  "abs": "Reviews 24 Louisiana field projects built since 1994 with enhanced mixes or techniques. Crumb-rubber sections matched or beat conventional mixes but were often less cost-effective; warm-mix sections met rutting criteria after 5–8 years. Louisiana BMD thresholds were validated on 8–18-year-old sections: Hamburg rut depth max 10 mm (Level 1) and 6 mm (Level 2), SCB Jc min 0.5 and 0.6 kJ/m².",
+  "link": "https://rosap.ntl.bts.gov/view/dot/85502",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Luiziana asfalt qoplamalarining uzoq muddatli ishlash ko‘rsatkichlarini baholash",
+    "ab": "Luiziana tadqiqot markazi (2025) 1994-yildan beri qurilgan 24 ta tajriba uchastkasini tahlil qildi: rezina kukuni qo‘shilgan aralashmalar iz va yoriqqa chidamlilikda oddiy aralashmadan qolishmagan, ammo qimmatligi sabab har doim tejamli bo‘lmagan; iliq asfalt uchastkalari 5–8 yildan keyin ham iz talablariga javob bergan. Muvozanatlashgan loyihalash chegaralari tasdiqlandi: Hamburg sinovida iz chuqurligi 10 mm (1-daraja) va 6 mm (2-daraja) dan oshmasligi, SCB sinovida Jc kamida 0,5 va 0,6 kJ/m². Bu aniq raqamlar O‘zbekiston uchun asfaltbeton qabul mezonlarini ishlab chiqishda tayanch bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928489,
+  "updatedAt": 1796178928489
+ },
+ {
+  "id": "a20261202-08",
+  "ident": "YR-20261202-08",
+  "title": "Iowa Pavement Preservation Guide (TR-784)",
+  "authors": [
+   "Smadi, Omar",
+   "Sassani, Alireza",
+   "Arezoumand, Sara"
+  ],
+  "org": "InTrans / Iowa DOT (AQSh)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘lni profilaktik saqlash",
+   "mikrosirt",
+   "yoriqlarni berkitish",
+   "xarajat-foyda",
+   "сохранение покрытий",
+   "pavement preservation"
+  ],
+  "abs": "Uses Iowa DOT pavement management data and LTPP data to estimate life extension and condition-index benefit of microsurfacing, patching, slurry seal, crack sealing/filling, seal coat and HMA overlay. Combined with bid-price costs, it gives benefit–cost evaluations and decision matrices for flexible and composite pavements to help choose cost-effective treatments and timing.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/93321",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ayova shtati yo‘l qoplamalarini profilaktik saqlash qo‘llanmasi",
+    "ab": "Ayova davlat universiteti (2026) mikrosirt, yamoq, shlam qoplama, yoriqlarni berkitish, sirtqi ishlov va asfalt qatlami kabi profilaktik choralarning qoplama xizmat muddatini qancha uzaytirishi va holat indeksiga foydasini real ma’lumotlar asosida hisobladi. Narxlar bilan birlashtirilib, egiluvchan va kompozit qoplamalar uchun xarajat-foyda tahlili va qaror qabul qilish matritsalari tuzilgan. O‘zbekistonda cheklangan ta’mir mablag‘ini “eng yomon yo‘lni birinchi” emas, “eng to‘g‘ri vaqtda” sarflash tamoyiliga o‘tkazishda amaliy qo‘llanma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928490,
+  "updatedAt": 1796178928490
+ },
+ {
+  "id": "a20261202-09",
+  "ident": "YR-20261202-09",
+  "title": "Update to ARDOT Superpave Gyratory Compaction (SGC) Specification to Increase Pavement Durability (TRC2201)",
+  "authors": [
+   "Braham, Andrew",
+   "Hall, Kevin",
+   "Ansari, M Tahir",
+   "Tiwari, Amarjeet"
+  ],
+  "org": "ARDOT / University of Arkansas (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Superpave",
+   "giratsion zichlash",
+   "asfalt chidamliligi",
+   "IDEAL-CT",
+   "долговечность покрытия",
+   "gyratory compaction"
+  ],
+  "abs": "Lab mixtures and eight field projects were compared using IDEAL-CT, APA, Pavement ME and life-cycle cost analysis. Standard Superpave mixes performed similarly to BMD mixes except for thermal cracking, which appeared after only five years; adding 0.5% more binder was estimated to save about 61% over 20 years, though some mixes may then rut.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/87997",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplama chidamliligini oshirish uchun Arkanzas DOT Superpave giratsion zichlash spetsifikatsiyasini yangilash",
+    "ab": "Arkanzas universiteti (2025) laboratoriya va 8 ta dala obyektida Superpave va BMD aralashmalarini IDEAL-CT, APA sinovlari, Pavement ME va hayot sikli xarajatlari tahlili bilan solishtirdi. Oddiy Superpave aralashmalarda harorat yoriqlari atigi 5 yilda paydo bo‘lgan; bitumni 0,5% ga ko‘paytirish 20 yilda taxminan 61% tejash beradi, lekin ayrim aralashmalarda iz xavfi oshadi. O‘zbekistonning keskin kontinental iqlimida (qishki sovuq va yozgi issiq) bitum miqdorini to‘g‘ri tanlash masalasi uchun juda dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928491,
+  "updatedAt": 1796178928491
+ },
+ {
+  "id": "a20261202-10",
+  "ident": "YR-20261202-10",
+  "title": "Field Evaluation of High-Performance Cold Mix (HPCM) Products (TRC2402)",
+  "authors": [
+   "Arkansas Department of Transportation"
+  ],
+  "org": "ARDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sovuq asfalt aralashmasi",
+   "chuqurlarni ta’mirlash",
+   "yamoq",
+   "dala sinovi",
+   "холодная смесь",
+   "pothole repair"
+  ],
+  "abs": "Nine bagged and plant-produced high-performance cold mix products were placed in simulated potholes on Highway 338 in Little Rock in September 2024 and monitored monthly for 12 months, through a freeze–thaw period and a summer. All nine performed satisfactorily and were approved for the ARDOT Qualified Products List; the report also sets criteria for evaluating future submissions.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92931/dot_92931_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori samarali sovuq asfalt aralashmalarini (HPCM) dala sharoitida baholash",
+    "ab": "Arkanzas transport departamenti (2026-yil iyun) chuqurlarni tezkor ta’mirlash uchun mo‘ljallangan 9 ta qopdagi va zavodda tayyorlangan sovuq aralashmani amaldagi yo‘lda 12 oy davomida, muzlash-erish va yoz davrini qamrab sinadi. Barcha mahsulotlar qoniqarli ishlagan va tasdiqlangan mahsulotlar ro‘yxatiga kiritilgan, kelgusi mahsulotlarni baholash mezonlari ham belgilangan. O‘zbekistonda qish va bahorda chuqurlarni tez yamash muammosi uchun mahsulot tanlash va sinash tartibini tashkil etishga namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928492,
+  "updatedAt": 1796178928492
+ },
+ {
+  "id": "a20261202-11",
+  "ident": "YR-20261202-11",
+  "title": "Low and Intermediate Temperature Evaluation of Asphalt Binders Through Dynamic Shear Rheometer (FHWA/LA.26/717)",
+  "authors": [
+   "Salari, Saman",
+   "Cooper, Samuel B."
+  ],
+  "org": "LTRC / Louisiana DOTD (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "DSR",
+   "past harorat",
+   "BBR",
+   "реология битума",
+   "asphalt binder"
+  ],
+  "abs": "Compares conventional Bending Beam Rheometer low-temperature grading with two DSR-based methods (iCCL and UTFO). DSR low-temperature grades were practically similar to BBR grades, but ANOVA on continuous grades showed significant differences, and the methods diverge further from BBR as the grade gets colder than about -22 to -25 °C.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/91166",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitumlarning past va o‘rta haroratdagi xossalarini dinamik siljish reometri (DSR) yordamida baholash",
+    "ab": "Luiziana tadqiqot markazi (2026) bitumning past haroratdagi markasini an’anaviy BBR o‘rniga kam namuna talab qiladigan DSR asosidagi ikki usul bilan aniqlashni sinadi. Amaliy markalar o‘xshash chiqqan, ammo uzluksiz qiymatlarda statistik farq bor va -22…-25 °C dan sovuqroq markalarda farq kattalashadi. O‘zbekiston laboratoriyalari PG tizimiga o‘tishda qaysi asbob va usulni tanlash haqida aniq ma’lumot beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928493,
+  "updatedAt": 1796178928493
+ },
+ {
+  "id": "a20261202-12",
+  "ident": "YR-20261202-12",
+  "title": "Research Support to INDOT on Systemwide Asset Condition Assessment Using Connected Vehicle Data (FHWA/IN/JTRP-2026/04)",
+  "authors": [
+   "Thompson, Andrew",
+   "Desai, Jairaj C.",
+   "Sakhare, Rahul Suryakant",
+   "Bullock, Darcy M."
+  ],
+  "org": "Purdue JTRP / Indiana DOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ulangan avtomobillar",
+   "IRI",
+   "notekislik",
+   "mahalliy yo‘llar",
+   "данные подключённых автомобилей",
+   "connected vehicle data"
+  ],
+  "abs": "Analysed more than 3 billion daily connected-vehicle roughness estimates (2022–2025) alongside city PCI and computer-vision PASER ratings. Statewide coverage of local paved roads rose from 46.5% to 53.2% between 2023 and 2024, but roughness–condition correlations were weak (R² 0.15–0.34). The data are promising but not yet a full replacement for traditional condition surveys.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/91950",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ulangan avtomobillar ma’lumotlari asosida yo‘l tarmog‘i holatini tizimli baholash",
+    "ab": "Purdue universiteti (2026) avtomobillardan keladigan 3 milliarddan ortiq kunlik notekislik (IRI) baholarini shahar yo‘llari holati reytinglari bilan solishtirdi. Mahalliy yo‘llarni qamrash 46,5% dan 53,2% gacha oshgan, ammo notekislik va holat o‘rtasidagi bog‘liqlik zaif (R² 0,15–0,34), shuning uchun IRI va an’anaviy holat ma’lumotlarini birga ishlatish tavsiya etiladi. O‘zbekistonda ichki va qishloq yo‘llarining holatini arzon kuzatish uchun “katta ma’lumotlar”dan foydalanish imkoniyatini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928494,
+  "updatedAt": 1796178928494
+ },
+ {
+  "id": "a20261202-13",
+  "ident": "YR-20261202-13",
+  "title": "Asphalt Pavement Industry Survey on Recycled Materials and Warm-Mix Asphalt Usage 2024 (15th Annual Survey, IS 138(15e))",
+  "authors": [
+   "Williams, Brett A.",
+   "Willis, J. Richard"
+  ],
+  "org": "NAPA / FHWA (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "RAP",
+   "RAS",
+   "iliq asfalt",
+   "statistika",
+   "вторичные материалы",
+   "warm-mix asphalt"
+  ],
+  "abs": "Fifteenth annual industry survey quantifying use of reclaimed asphalt pavement, recycled asphalt shingles and warm-mix asphalt in the US during 2024. It shows substantial growth in these technologies since the first survey for 2009–2010, while year-on-year growth has generally slowed since 2013.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92641",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt sanoatida qayta ishlangan materiallar va iliq asfalt qo‘llanilishi bo‘yicha 2024-yilgi so‘rov",
+    "ab": "AQSh Milliy asfalt qoplamalar assotsiatsiyasi va FHWA (2025-yil dekabr) 15-yillik so‘rov natijalarini e’lon qildi: 2024-yilda qayta ishlangan asfalt (RAP), tom qoplama chiqindisi (RAS) va iliq asfalt (WMA) qancha ishlatilgani hisoblangan. 2009-yildan beri bu texnologiyalar keskin o‘sgan, 2013-yildan keyin o‘sish sekinlashgan. O‘zbekistonda qayta ishlash va iliq asfaltni joriy etish maqsadlarini belgilashda xalqaro taqqoslash uchun manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928495,
+  "updatedAt": 1796178928495
+ },
+ {
+  "id": "a20261202-14",
+  "ident": "YR-20261202-14",
+  "title": "Exploratory Advanced Research (EAR) Program Compendium of Papers From Funded Research Projects 2025 (FHWA-HRT-26-042)",
+  "authors": [
+   "Federal Highway Administration"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ilg‘or tadqiqotlar",
+   "raqamli egizak",
+   "sun’iy intellekt",
+   "LC3 sement",
+   "передовые исследования",
+   "digital twins"
+  ],
+  "abs": "Compendium of papers from projects funded by FHWA’s Exploratory Advanced Research Program, grouped under digital twins, supplementary materials, artificial intelligence, infrastructure evaluation and management, interagency research and research standards. Between 2007 and 2023 the program awarded 108 projects on 59 topics involving 84 universities, 58 companies and other partners.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-042.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "FHWA ilg‘or izlanish tadqiqotlari (EAR) dasturi: 2025-yilgi loyihalar maqolalari to‘plami",
+    "ab": "FHWA (2026-yil avgust) EAR dasturi doirasida moliyalangan loyihalar natijalarini raqamli egizaklar, yangi materiallar (masalan, kalsinlangan gil LC3 sementi), sun’iy intellekt, infratuzilmani baholash va boshqarish yo‘nalishlari bo‘yicha jamladi. 2007–2023-yillarda 59 mavzu bo‘yicha 108 loyiha moliyalangan. O‘zbekiston yo‘l ilmiy-tadqiqot instituti uchun kelajak texnologiyalari va tadqiqot mavzularini tanlashda yo‘l-yo‘riq."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928496,
+  "updatedAt": 1796178928496
+ },
+ {
+  "id": "a20261202-15",
+  "ident": "YR-20261202-15",
+  "title": "AI for Safety and Efficiency Program Roadmap (FHWA-HRT-26-063)",
+  "authors": [
+   "Federal Highway Administration"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "yo‘l harakati xavfsizligi",
+   "svetoforni boshqarish",
+   "yo‘l ta’mirlash zonasi",
+   "искусственный интеллект",
+   "AI roadmap"
+  ],
+  "abs": "FHWA roadmap (29 pages, 2026) for an AI research program on highway safety and operations for FY25–FY36, with four goals and five research areas: virtual data environment, AI assurance, large-scale AI for safety and operations, AI for connected multimodal systems and agentic AI. It stresses open data benchmarks, evaluation protocols and early deployment with state DOTs, with work zones, crash prediction and signal control as key use cases.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-063.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Xavfsizlik va samaradorlik uchun sun’iy intellekt dasturining yo‘l xaritasi",
+    "ab": "FHWA (2026) yo‘l harakati xavfsizligi va boshqaruvida sun’iy intellekt bo‘yicha 2025–2036 moliya yillariga mo‘ljallangan dastur yo‘l xaritasini e’lon qildi: virtual ma’lumotlar muhiti, AI ishonchliligi, keng ko‘lamli AI, ulangan multimodal tizimlar va agentli AI yo‘nalishlari. Asosiy qo‘llanishlar — ta’mirlash zonalari, avariyalarni bashorat qilish va svetoforlarni boshqarish; ochiq ma’lumot to‘plamlari va baholash protokollariga urg‘u berilgan. O‘zbekistonda “aqlli yo‘llar” va avariyalarni kamaytirish strategiyasini tuzishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928497,
+  "updatedAt": 1796178928497
+ },
+ {
+  "id": "a20261202-16",
+  "ident": "YR-20261202-16",
+  "title": "Transportation Management Center (TMC) Pooled-Fund Study: Traffic Management System (TMS) Cybersecurity Practices (FHWA-HRT-26-062)",
+  "authors": [
+   "Federal Highway Administration"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "kiberxavfsizlik",
+   "harakatni boshqarish tizimi",
+   "intellektual transport tizimlari",
+   "raqamli yo‘l",
+   "кибербезопасность",
+   "ITS cybersecurity"
+  ],
+  "abs": "Practice guide treating traffic management system cybersecurity as an operational safety and continuity issue. It divides the system into centre-side, field-side, external data/API/supply-chain and communications domains, recommends zoned architecture with segmentation, jump hosts, multi-factor authentication, central logging and isolated backups, and sets out a three-phase plan (0–90 days, 3–12 months, 12–24 months).",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-062.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Harakatni boshqarish tizimlarining kiberxavfsizligi bo‘yicha amaliyotlar",
+    "ab": "FHWA (2026) svetoforlar, axborot tablolari va boshqaruv markazlaridan iborat harakatni boshqarish tizimlarini kiberhujumlardan himoya qilishni xavfsizlik va uzluksiz ishlash masalasi sifatida ko‘rib chiqadi. Tizim to‘rt sohaga ajratilib, tarmoqni segmentlash, ko‘p bosqichli autentifikatsiya, markaziy jurnal va alohida zaxira nusxalar tavsiya qilinadi hamda 0–90 kun, 3–12 oy va 12–24 oylik uch bosqichli reja beriladi. O‘zbekistonda “Xavfsiz shahar” va intellektual transport tizimlari kengayayotgan bir paytda juda dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928498,
+  "updatedAt": 1796178928498
+ },
+ {
+  "id": "a20261202-17",
+  "ident": "YR-20261202-17",
+  "title": "FHWA Advanced Sensing Technology & Nondestructive Evaluation Program (FHWA-HRT-26-054)",
+  "authors": [
+   "Federal Highway Administration"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "buzmasdan nazorat",
+   "georadar",
+   "ko‘prik diagnostikasi",
+   "monitoring",
+   "неразрушающий контроль",
+   "nondestructive evaluation"
+  ],
+  "abs": "Overview (2026) of the FHWA Nondestructive Evaluation Laboratory, which develops and tests methods for assessing bridges, pavements and tunnels without damage, including ground-penetrating radar, infrared thermography, impact echo, surface waves, ultrasonics, eddy current, acoustic emission and structural health monitoring. The lab supports state DOTs and offers specimens from decommissioned bridges.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-054.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "FHWA ilg‘or sensor texnologiyalari va buzmasdan nazorat qilish dasturi",
+    "ab": "FHWA (2026) buzmasdan nazorat (NDE) laboratoriyasi faoliyatini tanishtiradi: ko‘priklar, yo‘l qoplamalari va tunnellarni georadar, infraqizil termografiya, zarba-aks sado, ultratovush, akustik emissiya va konstruktiv monitoring yordamida baholash. Laboratoriya shtatlarga texnik yordam beradi va buzilgan ko‘priklardan olingan namunalarni tadqiqot uchun taqdim etadi. O‘zbekistonda ko‘priklarni diagnostika qilish laboratoriyasini jihozlashda zarur usullar ro‘yxati sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928499,
+  "updatedAt": 1796178928499
+ },
+ {
+  "id": "a20261202-18",
+  "ident": "YR-20261202-18",
+  "title": "Transportation Management Center (TMC) Operator Performance (FHWA-HRT-26-055)",
+  "authors": [
+   "Federal Highway Administration"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakatni boshqarish markazi",
+   "operator",
+   "samaradorlik ko‘rsatkichlari",
+   "kadrlar",
+   "центр управления движением",
+   "TMC operations"
+  ],
+  "abs": "Brief (2026) describing a six-step process for assessing traffic management centre operator performance, from setting up the assessment to implementation and monitoring, and three monitoring approaches (real-time supervision, post-shift reviews, targets). It summarises practices from Iowa DOT (97% accuracy target per operator), NYSDOT, Florida DOT, Maryland SHA and WisDOT.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-055.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Harakatni boshqarish markazi operatorlari ish samaradorligi",
+    "ab": "FHWA (2026) harakatni boshqarish markazi operatorlari ishini baholashning 6 bosqichli jarayonini va uch xil nazorat usulini (real vaqtda, smenadan keyin, maqsadli ko‘rsatkichlar bo‘yicha) tavsiflaydi. Ayova (har bir operator uchun 97% aniqlik maqsadi), Nyu-York, Florida, Merilend va Viskonsin tajribasi keltirilgan. O‘zbekistonda yo‘l harakatini boshqarish markazlari kadrlarini tayyorlash va baholash tizimini qurishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928500,
+  "updatedAt": 1796178928500
+ },
+ {
+  "id": "a20261202-19",
+  "ident": "YR-20261202-19",
+  "title": "2026 Annual Bridge Report (Iowa DOT)",
+  "authors": [
+   "Iowa Department of Transportation, Bridges and Structures Bureau"
+  ],
+  "org": "Iowa DOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar holati",
+   "NBI",
+   "SNBI",
+   "ko‘prik inventarizatsiyasi",
+   "состояние мостов",
+   "bridge condition"
+  ],
+  "abs": "Iowa DOT 2026 report on its 23,588 bridges by owner and condition: 9,319 good, 9,910 fair and 4,359 poor, with 1.0% poor NHS deck area against the 10% federal limit. It is the first data set submitted under the new Specifications for the National Bridge Inventory (SNBI), described as a transitional hybrid data set.",
+  "link": "https://iowadot.gov/media/15921/download",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ayova shtati ko‘priklari bo‘yicha 2026-yilgi yillik hisobot",
+    "ab": "Ayova transport departamenti (2026) shtatdagi 23 588 ta ko‘prikning holatini tahlil qildi: 9319 tasi yaxshi, 9910 tasi qoniqarli va 4359 tasi yomon holatda; milliy magistrallardagi yomon ko‘prik maydoni 1,0% (federal chegara 10%). Bu yangi milliy ko‘prik inventarizatsiyasi spetsifikatsiyasi (SNBI) bo‘yicha topshirilgan birinchi ma’lumotlar to‘plami. O‘zbekistonda ko‘priklar reestri va holat ko‘rsatkichlari tizimini yaratishda hisobot tuzilishi va ko‘rsatkichlar namunasi bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796178928501,
+  "updatedAt": 1796178928501
  }
 ]
