@@ -2,9 +2,9 @@
    Mavjud havolalar (data-nav) o‘zgarmaydi, faqat guruhlar ichiga ko‘chiriladi. */
 (function(){
   const L={
-    uz:{ng_lib:"Kutubxona",ng_norm:"Me’yorlar",ng_edu:"Ta’lim",ng_com:"Hamjamiyat",nav_norms2:"Me’yorlar reyestri"},
-    ru:{ng_lib:"Библиотека",ng_norm:"Нормы",ng_edu:"Обучение",ng_com:"Сообщество",nav_norms2:"Реестр норм"},
-    en:{ng_lib:"Library",ng_norm:"Standards",ng_edu:"Learning",ng_com:"Community",nav_norms2:"Standards register"}};
+    uz:{ng_lib:"Kutubxona",ng_norm:"Me’yorlar",ng_sec:"Yo‘l xo‘jaligi",ng_edu:"Ta’lim",ng_com:"Hamjamiyat",nav_norms2:"Me’yorlar reyestri"},
+    ru:{ng_lib:"Библиотека",ng_norm:"Нормы",ng_sec:"Дорожное хозяйство",ng_edu:"Обучение",ng_com:"Сообщество",nav_norms2:"Реестр норм"},
+    en:{ng_lib:"Library",ng_norm:"Standards",ng_sec:"Road Sector",ng_edu:"Learning",ng_com:"Community",nav_norms2:"Standards register"}};
   try{for(const k in L)Object.assign(T[k],L[k])}catch(e){}
   const css=`.ng{position:relative;display:inline-flex}
 .ng-btn{background:none;border:0;font:inherit;color:var(--ink);font-weight:600;font-size:15px;padding:10px 10px;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;position:relative}
@@ -34,12 +34,13 @@ nav.main .ng-menu a.on{background:var(--surface2)}
     items.forEach(([k,i])=>{const a=mk(k,i);m.appendChild(a)});
     w.append(b,m);return w};
   const home=A("home"),news=A("news"),adm=A("admin"),admE=nav.querySelector("#admEntry");
-  const lib=group("lib","ng_lib",[["catalog"],["intl"],["ency","nav_ency"],["journal","nav_jr"],["tech","nav_tech"],["opendata","nav_od"],["projects","nav_prj"]]);
-  const norm=group("norm","ng_norm",[["norms","nav_norms2"],["changes","nav_chg"],["labs","nav_labs"],["harmon","nav_hm"],["glossary","nav_gl"]]);
+  const lib=group("lib","ng_lib",[["catalog"],["intl"],["journal","nav_jr"],["ency","nav_ency"]]);
+  const norm=group("norm","ng_norm",[["norms","nav_norms2"],["changes","nav_chg"],["harmon","nav_hm"],["glossary","nav_gl"]]);
+  const sec=group("sec","ng_sec",[["projects","nav_prj"],["tenders","nav_tnd"],["tech","nav_tech"],["labs","nav_labs"],["opendata","nav_od"]]);
   const edu=group("edu","ng_edu",[["lectures","nav_lec"],["quiz","qz_h"]]);
-  const com=group("com","ng_com",[["experts"],["qa"],["tenders","nav_tnd"],["upload"]]);
+  const com=group("com","ng_com",[["experts"],["qa"],["upload"]]);
   const rest=[...nav.children].filter(x=>x.tagName==="A"&&x!==home&&x!==news&&x!==adm&&x!==admE&&!x.closest(".ng"));
-  [home,lib,norm,edu,news,com,...rest,adm,admE].forEach(x=>{if(x)nav.appendChild(x)});
+  [home,lib,norm,sec,edu,news,com,...rest,adm,admE].forEach(x=>{if(x)nav.appendChild(x)});
   nav.querySelectorAll(".ng [data-i]").forEach(el=>{try{el.textContent=t(el.dataset.i)}catch(e){}});
 
   const groups=[...nav.querySelectorAll(".ng")];
