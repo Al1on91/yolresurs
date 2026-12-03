@@ -261,6 +261,7 @@ mark{background:#ffe49a;color:#111;border-radius:2px;padding:0 1px}
 .rail{display:flex;flex-direction:column;gap:18px}
 .fbox{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:18px}
 .fbox h3{font-size:16px}
+.src-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.src-chips[hidden]{display:none}.sc-b{font:inherit;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:inherit;cursor:pointer}.sc-b small{opacity:.65;font-weight:500;margin-left:4px}.sc-b.on{background:var(--brand-2);border-color:var(--brand-2);color:var(--on-brand)}
 .toolbar{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap}
 .searchrow{display:flex;gap:8px;margin-bottom:14px}
 .searchrow input{flex:1;min-width:0;padding:11px 14px;border:1px solid var(--line);border-radius:7px;background:var(--surface);outline:none}
@@ -804,7 +805,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
     </aside>
     <div>
       <div class="searchrow"><label for="q" class="sr" data-i="f_query"></label><input id="q" type="search" autocomplete="off"></div>
-      <div class="toolbar"><span id="count" style="color:var(--muted)"></span><span class="field" style="flex-direction:row;align-items:center;gap:8px"><label for="sort" data-i="sort"></label><select id="sort"><option value="rel" data-i="s_rel"></option><option value="new" data-i="s_new"></option><option value="views" data-i="s_views"></option><option value="dl" data-i="s_dl"></option></select></span></div>
+      <div class="src-chips" id="srcChips" role="group" hidden></div><div class="toolbar"><span id="count" style="color:var(--muted)"></span><span class="field" style="flex-direction:row;align-items:center;gap:8px"><label for="sort" data-i="sort"></label><select id="sort"><option value="rel" data-i="s_rel"></option><option value="new" data-i="s_new"></option><option value="views" data-i="s_views"></option><option value="dl" data-i="s_dl"></option></select></span></div>
       <div class="rows" id="results"></div>
     </div>
   </div>
@@ -1420,7 +1421,9 @@ function renderCatalog(){
   {const A=allDocs(),oc={};A.forEach(d=>{if(d.org)oc[d.org]=(oc[d.org]||0)+1});const ok=Object.keys(oc).sort((a,b)=>oc[b]-oc[a]||a.localeCompare(b));const sig=ok.join("|")+lang;if($("fOrg").dataset.sig!==sig){$("fOrg").innerHTML=`<option value="">${esc(t("org_all"))}</option>`+ok.map(o=>`<option value="${esc(o)}">${esc(o)} (${oc[o]})</option>`).join("");$("fOrg").value=ok.includes(og)?og:"";$("fOrg").dataset.sig=sig;$("authorList").innerHTML=[...new Set(A.flatMap(d=>d.a))].filter(Boolean).sort((a,b)=>a.localeCompare(b)).map(a=>`<option value="${esc(a)}">`).join("")}}
   let r=allDocs().filter(d=>!sr||(sr==="intl"?d.intl:!d.intl)).map(d=>({d,s:score(d,q)})).filter(x=>x.s>0).filter(({d})=>(!cs.length||cs.includes(d.cat))&&(!fs.length||fs.includes(d.f))&&((!$("y1").value&&!$("y2").value)||(d.y>=y1&&d.y<=y2))&&(!lg||d.l===lg)&&(!au||norm(d.a.join(" ")).includes(au))&&(!og||d.org===og));
   const s=$("sort").value;
-  r.sort((a,b)=>s==="new"?b.d.y-a.d.y:s==="views"?b.d.V-a.d.V:s==="dl"?b.d.DL-a.d.DL:(b.s-a.s)||(b.d.V-a.d.V));
+  const ad=(a,b)=>(+b.d.added||0)-(+a.d.added||0);
+  r.sort((a,b)=>s==="new"?(b.d.y-a.d.y)||ad(a,b):s==="views"?b.d.V-a.d.V:s==="dl"?b.d.DL-a.d.DL:(b.s-a.s)||ad(a,b)||(b.d.V-a.d.V));
+  {const sc=$("srcChips");if(sc){const th=cs.length===1&&cs[0]==="thesis";sc.hidden=!th;if(th){const B=allDocs().filter(d=>d.cat==="thesis"),n={"":B.length,nat:B.filter(d=>!d.intl).length,intl:B.filter(d=>d.intl).length};sc.innerHTML=[["","sc_all"],["nat","sc_nat"],["intl","sc_intl"]].map(([v,k])=>`<button type="button" class="sc-b${sr===v?" on":""}" data-src="${v}" aria-pressed="${sr===v}">${esc(t(k))} <small>${n[v]}</small></button>`).join("")}}}
   $("count").textContent=`${r.length} ${t("found")}`;
   $("results").innerHTML=r.length?r.map(x=>row(x.d,q)).join(""):`<div class="empty">${t("none")}</div>`;
 }
@@ -2453,6 +2456,8 @@ $("homeSearch").addEventListener("submit",e=>{e.preventDefault();resetFilters();
 ["q","y1","y2","fLang","fAuthor","sort","fSrc","fOrg"].forEach(id=>$(id).addEventListener("input",renderCatalog));
 $("fCats").addEventListener("change",renderCatalog); $("iq").addEventListener("input",renderIntl); $("iOrgs").addEventListener("change",renderIntl); $("iCats").addEventListener("change",renderIntl); $("iTags").addEventListener("change",renderIntl); $("fTypes").addEventListener("change",renderCatalog);
 $("resetF").onclick=()=>{resetFilters();renderCatalog()};
+$("srcChips").addEventListener("click",e=>{const b=e.target.closest("[data-src]");if(!b)return;$("fSrc").value=b.dataset.src;renderCatalog()});
+Object.assign(T.uz,{sc_all:"Barchasi",sc_nat:"Mahalliy",sc_intl:"Xorijiy"});Object.assign(T.ru,{sc_all:"Все",sc_nat:"Отечественные",sc_intl:"Зарубежные"});Object.assign(T.en,{sc_all:"All",sc_nat:"Local",sc_intl:"Foreign"});
 window.addEventListener("hashchange",route);
 
 $("upForm").addEventListener("submit",async e=>{
