@@ -29009,5 +29009,270 @@
   "fileSize": 0,
   "createdAt": 1796304696420,
   "updatedAt": 1796304696420
+ },
+ {
+  "id": "a20261203-82",
+  "ident": "YR-20261203-82",
+  "title": "Consideração da propagação de trincas em camadas de reforço com misturas com asfalto-borracha",
+  "authors": [
+   "Paulo Pereira"
+  ],
+  "org": "academia.edu (Portugaliya / Braziliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt-rezina",
+   "yoriqlarning tarqalishi",
+   "kuchaytiruvchi qatlam",
+   "charchoq",
+   "asfalto-borracha"
+  ],
+  "abs": "Simulação numérica por elementos finitos da propagação de trincas em camadas de reforço de pavimentos flexíveis trincados sob a ação do tráfego e das variações de temperatura. O modelo determina as extensões de Von Mises na camada de reforço assente sobre superfície trincada e, com leis de fadiga obtidas em ensaio de flexão em 4 pontos, avalia a vida de fadiga de misturas com asfalto-borracha, desenvolvidas para inibir a propagação de trincas, fadiga e afundamento comuns nas rodovias brasileiras. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/127917495/Considera%C3%A7%C3%A3o_da_propaga%C3%A7%C3%A3o_de_trincas_em_camadas_de_refor%C3%A7o_com_misturas_com_asfalto_borracha",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt-rezina aralashmali kuchaytiruvchi qatlamlarda yoriqlarning tarqalishini hisobga olish",
+    "ab": "Harakat va harorat o‘zgarishi ta’sirida yorilgan nobikr yo‘l to‘shamalarining kuchaytiruvchi qatlamlarida yoriqlar tarqalishini chekli elementlar usulida sonli modellashtirish. Model yorilgan sirtga yotqizilgan kuchaytiruvchi qatlamdagi Fon Mizes deformatsiyalarini aniqlaydi va 4 nuqtali egilish sinovidan olingan charchoq qonunlari bilan Braziliya yo‘llarida keng tarqalgan yoriqlar tarqalishi, charchoq yorilishi va izlanishni sekinlashtirish uchun ishlab chiqilgan asfalt-rezina aralashmalarining charchoq muddatini baholaydi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Учёт распространения трещин в слоях усиления из асфальтобетона на резинобитумном вяжущем",
+    "ab": "Численное моделирование методом конечных элементов распространения трещин в слоях усиления трещиноватых нежёстких дорожных одежд под действием движения и колебаний температуры. Модель определяет деформации по Мизесу в слое усиления на трещиноватом основании и по законам усталости из испытаний на четырёхточечный изгиб оценивает усталостную долговечность смесей на резинобитумном вяжущем, разработанных для торможения отражённых трещин, усталостного растрескивания и колееобразования на дорогах Бразилии. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Accounting for crack propagation in overlay layers with asphalt-rubber mixtures",
+    "ab": "Finite element simulation of crack propagation in overlays on cracked flexible pavements under traffic and temperature variations. The model determines Von Mises strains in an overlay placed on a cracked surface and, using fatigue laws from four-point bending tests, evaluates the fatigue life of asphalt-rubber mixtures developed to inhibit reflective cracking, fatigue cracking and rutting common on Brazilian highways. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304827349,
+  "updatedAt": 1796304827349
+ },
+ {
+  "id": "a20261203-83",
+  "ident": "YR-20261203-83",
+  "title": "Influência da temperatura de digestão no comportamento dos asfaltos-borracha obtidos pelo processo úmido",
+  "authors": [
+   "Silvrano Adonias Dantas Neto"
+  ],
+  "org": "37ª RAPv / 11º ENACOR, Goiânia (Braziliya)",
+  "cat": "article",
+  "year": 2006,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt-rezina",
+   "ho‘l usul",
+   "aralashtirish harorati",
+   "bitum xususiyatlari",
+   "asfalto-borracha"
+  ],
+  "abs": "Estudo da influência da temperatura de digestão na fabricação de asfaltos-borracha pelo processo úmido sobre as propriedades físicas do ligante (penetração, viscosidade rotacional, ponto de amolecimento, resiliência) e as propriedades mecânicas das misturas (resistência à tração, módulo resiliente, vida de fadiga, deformação permanente). O aumento da temperatura tende a produzir ligantes com maior recuperação elástica e ponto de amolecimento, melhorando a flexibilidade e a resistência à fadiga e às deformações permanentes. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/115878868/Influ%C3%AAncia_da_temperatura_de_digest%C3%A3o_no_comportamento_dos_asfaltos_borracha_obtidos_pelo_processo_%C3%BAmido",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ho‘l usulda olingan asfalt-rezinalarning xususiyatlariga aralashtirish haroratining ta’siri",
+    "ab": "Ho‘l usulda asfalt-rezina tayyorlashda aralashtirish (hazm qilish) haroratining bog‘lovchining fizik xususiyatlariga (penetratsiya, aylanma qovushqoqlik, yumshash harorati, elastik tiklanish) va aralashmalarning mexanik xususiyatlariga (cho‘zilishdagi mustahkamlik, elastiklik moduli, charchoq muddati, qoldiq deformatsiya) ta’siri o‘rganilgan. Harorat oshishi bilan elastik tiklanishi va yumshash harorati yuqoriroq bog‘lovchilar olinib, aralashmalarning egiluvchanligi, charchoqqa va izlanishga chidamliligi yaxshilanadi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние температуры совмещения на свойства резинобитумных вяжущих, полученных «мокрым» способом",
+    "ab": "Изучено влияние температуры совмещения при получении резинобитумных вяжущих «мокрым» способом на физические свойства вяжущего (пенетрация, ротационная вязкость, температура размягчения, эластичность) и механические свойства смесей (прочность на растяжение, модуль упругости, усталостная долговечность, сопротивление пластическим деформациям). Повышение температуры даёт вяжущие с большей эластичностью и температурой размягчения, улучшая гибкость, усталостную стойкость и сопротивление колееобразованию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Influence of digestion temperature on the behaviour of asphalt-rubber produced by the wet process",
+    "ab": "Study of how the digestion temperature used in producing asphalt-rubber by the wet process affects binder physical properties (penetration, rotational viscosity, softening point, resilience) and the mechanical properties of mixtures (tensile strength, resilient modulus, fatigue life, permanent deformation). Higher temperatures tend to produce binders with greater elastic recovery and softening point, improving flexibility and resistance to fatigue cracking and permanent deformation. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304827350,
+  "updatedAt": 1796304827350
+ },
+ {
+  "id": "a20261203-84",
+  "ident": "YR-20261203-84",
+  "title": "Influência do tipo de asfalto base no desempenho mecânico de misturas com asfalto borracha",
+  "authors": [
+   "Liseane Padilha Thives"
+  ],
+  "org": "XVI CILA – Congresso Ibero-Latinoamericano do Asfalto",
+  "cat": "article",
+  "year": 2023,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt-rezina",
+   "bitum turi",
+   "aralashma xususiyatlari",
+   "Portugaliya",
+   "Braziliya"
+  ],
+  "abs": "Trabalho do XVI CILA que avaliou a influência da origem do asfalto nas características do asfalto-borracha e no desempenho mecânico das misturas. Foram usados dois asfaltos portugueses e um brasileiro, modificados com borracha de origem portuguesa e brasileira; os resultados mostram que a origem do asfalto e da borracha influenciam consideravelmente o desempenho das misturas. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/99218137/Influ%C3%AAncia_do_tipo_de_asfalto_base_no_desempenho_mec%C3%A2nico_de_misturas_com_asfalto_borracha",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asos bitum turining asfalt-rezinali aralashmalar mexanik xususiyatlariga ta’siri",
+    "ab": "XVI CILA (Ibero-Lotin Amerika asfalt kongressi) maqolasi: bitum kelib chiqishining asfalt-rezina xususiyatlari va aralashmalarning mexanik ishiga ta’siri baholangan. Ikki Portugaliya va bitta Braziliya bitumi Portugaliya va Braziliya rezinasi bilan modifikatsiyalangan; natijalar bitum va rezinaning kelib chiqishi aralashmalar ishiga sezilarli ta’sir qilishini ko‘rsatgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние типа исходного битума на механические свойства смесей на резинобитумном вяжущем",
+    "ab": "Доклад XVI CILA (Иберо-латиноамериканский конгресс по асфальту) об оценке влияния происхождения битума на свойства резинобитумного вяжущего и работу смесей. Использованы два португальских и один бразильский битум, модифицированные португальской и бразильской резиной; показано, что происхождение битума и резины существенно влияет на свойства смесей. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Influence of the base bitumen type on the mechanical performance of asphalt-rubber mixtures",
+    "ab": "XVI CILA (Ibero-Latin American Asphalt Congress) paper evaluating how the origin of the bitumen affects asphalt-rubber properties and mixture performance. Two Portuguese bitumens and one Brazilian bitumen were modified with Portuguese and Brazilian rubber; the results show that the origin of both bitumen and rubber considerably influences mixture performance. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304827351,
+  "updatedAt": 1796304827351
+ },
+ {
+  "id": "a20261203-85",
+  "ident": "YR-20261203-85",
+  "title": "Comportamento à fadiga e à deformação permanente de misturas asfálticas confeccionadas com asfalto-borracha brasileiro",
+  "authors": [
+   "Paulo Pereira"
+  ],
+  "org": "19º Encontro de Asfalto (Braziliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt-rezina",
+   "charchoq",
+   "izlanish",
+   "asfalt aralashmalari",
+   "Braziliya"
+  ],
+  "abs": "Trabalho do 19º Encontro de Asfalto sobre o comportamento à fadiga e à deformação permanente de misturas asfálticas com asfalto-borracha brasileiro. Resumo não disponível na página do academia.edu; descrição com base no título. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/127917497/Comportamento_%C3%A0_fadiga_e_%C3%A0_deforma%C3%A7%C3%A3o_permanente_de_misturas_asf%C3%A1lticas_confeccionadas_com_asfalto_borracha_brasileiro",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Braziliya asfalt-rezinasidan tayyorlangan asfalt aralashmalarining charchoq va qoldiq deformatsiyadagi xususiyatlari",
+    "ab": "19-asfalt uchrashuvi (Braziliya) maqolasi: Braziliya asfalt-rezinasidan tayyorlangan aralashmalarning charchoqqa va qoldiq deformatsiyaga (izlanishga) chidamliligi. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Усталостные свойства и сопротивление пластическим деформациям асфальтобетонных смесей на бразильском резинобитумном вяжущем",
+    "ab": "Доклад 19-го Encontro de Asfalto (Бразилия) об усталостной долговечности и сопротивлении пластическим деформациям смесей на бразильском резинобитумном вяжущем. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Fatigue and permanent deformation behaviour of asphalt mixtures made with Brazilian asphalt-rubber",
+    "ab": "Paper from the 19th Encontro de Asfalto (Brazil) on the fatigue and permanent deformation behaviour of asphalt mixtures made with Brazilian asphalt-rubber. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304827352,
+  "updatedAt": 1796304827352
+ },
+ {
+  "id": "a20261203-86",
+  "ident": "YR-20261203-86",
+  "title": "Avaliação das propriedades físicas dos ligantes modificados com borracha granuladas de pneus usados",
+  "authors": [
+   "Silvrano Adonias Dantas Neto"
+  ],
+  "org": "academia.edu (Braziliya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "rezina granulalari",
+   "eski shinalar",
+   "modifikatsiyalangan bitum",
+   "bog‘lovchi xususiyatlari",
+   "asfalto-borracha"
+  ],
+  "abs": "Avaliação das propriedades físicas de ligantes asfálticos modificados com borracha granulada de pneus usados. Resumo não disponível na página do academia.edu; descrição com base no título. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/115878865/Avalia%C3%A7%C3%A3o_das_propriedades_f%C3%ADsicas_dos_ligantes_modificados_com_borracha_granuladas_de_pneus_usados",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Eski shinalardan olingan rezina granulalari bilan modifikatsiyalangan bog‘lovchilarning fizik xususiyatlarini baholash",
+    "ab": "Eski avtomobil shinalaridan olingan rezina granulalari bilan modifikatsiyalangan bitum bog‘lovchilarning fizik xususiyatlarini baholash. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка физических свойств вяжущих, модифицированных резиновой крошкой из изношенных шин",
+    "ab": "Оценка физических свойств битумных вяжущих, модифицированных резиновой крошкой из изношенных шин. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Evaluation of physical properties of binders modified with crumb rubber from used tyres",
+    "ab": "Evaluation of the physical properties of asphalt binders modified with crumb rubber from used tyres. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304827353,
+  "updatedAt": 1796304827353
+ },
+ {
+  "id": "a20261203-87",
+  "ident": "YR-20261203-87",
+  "title": "Propriedades mecânicas de misturas betuminosas confeccionadas com asfalto-borracha",
+  "authors": [
+   "Silvrano Adonias Dantas Neto",
+   "Liseane Padilha Thives"
+  ],
+  "org": "academia.edu (Braziliya / Portugaliya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt-rezina",
+   "bitumli aralashmalar",
+   "mexanik xususiyatlar",
+   "modifikatsiyalangan bitum",
+   "asfalto-borracha"
+  ],
+  "abs": "Estudo das propriedades mecânicas de misturas betuminosas confeccionadas com asfalto-borracha. Resumo não disponível na página do academia.edu; descrição com base no título. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/115878857/Propriedades_mec%C3%A2nicas_de_misturas_betuminosas_confeccionadas_com_asfalto_borracha",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt-rezina bilan tayyorlangan bitumli aralashmalarning mexanik xususiyatlari",
+    "ab": "Asfalt-rezina bog‘lovchi bilan tayyorlangan bitumli aralashmalarning mexanik xususiyatlarini o‘rganish. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Механические свойства битумоминеральных смесей на резинобитумном вяжущем",
+    "ab": "Исследование механических свойств битумоминеральных смесей, приготовленных на резинобитумном вяжущем. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Mechanical properties of bituminous mixtures made with asphalt-rubber",
+    "ab": "Study of the mechanical properties of bituminous mixtures made with asphalt-rubber binder. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304827354,
+  "updatedAt": 1796304827354
  }
 ]
