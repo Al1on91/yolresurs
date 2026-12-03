@@ -3749,7 +3749,17 @@
   "summary": "Ichki ishlar vazirligining yo‘l harakati xavfsizligi xizmati 2026-yil yanvar–sentabrda o‘lganlar soni 20 foiz oshgani haqidagi xabarlarni rad etdi: halok bo‘lganlar 1569 nafar, o‘tgan yili 1570 nafar bo‘lgan. O‘limli hodisalar 3,1 foizga kamayib 1263 taga, jarohatlanganlar 3,5 foizga kamayib 5581 nafarga tushgan. Ilgari tilga olingan 1303 raqami halok bo‘lganlar emas, o‘limli hodisalar soni ekani aytildi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/12/02/traffic-stats/",
-  "createdAt": 1796216461644
+  "createdAt": 1796216461644,
+  "tr": {
+   "ru": {
+    "t": "ГСБДД: за 9 месяцев число погибших в ДТП не выросло",
+    "s": "Главное управление безопасности дорожного движения МВД опровергло сообщения о росте числа погибших на 20 процентов в январе–сентябре 2026 года: погибли 1569 человек, в прошлом году — 1570. Количество ДТП со смертельным исходом снизилось на 3,1 процента до 1263, число раненых — на 3,5 процента до 5581. Уточнено, что ранее упомянутое число 1303 — это количество ДТП со смертельным исходом, а не погибших."
+   },
+   "en": {
+    "t": "Road Traffic Safety Service: road deaths did not rise in 9 months",
+    "s": "The road traffic safety service of the Ministry of Internal Affairs denied reports that deaths rose by 20 percent in January–September 2026: 1,569 people were killed, compared with 1,570 last year. Fatal crashes fell by 3.1 percent to 1,263, and the number injured fell by 3.5 percent to 5,581. It was clarified that the previously cited figure of 1,303 is the number of fatal crashes, not of deaths."
+   }
+  }
  },
  {
   "id": "d20261202-02",
@@ -3761,7 +3771,17 @@
   "summary": "Oqoltin tumanidagi xalqaro ahamiyatga ega A373a avtomobil yo‘lining 124-km da joylashgan ko‘prikda ta’mirlash ishlari olib borilmoqda. Ishlarni tuman yo‘ldan foydalanish davlat muassasasi bajarib, ko‘prik qatnov qismiga issiq asfalt-beton yotqizmoqda. Maqsad — qoplama holatini yaxshilash va harakat xavfsizligini oshirish.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90333",
-  "createdAt": 1796216461643
+  "createdAt": 1796216461643,
+  "tr": {
+   "ru": {
+    "t": "В Сырдарье ремонтируется мост на 124-м км дороги A373a",
+    "s": "На мосту, расположенном на 124-м км автомобильной дороги международного значения A373a в Акалтынском районе, ведутся ремонтные работы. Работы выполняет районное государственное учреждение по эксплуатации дорог, укладывая горячий асфальтобетон на проезжую часть моста. Цель — улучшить состояние покрытия и повысить безопасность движения."
+   },
+   "en": {
+    "t": "Bridge at km 124 of the A373a road under repair in Syrdarya",
+    "s": "Repair works are under way on the bridge at km 124 of the A373a international road in Akaltyn district. The district state road maintenance institution is carrying out the works, laying hot asphalt concrete on the bridge carriageway. The aim is to improve the condition of the surfacing and enhance traffic safety."
+   }
+  }
  },
  {
   "id": "d20261202-03",
@@ -3773,7 +3793,17 @@
   "summary": "Markaziy sinov laboratoriyasining Farg‘ona viloyat filiali mutaxassislari Rishton tumanidagi Buloqboshi va Oltiariq tumanidagi Quvurboshi mahallalarida yotqizilgan issiq mayda donali g‘ovakli asfalt-betondan kern namunalari oldi. Ishlar buyurtmachisi — viloyat yo‘llar buyurtmachi xizmati, pudratchi — “Taraqqiyot qurilish fayz” MChJ. Namunalar GOST talablariga muvofiqligi bo‘yicha laboratoriyada sinovdan o‘tkaziladi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90315",
-  "createdAt": 1796216461642
+  "createdAt": 1796216461642,
+  "tr": {
+   "ru": {
+    "t": "В Фергане из новых асфальтобетонных покрытий отобраны керны для лабораторных испытаний",
+    "s": "Специалисты Ферганского областного филиала Центральной испытательной лаборатории отобрали керны из горячего мелкозернистого пористого асфальтобетона, уложенного в махаллях Булокбоши Риштанского района и Кувурбоши Алтыарыкского района. Заказчик работ — областная служба заказчика по дорогам, подрядчик — ООО «Тараккиёт курилиш файз». Образцы будут испытаны в лаборатории на соответствие требованиям ГОСТ."
+   },
+   "en": {
+    "t": "Cores taken from new asphalt concrete pavements in Fergana for laboratory testing",
+    "s": "Specialists of the Fergana regional branch of the Central Testing Laboratory took cores from hot fine-grained porous asphalt concrete laid in the Bulokboshi mahalla of Rishtan district and the Kuvurboshi mahalla of Altiariq district. The client is the regional road customer service and the contractor is “Taraqqiyot qurilish fayz” LLC. The samples will be tested in the laboratory for compliance with GOST requirements."
+   }
+  }
  },
  {
   "id": "d20261202-04",
@@ -3785,7 +3815,17 @@
   "summary": "Qoraqalpog‘istonning Qo‘ng‘irot tumanidagi Qoraqalpog‘iston va Jasliq posyolkalari hududida qor yog‘di. Yo‘l xizmati xodimlari xalqaro ahamiyatga ega A380 G‘uzor–Buxoro–Nukus–Beynov yo‘lini qordan tozalab, muzlashning oldini olish uchun qum-tuz aralashmasi sepdi. Haydovchilarga tezlikni ob-havoga moslash tavsiya etildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90309",
-  "createdAt": 1796216461641
+  "createdAt": 1796216461641,
+  "tr": {
+   "ru": {
+    "t": "Снегопад в Кунграде: дорога A380 расчищена и обработана песчано-солевой смесью",
+    "s": "В Кунградском районе Каракалпакстана, в районе посёлков Каракалпакстан и Жаслык, выпал снег. Работники дорожной службы расчистили от снега дорогу международного значения A380 Гузар–Бухара–Нукус–Бейнеу и для предотвращения гололёда обработали её песчано-солевой смесью. Водителям рекомендовано выбирать скорость с учётом погодных условий."
+   },
+   "en": {
+    "t": "Snowfall in Kungrad: A380 road cleared and treated with sand-salt mix",
+    "s": "Snow fell around the Karakalpakstan and Jaslyk settlements in Kungrad district of Karakalpakstan. Road service workers cleared snow from the A380 Guzar–Bukhara–Nukus–Beyneu international road and spread a sand-salt mixture to prevent icing. Drivers were advised to adjust their speed to the weather."
+   }
+  }
  },
  {
   "id": "d20261202-05",
@@ -3797,7 +3837,17 @@
   "summary": "O‘zyo‘lko‘prik klasterining Jizzax filiali xodimlari M39 Olmaota–Bishkek–Toshkent–Shahrisabz–Termiz avtomagistralining 1001-km da yomg‘irdan keyin paydo bo‘lgan chuqurlarni yamamoqda. Qo‘mita ta’kidlashicha, ishlar harakat xavfsizligini oshiradi va yo‘lning xizmat muddatini uzaytiradi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90308",
-  "createdAt": 1796216461640
+  "createdAt": 1796216461640,
+  "tr": {
+   "ru": {
+    "t": "На 1001-м км дороги M39 в Джизакской области ведётся ямочный ремонт",
+    "s": "Работники Джизакского филиала кластера «Узйулкуприк» ведут ямочный ремонт выбоин, появившихся после дождя на 1001-м км автомагистрали M39 Алматы–Бишкек–Ташкент–Шахрисабз–Термез. Как отмечает комитет, работы повысят безопасность движения и продлят срок службы дороги."
+   },
+   "en": {
+    "t": "Potholes being patched at km 1001 of the M39 in Jizzakh region",
+    "s": "Workers of the Jizzakh branch of the O‘zyo‘lko‘prik cluster are patching potholes that appeared after rain at km 1001 of the M39 Almaty–Bishkek–Tashkent–Shahrisabz–Termez highway. According to the committee, the works will improve traffic safety and extend the road's service life."
+   }
+  }
  },
  {
   "id": "d20261202-06",
@@ -3809,7 +3859,17 @@
   "summary": "Konimex tumani yo‘ldan foydalanish davlat muassasasi D208 (4R270) davlat yo‘lining 26–27-km oralig‘ida asfalt-beton qoplama yotqizmoqda. Bu yo‘l D191 ning 162-km dan Boymurot, Qo‘shquduq, Darboza va Qandiboy orqali Chordara suv omboriga boradi. Maqsad — yo‘l holatini yaxshilash va qatnovni xavfsiz qilish.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90310",
-  "createdAt": 1796216461639
+  "createdAt": 1796216461639,
+  "tr": {
+   "ru": {
+    "t": "В Навоийской области на участке 26–27 км дороги D208 укладывается асфальтобетон",
+    "s": "Государственное учреждение по эксплуатации дорог Канимехского района укладывает асфальтобетонное покрытие на участке 26–27 км государственной дороги D208 (4R270). Эта дорога идёт от 162-го км дороги D191 через Боймурот, Кошкудук, Дарбозу и Кандибой к Чардаринскому водохранилищу. Цель — улучшить состояние дороги и обеспечить безопасность движения."
+   },
+   "en": {
+    "t": "Asphalt concrete being laid on km 26–27 of the D208 road in Navoi region",
+    "s": "The Konimex district state road maintenance institution is laying asphalt concrete surfacing on km 26–27 of the D208 (4R270) state road. The road runs from km 162 of the D191 via Boymurot, Qo‘shquduq, Darboza and Qandiboy to the Chardara reservoir. The aim is to improve the road's condition and make travel safe."
+   }
+  }
  },
  {
   "id": "d20261202-07",
@@ -3821,7 +3881,17 @@
   "summary": "Buxoro tumanining Mustaqillik mahallasidagi Mustaqillik ko‘chasining taxminan 350 metrlik qismi asfaltlandi. Aholi bu ishni yillar davomida so‘rab kelgan. Qo‘mita ma’lumotiga ko‘ra, ko‘chada qatnov qulaylashdi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90316",
-  "createdAt": 1796216461638
+  "createdAt": 1796216461638,
+  "tr": {
+   "ru": {
+    "t": "В Бухарском районе по обращению жителей заасфальтирована 350-метровая улица Мустакиллик",
+    "s": "Заасфальтирован участок улицы Мустакиллик длиной около 350 метров в махалле Мустакиллик Бухарского района. Жители много лет просили об этом. По данным комитета, проезд по улице стал удобнее."
+   },
+   "en": {
+    "t": "350-metre Mustaqillik Street paved in Bukhara district at residents' request",
+    "s": "A section of about 350 metres of Mustaqillik Street in the Mustaqillik mahalla of Bukhara district has been paved. Residents had requested this for years. According to the committee, travel along the street has become more convenient."
+   }
+  }
  },
  {
   "id": "d20261202-08",
@@ -3833,7 +3903,17 @@
   "summary": "Ankan (Shensi)–Layfen (Xubey) tezyurar yo‘lining Xubey qismidagi so‘nggi 10 km lik uchastka 1-dekabrda qabul qilindi; unda ko‘prik va tunnellar ulushi 80 foiz, qiymati 1,828 mlrd yuan. Uchastka sentabrda teshib o‘tilgan 12,36 km lik Fengjian tunnelining bir qismini o‘z ichiga oladi. Yil oxirida Chunsin qismi bilan birga ochilsa, Enshi–Fengje yo‘li 3,5 soatdan 1 soatgacha qisqaradi.",
   "source": "Chinanews",
   "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741221.shtml",
-  "createdAt": 1796216461637
+  "createdAt": 1796216461637,
+  "tr": {
+   "ru": {
+    "t": "Хубэйский участок скоростной дороги Аньлай протяжённостью 168 км полностью завершён",
+    "s": "Последний 10-километровый отрезок хубэйского участка скоростной дороги Анькан (Шэньси)–Лайфэн (Хубэй) принят 1 декабря; доля мостов и тоннелей на нём составляет 80 процентов, стоимость — 1,828 млрд юаней. Отрезок включает часть тоннеля Фэнцзянь длиной 12,36 км, проходка которого завершилась в сентябре. После открытия в конце года вместе с участком Чунцин путь Эньши–Фэнцзе сократится с 3,5 часа до 1 часа."
+   },
+   "en": {
+    "t": "168 km Hubei section of the Anlai expressway fully completed",
+    "s": "The last 10 km stretch of the Hubei section of the Ankang (Shaanxi)–Laifeng (Hubei) expressway was accepted on 1 December; bridges and tunnels make up 80 percent of it, and it cost 1.828 billion yuan. The stretch includes part of the 12.36 km Fengjian tunnel, which broke through in September. Once it opens at the end of the year together with the Chongqing section, the Enshi–Fengjie journey will be cut from 3.5 hours to 1 hour."
+   }
+  }
  },
  {
   "id": "d20261202-09",
@@ -3845,7 +3925,17 @@
   "summary": "Cheorvon okrugida 463-provinsiya yo‘lidagi 936 m lik Txebon tunneli 1-dekabrda vaqtincha harakat uchun ochildi. Tunnel 18 m kenglikdagi to‘rt qatorli yo‘lga kengaytirilayotgan 2,69 km lik uchastkada joylashgan; loyihaga 2019-yildan beri 72,4 mlrd von ajratilgan. Endi haydovchilar qishda muzlaydigan tik dovon orqali aylanib o‘tmaydi.",
   "source": "Jeonguk Maeil",
   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1318238",
-  "createdAt": 1796216461636
+  "createdAt": 1796216461636,
+  "tr": {
+   "ru": {
+    "t": "В провинции Канвондо 936-метровый тоннель Тхэбон открыт на год раньше срока",
+    "s": "936-метровый тоннель Тхэбон на провинциальной дороге 463 в уезде Чхорвон 1 декабря временно открыт для движения. Тоннель находится на участке длиной 2,69 км, который расширяется до четырёхполосной дороги шириной 18 м; с 2019 года на проект выделено 72,4 млрд вон. Теперь водителям не придётся объезжать через крутой перевал, который зимой обледеневает."
+   },
+   "en": {
+    "t": "936-metre Taebong tunnel in Gangwon Province opens a year ahead of schedule",
+    "s": "The 936 m Taebong tunnel on provincial road 463 in Cheorwon County was temporarily opened to traffic on 1 December. The tunnel lies on a 2.69 km section being widened to an 18 m wide four-lane road; 72.4 billion won has been allocated to the project since 2019. Drivers no longer have to detour over a steep pass that ices over in winter."
+   }
+  }
  },
  {
   "id": "d20261202-10",
@@ -3857,7 +3947,17 @@
   "summary": "2-dekabr soat 8:00 holatiga ko‘ra Taldiqo‘rg‘on–Sarqand yo‘lining 134 km qismi barcha transport uchun yopilgan, Usharal–Do‘stiq yo‘lida yuk mashinalari harakati cheklangan. Mang‘istauda Beynov–Jarmish oralig‘idagi 285 km uchastka 1-dekabr kechqurundan yopiq. Qozgidromet 16 viloyatda qor, bo‘ron va 23–28 m/s gacha shamol bashorat qilgan.",
   "source": "Airpress.kz (QazAvtoJol)",
   "url": "https://airpress.kz/auto/trassy-zakryli-zhetisu-mangistau-nepogoda/",
-  "createdAt": 1796216461635
+  "createdAt": 1796216461635,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане из-за непогоды закрыты сотни километров дорог в Жетысу и Мангистау",
+    "s": "По состоянию на 8:00 2 декабря участок дороги Талдыкорган–Сарканд протяжённостью 134 км закрыт для всех видов транспорта, на дороге Ушарал–Достык ограничено движение грузовиков. В Мангистау участок Бейнеу–Жармыш длиной 285 км закрыт с вечера 1 декабря. Казгидромет прогнозирует в 16 областях снег, метель и ветер до 23–28 м/с."
+   },
+   "en": {
+    "t": "Bad weather closes hundreds of km of roads in Zhetysu and Mangystau, Kazakhstan",
+    "s": "As of 8:00 on 2 December, a 134 km section of the Taldykorgan–Sarkand road was closed to all traffic, and truck traffic was restricted on the Usharal–Dostyk road. In Mangystau, the 285 km Beyneu–Zharmysh section has been closed since the evening of 1 December. Kazhydromet forecasts snow, blizzards and winds of up to 23–28 m/s in 16 regions."
+   }
+  }
  },
  {
   "id": "d20261202-11",
@@ -3869,7 +3969,17 @@
   "summary": "“Hayot uchun infratuzilma” milliy loyihasi doirasida ikki ko‘prik — Ustye va Katka daryolari ustidagilar — tayyor bo‘ldi. Yaroslavldagi Uchinchi Volga ko‘prigida 320 dan ortiq ishchi band, chap qirg‘oqda 140 ta qoziq qoqilgan. Nerl, Ild va Xarinets daryolari ustidagi ko‘priklarda ham ishlar davom etmoqda.",
   "source": "ABN 24",
   "url": "https://abnews.ru/center/news/yaroslavl/2026/12/2/evraev-rasskazal-o-stroitelstve-i-remonte-shesti-mostov-v-yaroslavskoj-oblasti",
-  "createdAt": 1796216461634
+  "createdAt": 1796216461634,
+  "tr": {
+   "ru": {
+    "t": "В Ярославской области в этом году ведутся работы на шести мостах",
+    "s": "В рамках национального проекта «Инфраструктура для жизни» готовы два моста — через реки Устье и Катка. На Третьем Волжском мосту в Ярославле заняты более 320 рабочих, на левом берегу погружено 140 свай. Работы продолжаются также на мостах через реки Нерль, Ильд и Харинец."
+   },
+   "en": {
+    "t": "Work under way on six bridges in Yaroslavl region this year",
+    "s": "Under the “Infrastructure for Life” national project, two bridges — over the Ustye and Katka rivers — have been completed. More than 320 workers are employed on the Third Volga Bridge in Yaroslavl, and 140 piles have been driven on the left bank. Work also continues on bridges over the Nerl, Ild and Kharinets rivers."
+   }
+  }
  },
  {
   "id": "d20261202-12",
@@ -3881,7 +3991,17 @@
   "summary": "Neva ustida qurilayotgan ko‘prikning oraliq qurilmalari navigatsiya mavsumida 40 marta ko‘tarilib, mexanizmlar me’yorida ishlagan. Kerakli 15 ming m³ betonning 14,6 ming m³ (97 foiz) qismi quyilgan. To‘siqlar o‘rnatilmoqda, vaqtinchalik muzdan himoya inshootlari olib tashlanmoqda.",
   "source": "NewsRoom24",
   "url": "https://newsroom24.ru/spb/news/transport/2026/news_385249/",
-  "createdAt": 1796216461633
+  "createdAt": 1796216461633,
+  "tr": {
+   "ru": {
+    "t": "Большой Смоленский разводной мост в Санкт-Петербурге откроется в 2027 году",
+    "s": "Пролётные строения строящегося через Неву моста за навигационный сезон разводились 40 раз, механизмы работали штатно. Из необходимых 15 тыс. м³ бетона уложено 14,6 тыс. м³ (97 процентов). Устанавливаются ограждения, демонтируются временные ледозащитные сооружения."
+   },
+   "en": {
+    "t": "Bolshoy Smolensky bascule bridge in St Petersburg to open in 2027",
+    "s": "The spans of the bridge under construction over the Neva were raised 40 times during the navigation season, and the mechanisms operated normally. Of the 15,000 m³ of concrete required, 14,600 m³ (97 percent) has been placed. Barriers are being installed and temporary ice-protection structures are being removed."
+   }
+  }
  },
  {
   "id": "d20261202-13",
@@ -3893,7 +4013,17 @@
   "summary": "Moskva kanali ustidagi ko‘prik Spiridovo–A-104–Dmitrov–MBK yo‘li rekonstruksiyasi doirasida qayta qurilib, hozir sinov va yuk tekshiruvlaridan o‘tmoqda. Ko‘prik shaharning ikki qismini bog‘lab, haydovchilarga 40 daqiqagacha vaqt tejaydi va 200 mingdan ortiq aholiga xizmat qiladi.",
   "source": "Radio 1",
   "url": "https://radio1.ru/news/podmoskove/otkrit-rabochee-dvizhenie-po-rogachyovskomu-mostu-planiruyut-v-seredine-dekabrya",
-  "createdAt": 1796216461632
+  "createdAt": 1796216461632,
+  "tr": {
+   "ru": {
+    "t": "Движение по реконструированному Рогачёвскому мосту в Дмитрове ожидается в середине декабря",
+    "s": "Мост через канал имени Москвы перестроен в рамках реконструкции дороги Спиридово–А-104–Дмитров–МБК и сейчас проходит испытания и проверку нагрузкой. Мост соединит две части города, сэкономит водителям до 40 минут и будет обслуживать более 200 тысяч жителей."
+   },
+   "en": {
+    "t": "Traffic expected on rebuilt Rogachyov bridge in Dmitrov in mid-December",
+    "s": "The bridge over the Moscow Canal was rebuilt as part of the reconstruction of the Spiridovo–A-104–Dmitrov–MBK road and is now undergoing testing and load checks. The bridge will link two parts of the town, save drivers up to 40 minutes and serve more than 200,000 residents."
+   }
+  }
  },
  {
   "id": "d20261202-14",
@@ -3905,7 +4035,17 @@
   "summary": "Nijniy Novgorod viloyatidagi Pavlovo shahrida Oka daryosi ustidagi pontonli ko‘prik 2-dekabrda daryoda muz paydo bo‘lgani sababli ajratildi. Bu haqda viloyat transport va avtomobil yo‘llari vazirligi xabar berdi. Ko‘prik yopiq paytida odamlarni parom tashiydi.",
   "source": "Nijegorodskaya pravda",
   "url": "https://pravda-nn.ru/news/naplavnoj-most-cherez-oku-v-pavlove-razvedut-2-dekabrya/",
-  "createdAt": 1796216461631
+  "createdAt": 1796216461631,
+  "tr": {
+   "ru": {
+    "t": "В Павлове наплавной мост через Оку закрыт на сезон из-за льда",
+    "s": "В городе Павлово Нижегородской области понтонный мост через Оку 2 декабря разведён из-за появления льда на реке. Об этом сообщило министерство транспорта и автомобильных дорог области. На время закрытия моста людей перевозит паром."
+   },
+   "en": {
+    "t": "Floating bridge over the Oka in Pavlovo closed for the season due to ice",
+    "s": "In Pavlovo, Nizhny Novgorod region, the pontoon bridge over the Oka river was disconnected on 2 December because ice had formed on the river. This was reported by the regional ministry of transport and highways. While the bridge is closed, people are carried by ferry."
+   }
+  }
  },
  {
   "id": "d20261202-15",
@@ -3917,7 +4057,17 @@
   "summary": "Noyabrda shahar ko‘chalaridan 25 ming m³ ga yaqin qor olib chiqilib, muzga qarshi 2 ming m³ dan ortiq qum-tuz aralashmasi sepildi. Oy 2014-yildan beri eng qorli noyabr bo‘ldi — yog‘in me’yordan ikki baravar ko‘p. Har kuni kamida 60 ta texnika va 40 ga yaqin ishchi ishga chiqmoqda.",
   "source": "AiF-Dalinform",
   "url": "https://hab.aif.ru/society/habarovskie-dorozhniki-vyvezli-25-tys-kubometrov-snega-no-raboty-eshchyo-mnogo",
-  "createdAt": 1796216461630
+  "createdAt": 1796216461630,
+  "tr": {
+   "ru": {
+    "t": "Хабаровские дорожники в ноябре вывезли 25 тысяч кубометров снега",
+    "s": "В ноябре с городских улиц вывезено около 25 тыс. м³ снега и распределено более 2 тыс. м³ противогололёдной песчано-солевой смеси. Месяц стал самым снежным ноябрём с 2014 года — осадков выпало вдвое больше нормы. Ежедневно на линию выходят не менее 60 единиц техники и около 40 рабочих."
+   },
+   "en": {
+    "t": "Khabarovsk road workers removed 25,000 cubic metres of snow in November",
+    "s": "In November, about 25,000 m³ of snow was removed from city streets and more than 2,000 m³ of anti-icing sand-salt mixture was spread. It was the snowiest November since 2014, with precipitation twice the norm. At least 60 machines and about 40 workers go out every day."
+   }
+  }
  },
  {
   "id": "d20261202-16",
@@ -3929,7 +4079,17 @@
   "summary": "CROW tarkibida 30 foizgacha asfalt granulyati bo‘lgan shag‘al-mastikali asfalt (SMA 8 va SMA 11) bo‘yicha yo‘riqnomani 2027-yil boshida e’lon qiladi. Hozirgi RAW standart qoidalari SMA da granulyat ishlatishga ruxsat bermaydi. Tenderlarda qaysi yo‘riqnoma qaysi qatlamga tegishli ekanini aniq ko‘rsatish tavsiya etiladi.",
   "source": "CROW",
   "url": "https://www.crow.nl/actueel/wma-en-sma-met-maximaal-30-asfaltgranulaat-dit-moet-je-weten/",
-  "createdAt": 1796216461629
+  "createdAt": 1796216461629,
+  "tr": {
+   "ru": {
+    "t": "CROW готовит новое руководство по ЩМА с содержанием до 30 процентов переработанного асфальта",
+    "s": "CROW опубликует в начале 2027 года руководство по щебёночно-мастичному асфальту (SMA 8 и SMA 11) с содержанием до 30 процентов асфальтового гранулята. Действующие стандартные правила RAW не допускают применение гранулята в ЩМА. В тендерах рекомендуется чётко указывать, какое руководство относится к какому слою."
+   },
+   "en": {
+    "t": "CROW preparing new guideline for SMA with up to 30 percent recycled asphalt",
+    "s": "CROW will publish a guideline in early 2027 for stone mastic asphalt (SMA 8 and SMA 11) containing up to 30 percent reclaimed asphalt granulate. The current RAW standard rules do not allow granulate to be used in SMA. Tenders are advised to state clearly which guideline applies to which layer."
+   }
+  }
  },
  {
   "id": "d20261202-17",
@@ -3941,7 +4101,17 @@
   "summary": "Trafikverket E4 Förbifart Stockholm loyihasining Hjulsta va Häggvik tutashmalari orasidagi birinchi bosqichi 6-dekabrda harakat uchun ochilishini tasdiqladi. Asosan tunnel orqali o‘tadigan aylanma yo‘l to‘liq 2030-yilda ishga tushadi. Ochilish marosimi tunnellardan birida o‘tkaziladi.",
   "source": "Trafikverket",
   "url": "https://via.tt.se/pressmeddelande/4664066/paminnelse-pressinbjudan-till-invigning-av-forsta-delen-av-e4-forbifart-stockholm?lang=sv",
-  "createdAt": 1796216461628
+  "createdAt": 1796216461628,
+  "tr": {
+   "ru": {
+    "t": "Первый участок обхода Стокгольма E4 откроется 6 декабря",
+    "s": "Trafikverket подтвердил, что первая очередь проекта E4 Förbifart Stockholm между развязками Hjulsta и Häggvik откроется для движения 6 декабря. Обход, проходящий в основном в тоннеле, будет полностью введён в эксплуатацию в 2030 году. Церемония открытия пройдёт в одном из тоннелей."
+   },
+   "en": {
+    "t": "First section of Stockholm's E4 bypass to open on 6 December",
+    "s": "Trafikverket confirmed that the first stage of the E4 Förbifart Stockholm project, between the Hjulsta and Häggvik interchanges, will open to traffic on 6 December. The bypass, which runs mostly in tunnel, will be fully in service in 2030. The opening ceremony will be held in one of the tunnels."
+   }
+  }
  },
  {
   "id": "d20261202-18",
@@ -3953,7 +4123,17 @@
   "summary": "1-aprel holatiga tarmoq uzunligi 26 001 km bo‘lib, A toifali yo‘llarning 84,3 foizi umuman yaxshi holatda. 2025–26 yillarda ta’mirlashga yo‘naltirilgan 98 359 ta nuqsondan 85 078 tasi bartaraf etildi. Yo‘l xarajatlari 4,8 foizga oshib 488 mln funtga yetdi, shundan 137 mln funt strukturaviy ta’mirga sarflandi.",
   "source": "Department for Infrastructure NI",
   "url": "https://infrastructure-ni.gov.uk/news/northern-ireland-road-network-and-condition-statistics-2025-26-report-has-been-published-today",
-  "createdAt": 1796216461627
+  "createdAt": 1796216461627,
+  "tr": {
+   "ru": {
+    "t": "Опубликована статистика 2025–26 по состоянию дорожной сети Северной Ирландии",
+    "s": "По состоянию на 1 апреля протяжённость сети составила 26 001 км, 84,3 процента дорог категории A находятся в целом в хорошем состоянии. В 2025–26 годах из 98 359 дефектов, направленных на ремонт, устранено 85 078. Расходы на дороги выросли на 4,8 процента до 488 млн фунтов, из них 137 млн фунтов израсходовано на структурный ремонт."
+   },
+   "en": {
+    "t": "Northern Ireland road network condition statistics for 2025–26 published",
+    "s": "As of 1 April the network was 26,001 km long, and 84.3 percent of A-class roads were in generally good condition. In 2025–26, 85,078 of the 98,359 defects referred for repair were fixed. Road spending rose by 4.8 percent to £488 million, of which £137 million went on structural maintenance."
+   }
+  }
  },
  {
   "id": "d20261202-19",
@@ -3965,7 +4145,17 @@
   "summary": "Yangi Janubiy Uelsdagi Nyu-Ingland avtomagistralining 8 km lik Singlton aylanma yo‘li 1-dekabrda ochildi; unda oltita ko‘prik bor, ulardan to‘rttasi Hunter daryosi toshqin tekisligi ustida. Yo‘l kuniga 15 minggacha transportni, shu jumladan 3700 ga yaqin og‘ir yuk mashinasini shahar markazidan chiqaradi. Loyihaga federal hukumat 560 mln, shtat 140 mln avstraliya dollari ajratgan.",
   "source": "CPG Click Petróleo e Gás",
   "url": "https://en.clickpetroleoegas.com.br/singleton-bypass-opens-hunter-floodplain-davila",
-  "createdAt": 1796216461626
+  "createdAt": 1796216461626,
+  "tr": {
+   "ru": {
+    "t": "Открыт для движения обход Синглтона стоимостью 700 млн долларов",
+    "s": "8-километровый обход Синглтона на автомагистрали Нью-Ингленд в Новом Южном Уэльсе открыт 1 декабря; на нём шесть мостов, четыре из которых — над поймой реки Хантер. Дорога выведет из центра города до 15 тысяч транспортных средств в сутки, в том числе около 3700 тяжёлых грузовиков. Федеральное правительство выделило на проект 560 млн, штат — 140 млн австралийских долларов."
+   },
+   "en": {
+    "t": "$700 million Singleton bypass opens to traffic",
+    "s": "The 8 km Singleton bypass on the New England Highway in New South Wales opened on 1 December; it has six bridges, four of them over the Hunter River floodplain. The road will take up to 15,000 vehicles a day, including about 3,700 heavy trucks, out of the town centre. The federal government contributed 560 million and the state 140 million Australian dollars to the project."
+   }
+  }
  },
  {
   "id": "d20261202-20",
@@ -3977,7 +4167,17 @@
   "summary": "Oliy yo‘l harakati kengashining 30-yig‘ilishida Kuwait Oil Company yo‘llardan qum uyumlarini olib tashlash ishlarining 30 foizi bajarilganini ma’lum qildi. Jamoat ishlari vazirligi mamlakat bo‘ylab yo‘l qurilishi va ta’miri loyihalari haqida axborot berdi. Yo‘l harakati muhandisligi bo‘limi munitsipalitet bilan transport tadqiqotlarini qanday tayyorlashini tushuntirdi.",
   "source": "Times Kuwait",
   "url": "https://timeskuwait.com/kuwait-stc-steps-up-road-safety-efforts-as-sand-removal-work-reaches-30-percent/",
-  "createdAt": 1796216461625
+  "createdAt": 1796216461625,
+  "tr": {
+   "ru": {
+    "t": "В Кувейте выполнено 30 процентов работ по очистке дорог от песчаных наносов",
+    "s": "На 30-м заседании Высшего совета по дорожному движению Kuwait Oil Company сообщила, что выполнено 30 процентов работ по удалению песчаных наносов с дорог. Министерство общественных работ проинформировало о проектах строительства и ремонта дорог по всей стране. Отдел организации дорожного движения разъяснил, как совместно с муниципалитетом готовит транспортные исследования."
+   },
+   "en": {
+    "t": "Kuwait completes 30 percent of work to clear sand drifts from roads",
+    "s": "At the 30th meeting of the Supreme Traffic Council, Kuwait Oil Company reported that 30 percent of the work to remove sand drifts from roads had been completed. The Ministry of Public Works briefed on road construction and repair projects across the country. The traffic engineering department explained how it prepares traffic studies together with the municipality."
+   }
+  }
  },
  {
   "id": "d20261202-21",
@@ -3989,7 +4189,17 @@
   "summary": "Toshkent davlat transport universiteti avtomobil yo‘llari muhandisligi fakultetining uchta kafedrasi Avtomobil yo‘llari qo‘mitasining ilmiy-amaliy markazida filial ochdi; haftasiga 800 ga yaqin talaba mashg‘ulot o‘tashi rejalashtirilgan. Talabalar yo‘l materiallarini sinash, geotexnik qidiruv, maxsus texnika va yo‘l holatini diagnostika qilish bo‘yicha amaliy va laboratoriya darslarini o‘tadi. Bu Prezidentning 27-noyabrdagi transport va logistika vakillari bilan uchrashuvida berilgan topshiriqlar ijrosi doirasida amalga oshirildi.",
   "source": "Edu.uz (gov.uz)",
   "url": "https://gov.uz/edu/news/view/254782",
-  "createdAt": 1796216461624
+  "createdAt": 1796216461624,
+  "tr": {
+   "ru": {
+    "t": "В научно-практическом центре Комитета автомобильных дорог начато дуальное обучение студентов ТГТрУ",
+    "s": "Три кафедры факультета инженерии автомобильных дорог Ташкентского государственного транспортного университета открыли филиал в научно-практическом центре Комитета автомобильных дорог; планируется, что еженедельно в нём будут заниматься около 800 студентов. Студенты проходят практические и лабораторные занятия по испытанию дорожных материалов, геотехническим изысканиям, специальной технике и диагностике состояния дорог. Это осуществлено в рамках исполнения поручений, данных Президентом на встрече с представителями транспорта и логистики 27 ноября."
+   },
+   "en": {
+    "t": "Dual education for TSTU students launched at Road Committee's research and practice centre",
+    "s": "Three departments of the Faculty of Highway Engineering of Tashkent State Transport University have opened a branch at the research and practice centre of the Committee for Roads; about 800 students are expected to train there each week. Students take practical and laboratory classes in testing road materials, geotechnical investigation, special machinery and road condition diagnostics. This was done as part of implementing instructions given by the President at a meeting with transport and logistics representatives on 27 November."
+   }
+  }
  },
  {
   "id": "d20261202-22",
@@ -4001,7 +4211,17 @@
   "summary": "Sirdaryo viloyatining Xovos tumanidagi 20V021 mahalliy ahamiyatdagi yo‘lda asfalt-beton qoplama yotqizish ishlari olib borilmoqda. Ishlarni Xovos tumani yo‘ldan foydalanish davlat muassasasi bajarmoqda. Maqsad — aholi uchun qulay va xavfsiz qatnovni ta’minlash.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90301",
-  "createdAt": 1796216461623
+  "createdAt": 1796216461623,
+  "tr": {
+   "ru": {
+    "t": "В Хавастском районе укладывается асфальтобетон на местной дороге 20V021",
+    "s": "На дороге местного значения 20V021 в Хавастском районе Сырдарьинской области ведутся работы по укладке асфальтобетонного покрытия. Работы выполняет государственное учреждение по эксплуатации дорог Хавастского района. Цель — обеспечить удобный и безопасный проезд для населения."
+   },
+   "en": {
+    "t": "Asphalt concrete being laid on local road 20V021 in Khavast district",
+    "s": "Works to lay asphalt concrete surfacing are under way on local road 20V021 in Khavast district, Syrdarya region. The works are carried out by the Khavast district state road maintenance institution. The aim is to provide convenient and safe travel for residents."
+   }
+  }
  },
  {
   "id": "d20261202-23",
@@ -4013,7 +4233,17 @@
   "summary": "Poxvistnevo–Klyavlino yo‘lida eski ko‘prik yonida yangi ko‘prikning qoziqlarini quyish boshlandi. Yangi ko‘prik ochilgach, eskisi kapital ta’mirlanadi; 2028-yilga borib har biri bir yo‘nalishda ikki qatorli harakatni ta’minlaydi. Ish davomida harakat navbatma-navbat bitta qatordan o‘tkazilmoqda.",
   "source": "NIA Samara",
   "url": "https://www.niasam.ru/stroitel_stvo/nachalas-zalivka-svaj-novogo-mosta-cherez-bolshoj-kinel-286447.html",
-  "createdAt": 1796216461622
+  "createdAt": 1796216461622,
+  "tr": {
+   "ru": {
+    "t": "В Самарской области строится новый 138,6-метровый мост через реку Большой Кинель",
+    "s": "На дороге Похвистнево–Клявлино рядом со старым мостом начато устройство свай нового моста. После открытия нового моста старый будет капитально отремонтирован; к 2028 году каждый из них обеспечит двухполосное движение в одном направлении. На время работ движение организовано поочерёдно по одной полосе."
+   },
+   "en": {
+    "t": "New 138.6-metre bridge being built over the Bolshoy Kinel river in Samara region",
+    "s": "On the Pokhvistnevo–Klyavlino road, casting of piles for a new bridge has begun next to the old one. Once the new bridge opens, the old one will undergo major repair; by 2028 each will carry two lanes of traffic in one direction. During the works, traffic is being run alternately in a single lane."
+   }
+  }
  },
  {
   "id": "d20261202-24",
@@ -4025,7 +4255,17 @@
   "summary": "Dimovo yaqinidagi ko‘prik “Hayot uchun infratuzilma” milliy loyihasi doirasida kapital ta’mirdan chiqdi. Oraliq qurilmaning yuk ko‘tarish qobiliyati tiklanib, zamonaviy to‘siqlar, drenaj va mahalliy tozalash inshootlari qurildi. Borodinskoye–Zalesye yo‘lining 400 metrlik qismi ham me’yorga keltirildi.",
   "source": "Portal Severo-Zapada",
   "url": "https://allnw.ru/2026/12/01/dorozhniki-zakonchili-kapremont-mosta-cherez-reku-lugovuyu-v-vyborgskom-rajone/",
-  "createdAt": 1796216461621
+  "createdAt": 1796216461621,
+  "tr": {
+   "ru": {
+    "t": "В Выборгском районе Ленинградской области отремонтирован аварийный мост через реку Луговая",
+    "s": "Мост у Дымово вышел из капитального ремонта в рамках национального проекта «Инфраструктура для жизни». Восстановлена грузоподъёмность пролётного строения, устроены современные ограждения, водоотвод и локальные очистные сооружения. Также приведён в нормативное состояние 400-метровый участок дороги Бородинское–Залесье."
+   },
+   "en": {
+    "t": "Hazardous bridge over the Lugovaya river repaired in Vyborg district, Leningrad region",
+    "s": "The bridge near Dymovo has come out of major repair under the “Infrastructure for Life” national project. The load-bearing capacity of the span was restored, and modern barriers, drainage and local treatment facilities were built. A 400-metre section of the Borodinskoye–Zalesye road was also brought up to standard."
+   }
+  }
  },
  {
   "id": "d20261202-25",
@@ -4037,7 +4277,17 @@
   "summary": "60 yildan oshgan mavjud ko‘prikning 20–40 yillik xizmat muddati qolgan. Tadqiqotda hozirgi ko‘prikdan shimoldagi ikki joyda turli balandlik va kenglikdagi variantlar ko‘rib chiqilgan, barchasi eng og‘ir transportga mo‘ljallangan. Qo‘shimcha tahlil va yo‘l rejasi jarayonidan so‘ng yangi ko‘prik 20–30 yilda qurib bitkazilishi mumkin.",
   "source": "Trafikverket",
   "url": "https://via.tt.se/pressmeddelande/4663456/trafikverket-utreder-forutsattningar-for-alnobrons-framtid?publisherId=44450&lang=sv",
-  "createdAt": 1796216461620
+  "createdAt": 1796216461620,
+  "tr": {
+   "ru": {
+    "t": "Trafikverket изучил варианты нового моста на остров Альнё в Сундсвалле",
+    "s": "Оставшийся срок службы существующего моста, которому более 60 лет, составляет 20–40 лет. В исследовании рассмотрены варианты разной высоты и ширины в двух местах к северу от нынешнего моста, все рассчитаны на самый тяжёлый транспорт. После дополнительного анализа и разработки дорожного плана новый мост может быть построен через 20–30 лет."
+   },
+   "en": {
+    "t": "Trafikverket studies options for a new bridge to Alnö island in Sundsvall",
+    "s": "The existing bridge, more than 60 years old, has 20–40 years of service life remaining. The study considered options of different heights and widths at two locations north of the current bridge, all designed for the heaviest traffic. After further analysis and the road plan process, a new bridge could be completed in 20–30 years."
+   }
+  }
  },
  {
   "id": "d20261202-26",
@@ -4049,7 +4299,17 @@
   "summary": "Greenfield va Higley yo‘llarini bog‘lovchi 0,85 milyalik yo‘lak ikki yillik qurilishdan so‘ng 1-dekabrda ochildi. Unda kanal, toshqin kanali, havza va Queen Creek soyligi ustidan to‘rtta ko‘prik hamda ikkita piyodalar ko‘prigi bor. Loyiha asosan saylovchilar ma’qullagan transport obligatsiyalari hisobidan moliyalashtirilgan.",
   "source": "AZFamily",
   "url": "https://www.azfamily.com/2026/12/01/gilberts-ocotillo-bridge-opens-offering-faster-route-firefighters/",
-  "createdAt": 1796216461619
+  "createdAt": 1796216461619,
+  "tr": {
+   "ru": {
+    "t": "В Гилберте (Аризона) открыт мост Окотилло стоимостью 112 млн долларов",
+    "s": "Коридор длиной 0,85 мили, соединяющий дороги Greenfield и Higley, открыт 1 декабря после двух лет строительства. В нём четыре моста — через канал, паводковый канал, бассейн и ручей Queen Creek, а также два пешеходных моста. Проект финансировался в основном за счёт одобренных избирателями транспортных облигаций."
+   },
+   "en": {
+    "t": "$112 million Ocotillo bridge opens in Gilbert, Arizona",
+    "s": "The 0.85-mile corridor linking Greenfield and Higley roads opened on 1 December after two years of construction. It has four bridges over a canal, a flood channel, a basin and Queen Creek, as well as two pedestrian bridges. The project was funded mainly by voter-approved transportation bonds."
+   }
+  }
  },
  {
   "id": "d20261202-27",
@@ -4061,7 +4321,17 @@
   "summary": "CDOT 3–5 va 7–11-dekabr kunlari tunda I-70 ning sharqqa yo‘nalishini US 6 tutashmasida yopadi: yangi ko‘prik ustuni ustidagi katta qolipni ko‘chirish kerak. 905 mln dollarlik loyiha 1959-yilda qurilgan, holati nosoz deb baholangan ko‘prikni almashtiradi va g‘arbga uchinchi pullik ekspress qator qo‘shadi. Butun loyiha 2029-yilda tugaydi.",
   "source": "Denver Gazette",
   "url": "https://denvergazette.com/2026/12/01/overnight-eastbound-i-70-closures-set-for-floyd-hill-bridge-work",
-  "createdAt": 1796216461618
+  "createdAt": 1796216461618,
+  "tr": {
+   "ru": {
+    "t": "В Колорадо I-70 будет закрываться ночью для работ на мосту Floyd Hill",
+    "s": "CDOT 3–5 и 7–11 декабря ночью закроет восточное направление I-70 на развязке с US 6: необходимо переместить большую опалубку над опорой нового моста. Проект стоимостью 905 млн долларов заменит мост 1959 года постройки, состояние которого оценено как неудовлетворительное, и добавит третью платную экспресс-полосу в западном направлении. Весь проект завершится в 2029 году."
+   },
+   "en": {
+    "t": "I-70 in Colorado to close at night for Floyd Hill bridge work",
+    "s": "On 3–5 and 7–11 December, CDOT will close eastbound I-70 at night at the US 6 interchange to move a large formwork over a new bridge pier. The $905 million project will replace a bridge built in 1959 and rated in poor condition, and will add a third westbound tolled express lane. The whole project will be completed in 2029."
+   }
+  }
  },
  {
   "id": "d20261202-28",
@@ -4073,7 +4343,17 @@
   "summary": "Joplin shimolidagi ko‘prikda qatnov qismi va to‘siqlar almashtirilib, konstruktiv ta’mir qilindi va po‘lat to‘sinlar bo‘yaldi. Bu 3,2 mln dollarlik loyihadagi 1970-yillarda qurilgan uchta ko‘prikning oxirgisi. Route 43 ko‘priklaridan kuniga 3000 dan ortiq transport o‘tadi.",
   "source": "Newstalk KZRG",
   "url": "https://www.newstalkkzrg.com/2026/12/01/route-43spring-river-bridge-open-to-traffic-after-rehab-project/",
-  "createdAt": 1796216461617
+  "createdAt": 1796216461617,
+  "tr": {
+   "ru": {
+    "t": "В Миссури после реконструкции открыт мост Route 43 через реку Спринг",
+    "s": "На мосту к северу от Джоплина заменены проезжая часть и ограждения, выполнен конструктивный ремонт и окрашены стальные балки. Это последний из трёх мостов 1970-х годов постройки в проекте стоимостью 3,2 млн долларов. По мостам Route 43 ежедневно проходит более 3000 транспортных средств."
+   },
+   "en": {
+    "t": "Route 43 bridge over the Spring River in Missouri reopens after rehabilitation",
+    "s": "On the bridge north of Joplin, the deck and barriers were replaced, structural repairs were made and the steel girders were painted. It is the last of three bridges built in the 1970s in the $3.2 million project. More than 3,000 vehicles a day cross the Route 43 bridges."
+   }
+  }
  },
  {
   "id": "d20261202-29",
@@ -4085,7 +4365,17 @@
   "summary": "Iowa DOT 9-dekabr kuni 9:00 dan 12:00 gacha Polk-Siti yaqinidagi Iowa 415 yo‘lini Mile Long ko‘prigida yopadi. Bu vaqtda ko‘prikka yo‘l ob-havo stansiyasi o‘rnatiladi. Ish zonasida harakat qoidalarini buzganlik uchun jarimalar kamida ikki baravar oshirilishi eslatildi.",
   "source": "Iowa DOT",
   "url": "https://iowadot.gov/news/2026-12-01/daytime-road-closure-iowa-415-and-mile-long-bridge-near-polk-city-scheduled-dec-9",
-  "createdAt": 1796216461616
+  "createdAt": 1796216461616,
+  "tr": {
+   "ru": {
+    "t": "В Айове на мосту Mile Long установят дорожную метеостанцию",
+    "s": "Iowa DOT 9 декабря с 9:00 до 12:00 закроет дорогу Iowa 415 на мосту Mile Long у Полк-Сити. В это время на мосту будет установлена дорожная метеостанция. Напоминается, что штрафы за нарушение правил движения в зоне работ увеличиваются как минимум вдвое."
+   },
+   "en": {
+    "t": "Road weather station to be installed on Iowa's Mile Long Bridge",
+    "s": "Iowa DOT will close Iowa 415 at the Mile Long Bridge near Polk City on 9 December from 9:00 to 12:00. During this time a road weather station will be installed on the bridge. Drivers were reminded that fines for traffic violations in work zones are at least doubled."
+   }
+  }
  },
  {
   "id": "d20261202-30",
@@ -4097,6 +4387,16 @@
   "summary": "1-dekabrdan ikki o‘qli avtomobil SunPass orqali 2 dollar o‘rniga 3,25 dollar, raqam bo‘yicha hisob bilan 6,50 dollar to‘laydi. Yo‘l haqi ikki yo‘nalishda olinadi, besh o‘qli yuk mashinalari uchun 24,25 dollar. Bay Harbor Islands aholisi uchun yillik abonement 200 dollar.",
   "source": "CiberCuba",
   "url": "https://en.cibercuba.com/noticias/2026-12-01-u1-e208933-s27061-nid347125-sube-precio-peaje-miami-dade-este-1-diciembre-cuanto",
-  "createdAt": 1796216461615
+  "createdAt": 1796216461615,
+  "tr": {
+   "ru": {
+    "t": "На мосту Shepard Broad Causeway в Майами повышена плата за проезд",
+    "s": "С 1 декабря двухосный автомобиль платит через SunPass 3,25 доллара вместо 2 долларов, при оплате по номерному знаку — 6,50 доллара. Плата взимается в обоих направлениях, для пятиосных грузовиков — 24,25 доллара. Годовой абонемент для жителей Bay Harbor Islands стоит 200 долларов."
+   },
+   "en": {
+    "t": "Toll raised on Miami's Shepard Broad Causeway bridge",
+    "s": "From 1 December, a two-axle vehicle pays $3.25 instead of $2 via SunPass, and $6.50 with toll-by-plate. The toll is charged in both directions, and $24.25 for five-axle trucks. An annual pass for Bay Harbor Islands residents costs $200."
+   }
+  }
  }
 ]
