@@ -28449,5 +28449,565 @@
   "fileSize": 0,
   "createdAt": 1796304488094,
   "updatedAt": 1796304488094
+ },
+ {
+  "id": "a20261203-68",
+  "ident": "YR-20261203-68",
+  "title": "Model Flexible Pavement Design on Reinforced Expansive Soil Subgrade",
+  "authors": [
+   "Badana Govinda Rajulu"
+  ],
+  "org": "International Research Journal of Management Science and Technology",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nobikr yo‘l to‘shamasi",
+   "bo‘kuvchi gruntlar",
+   "yo‘l poyini armaturalash",
+   "tolalar",
+   "geosintetika"
+  ],
+  "abs": "Article on designing a model flexible pavement on a reinforced expansive (black cotton) soil subgrade. Expansive soils undergo large volume changes with moisture (shrinkage and swelling), causing cracking and compressibility problems; the work reviews stabilisation with cement, bitumen, rice husk ash and industrial or agricultural wastes and focuses on reinforcement with plastic wastes, fibres (Recron, steel, glass, natural, polypropylene) and geosynthetics. Source: academia.edu.",
+  "link": "https://www.academia.edu/96103546/MODEL_FLEXIBLE_PAVEMENT_DESIGN_ON_REINFORCED_EXPANSIVE_SOIL_SUBGRADE_BADANA_GOVINDA_RAJULU",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Armaturalangan bo‘kuvchi grunt asosda nobikr yo‘l to‘shamasini loyihalash modeli",
+    "ab": "Armaturalangan bo‘kuvchi («qora paxta») grunt asosda nobikr yo‘l to‘shamasi modelini loyihalash bo‘yicha maqola. Bo‘kuvchi gruntlar namlik o‘zgarganda hajmini katta o‘zgartiradi (kirishish va bo‘kish), bu yorilish va siqiluvchanlik muammolarini keltirib chiqaradi; ishda sement, bitum, guruch qobig‘i kuli va sanoat yoki qishloq xo‘jaligi chiqindilari bilan mustahkamlash ko‘rib chiqilib, asosiy e’tibor plastik chiqindilar, tolalar (Recron, po‘lat, shisha, tabiiy, polipropilen) va geosintetika bilan armaturalashga qaratilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Модель проектирования нежёсткой дорожной одежды на армированном набухающем грунтовом основании",
+    "ab": "Статья о проектировании модели нежёсткой дорожной одежды на армированном набухающем («чёрном хлопковом») грунтовом основании. Набухающие грунты сильно меняют объём при изменении влажности (усадка и набухание), что вызывает трещины и проблемы сжимаемости; рассмотрена стабилизация цементом, битумом, золой рисовой шелухи и отходами, основное внимание — армированию пластиковыми отходами, фиброй (Recron, стальной, стеклянной, природной, полипропиленовой) и геосинтетиками. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696407,
+  "updatedAt": 1796304696407
+ },
+ {
+  "id": "a20261203-69",
+  "ident": "YR-20261203-69",
+  "title": "A Review: Investigation and Evaluation of Polypropylene Fibers for Strengthening Weak Pavement Subgrade",
+  "authors": [
+   "Abhishek Goswami"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "polipropilen tola",
+   "yo‘l poyi",
+   "grunt mustahkamlash",
+   "siqilishdagi mustahkamlik",
+   "optimal miqdor"
+  ],
+  "abs": "Study of reinforcing weak pavement subgrade soil with polypropylene fibre at varying percentages by mass. Basic soil properties were determined and unconfined compression tests were used to assess the effect of fibres on strength and to find the optimum fibre dosage. Source: academia.edu.",
+  "link": "https://www.academia.edu/87626672/A_Review_Investigation_and_Evaluation_of_Polypropylene_Fibers_for_Strengthening_Weak_Pavement_Subgrade",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sharh: zaif yo‘l poyini mustahkamlash uchun polipropilen tolalarini tadqiq etish va baholash",
+    "ab": "Zaif yo‘l poyi gruntini massa bo‘yicha turli foizdagi polipropilen tola bilan armaturalash tadqiqoti. Gruntning asosiy xususiyatlari aniqlangan, tolalarning mustahkamlikka ta’sirini baholash va optimal tola miqdorini topish uchun erkin siqilish sinovlari o‘tkazilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Обзор: исследование и оценка полипропиленовой фибры для усиления слабого грунтового основания дорожной одежды",
+    "ab": "Исследование армирования слабого грунта земляного полотна полипропиленовой фиброй разного процентного содержания по массе. Определены основные свойства грунта, испытания на одноосное сжатие проведены для оценки влияния фибры на прочность и подбора оптимальной дозировки. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696408,
+  "updatedAt": 1796304696408
+ },
+ {
+  "id": "a20261203-70",
+  "ident": "YR-20261203-70",
+  "title": "Designing of Flexible Pavement by using Geosynthetic Material (Cotton Fiber)",
+  "authors": [
+   "GRD Journals"
+  ],
+  "org": "GRD Journals",
+  "cat": "article",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nobikr yo‘l to‘shamasi",
+   "paxta tolasi",
+   "CBR",
+   "grunt mustahkamlash",
+   "geosintetika"
+  ],
+  "abs": "Article on stabilising red soil with cotton fibres to design a flexible pavement. Adding cotton fibres increased the CBR value substantially and allows a thinner pavement layer, reducing cost; the liquid and plastic limits decreased and the shrinkage limit increased with fibre content, maximum dry density increased up to 0.75% fibre and then decreased, and shear strength decreased. The liquid limit of the untreated soil was 36.6%. Source: academia.edu.",
+  "link": "https://www.academia.edu/45461702/Designing_of_Flexible_Pavement_by_using_Geosynthetic_Material_Cotton_Fiber",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Geosintetik material (paxta tolasi) yordamida nobikr yo‘l to‘shamasini loyihalash",
+    "ab": "Nobikr yo‘l to‘shamasini loyihalash uchun qizil gruntni paxta tolasi bilan mustahkamlash bo‘yicha maqola. Paxta tolasi qo‘shilganda CBR qiymati sezilarli oshgan, to‘shama qatlami yupqalashib, narx kamaygan; tola ortishi bilan oquvchanlik va plastiklik chegaralari kamaygan, kirishish chegarasi oshgan, eng katta quruq zichlik 0,75% tolagacha oshib, keyin kamaygan, siljishga qarshilik pasaygan. Ishlov berilmagan gruntning oquvchanlik chegarasi 36,6%. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Проектирование нежёсткой дорожной одежды с применением геосинтетического материала (хлопковой фибры)",
+    "ab": "Статья о стабилизации красного грунта хлопковой фиброй для проектирования нежёсткой дорожной одежды. Добавка хлопковой фибры значительно повысила CBR, позволяя уменьшить толщину слоя и стоимость; с ростом содержания фибры пределы текучести и пластичности снизились, предел усадки вырос, максимальная плотность росла до 0,75% фибры, затем снижалась, сопротивление сдвигу уменьшилось. Предел текучести исходного грунта — 36,6%. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696409,
+  "updatedAt": 1796304696409
+ },
+ {
+  "id": "a20261203-71",
+  "ident": "YR-20261203-71",
+  "title": "Stabilization of Expansive Soils Using Polypropylene Fiber",
+  "authors": [
+   "Civil Engineering Journal"
+  ],
+  "org": "Civil Engineering Journal",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bo‘kuvchi gruntlar",
+   "polipropilen tola",
+   "bo‘kish",
+   "namlanish-qurish sikllari",
+   "grunt mustahkamlash"
+  ],
+  "abs": "Journal article on reducing swelling of expansive soil with polypropylene fibre (0.5, 1 and 2% of dry soil weight). The soil was prepared from 80% Ca-bentonite and 20% sand from Karbala; unconfined compression, one-dimensional consolidation, swelling and swell-shrink cycle tests (in a modified oedometer) were made. More fibre reduced swelling and increased unconfined strength; with 2% fibre the swell-shrink improvement factor exceeded 57%. Source: academia.edu.",
+  "link": "https://www.academia.edu/144096465/Stabilization_of_Expansive_Soils_Using_Polypropylene_Fiber",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bo‘kuvchi gruntlarni polipropilen tola bilan mustahkamlash",
+    "ab": "Bo‘kuvchi grunt bo‘kishini polipropilen tola (quruq grunt massasining 0,5, 1 va 2%) bilan kamaytirish bo‘yicha jurnal maqolasi. Grunt 80% Ca-bentonit va Karbaladan olingan 20% qumdan tayyorlangan; erkin siqilish, bir o‘lchamli konsolidatsiya, bo‘kish va (takomillashtirilgan odometrda) bo‘kish-kirishish sikllari sinovlari o‘tkazilgan. Tola ko‘payishi bo‘kishni kamaytirib, mustahkamlikni oshirgan; 2% tolada bo‘kish-kirishish bo‘yicha yaxshilanish koeffitsiyenti 57% dan oshgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Стабилизация набухающих грунтов полипропиленовой фиброй",
+    "ab": "Журнальная статья о снижении набухания набухающего грунта полипропиленовой фиброй (0,5, 1 и 2% массы сухого грунта). Грунт приготовлен из 80% Ca-бентонита и 20% песка из Кербелы; выполнены испытания на одноосное сжатие, компрессию, набухание и циклы набухания-усадки (в модифицированном одометре). Увеличение фибры снижало набухание и повышало прочность; при 2% фибры коэффициент улучшения по набуханию-усадке превысил 57%. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696410,
+  "updatedAt": 1796304696410
+ },
+ {
+  "id": "a20261203-72",
+  "ident": "YR-20261203-72",
+  "title": "An Experimental Research on Stabilization of Black Cotton Soil using Granite Dust and Glass Fiber",
+  "authors": [
+   "Athipathy M."
+  ],
+  "org": "International Journal of Water Sciences (academia.edu)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bo‘kuvchi gruntlar",
+   "granit changi",
+   "shisha tola",
+   "grunt mustahkamlash",
+   "qora paxta grunti"
+  ],
+  "abs": "Experimental study on stabilising black cotton (expansive) soil with granite dust (10–30%) and glass fibre (1–5%) as cheaper alternatives to cement and lime. Adding 25% granite dust and 4% glass fibre significantly improved the geotechnical properties of the soil. Source: academia.edu.",
+  "link": "https://www.academia.edu/86943317/An_Experimental_Research_on_Stabilization_of_Black_Cotton_soil_using_Granite_dust_and_Glass_fiber",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Granit changi va shisha tola bilan «qora paxta» gruntini mustahkamlash bo‘yicha tajriba tadqiqoti",
+    "ab": "Sement va ohakka arzonroq muqobil sifatida granit changi (10–30%) va shisha tola (1–5%) bilan «qora paxta» (bo‘kuvchi) gruntini mustahkamlash bo‘yicha tajriba tadqiqoti. 25% granit changi va 4% shisha tola qo‘shilganda gruntning geotexnik xususiyatlari sezilarli yaxshilangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Экспериментальное исследование стабилизации «чёрного хлопкового» грунта гранитной пылью и стекловолокном",
+    "ab": "Экспериментальное исследование стабилизации набухающего «чёрного хлопкового» грунта гранитной пылью (10–30%) и стекловолокном (1–5%) как более дешёвой альтернативой цементу и извести. Добавка 25% гранитной пыли и 4% стекловолокна значительно улучшила геотехнические свойства грунта. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696411,
+  "updatedAt": 1796304696411
+ },
+ {
+  "id": "a20261203-73",
+  "ident": "YR-20261203-73",
+  "title": "Effect of Lignosulfonate on Compaction and Strength Characteristics of Clayey Soil",
+  "authors": [
+   "Geethu Vijayan"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "lignosulfonat",
+   "loy grunt",
+   "zichlash",
+   "yo‘l poyi",
+   "grunt mustahkamlash"
+  ],
+  "abs": "Article analysing the compaction and shear strength of clayey soil stabilised with lignosulfonate, a lignin-based polymeric by-product of the wood and paper industry. Stabilisation can raise shear strength and control shrink-swell behaviour, improving the bearing capacity of subgrades supporting pavements and foundations. Source: academia.edu.",
+  "link": "https://www.academia.edu/85950258/Effect_of_Lignosulfonate_on_Compaction_and_Strength_Characteristics_of_Clayey_Soil",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Lignosulfonatning loy grunt zichlanishi va mustahkamligiga ta’siri",
+    "ab": "Yog‘och va qog‘oz sanoatining lignin asosidagi polimer qo‘shimcha mahsuloti — lignosulfonat bilan mustahkamlangan loy gruntning zichlanishi va siljishga qarshiligini tahlil qilgan maqola. Mustahkamlash siljishga qarshilikni oshirib, bo‘kish-kirishishni boshqaradi va yo‘l to‘shamasi hamda poydevorlar ostidagi asosning yuk ko‘tarish qobiliyatini yaxshilaydi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние лигносульфоната на уплотняемость и прочность глинистого грунта",
+    "ab": "Статья об уплотняемости и сопротивлении сдвигу глинистого грунта, стабилизированного лигносульфонатом — полимерным побочным продуктом деревообрабатывающей и бумажной промышленности. Стабилизация повышает сопротивление сдвигу и ограничивает набухание-усадку, улучшая несущую способность основания дорожных одежд и фундаментов. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696412,
+  "updatedAt": 1796304696412
+ },
+ {
+  "id": "a20261203-74",
+  "ident": "YR-20261203-74",
+  "title": "Effect of Compaction Characteristics of Stabilized Soil Using Stone Dust and Concrete Waste",
+  "authors": [
+   "Bakya Lakshmi"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tosh changi",
+   "beton chiqindilari",
+   "zichlash",
+   "Proktor sinovi",
+   "grunt mustahkamlash"
+  ],
+  "abs": "Study of stabilising clay soil from Mamallapuram (Kanchipuram district) with stone dust and concrete waste passing a 600 μm sieve, in ratios 1:1, 1:2, 2:1, 1:3 and 3:1. Compaction was determined by the standard Proctor test and the same ratios were used in unconfined compressive strength tests to identify the best combination; stone dust improved the clay properties. Source: academia.edu.",
+  "link": "https://www.academia.edu/72975447/Effect_of_Compaction_Characteristics_of_Stabilized_Soil_Using_Stone_Dust_and_Concrete_Waste",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tosh changi va beton chiqindilari bilan mustahkamlangan gruntning zichlanish xususiyatlari",
+    "ab": "Mamallapuram (Kanchipuram tumani) loy gruntini 600 mkm elakdan o‘tgan tosh changi va beton chiqindilari bilan 1:1, 1:2, 2:1, 1:3 va 3:1 nisbatlarda mustahkamlash tadqiqoti. Zichlanish standart Proktor sinovi bilan aniqlangan, eng yaxshi nisbatni topish uchun shu nisbatlarda erkin siqilish sinovlari o‘tkazilgan; tosh changi loy xususiyatlarini yaxshilagan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Уплотняемость грунта, стабилизированного каменной пылью и бетонными отходами",
+    "ab": "Исследование стабилизации глинистого грунта из Мамаллапурама (округ Канчипурам) каменной пылью и бетонными отходами крупностью менее 600 мкм в соотношениях 1:1, 1:2, 2:1, 1:3 и 3:1. Уплотняемость определена стандартным методом Проктора, при тех же соотношениях проведены испытания на одноосное сжатие для выбора лучшего состава; каменная пыль улучшила свойства глины. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696413,
+  "updatedAt": 1796304696413
+ },
+ {
+  "id": "a20261203-75",
+  "ident": "YR-20261203-75",
+  "title": "Minimum geotechnical requirements for traditional and singular bridges foundations design: Chacao Suspension Bridge",
+  "authors": [
+   "Matias Valenzuela"
+  ],
+  "org": "Revista de la Construcción",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik poydevorlari",
+   "geotexnik qidiruv",
+   "osma ko‘prik",
+   "Chili",
+   "Chacao"
+  ],
+  "abs": "Journal article analysing criteria and minimum geotechnical investigation requirements for designing foundations of traditional and long-span bridges in Chile, drawing on international and national experience. The case study is the Chacao Bridge, a multi-span suspension bridge with main spans of 1,055 m and 1,155 m under construction in southern Chile; a summary of minimum geotechnical requirements is proposed. Source: academia.edu.",
+  "link": "https://www.academia.edu/70732760/Minimum_geotechnical_requirements_for_traditional_and_singular_bridges_foundations_design_Chacao_Suspension_Bridge",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "An’anaviy va noyob ko‘priklar poydevorini loyihalash uchun minimal geotexnik talablar: Chacao osma ko‘prigi",
+    "ab": "Xalqaro va milliy tajribaga tayanib, Chilida an’anaviy va katta oraliqli ko‘priklar poydevorini loyihalash uchun geotexnik qidiruv mezonlari va minimal talablarini tahlil qilgan jurnal maqolasi. Misol — Chili janubida qurilayotgan, asosiy oraliqlari 1055 m va 1155 m bo‘lgan ko‘p oraliqli Chacao osma ko‘prigi; minimal geotexnik talablar umumlashmasi taklif etilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Минимальные геотехнические требования к проектированию фундаментов традиционных и уникальных мостов: висячий мост Чакао",
+    "ab": "Журнальная статья с анализом критериев и минимальных требований к инженерно-геологическим изысканиям для фундаментов традиционных и большепролётных мостов Чили с учётом международного и национального опыта. Пример — строящийся на юге Чили многопролётный висячий мост Чакао с главными пролётами 1055 м и 1155 м; предложен перечень минимальных геотехнических требований. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696414,
+  "updatedAt": 1796304696414
+ },
+ {
+  "id": "a20261203-76",
+  "ident": "YR-20261203-76",
+  "title": "Comparative Analysis of Kazakhstani and European Approaches for the Design of Shallow Foundations",
+  "authors": [
+   "Askar Zhussupbekov"
+  ],
+  "org": "Applied Sciences",
+  "cat": "article",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sayoz poydevorlar",
+   "Eurocode 7",
+   "Qozog‘iston me’yorlari",
+   "yuk ko‘tarish qobiliyati",
+   "cho‘kish"
+  ],
+  "abs": "Journal article comparing shallow foundation design in Nur-Sultan (Kazakhstan) under SP RK 5.01-102-2013 “Foundations of buildings and structures” and Eurocode 7. Bearing capacity and elastic settlement of pad and strip foundations were calculated by both approaches; results were relatively comparable, but the European approach gave higher bearing capacity and settlement values. Source: academia.edu.",
+  "link": "https://www.academia.edu/65444470/Comparative_Analysis_of_Kazakhstani_and_European_Approaches_for_the_Design_of_Shallow_Foundations",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sayoz poydevorlarni loyihalashda Qozog‘iston va Yevropa yondashuvlarining qiyosiy tahlili",
+    "ab": "Nur-Sulton (Qozog‘iston) shahrida sayoz poydevorlarni SP RK 5.01-102-2013 «Bino va inshootlar poydevorlari» hamda Eurocode 7 bo‘yicha loyihalashni solishtirgan jurnal maqolasi. Ustunli va tasmali poydevorlarning yuk ko‘tarish qobiliyati va elastik cho‘kishi ikki yondashuvda hisoblangan; natijalar nisbatan yaqin, lekin Yevropa yondashuvi yuk ko‘tarish qobiliyati va cho‘kishning yuqoriroq qiymatlarini bergan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Сравнительный анализ казахстанского и европейского подходов к проектированию фундаментов мелкого заложения",
+    "ab": "Журнальная статья, сравнивающая проектирование фундаментов мелкого заложения в Нур-Султане (Казахстан) по СП РК 5.01-102-2013 «Основания зданий и сооружений» и Еврокоду 7. Несущая способность и упругая осадка столбчатых и ленточных фундаментов рассчитаны по обоим подходам; результаты сопоставимы, но европейский подход дал более высокие значения несущей способности и осадки. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696415,
+  "updatedAt": 1796304696415
+ },
+ {
+  "id": "a20261203-77",
+  "ident": "YR-20261203-77",
+  "title": "Estimation of the Large Diameter Bored Pile Ultimate Capacity Using Different Design Methods: Assessment Study",
+  "authors": [
+   "M. Ezzat Al-Atroush"
+  ],
+  "org": "Conference paper",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "burg‘ulab to‘ldiriladigan qoziqlar",
+   "qoziq sinovlari",
+   "yuk ko‘tarish qobiliyati",
+   "katta diametr",
+   "cho‘kish"
+  ],
+  "abs": "Conference paper using two well-instrumented load tests on large-diameter bored piles to assess predictions of ultimate capacity by three settlement- and capacity-based methods. A short pile (1.3 m diameter, 9.50 m long) in stiff clay was loaded to failure; a long pile (1.00 m diameter, 34.00 m long) in multi-layered soil was loaded to three times its working load in three cycles without apparent failure. Predicted capacities differed significantly from field measurements. Source: academia.edu.",
+  "link": "https://www.academia.edu/82939579/Estimation_of_the_Large_Diameter_Bored_Pile_Ultimate_Capacity_Using_Different_Design_Methods_Assessment_Study",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli loyihalash usullari bilan katta diametrli burg‘ulab to‘ldiriladigan qoziqning chegaraviy yuk ko‘tarish qobiliyatini baholash",
+    "ab": "Katta diametrli burg‘ulab to‘ldiriladigan qoziqlarda o‘tkazilgan ikki asbobli statik sinov natijalari bo‘yicha uchta usul bilan chegaraviy yuk ko‘tarish qobiliyati bashoratini baholagan konferensiya maqolasi. Qattiq loyda qisqa qoziq (diametri 1,3 m, uzunligi 9,50 m) buzilguncha yuklangan; ko‘p qatlamli gruntdagi uzun qoziq (diametri 1,00 m, uzunligi 34,00 m) uch siklda ishchi yukidan uch baravar yuklanib, aniq buzilishga erishilmagan. Bashoratlar dala o‘lchovlaridan sezilarli farq qilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка предельной несущей способности буронабивных свай большого диаметра различными методами проектирования",
+    "ab": "Доклад конференции, в котором по двум испытаниям буронабивных свай большого диаметра с измерительной аппаратурой оценена точность прогноза предельной несущей способности тремя методами. Короткая свая (диаметр 1,3 м, длина 9,50 м) в твёрдой глине доведена до разрушения; длинная свая (диаметр 1,00 м, длина 34,00 м) в многослойном грунте нагружена в трёх циклах до трёхкратной рабочей нагрузки без явного разрушения. Прогнозы значительно отличались от натурных данных. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696416,
+  "updatedAt": 1796304696416
+ },
+ {
+  "id": "a20261203-78",
+  "ident": "YR-20261203-78",
+  "title": "Comparative Analysis of Pile Foundation Reliability Between Eurocode 7 and BS 8004:1986",
+  "authors": [
+   "Tasiu Ashiru Sulaiman"
+  ],
+  "org": "FUOYE Journal of Engineering and Technology",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoziqli poydevorlar",
+   "ishonchlilik indeksi",
+   "Eurocode 7",
+   "BS 8004",
+   "ehtimoliy hisob"
+  ],
+  "abs": "Journal article comparing the reliability of bored pile design in cohesive soil under Eurocode 7 (probabilistic approach) and BS 8004 (deterministic approach), with undrained shear strength, dead and live loads, pile length and diameter as variables. Eurocode 7 gave higher safety indices; the safety index increased by 45% with undrained shear strength, 28% with pile length and 32% with loading compared with BS 8004. Source: academia.edu.",
+  "link": "https://www.academia.edu/166210786/Comparative_Analysis_of_Pile_Foundation_Reliability_Between_Eurocode_7_and_BS_8004_1986",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Eurocode 7 va BS 8004:1986 bo‘yicha qoziqli poydevor ishonchliligining qiyosiy tahlili",
+    "ab": "Bog‘langan gruntdagi burg‘ulab to‘ldiriladigan qoziq loyihasining ishonchliligini Eurocode 7 (ehtimoliy yondashuv) va BS 8004 (deterministik yondashuv) bo‘yicha solishtirgan jurnal maqolasi; o‘zgaruvchilar — drenajlanmagan siljishga qarshilik, doimiy va vaqtinchalik yuklar, qoziq uzunligi va diametri. Eurocode 7 yuqoriroq xavfsizlik indekslarini bergan; BS 8004 ga nisbatan xavfsizlik indeksi siljishga qarshilik bo‘yicha 45%, qoziq uzunligi bo‘yicha 28% va yuk bo‘yicha 32% ga oshgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Сравнительный анализ надёжности свайных фундаментов по Еврокоду 7 и BS 8004:1986",
+    "ab": "Журнальная статья, сравнивающая надёжность буронабивных свай в связном грунте по Еврокоду 7 (вероятностный подход) и BS 8004 (детерминированный подход); переменные — недренированная прочность, постоянная и временная нагрузки, длина и диаметр сваи. Еврокод 7 дал более высокие индексы надёжности; по сравнению с BS 8004 индекс вырос на 45% по прочности грунта, на 28% по длине сваи и на 32% по нагрузке. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696417,
+  "updatedAt": 1796304696417
+ },
+ {
+  "id": "a20261203-79",
+  "ident": "YR-20261203-79",
+  "title": "Pile design using Eurocode 7: A case study",
+  "authors": [
+   "Ibrahim Malik"
+  ],
+  "org": "Journal of Civil Engineering and Construction Technology",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoziqli poydevorlar",
+   "Eurocode 7",
+   "xususiy koeffitsiyentlar",
+   "loyihalash yondashuvlari",
+   "Germaniya me’yorlari"
+  ],
+  "abs": "Journal article on characteristic and design values of soil parameters with partial factors under Eurocode 7, evaluating its three design approaches and applying the most suitable one to a pile foundation design; limitations of the code are discussed. For the same load, Eurocode 7 reduced the number of piles by 24% compared with the traditional German code using a global safety factor of two. Source: academia.edu.",
+  "link": "https://www.academia.edu/103210370/Pile_design_using_Eurocode_7_A_case_study",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Eurocode 7 bo‘yicha qoziqlarni loyihalash: amaliy misol",
+    "ab": "Eurocode 7 bo‘yicha xususiy koeffitsiyentlar bilan grunt parametrlarining xarakterli va hisobiy qiymatlari, me’yorning uchta loyihalash yondashuvi baholanib, eng mosi qoziqli poydevor loyihasiga qo‘llangan jurnal maqolasi; me’yorning cheklovlari muhokama qilingan. Bir xil yukda Eurocode 7 umumiy xavfsizlik koeffitsiyenti ikki bo‘lgan an’anaviy Germaniya me’yoriga nisbatan qoziqlar sonini 24% ga kamaytirgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Проектирование свай по Еврокоду 7: практический пример",
+    "ab": "Журнальная статья о характеристических и расчётных значениях параметров грунта с частными коэффициентами по Еврокоду 7; оценены три подхода к проектированию, наиболее подходящий применён к свайному фундаменту, обсуждены ограничения нормы. При одинаковой нагрузке Еврокод 7 сократил число свай на 24% по сравнению с традиционной немецкой нормой с общим коэффициентом запаса, равным двум. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696418,
+  "updatedAt": 1796304696418
+ },
+ {
+  "id": "a20261203-80",
+  "ident": "YR-20261203-80",
+  "title": "Plaxis Simulation of Static Pile Tests and Determination of Reaction Piles Influence",
+  "authors": [
+   "Natalia Zuievska"
+  ],
+  "org": "academia.edu (Ukraina)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoziq sinovlari",
+   "Plaxis 3D",
+   "reaksiya qoziqlari",
+   "cho‘kish",
+   "SNiP"
+  ],
+  "abs": "Article simulating four static pile load tests in Plaxis 3D and calculating pile settlements according to Ukrainian and USSR building codes, compared with full-scale tests. The influence of reaction piles on the test pile response was studied by modelling a group of reaction piles with negative loads; Plaxis and measured load-displacement curves correlated well, and recommendations for Plaxis modelling are given. Source: academia.edu.",
+  "link": "https://www.academia.edu/91648175/Plaxis_Simulation_of_Static_Pile_Tests_and_Determination_of_Reaction_Piles_Influence",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoziqlarni statik sinashni Plaxis’da modellashtirish va reaksiya qoziqlari ta’sirini aniqlash",
+    "ab": "To‘rtta qoziqning statik sinovini Plaxis 3D da modellashtirib, qoziqlar cho‘kishini Ukraina va SSSR qurilish me’yorlari bo‘yicha hisoblagan va natura sinovlari bilan solishtirgan maqola. Salbiy yuk berilgan reaksiya qoziqlari guruhini modellashtirish orqali ularning sinalayotgan qoziqqa ta’siri o‘rganilgan; Plaxis va o‘lchangan yuk-ko‘chish egri chiziqlari yaxshi mos kelgan, Plaxis’da modellashtirish bo‘yicha tavsiyalar berilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Моделирование статических испытаний свай в Plaxis и определение влияния анкерных свай",
+    "ab": "Статья о моделировании четырёх статических испытаний свай в Plaxis 3D и расчёте осадок свай по украинским и советским строительным нормам со сравнением с натурными испытаниями. Влияние анкерных свай на работу испытуемой сваи изучено моделированием группы анкерных свай с отрицательной нагрузкой; кривые «нагрузка–перемещение» по Plaxis и измерениям хорошо совпали, даны рекомендации по моделированию в Plaxis. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696419,
+  "updatedAt": 1796304696419
+ },
+ {
+  "id": "a20261203-81",
+  "ident": "YR-20261203-81",
+  "title": "Effects of Lime on Visakhapatnam Port Soil",
+  "authors": [
+   "IRJES Journal"
+  ],
+  "org": "IRJES",
+  "cat": "article",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ohak",
+   "grunt mustahkamlash",
+   "CBR",
+   "bo‘kuvchi gruntlar",
+   "erkin siqilish"
+  ],
+  "abs": "Article on treating soft, high-swelling soil from the Visakhapatnam port area with lime at 3, 6, 9, 12 and 15% by weight. Increasing lime reduced moisture content; unconfined compressive strength and California Bearing Ratio improved up to a point, beyond which UCS did not improve further, and lime was concluded to be helpful in improving the soil. Source: academia.edu.",
+  "link": "https://www.academia.edu/45085192/Effects_of_Lime_on_Visakhapatnam_Port_Soil",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ohakning Visakxapatnam porti gruntiga ta’siri",
+    "ab": "Visakxapatnam porti hududidagi bo‘sh, kuchli bo‘kuvchi gruntga massa bo‘yicha 3, 6, 9, 12 va 15% ohak bilan ishlov berish haqida maqola. Ohak ortishi bilan namlik kamaygan; erkin siqilishdagi mustahkamlik va CBR ma’lum chegaragacha yaxshilangan, undan keyin mustahkamlik oshmagan; ohak grunt xususiyatlarini yaxshilashi xulosa qilingan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние извести на грунт порта Вишакхапатнам",
+    "ab": "Статья об обработке слабого сильно набухающего грунта района порта Вишакхапатнам известью в количестве 3, 6, 9, 12 и 15% по массе. С ростом извести влажность снижалась; прочность на одноосное сжатие и CBR улучшались до определённого предела, далее прочность не росла; сделан вывод о полезности извести для улучшения грунта. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304696420,
+  "updatedAt": 1796304696420
  }
 ]
