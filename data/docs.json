@@ -27047,5 +27047,485 @@
   "fileSize": 0,
   "createdAt": 1796300020153,
   "updatedAt": 1796300020153
+ },
+ {
+  "id": "a20261203-33",
+  "ident": "YR-20261203-33",
+  "title": "Диагностика дорожных одежд нежёсткого типа методом сложного нагружения",
+  "authors": [
+   "Гузненок Сергей Александрович"
+  ],
+  "org": "Брянск (Rossiya)",
+  "cat": "thesis",
+  "year": 2012,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 147,
+  "kw": [
+   "diagnostika",
+   "nobikr yo‘l to‘shamasi",
+   "elastiklik moduli",
+   "buzmasdan nazorat",
+   "диагностика дорожных одежд"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — разработка метода диагностики транспортно-эксплуатационного качества слоёв нежёстких дорожных одежд методом сложного нагружения. Использованы численное решение уравнений в частных производных, натурный эксперимент и методы неразрушающего контроля. Получены математическая модель нелинейной деформации многослойной одежды, зависимости деформации сдвига асфальтобетонного покрытия от температуры и технический регламент определения общего модуля упругости. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/diagnostika-dorozhnykh-odezhd-nezhestkogo-tipa-metodom-slozhnogo-nagruzheniya",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nobikr turdagi yo‘l to‘shamalarini murakkab yuklash usulida diagnostika qilish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — nobikr yo‘l to‘shamasi qatlamlarining transport-ekspluatatsion sifatini murakkab yuklash usulida diagnostika qilish usulini ishlab chiqish. Xususiy hosilali tenglamalarni sonli yechish, natura tajribasi va buzmasdan nazorat usullari qo‘llangan. Ko‘p qatlamli to‘shama nochiziqli deformatsiyasining matematik modeli, asfaltbeton qoplama siljish deformatsiyasining haroratga bog‘liqligi va umumiy elastiklik modulini aniqlash texnik reglamenti olingan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Diagnostics of flexible pavements by the complex loading method",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to develop a method for diagnosing the serviceability of flexible pavement layers by complex loading. Numerical solution of partial differential equations, field experiments and non-destructive testing were used. A mathematical model of nonlinear deformation of a multilayer pavement, temperature dependencies of asphalt surface shear strain and a technical procedure for determining the overall elastic modulus were obtained. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082414,
+  "updatedAt": 1796302082414
+ },
+ {
+  "id": "a20261203-34",
+  "ident": "YR-20261203-34",
+  "title": "Совершенствование методов и средств оценки технического состояния автомобильных дорог по геометрическим и эксплуатационным параметрам",
+  "authors": [
+   "Барсук Марина Николаевна"
+  ],
+  "org": "Новосибирск (Rossiya)",
+  "cat": "thesis",
+  "year": 2013,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 163,
+  "kw": [
+   "yo‘l holatini baholash",
+   "diagnostika",
+   "sun’iy yo‘ldosh navigatsiyasi",
+   "geometrik parametrlar",
+   "оценка состояния дорог"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — повышение полноты и достоверности оценки технического состояния автомобильных дорог за счёт совершенствования методов и технических средств определения геометрических и эксплуатационных параметров на основе координатного способа. Применены вероятностно-статистический подход, факторный эксперимент и оценка надёжности аппаратно-программного комплекса на базе спутниковой навигации. Методика внедрена в территориальном управлении автомобильных дорог Новосибирской области и ОАО «Новосибирскавтодор». Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-metodov-i-sredstv-otsenki-tekhnicheskogo-sostoyaniya-avtomobilnykh-dorog-",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llarining texnik holatini geometrik va ekspluatatsion parametrlar bo‘yicha baholash usullari va vositalarini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — koordinata usuli asosida geometrik va ekspluatatsion parametrlarni aniqlash usullari va texnik vositalarini takomillashtirib, yo‘llar texnik holatini baholashning to‘liqligi va ishonchliligini oshirish. Ehtimoliy-statistik yondashuv, omilli tajriba va sun’iy yo‘ldosh navigatsiyasiga asoslangan apparat-dasturiy majmua ishonchliligini baholash qo‘llangan. Uslub Novosibirsk viloyati avtomobil yo‘llari hududiy boshqarmasi va «Novosibirskavtodor» OAJda joriy etilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving methods and tools for assessing the technical condition of roads by geometric and operational parameters",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to make road condition assessment more complete and reliable by improving methods and equipment for measuring geometric and operational parameters using a coordinate-based approach. A probabilistic-statistical approach, factorial experiments and reliability assessment of a satellite-navigation-based hardware-software system were used. The method was implemented by the regional road authority of Novosibirsk Region and Novosibirskavtodor. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082415,
+  "updatedAt": 1796302082415
+ },
+ {
+  "id": "a20261203-35",
+  "ident": "YR-20261203-35",
+  "title": "Совершенствование технологии строительства комбинированной дорожной насыпи из EPS-блоков и пенобетона на слабых грунтах",
+  "authors": [
+   "Медрес Евгений Петрович"
+  ],
+  "org": "Санкт-Петербург (Rossiya)",
+  "cat": "thesis",
+  "year": 2013,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 200,
+  "kw": [
+   "ko‘tarma",
+   "bo‘sh gruntlar",
+   "EPS bloklar",
+   "ko‘pikbeton",
+   "лёгкие насыпи"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — совершенствование конструктивно-технологических решений комбинированной дорожной насыпи на слабых грунтах из EPS-блоков и пенобетона. Выполнены испытания EPS-блоков (плотность, прочность при сжатии и изгибе) и расчёты устойчивости, осадки и сопротивления всплытию. По данным работы затраты на комбинированную насыпь на 15% ниже, чем на насыпь на сваях; разработан стандарт организации СТП ГПДС 24-01-12. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-tekhnologii-stroitelstva-kombinirovannoi-dorozhnoi-nasypi-iz-eps-blokov-i",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bo‘sh gruntlarda EPS bloklar va ko‘pikbetondan kombinatsiyalangan yo‘l ko‘tarmasini qurish texnologiyasini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — bo‘sh gruntlarda EPS bloklar va ko‘pikbetondan kombinatsiyalangan yo‘l ko‘tarmasining konstruktiv-texnologik yechimlarini takomillashtirish. EPS bloklar sinovdan o‘tkazilgan (zichlik, siqilish va egilishdagi mustahkamlik), turg‘unlik, cho‘kish va suzib chiqishga qarshilik hisoblari bajarilgan. Ish ma’lumotlariga ko‘ra kombinatsiyalangan ko‘tarma xarajati qoziqlardagi ko‘tarmaga nisbatan 15% kam; STP GPDS 24-01-12 tashkilot standarti ishlab chiqilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving construction technology for combined road embankments of EPS blocks and foam concrete on weak soils",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to improve design and construction solutions for combined road embankments on weak soils made of EPS blocks and foam concrete. EPS blocks were tested (density, compressive and flexural strength), and stability, settlement and uplift resistance were calculated. According to the work, a combined embankment costs 15% less than one on piles; company standard STP GPDS 24-01-12 was developed. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082416,
+  "updatedAt": 1796302082416
+ },
+ {
+  "id": "a20261203-36",
+  "ident": "YR-20261203-36",
+  "title": "Проектирование городских магистральных улиц с учетом приоритетного движения наземного общественного транспорта по обособленным полосам",
+  "authors": [
+   "Косцов Алексей Валерьевич"
+  ],
+  "org": "МАДИ, Москва (Rossiya)",
+  "cat": "thesis",
+  "year": 2012,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 190,
+  "kw": [
+   "magistral ko‘chalar",
+   "jamoat transporti",
+   "ajratilgan tasma",
+   "yo‘lovchi oqimi",
+   "обособленные полосы"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — установить принципы обоснованного назначения обособленных полос для наземного общественного транспорта на городских магистральных улицах. Выполнены натурные измерения скоростей сообщения автомобилей и общественного транспорта на улицах Москвы при разных уровнях загрузки. Согласно выводам, при уровне обслуживания «С» более 10 часов в сутки устройство полос экономически целесообразно при пассажиропотоке 4500 пасс/ч. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/proektirovanie-gorodskikh-magistralnykh-ulits-s-uchetom-prioritetnogo-dvizheniya-nazemnogo-o",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yer usti jamoat transportining ajratilgan tasmalarda ustuvor harakatini hisobga olib shahar magistral ko‘chalarini loyihalash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — shahar magistral ko‘chalarida yer usti jamoat transporti uchun ajratilgan tasmalarni asosli belgilash tamoyillarini aniqlash. Moskva ko‘chalarida turli yuklanish darajalarida avtomobillar va jamoat transportining qatnov tezliklari natura sharoitida o‘lchangan. Xulosalarga ko‘ra, sutkada 10 soatdan ortiq «C» xizmat darajasida yo‘lovchi oqimi 4500 yo‘lovchi/soat bo‘lganda tasmalar qurish iqtisodiy jihatdan maqsadga muvofiq. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Designing urban arterial streets with priority for surface public transport in dedicated lanes",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to establish principles for justified allocation of dedicated lanes for surface public transport on urban arterial streets. Travel speeds of cars and public transport were measured on Moscow streets at different load levels. According to the conclusions, with level of service “C” for more than 10 hours a day, dedicated lanes are economically justified at a passenger flow of 4500 passengers/h. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082417,
+  "updatedAt": 1796302082417
+ },
+ {
+  "id": "a20261203-37",
+  "ident": "YR-20261203-37",
+  "title": "Проектирование и эксплуатация транспортных развязок по условию обеспечения безопасности движения на основе теории риска",
+  "authors": [
+   "Семёнова Наталья Сергеевна"
+  ],
+  "org": "Саратов (Rossiya)",
+  "cat": "thesis",
+  "year": 2012,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 150,
+  "kw": [
+   "transport yechimlari",
+   "harakat xavfsizligi",
+   "xavf nazariyasi",
+   "chiqish yo‘llari radiusi",
+   "транспортные развязки"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — повысить безопасность движения на проектируемых и существующих транспортных развязках с учётом вероятностного взаимодействия транспортных потоков на основе теории риска. Исследованы скорости, граничные интервалы и плотность потока на развязках, построены теоретико-вероятностные модели риска ДТП на въездах и участках переплетения. Разработаны методики определения допустимых радиусов съездов и длин участков переплетения; результаты внедрены в Саратовском филиале ОАО «ГИПРОДОРНИИ». Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/proektirovanie-i-ekspluatatsiya-transportnykh-razvyazok-po-usloviyu-obespecheniya-bezopasnos",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Xavf nazariyasi asosida harakat xavfsizligini ta’minlash sharti bo‘yicha transport yechimlarini loyihalash va ishlatish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — xavf nazariyasi asosida transport oqimlarining ehtimoliy o‘zaro ta’sirini hisobga olib, loyihalanayotgan va mavjud transport yechimlarida harakat xavfsizligini oshirish. Transport yechimlarida tezliklar, chegaraviy intervallar va oqim zichligi o‘rganilgan, kirish joylari va aralashish qismlarida YTH xavfining nazariy-ehtimoliy modellari tuzilgan. Chiqish yo‘llarining ruxsat etilgan radiuslari va aralashish qismlari uzunligini aniqlash uslublari ishlab chiqilgan; natijalar «GIPRODORNII» Saratov filialida joriy etilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Design and operation of interchanges for traffic safety based on risk theory",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to improve traffic safety at new and existing interchanges by accounting for probabilistic interaction of traffic flows based on risk theory. Speeds, critical gaps and flow density at interchanges were studied, and probabilistic models of crash risk at entries and weaving sections were built. Methods for determining permissible ramp radii and weaving section lengths were developed; the results were implemented by the Saratov branch of GIPRODORNII. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082418,
+  "updatedAt": 1796302082418
+ },
+ {
+  "id": "a20261203-38",
+  "ident": "YR-20261203-38",
+  "title": "Обеспечение устойчивости земляного полотна в условиях переувлажнения на слабых грунтах",
+  "authors": [
+   "Ле Ван Чунг"
+  ],
+  "org": "Воронеж (Rossiya)",
+  "cat": "thesis",
+  "year": 2014,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 149,
+  "kw": [
+   "yo‘l poyi",
+   "bo‘sh gruntlar",
+   "ortiqcha namlanish",
+   "qiyalik turg‘unligi",
+   "земляное полотно"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — метод обеспечения устойчивости дорожных насыпей при переувлажнении слабых грунтов для условий Вьетнама. Построены модель устойчивости откосов насыпи с учётом геометрических, физических факторов и влажности, модель влажности грунта при разных уровнях грунтовых вод, выполнены лабораторные испытания. Предложена комплексная система: дренирование вертикальными дренами, армирование бамбуковыми сваями или известью, укрепление откосов сборными решётчатыми элементами или пневмонабрызгом. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/obespechenie-ustoichivosti-zemlyanogo-polotna-v-usloviyakh-pereuvlazhneniya-na-slabykh-grunt",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bo‘sh gruntlarda ortiqcha namlanish sharoitida yo‘l poyining turg‘unligini ta’minlash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — Vyetnam sharoitida bo‘sh gruntlar ortiqcha namlanganda yo‘l ko‘tarmalari turg‘unligini ta’minlash usuli. Geometrik, fizik omillar va namlikni hisobga olgan ko‘tarma qiyaliklari turg‘unligi modeli, turli yer osti suvlari sathlarida grunt namligi modeli tuzilgan, laboratoriya sinovlari bajarilgan. Vertikal drenalar bilan quritish, bambuk qoziqlar yoki ohak bilan armaturalash, qiyaliklarni yig‘ma panjarali elementlar yoki pnevmopurkash bilan mustahkamlashdan iborat kompleks tizim taklif etilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Ensuring stability of road subgrade on weak soils under waterlogging",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is a method to keep road embankments stable when weak soils are waterlogged, for Vietnamese conditions. A slope stability model accounting for geometric, physical and moisture factors, a soil moisture model for different groundwater levels and laboratory tests were developed. A combined system is proposed: drainage with vertical drains, reinforcement with bamboo piles or lime, and slope protection with precast lattice elements or pneumatic spraying. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082419,
+  "updatedAt": 1796302082419
+ },
+ {
+  "id": "a20261203-39",
+  "ident": "YR-20261203-39",
+  "title": "Повышение безопасности движения на кольцевых пересечениях автомобильных дорог Вьетнама",
+  "authors": [
+   "Буй Ван Кхием"
+  ],
+  "org": "Москва (Rossiya)",
+  "cat": "thesis",
+  "year": 2014,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 171,
+  "kw": [
+   "halqasimon kesishma",
+   "harakat xavfsizligi",
+   "o‘tkazuvchanlik",
+   "piyodalar oqimi",
+   "кольцевые пересечения"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — выявить закономерности формирования и движения транспортных потоков на кольцевых пересечениях городов Вьетнама для повышения безопасности и пропускной способности. Выполнены натурные исследования состава и интенсивности движения, интервалов, скоростей и пешеходных потоков, сопоставлены методы расчёта пропускной способности разных стран. Даны рекомендации по планировке, организации движения и выбору метода расчёта; во введении отмечено, что до 30% ДТП происходит на кольцевых пересечениях. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/povyshenie-bezopasnosti-dvizheniya-na-koltsevykh-peresecheniyakh-avtomobilnykh-dorog-vetnama",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Vyetnam avtomobil yo‘llarining halqasimon kesishmalarida harakat xavfsizligini oshirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — xavfsizlik va o‘tkazuvchanlikni oshirish uchun Vyetnam shaharlaridagi halqasimon kesishmalarda transport oqimlarining shakllanishi va harakati qonuniyatlarini aniqlash. Harakat tarkibi va jadalligi, intervallar, tezliklar va piyodalar oqimlari natura sharoitida o‘rganilgan, turli mamlakatlarning o‘tkazuvchanlikni hisoblash usullari solishtirilgan. Rejalash, harakatni tashkil etish va hisoblash usulini tanlash bo‘yicha tavsiyalar berilgan; kirishda YTHlarning 30% gachasi halqasimon kesishmalarda sodir bo‘lishi qayd etilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving traffic safety at roundabouts on roads in Vietnam",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to identify patterns of traffic flow formation and movement at roundabouts in Vietnamese cities to improve safety and capacity. Field studies of traffic composition and volume, gaps, speeds and pedestrian flows were made, and capacity methods from several countries were compared. Recommendations on layout, traffic organisation and choice of capacity method are given; the introduction notes that up to 30% of crashes occur at roundabouts. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082420,
+  "updatedAt": 1796302082420
+ },
+ {
+  "id": "a20261203-40",
+  "ident": "YR-20261203-40",
+  "title": "Метод оценки геодинамической безопасности железобетонных автодорожных мостов и технологии их мониторинга",
+  "authors": [
+   "Баранов Тимофей Михайлович"
+  ],
+  "org": "Иркутск (Rossiya)",
+  "cat": "thesis",
+  "year": 2014,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 152,
+  "kw": [
+   "ko‘prik monitoringi",
+   "seysmik ta’sir",
+   "geodinamik xavfsizlik",
+   "temir-beton ko‘prik",
+   "мониторинг мостов"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — повысить безопасность и снизить затраты на содержание железобетонных автодорожных мостов в зонах активной геодинамики на основе мониторинга. Разработаны метод категорирования мостов по геодинамической безопасности, математические модели сейсмических воздействий и деформаций грунта, а также система геодезического, деформационного и динамического мониторинга. Метод и система применены на Академическом мосту через Ангару в Иркутске. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/metod-otsenki-geodinamicheskoi-bezopasnosti-zhelezobetonnykh-avtodorozhnykh-mostov-i-tekhnol",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Temir-beton avtomobil yo‘li ko‘priklarining geodinamik xavfsizligini baholash usuli va ularni monitoring qilish texnologiyasi",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — faol geodinamika zonalaridagi temir-beton avtomobil yo‘li ko‘priklari xavfsizligini monitoring asosida oshirish va saqlash xarajatlarini kamaytirish. Ko‘priklarni geodinamik xavfsizlik bo‘yicha toifalarga ajratish usuli, seysmik ta’sirlar va grunt deformatsiyalarining matematik modellari hamda geodezik, deformatsion va dinamik monitoring tizimi ishlab chiqilgan. Usul va tizim Irkutskdagi Angara daryosi ustidagi Akademik ko‘prikda qo‘llangan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Method for assessing geodynamic safety of reinforced concrete road bridges and their monitoring technology",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to improve safety and reduce maintenance costs of reinforced concrete road bridges in active geodynamic zones through monitoring. A method for categorising bridges by geodynamic safety, mathematical models of seismic actions and ground deformation, and a geodetic, deformation and dynamic monitoring system were developed. The method and system were applied to the Akademichesky bridge over the Angara in Irkutsk. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082421,
+  "updatedAt": 1796302082421
+ },
+ {
+  "id": "a20261203-41",
+  "ident": "YR-20261203-41",
+  "title": "Совершенствование организации и управления ремонтом дорожных покрытий улично-дорожной сети",
+  "authors": [
+   "Карпушко Марина Олеговна"
+  ],
+  "org": "ВолгГАСУ, Волгоград (Rossiya)",
+  "cat": "thesis",
+  "year": 2014,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 171,
+  "kw": [
+   "ta’mirlash",
+   "asfaltbeton qoplama",
+   "ko‘cha-yo‘l tarmog‘i",
+   "imitatsion modellashtirish",
+   "ремонт покрытий"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — совершенствование организации и оперативного управления ремонтом асфальтобетонных покрытий городских улиц с интенсивным движением на основе мониторинга строительного процесса. Применены регрессионный анализ производительности асфальтобетонного завода, автосамосвалов и асфальтоукладчика, имитационное моделирование и натурные наблюдения в Волгограде. Предложены модель оперативного управления и организационные рекомендации. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-organizatsii-i-upravleniya-remontom-dorozhnykh-pokrytii-ulichno-dorozhnoi",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘cha-yo‘l tarmog‘i yo‘l qoplamalarini ta’mirlashni tashkil etish va boshqarishni takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — qurilish jarayoni monitoringi asosida harakat jadal bo‘lgan shahar ko‘chalarida asfaltbeton qoplamalarni ta’mirlashni tashkil etish va tezkor boshqarishni takomillashtirish. Asfaltbeton zavodi, avtosamosvallar va asfalt yotqizgich unumdorligining regressiya tahlili, imitatsion modellashtirish va Volgogradda natura kuzatuvlari qo‘llangan. Tezkor boshqarish modeli va tashkiliy tavsiyalar taklif etilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving the organisation and management of pavement repair on urban street networks",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to improve the organisation and operational management of asphalt pavement repair on busy urban streets based on construction process monitoring. Regression analysis of asphalt plant, dump truck and paver productivity, simulation modelling and field observations in Volgograd were used. An operational management model and organisational recommendations are proposed. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082422,
+  "updatedAt": 1796302082422
+ },
+ {
+  "id": "a20261203-42",
+  "ident": "YR-20261203-42",
+  "title": "Повышение межремонтного срока службы дорожных покрытий путем применения холодного асфальтобетона на модифицированном битуме",
+  "authors": [
+   "Михайлов Алексей Анатольевич"
+  ],
+  "org": "Воронежский ГАСУ (Rossiya)",
+  "cat": "thesis",
+  "year": 2013,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 145,
+  "kw": [
+   "sovuq asfaltbeton",
+   "modifikatsiyalangan bitum",
+   "ta’mirlararo muddat",
+   "polimer-bitum",
+   "холодный асфальтобетон"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — увеличение межремонтного срока службы покрытий за счёт холодного асфальтобетона на модифицированном битуме. Проведены испытания усталостной долговечности, построены физико-математические модели эксплуатационного состояния покрытия, исследованы полимерно-битумные вяжущие и составы смесей. Согласно выводам, обоснован срок службы до 4 лет; усталостная долговечность в 1,3–1,4 раза, прочность при сжатии при 20 °C в 1,8 раза и водостойкость в 1,4 раза выше, чем у традиционного холодного асфальтобетона на жидком битуме. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/povyshenie-mezhremontnogo-sroka-sluzhby-dorozhnykh-pokrytii-putem-primeneniya-kholodnogo-asf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Modifikatsiyalangan bitumdagi sovuq asfaltbetonni qo‘llash orqali yo‘l qoplamalarining ta’mirlararo xizmat muddatini oshirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — modifikatsiyalangan bitumdagi sovuq asfaltbeton hisobiga qoplamalarning ta’mirlararo xizmat muddatini oshirish. Charchoqqa chidamlilik sinovlari o‘tkazilgan, qoplama ekspluatatsion holatining fizik-matematik modellari tuzilgan, polimer-bitum bog‘lovchilar va aralashma tarkiblari o‘rganilgan. Xulosalarga ko‘ra 4 yilgacha xizmat muddati asoslangan; charchoqqa chidamlilik 1,3–1,4 marta, 20 °C dagi siqilishdagi mustahkamlik 1,8 marta va suvga chidamlilik 1,4 marta suyuq bitumdagi an’anaviy sovuq asfaltbetonnikidan yuqori. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Extending the time between repairs of road surfaces using cold asphalt concrete with modified bitumen",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to extend the time between repairs of road surfaces by using cold asphalt concrete with modified bitumen. Fatigue durability tests were made, physical-mathematical models of surface condition were built, and polymer-bitumen binders and mix designs were studied. According to the conclusions, a service life of up to 4 years is justified; fatigue durability is 1.3–1.4 times, compressive strength at 20 °C 1.8 times and water resistance 1.4 times higher than for traditional cold asphalt on liquid bitumen. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082423,
+  "updatedAt": 1796302082423
+ },
+ {
+  "id": "a20261203-43",
+  "ident": "YR-20261203-43",
+  "title": "Обоснование технологических режимов при ремонте выбоин на покрытиях нежесткого типа с применением горячих асфальтобетонных смесей",
+  "authors": [
+   "Евсеев Евгений Юрьевич"
+  ],
+  "org": "Тамбов (Rossiya)",
+  "cat": "thesis",
+  "year": 2013,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 199,
+  "kw": [
+   "chuqurchalarni ta’mirlash",
+   "issiq asfaltbeton",
+   "yamoq ta’mir",
+   "texnologik rejimlar",
+   "ямочный ремонт"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — обосновать технологические режимы ремонта выбоин на нежёстких покрытиях горячими асфальтобетонными смесями, обеспечивающие круглогодичное качество ремонта. Разработаны тепловая модель температуры смеси в выбоине и модель контактных напряжений под виброплитой, выполнены натурные измерения температуры и испытания. В качестве целевого срока службы ремонта во введении указано 4–5 лет. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/obosnovanie-tekhnologicheskikh-rezhimov-pri-remonte-vyboin-na-pokrytiyakh-nezhestkogo-tipa",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Issiq asfaltbeton aralashmalarini qo‘llab nobikr qoplamalardagi chuqurchalarni ta’mirlashda texnologik rejimlarni asoslash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — yil davomida sifatli ta’mirni ta’minlaydigan, issiq asfaltbeton aralashmalari bilan nobikr qoplamalardagi chuqurchalarni ta’mirlash texnologik rejimlarini asoslash. Chuqurchadagi aralashma haroratining issiqlik modeli va vibroplita ostidagi kontakt kuchlanishlar modeli ishlab chiqilgan, natura sharoitida harorat o‘lchovlari va sinovlar o‘tkazilgan. Kirishda ta’mirning maqsadli xizmat muddati 4–5 yil deb ko‘rsatilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Substantiation of process parameters for pothole repair on flexible pavements using hot asphalt mixes",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to substantiate process parameters for repairing potholes on flexible pavements with hot asphalt mixes so that repairs perform year-round. A thermal model of mix temperature in a pothole and a model of contact stresses under a vibratory plate were developed, with field temperature measurements and tests. The introduction gives 4–5 years as the target service life of repairs. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082424,
+  "updatedAt": 1796302082424
+ },
+ {
+  "id": "a20261203-44",
+  "ident": "YR-20261203-44",
+  "title": "Повышение эффективности технологических операций летнего содержания городских дорог и улиц",
+  "authors": [
+   "Дмитриев Сергей Михайлович"
+  ],
+  "org": "Москва (Rossiya)",
+  "cat": "thesis",
+  "year": 2013,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 201,
+  "kw": [
+   "yozgi saqlash",
+   "shahar ko‘chalari",
+   "chang",
+   "supurish mashinalari",
+   "содержание дорог"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — повышение эффективности летнего содержания городских дорог и улиц с учётом пылеподавления и качества воздуха. Выполнены натурные измерения запылённости в Москве и Московской области, гранулометрический анализ смёта и моделирование концентрации мелких частиц в уличных каньонах. Установлены эффективность подметально-уборочных машин и влияние содержания на запылённость; пылевидные и глинистые частицы составляют 15–30% смёта в зависимости от района. Источник: каталог dissercat.com.",
+  "link": "https://www.dissercat.com/content/povyshenie-effektivnosti-tekhnologicheskikh-operatsii-letnego-soderzhaniya-gorodskikh-dorog-",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shahar yo‘llari va ko‘chalarini yozgi saqlash texnologik operatsiyalari samaradorligini oshirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — changni bostirish va havo sifatini hisobga olib shahar yo‘llari va ko‘chalarini yozgi saqlash samaradorligini oshirish. Moskva va Moskva viloyatida changlanish natura sharoitida o‘lchangan, supurindining granulometrik tahlili va ko‘cha kanyonlarida mayda zarrachalar konsentratsiyasini modellashtirish bajarilgan. Supurish-tozalash mashinalarining samaradorligi va saqlashning changlanishga ta’siri aniqlangan; chang va loy zarrachalari hududga qarab supurindining 15–30% ini tashkil etadi. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving the efficiency of summer maintenance operations on urban roads and streets",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to make summer maintenance of urban roads and streets more effective with regard to dust control and air quality. Dust levels were measured in Moscow and Moscow Region, sweepings were analysed for particle size, and fine particle concentration in street canyons was modelled. The efficiency of sweepers and the effect of maintenance on dust levels were established; dusty and clay particles make up 15–30% of sweepings depending on the district. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796302082425,
+  "updatedAt": 1796302082425
  }
 ]
