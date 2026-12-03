@@ -26325,5 +26325,727 @@
   "fileSize": 0,
   "createdAt": 1796265213736,
   "updatedAt": 1796265213736
+ },
+ {
+  "id": "a20261203-15",
+  "ident": "YR-20261203-15",
+  "title": "Совершенствование методики расчета железобетонных плит проезжей части пролетных строений мостов с учетом их взаимодействия с конструкциями дорожных одежд для условий Республики Узбекистан",
+  "authors": [
+   "Ахмаджонов Мирали Зафар угли"
+  ],
+  "org": "МГАВМиБ – МВА имени К.И. Скрябина (по данным dissercat) (Rossiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 165,
+  "kw": [
+   "ko‘prik",
+   "temir-beton plita",
+   "yo‘l to‘shamasi",
+   "issiq iqlim",
+   "O‘zbekiston",
+   "мост",
+   "плита проезжей части"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (специальность 2.1.8). Цель — повысить достоверность расчёта железобетонных плит проезжей части пролётных строений мостов Республики Узбекистан с учётом их взаимодействия с дорожной одеждой и влияния сухого жаркого климата на деформационную устойчивость. Предложена нелинейная деформационная модель системы «плита — многослойная дорожная одежда» с учётом температурных воздействий и выполнена верификация метода расчёта. Источник: каталог dissercat.com (кандидат наук, 2.1.8).",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-metodiki-rascheta-zhelezobetonnykh-plit-proezzhei-chasti-proletnykh-stroe",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘zbekiston Respublikasi sharoitida ko‘priklar oraliq qurilmalari qatnov qismi temir-beton plitalarini yo‘l to‘shamasi konstruksiyalari bilan o‘zaro ta’sirini hisobga olib hisoblash uslubini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (2.1.8 ixtisosligi). Maqsad — O‘zbekiston ko‘priklarida qatnov qismi temir-beton plitalarini yo‘l to‘shamasi bilan o‘zaro ta’siri va quruq issiq iqlimning deformatsion barqarorlikka ta’sirini hisobga olib hisoblash ishonchliligini oshirish. Harorat ta’sirlarini hisobga olgan «plita — ko‘p qatlamli yo‘l to‘shamasi» tizimining nochiziqli deformatsion modeli taklif etilgan va hisoblash usuli tekshirilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving the design method for reinforced concrete deck slabs of bridge superstructures considering their interaction with pavement structures in the Republic of Uzbekistan",
+    "ab": "Candidate of Sciences thesis (specialty 2.1.8). The aim is to make the design of reinforced concrete deck slabs of bridges in Uzbekistan more reliable by accounting for their interaction with the pavement and for the effect of the dry hot climate on deformation stability. A nonlinear deformation model of the “slab – multilayer pavement” system with temperature actions is proposed and the design method is verified. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020136,
+  "updatedAt": 1796300020136
+ },
+ {
+  "id": "a20261203-16",
+  "ident": "YR-20261203-16",
+  "title": "Обоснование границ дорожно-климатических зон и расчетных характеристик крупнообломочных грунтов при проектировании дорожных одежд в условиях Республики Таджикистан",
+  "authors": [
+   "Расулов Тоджиддин Абдуваххобович"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2019,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 190,
+  "kw": [
+   "yo‘l-iqlim mintaqalari",
+   "yirik bo‘lakli gruntlar",
+   "nobikr yo‘l to‘shamasi",
+   "Tojikiston",
+   "дорожно-климатические зоны"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — совершенствование нормативно-технической базы проектирования нежёстких дорожных одежд в Таджикистане с учётом дорожно-климатического районирования и инженерно-геологических условий. Построена карта вертикальных дорожно-климатических зон республики с применением математического моделирования, получены расчётные деформационные и сдвиговые характеристики крупнообломочных грунтов в зависимости от содержания обломков скальных пород. Результаты оформлены в технические рекомендации, утверждённые Министерством транспорта Республики Таджикистан. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/obosnovanie-granits-dorozhno-klimaticheskikh-zon-i-raschetnykh-kharakteristik-krupnooblomoch",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tojikiston Respublikasi sharoitida yo‘l to‘shamalarini loyihalashda yo‘l-iqlim mintaqalari chegaralari va yirik bo‘lakli gruntlarning hisobiy tavsiflarini asoslash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — Tojikistonda yo‘l-iqlim mintaqalari va muhandislik-geologik sharoitlarni hisobga olib nobikr yo‘l to‘shamalarini loyihalashning me’yoriy-texnik bazasini takomillashtirish. Matematik modellashtirish yordamida respublikaning vertikal yo‘l-iqlim mintaqalari xaritasi tuzilgan, yirik bo‘lakli gruntlarning tosh bo‘laklari miqdoriga bog‘liq hisobiy deformatsion va siljish tavsiflari olingan. Natijalar Tojikiston Transport vazirligi tasdiqlagan texnik tavsiyalarga kiritilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Substantiation of road-climatic zone boundaries and design characteristics of coarse-grained soils for pavement design in the Republic of Tajikistan",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to improve the regulatory base for flexible pavement design in Tajikistan considering road-climatic zoning and engineering-geological conditions. A map of vertical road-climatic zones was built using mathematical modelling, and design deformation and shear characteristics of coarse-grained soils were obtained as a function of rock fragment content. The results were issued as technical recommendations approved by the Ministry of Transport of Tajikistan. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020137,
+  "updatedAt": 1796300020137
+ },
+ {
+  "id": "a20261203-17",
+  "ident": "YR-20261203-17",
+  "title": "Совершенствование конструктивно-технологических параметров опережающих экранов из труб при строительстве транспортных тоннелей в сложных горно-геологических условиях Таджикистана",
+  "authors": [
+   "Шарифов Симбод Амзалиевич"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2019,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 141,
+  "kw": [
+   "tunnel",
+   "quvurli ekran",
+   "tektonik yoriqlar",
+   "Tojikiston",
+   "транспортный тоннель"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Обоснованы конструктивно-технологические параметры опережающих крепей в виде защитных экранов из труб для транспортных тоннелей, пересекающих зоны тектонических разломов в Таджикистане. Методом трёхмерного конечно-элементного моделирования (Midas GTS NX) системы «тоннель — экран — массив» получены зависимости перемещений и напряжений в обделке с экраном и без него от геометрических, геологических и технологических факторов; даны рекомендации по применению экранов. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-konstruktivno-tekhnologicheskikh-parametrov-operezhayushchikh-ekranov-iz",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tojikistonning murakkab tog‘-geologik sharoitlarida transport tunnellarini qurishda quvurlardan oldindan o‘rnatiladigan ekranlarning konstruktiv-texnologik parametrlarini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Tojikistonda tektonik yoriqlar zonalarini kesib o‘tuvchi transport tunnellari uchun quvurlardan himoya ekranlari ko‘rinishidagi oldindan mustahkamlash parametrlari asoslangan. «Tunnel — ekran — massiv» tizimini uch o‘lchamli chekli elementlar usulida (Midas GTS NX) modellashtirish orqali ekranli va ekransiz qoplamadagi ko‘chish va kuchlanishlarning geometrik, geologik va texnologik omillarga bog‘liqligi olingan; ekranlarni qo‘llash bo‘yicha tavsiyalar berilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving design and construction parameters of advance pipe umbrella screens for transport tunnels in complex mountain-geological conditions of Tajikistan",
+    "ab": "Candidate of Sciences thesis (05.23.11). Design and construction parameters of advance support in the form of pipe protective screens are substantiated for transport tunnels crossing tectonic fault zones in Tajikistan. Using 3D finite element modelling (Midas GTS NX) of the “tunnel – screen – rock mass” system, the dependence of displacements and stresses in the lining with and without a screen on geometric, geological and construction factors was obtained, and recommendations for screen use are given. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020138,
+  "updatedAt": 1796300020138
+ },
+ {
+  "id": "a20261203-18",
+  "ident": "YR-20261203-18",
+  "title": "Разработка технологии строительства дорожного покрытия из асфальтового гранулята, обработанного катионной битумной эмульсией, в регионах с жарким климатом",
+  "authors": [
+   "Аль Аддесс Мохаммед Хашим Ахмед"
+  ],
+  "org": "Воронеж (Rossiya)",
+  "cat": "thesis",
+  "year": 2018,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 163,
+  "kw": [
+   "asfalt granulyati",
+   "bitum emulsiyasi",
+   "issiq iqlim",
+   "qayta ishlash",
+   "асфальтовый гранулят"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Разработана технология строительства дорожного покрытия из асфальтового гранулята, обработанного катионной битумной эмульсией, для регионов с жарким климатом. Предложены физико-математическая модель работы покрытия при высоких температурах, составы эмульсионно-минеральных композиций и технико-экономическое обоснование; реализация — на дорогах юга России с переносом опыта на дороги Ирака. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/razrabotka-tekhnologii-stroitelstva-dorozhnogo-pokrytiya-iz-asfaltovogo-granulyata-obrabotan",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Issiq iqlimli hududlarda kationli bitum emulsiyasi bilan ishlov berilgan asfalt granulyatidan yo‘l qoplamasini qurish texnologiyasini ishlab chiqish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Issiq iqlimli hududlar uchun kationli bitum emulsiyasi bilan ishlov berilgan asfalt granulyatidan yo‘l qoplamasi qurish texnologiyasi ishlab chiqilgan. Qoplamaning yuqori haroratlardagi ishining fizik-matematik modeli, emulsiya-mineral tarkiblar va texnik-iqtisodiy asoslash taklif etilgan; natijalar Rossiya janubidagi yo‘llarda joriy etilib, tajriba Iroq yo‘llariga ko‘chirilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Development of a technology for constructing road surfacing from reclaimed asphalt treated with cationic bitumen emulsion in hot-climate regions",
+    "ab": "Candidate of Sciences thesis (05.23.11). A technology is developed for building road surfacing from reclaimed asphalt granulate treated with cationic bitumen emulsion for hot-climate regions. It proposes a physical-mathematical model of surfacing behaviour at high temperatures, emulsion-mineral mix designs and a feasibility study; it was implemented on roads in southern Russia with transfer of experience to roads in Iraq. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020139,
+  "updatedAt": 1796300020139
+ },
+ {
+  "id": "a20261203-19",
+  "ident": "YR-20261203-19",
+  "title": "Устройство дорожных покрытий и оснований с применением холодной регенерации асфальтобетона в установке",
+  "authors": [
+   "Аль-Карагули Мустафа Мохаммед Джалил"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 179,
+  "kw": [
+   "sovuq regeneratsiya",
+   "asfaltbeton",
+   "qayta ishlash",
+   "issiq iqlim",
+   "холодная регенерация"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — усовершенствовать холодную регенерацию асфальтобетона в установке с учётом жаркого климата Ирака. Исследованы составы асфальтогранулобетона с фракционированием гранулята, цементом и пластификатором, их сдвигоустойчивость, усталостная долговечность и модуль упругости; выполнен экономический расчёт для условий России и Ирака. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/ustroistvo-dorozhnykh-pokrytii-i-osnovanii-s-primeneniem-kholodnoi-regeneratsii-asfaltobeton",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbetonni qurilmada sovuq regeneratsiya qilish yo‘li bilan yo‘l qoplamalari va asoslarini barpo etish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — Iroqning issiq iqlimini hisobga olib asfaltbetonni qurilmada sovuq regeneratsiya qilishni takomillashtirish. Granulyatni fraksiyalash, sement va plastifikator qo‘shilgan asfaltgranulobeton tarkiblari, ularning siljishga chidamliligi, charchoqqa chidamliligi va elastiklik moduli o‘rganilgan; Rossiya va Iroq sharoitlari uchun iqtisodiy hisob bajarilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Construction of road surfacing and bases using in-plant cold recycling of asphalt concrete",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to improve in-plant cold recycling of asphalt concrete for the hot climate of Iraq. Recycled asphalt mixes with fractionated granulate, cement and plasticizer were studied for shear resistance, fatigue life and elastic modulus, and an economic assessment was made for Russian and Iraqi conditions. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020140,
+  "updatedAt": 1796300020140
+ },
+ {
+  "id": "a20261203-20",
+  "ident": "YR-20261203-20",
+  "title": "Обоснование выбора средств и методов контроля сцепных качеств дорожных покрытий дорог Сирии",
+  "authors": [
+   "Исмайл Ула Гассан"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2022,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 145,
+  "kw": [
+   "ilashish koeffitsiyenti",
+   "yo‘l qoplamasi",
+   "issiq iqlim",
+   "nazorat usullari",
+   "сцепные качества"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — обеспечить контроль сцепных качеств покрытий дорог Сирии, сильно нагревающихся в жару. Выполнены измерения маятниковым прибором и прибором ППК-МАДИ на дорогах и в термокамере; показано, что температура покрытия существенно не влияет на показания ППК, и предложено минимально допустимое значение коэффициента сцепления 0,3 для скоростей до 90 км/ч. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/obosnovanie-vybora-sredstv-i-metodov-kontrolya-stsepnykh-kachestv-dorozhnykh-pokrytii-dorog",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Suriya yo‘llari qoplamalarining ilashish xususiyatlarini nazorat qilish vositalari va usullarini tanlashni asoslash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — issiqda kuchli qiziydigan Suriya yo‘llari qoplamalarining ilashish xususiyatlarini nazorat qilishni ta’minlash. Yo‘llarda va issiqlik kamerasida mayatnikli asbob hamda PPK-MADI asbobi bilan o‘lchovlar o‘tkazilgan; qoplama harorati PPK ko‘rsatkichlariga sezilarli ta’sir qilmasligi ko‘rsatilgan va 90 km/soatgacha tezliklar uchun ilashish koeffitsiyentining eng kichik ruxsat etilgan qiymati 0,3 taklif etilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Substantiation of means and methods for monitoring skid resistance of road surfaces in Syria",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to enable skid resistance monitoring of Syrian road surfaces, which heat strongly in hot weather. Measurements with a pendulum tester and the PPK-MADI device were made on roads and in a thermal chamber; surface temperature was shown not to affect PPK readings significantly, and a minimum permissible friction coefficient of 0.3 for speeds up to 90 km/h is proposed. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020141,
+  "updatedAt": 1796300020141
+ },
+ {
+  "id": "a20261203-21",
+  "ident": "YR-20261203-21",
+  "title": "Мониторинг состояния нежестких дорожных конструкций на основе анализа диссипативных процессов при их деформировании",
+  "authors": [
+   "Тиратурян Артем Николаевич"
+  ],
+  "org": "Воронежский государственный технический университет (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 336,
+  "kw": [
+   "nobikr yo‘l to‘shamasi",
+   "monitoring",
+   "energiya dissipatsiyasi",
+   "dinamik yuklama",
+   "мониторинг дорожных одежд"
+  ],
+  "abs": "Диссертация на соискание учёной степени доктора наук (05.23.11). Созданы теоретические основы мониторинга нежёстких дорожных одежд в течение срока службы по энергии, рассеиваемой при динамическом воздействии транспортного потока. Предложены критерий сравнения проектной и фактической диссипации энергии и экспериментально-расчётный метод определения коэффициентов демпфирования по данным ударного нагружения; результаты использованы при разработке ГОСТ Р 58137-2018 и стандартов организации ГК «Автодор». Источник: каталог dissercat.com (доктор наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/monitoring-sostoyaniya-nezhestkikh-dorozhnykh-konstruktsii-na-osnove-analiza-dissipativnykh",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nobikr yo‘l konstruksiyalari holatini ularning deformatsiyalanishidagi dissipativ jarayonlarni tahlil qilish asosida monitoring qilish",
+    "ab": "Fan doktori dissertatsiyasi (05.23.11). Transport oqimining dinamik ta’sirida tarqaladigan energiya bo‘yicha nobikr yo‘l to‘shamalarini xizmat muddati davomida monitoring qilishning nazariy asoslari yaratilgan. Loyihaviy va haqiqiy energiya dissipatsiyasini taqqoslash mezoni hamda zarbali yuklash ma’lumotlari bo‘yicha so‘ndirish koeffitsiyentlarini aniqlashning tajriba-hisob usuli taklif etilgan; natijalar GOST R 58137-2018 va «Avtodor» GK tashkilot standartlarini ishlab chiqishda qo‘llangan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Condition monitoring of flexible pavement structures based on analysis of dissipative processes during their deformation",
+    "ab": "Doctor of Sciences thesis (05.23.11). It establishes theoretical foundations for monitoring flexible pavements over their service life by the energy dissipated under dynamic traffic loading. A criterion comparing design and actual energy dissipation and an experimental-computational method for determining damping coefficients from impact loading data are proposed; the results were used in developing GOST R 58137-2018 and Avtodor company standards. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020142,
+  "updatedAt": 1796300020142
+ },
+ {
+  "id": "a20261203-22",
+  "ident": "YR-20261203-22",
+  "title": "Учет структурных разрушений неукрепленного каменного материала оснований при проектировании дорожных одежд",
+  "authors": [
+   "Кудрявцев Андрей Николаевич"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 213,
+  "kw": [
+   "shag‘al asos",
+   "yo‘l to‘shamasi",
+   "qoldiq cho‘kish",
+   "tosh materiallar",
+   "щебёночное основание"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Предложено учитывать дробление и измельчение неукреплённого щебня в основаниях при расчёте остаточной осадки дорожной одежды. Разработаны расчётная модель, методика подбора каменного материала по маркам по дробимости, истираемости и морозостойкости, а также установка для динамических испытаний (патент на полезную модель); результаты включены в ОДМ «Альбом типовых конструкций нежёстких дорожных одежд». Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/uchet-strukturnykh-razrushenii-neukreplennogo-kamennogo-materiala-osnovanii-pri-proektirovan",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l to‘shamalarini loyihalashda asoslarning mustahkamlanmagan tosh materiali strukturaviy buzilishlarini hisobga olish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Yo‘l to‘shamasining qoldiq cho‘kishini hisoblashda asosdagi mustahkamlanmagan shag‘alning maydalanishi va yemirilishini hisobga olish taklif etilgan. Hisob modeli, tosh materialini maydalanuvchanlik, yeyiluvchanlik va sovuqbardoshlik markalari bo‘yicha tanlash uslubi hamda dinamik sinov qurilmasi (foydali model patenti) ishlab chiqilgan; natijalar «Nobikr yo‘l to‘shamalarining namunaviy konstruksiyalari albomi» ODMga kiritilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Accounting for structural degradation of unbound aggregate base material in pavement design",
+    "ab": "Candidate of Sciences thesis (05.23.11). It proposes accounting for crushing and degradation of unbound crushed stone in bases when calculating residual pavement settlement. A design model, a method for selecting aggregate by crushing, abrasion and frost resistance grades, and a dynamic test rig (utility model patent) were developed; the results were included in the industry guidance “Album of typical flexible pavement structures”. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020143,
+  "updatedAt": 1796300020143
+ },
+ {
+  "id": "a20261203-23",
+  "ident": "YR-20261203-23",
+  "title": "Обеспечение ровности проезда на подходах к мостам",
+  "authors": [
+   "Чан Дай Зунг"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 168,
+  "kw": [
+   "ko‘prikka yaqinlashish",
+   "ko‘tarma cho‘kishi",
+   "integral tayanch",
+   "EPS bloklar",
+   "подходы к мостам"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Изучены осадки насыпей на подходах к мостам с интегральными устоями. Выполнено конечно-элементное моделирование в PLAXIS 2D и MIDAS Civil с учётом способов улучшения грунтов основания и насыпи, включая блоки из пенополистирола (EPS); показано, что EPS-насыпи заметно снижают деформации, а сезонные температурные циклы существенно влияют на боковое давление грунта на устои. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/obespechenie-rovnosti-proezda-na-podkhodakh-k-mostam",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarga yaqinlashish joylarida harakat tekisligini ta’minlash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Integral tayanchli ko‘priklarga yaqinlashish joylaridagi ko‘tarmalar cho‘kishi o‘rganilgan. Asos va ko‘tarma gruntlarini yaxshilash usullari, jumladan penopolistirol (EPS) bloklarini hisobga olib PLAXIS 2D va MIDAS Civil dasturlarida chekli elementlar modellashtirish bajarilgan; EPS ko‘tarmalar deformatsiyalarni sezilarli kamaytirishi, mavsumiy harorat sikllari esa tayanchlarga gruntning yon bosimiga sezilarli ta’sir qilishi ko‘rsatilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Ensuring ride smoothness on bridge approaches",
+    "ab": "Candidate of Sciences thesis (05.23.11). Settlement of approach embankments to bridges with integral abutments is studied. Finite element modelling in PLAXIS 2D and MIDAS Civil was performed considering ground improvement of foundation and embankment soils, including expanded polystyrene (EPS) blocks; EPS embankments were shown to reduce deformations markedly, while seasonal temperature cycles significantly affect lateral earth pressure on abutments. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020144,
+  "updatedAt": 1796300020144
+ },
+ {
+  "id": "a20261203-24",
+  "ident": "YR-20261203-24",
+  "title": "Совершенствование метода расчета долговечности асфальтобетонного покрытия на ортотропной плите мостов по критерию усталостного разрушения",
+  "authors": [
+   "Поляков Сергей Юрьевич"
+  ],
+  "org": "Сибирский государственный университет путей сообщения (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 165,
+  "kw": [
+   "ortotrop plita",
+   "asfaltbeton qoplama",
+   "charchoq",
+   "po‘lat ko‘prik",
+   "ортотропная плита"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Уточнён расчёт усталостной долговечности асфальтобетонного покрытия на ортотропных плитах металлических мостов. Выполнены натурные измерения деформаций и сопоставление с расчётами МКЭ (MIDAS Civil) с учётом вязкоупругих свойств, температуры и податливости основания; предложенный алгоритм применён при ремонте моста через р. Томь и в СТУ для моста через Северную Двину. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-metoda-rascheta-dolgovechnosti-asfaltobetonnogo-pokrytiya-na-ortotropnoi",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarning ortotrop plitasidagi asfaltbeton qoplama uzoq muddatliligini charchoqdan buzilish mezoni bo‘yicha hisoblash usulini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Metall ko‘priklarning ortotrop plitalaridagi asfaltbeton qoplamaning charchoqqa chidamliligi hisobi aniqlashtirilgan. Deformatsiyalar natura sharoitida o‘lchanib, yopishqoq-elastik xususiyatlar, harorat va asos podatlivligini hisobga olgan chekli elementlar hisoblari (MIDAS Civil) bilan solishtirilgan; taklif etilgan algoritm Tom daryosi ustidagi ko‘prikni ta’mirlashda va Shimoliy Dvina daryosi ustidagi ko‘prik uchun maxsus texnik shartlarda qo‘llangan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving the fatigue-based durability design method for asphalt concrete surfacing on orthotropic bridge decks",
+    "ab": "Candidate of Sciences thesis (05.23.11). The fatigue life calculation of asphalt concrete surfacing on orthotropic decks of steel bridges is refined. Field strain measurements were compared with FEM analyses (MIDAS Civil) accounting for viscoelastic properties, temperature and support compliance; the proposed algorithm was applied in repairing the bridge over the Tom River and in special specifications for a bridge over the Northern Dvina. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020145,
+  "updatedAt": 1796300020145
+ },
+ {
+  "id": "a20261203-25",
+  "ident": "YR-20261203-25",
+  "title": "Применение трубобетонных конструкций с оболочкой из полимерных композиционных материалов при строительстве малых мостов",
+  "authors": [
+   "Михалдыкин Евгений Сергеевич"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 129,
+  "kw": [
+   "kichik ko‘priklar",
+   "kompozit materiallar",
+   "quvurbeton",
+   "arkali konstruksiya",
+   "трубобетон"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Разработана методология применения арочных трубобетонных конструкций с углепластиковой оболочкой для малых мостов. Предложены математическая модель и методика расчёта несущей способности сжато-изгибаемых элементов, проведены испытания натурных балочных и арочных образцов (средняя погрешность методики — 13,5%); разработаны СТО и проектная документация пилотного моста в Ульяновской области. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/primenenie-trubobetonnykh-konstruktsii-s-obolochkoi-iz-polimernykh-kompozitsionnykh-material",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kichik ko‘priklar qurilishida polimer kompozit materiallardan qobiqli quvurbeton konstruksiyalarni qo‘llash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Kichik ko‘priklar uchun uglepластik qobiqli arkali quvurbeton konstruksiyalarni qo‘llash metodologiyasi ishlab chiqilgan. Siqilib-egiluvchi elementlarning yuk ko‘tarish qobiliyatini hisoblash modeli va uslubi taklif etilgan, natura balka va arka namunalari sinovdan o‘tkazilgan (uslubning o‘rtacha xatoligi — 13,5%); Ulyanovsk viloyatidagi tajriba ko‘prigi uchun tashkilot standarti va loyiha hujjatlari ishlab chiqilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Use of concrete-filled tubes with polymer composite shells in the construction of small bridges",
+    "ab": "Candidate of Sciences thesis (05.23.11). A methodology is developed for using arched concrete-filled tubular structures with a carbon fibre composite shell in small bridges. A mathematical model and a method for calculating the load-bearing capacity of members under compression and bending are proposed, and full-scale beam and arch specimens were tested (mean error of the method 13.5%); a company standard and design documentation for a pilot bridge in Ulyanovsk Region were produced. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020146,
+  "updatedAt": 1796300020146
+ },
+ {
+  "id": "a20261203-26",
+  "ident": "YR-20261203-26",
+  "title": "Комплексная экспериментальная оценка динамических параметров пролетных строений балочных мостов",
+  "authors": [
+   "Афанасьев Владимир Сергеевич"
+  ],
+  "org": "Российский университет транспорта (Rossiya)",
+  "cat": "thesis",
+  "year": 2020,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 134,
+  "kw": [
+   "ko‘priklarni saqlash",
+   "dinamik sinov",
+   "modal tahlil",
+   "yuk ko‘tarish qobiliyati",
+   "динамические испытания мостов"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Цель — переход от планово-предупредительного содержания мостов к содержанию по фактическому состоянию на основе динамических параметров. Выполнены динамические испытания путепроводов с применением операционного модального анализа, построены регрессионные модели связи грузоподъёмности с собственными частотами и учтено влияние температуры. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/kompleksnaya-eksperimentalnaya-otsenka-dinamicheskikh-parametrov-proletnykh-stroenii-balochn",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Balkali ko‘priklar oraliq qurilmalarining dinamik parametrlarini kompleks eksperimental baholash",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Maqsad — ko‘priklarni rejali saqlashdan dinamik parametrlar asosida haqiqiy holat bo‘yicha saqlashga o‘tish. Yo‘l o‘tkazgichlarda operatsion modal tahlil qo‘llanib dinamik sinovlar o‘tkazilgan, yuk ko‘tarish qobiliyati va xususiy chastotalar bog‘liqligining regressiya modellari tuzilgan hamda harorat ta’siri hisobga olingan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Comprehensive experimental assessment of dynamic parameters of beam bridge superstructures",
+    "ab": "Candidate of Sciences thesis (05.23.11). The aim is to move from scheduled bridge maintenance to condition-based maintenance using dynamic parameters. Dynamic tests of overpasses with operational modal analysis were performed, regression models linking load-carrying capacity with natural frequencies were built, and the effect of temperature was taken into account. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020147,
+  "updatedAt": 1796300020147
+ },
+ {
+  "id": "a20261203-27",
+  "ident": "YR-20261203-27",
+  "title": "Моделирование напряженного состояния оснований и подземных частей бесконусных армогрунтовых устоев автодорожных мостов",
+  "authors": [
+   "Тарасов Александр Александрович"
+  ],
+  "org": "Воронежский государственный технический университет (Rossiya)",
+  "cat": "thesis",
+  "year": 2020,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 155,
+  "kw": [
+   "armogrunt tayanch",
+   "ko‘prik tayanchi",
+   "qoziqlar",
+   "chekli elementlar usuli",
+   "армогрунтовые устои"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Рассмотрен расчёт бесконусных армогрунтовых устоев автодорожных мостов с раздельными функциями. Предложены расчёт устойчивости оснований на глубокий сдвиг, МКЭ-моделирование взаимодействия свай с грунтом под весом насыпи и нелинейный деформационный расчёт внецентренно сжатых железобетонных элементов; методика применена в проектах путепроводов. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/modelirovanie-napryazhennogo-sostoyaniya-osnovanii-i-podzemnykh-chastei-beskonusnykh-armogru",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘li ko‘priklarining konussiz armogrunt tayanchlari asoslari va yer osti qismlarining kuchlanganlik holatini modellashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Vazifalari ajratilgan konussiz armogrunt tayanchlarni hisoblash ko‘rib chiqilgan. Asoslarning chuqur siljishga turg‘unligi hisobi, ko‘tarma og‘irligi ostida qoziqlarning grunt bilan o‘zaro ta’sirini chekli elementlar usulida modellashtirish va nomarkaziy siqilgan temir-beton elementlarning nochiziqli deformatsion hisobi taklif etilgan; uslub yo‘l o‘tkazgichlar loyihalarida qo‘llangan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Modelling the stress state of foundations and underground parts of coneless reinforced-soil abutments of road bridges",
+    "ab": "Candidate of Sciences thesis (05.23.11). Design of coneless reinforced-soil abutments of road bridges with separated functions is considered. It proposes a deep-shear stability check of foundations, FEM modelling of pile–soil interaction under embankment weight, and nonlinear deformation analysis of eccentrically compressed reinforced concrete members; the method was applied in overpass projects. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020148,
+  "updatedAt": 1796300020148
+ },
+ {
+  "id": "a20261203-28",
+  "ident": "YR-20261203-28",
+  "title": "Совершенствование методики расчета на выносливость железобетонной плиты проезжей части автодорожных мостов",
+  "authors": [
+   "Новак Николай Юрьевич"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2020,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 132,
+  "kw": [
+   "qatnov qismi plitasi",
+   "chidamlilik",
+   "payvand birikmalar",
+   "temir-beton ko‘prik",
+   "выносливость"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Усовершенствован расчёт на выносливость железобетонной плиты проезжей части автодорожных мостов с рабочей арматурой, имеющей крестообразные сварные соединения. Выполнены испытания стержней и полноразмерных фрагментов плиты, сопоставление с расчётами МКЭ (MIDAS Civil); предложена корректировка понижающего коэффициента βpw, разработан СТО 01373996-001-2015. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-metodiki-rascheta-na-vynoslivost-zhelezobetonnoi-plity-proezzhei-chasti",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘li ko‘priklari qatnov qismi temir-beton plitasini chidamlilikka hisoblash uslubini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Ishchi armaturasida xochsimon payvand birikmalar bo‘lgan qatnov qismi temir-beton plitasini chidamlilikka hisoblash takomillashtirilgan. Sterjenlar va plitaning to‘liq o‘lchamli fragmentlari sinovdan o‘tkazilib, chekli elementlar hisoblari (MIDAS Civil) bilan solishtirilgan; βpw kamaytiruvchi koeffitsiyentiga tuzatish taklif etilgan, STO 01373996-001-2015 ishlab chiqilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving the fatigue design method for reinforced concrete deck slabs of road bridges",
+    "ab": "Candidate of Sciences thesis (05.23.11). Fatigue design of reinforced concrete deck slabs of road bridges with main reinforcement having cross-shaped welded joints is improved. Bars and full-scale slab fragments were tested and compared with FEM analyses (MIDAS Civil); an adjustment of the reduction factor βpw is proposed and company standard STO 01373996-001-2015 was developed. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020149,
+  "updatedAt": 1796300020149
+ },
+ {
+  "id": "a20261203-29",
+  "ident": "YR-20261203-29",
+  "title": "Рациональные конструктивно-технологические решения вантовых мостов с железобетонной балкой жесткости для условий Мьянмы",
+  "authors": [
+   "Маунг Маунг Вин Аунг"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 142,
+  "kw": [
+   "vantali ko‘prik",
+   "temir-beton bikrlik balkasi",
+   "polzuchest",
+   "Midas Civil",
+   "вантовые мосты"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Разработаны рациональные конструктивно-технологические решения вантовых мостов с железобетонной балкой жёсткости для условий Мьянмы на основе исследования напряжённо-деформированного состояния несущих элементов. Выполнено конечно-элементное моделирование в Midas Civil, исследованы упругая работа конструкции, влияние ползучести и усадки бетона, выбор технологии возведения. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/ratsionalnye-konstruktivno-tekhnologicheskie-resheniya-vantovykh-mostov-s-zhelezobetonnoi",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Myanma sharoitlari uchun temir-beton bikrlik balkali vantali ko‘priklarning oqilona konstruktiv-texnologik yechimlari",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Yuk ko‘taruvchi elementlarning kuchlanganlik-deformatsiya holatini tadqiq etish asosida Myanma sharoitlari uchun temir-beton bikrlik balkali vantali ko‘priklarning oqilona konstruktiv-texnologik yechimlari ishlab chiqilgan. Midas Civil dasturida chekli elementlar modellashtirish bajarilgan, konstruksiyaning elastik ishi, betonning siljuvchanligi (polzuchest) va kirishishi ta’siri hamda qurish texnologiyasini tanlash o‘rganilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Rational structural and construction solutions for cable-stayed bridges with a reinforced concrete stiffening girder for Myanmar conditions",
+    "ab": "Candidate of Sciences thesis (05.23.11). Rational structural and construction solutions for cable-stayed bridges with a reinforced concrete stiffening girder are developed for Myanmar based on a study of the stress-strain state of load-bearing members. Finite element modelling in Midas Civil was performed, and elastic behaviour, the effects of concrete creep and shrinkage, and the choice of erection technology were studied. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020150,
+  "updatedAt": 1796300020150
+ },
+ {
+  "id": "a20261203-30",
+  "ident": "YR-20261203-30",
+  "title": "Совершенствование методов расчёта сталежелезобетонных пролётных строений мостов с учётом податливости конструкций объединения бетона и стали",
+  "authors": [
+   "Козлов Алексей Владимирович"
+  ],
+  "org": "Воронежский государственный технический университет (Rossiya)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 155,
+  "kw": [
+   "po‘lat-temir-beton ko‘prik",
+   "birlashtirish",
+   "siljish",
+   "oraliq qurilma",
+   "сталежелезобетонные мосты"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Усовершенствован расчёт сталежелезобетонных пролётных строений мостов с учётом проскальзывания железобетонной плиты по стальной балке и его влияния на напряжённо-деформированное состояние. Получены аналитические зависимости смещения плиты от сдвиговой жёсткости шва, экспериментальные данные по стыку и масштабной модели, даны рекомендации для национального стандарта. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-metodov-rascheta-stalezhelezobetonnykh-proletnykh-stroenii-mostov-s-uchet",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Beton va po‘latni birlashtiruvchi konstruksiyalar podatlivligini hisobga olib ko‘priklarning po‘lat-temir-beton oraliq qurilmalarini hisoblash usullarini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Temir-beton plitaning po‘lat balka bo‘ylab sirpanishi va uning kuchlanganlik-deformatsiya holatiga ta’sirini hisobga olib po‘lat-temir-beton oraliq qurilmalar hisobi takomillashtirilgan. Plita siljishining chok siljish bikrligiga bog‘liqligining analitik ifodalari, birikma va masshtabli model bo‘yicha tajriba ma’lumotlari olingan, milliy standart uchun tavsiyalar berilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving design methods for steel-concrete composite bridge superstructures considering the compliance of shear connectors",
+    "ab": "Candidate of Sciences thesis (05.23.11). Design of steel-concrete composite bridge superstructures is improved by accounting for slip of the concrete slab on the steel girder and its effect on the stress-strain state. Analytical relationships between slab slip and joint shear stiffness, experimental data on the connection and a scale model were obtained, and recommendations for a national standard are given. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020151,
+  "updatedAt": 1796300020151
+ },
+ {
+  "id": "a20261203-31",
+  "ident": "YR-20261203-31",
+  "title": "Исследование закономерностей движения транспортных потоков для проектирования выделенных полос наземного общественного транспорта",
+  "authors": [
+   "Ле Дык Лонг"
+  ],
+  "org": "МАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2022,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 169,
+  "kw": [
+   "ajratilgan tasma",
+   "jamoat transporti",
+   "transport oqimi",
+   "chorrahalar",
+   "выделенные полосы"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Работа посвящена проектированию выделенных полос для автобусного транспорта на городских улицах Вьетнама с целью уменьшить задержки общественного транспорта на пересечениях. Натурные наблюдения скоростей, очередей и задержек на регулируемых и нерегулируемых пересечениях сочетаются с вероятностными математическими моделями; даны рекомендации по проектированию. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/issledovanie-zakonomernostei-dvizheniya-transportnykh-potokov-dlya-proektirovaniya-vydelenny",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yer usti jamoat transporti uchun ajratilgan tasmalarni loyihalashda transport oqimlari harakati qonuniyatlarini tadqiq etish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Ish Vyetnam shahar ko‘chalarida avtobuslar uchun ajratilgan tasmalarni loyihalashga, chorrahalarda jamoat transporti kechikishlarini kamaytirishga bag‘ishlangan. Boshqariladigan va boshqarilmaydigan chorrahalarda tezlik, navbat va kechikishlarni natura kuzatuvlari ehtimoliy matematik modellar bilan birlashtirilgan; loyihalash bo‘yicha tavsiyalar berilgan. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Study of traffic flow patterns for the design of dedicated lanes for surface public transport",
+    "ab": "Candidate of Sciences thesis (05.23.11). The work addresses the design of dedicated bus lanes on urban streets in Vietnam to reduce public transport delays at intersections. Field observations of speeds, queues and delays at signalised and unsignalised intersections are combined with probabilistic mathematical models, and design recommendations are given. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020152,
+  "updatedAt": 1796300020152
+ },
+ {
+  "id": "a20261203-32",
+  "ident": "YR-20261203-32",
+  "title": "Совершенствование методов дистанционного мониторинга транспортных потоков для проектирования улично-дорожной сети крупных городов",
+  "authors": [
+   "Тимоховец Вера Дмитриевна"
+  ],
+  "org": "СибАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2020,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 133,
+  "kw": [
+   "transport oqimi monitoringi",
+   "ko‘cha-yo‘l tarmog‘i",
+   "video kuzatuv",
+   "harakat jadalligi",
+   "улично-дорожная сеть"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата наук (05.23.11). Усовершенствованы методы дистанционного мониторинга транспортных потоков для проектирования улично-дорожной сети крупных городов. Предложены типизация улиц и городских дорог и мультипараметрические зависимости интенсивности и плотности движения по данным видеонаблюдения; разработан программный продукт, расхождение с натурными данными, по заявлению автора, не превышает 15%. Источник: каталог dissercat.com (кандидат наук, 05.23.11).",
+  "link": "https://www.dissercat.com/content/sovershenstvovanie-metodov-distantsionnogo-monitoringa-transportnykh-potokov-dlya-proektirov",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yirik shaharlar ko‘cha-yo‘l tarmog‘ini loyihalash uchun transport oqimlarini masofaviy monitoring qilish usullarini takomillashtirish",
+    "ab": "Fan nomzodi dissertatsiyasi (05.23.11). Yirik shaharlar ko‘cha-yo‘l tarmog‘ini loyihalash uchun transport oqimlarini masofaviy monitoring qilish usullari takomillashtirilgan. Ko‘chalar va shahar yo‘llarini turlarga ajratish hamda video kuzatuv ma’lumotlari bo‘yicha harakat jadalligi va zichligining ko‘p parametrli bog‘liqliklari taklif etilgan; dasturiy mahsulot ishlab chiqilgan, muallif ma’lumotiga ko‘ra natura ma’lumotlaridan farqi 15% dan oshmaydi. Manba: dissercat.com katalogi."
+   },
+   "en": {
+    "t": "Improving remote traffic flow monitoring methods for designing the street and road network of large cities",
+    "ab": "Candidate of Sciences thesis (05.23.11). Remote traffic flow monitoring methods for street network design in large cities are improved. A typology of streets and urban roads and multi-parameter relationships of traffic volume and density from video surveillance data are proposed; a software product was developed, and according to the author the deviation from field data does not exceed 15%. Source: dissercat.com catalogue."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796300020153,
+  "updatedAt": 1796300020153
  }
 ]
