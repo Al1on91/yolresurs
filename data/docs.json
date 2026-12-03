@@ -31714,5 +31714,1225 @@
   "fileSize": 0,
   "createdAt": 1796305439729,
   "updatedAt": 1796305439729
+ },
+ {
+  "id": "a20261203-147",
+  "ident": "YR-20261203-147",
+  "title": "A New Ensemble Prediction Method for Reclaimed Asphalt Pavement (RAP) Mixtures Containing Different Constituents",
+  "authors": [
+   "Zeynab Alipour"
+  ],
+  "org": "Buildings",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "RAP",
+   "charchoq",
+   "izlanish",
+   "mashinaviy o‘qitish",
+   "bashorat"
+  ],
+  "abs": "Journal article proposing COA-KNN, an ensemble method combining the coyote optimisation algorithm with K-nearest neighbours, to predict fatigue and rutting performance of reclaimed asphalt pavement (RAP) mixtures instead of long, material-consuming laboratory tests. It was compared with random forest, gradient boosting, decision tree regression and multiple linear regression, and the influence of each variable was analysed. Source: academia.edu.",
+  "link": "https://www.academia.edu/180616198/A_New_Ensemble_Prediction_Method_for_Reclaimed_Asphalt_Pavement_RAP_Mixtures_Containing_Different_Constituents",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli tarkibli qayta ishlangan asfalt (RAP) aralashmalari uchun yangi ansambl bashorat usuli",
+    "ab": "Uzoq davom etadigan va ko‘p material talab qiladigan laboratoriya sinovlari o‘rniga RAP aralashmalarining charchoq va izlanishini bashorat qilish uchun koyot optimallashtirish algoritmi va K-eng yaqin qo‘shni usulini birlashtirgan COA-KNN ansambl usulini taklif etgan jurnal maqolasi. U tasodifiy o‘rmon, gradiyent kuchaytirish, qaror daraxti va ko‘p chiziqli regressiya bilan solishtirilgan, har bir o‘zgaruvchining ta’siri tahlil qilingan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Новый ансамблевый метод прогноза для смесей с RAP различного состава",
+    "ab": "Журнальная статья, предлагающая ансамблевый метод COA-KNN (алгоритм оптимизации койота + k ближайших соседей) для прогноза усталости и колееобразования смесей с RAP вместо длительных лабораторных испытаний. Метод сравнен со случайным лесом, градиентным бустингом, деревом решений и множественной регрессией, проанализировано влияние каждой переменной. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713228,
+  "updatedAt": 1796305713228
+ },
+ {
+  "id": "a20261203-148",
+  "ident": "YR-20261203-148",
+  "title": "The Impact of Recycled Concrete Aggregate on the Stiffness, Fatigue, and Low-Temperature Performance of Asphalt Mixtures for Road Construction",
+  "authors": [
+   "Goran Mladenovic"
+  ],
+  "org": "Sustainability",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qayta ishlangan beton to‘ldiruvchisi",
+   "asfalt asos qatlami",
+   "charchoq",
+   "past harorat",
+   "bikrlik"
+  ],
+  "abs": "Journal article analysing fine and coarse recycled concrete aggregate (RCA, up to 45% by mass) as a substitute for natural aggregate in nine asphalt mixtures for base courses, comparing physical and mechanical properties, stiffness, fatigue and low-temperature performance with a natural-aggregate control; RCA required more bitumen than the control mixture (up to 1%). Source: academia.edu.",
+  "link": "https://www.academia.edu/165823170/The_Impact_of_Recycled_Concrete_Aggregate_on_the_Stiffness_Fatigue_and_Low_Temperature_Performance_of_Asphalt_Mixtures_for_Road_Construction",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan beton to‘ldiruvchisining yo‘l qurilishidagi asfalt aralashmalarining bikrligi, charchoq va past haroratdagi xususiyatlariga ta’siri",
+    "ab": "Asos qatlamlari uchun to‘qqizta asfalt aralashmasida tabiiy to‘ldiruvchi o‘rniga mayda va yirik qayta ishlangan beton to‘ldiruvchisini (massa bo‘yicha 45% gacha) qo‘llashni tahlil qilgan jurnal maqolasi; fizik-mexanik xususiyatlar, bikrlik, charchoq va past haroratdagi ishlash tabiiy to‘ldiruvchili nazorat bilan solishtirilgan; qayta ishlangan to‘ldiruvchi ko‘proq bitum (1% gacha) talab qilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние заполнителя из дроблёного бетона на жёсткость, усталость и низкотемпературные свойства асфальтобетонных смесей",
+    "ab": "Журнальная статья об использовании мелкого и крупного заполнителя из дроблёного бетона (до 45% по массе) вместо природного в девяти смесях для нижних слоёв с оценкой физико-механических свойств, жёсткости, усталости и низкотемпературных свойств в сравнении с контрольной смесью; такие смеси требовали больше битума (до 1%). Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713229,
+  "updatedAt": 1796305713229
+ },
+ {
+  "id": "a20261203-149",
+  "ident": "YR-20261203-149",
+  "title": "Size effect regarding fatigue evaluation of asphalt mixtures",
+  "authors": [
+   "Didier Bodin"
+  ],
+  "org": "Road Materials and Pavement Design",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "charchoq",
+   "masshtab effekti",
+   "asfaltbeton",
+   "nolokal shikastlanish modeli",
+   "sinov usullari"
+  ],
+  "abs": "Journal article presenting fatigue tests on asphalt concrete specimens of three geometrically similar sizes, revealing a size effect on fatigue assessment. A nonlocal fatigue damage model accounting for material heterogeneity agreed qualitatively with the results; differences were attributed to viscoelasticity-induced thermal softening, which must be quantified and coupled with damage. Source: academia.edu.",
+  "link": "https://www.academia.edu/157869315/Size_effect_regarding_fatigue_evaluation_of_asphalt_mixtures",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarini charchoqqa baholashda masshtab effekti",
+    "ab": "Geometrik o‘xshash uch o‘lchamdagi asfaltbeton namunalarining charchoq sinovlarini keltirgan va charchoqni baholashda masshtab effektini aniqlagan jurnal maqolasi. Material bir jinsli emasligini hisobga oluvchi nolokal charchoq shikastlanishi modeli natijalar bilan sifat jihatdan mos kelgan; farqlar yopishqoq-elastiklik tufayli qizib yumshashga bog‘langan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Масштабный эффект при оценке усталости асфальтобетонных смесей",
+    "ab": "Журнальная статья с результатами усталостных испытаний геометрически подобных образцов трёх размеров, выявившими масштабный эффект. Нелокальная модель усталостного повреждения, учитывающая неоднородность материала, качественно согласуется с опытом; расхождения объяснены разогревом и размягчением из-за вязкоупругости. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713230,
+  "updatedAt": 1796305713230
+ },
+ {
+  "id": "a20261203-150",
+  "ident": "YR-20261203-150",
+  "title": "Revolutionizing Self-Healing Asphalt: Optimized Encapsulated Rejuvenators for Enhanced Durability and Sustainability",
+  "authors": [
+   "Civil Engineering Journal"
+  ],
+  "org": "Civil Engineering Journal",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘z-o‘zini tiklovchi asfalt",
+   "kapsulalangan rejuvenatorlar",
+   "ishlatilgan oshxona yog‘i",
+   "chidamlilik",
+   "rejuvenator"
+  ],
+  "abs": "Journal article on encapsulated rejuvenators for self-healing asphalt made with waste cooking oil and Fischer–Tropsch bright stock oil in capsule sizes of 1, 2 and 3 mm. Compressive strength, thermal stability and rupture resistance in wet conditions were tested under asphalt production stresses and temperatures, showing the critical influence of capsule size and composition. Source: academia.edu.",
+  "link": "https://www.academia.edu/145499873/Revolutionizing_Self_Healing_Asphalt_Optimized_Encapsulated_Rejuvenators_for_Enhanced_Durability_and_Sustainability",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘z-o‘zini tiklovchi asfalt: chidamlilik va barqarorlik uchun optimallashtirilgan kapsulalangan rejuvenatorlar",
+    "ab": "Ishlatilgan oshxona yog‘i va Fisher-Tropsh moyidan tayyorlangan, 1, 2 va 3 mm o‘lchamli kapsulalardagi rejuvenatorlar bo‘yicha jurnal maqolasi. Asfalt ishlab chiqarish kuchlanishi va haroratida siqilishdagi mustahkamlik, issiqlikka chidamlilik va nam sharoitda yorilishga qarshilik sinalgan; kapsula o‘lchami va tarkibining hal qiluvchi ta’siri ko‘rsatilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Самовосстанавливающийся асфальтобетон: оптимизированные капсулированные омолаживатели",
+    "ab": "Журнальная статья о капсулированных омолаживателях на основе отработанного кулинарного масла и масла Фишера–Тропша с капсулами 1, 2 и 3 мм. Испытаны прочность при сжатии, термостабильность и стойкость к разрыву во влажных условиях при температурах и напряжениях производства смеси; показано определяющее влияние размера и состава капсул. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713231,
+  "updatedAt": 1796305713231
+ },
+ {
+  "id": "a20261203-151",
+  "ident": "YR-20261203-151",
+  "title": "Early performance properties of cold asphalt mixes for patching works",
+  "authors": [
+   "Kálmán Adorjányi"
+  ],
+  "org": "Conference paper",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sovuq asfalt aralashmalari",
+   "yamoq ta’mir",
+   "chuqurchalar",
+   "bilvosita cho‘zilish",
+   "bikrlik moduli"
+  ],
+  "abs": "Conference paper on early mechanical properties of three cold asphalt mixes used for provisional winter pothole repair before permanent hot-mix repair in spring; indirect tensile strength and stiffness modulus were tested at +5 °C and +15 °C. Source: academia.edu.",
+  "link": "https://www.academia.edu/145187173/Early_performance_properties_of_cold_asphalt_mixes_for_patching_works",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yamoq ta’mir uchun sovuq asfalt aralashmalarining dastlabki xususiyatlari",
+    "ab": "Bahorda issiq aralashma bilan doimiy ta’mirdan oldin qishda chuqurchalarni vaqtincha ta’mirlashda qo‘llanadigan uchta sovuq asfalt aralashmasining dastlabki mexanik xususiyatlari bo‘yicha konferensiya maqolasi; bilvosita cho‘zilish mustahkamligi va bikrlik moduli +5 °C va +15 °C da sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Начальные свойства холодных асфальтобетонных смесей для ямочного ремонта",
+    "ab": "Доклад о начальных механических свойствах трёх холодных смесей для временного зимнего ремонта выбоин до весеннего ремонта горячей смесью; прочность на непрямое растяжение и модуль жёсткости определены при +5 °C и +15 °C. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713232,
+  "updatedAt": 1796305713232
+ },
+ {
+  "id": "a20261203-152",
+  "ident": "YR-20261203-152",
+  "title": "Uncertainty Quantification of Fatigue Life for Cement-Stabilized Cold Recycled Mixtures Using Probabilistic Programming",
+  "authors": [
+   "Shenghan Zhuang"
+  ],
+  "org": "Materials",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sovuq qayta ishlash",
+   "sement bilan mustahkamlash",
+   "charchoq",
+   "noaniqlik",
+   "ehtimoliy dasturlash"
+  ],
+  "abs": "Journal article developing an uncertainty quantification method based on the PyMC3 probabilistic programming package to characterise uncertainty in fatigue life of cement-stabilised cold recycled mixtures from fatigue test data and the fatigue life formula, since construction environment and operator effects make fatigue tests uncertain. Source: academia.edu.",
+  "link": "https://www.academia.edu/145054262/Uncertainty_Quantification_of_Fatigue_Life_for_Cement_Stabilized_Cold_Recycled_Mixtures_Using_Probabilistic_Programming",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sement bilan mustahkamlangan sovuq qayta ishlangan aralashmalar charchoq muddatining noaniqligini ehtimoliy dasturlash bilan baholash",
+    "ab": "Qurilish sharoiti va ijrochi ta’siri charchoq sinovlarini noaniq qilishini hisobga olib, sement bilan mustahkamlangan sovuq qayta ishlangan aralashmalar charchoq muddatining noaniqligini sinov ma’lumotlari va charchoq formulasi asosida PyMC3 ehtimoliy dasturlash paketi bilan baholash usulini ishlab chiqqan jurnal maqolasi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Количественная оценка неопределённости усталостной долговечности смесей холодного ресайклинга с цементом методами вероятностного программирования",
+    "ab": "Журнальная статья о методе количественной оценки неопределённости усталостной долговечности смесей холодного ресайклинга, укреплённых цементом, на основе пакета PyMC3 по данным испытаний и формуле усталости с учётом влияния условий и исполнителей. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713233,
+  "updatedAt": 1796305713233
+ },
+ {
+  "id": "a20261203-153",
+  "ident": "YR-20261203-153",
+  "title": "A SYSTEMATIC REVIEW ON HIGH AND LOW-TEMPERATURE PERFORMANCE OF NANOMODIFIED ASPHALT BINDER CONSIDERING SHORT AND LONG-TERM AGING",
+  "authors": [
+   "Abdur Razzak Zubaer"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nanomodifikatsiyalangan bitum",
+   "uglerod nanotrubkalari",
+   "Al₂O₃",
+   "TiO₂",
+   "eskirish"
+  ],
+  "abs": "Systematic review of high- and low-temperature performance of asphalt binders modified with carbon nanotubes, nano-Al₂O₃ and nano-TiO₂ under short- and long-term ageing (RTFO, PAV), covering findings from 2014 to 2023 on durability against ageing, fatigue cracking, temperature, moisture damage and permanent deformation. Source: academia.edu.",
+  "link": "https://www.academia.edu/144569117/A_SYSTEMATIC_REVIEW_ON_HIGH_AND_LOW_TEMPERATURE_PERFORMANCE_OF_NANOMODIFIED_ASPHALT_BINDER_CONSIDERING_SHORT_AND_LONG_TERM_AGING",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qisqa va uzoq muddatli eskirishni hisobga olib nanomodifikatsiyalangan bitumning yuqori va past haroratdagi xususiyatlari: tizimli sharh",
+    "ab": "Uglerod nanotrubkalari, nano-Al₂O₃ va nano-TiO₂ bilan modifikatsiyalangan bitumlarning qisqa va uzoq muddatli eskirishdan (RTFO, PAV) keyingi yuqori va past haroratdagi xususiyatlari bo‘yicha 2014–2023 yillardagi tadqiqotlarning tizimli sharhi: eskirish, charchoq yorilishi, harorat, namlik va qoldiq deformatsiyaga chidamlilik. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Систематический обзор высоко- и низкотемпературных свойств наномодифицированных битумов с учётом кратко- и долгосрочного старения",
+    "ab": "Систематический обзор свойств битумов, модифицированных углеродными нанотрубками, нано-Al₂O₃ и нано-TiO₂, при высоких и низких температурах после старения (RTFO, PAV) по работам 2014–2023 гг.: стойкость к старению, усталостному растрескиванию, влаге и пластическим деформациям. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713234,
+  "updatedAt": 1796305713234
+ },
+ {
+  "id": "a20261203-154",
+  "ident": "YR-20261203-154",
+  "title": "Fatigue Analysis for Void Repair of Cement Concrete Pavement with Under Slab by Polymer Grouting",
+  "authors": [
+   "Civil Engineering Journal"
+  ],
+  "org": "Civil Engineering Journal",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sement-beton qoplama",
+   "plita ostidagi bo‘shliqlar",
+   "polimer in’eksiya",
+   "charchoq",
+   "ABAQUS"
+  ],
+  "abs": "Journal article on fatigue analysis of cement concrete pavement slabs with underlying voids before and after polymer grouting repair. A damage constitutive model implemented via UMAT in ABAQUS under moving cyclic loads showed that Mises stress and vertical displacement of the repaired slab are very close to the normal state. Source: academia.edu.",
+  "link": "https://www.academia.edu/144050223/Fatigue_Analysis_for_Void_Repair_of_Cement_Concrete_Pavement_with_Under_Slab_by_Polymer_Grouting",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Plita ostidagi bo‘shliqlarni polimer in’eksiya bilan to‘ldirilgan sement-beton qoplamaning charchoq tahlili",
+    "ab": "Plita ostida bo‘shliq paydo bo‘lgan sement-beton qoplamaning polimer in’eksiya bilan ta’mirlashdan oldin va keyin charchoq tahlili bo‘yicha jurnal maqolasi. ABAQUS’da UMAT orqali kiritilgan shikastlanish modeli harakatlanuvchi tsiklik yukda ta’mirlangan plitaning Mizes kuchlanishi va vertikal ko‘chishi normal holatga juda yaqin ekanini ko‘rsatgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Анализ усталости цементобетонного покрытия после заполнения пустот под плитой полимерной инъекцией",
+    "ab": "Журнальная статья об усталостном анализе цементобетонных плит с пустотами в основании до и после ремонта полимерной инъекцией. Модель повреждаемости (UMAT в ABAQUS) при подвижной циклической нагрузке показала, что напряжения по Мизесу и прогибы отремонтированной плиты близки к нормальному состоянию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713235,
+  "updatedAt": 1796305713235
+ },
+ {
+  "id": "a20261203-155",
+  "ident": "YR-20261203-155",
+  "title": "The Suitability of Bailey Method for Design of Local Asphalt Concrete Mixture",
+  "authors": [
+   "Civil Engineering Journal"
+  ],
+  "org": "Civil Engineering Journal",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Bailey usuli",
+   "granulometriya",
+   "asfaltbeton loyihalash",
+   "Marshall sinovi",
+   "Iroq"
+  ],
+  "abs": "Journal article on designing asphalt concrete wearing and binder courses (NMAS 12.5 and 19 mm) to the Iraqi specification with the Bailey method using six gradations and 240 specimens. Marshall stability increased while flow and bulk density decreased with rising chosen unit weight, and volumetric properties were analysed. Source: academia.edu.",
+  "link": "https://www.academia.edu/143902623/The_Suitability_of_Bailey_Method_for_Design_of_Local_Asphalt_Concrete_Mixture",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mahalliy asfaltbeton aralashmasini loyihalashda Bailey usulining yaroqliligi",
+    "ab": "Iroq talablari bo‘yicha ustki va bog‘lovchi asfaltbeton qatlamlarini (eng katta nominal o‘lcham 12,5 va 19 mm) oltita granulometriya va 240 ta namunada Bailey usulida loyihalash bo‘yicha jurnal maqolasi. Tanlangan birlik og‘irlik oshishi bilan Marshall turg‘unligi oshgan, oquvchanlik va zichlik kamaygan; hajmiy xususiyatlar tahlil qilingan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Применимость метода Бейли для проектирования местных асфальтобетонных смесей",
+    "ab": "Журнальная статья о проектировании верхнего и связующего слоёв (номинальная крупность 12,5 и 19 мм) по нормам Ирака методом Бейли с шестью гранулометриями и 240 образцами. С ростом выбранной насыпной плотности устойчивость по Маршаллу росла, а текучесть и плотность снижались; проанализированы объёмные показатели. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713236,
+  "updatedAt": 1796305713236
+ },
+ {
+  "id": "a20261203-156",
+  "ident": "YR-20261203-156",
+  "title": "Adhesion forces in asphalt mixtures at nanoscale",
+  "authors": [
+   "Arlex Chaves Guerrero"
+  ],
+  "org": "CT&F – Ciencia, Tecnología y Futuro",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum-to‘ldiruvchi yopishishi",
+   "atom-kuch mikroskopiyasi",
+   "adgeziya",
+   "nanoshkala",
+   "SiO₂ va CaCO₃"
+  ],
+  "abs": "Journal article measuring adhesion forces between bitumen and minerals (SiO₂ and CaCO₃) found in asphalt aggregates using atomic force microscopy with mineral-modified tips. The work of adhesion for each bitumen–mineral pair helps select bitumen–aggregate combinations with higher bond strength. Source: academia.edu.",
+  "link": "https://www.academia.edu/143828277/Adhesion_forces_in_asphalt_mixtures_at_nanoscale",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarida nanoshkaladagi yopishish kuchlari",
+    "ab": "Atom-kuch mikroskopida mineral uchli zondlar yordamida bitum va to‘ldiruvchidagi minerallar (SiO₂ va CaCO₃) orasidagi yopishish kuchlarini o‘lchagan jurnal maqolasi. Har bir bitum-mineral jufti uchun yopishish ishi yuqoriroq bog‘lanishli bitum-to‘ldiruvchi juftlarini tanlashga yordam beradi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Силы адгезии в асфальтобетонных смесях на наноуровне",
+    "ab": "Журнальная статья об измерении сил адгезии между битумом и минералами заполнителя (SiO₂ и CaCO₃) методом атомно-силовой микроскопии с минеральными зондами. Работа адгезии для пар битум–минерал помогает подбирать сочетания с более прочным сцеплением. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713237,
+  "updatedAt": 1796305713237
+ },
+ {
+  "id": "a20261203-157",
+  "ident": "YR-20261203-157",
+  "title": "Asphalt Mix Compressive Stress-Strain Behavior: An Analytical and Experimental Study of Variable Influence",
+  "authors": [
+   "Civil Engineering Journal"
+  ],
+  "org": "Civil Engineering Journal",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Buton asfalti",
+   "PET va PP chiqindilari",
+   "siqilishdagi kuchlanish-deformatsiya",
+   "elastiklik moduli",
+   "Indoneziya"
+  ],
+  "abs": "Journal article on asphalt mixtures made with Modified Buton Asphalt (MBA) in Indonesia where PET and PP plastic waste partially replace coarse and fine aggregates. Experiments and t-tests determined changes in compressive stress–strain behaviour, compressive strength and elastic modulus. Source: academia.edu.",
+  "link": "https://www.academia.edu/143664545/Asphalt_Mix_Compressive_Stress_Strain_Behavior_An_Analytical_and_Experimental_Study_of_Variable_Influence",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmasining siqilishdagi kuchlanish-deformatsiya xususiyatlari: o‘zgaruvchilar ta’sirini analitik va tajribaviy o‘rganish",
+    "ab": "Indoneziyada modifikatsiyalangan Buton asfalti (MBA) asosidagi, yirik va mayda to‘ldiruvchilarning bir qismi PET va PP plastik chiqindilari bilan almashtirilgan asfalt aralashmalari bo‘yicha jurnal maqolasi. Tajriba va t-testlar siqilishdagi kuchlanish-deformatsiya, mustahkamlik va elastiklik moduli o‘zgarishini aniqlagan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Поведение асфальтобетона при сжатии: аналитическое и экспериментальное исследование влияния переменных",
+    "ab": "Журнальная статья о смесях на модифицированном бутонском асфальте (MBA) в Индонезии с частичной заменой заполнителей отходами ПЭТ и ПП. Опыты и t-тесты определили изменения диаграммы «напряжение–деформация», прочности при сжатии и модуля упругости. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713238,
+  "updatedAt": 1796305713238
+ },
+ {
+  "id": "a20261203-158",
+  "ident": "YR-20261203-158",
+  "title": "Evaluation the Effect of Asphalt Film Thickness on Stripping Resistance",
+  "authors": [
+   "Nabil Alkofahi"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum plyonkasi qalinligi",
+   "namlikdan ajralish",
+   "Texas qaynatish sinovi",
+   "gidratlangan ohak",
+   "to‘ldiruvchi turi"
+  ],
+  "abs": "Study of the effect of asphalt film thickness on stripping resistance of loose and compacted mixtures using the Texas boiling test and ASTM tests with limestone, valley gravel and basalt, 60/70 binder, hydrated lime and a liquid additive. Effective asphalt contents were 3.65, 3.95 and 4.38% and optimum contents 4.2, 5.2 and 5.4% for valley gravel, limestone and basalt respectively. Source: academia.edu.",
+  "link": "https://www.academia.edu/143243661/Evaluation_the_Effect_of_Asphalt_Film_Thickness_on_Stripping_Resistance",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitum plyonkasi qalinligining namlikdan ajralishga chidamlilikka ta’sirini baholash",
+    "ab": "Ohaktosh, vodiy shag‘ali va bazalt, 60/70 bitum, gidratlangan ohak va suyuq qo‘shimcha bilan Texas qaynatish va ASTM sinovlari yordamida bitum plyonkasi qalinligining bo‘sh va zichlangan aralashmalarda namlikdan ajralishga ta’siri o‘rganilgan. Samarali bitum miqdori vodiy shag‘ali, ohaktosh va bazalt uchun 3,65, 3,95 va 4,38%, optimal miqdor esa 4,2, 5,2 va 5,4%. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние толщины битумной плёнки на стойкость к отслаиванию",
+    "ab": "Исследование влияния толщины битумной плёнки на отслаивание в рыхлых и уплотнённых смесях техасским тестом кипячения и методами ASTM с известняком, речным гравием и базальтом, битумом 60/70, гашёной известью и жидкой добавкой. Эффективное содержание битума — 3,65, 3,95 и 4,38%, оптимальное — 4,2, 5,2 и 5,4% для гравия, известняка и базальта. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713239,
+  "updatedAt": 1796305713239
+ },
+ {
+  "id": "a20261203-159",
+  "ident": "YR-20261203-159",
+  "title": "Systematic Testing Methodology to Predict Stripping of Asphalt Concrete Mixture",
+  "authors": [
+   "Nabil Alkofahi"
+  ],
+  "org": "Jadara Journal for Studies and Research (Iordaniya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "namlikdan ajralish",
+   "elastiklik moduli",
+   "Texas qaynatish sinovi",
+   "antistripping qo‘shimchalar",
+   "Marshall namunalari"
+  ],
+  "abs": "Journal article developing a systematic test sequence to predict stripping of asphalt concrete using the Texas boiling, resilient modulus and fatigue tests with three aggregates and two anti-stripping additives, on Marshall specimens with 6–8% air voids under medium or high moisture conditioning. Visual boiling and rolling tests were insufficient, saturation strongly affected resilient modulus, and the resilient modulus test on Marshall specimens was a reliable stripping predictor. Source: academia.edu.",
+  "link": "https://www.academia.edu/143243657/Systematic_Testing_Methodology_to_Predict_Stripping_of_Asphalt_Concrete_Mixture",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton aralashmasining namlikdan ajralishini bashorat qilish uchun tizimli sinov uslubi",
+    "ab": "Uch xil to‘ldiruvchi va ikki xil antistripping qo‘shimcha bilan, 6–8% g‘ovakli Marshall namunalarida o‘rta yoki yuqori namlashda Texas qaynatish, elastiklik moduli va charchoq sinovlari ketma-ketligini ishlab chiqqan jurnal maqolasi. Vizual qaynatish va aylantirish sinovlari yetarli emas, to‘yinish darajasi elastiklik moduliga kuchli ta’sir qiladi; Marshall namunalarida elastiklik moduli sinovi ishonchli ko‘rsatkich. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Системная методика испытаний для прогноза отслаивания битума в асфальтобетоне",
+    "ab": "Журнальная статья о последовательности испытаний (техасское кипячение, модуль упругости, усталость) с тремя заполнителями и двумя адгезионными добавками на образцах Маршалла с пористостью 6–8% при среднем и высоком водонасыщении. Визуальных тестов недостаточно, насыщение сильно влияет на модуль упругости; испытание модуля на образцах Маршалла надёжно прогнозирует отслаивание. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713240,
+  "updatedAt": 1796305713240
+ },
+ {
+  "id": "a20261203-160",
+  "ident": "YR-20261203-160",
+  "title": "The wear of Stone Mastic Asphalt due to slow speed high stress simulated laboratory trafficking",
+  "authors": [
+   "Phillip Millar"
+  ],
+  "org": "Construction and Building Materials",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shag‘al-mastikali asfalt",
+   "yeyilish",
+   "sekin og‘ir harakat",
+   "Road Test Machine",
+   "sirt xususiyatlari"
+  ],
+  "abs": "Journal article investigating wear of stone mastic asphalt (SMA) surfacing under slow-speed, high-stress simulated trafficking with the Road Test Machine wear test, and the relationships between SMA design and surface properties. Source: academia.edu.",
+  "link": "https://www.academia.edu/130383953/The_wear_of_Stone_Mastic_Asphalt_due_to_slow_speed_high_stress_simulated_laboratory_trafficking",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shag‘al-mastikali asfaltning sekin tezlikdagi yuqori kuchlanishli laboratoriya harakati ta’sirida yeyilishi",
+    "ab": "Road Test Machine yeyilish sinovida sekin tezlikda yuqori kuchlanishli imitatsiya qilingan harakat ta’sirida shag‘al-mastikali asfalt (SMA) qoplamaning yeyilishi hamda SMA tarkibi va sirt xususiyatlari o‘rtasidagi bog‘liqlik tadqiq etilgan jurnal maqolasi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Износ щебёночно-мастичного асфальтобетона при медленном движении с высокими напряжениями в лабораторных условиях",
+    "ab": "Журнальная статья об износе ЩМА при имитации медленного движения с высокими контактными напряжениями на установке Road Test Machine и о связи состава ЩМА со свойствами поверхности. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713241,
+  "updatedAt": 1796305713241
+ },
+ {
+  "id": "a20261203-161",
+  "ident": "YR-20261203-161",
+  "title": "Influence of Aluminium Dross on the Marshall Properties of Asphalt Mixture",
+  "authors": [
+   "Shade O. Ademokoya"
+  ],
+  "org": "LAUTECH Journal of Civil and Environmental Studies",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "alyuminiy shlaki",
+   "mineral kukun",
+   "Marshall xususiyatlari",
+   "sanoat chiqindilari",
+   "Nigeriya"
+  ],
+  "abs": "Journal article evaluating aluminium dross, a toxic waste from aluminium smelting, as a filler substitute in asphalt mixtures. Binder characteristics (specific gravity, softening point, viscosity, ductility) and Marshall properties (stability, flow, Marshall quotient, unit weight, air voids, VMA, VFB) were tested, including full replacement of filler with dross. Source: academia.edu.",
+  "link": "https://www.academia.edu/129322835/Influence_of_Aluminium_Dross_on_the_Marshall_Properties_of_Asphalt_Mixture",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Alyuminiy shlakining asfalt aralashmasi Marshall xususiyatlariga ta’siri",
+    "ab": "Alyuminiy eritishdan chiqadigan zaharli chiqindi — alyuminiy shlakini asfalt aralashmasida mineral kukun o‘rnida qo‘llashni baholagan jurnal maqolasi. Bog‘lovchi xususiyatlari (solishtirma og‘irlik, yumshash harorati, qovushqoqlik, cho‘ziluvchanlik) va Marshall ko‘rsatkichlari (turg‘unlik, oquvchanlik, Marshall koeffitsiyenti, zichlik, g‘ovaklik, VMA, VFB), jumladan kukunni to‘liq almashtirish sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние алюминиевого шлака на показатели Маршалла асфальтобетонной смеси",
+    "ab": "Журнальная статья об оценке алюминиевого шлака — токсичного отхода выплавки алюминия — как заменителя минерального порошка. Испытаны свойства вяжущего (плотность, температура размягчения, вязкость, растяжимость) и показатели Маршалла (устойчивость, текучесть, коэффициент, плотность, пористость, VMA, VFB), включая полную замену порошка. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713242,
+  "updatedAt": 1796305713242
+ },
+ {
+  "id": "a20261203-162",
+  "ident": "YR-20261203-162",
+  "title": "Development of Long-Term Aging Protocol for Implementation of the Illinois Flexibility Index Test (I-FIT)",
+  "authors": [
+   "Punit Singhvi"
+  ],
+  "org": "academia.edu (AQSh)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "uzoq muddatli eskirish",
+   "I-FIT",
+   "yarim doira namunasi",
+   "sifat nazorati",
+   "AASHTO R30"
+  ],
+  "abs": "Study developing a long-term ageing protocol for the Illinois Flexibility Index Test (I-FIT). A forced-draft oven and fully prepared semicircular specimens were recommended; ageing compacted specimens for 3 days at 95 °C was found similar to 5 days at 85 °C per AASHTO R30, believed to simulate up to 10 years of field ageing, so the 3D/95C method was chosen. Source: academia.edu.",
+  "link": "https://www.academia.edu/129239457/Development_of_Long_Term_Aging_Protocol_for_Implementation_of_the_Illinois_Flexibility_Index_Test_I_FIT_",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Illinoys moslashuvchanlik indeksi sinovi (I-FIT) uchun uzoq muddatli eskirtirish protokolini ishlab chiqish",
+    "ab": "Illinoys moslashuvchanlik indeksi sinovi (I-FIT) uchun uzoq muddatli eskirtirish protokolini ishlab chiqqan tadqiqot. Majburiy ventilyatsiyali pech va tayyor yarim doira namunalar tavsiya etilgan; zichlangan namunalarni 95 °C da 3 sutka eskirtirish AASHTO R30 bo‘yicha 85 °C da 5 sutkaga o‘xshash bo‘lib, 10 yilgacha dala eskirishini imitatsiya qiladi, shuning uchun 3D/95C usuli tanlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Разработка протокола длительного старения для внедрения испытания I-FIT",
+    "ab": "Исследование по разработке протокола длительного старения для испытания на индекс гибкости Иллинойса (I-FIT). Рекомендованы печь с принудительной вентиляцией и готовые полукруглые образцы; старение уплотнённых образцов 3 сут при 95 °C эквивалентно 5 сут при 85 °C по AASHTO R30 (до 10 лет старения в покрытии), поэтому выбран метод 3D/95C. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713243,
+  "updatedAt": 1796305713243
+ },
+ {
+  "id": "a20261203-163",
+  "ident": "YR-20261203-163",
+  "title": "Quality-control procedure for dry-process rubberised asphalt mastics",
+  "authors": [
+   "Ayad Subhy"
+  ],
+  "org": "Bituminous Mixtures and Pavements VII",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "rezina maydasi",
+   "quruq usul",
+   "sifat nazorati",
+   "mastika",
+   "qovushqoqlik"
+  ],
+  "abs": "Conference paper on a quality-control methodology for bitumen/filler/crumb-rubber mastics in the dry process, where rubber particles keep swelling during hauling and after paving, causing workability issues and premature failures. Real-time viscosity measurements showed that mastics with ambient crumb rubber keep swelling, while specific pre-treatment of the rubber limits this. Source: academia.edu.",
+  "link": "https://www.academia.edu/128998990/Quality_control_procedure_for_dry_process_rubberised_asphalt_mastics",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Quruq usulda tayyorlangan rezinali asfalt mastikalari uchun sifat nazorati tartibi",
+    "ab": "Quruq usulda rezina zarrachalari tashish va yotqizishdan keyin ham bo‘kishda davom etib, ishlov berish qiyinligi va erta buzilishlarga olib kelishini hisobga olib, bitum-kukun-rezina mastikalari sifatini nazorat qilish uslubi bo‘yicha konferensiya maqolasi. Real vaqtda qovushqoqlik o‘lchovlari oddiy rezina maydali mastikalar bo‘kishda davom etishini, rezinaga maxsus oldindan ishlov berish esa buni cheklashini ko‘rsatgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Порядок контроля качества резинобитумных мастик, полученных «сухим» способом",
+    "ab": "Доклад о методике контроля качества мастик битум–порошок–резиновая крошка при «сухом» способе, когда частицы резины продолжают набухать при транспортировке и после укладки, вызывая проблемы удобоукладываемости и преждевременные разрушения. Измерения вязкости в реальном времени показали продолжающееся набухание обычной крошки и его ограничение при предварительной обработке. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713244,
+  "updatedAt": 1796305713244
+ },
+ {
+  "id": "a20261203-164",
+  "ident": "YR-20261203-164",
+  "title": "Hydraulic and mechanical behaviour of materials used in road pavement construction",
+  "authors": [
+   "José Sepúlveda Contreras"
+  ],
+  "org": "academia.edu",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l to‘shamasi materiallari",
+   "gidravlik xususiyatlar",
+   "mexanik xususiyatlar",
+   "dissertatsiya",
+   "PhD"
+  ],
+  "abs": "PhD thesis on the hydraulic and mechanical behaviour of materials used in road pavement construction. No abstract is given on the academia.edu page (acknowledgements only); description based on the title. Source: academia.edu.",
+  "link": "https://www.academia.edu/128856693/Hydraulic_and_mechanical_behaviour_of_materials_used_in_road_pavement_construction",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l to‘shamasi qurilishida qo‘llanadigan materiallarning gidravlik va mexanik xususiyatlari",
+    "ab": "Yo‘l to‘shamasi qurilishida qo‘llanadigan materiallarning gidravlik va mexanik xususiyatlari bo‘yicha PhD dissertatsiyasi. academia.edu sahifasida annotatsiya berilmagan (faqat minnatdorchilik matni); tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Гидравлические и механические свойства материалов для строительства дорожных одежд",
+    "ab": "Диссертация PhD о гидравлических и механических свойствах материалов, применяемых в строительстве дорожных одежд. Аннотация на странице academia.edu не приведена (только благодарности); описание по названию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713245,
+  "updatedAt": 1796305713245
+ },
+ {
+  "id": "a20261203-165",
+  "ident": "YR-20261203-165",
+  "title": "Comportamiento mecánico y dinámico de una mezcla asfáltica con adición de fibras",
+  "authors": [
+   "Oscar Gustavo Angon Ortiz"
+  ],
+  "org": "Ciencia e Ingeniería Neogranadina (Kolumbiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "polipropilen tolalar",
+   "dinamik modul",
+   "qoldiq deformatsiya",
+   "Marshall usuli",
+   "Bogota IDU"
+  ],
+  "abs": "Artículo sobre el efecto de la adición de fibras de polipropileno por vía seca (reemplazando material granular) en una mezcla asfáltica de granulometría 0/10 (IDU RSV 2002) con asfalto CA 60/70 diseñada por Marshall. Con 0,60% de fibras el módulo dinámico aumentó en promedio 45% y la deformación permanente disminuyó 27,6%; con 0,75%, disminuyó 48,8%. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/128619735/Comportamiento_mec%C3%A1nico_y_din%C3%A1mico_de_una_mezcla_asf%C3%A1ltica_con_adici%C3%B3n_de_fibras",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tola qo‘shilgan asfalt aralashmasining mexanik va dinamik xususiyatlari",
+    "ab": "Marshall usulida loyihalangan, CA 60/70 bitumli 0/10 granulometriyali (IDU RSV 2002) asfalt aralashmasiga quruq usulda (to‘ldiruvchi o‘rniga) polipropilen tola qo‘shishning ta’siri haqida maqola. 0,60% tolada dinamik modul o‘rtacha 45% oshgan, qoldiq deformatsiya 27,6% kamaygan; 0,75% tolada 48,8% kamaygan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Механическое и динамическое поведение асфальтобетонной смеси с добавкой фибры",
+    "ab": "Статья о влиянии полипропиленовой фибры, введённой «сухим» способом вместо части заполнителя, на смесь 0/10 (IDU RSV 2002) на битуме CA 60/70, запроектированную по Маршаллу. При 0,60% фибры динамический модуль вырос в среднем на 45%, остаточные деформации снизились на 27,6%; при 0,75% — на 48,8%. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Mechanical and dynamic behaviour of an asphalt mixture with added fibres",
+    "ab": "Article on adding polypropylene fibres by the dry process (replacing granular material) to a 0/10 gradation mix (IDU RSV 2002) with CA 60/70 binder designed by Marshall. With 0.60% fibre the dynamic modulus rose by 45% on average and permanent deformation fell by 27.6%; with 0.75% it fell by 48.8%. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713246,
+  "updatedAt": 1796305713246
+ },
+ {
+  "id": "a20261203-166",
+  "ident": "YR-20261203-166",
+  "title": "Cambios en las propiedades dinámicas de una mezcla asfáltica por energía de compactación y variación en la granulometría",
+  "authors": [
+   "Oscar Gustavo Angon Ortiz"
+  ],
+  "org": "Ciencia e Ingeniería Neogranadina (Kolumbiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "zichlash energiyasi",
+   "granulometriya",
+   "dinamik modul",
+   "izlanish",
+   "Marshall"
+  ],
+  "abs": "Investigación sobre la influencia de la energía de compactación (golpes por cara de las briquetas) y de la granulometría en las propiedades dinámicas de una mezcla cerrada (0/10) y una abierta (0/20): tras la caracterización de materiales y el ensayo Marshall para el contenido óptimo de asfalto, se realizaron ensayos de módulo dinámico y ahuellamiento para determinar la energía de compactación óptima. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/128619734/Cambios_en_las_propiedades_din%C3%A1micas_de_una_mezcla_asf%C3%A1ltica_por_energ%C3%ADa_de_compactaci%C3%B3n_y_variaci%C3%B3n_en_la_granulometr%C3%ADa",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Zichlash energiyasi va granulometriya o‘zgarishi natijasida asfalt aralashmasi dinamik xususiyatlarining o‘zgarishi",
+    "ab": "Zichlash energiyasi (briket har bir tomoniga zarbalar soni) va granulometriyaning zich (0/10) va ochiq (0/20) aralashmalar dinamik xususiyatlariga ta’siri tadqiqoti: materiallar tavsiflanib, Marshall sinovi bilan optimal bitum miqdori aniqlangan, so‘ng dinamik modul va izlanish sinovlari bilan optimal zichlash energiyasi topilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Изменение динамических свойств асфальтобетонной смеси от энергии уплотнения и гранулометрии",
+    "ab": "Исследование влияния энергии уплотнения (число ударов на сторону образца) и гранулометрии на динамические свойства плотной (0/10) и открытой (0/20) смесей: после характеристики материалов и подбора оптимального битума по Маршаллу выполнены испытания на динамический модуль и колееобразование для выбора оптимальной энергии уплотнения. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Changes in dynamic properties of an asphalt mixture due to compaction energy and gradation variation",
+    "ab": "Research on how compaction energy (blows per face) and gradation affect the dynamic properties of a dense (0/10) and an open (0/20) mix: after material characterisation and Marshall testing for optimum binder content, dynamic modulus and rutting tests determined the optimum compaction energy. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713247,
+  "updatedAt": 1796305713247
+ },
+ {
+  "id": "a20261203-167",
+  "ident": "YR-20261203-167",
+  "title": "Analysis of the variation in the stiffness modulus through four point bending tests",
+  "authors": [
+   "Paulo Pereira"
+  ],
+  "org": "academia.edu (Portugaliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bikrlik moduli",
+   "4 nuqtali egilish",
+   "sinovlar soni",
+   "yo‘l to‘shamasini loyihalash",
+   "aniqlik"
+  ],
+  "abs": "Paper evaluating the number of four-point bending tests needed to assess the stiffness modulus of asphalt mixtures, using results from five mixtures to evaluate stiffness dispersion, and analysing how stiffness variation affects pavement design precision for several pavement structures. Source: academia.edu.",
+  "link": "https://www.academia.edu/127917516/Analysis_of_the_variation_in_the_stiffness_modulus_through_four_point_bending_tests",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "4 nuqtali egilish sinovlari orqali bikrlik moduli o‘zgaruvchanligini tahlil qilish",
+    "ab": "Beshta aralashma natijalari asosida bikrlik moduli tarqoqligini baholab, asfalt aralashmalarining bikrlik modulini aniqlash uchun zarur 4 nuqtali egilish sinovlari sonini belgilagan va bikrlik o‘zgaruvchanligining bir necha yo‘l to‘shamasi konstruksiyasi loyihalash aniqligiga ta’sirini tahlil qilgan maqola. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Анализ изменчивости модуля жёсткости по испытаниям на четырёхточечный изгиб",
+    "ab": "Статья об определении необходимого числа испытаний на четырёхточечный изгиб для модуля жёсткости асфальтобетона по разбросу результатов пяти смесей и о влиянии изменчивости жёсткости на точность проектирования ряда конструкций. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713248,
+  "updatedAt": 1796305713248
+ },
+ {
+  "id": "a20261203-168",
+  "ident": "YR-20261203-168",
+  "title": "Analysis of the variation in the fatigue life through four-point bending tests",
+  "authors": [
+   "Paulo Pereira"
+  ],
+  "org": "academia.edu (Portugaliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "charchoq muddati",
+   "4 nuqtali egilish",
+   "sinovlar soni",
+   "charchoq qonuni",
+   "yo‘l to‘shamasini loyihalash"
+  ],
+  "abs": "Paper evaluating the number of four-point bending tests needed to define the fatigue resistance of asphalt mixtures, since tests at very low strain may last over a week. Three mixtures tested at three strain levels with six specimens each were used to evaluate dispersion of fatigue resistance. Source: academia.edu.",
+  "link": "https://www.academia.edu/127917473/Analysis_of_the_variation_in_the_fatigue_life_through_four_point_bending_tests",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "4 nuqtali egilish sinovlari orqali charchoq muddati o‘zgaruvchanligini tahlil qilish",
+    "ab": "Juda past deformatsiyada bitta sinov bir haftadan oshishi mumkinligini hisobga olib, asfalt aralashmalarining charchoqqa chidamliligini aniqlash uchun zarur 4 nuqtali egilish sinovlari sonini baholagan maqola: uchta aralashma uch deformatsiya darajasida har birida oltitadan namuna bilan sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Анализ изменчивости усталостной долговечности по испытаниям на четырёхточечный изгиб",
+    "ab": "Статья об определении числа испытаний на четырёхточечный изгиб для установления усталостной стойкости асфальтобетона (при малых деформациях одно испытание может длиться больше недели): три смеси испытаны при трёх уровнях деформации по шесть образцов. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713249,
+  "updatedAt": 1796305713249
+ },
+ {
+  "id": "a20261203-169",
+  "ident": "YR-20261203-169",
+  "title": "Nondestructive Field Evaluation of Aging Levels of Rejuvenated Asphalt Concrete Pavements",
+  "authors": [
+   "Henrique Reis"
+  ],
+  "org": "Transportation Research Record",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "rejuvenatorlar",
+   "eskirgan asfaltbeton",
+   "nochiziqli ultratovush",
+   "buzmasdan nazorat",
+   "dala baholash"
+  ],
+  "abs": "Journal article using a nonlinear ultrasonic approach with noncollinear mixing of subsurface longitudinal waves to evaluate how well rejuvenators restore aged asphalt concrete. Specimens oven-aged for 36 h and surface-treated with rejuvenator (10% of binder weight) were evaluated after set dwell times using a fixed incident angle suitable for field use; the rejuvenator restored responses of aged samples to those of virgin samples. Source: academia.edu.",
+  "link": "https://www.academia.edu/126959569/Nondestructive_Field_Evaluation_of_Aging_Levels_of_Rejuvenated_Asphalt_Concrete_Pavements",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Rejuvenator bilan ishlangan asfaltbeton qoplamalarning eskirish darajasini dala sharoitida buzmasdan baholash",
+    "ab": "Eskirgan asfaltbetonni rejuvenatorlar qanchalik tiklashini baholash uchun sirt ostidagi bo‘ylama to‘lqinlarni nokollinear aralashtirishga asoslangan nochiziqli ultratovush usulini qo‘llagan jurnal maqolasi. 36 soat pechda eskirtirilib, sirtiga rejuvenator (bitum massasining 10%) surtilgan namunalar dala uchun mos qat’iy tushish burchagida baholangan; rejuvenator eskirgan namunalar xususiyatlarini yangi namunalarnikiga qaytargan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Неразрушающая полевая оценка степени старения асфальтобетонных покрытий, обработанных омолаживателями",
+    "ab": "Журнальная статья о нелинейном ультразвуковом методе с неколлинеарным смешением подповерхностных продольных волн для оценки эффективности омолаживателей. Образцы, состаренные 36 ч и обработанные омолаживателем (10% массы битума), оценены при фиксированном угле ввода, пригодном для полевых условий; омолаживатель восстановил свойства до уровня нового материала. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713250,
+  "updatedAt": 1796305713250
+ },
+ {
+  "id": "a20261203-170",
+  "ident": "YR-20261203-170",
+  "title": "ELEVAÇÃO DA CAPACIDADE DE REPARAÇÃO DE UMA MISTURA ASFÁLTICA COM A INCORPORAÇÃO DE NANOPARTÍCULAS DE ÓXIDO DE ZINCO E DIÓXIDO DE TITÂNIO",
+  "authors": [
+   "Jaqueline Wolfart"
+  ],
+  "org": "academia.edu (Braziliya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘z-o‘zini tiklash",
+   "nano-ZnO",
+   "nano-TiO₂",
+   "polimer-bitum",
+   "issiqlik o‘tkazuvchanligi"
+  ],
+  "abs": "Estudo sobre se a incorporação de nano-ZnO e nano-TiO₂ (50%/50%), em teores usados em pesquisas de degradação de poluentes (2 a 12% do ligante), também promove a capacidade de reparação (healing) de misturas asfálticas; com base em condutividade térmica, PG e viscosidade aparente, definiu-se o teor de 8,5% para a mistura nanomodificada. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/126124265/ELEVA%C3%87%C3%83O_DA_CAPACIDADE_DE_REPARA%C3%87%C3%83O_DE_UMA_MISTURA_ASF%C3%81LTICA_COM_A_INCORPORA%C3%87%C3%83O_DE_NANOPART%C3%8DCULAS_DE_%C3%93XIDO_DE_ZINCO_E_DI%C3%93XIDO_DE_TIT%C3%82NIO",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Rux oksidi va titan dioksidi nanozarrachalari qo‘shilgan asfalt aralashmasining o‘z-o‘zini tiklash qobiliyatini oshirish",
+    "ab": "Ifloslantiruvchilarni parchalash tadqiqotlarida qo‘llanadigan miqdorlarda (bog‘lovchining 2–12%) nano-ZnO va nano-TiO₂ (50/50) qo‘shish asfalt aralashmalarining o‘z-o‘zini tiklash qobiliyatini ham oshiradimi, degan tadqiqot; issiqlik o‘tkazuvchanligi, PG va qovushqoqlik asosida nanomodifikatsiyalangan aralashma uchun 8,5% miqdor tanlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Повышение способности к самовосстановлению асфальтобетонной смеси добавкой наночастиц оксида цинка и диоксида титана",
+    "ab": "Исследование того, повышают ли нано-ZnO и нано-TiO₂ (50/50) в количествах, применяемых для разложения загрязнителей (2–12% вяжущего), способность асфальтобетона к самовосстановлению; по теплопроводности, PG и вязкости выбрано содержание 8,5%. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Increasing the healing capacity of an asphalt mixture by incorporating zinc oxide and titanium dioxide nanoparticles",
+    "ab": "Study of whether nano-ZnO and nano-TiO₂ (50/50) at contents used in pollutant-degradation research (2–12% of binder) also promote healing of asphalt mixtures; based on thermal conductivity, PG and apparent viscosity, 8.5% was selected for the nanomodified mixture. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713251,
+  "updatedAt": 1796305713251
+ },
+ {
+  "id": "a20261203-171",
+  "ident": "YR-20261203-171",
+  "title": "Impacto da adição conjunta de nano-zno e nano-tio2 na resistência à deformação permanente de uma mistura asfáltica",
+  "authors": [
+   "Jaqueline Wolfart"
+  ],
+  "org": "academia.edu (Braziliya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "izlanish",
+   "nano-ZnO",
+   "nano-TiO₂",
+   "polimer-bitum",
+   "Fransiya iz sinovi"
+  ],
+  "abs": "Avaliação do impacto de um nanocompósito de ligante asfáltico polimérico com 8,5% de nano-ZnO + nano-TiO₂ (50%/50%) na resistência à deformação permanente, verificada no simulador de tráfego francês (Orniéreur): a adição reduziu a deformação permanente da mistura em 10,12%. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/126122551/Impacto_da_adi%C3%A7%C3%A3o_conjunta_de_nano_zno_e_nano_tio2_na_resist%C3%AAncia_%C3%A0_deforma%C3%A7%C3%A3o_permanente_de_uma_mistura_asf%C3%A1ltica",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nano-ZnO va nano-TiO₂ ni birga qo‘shishning asfalt aralashmasi qoldiq deformatsiyaga chidamliligiga ta’siri",
+    "ab": "8,5% nano-ZnO + nano-TiO₂ (50/50) qo‘shilgan polimer-bitumli nanokompozitning qoldiq deformatsiyaga chidamlilikka ta’siri Fransiya g‘ildirak izi qurilmasida (Orniéreur) tekshirilgan: qo‘shimcha aralashmaning qoldiq deformatsiyasini 10,12% ga kamaytirgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние совместного введения нано-ZnO и нано-TiO₂ на сопротивление асфальтобетона пластическим деформациям",
+    "ab": "Оценка влияния нанокомпозита на основе полимерно-битумного вяжущего с 8,5% нано-ZnO + нано-TiO₂ (50/50) на колееустойчивость на французской установке Orniéreur: добавка снизила остаточные деформации смеси на 10,12%. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Impact of combined nano-ZnO and nano-TiO₂ addition on the permanent deformation resistance of an asphalt mixture",
+    "ab": "Evaluation of a polymer-modified binder nanocomposite with 8.5% nano-ZnO + nano-TiO₂ (50/50) for resistance to permanent deformation in the French rutting tester (Orniéreur): the addition reduced permanent deformation of the mixture by 10.12%. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713252,
+  "updatedAt": 1796305713252
+ },
+ {
+  "id": "a20261203-172",
+  "ident": "YR-20261203-172",
+  "title": "Desempenho à fadiga de uma mistura asfáltica densa com incorporação associada de óxido de zinco e dióxido de titânio",
+  "authors": [
+   "Jaqueline Wolfart"
+  ],
+  "org": "academia.edu (Braziliya)",
+  "cat": "article",
+  "year": 0,
+  "lang": "pt",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "charchoq",
+   "nano-ZnO",
+   "nano-TiO₂",
+   "4 nuqtali egilish",
+   "zich asfalt aralashmasi"
+  ],
+  "abs": "Desempenho à fadiga de uma mistura asfáltica densa de referência e de uma nanomodificada com 8,5% de nano-ZnO + nano-TiO₂, verificado no ensaio de flexão em 4 pontos: a mistura nanomodificada apresentou desempenho 4,44% inferior ao da mistura de referência. Fonte: academia.edu.",
+  "link": "https://www.academia.edu/126122223/Desempenho_%C3%A0_fadiga_de_uma_mistura_asf%C3%A1ltica_densa_com_incorpora%C3%A7%C3%A3o_associada_de_%C3%B3xido_de_zinco_e_di%C3%B3xido_de_tit%C3%A2nio",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Rux oksidi va titan dioksidi birga qo‘shilgan zich asfalt aralashmasining charchoqqa chidamliligi",
+    "ab": "Nazorat va 8,5% nano-ZnO + nano-TiO₂ qo‘shilgan zich asfalt aralashmalarining charchoqqa chidamliligi 4 nuqtali egilish sinovida tekshirilgan: nanomodifikatsiyalangan aralashma nazoratdan 4,44% past natija ko‘rsatgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Усталостная долговечность плотной асфальтобетонной смеси с совместной добавкой оксида цинка и диоксида титана",
+    "ab": "Усталостная стойкость контрольной и наномодифицированной (8,5% нано-ZnO + нано-TiO₂) плотных смесей проверена испытанием на четырёхточечный изгиб: наномодифицированная смесь показала результат на 4,44% ниже контрольной. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Fatigue performance of a dense asphalt mixture with combined zinc oxide and titanium dioxide",
+    "ab": "Fatigue of a reference and a nanomodified (8.5% nano-ZnO + nano-TiO₂) dense asphalt mixture was checked by four-point bending: the nanomodified mixture performed 4.44% worse than the reference. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713253,
+  "updatedAt": 1796305713253
+ },
+ {
+  "id": "a20261203-173",
+  "ident": "YR-20261203-173",
+  "title": "Analysis Mixed Layer Asphalt Surface as Asbuton Ac-Wc Characteristics of Marshall",
+  "authors": [
+   "Alfian Hasyir"
+  ],
+  "org": "International Journal of Integrated Education, Engineering and Business",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Buton asfalti",
+   "AC-WC",
+   "Marshall xususiyatlari",
+   "optimal bitum miqdori",
+   "Indoneziya"
+  ],
+  "abs": "Article on using LGA Asbuton (natural rock asphalt from Buton Island, Indonesia) at 6, 8 and 10% in AC-WC (asphalt concrete wearing course) to check whether the material meets the 2018 Highways specification, determine the optimum asphalt content and evaluate Marshall characteristics. Source: academia.edu.",
+  "link": "https://www.academia.edu/125078202/Analysis_Mixed_Layer_Asphalt_Surface_as_Asbuton_Ac_Wc_Characteristics_of_Marshall",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asbuton qo‘shilgan AC-WC asfalt qoplama qatlamining Marshall xususiyatlarini tahlil qilish",
+    "ab": "Indoneziyaning Buton orolidagi tabiiy tosh asfalti — LGA Asbutonni AC-WC (asfaltbeton ustki qatlami)da 6, 8 va 10% miqdorda qo‘llab, materialning 2018 yilgi Avtomobil yo‘llari talablariga mosligini tekshirish, optimal bitum miqdorini aniqlash va Marshall ko‘rsatkichlarini baholash haqida maqola. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Анализ характеристик Маршалла верхнего слоя AC-WC с бутонским природным асфальтом",
+    "ab": "Статья об использовании LGA Asbuton (природного асфальта острова Бутон, Индонезия) в количестве 6, 8 и 10% в верхнем слое AC-WC: проверка соответствия требованиям 2018 г., подбор оптимального содержания битума и оценка показателей Маршалла. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713254,
+  "updatedAt": 1796305713254
+ },
+ {
+  "id": "a20261203-174",
+  "ident": "YR-20261203-174",
+  "title": "Determination of voids in the mineral aggregate and aggregate skeleton characteristics of asphalt mixtures using a linear-mixture packing model",
+  "authors": [
+   "M. Reza Pouranian"
+  ],
+  "org": "Construction and Building Materials",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "VMA",
+   "to‘ldiruvchi skeleti",
+   "zich joylashuv modeli",
+   "izlanish",
+   "loyihalash"
+  ],
+  "abs": "Journal article proposing a modified linear-mixture packing model to estimate voids in mineral aggregate (VMA), with a high correlation between estimated and laboratory VMA. A new aggregate structure definition was introduced and correlated with rutting of asphalt mixtures. Source: academia.edu.",
+  "link": "https://www.academia.edu/123943581/Determination_of_voids_in_the_mineral_aggregate_and_aggregate_skeleton_characteristics_of_asphalt_mixtures_using_a_linear_mixture_packing_model",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chiziqli aralashma zich joylashuv modeli yordamida asfalt aralashmalarining to‘ldiruvchi g‘ovakligi (VMA) va skelet tavsiflarini aniqlash",
+    "ab": "To‘ldiruvchi g‘ovakligini (VMA) baholash uchun takomillashtirilgan chiziqli aralashma zich joylashuv modelini taklif etgan jurnal maqolasi; hisoblangan va laboratoriya VMA o‘rtasida yuqori bog‘liqlik topilgan. To‘ldiruvchi tuzilishining yangi ta’rifi kiritilib, aralashmalarning izlanishi bilan bog‘langan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Определение пустотности минерального остова (VMA) и характеристик каркаса асфальтобетона по модели упаковки линейной смеси",
+    "ab": "Журнальная статья с модифицированной моделью упаковки линейной смеси для оценки VMA, давшей высокую корреляцию с лабораторными данными. Введено новое определение структуры заполнителя, связанное с колееобразованием смесей. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713255,
+  "updatedAt": 1796305713255
+ },
+ {
+  "id": "a20261203-175",
+  "ident": "YR-20261203-175",
+  "title": "Numerical Analysis of Asphalt Mixture and Comparison with Physical Marshall Test",
+  "authors": [
+   "Vytautas Rimša"
+  ],
+  "org": "Journal of Civil Engineering and Management",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "diskret elementlar usuli",
+   "asfalt aralashmasi",
+   "Marshall sinovi",
+   "bitum plyonkasi",
+   "modellashtirish"
+  ],
+  "abs": "Journal article simulating asphalt mixture at the macroscopic scale with the discrete element method, treating it as stiff layered spherical particles in a homogenised matrix connected by a 3D network of one-dimensional elements. The contribution of the bitumen film layer and interface thickness to normal stiffness is described analytically, and the simulation is compared with the physical Marshall test. Source: academia.edu.",
+  "link": "https://www.academia.edu/122804418/Numerical_Analysis_of_Asphalt_Mixture_and_Comparison_with_Physical_Marshall_Test",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmasini sonli tahlil qilish va fizik Marshall sinovi bilan solishtirish",
+    "ab": "Asfalt aralashmasini diskret elementlar usulida makroshkalada modellashtirgan jurnal maqolasi: aralashma bir jinsli matritsadagi bikr qatlamli sferik zarrachalar sifatida, bir o‘lchamli elementlarning 3D tarmog‘i bilan ko‘rib chiqilgan. Bitum plyonkasi va oraliq qatlam qalinligining normal bikrlikka hissasi analitik ifodalangan, model fizik Marshall sinovi bilan solishtirilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Численный анализ асфальтобетонной смеси и сравнение с испытанием по Маршаллу",
+    "ab": "Журнальная статья о моделировании асфальтобетона методом дискретных элементов как жёстких слоистых сферических частиц в однородной матрице, связанных 3D-сетью одномерных элементов. Аналитически описан вклад битумной плёнки и толщины контактного слоя в нормальную жёсткость; результаты сопоставлены с испытанием по Маршаллу. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713256,
+  "updatedAt": 1796305713256
+ },
+ {
+  "id": "a20261203-176",
+  "ident": "YR-20261203-176",
+  "title": "Integrating Circularity in the Sustainability Assessment of Asphalt Mixtures",
+  "authors": [
+   "Konstantinos Mantalovas"
+  ],
+  "org": "Sustainability",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "aylanma iqtisodiyot",
+   "barqarorlik",
+   "asfalt aralashmalari",
+   "ekologik baholash",
+   "ESCi"
+  ],
+  "abs": "Journal article developing a composite Environmental Sustainability and Circularity indicator (ESCi) to investigate how increased circularity affects the environmental sustainability of asphalt mixtures, as a decision-support tool for asphalt production and road pavement management. Source: academia.edu.",
+  "link": "https://www.academia.edu/122437654/Integrating_Circularity_in_the_Sustainability_Assessment_of_Asphalt_Mixtures",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarining barqarorligini baholashga aylanma iqtisodiyotni kiritish",
+    "ab": "Aylanma yondashuv kuchayishining asfalt aralashmalari ekologik barqarorligiga ta’sirini o‘rganish uchun ekologik barqarorlik va aylanmalik kompozit ko‘rsatkichini (ESCi) ishlab chiqqan jurnal maqolasi; u asfalt ishlab chiqarish va yo‘l qoplamalarini boshqarishda qaror qabul qilish vositasi sifatida qo‘llanishi mumkin. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Учёт цикличности в оценке устойчивости асфальтобетонных смесей",
+    "ab": "Журнальная статья о составном индикаторе экологической устойчивости и цикличности (ESCi) для оценки влияния перехода к замкнутому циклу на экологическую устойчивость асфальтобетонных смесей как инструменте поддержки решений при производстве смесей и управлении покрытиями. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796305713257,
+  "updatedAt": 1796305713257
  }
 ]
