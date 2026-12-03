@@ -27927,5 +27927,286 @@
   "fileSize": 0,
   "createdAt": 1796303110751,
   "updatedAt": 1796303110751
+ },
+ {
+  "id": "a20261203-55",
+  "ident": "YR-20261203-55",
+  "title": "Distribution Map of Frost Resistance for Cement-Based Materials Based on Pore Structure Change",
+  "authors": [
+   "Nguyen Xuan Quy"
+  ],
+  "org": "Materials",
+  "cat": "article",
+  "year": 2020,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sovuqbardoshlik",
+   "g‘ovak tuzilishi",
+   "iqlim xaritasi",
+   "beton chidamliligi",
+   "frost resistance"
+  ],
+  "abs": "Journal article presenting an experimental prediction method and mathematical model for the change in pore structure of cement-based materials (mortar) due to environmental conditions, with a focus on frost damage risk. Pore structure was measured by mercury intrusion porosimetry, and a modified maturity function accounting for temperature and relative humidity is used to predict the durability factor from weather data; a frost damage risk map is built from climate data, and summer weather was found to affect frost resistance significantly. Source: academia.edu.",
+  "link": "https://www.academia.edu/100495089/Distribution_Map_of_Frost_Resistance_for_Cement_Based_Materials_Based_on_Pore_Structure_Change",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "G‘ovak tuzilishi o‘zgarishiga asoslangan sement asosidagi materiallar sovuqbardoshligining taqsimlanish xaritasi",
+    "ab": "Atrof-muhit sharoitlari ta’sirida sement asosidagi materiallar (qorishma) g‘ovak tuzilishining o‘zgarishini bashorat qilishning tajribaga asoslangan usuli va matematik modeli, asosiy e’tibor muzlashdan shikastlanish xavfiga qaratilgan. G‘ovak tuzilishi simob porozimetriyasi bilan o‘lchangan; harorat va nisbiy namlikni hisobga olgan modifikatsiyalangan yetilish funksiyasi orqali ob-havo ma’lumotlaridan chidamlilik koeffitsiyenti bashorat qilinadi. Iqlim ma’lumotlari asosida muzlash xavfi xaritasi tuzilgan, yozgi ob-havo sovuqbardoshlikka sezilarli ta’sir qilishi aniqlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Карта распределения морозостойкости цементных материалов на основе изменения поровой структуры",
+    "ab": "Журнальная статья с экспериментальным методом прогноза и математической моделью изменения поровой структуры цементных материалов (раствора) под действием условий среды с акцентом на риск морозного разрушения. Поровая структура измерена ртутной порометрией; по модифицированной функции зрелости с учётом температуры и относительной влажности коэффициент долговечности прогнозируется по метеоданным. По климатическим данным построена карта риска морозного разрушения; установлено значительное влияние летней погоды на морозостойкость. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322794,
+  "updatedAt": 1796304322794
+ },
+ {
+  "id": "a20261203-56",
+  "ident": "YR-20261203-56",
+  "title": "Microstructural Studies of Alkali-Silica Reaction in Fly Ash Concrete Immersed in Alkaline Solutions",
+  "authors": [
+   "Roland Bleszynski"
+  ],
+  "org": "Advanced Cement Based Materials",
+  "cat": "article",
+  "year": 1998,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ishqor-kremniy reaksiyasi",
+   "kul",
+   "beton chidamliligi",
+   "to‘ldiruvchilar",
+   "ASR"
+  ],
+  "abs": "Journal article presenting expansion and microstructural data for concretes with reactive flint aggregate and various fly ash levels exposed to alkaline salt solutions. Fly ash reduced expansion even after 44 months in 1N NaOH at 80 °C; 40% ash prevented damaging expansion and cracking, while adding Ca(OH)₂ at mixing increased expansion of all concretes, nearly 20 times for the 40% ash mix. Source: academia.edu.",
+  "link": "https://www.academia.edu/101143728/Microstructural_Studies_of_Alkali_Silica_Reaction_in_Fly_Ash_Concrete_Immersed_in_Alkaline_Solutions",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ishqoriy eritmalarga botirilgan kulli betonda ishqor-kremniy reaksiyasini mikrostrukturaviy tadqiq etish",
+    "ab": "Reaktiv chaqmoqtosh to‘ldiruvchili va turli miqdorda kul qo‘shilgan, ishqoriy tuz eritmalari ta’siridagi betonlarning kengayishi va mikrostrukturasi bo‘yicha jurnal maqolasi. Kul 80 °C da 1N NaOH eritmasida 44 oydan keyin ham kengayishni kamaytirgan; 40% kul zararli kengayish va yorilishning oldini olgan, aralashtirishda Ca(OH)₂ qo‘shish esa barcha betonlarning kengayishini oshirgan, 40% kulli tarkibda qariyb 20 marta. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Микроструктурные исследования щелочно-кремнезёмной реакции в бетоне с золой-уносом, погружённом в щелочные растворы",
+    "ab": "Журнальная статья с данными о расширении и микроструктуре бетонов с реакционноспособным кремнистым заполнителем и разным содержанием золы-уноса в растворах щелочных солей. Зола снижала расширение даже после 44 месяцев в 1N NaOH при 80 °C; 40% золы предотвращали опасное расширение и трещинообразование, а добавка Ca(OH)₂ при перемешивании увеличивала расширение всех бетонов, для состава с 40% золы — почти в 20 раз. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322795,
+  "updatedAt": 1796304322795
+ },
+ {
+  "id": "a20261203-57",
+  "ident": "YR-20261203-57",
+  "title": "Accelerated strength and testing of concrete using blended cement",
+  "authors": [
+   "Musa Resheidat",
+   "Mwafag Ghanma"
+  ],
+  "org": "Advanced Cement Based Materials",
+  "cat": "article",
+  "year": 1997,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tezlashtirilgan sinov",
+   "sifat nazorati",
+   "aralash sement",
+   "ASTM C 684",
+   "beton mustahkamligi"
+  ],
+  "abs": "Journal article evaluating accelerated strength testing by the boiling-water procedure of ASTM C 684 for routine quality control of concrete made of local materials, with emphasis on blended cements, and for predicting the later-age strength of concrete; a large number of groups of standard specimens were tested. Source: academia.edu.",
+  "link": "https://www.academia.edu/13794192/Accelerated_strength_and_testing_of_concrete_using_blended_cement",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Aralash sement qo‘llangan betonning tezlashtirilgan mustahkamligi va sinovi",
+    "ab": "Mahalliy materiallardan, ayniqsa aralash sementlardan tayyorlangan betonning muntazam sifat nazorati va keyingi yoshdagi mustahkamligini bashorat qilish uchun ASTM C 684 bo‘yicha qaynoq suv usulida tezlashtirilgan mustahkamlik sinovini baholagan jurnal maqolasi; ko‘p sonli standart namunalar guruhlari sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Ускоренное определение прочности бетона на смешанном цементе",
+    "ab": "Журнальная статья об оценке ускоренных испытаний прочности методом кипячения по ASTM C 684 для текущего контроля качества бетона на местных материалах, особенно на смешанных цементах, и для прогноза прочности в более позднем возрасте; испытано большое число групп стандартных образцов. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322796,
+  "updatedAt": 1796304322796
+ },
+ {
+  "id": "a20261203-58",
+  "ident": "YR-20261203-58",
+  "title": "Model for Early-Age Rate of Evaporation of Cement-Based Materials",
+  "authors": [
+   "Mehdi Bakhshi"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 0,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "plastik yoriqlar",
+   "bug‘lanish tezligi",
+   "erta yosh",
+   "shamol tezligi",
+   "beton parvarishi"
+  ],
+  "abs": "Article on predicting the evaporation rate from fresh concrete surfaces, which controls plastic cracking in the first hours after placing. Instead of the commonly used Dalton-law nomograph, a fluid-mechanics approach based on boundary-layer theory, mass transfer, diffusion and convection is proposed; a parametric study covers boundary-layer temperature, wind speed, relative humidity and characteristic length, and predictions were verified by experiments. Source: academia.edu.",
+  "link": "https://www.academia.edu/9135750/Model_for_Early_Age_Rate_of_Evaporation_of_Cement_Based_Materials",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sement asosidagi materiallarning erta yoshdagi bug‘lanish tezligi modeli",
+    "ab": "Beton yotqizilgandan keyingi dastlabki soatlarda plastik yoriqlarni belgilovchi yangi beton sirtidan bug‘lanish tezligini bashorat qilish haqida maqola. Odatda qo‘llanadigan Dalton qonuniga asoslangan nomogramma o‘rniga chegara qatlam nazariyasi, massa almashinuvi, diffuziya va konveksiyaga asoslangan gidromexanik yondashuv taklif etilgan; chegara qatlam harorati, shamol tezligi, nisbiy namlik va xarakterli uzunlik ta’siri o‘rganilgan, bashoratlar tajribada tasdiqlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Модель скорости испарения цементных материалов в раннем возрасте",
+    "ab": "Статья о прогнозе скорости испарения с поверхности свежего бетона, определяющей пластическое трещинообразование в первые часы после укладки. Вместо обычно применяемой номограммы на основе закона Дальтона предложен гидромеханический подход на основе теории пограничного слоя, массопереноса, диффузии и конвекции; изучено влияние температуры пограничного слоя, скорости ветра, относительной влажности и характерной длины, прогнозы подтверждены экспериментами. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322797,
+  "updatedAt": 1796304322797
+ },
+ {
+  "id": "a20261203-59",
+  "ident": "YR-20261203-59",
+  "title": "An Experimental Study on Static and Dynamic Strain Sensitivity of Smart Concrete Sensors Doped with Carbon Nanotubes for SHM of Large Structures",
+  "authors": [
+   "Antonella D'Alessandro"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2018,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "konstruksiya holati monitoringi",
+   "aqlli beton",
+   "uglerod nanotrubkalari",
+   "deformatsiya datchiklari",
+   "SHM"
+  ],
+  "abs": "Article on self-sensing cement-based strain sensors doped with multi-walled carbon nanotubes, which can be embedded in reinforced concrete elements before casting to create dense sensor networks for structural health monitoring (SHM) of large structures. Sensors with and without aggregates and with different nanotube contents were tested for strain sensitivity (change in electrical resistivity per unit strain) and linearity. Source: academia.edu.",
+  "link": "https://www.academia.edu/82738864/An_Experimental_Study_on_Static_and_Dynamic_Strain_Sensitivity_of_Smart_Concrete_Sensors_Doped_with_Carbon_Nanotubes_for_SHM_of_Large_Structures",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Katta inshootlar holatini monitoring qilish uchun uglerod nanotrubkalari qo‘shilgan «aqlli» beton datchiklarining statik va dinamik deformatsiya sezgirligini tajribaviy tadqiq etish",
+    "ab": "Ko‘p devorli uglerod nanotrubkalari qo‘shilgan, o‘zini o‘zi sezuvchi sement asosidagi deformatsiya datchiklari haqida maqola: ular betonlashdan oldin temir-beton elementlarga joylashtirilib, katta inshootlar holatini monitoring qilish (SHM) uchun zich datchiklar tarmog‘ini yaratadi. To‘ldiruvchili va to‘ldiruvchisiz, turli nanotrubka miqdoridagi datchiklar deformatsiya sezgirligi (birlik deformatsiyaga elektr qarshilik o‘zgarishi) va chiziqliligi bo‘yicha sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Экспериментальное исследование статической и динамической тензочувствительности «умных» бетонных датчиков с углеродными нанотрубками для мониторинга крупных сооружений",
+    "ab": "Статья о самочувствительных цементных тензодатчиках с многостенными углеродными нанотрубками, которые встраиваются в железобетонные элементы до бетонирования и образуют плотные сети датчиков для мониторинга технического состояния (SHM) крупных сооружений. Датчики с заполнителем и без него и с разным содержанием нанотрубок испытаны на тензочувствительность (изменение удельного сопротивления на единицу деформации) и линейность. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322798,
+  "updatedAt": 1796304322798
+ },
+ {
+  "id": "a20261203-60",
+  "ident": "YR-20261203-60",
+  "title": "Non-Destructive Evaluation of Internal Sulphate Attack in Cement-Based Materials Applying Non-Linear Ultrasonic Techniques",
+  "authors": [
+   "Pedro Poveda"
+  ],
+  "org": "1st International Electronic Conference on Applied Sciences",
+  "cat": "article",
+  "year": 2020,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sulfat korroziyasi",
+   "buzmasdan nazorat",
+   "nochiziqli ultratovush",
+   "sement",
+   "chidamlilik"
+  ],
+  "abs": "Conference paper studying non-linear ultrasonic (NLU) techniques for non-destructive evaluation of the initial development of internal sulphate attack, which forms expansive products causing microcracking and loss of strength and durability. Ordinary Portland cement pastes with added calcium sulphate dihydrate were tested, with microstructure followed by mercury intrusion porosimetry, expansion and linear ultrasonic pulse velocity; preliminary results indicate that NLU can detect the attack. Source: academia.edu.",
+  "link": "https://www.academia.edu/101626018/Non_Destructive_Evaluation_of_Internal_Sulphate_Attack_in_Cement_Based_Materials_Applying_Non_Linear_Ultrasonic_Techniques",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nochiziqli ultratovush usullari yordamida sement asosidagi materiallarda ichki sulfat korroziyasini buzmasdan baholash",
+    "ab": "Kengayuvchi mahsulotlar hosil qilib, mikroyoriqlar va mustahkamlik hamda chidamlilik pasayishiga olib keladigan ichki sulfat korroziyasining dastlabki rivojlanishini nochiziqli ultratovush (NLU) usullari bilan buzmasdan baholash bo‘yicha konferensiya maqolasi. Kalsiy sulfat digidrat qo‘shilgan oddiy portlandsement pastalari sinalgan, mikrostruktura simob porozimetriyasi, kengayish va chiziqli ultratovush tezligi bilan kuzatilgan; dastlabki natijalar NLU korroziyani aniqlay olishini ko‘rsatadi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Неразрушающая оценка внутренней сульфатной агрессии в цементных материалах методами нелинейной ультразвуковой диагностики",
+    "ab": "Доклад конференции о применении нелинейных ультразвуковых (NLU) методов для неразрушающей оценки начальной стадии внутренней сульфатной агрессии, при которой образуются расширяющиеся продукты, вызывающие микротрещины и снижение прочности и долговечности. Испытаны пасты на портландцементе с добавкой двуводного сульфата кальция; микроструктура контролировалась ртутной порометрией, расширением и скоростью ультразвука. Предварительные результаты показывают, что NLU способен выявлять агрессию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322799,
+  "updatedAt": 1796304322799
+ },
+ {
+  "id": "a20261203-61",
+  "ident": "YR-20261203-61",
+  "title": "Quasi-Instantaneous and Long-Term Deformations of High-Performance Concrete with Sealed Curing",
+  "authors": [
+   "Bertil Persson"
+  ],
+  "org": "Advanced Cement Based Materials",
+  "cat": "report",
+  "year": 1998,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yuqori samarali beton",
+   "polzuchest",
+   "kirishish",
+   "oldindan zo‘riqtirilgan balkalar",
+   "HPC"
+  ],
+  "abs": "Report on an experimental and numerical study of quasi-instantaneous and long-term deformations of high-performance concrete (HPC): about two hundred small cylinders and about one thousand cubes of eight HPC types, loading ages from 18 h to 28 days, creep observed up to 5 years, plus elastic and dynamic modulus, shrinkage, strength, hydration, carbonation and internal relative humidity. Field studies were carried out on prestressed beams; creep correlated well with maturity, stress level and mix design, and autogenous shrinkage was observed. Source: academia.edu.",
+  "link": "https://www.academia.edu/83167425/Quasi_Instantaneous_and_Long_Term_Deformations_of_High_Performance_Concrete_with_Sealed_Curing",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Germetik sharoitda qotgan yuqori samarali betonning qisqa muddatli va uzoq muddatli deformatsiyalari",
+    "ab": "Yuqori samarali beton (HPC) ning qisqa va uzoq muddatli deformatsiyalari bo‘yicha tajriba va sonli tadqiqot hisoboti: sakkiz turdagi HPC dan 200 ga yaqin kichik silindr va 1000 ga yaqin kub tayyorlangan, yuklash yoshi 18 soatdan 28 sutkagacha, polzuchest 5 yilgacha kuzatilgan; elastik va dinamik modul, kirishish, mustahkamlik, gidratatsiya, karbonizatsiya va ichki nisbiy namlik ham o‘rganilgan. Oldindan zo‘riqtirilgan balkalarda dala tadqiqotlari o‘tkazilgan; polzuchest yetilish, kuchlanish darajasi va tarkib bilan yaxshi bog‘langan, autogen kirishish kuzatilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Кратковременные и длительные деформации высококачественного бетона при герметичном твердении",
+    "ab": "Отчёт об экспериментальном и численном исследовании кратковременных и длительных деформаций высококачественного бетона (HPC): около двухсот малых цилиндров и около тысячи кубов восьми видов HPC, возраст загружения от 18 ч до 28 сут, ползучесть наблюдалась до 5 лет; изучены также упругий и динамический модули, усадка, прочность, гидратация, карбонизация и внутренняя влажность. Натурные исследования выполнены на предварительно напряжённых балках; ползучесть хорошо коррелирует со зрелостью, уровнем напряжений и составом, наблюдалась аутогенная усадка. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304322800,
+  "updatedAt": 1796304322800
  }
 ]
