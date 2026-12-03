@@ -34226,5 +34226,1403 @@
   "fileSize": 0,
   "createdAt": 1796306161365,
   "updatedAt": 1796306161365
+ },
+ {
+  "id": "a20261203-209",
+  "ident": "YR-20261203-209",
+  "title": "Behavior of an asphalt mixture MDC-19 under the cycles of ambient temperature in the city of Tunja, Colombia",
+  "authors": [
+   "Carol Rosabeth Sanabria Sanabria"
+  ],
+  "org": "Respuestas (Kolumbiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "harorat tsikllari",
+   "MDC-19",
+   "asfalt aralashmasi",
+   "iqlim ta’siri",
+   "Tunxa"
+  ],
+  "abs": "Article on the behaviour of an INVIAS MDC-19 asphalt mixture under daily ambient temperature cycles in Tunja (Colombia). Daily temperature cycles were first defined from temperature series analysis; then laboratory-made and compacted MDC-19 specimens were tested to determine the influence of these cycles on mixture behaviour. Source: academia.edu.",
+  "link": "https://www.academia.edu/127075897/Behavior_of_an_asphalt_mixture_MDC_19_under_the_cycles_of_ambient_temperature_in_the_city_of_Tunja_Colombia",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kolumbiyaning Tunxa shahrida atrof-muhit harorati tsikllari ta’sirida MDC-19 asfalt aralashmasining xususiyatlari",
+    "ab": "Tunxa (Kolumbiya)da kunlik harorat tsikllari ta’sirida INVIAS MDC-19 asfalt aralashmasining xatti-harakati haqida maqola. Avval harorat qatorlari tahlilidan kunlik tsikllar aniqlangan, so‘ng laboratoriyada tayyorlangan MDC-19 namunalarida bu tsikllarning ta’siri sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Поведение асфальтобетонной смеси MDC-19 при суточных циклах температуры в городе Тунха (Колумбия)",
+    "ab": "Статья о поведении смеси MDC-19 (INVIAS) при суточных колебаниях температуры в Тунхе (Колумбия): по рядам наблюдений определены циклы температуры, затем на лабораторных образцах оценено их влияние на свойства смеси. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517457,
+  "updatedAt": 1796306517457
+ },
+ {
+  "id": "a20261203-210",
+  "ident": "YR-20261203-210",
+  "title": "Susceptibilidad al agua de mezclas asfálticas hechas con residuos provenientes de demolición de construcciones",
+  "authors": [
+   "Ana Pasandín"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2024,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qurilish chiqindilari",
+   "namlikka sezgirlik",
+   "qayta ishlangan to‘ldiruvchi",
+   "asfalt aralashmalari",
+   "suv ta’siri"
+  ],
+  "abs": "Trabajo sobre la susceptibilidad al agua de mezclas asfálticas fabricadas con residuos de construcción y demolición. La página de academia.edu no incluye resumen; descripción basada en el título. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/119615014/Susceptibilidad_al_agua_de_mezclas_asf%C3%A1lticas_hechas_con_residuos_provenientes_de_demolici%C3%B3n_de_construcciones",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qurilish va buzish chiqindilaridan tayyorlangan asfalt aralashmalarining suvga sezgirligi",
+    "ab": "Qurilish va buzish chiqindilaridan tayyorlangan asfalt aralashmalarining suv ta’siriga sezgirligi haqidagi ish. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Водочувствительность асфальтобетонных смесей с отходами строительства и сноса",
+    "ab": "Работа о водочувствительности асфальтобетонных смесей на заполнителе из отходов строительства и сноса. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Water susceptibility of asphalt mixtures made with construction and demolition waste",
+    "ab": "Work on the water susceptibility of asphalt mixtures made with construction and demolition waste. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517458,
+  "updatedAt": 1796306517458
+ },
+ {
+  "id": "a20261203-211",
+  "ident": "YR-20261203-211",
+  "title": "Estudio de mezclas asfálticas templadas con emulsión super-estabilizada",
+  "authors": [
+   "Gonzalo Sandoval"
+  ],
+  "org": "Revista Ingeniería de Construcción",
+  "cat": "article",
+  "year": 2024,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iliq asfalt",
+   "o‘ta barqarorlashtirilgan emulsiya",
+   "giratsion zichlagich",
+   "WMA",
+   "harorat pasaytirish"
+  ],
+  "abs": "Estudio de mezclas asfálticas templadas fabricadas con emulsión super-estabilizada, una de las tecnologías recientes para reducir temperaturas de producción. Se aplicaron procedimientos de mezclado y compactación de mezclas en caliente y se compararon propiedades físicas y mecánicas con las de mezclas en caliente; el método de fabricación más adecuado incluye el compactador giratorio, y las propiedades, aunque distintas, quedaron en rangos adecuados. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/115457565/Estudio_de_mezclas_asf%C3%A1lticas_templadas_con_emulsi%C3%B3n_super_estabilizada",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘ta barqarorlashtirilgan emulsiyali iliq asfalt aralashmalarini o‘rganish",
+    "ab": "Ishlab chiqarish haroratini pasaytirishning yangi texnologiyalaridan biri — o‘ta barqarorlashtirilgan emulsiyali iliq aralashmalar tadqiqoti. Issiq aralashmalar uchun aralashtirish va zichlash tartibi qo‘llanib, fizik-mexanik xususiyatlar issiq aralashmalar bilan solishtirilgan; eng mos usul giratsion zichlagichni o‘z ichiga oladi, xususiyatlar farq qilsa-da, maqbul oraliqda bo‘lgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Исследование тёплых асфальтобетонных смесей на сверхстабилизированной эмульсии",
+    "ab": "Исследование тёплых смесей на сверхстабилизированной эмульсии — одной из технологий снижения температуры производства. Сравнены физико-механические свойства с горячими смесями; оптимальный способ изготовления — с гираторным уплотнением, свойства отличаются, но находятся в допустимых пределах. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Study of warm asphalt mixtures with super-stabilised emulsion",
+    "ab": "Study of warm mix asphalt made with super-stabilised emulsion, one of the latest technologies for lowering production temperatures. Hot-mix mixing and compaction procedures were applied and physical and mechanical properties were compared with hot mixes; the most suitable method uses a gyratory compactor, and properties, though different, were within adequate ranges. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517459,
+  "updatedAt": 1796306517459
+ },
+ {
+  "id": "a20261203-212",
+  "ident": "YR-20261203-212",
+  "title": "Use of electronic waste plastic in asphalt mix with marble dust as filler",
+  "authors": [
+   "Saksham Kumar"
+  ],
+  "org": "Indian Journal of Engineering and Materials Sciences",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "elektron chiqindilar",
+   "marmar changi",
+   "Marshall",
+   "plastik chiqindilar",
+   "to‘ldiruvchi"
+  ],
+  "abs": "Journal article using e-waste plastic (recycled PCBs and PVC components) as partial replacement of coarse aggregate (0, 4, 8, 12% by aggregate weight) and marble dust as complete replacement of filler in asphalt mixes; Marshall stability and flow increased significantly with e-waste plastic content. Source: academia.edu.",
+  "link": "https://www.academia.edu/115341385/Use_of_electronic_waste_plastic_in_asphalt_mix_with_marble_dust_as_filler",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mineral kukun sifatida marmar changi qo‘llangan asfalt aralashmasida elektron chiqindi plastikdan foydalanish",
+    "ab": "Elektron chiqindi plastik (qayta ishlangan bosma platalar va PVC qismlar)ni yirik to‘ldiruvchining bir qismi (to‘ldiruvchi massasining 0, 4, 8, 12%) o‘rnida, marmar changini esa mineral kukun o‘rnida to‘liq qo‘llagan jurnal maqolasi; plastik ortishi bilan Marshall turg‘unligi va oquvchanligi sezilarli oshgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Использование пластика из электронных отходов в асфальтобетоне с мраморной пылью в качестве порошка",
+    "ab": "Журнальная статья о частичной замене крупного заполнителя пластиком из электронных отходов (0, 4, 8, 12% массы заполнителя) и полной замене порошка мраморной пылью; с ростом пластика устойчивость и текучесть по Маршаллу значительно выросли. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517460,
+  "updatedAt": 1796306517460
+ },
+ {
+  "id": "a20261203-213",
+  "ident": "YR-20261203-213",
+  "title": "Mezclas asfálticas de bajo impacto ambiental para la rehabilitación de las carreteras en Cuba",
+  "authors": [
+   "Reynier Moll Martínez"
+  ],
+  "org": "academia.edu (Kuba)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iliq asfalt",
+   "seolit",
+   "RAP",
+   "yo‘llarni ta’mirlash",
+   "Kuba"
+  ],
+  "abs": "Investigación de laboratorio sobre mezclas asfálticas semicalientes con zeolita natural cubana (como arena y filler) y mezclas recicladas con tres contenidos de RAP y tres temperaturas de mezclado, para evaluar su introducción en la conservación vial en Cuba; se realizaron ensayos Marshall y de sensibilidad a la humedad. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/113238207/Mezclas_asf%C3%A1lticas_de_bajo_impacto_ambiental_para_la_rehabilitaci%C3%B3n_de_las_carreteras_en_Cuba",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kuba yo‘llarini ta’mirlash uchun ekologik ta’siri past asfalt aralashmalari",
+    "ab": "Kubada yo‘llarni saqlashda qo‘llash maqsadida tabiiy Kuba seoliti (qum va kukun sifatida) qo‘shilgan iliq aralashmalar hamda uch xil RAP miqdori va uch aralashtirish haroratidagi qayta ishlangan aralashmalarning laboratoriya tadqiqoti; Marshall va namlikka sezgirlik sinovlari o‘tkazilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Асфальтобетонные смеси с низким воздействием на окружающую среду для ремонта дорог Кубы",
+    "ab": "Лабораторное исследование тёплых смесей с кубинским природным цеолитом (в виде песка и порошка) и смесей с RAP (три содержания, три температуры) для применения при содержании дорог Кубы; выполнены испытания Маршалла и на водочувствительность. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Low environmental impact asphalt mixtures for road rehabilitation in Cuba",
+    "ab": "Laboratory study of warm mix asphalt with Cuban natural zeolite (as sand and filler) and recycled mixes with three RAP contents and three mixing temperatures, to evaluate their introduction in road maintenance in Cuba; Marshall and moisture sensitivity tests were performed. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517461,
+  "updatedAt": 1796306517461
+ },
+ {
+  "id": "a20261203-214",
+  "ident": "YR-20261203-214",
+  "title": "Hot mix asphalt using C&D waste as coarse aggregates",
+  "authors": [
+   "Ana Pasandín"
+  ],
+  "org": "Materials & Design",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qurilish chiqindilari",
+   "yirik to‘ldiruvchi",
+   "kam harakatli yo‘llar",
+   "izlanish",
+   "namlikdan ajralish"
+  ],
+  "abs": "Journal article on hot asphalt mixes with 0, 20, 40 and 60% construction and demolition waste as coarse recycled aggregates, with cement and lime fillers. Mixes met Marshall specifications for low-volume roads and showed good rutting resistance in wheel tracking tests, but may have insufficient durability due to high water susceptibility shown by stripping tests. Source: academia.edu.",
+  "link": "https://www.academia.edu/109916076/Hot_mix_asphalt_using_C_and_D_waste_as_coarse_aggregates",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yirik to‘ldiruvchi sifatida qurilish va buzish chiqindilari qo‘llangan issiq asfalt",
+    "ab": "Yirik to‘ldiruvchining 0, 20, 40 va 60% i qurilish va buzish chiqindilari bilan almashtirilgan, sement va ohak kukunli issiq asfalt aralashmalari bo‘yicha jurnal maqolasi. Aralashmalar kam harakatli yo‘llar uchun Marshall talablariga javob bergan va izlanishga yaxshi chidagan, lekin suvga yuqori sezgirlik tufayli chidamliligi yetarli bo‘lmasligi mumkin. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Горячий асфальтобетон с крупным заполнителем из отходов строительства и сноса",
+    "ab": "Журнальная статья о горячих смесях с 0, 20, 40 и 60% крупного заполнителя из отходов строительства и сноса и порошками из цемента и извести. Смеси удовлетворили требованиям Маршалла для дорог с малой интенсивностью и показали хорошую колееустойчивость, но могут быть недостаточно долговечны из-за водочувствительности. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517462,
+  "updatedAt": 1796306517462
+ },
+ {
+  "id": "a20261203-215",
+  "ident": "YR-20261203-215",
+  "title": "Influencia de la utilización del RCD como árido en mezclas asfálticas en caliente",
+  "authors": [
+   "Reynier Moll Martínez"
+  ],
+  "org": "academia.edu (Kuba)",
+  "cat": "article",
+  "year": 0,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qurilish chiqindilari",
+   "qayta ishlangan beton to‘ldiruvchisi",
+   "SD-19",
+   "NC 253:2005",
+   "Kuba"
+  ],
+  "abs": "Investigación sobre la influencia de áridos reciclados de hormigón (fracciones gruesa y fina, de probetas de la ENIA, La Habana) en mezclas asfálticas en caliente SD-19, para verificar el cumplimiento de la Norma Cubana NC 253:2005; se diseñaron cinco mezclas. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/108141444/Influencia_de_la_utilizaci%C3%B3n_del_RCD_como_%C3%A1rido_en_mezclas_asf%C3%A1lticas_en_caliente",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qurilish va buzish chiqindilarini issiq asfalt aralashmalarida to‘ldiruvchi sifatida qo‘llashning ta’siri",
+    "ab": "Havanadagi ENIA beton namunalarini maydalashdan olingan yirik va mayda qayta ishlangan beton to‘ldiruvchilarining SD-19 issiq asfalt aralashmalariga ta’siri o‘rganilgan va Kuba NC 253:2005 standartiga mosligi tekshirilgan tadqiqot; beshta aralashma loyihalangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние использования заполнителя из отходов строительства и сноса в горячих асфальтобетонных смесях",
+    "ab": "Исследование влияния крупного и мелкого заполнителя из дроблёного бетона (образцы ENIA, Гавана) на горячие смеси SD-19 с проверкой соответствия кубинскому стандарту NC 253:2005; запроектированы пять смесей. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Influence of using construction and demolition waste as aggregate in hot mix asphalt",
+    "ab": "Research on the influence of coarse and fine recycled concrete aggregates (from crushed ENIA specimens, Havana) on SD-19 hot asphalt mixes, checking compliance with Cuban standard NC 253:2005; five mixes were designed. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517463,
+  "updatedAt": 1796306517463
+ },
+ {
+  "id": "a20261203-216",
+  "ident": "YR-20261203-216",
+  "title": "Development and valida on of the first brazilian french-based asphalt mix complex modulus and fa gue test apparatus",
+  "authors": [
+   "Leto Momm"
+  ],
+  "org": "academia.edu (Braziliya / Fransiya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "kompleks modul",
+   "charchoq sinovi",
+   "sinov uskunasi",
+   "Fransiya usuli",
+   "Braziliya"
+  ],
+  "abs": "Paper, with co-authors from the French IFSTTAR (Nantes) and Petrobras, on the development and validation of the first Brazilian French-based apparatus for complex modulus and fatigue testing of asphalt mixes. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu.",
+  "link": "https://www.academia.edu/104572576/Development_and_valida_on_of_the_first_brazilian_french_based_asphalt_mix_complex_modulus_and_fa_gue_test_apparatus",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarining kompleks moduli va charchoqni sinash uchun Fransiya usulidagi birinchi Braziliya qurilmasini ishlab chiqish va tasdiqlash",
+    "ab": "Fransiya IFSTTAR (Nant) va Petrobras hammualliflari bilan asfalt aralashmalarining kompleks moduli va charchoqni sinash uchun Fransiya usulidagi birinchi Braziliya qurilmasini yaratish va tasdiqlash haqida maqola. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Разработка и валидация первой бразильской установки по французской методике для испытаний на комплексный модуль и усталость",
+    "ab": "Статья (соавторы из IFSTTAR, Нант, и Petrobras) о разработке и проверке первой в Бразилии установки по французской методике для испытаний асфальтобетона на комплексный модуль и усталость. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517464,
+  "updatedAt": 1796306517464
+ },
+ {
+  "id": "a20261203-217",
+  "ident": "YR-20261203-217",
+  "title": "Evaluation of High-Quality Dolomite Aggregate for Asphalt Wearing Course",
+  "authors": [
+   "Vilius Filotenkovas"
+  ],
+  "org": "10th International Conference “Environmental Engineering” (Litva)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dolomit",
+   "ustki qatlam",
+   "granit",
+   "sovuqbardoshlik",
+   "silliqlanish koeffitsiyenti"
+  ],
+  "abs": "Conference paper evaluating high-quality dolomite from a JSC “Dolomitas” quarry in Lithuania, with mechanical properties similar to imported granite, for asphalt wearing courses. Dolomite and two granites were tested for freeze–thaw resistance, fragmentation resistance and polished stone value. Source: academia.edu.",
+  "link": "https://www.academia.edu/103973261/Evaluation_of_High_Quality_Dolomite_Aggregate_for_Asphalt_Wearing_Course",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt ustki qatlami uchun yuqori sifatli dolomit to‘ldiruvchini baholash",
+    "ab": "Litvadagi «Dolomitas» AJ karyeridan olinadigan, import qilinadigan granitga yaqin mexanik xususiyatli yuqori sifatli dolomitni asfalt ustki qatlami uchun baholagan konferensiya maqolasi. Dolomit va ikki xil granit sovuqbardoshlik, maydalanishga chidamlilik va silliqlanish koeffitsiyenti bo‘yicha sinalgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка высококачественного доломитового заполнителя для верхнего слоя асфальтобетонного покрытия",
+    "ab": "Доклад об оценке высококачественного доломита карьера АО «Dolomitas» (Литва), близкого по свойствам к импортному граниту, для верхних слоёв покрытий; доломит и два гранита испытаны на морозостойкость, дробимость и коэффициент шлифуемости. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517465,
+  "updatedAt": 1796306517465
+ },
+ {
+  "id": "a20261203-218",
+  "ident": "YR-20261203-218",
+  "title": "Engineering characterisation of epoxidized natural rubber-modified hot-mix asphalt",
+  "authors": [
+   "Mohamed Rehan Karim",
+   "Shaban Ismael Albrka"
+  ],
+  "org": "PLOS ONE",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "epoksidlangan tabiiy kauchuk",
+   "polimer-bitum",
+   "elastiklik moduli",
+   "izlanish",
+   "ho‘l usul"
+  ],
+  "abs": "Journal article on performance of hot-mix asphalt modified with epoxidised natural rubber (ENR) by the wet process. The resilient modulus was strongly affected by test temperature and frequency, and rutting performance decreased at high temperatures due to the increased elasticity of the ENR mix. Source: academia.edu.",
+  "link": "https://www.academia.edu/102311484/Engineering_characterisation_of_epoxidized_natural_rubber_modified_hot_mix_asphalt",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Epoksidlangan tabiiy kauchuk bilan modifikatsiyalangan issiq asfaltning muhandislik tavsiflari",
+    "ab": "Ho‘l usulda epoksidlangan tabiiy kauchuk (ENR) bilan modifikatsiyalangan issiq asfalt xususiyatlari bo‘yicha jurnal maqolasi. Elastiklik moduli sinov harorati va chastotasiga kuchli bog‘liq bo‘lgan; yuqori haroratda ENR aralashmasining elastikligi oshgani sababli izlanishga chidamlilik pasaygan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Инженерная характеристика горячего асфальтобетона, модифицированного эпоксидированным натуральным каучуком",
+    "ab": "Журнальная статья о горячем асфальтобетоне, модифицированном эпоксидированным натуральным каучуком «мокрым» способом: модуль упругости сильно зависит от температуры и частоты, при высоких температурах колееустойчивость снижалась. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517466,
+  "updatedAt": 1796306517466
+ },
+ {
+  "id": "a20261203-219",
+  "ident": "YR-20261203-219",
+  "title": "Uso de escoria de cobre de un vertedero abandonado en mezclas asfálticas",
+  "authors": [
+   "María José Martínez Castillo"
+  ],
+  "org": "Obras y Proyectos (Chili)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "mis shlaki",
+   "to‘ldiruvchi",
+   "sanoat chiqindilari",
+   "asfalt aralashmalari",
+   "chiqindixona"
+  ],
+  "abs": "Artículo sobre el uso de escoria de cobre procedente de un vertedero abandonado en mezclas asfálticas. La página de academia.edu no incluye resumen; descripción basada en el título. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/101953381/Uso_de_escoria_de_cobre_de_un_vertedero_abandonado_en_mezclas_asf%C3%A1lticas",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tashlandiq chiqindixonadagi mis shlakini asfalt aralashmalarida qo‘llash",
+    "ab": "Tashlandiq chiqindixonadan olingan mis shlakini asfalt aralashmalarida qo‘llash haqida maqola. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Использование медного шлака из заброшенного отвала в асфальтобетонных смесях",
+    "ab": "Статья об использовании медного шлака из заброшенного отвала в асфальтобетоне. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Use of copper slag from an abandoned landfill in asphalt mixtures",
+    "ab": "Article on using copper slag from an abandoned landfill in asphalt mixtures. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517467,
+  "updatedAt": 1796306517467
+ },
+ {
+  "id": "a20261203-220",
+  "ident": "YR-20261203-220",
+  "title": "Testing of performance properties of asphalt mixes for thin wearing courses",
+  "authors": [
+   "Piotr Jaskuła"
+  ],
+  "org": "6th International RILEM Symposium PTEBM’03",
+  "cat": "article",
+  "year": 2003,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yupqa ustki qatlamlar",
+   "SMA",
+   "polimer-bitum",
+   "past harorat",
+   "izlanish"
+  ],
+  "abs": "Paper on performance of mixes for thin asphalt wearing courses — gap-graded asphalt concrete and stone mastic asphalt with one unmodified and three polymer-modified bitumens — tested for ageing, water and frost resistance, rutting and low-temperature properties. All mixes performed almost equally in ageing, water/frost and rutting, but polymer-modified bitumens gave better low-temperature properties. Source: academia.edu.",
+  "link": "https://www.academia.edu/86691291/Testing_of_performance_properties_of_asphalt_mixes_for_thin_wearing_courses",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yupqa ustki qatlamlar uchun asfalt aralashmalarining ishlash xususiyatlarini sinash",
+    "ab": "Yupqa ustki qatlamlar uchun aralashmalar — uzluksiz granulometriyasiz asfaltbeton va SMA, bitta oddiy va uchta polimer-bitum bilan — eskirish, suv va sovuqqa chidamlilik, izlanish va past haroratdagi xususiyatlar bo‘yicha sinalgan. Eskirish, suv/sovuq va izlanish bo‘yicha natijalar deyarli bir xil, past haroratda polimer-bitumli aralashmalar yaxshiroq. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Испытания эксплуатационных свойств смесей для тонких слоёв износа",
+    "ab": "Доклад о свойствах смесей для тонких слоёв износа — прерывистого асфальтобетона и ЩМА на одном немодифицированном и трёх ПБВ: старение, водо- и морозостойкость, колееустойчивость и низкотемпературные свойства. По большинству показателей смеси близки, ПБВ дали лучшие низкотемпературные свойства. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517468,
+  "updatedAt": 1796306517468
+ },
+ {
+  "id": "a20261203-221",
+  "ident": "YR-20261203-221",
+  "title": "Bio materials with reclaimed asphalt: from lab mixes properties to non-damaged full scale monitoring and mechanical simulation",
+  "authors": [
+   "Pierre Hornych",
+   "Emmanuel Chailleux"
+  ],
+  "org": "Road Materials and Pavement Design",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bio-bog‘lovchi",
+   "RAP",
+   "tezlashtirilgan sinov",
+   "yopishqoq-elastik modellashtirish",
+   "ekologik materiallar"
+  ],
+  "abs": "Journal article on three environmentally friendly pavement materials with 50% reclaimed asphalt and different biomaterials (two bio-additivated bitumens and one biobinder), produced in an industrial plant and tested in the lab and at full scale on an accelerated pavement test facility. Viscoelastic models fed elastic and viscoelastic multilayer simulations, whose predictions matched early full-scale measurements within 4–8%. Source: academia.edu.",
+  "link": "https://www.academia.edu/85670114/Bio_materials_with_reclaimed_asphalt_from_lab_mixes_properties_to_non_damaged_full_scale_monitoring_and_mechanical_simulation",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan asfaltli bio-materiallar: laboratoriya xususiyatlaridan shikastlanmagan to‘liq masshtabli monitoring va mexanik modellashtirishgacha",
+    "ab": "50% qayta ishlangan asfalt va turli bio-materiallar (ikki bio-qo‘shimchali bitum va bitta bio-bog‘lovchi) bilan zavodda tayyorlangan uchta ekologik material laboratoriyada va tezlashtirilgan yo‘l sinovi poligonida sinalgan jurnal maqolasi. Yopishqoq-elastik modellar asosidagi ko‘p qatlamli hisoblar dastlabki to‘liq masshtabli o‘lchovlar bilan 4–8% aniqlikda mos kelgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Биоматериалы с RAP: от лабораторных свойств до натурного мониторинга и механического моделирования",
+    "ab": "Журнальная статья о трёх экологичных материалах с 50% RAP и биоматериалами (два битума с биодобавками и одно биовяжущее), изготовленных на заводе и испытанных в лаборатории и на полигоне ускоренных испытаний. Расчёты многослойных систем на основе вязкоупругих моделей совпали с натурными измерениями с точностью 4–8%. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517469,
+  "updatedAt": 1796306517469
+ },
+ {
+  "id": "a20261203-222",
+  "ident": "YR-20261203-222",
+  "title": "Using waste plastic bottles as additive for stone mastic asphalt",
+  "authors": [
+   "Mohamed Rehan Karim"
+  ],
+  "org": "Materials & Design",
+  "cat": "article",
+  "year": 2013,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "PET butilkalar",
+   "shag‘al-mastikali asfalt",
+   "plastik chiqindilar",
+   "polimer modifikatsiya",
+   "ANOVA"
+  ],
+  "abs": "Journal article on incorporating waste PET plastic bottles (0, 2, 4, 6, 8 and 10% by bitumen weight) into stone mastic asphalt as an inexpensive polymer modifier. Volumetric and mechanical properties were assessed in the laboratory and analysed by two-factor ANOVA; the appropriate PET content was 6% by weight of bitumen. Source: academia.edu.",
+  "link": "https://www.academia.edu/79340640/Using_waste_plastic_bottles_as_additive_for_stone_mastic_asphalt",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shag‘al-mastikali asfalt uchun qo‘shimcha sifatida chiqindi plastik butilkalardan foydalanish",
+    "ab": "Arzon polimer modifikator sifatida chiqindi PET butilkalarni (bitum massasining 0, 2, 4, 6, 8 va 10%) shag‘al-mastikali asfaltga qo‘shish bo‘yicha jurnal maqolasi. Hajmiy va mexanik xususiyatlar laboratoriyada baholanib, ikki omilli ANOVA bilan tahlil qilingan; maqbul PET miqdori bitum massasining 6% i. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Использование отходов пластиковых бутылок как добавки к ЩМА",
+    "ab": "Журнальная статья о введении отходов ПЭТ-бутылок (0–10% массы битума) в ЩМА как недорогого полимерного модификатора; по лабораторным испытаниям и двухфакторному ANOVA оптимальное содержание ПЭТ — 6% массы битума. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517470,
+  "updatedAt": 1796306517470
+ },
+ {
+  "id": "a20261203-223",
+  "ident": "YR-20261203-223",
+  "title": "Un nuevo enfoque para la integración de factores ambientales, sociales y económicos para evaluar mezclas asfálticas con y sin neumáticos de desecho",
+  "authors": [
+   "Paz Arroyo"
+  ],
+  "org": "Revista Ingeniería de Construcción (Chili)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "eski shinalar",
+   "rezina-bitum",
+   "ko‘p mezonli qaror",
+   "barqarorlik",
+   "Chili"
+  ],
+  "abs": "Estudio que compara una mezcla convencional y otra con neumáticos fuera de uso mediante el método de decisión multicriterio «Choosing by Advantages», en un caso de estudio de un proyecto vial en Chile: el betún-caucho resulta más ventajoso, su fabricación y ejecución cuestan 1,4 veces más, pero su mantenimiento es menor. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/76005640/Un_nuevo_enfoque_para_la_integraci%C3%B3n_de_factores_ambientales_sociales_y_econ%C3%B3micos_para_evaluar_mezclas_asf%C3%A1lticas_con_y_sin_neum%C3%A1ticos_de_desecho",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Eski shinali va shinasiz asfalt aralashmalarini baholashda ekologik, ijtimoiy va iqtisodiy omillarni birlashtirishning yangi yondashuvi",
+    "ab": "Chilidagi yo‘l loyihasi misolida oddiy va eski shina rezinasi qo‘shilgan aralashmalarni «Choosing by Advantages» ko‘p mezonli usuli bilan solishtirgan tadqiqot: rezina-bitum afzalroq, uni tayyorlash va yotqizish 1,4 baravar qimmat, lekin saqlash xarajati kamroq. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Новый подход к интеграции экологических, социальных и экономических факторов при оценке смесей с изношенными шинами и без них",
+    "ab": "Сравнение обычной смеси и смеси с резиной изношенных шин методом «Choosing by Advantages» на примере дорожного проекта в Чили: резинобитум выгоднее, его производство и укладка в 1,4 раза дороже, но содержание дешевле. Источник: academia.edu."
+   },
+   "en": {
+    "t": "A new approach integrating environmental, social and economic factors to evaluate asphalt mixtures with and without waste tyres",
+    "ab": "Study comparing a conventional mix and one with end-of-life tyres using the “Choosing by Advantages” multi-criteria method in a Chilean road project: rubber bitumen is more advantageous; it costs 1.4 times more to produce and lay, but maintenance costs are lower. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517471,
+  "updatedAt": 1796306517471
+ },
+ {
+  "id": "a20261203-224",
+  "ident": "YR-20261203-224",
+  "title": "El Proyecto FENIX en la UPC: mezclas semicalientes",
+  "authors": [
+   "Oscar Javier Reyes-Ortiz"
+  ],
+  "org": "Universidad Politécnica de Cataluña / Universidad Militar Nueva Granada",
+  "cat": "article",
+  "year": 2022,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iliq asfalt",
+   "FENIX loyihasi",
+   "UPC",
+   "harorat pasaytirish",
+   "Ispaniya"
+  ],
+  "abs": "Trabajo sobre las mezclas semicalientes dentro del Proyecto FENIX en la Universidad Politécnica de Cataluña (UPC). La página de academia.edu no incluye resumen; descripción basada en el título. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/75267530/El_Proyecto_FENIX_en_la_UPC_mezclas_semicalientes",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "UPC dagi FENIX loyihasi: iliq asfalt aralashmalari",
+    "ab": "Kataloniya politexnika universiteti (UPC) dagi FENIX loyihasi doirasida iliq asfalt aralashmalari bo‘yicha ish. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Проект FENIX в UPC: тёплые асфальтобетонные смеси",
+    "ab": "Работа о тёплых смесях в рамках проекта FENIX в Политехническом университете Каталонии (UPC). Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "The FENIX Project at UPC: warm mix asphalt",
+    "ab": "Work on warm mix asphalt within the FENIX Project at the Polytechnic University of Catalonia (UPC). No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517472,
+  "updatedAt": 1796306517472
+ },
+ {
+  "id": "a20261203-225",
+  "ident": "YR-20261203-225",
+  "title": "Mechanical properties of hot mix asphalt made with recycled aggregates from reclaimed construction and demolition debris",
+  "authors": [
+   "Juan Gallego"
+  ],
+  "org": "Materiales de Construcción",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qurilish chiqindilari",
+   "qayta ishlangan to‘ldiruvchi",
+   "mexanik xususiyatlar",
+   "namlikdan shikastlanish",
+   "Ispaniya"
+  ],
+  "abs": "Journal article on bituminous mixtures designed with recycled aggregates from construction and demolition waste. Their mechanical parameters were similar to mixtures with natural quarry aggregates, but they performed poorly in loss of cohesion due to water; with better-quality materials and correction of this behaviour, recycled aggregates could be used. Source: academia.edu.",
+  "link": "https://www.academia.edu/70384452/Mechanical_properties_of_hot_mix_asphalt_made_with_recycled_aggregates_from_reclaimed_construction_and_demolition_debris",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qurilish va buzish chiqindilaridan olingan to‘ldiruvchili issiq asfaltning mexanik xususiyatlari",
+    "ab": "Qurilish va buzish chiqindilaridan olingan to‘ldiruvchili bitumli aralashmalar bo‘yicha jurnal maqolasi. Mexanik ko‘rsatkichlar tabiiy to‘ldiruvchili aralashmalarga o‘xshash, lekin suv ta’sirida bog‘lanishni yo‘qotishga chidamlilik past bo‘lgan; sifatliroq material tanlab, bu kamchilik tuzatilsa, qayta ishlangan to‘ldiruvchini qo‘llash mumkin. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Механические свойства горячего асфальтобетона на заполнителе из отходов строительства и сноса",
+    "ab": "Журнальная статья о смесях на заполнителе из отходов строительства и сноса: механические показатели близки к смесям на природном заполнителе, но стойкость к потере сцепления от воды низкая; при лучшем подборе материалов их применение возможно. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517473,
+  "updatedAt": 1796306517473
+ },
+ {
+  "id": "a20261203-226",
+  "ident": "YR-20261203-226",
+  "title": "Caracterización de una escoria de alto horno para proyectos",
+  "authors": [
+   "Juan Carlos Ruge"
+  ],
+  "org": "Revista Ingeniería de Construcción",
+  "cat": "article",
+  "year": 2022,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "domna shlaki",
+   "granulyar qatlamlar",
+   "asos va qo‘shimcha asos",
+   "to‘ldiruvchi",
+   "kam harakatli yo‘llar"
+  ],
+  "abs": "Evaluación del uso potencial de escoria de alto horno como material de capas granulares no tratadas (base, subbase, subrasante) y como agregado pétreo en mezclas asfálticas, mediante ensayos de caracterización, DRX, FRX y microscopía electrónica de barrido. Puede usarse en subbase; como base, en vías de bajo tránsito o con capas asfálticas gruesas; no se recomienda su fracción gruesa como agregado en mezclas en caliente. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/67157048/Caracterizaci%C3%B3n_de_una_escoria_de_alto_horno_para_proyectos",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l loyihalari uchun domna shlakini tavsiflash",
+    "ab": "Domna shlakini ishlov berilmagan granulyar qatlamlar (asos, qo‘shimcha asos, yo‘l poyi) materiali va asfalt aralashmalarida tosh to‘ldiruvchi sifatida qo‘llash imkoniyatini tavsiflash sinovlari, rentgen difraksiyasi, rentgen-fluoressensiya va elektron mikroskopiya bilan baholagan tadqiqot. Shlakni qo‘shimcha asosda, asosda esa kam harakatli yoki qalin asfalt qatlamli yo‘llarda qo‘llash mumkin; yirik fraksiyasi issiq asfaltga tavsiya etilmaydi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Характеристика доменного шлака для дорожных проектов",
+    "ab": "Оценка доменного шлака как материала необработанных зернистых слоёв (основание, подстилающий слой, земляное полотно) и заполнителя асфальтобетона методами стандартных испытаний, РФА, РФлА и электронной микроскопии. Применим в подстилающем слое, в основании — для дорог с малой интенсивностью или толстым асфальтобетоном; крупная фракция для горячих смесей не рекомендуется. Источник: academia.edu."
+   },
+   "en": {
+    "t": "Characterisation of a blast furnace slag for road projects",
+    "ab": "Evaluation of blast furnace slag as a material for unbound granular layers (base, subbase, subgrade) and as stone aggregate in asphalt mixtures using characterisation tests, XRD, XRF and SEM. It can be used in subbase; as base, on low-traffic roads or with thick asphalt layers; its coarse fraction is not recommended as HMA aggregate. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517474,
+  "updatedAt": 1796306517474
+ },
+ {
+  "id": "a20261203-227",
+  "ident": "YR-20261203-227",
+  "title": "El Proyecto FENIX en la UPC: mezclas asfálticas recicladas fabricadas con altas tasas de material bituminoso reciclable (RAP)",
+  "authors": [
+   "Rodrigo Miró"
+  ],
+  "org": "Universidad Politécnica de Cataluña",
+  "cat": "article",
+  "year": 2022,
+  "lang": "es",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "RAP",
+   "FENIX loyihasi",
+   "qayta ishlangan aralashmalar",
+   "UPC",
+   "Ispaniya"
+  ],
+  "abs": "Trabajo sobre mezclas asfálticas recicladas fabricadas con altas tasas de material bituminoso recuperado (RAP) dentro del Proyecto FENIX en la UPC. La página de academia.edu no incluye resumen; descripción basada en el título. Fuente: academia.edu.",
+  "link": "https://www.academia.edu/66869903/El_Proyecto_FENIX_en_la_UPC_mezclas_asf%C3%A1lticas_recicladas_fabricadas_con_altas_tasas_de_material_bituminoso_reciclable_RAP_",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "UPC dagi FENIX loyihasi: yuqori miqdorda RAP qo‘shilgan qayta ishlangan asfalt aralashmalari",
+    "ab": "Kataloniya politexnika universitetidagi FENIX loyihasi doirasida yuqori miqdorda RAP qo‘shib tayyorlangan qayta ishlangan asfalt aralashmalari bo‘yicha ish. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Проект FENIX в UPC: смеси с высоким содержанием RAP",
+    "ab": "Работа о смесях с высоким содержанием RAP в рамках проекта FENIX в UPC. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   },
+   "en": {
+    "t": "The FENIX Project at UPC: recycled asphalt mixtures with high RAP rates",
+    "ab": "Work on recycled asphalt mixtures with high RAP rates within the FENIX Project at UPC. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517475,
+  "updatedAt": 1796306517475
+ },
+ {
+  "id": "a20261203-228",
+  "ident": "YR-20261203-228",
+  "title": "Evaluation of Marshall stiffness , indirect tensile stress and resilient modulus in asphalt mixes with reclaimed asphalt pavement and copper slag",
+  "authors": [
+   "Aitor Cristian Raposeiras"
+  ],
+  "org": "Revista Ingeniería de Construcción (RIC)",
+  "cat": "article",
+  "year": 2017,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "RAP",
+   "mis shlaki",
+   "Marshall bikrligi",
+   "elastiklik moduli",
+   "bilvosita cho‘zilish"
+  ],
+  "abs": "Article on asphalt mixes with 0–40% reclaimed asphalt pavement combined with 0–35% copper slag (16 combinations), as copper slag’s angularity, lime content and low silica can mitigate RAP durability problems while reducing slag stockpiles. Marshall stiffness, indirect tensile strength and resilient modulus were evaluated on Marshall specimens. Source: academia.edu.",
+  "link": "https://www.academia.edu/65826620/Evaluation_of_Marshall_stiffness_indirect_tensile_stress_and_resilient_modulus_in_asphalt_mixes_with_reclaimed_asphalt_pavement_and_copper_slag",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "RAP va mis shlakli asfalt aralashmalarida Marshall bikrligi, bilvosita cho‘zilish va elastiklik modulini baholash",
+    "ab": "0–40% RAP va 0–35% mis shlakli (16 ta kombinatsiya) asfalt aralashmalari haqida maqola: mis shlakining burchakliligi, ohak miqdori va kremniyning kamligi RAP chidamliligi muammolarini kamaytirib, shlak uyumlarini qisqartiradi. Marshall namunalarida Marshall bikrligi, bilvosita cho‘zilish mustahkamligi va elastiklik moduli baholangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка жёсткости по Маршаллу, прочности на непрямое растяжение и модуля упругости смесей с RAP и медным шлаком",
+    "ab": "Статья о смесях с 0–40% RAP и 0–35% медного шлака (16 сочетаний): угловатость, содержание извести и малое содержание кремнезёма в шлаке снижают проблемы долговечности RAP. На образцах Маршалла определены жёсткость, прочность на непрямое растяжение и модуль упругости. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517476,
+  "updatedAt": 1796306517476
+ },
+ {
+  "id": "a20261203-229",
+  "ident": "YR-20261203-229",
+  "title": "Features of interaction of organic binder and slag filler",
+  "authors": [
+   "Kateryna Krayushkina"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shlak kukuni",
+   "organik bog‘lovchi",
+   "asfalt qoplama",
+   "qishki silliqlik",
+   "yo‘l sifati"
+  ],
+  "abs": "Chapter on features of interaction between organic binder and slag filler in asphalt pavements, set against growing truck traffic and the importance of road strength, evenness and roughness; asphalt pavements protect the road structure from climate effects and must ensure design speeds, including in winter slippery conditions. Source: academia.edu.",
+  "link": "https://www.academia.edu/63238965/Features_of_interaction_of_organic_binder_and_slag_filler",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Organik bog‘lovchi va shlak kukunining o‘zaro ta’siri xususiyatlari",
+    "ab": "Yuk transporti ko‘payishi va yo‘lning mustahkamligi, tekisligi hamda g‘adir-budurligi ahamiyatini hisobga olib, asfalt qoplamalarda organik bog‘lovchi va shlak mineral kukunining o‘zaro ta’siri xususiyatlari haqidagi bob; asfalt qoplamalar yo‘l konstruksiyasini iqlim ta’siridan himoya qilib, hisobiy tezlikni, jumladan qishki sirpanchiq sharoitda ham ta’minlashi kerak. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Особенности взаимодействия органического вяжущего и шлакового минерального порошка",
+    "ab": "Глава об особенностях взаимодействия органического вяжущего со шлаковым порошком в асфальтобетонных покрытиях с учётом роста грузового движения и значения прочности, ровности и шероховатости покрытий, в том числе в зимний период. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517477,
+  "updatedAt": 1796306517477
+ },
+ {
+  "id": "a20261203-230",
+  "ident": "YR-20261203-230",
+  "title": "The Effect of Water and Frost on Fatigue Life of Asphalt Concrete",
+  "authors": [
+   "Piotr Jaskuła"
+  ],
+  "org": "Geo-Hubei 2014: Advanced Characterization of Asphalt and Concrete Materials",
+  "cat": "article",
+  "year": 2014,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "suv va sovuq ta’siri",
+   "charchoq",
+   "AASHTO T283",
+   "ITFT",
+   "adgeziya qo‘shimchasi"
+  ],
+  "abs": "Paper on fatigue life of asphalt concrete after water and frost action simulated by AASHTO T283 and a modification with 50 and 150 freeze–thaw cycles instead of one. Fatigue life was measured in the Indirect Tensile Fatigue Test on the NAT apparatus for specimens with and without a fatty-amine adhesive agent; the detrimental effect of water and frost was clearly identified. Source: academia.edu.",
+  "link": "https://www.academia.edu/7815748/The_Effect_of_Water_and_Frost_on_Fatigue_Life_of_Asphalt_Concrete",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Suv va sovuqning asfaltbeton charchoq muddatiga ta’siri",
+    "ab": "AASHTO T283 va uning bitta o‘rniga 50 va 150 muzlash-erish sikli qo‘llangan modifikatsiyasi bilan suv va sovuq ta’siridan keyin asfaltbeton charchoq muddati o‘rganilgan maqola. Charchoq NAT qurilmasida bilvosita cho‘zilish charchoq sinovida yog‘ amini qo‘shimchali va qo‘shimchasiz namunalarda o‘lchangan; suv va sovuqning zararli ta’siri aniq aniqlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние воды и мороза на усталостную долговечность асфальтобетона",
+    "ab": "Статья об усталостной долговечности асфальтобетона после воздействия воды и мороза по AASHTO T283 и модификации с 50 и 150 циклами замораживания-оттаивания. Усталость определена испытанием на непрямое растяжение на установке NAT для образцов с аминной адгезионной добавкой и без неё; отрицательное влияние воды и мороза подтверждено. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517478,
+  "updatedAt": 1796306517478
+ },
+ {
+  "id": "a20261203-231",
+  "ident": "YR-20261203-231",
+  "title": "INTERRELATION BETWEEN PROPERTIES OF BITUMEN AND ASPHALT CONCRETE CONTAINING THAT BITUMEN",
+  "authors": [
+   "Piotr Jaskuła"
+  ],
+  "org": "2nd Euroasphalt & Eurobitume Congress",
+  "cat": "article",
+  "year": 0,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum xususiyatlari",
+   "asfaltbeton xususiyatlari",
+   "SBS",
+   "eskirish",
+   "izlanish"
+  ],
+  "abs": "Paper seeking correlations between bitumen properties (penetration, softening point, Fraass breaking point, ductility, penetration index, viscosity, loss on heating, G* and phase angle, before and after TFOT and RTFOT) and properties of dense asphalt concrete with identical aggregate — rutting resistance (static and dynamic creep, wheel tracking) and ageing resistance — for pure and SBS-modified binders. Source: academia.edu.",
+  "link": "https://www.academia.edu/7270470/INTERRELATION_BETWEEN_PROPERTIES_OF_BITUMEN_AND_ASPHALT_CONCRETE_CONTAINING_THAT_BITUMEN",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitum va shu bitumli asfaltbeton xususiyatlari o‘rtasidagi bog‘liqlik",
+    "ab": "Oddiy va SBS bilan modifikatsiyalangan bitumlar xususiyatlari (penetratsiya, yumshash harorati, Fraas mo‘rtlik harorati, cho‘ziluvchanlik, penetratsiya indeksi, qovushqoqlik, qizdirishdagi yo‘qotish, G* va faza burchagi; TFOT va RTFOT dan oldin va keyin) bilan bir xil to‘ldiruvchili zich asfaltbetonning izlanish va eskirishga chidamliligi o‘rtasidagi bog‘liqlikni izlagan maqola. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Взаимосвязь свойств битума и асфальтобетона на этом битуме",
+    "ab": "Статья о поиске связей между свойствами чистых и SBS-модифицированных битумов (пенетрация, температура размягчения и хрупкости по Фраасу, растяжимость, индекс пенетрации, вязкость, потеря при прогреве, G* и фазовый угол до и после TFOT/RTFOT) и колееустойчивостью и стойкостью к старению плотного асфальтобетона. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517479,
+  "updatedAt": 1796306517479
+ },
+ {
+  "id": "a20261203-232",
+  "ident": "YR-20261203-232",
+  "title": "EVALUATION OF EFFECTIVENESS OF HYDRATED LIME ADDITIVE IN PROTECTING ASPHALT CONCRETE AGAINST WATER AND FROST",
+  "authors": [
+   "Piotr Jaskuła"
+  ],
+  "org": "6th International Conference “Environmental Engineering”",
+  "cat": "article",
+  "year": 2005,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "gidratlangan ohak",
+   "suv va sovuqqa chidamlilik",
+   "Lottman usuli",
+   "adgeziya",
+   "asfaltbeton"
+  ],
+  "abs": "Paper on laboratory testing of asphalt concrete with hydrated lime against water and frost, comparing indirect tensile strength and resilient modulus before and after a modified Lottman conditioning. Hydrated lime can replace fatty amine to improve bitumen adhesion to hydrophilic aggregates with the same resistance to water and frost. Source: academia.edu.",
+  "link": "https://www.academia.edu/7270433/EVALUATION_OF_EFFECTIVENESS_OF_HYDRATED_LIME_ADDITIVE_IN_PROTECTING_ASPHALT_CONCRETE_AGAINST_WATER_AND_FROST",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbetonni suv va sovuqdan himoya qilishda gidratlangan ohak qo‘shimchasining samaradorligini baholash",
+    "ab": "Gidratlangan ohakli asfaltbetonning suv va sovuqqa chidamliligi laboratoriyada modifikatsiyalangan Lottman usulidan oldin va keyin bilvosita cho‘zilish mustahkamligi va elastiklik moduli bo‘yicha sinalgan maqola. Gidratlangan ohak bitumning gidrofil to‘ldiruvchiga yopishishini yaxshilashda yog‘ aminini o‘rnini bosib, bir xil chidamlilik beradi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка эффективности гашёной извести для защиты асфальтобетона от воды и мороза",
+    "ab": "Статья о лабораторных испытаниях асфальтобетона с гашёной известью на водо- и морозостойкость по модифицированному методу Лоттмана: гашёная известь может заменять аминную добавку для улучшения сцепления битума с гидрофильными заполнителями. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517480,
+  "updatedAt": 1796306517480
+ },
+ {
+  "id": "a20261203-233",
+  "ident": "YR-20261203-233",
+  "title": "THE EFFECTIVENESS OF HYDRATED LIME AS ASPHALT CONCRETE ADDITIVE",
+  "authors": [
+   "Piotr Jaskuła"
+  ],
+  "org": "Foundations of Civil and Environmental Engineering",
+  "cat": "article",
+  "year": 2007,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "gidratlangan ohak",
+   "adgeziya qo‘shimchalari",
+   "tajriba uchastkasi",
+   "ilashish",
+   "izlanish"
+  ],
+  "abs": "Paper evaluating hydrated lime as an asphalt concrete additive through laboratory and field tests on a test section: resistance to water and frost and to permanent deformation, plus pavement condition parameters including transverse profile and skid resistance for sections with hydrated lime or liquid anti-stripping additive. Hydrated lime can replace chemical anti-stripping additives. Source: academia.edu.",
+  "link": "https://www.academia.edu/7270406/THE_EFFECTIVENESS_OF_HYDRATED_LIME_AS_ASPHALT_CONCRETE_ADDITIVE",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Gidratlangan ohakning asfaltbeton qo‘shimchasi sifatidagi samaradorligi",
+    "ab": "Gidratlangan ohakni asfaltbeton qo‘shimchasi sifatida laboratoriya va tajriba uchastkasidagi dala sinovlari bilan baholagan maqola: suv, sovuq va qoldiq deformatsiyaga chidamlilik hamda ko‘ndalang profil va ilashish kabi holat ko‘rsatkichlari ohak va suyuq antistripping qo‘shimchali uchastkalarda solishtirilgan. Ohak kimyoviy qo‘shimchalar o‘rnini bosishi mumkin. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Эффективность гашёной извести как добавки к асфальтобетону",
+    "ab": "Статья об оценке гашёной извести по лабораторным и полевым испытаниям опытного участка: водо-, морозо- и колееустойчивость, поперечный профиль и сцепление на участках с известью и жидкой адгезионной добавкой. Известь может заменять химические адгезионные добавки. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517481,
+  "updatedAt": 1796306517481
+ },
+ {
+  "id": "a20261203-234",
+  "ident": "YR-20261203-234",
+  "title": "Numerical Investigation of Response of Widened Pavement System",
+  "authors": [
+   "Arjan Venmans"
+  ],
+  "org": "Transportation Research Record",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘lni kengaytirish",
+   "yo‘l to‘shamasi",
+   "sonli modellashtirish",
+   "deformatsiya",
+   "rekonstruksiya"
+  ],
+  "abs": "Transportation Research Record article on a numerical investigation of the response of a widened pavement system. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu.",
+  "link": "https://www.academia.edu/110094338/Numerical_Investigation_of_Response_of_Widened_Pavement_System",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kengaytirilgan yo‘l to‘shamasi tizimining ishlashini sonli tadqiq etish",
+    "ab": "Transportation Research Record jurnalidagi maqola: kengaytirilgan yo‘l to‘shamasi tizimining kuchlanish-deformatsiya javobini sonli tadqiq etish. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Численное исследование работы уширенной дорожной одежды",
+    "ab": "Статья в Transportation Research Record о численном исследовании работы уширенной дорожной конструкции. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517535,
+  "updatedAt": 1796306517535
+ },
+ {
+  "id": "a20261203-235",
+  "ident": "YR-20261203-235",
+  "title": "The Prediction of Fatigue Life based on Four Point Bending Test",
+  "authors": [
+   "F.P. Pramesti"
+  ],
+  "org": "Procedia Engineering",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "charchoq muddati",
+   "4 nuqtali egilish",
+   "shag‘alli asfaltbeton",
+   "tezlashtirilgan sinov",
+   "bashorat"
+  ],
+  "abs": "Journal article predicting the fatigue life of gravel asphalt concrete from four-point bending tests and comparing it with two accelerated pavement test sections. New specimens were made to the original mix design and tested in the same frequency range as the accelerated test loading; the observed fatigue life was higher than predicted. Source: academia.edu.",
+  "link": "https://www.academia.edu/80999860/The_Prediction_of_Fatigue_Life_based_on_Four_Point_Bending_Test",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "4 nuqtali egilish sinovi asosida charchoq muddatini bashorat qilish",
+    "ab": "Shag‘alli asfaltbetonning charchoq muddatini 4 nuqtali egilish sinovi asosida bashorat qilib, ikkita tezlashtirilgan yo‘l sinovi uchastkasidagi kuzatuvlar bilan solishtirgan jurnal maqolasi. Asl tarkib bo‘yicha yangi namunalar tezlashtirilgan sinov yuki chastotasi oralig‘ida sinalgan; kuzatilgan charchoq muddati bashoratdan yuqori bo‘lgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Прогноз усталостной долговечности по испытаниям на четырёхточечный изгиб",
+    "ab": "Журнальная статья о прогнозе усталостной долговечности гравийного асфальтобетона по испытаниям на четырёхточечный изгиб и сравнении с двумя участками ускоренных испытаний. Новые образцы по исходному составу испытаны в том же диапазоне частот; фактическая долговечность оказалась выше прогнозной. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517536,
+  "updatedAt": 1796306517536
+ },
+ {
+  "id": "a20261203-236",
+  "ident": "YR-20261203-236",
+  "title": "Considerations regarding the influence of climatic conditions on pavement with asphalt layers",
+  "authors": [
+   "Adrian Burlacu"
+  ],
+  "org": "academia.edu (Ruminiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iqlim ta’siri",
+   "harorat",
+   "charchoq",
+   "Ruminiya me’yorlari",
+   "nobikr yo‘l to‘shamasi"
+  ],
+  "abs": "Paper on the influence of climatic conditions on pavements with asphalt layers in Romania, where seasonal temperatures range from −15…−20 °C in winter to +35…+40 °C in summer, causing permanent deformation, fatigue and thermal cracking. The Romanian design norm uses minimum stiffness values for an equivalent temperature of 15 °C; the paper examines how temperature and vehicle speed change pavement behaviour and the fatigue damage ratio. Source: academia.edu.",
+  "link": "https://www.academia.edu/71038774/Considerations_regarding_the_influence_of_climatic_conditions_on_pavement_with_asphalt_layers",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Iqlim sharoitlarining asfalt qatlamli yo‘l to‘shamasiga ta’siri haqida mulohazalar",
+    "ab": "Qishda −15…−20 °C, yozda +35…+40 °C gacha harorat tebranadigan Ruminiyada iqlim sharoitlarining asfalt qatlamli yo‘l to‘shamalariga ta’siri haqida maqola; bu qoldiq deformatsiya, charchoq va harorat yoriqlariga olib keladi. Ruminiya me’yori 15 °C ekvivalent harorat uchun eng kichik bikrlik qiymatlarini qo‘llaydi; maqolada harorat va avtomobil tezligi o‘zgarganda to‘shama ishi va charchoq shikastlanish koeffitsiyenti qanday o‘zgarishi ko‘rib chiqilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Соображения о влиянии климатических условий на дорожные одежды с асфальтобетонными слоями",
+    "ab": "Статья о влиянии климата на дорожные одежды с асфальтобетонными слоями в Румынии, где сезонные температуры меняются от −15…−20 °C зимой до +35…+40 °C летом, вызывая колееобразование, усталостные и температурные трещины. Румынская норма использует минимальную жёсткость при эквивалентной температуре 15 °C; рассмотрено влияние температуры и скорости движения на работу конструкции и коэффициент усталостного повреждения. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517537,
+  "updatedAt": 1796306517537
+ },
+ {
+  "id": "a20261203-237",
+  "ident": "YR-20261203-237",
+  "title": "The Four Point Bending Test - Asphalt Concrete Response",
+  "authors": [
+   "Sandra Erkens"
+  ],
+  "org": "Delft University of Technology",
+  "cat": "report",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "4 nuqtali egilish",
+   "asfaltbeton javobi",
+   "ACRe",
+   "sinov usullari",
+   "egilish"
+  ],
+  "abs": "Document from the Asphalt Concrete Response (ACRe) work on the four-point bending test for asphalt concrete. No abstract is given on the academia.edu page; description based on the title. Source: academia.edu.",
+  "link": "https://www.academia.edu/57118900/The_Four_Point_Bending_Test_Asphalt_Concrete_Response",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "4 nuqtali egilish sinovi — asfaltbeton javobi (ACRe)",
+    "ab": "Asfaltbeton javobi (ACRe) loyihasi doirasidagi asfaltbetonni 4 nuqtali egilish sinovi haqida hujjat. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Испытание на четырёхточечный изгиб — работа асфальтобетона (ACRe)",
+    "ab": "Документ по проекту ACRe (работа асфальтобетона) об испытании асфальтобетона на четырёхточечный изгиб. Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517538,
+  "updatedAt": 1796306517538
+ },
+ {
+  "id": "a20261203-238",
+  "ident": "YR-20261203-238",
+  "title": "Review of Lightweight Deflectometer (LWD)",
+  "authors": [
+   "Ahmed Hemida"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 0,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yengil deflektometr",
+   "LWD",
+   "yo‘l poyi nazorati",
+   "elastiklik moduli",
+   "dala sinovlari"
+  ],
+  "abs": "Review of the Lightweight Deflectometer (LWD). No abstract is given on the academia.edu page; description based on the title. Source: academia.edu.",
+  "link": "https://www.academia.edu/50811810/Review_of_Lightweight_Deflectometer_LWD_",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yengil deflektometr (LWD) sharhi",
+    "ab": "Yengil deflektometr (LWD) — yo‘l poyi va asos qatlamlarini dala sharoitida baholash asbobi bo‘yicha sharh. academia.edu sahifasida annotatsiya berilmagan; tavsif sarlavha asosida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Обзор лёгкого дефлектометра (LWD)",
+    "ab": "Обзор лёгкого дефлектометра (LWD). Аннотация на странице academia.edu не приведена; описание по названию. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517539,
+  "updatedAt": 1796306517539
+ },
+ {
+  "id": "a20261203-239",
+  "ident": "YR-20261203-239",
+  "title": "ASPHALT CONCRETE RESPONSE (ACRe) - Determination, Modelling and Prediction",
+  "authors": [
+   "Sandra Erkens"
+  ],
+  "org": "Delft University of Technology (PhD thesis)",
+  "cat": "thesis",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton javobi",
+   "shikastlanish modeli",
+   "cho‘zilish va siqilish",
+   "ACRe",
+   "bilvosita cho‘zilish sinovi"
+  ],
+  "abs": "PhD thesis (Delft University of Technology) on determining, modelling and predicting asphalt concrete response (ACRe). The material model distinguishes tension and compression damage, since tension damage does not affect compressive strength while compression damage weakens the material in tension; it was verified by simulating the parameter tests and the monotonic indirect tensile test, giving a realistic representation when both damage types are used. Source: academia.edu.",
+  "link": "https://www.academia.edu/50295453/ASPHALT_CONCRETE_RESPONSE_ACRe_Determination_Modelling_and_Prediction",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton javobi (ACRe): aniqlash, modellashtirish va bashorat qilish",
+    "ab": "Delft texnologiya universiteti PhD dissertatsiyasi: asfaltbeton javobini (ACRe) aniqlash, modellashtirish va bashorat qilish. Material modeli cho‘zilish va siqilish shikastlanishini farqlaydi, chunki cho‘zilish shikastlanishi siqilish mustahkamligiga ta’sir qilmaydi, siqilish shikastlanishi esa cho‘zilishda materialni zaiflashtiradi; model parametrlar sinovlari va monoton bilvosita cho‘zilish sinovini modellashtirish bilan tekshirilgan va ikkala shikastlanish turi qo‘llanganda real natija bergan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Работа асфальтобетона (ACRe): определение, моделирование и прогноз",
+    "ab": "Диссертация PhD (Делфтский технический университет) об определении, моделировании и прогнозе работы асфальтобетона (ACRe). Модель различает повреждения при растяжении и сжатии, так как повреждение при растяжении не снижает прочность на сжатие, а повреждение при сжатии ослабляет материал при растяжении; модель проверена моделированием испытаний и даёт реалистичный результат при учёте обоих типов повреждений. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517540,
+  "updatedAt": 1796306517540
+ },
+ {
+  "id": "a20261203-240",
+  "ident": "YR-20261203-240",
+  "title": "DETERMINING AND MODELING ASPHALT CONCRETE RESPONSE (ACRe)",
+  "authors": [
+   "Sandra Erkens"
+  ],
+  "org": "Delft University of Technology",
+  "cat": "article",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ACRe",
+   "material modeli",
+   "bir o‘qli siqilish",
+   "to‘rt nuqtali siljish",
+   "asfaltbeton"
+  ],
+  "abs": "Paper introducing the general approach of the ACRe project: the material model, the physical meaning of its parameters and the tests used to determine them (uniaxial tension and compression and four-point shear). The uniaxial compression test and its results are discussed in detail, including a general expression for compressive strength. Source: academia.edu.",
+  "link": "https://www.academia.edu/50295452/DETERMINING_AND_MODELING_ASPHALT_CONCRETE_RESPONSE_ACRe_",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton javobini (ACRe) aniqlash va modellashtirish",
+    "ab": "ACRe loyihasining umumiy yondashuvi — material modeli, uning parametrlarining fizik ma’nosi va ularni aniqlash sinovlari (bir o‘qli cho‘zilish va siqilish, to‘rt nuqtali siljish) haqida maqola. Bir o‘qli siqilish sinovi va natijalari, jumladan siqilish mustahkamligining umumiy ifodasi batafsil ko‘rib chiqilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Определение и моделирование работы асфальтобетона (ACRe)",
+    "ab": "Статья об общем подходе проекта ACRe: модель материала, физический смысл параметров и испытания для их определения (одноосное растяжение и сжатие, четырёхточечный сдвиг). Подробно рассмотрено одноосное сжатие и общее выражение для прочности на сжатие. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517541,
+  "updatedAt": 1796306517541
+ },
+ {
+  "id": "a20261203-241",
+  "ident": "YR-20261203-241",
+  "title": "ADDITIONAL UNIAXIAL COMPRESSION TESTS",
+  "authors": [
+   "Sandra Erkens"
+  ],
+  "org": "Delft University of Technology, report 7-00-117-5",
+  "cat": "report",
+  "year": 2021,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bir o‘qli siqilish",
+   "harorat",
+   "deformatsiya tezligi",
+   "siqilish mustahkamligi",
+   "asfaltbeton"
+  ],
+  "abs": "Report (Road & Railway Research Laboratory, Delft) on additional uniaxial compression tests of a reference asphalt mix. Tests in 1998 at 0, 15 and 30 °C and deformation rates of 0.1, 1 and 10 mm/s were supplemented by a series at 5 mm/s, and a general expression for compressive strength as a function of temperature and strain rate was developed. Source: academia.edu.",
+  "link": "https://www.academia.edu/50295450/ADDITIONAL_UNIAXIAL_COMPRESSION_TESTS",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qo‘shimcha bir o‘qli siqilish sinovlari",
+    "ab": "Delft yo‘l va temir yo‘l tadqiqot laboratoriyasining etalon asfalt aralashmasini qo‘shimcha bir o‘qli siqilish sinovlari bo‘yicha hisoboti. 1998 yilda 0, 15 va 30 °C da 0,1, 1 va 10 mm/s deformatsiya tezligida o‘tkazilgan sinovlar 5 mm/s seriyasi bilan to‘ldirilgan va siqilish mustahkamligining harorat va deformatsiya tezligiga bog‘liq umumiy ifodasi ishlab chiqilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Дополнительные испытания на одноосное сжатие",
+    "ab": "Отчёт лаборатории дорожных и железнодорожных исследований (Делфт) о дополнительных испытаниях эталонной смеси на одноосное сжатие. Испытания 1998 г. при 0, 15 и 30 °C и скоростях 0,1, 1 и 10 мм/с дополнены серией при 5 мм/с; получено общее выражение прочности на сжатие в зависимости от температуры и скорости деформации. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517542,
+  "updatedAt": 1796306517542
+ },
+ {
+  "id": "a20261203-242",
+  "ident": "YR-20261203-242",
+  "title": "Quantitative evaluation of asphalt binder extraction from hot mix asphalt pavement using ashing and centrifuge methods",
+  "authors": [
+   "Ahmed Hemida"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 0,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum ajratib olish",
+   "sentrifuga usuli",
+   "sifat nazorati",
+   "RAP",
+   "kernlar"
+  ],
+  "abs": "Study giving recommendations on asphalt binder extraction for QA/QC, comparing ashing and centrifuge mineral-matter determination with the centrifuge extraction method on 38 field cores from in-service roads (including RAP, RAS and various additives) taken within two weeks of construction. ANOVA, Tukey and regression analyses showed the centrifuge method is highly recommended, giving the same average actual binder content. Source: academia.edu.",
+  "link": "https://www.academia.edu/44870811/Quantitative_evaluation_of_asphalt_binder_extraction_from_hot_mix_asphalt_pavement_using_ashing_and_centrifuge_methods",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Issiq asfalt qoplamadan bitumni kul va sentrifuga usullari bilan ajratib olishni miqdoriy baholash",
+    "ab": "Sifat nazorati uchun bitumni ajratib olish bo‘yicha tavsiyalar bergan tadqiqot: qurilishdan keyin ikki hafta ichida ishlayotgan yo‘llardan olingan 38 ta kernda (RAP, RAS va turli qo‘shimchalar bilan) sentrifuga usulida mineral qismni kul va sentrifuga yo‘li bilan aniqlash solishtirilgan. ANOVA, Tukey va regressiya tahlili sentrifuga usulini tavsiya etgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Количественная оценка экстракции битума из горячего асфальтобетона методами озоления и центрифугирования",
+    "ab": "Исследование с рекомендациями по экстракции битума для контроля качества: на 38 кернах с эксплуатируемых дорог (с RAP, RAS и добавками), отобранных в первые две недели после строительства, сравнены методы определения минеральной части озолением и центрифугированием. ANOVA, тест Тьюки и регрессия показали предпочтительность центрифугирования. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796306517543,
+  "updatedAt": 1796306517543
  }
 ]
