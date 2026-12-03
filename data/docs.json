@@ -25461,5 +25461,540 @@
   "fileSize": 0,
   "createdAt": 1,
   "updatedAt": 1
+ },
+ {
+  "id": "a20261203-01",
+  "ident": "YR-20261203-01",
+  "title": "ПНСТ 1091-2026 «Дороги автомобильные общего пользования. Нежесткие дорожные одежды. Метод испытания с использованием симулятора колёсных нагрузок»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nobikr yo‘l to‘shamasi",
+   "g‘ildirak yuki simulyatori",
+   "APT sinov",
+   "нежесткие дорожные одежды",
+   "симулятор колёсных нагрузок",
+   "accelerated pavement testing"
+  ],
+  "abs": "Предварительный национальный стандарт устанавливает метод натурных ускоренных испытаний нежёстких дорожных одежд с помощью симулятора колёсных нагрузок. Документ закрепляет в нормативной базе методику ускоренных испытаний конструкций (APT), позволяющую оценивать долговечность дорожной одежды за короткий срок. Утверждён приказом Росстандарта № 45-пнст от 18.11.2026, вводится в действие с 01.12.2026 (срок действия — до 30.11.2029). Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ПНСТ 1091-2026 «Umumiy foydalanishdagi avtomobil yo‘llari. Nobikr yo‘l to‘shamalari. G‘ildirak yuklamalari simulyatori yordamida sinash usuli»",
+    "ab": "Dastlabki milliy standart nobikr (asfaltbeton) yo‘l to‘shamalarini maxsus g‘ildirak yuklamasi simulyatori bilan tezlashtirilgan sinash usulini belgilaydi. Rosstandartning 18.11.2026 dagi 45-pnst-son buyrug‘i bilan tasdiqlangan, 01.12.2026 dan 30.11.2029 gacha amal qiladi. Bunday sinovlar to‘sham konstruksiyasining yillar davomidagi yemirilishini bir necha oyda baholash imkonini beradi; O‘zbekistonda yangi materiallar va konstruksiyalarni joriy etishda tezlashtirilgan sinov poligonlari g‘oyasi uchun foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213723,
+  "updatedAt": 1796265213723
+ },
+ {
+  "id": "a20261203-02",
+  "ident": "YR-20261203-02",
+  "title": "ГОСТ Р 59302-2026 «Дороги автомобильные общего пользования. Смеси бетонные для устройства слоев оснований и покрытий. Правила подбора состава»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sement-beton qoplama",
+   "beton qorishma tarkibi",
+   "asos qatlami",
+   "смеси бетонные",
+   "подбор состава",
+   "concrete pavement mix design"
+  ],
+  "abs": "Новая редакция стандарта устанавливает правила подбора состава бетонных смесей для устройства цементобетонных оснований и покрытий автомобильных дорог. Утверждён приказом Росстандарта № 1518-ст от 25.11.2026, вводится в действие с 01.01.2027. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 59302-2026 «Umumiy foydalanishdagi avtomobil yo‘llari. Asos va qoplama qatlamlari uchun beton qorishmalari. Tarkibni tanlash qoidalari»",
+    "ab": "Standartning yangi tahriri yo‘l asoslari va sement-beton qoplamalari uchun beton qorishmasi tarkibini tanlash (loyihalash) qoidalarini belgilaydi. Rosstandartning 25.11.2026 dagi 1518-st buyrug‘i bilan tasdiqlangan, 01.01.2027 dan kuchga kiradi. O‘zbekistonda sement-beton qoplamali magistral yo‘llar qurilishi kengayayotgan sharoitda tarkib tanlash metodikasi bevosita amaliy ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213724,
+  "updatedAt": 1796265213724
+ },
+ {
+  "id": "a20261203-03",
+  "ident": "YR-20261203-03",
+  "title": "Изменение № 2 ГОСТ Р 58397-2019 «Дороги автомобильные общего пользования. Правила производства работ. Оценка соответствия»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "muvofiqlikni baholash",
+   "ishlarni bajarish qoidalari",
+   "sifat nazorati",
+   "оценка соответствия",
+   "правила производства работ",
+   "conformity assessment"
+  ],
+  "abs": "Изменение № 2 к стандарту, устанавливающему порядок оценки соответствия при производстве работ по строительству, реконструкции и ремонту автомобильных дорог. Утверждён приказом Росстандарта № 1519-ст от 25.11.2026, вводится в действие с 01.01.2027. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 58397-2019 ga 2-son o‘zgartirish «Umumiy foydalanishdagi avtomobil yo‘llari. Ishlarni bajarish qoidalari. Muvofiqlikni baholash»",
+    "ab": "Yo‘l qurilishi, rekonstruksiyasi va ta’mirlash ishlarida bajarilgan ishlarning talablarga muvofiqligini baholash tartibini belgilovchi standartga ikkinchi o‘zgartirish. Rosstandartning 25.11.2026 dagi 1519-st buyrug‘i bilan tasdiqlangan, 01.01.2027 dan amal qiladi. Ish sifatini qabul qilish va texnik nazorat tizimini takomillashtirishda O‘zbekiston yo‘l tashkilotlari uchun foydali manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213725,
+  "updatedAt": 1796265213725
+ },
+ {
+  "id": "a20261203-04",
+  "ident": "YR-20261203-04",
+  "title": "Изменение № 1 ГОСТ Р 58831-2020 «Дороги автомобильные общего пользования. Покрытия асфальтобетонные. Общие правила устройства при неблагоприятных погодных условиях»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton qoplama",
+   "noqulay ob-havo",
+   "sovuq mavsumda yotqizish",
+   "асфальтобетонные покрытия",
+   "неблагоприятные погодные условия",
+   "cold weather paving"
+  ],
+  "abs": "Изменение № 1 к стандарту, регламентирующему устройство асфальтобетонных покрытий при неблагоприятных погодных условиях (пониженные температуры, осадки, ветер). Утверждён приказом Росстандарта № 1520-ст от 25.11.2026, вводится в действие с 01.01.2027. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 58831-2020 ga 1-son o‘zgartirish «Asfaltbeton qoplamalar. Noqulay ob-havo sharoitida yotqizishning umumiy qoidalari»",
+    "ab": "Past harorat, yog‘ingarchilik va shamol kabi noqulay sharoitlarda asfaltbeton qoplamalarni yotqizish qoidalarini belgilovchi standartga birinchi o‘zgartirish. Rosstandartning 25.11.2026 dagi 1520-st buyrug‘i bilan tasdiqlangan, 01.01.2027 dan amal qiladi. O‘zbekistonda kuz-qish mavsumida asfalt yotqizish sifatini ta’minlash masalasi dolzarb bo‘lgani uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213726,
+  "updatedAt": 1796265213726
+ },
+ {
+  "id": "a20261203-05",
+  "ident": "YR-20261203-05",
+  "title": "ГОСТ Р 72882-2026 «Дороги автомобильные общего пользования. Швы деформационные резинометаллические пролетных строений мостовых сооружений. Общие технические условия»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "deformatsion chok",
+   "ko‘prik oraliq qurilmasi",
+   "rezina-metall",
+   "деформационные швы",
+   "мостовые сооружения",
+   "bridge expansion joints"
+  ],
+  "abs": "Стандарт устанавливает общие технические условия на резинометаллические деформационные швы пролётных строений мостовых сооружений на автомобильных дорогах. Утверждён приказом Росстандарта № 1186-ст от 25.09.2026, вводится в действие с 01.11.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 72882-2026 «Ko‘prik inshootlari oraliq qurilmalarining rezina-metall deformatsion choklari. Umumiy texnik shartlar»",
+    "ab": "Avtomobil yo‘llaridagi ko‘priklar oraliq qurilmalari uchun rezina-metall deformatsion choklarga qo‘yiladigan umumiy texnik talablarni belgilovchi yangi standart. Rosstandartning 25.09.2026 dagi 1186-st buyrug‘i bilan tasdiqlangan, 01.11.2026 dan kuchga kirgan. Deformatsion choklar ko‘priklarning eng tez ishdan chiqadigan elementlaridan biri bo‘lgani uchun O‘zbekiston ko‘priklarini ta’mirlashda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213727,
+  "updatedAt": 1796265213727
+ },
+ {
+  "id": "a20261203-06",
+  "ident": "YR-20261203-06",
+  "title": "ГОСТ Р 72883-2026 «Дороги автомобильные общего пользования. Материалы вяжущие нефтяные битумные. Метод определения эластичности ротационным способом»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "elastiklik",
+   "rotatsion usul",
+   "PBV",
+   "битумные вяжущие",
+   "эластичность",
+   "bitumen elastic recovery"
+  ],
+  "abs": "Стандарт устанавливает метод определения эластичности нефтяных битумных вяжущих (в том числе модифицированных) ротационным способом, что дополняет систему испытаний битумов по ГОСТ Р 58400. Утверждён приказом Росстандарта № 1187-ст от 25.09.2026, вводится в действие с 01.11.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 72883-2026 «Neft bitumli bog‘lovchi materiallar. Elastiklikni rotatsion usulda aniqlash»",
+    "ab": "Bitumli bog‘lovchilar (jumladan polimer bilan modifikatsiyalangan) elastikligini rotatsion usulda aniqlashning yangi sinov metodi. Rosstandartning 25.09.2026 dagi 1187-st buyrug‘i bilan tasdiqlangan, 01.11.2026 dan kuchga kirgan. O‘zbekistonda PBV va Superpave tizimiga o‘tish jarayonida bitum laboratoriyalari uchun muhim sinov usuli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213728,
+  "updatedAt": 1796265213728
+ },
+ {
+  "id": "a20261203-07",
+  "ident": "YR-20261203-07",
+  "title": "ГОСТ Р 72891-2026 «Дороги автомобильные общего пользования. Швы деформационные с резиновым компенсатором пролетных строений мостовых сооружений. Методы квалификационных стендовых испытаний»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "deformatsion chok",
+   "rezina kompensator",
+   "stend sinovi",
+   "ko‘prik",
+   "деформационные швы",
+   "стендовые испытания",
+   "expansion joint testing"
+  ],
+  "abs": "Стандарт устанавливает методы квалификационных стендовых испытаний деформационных швов с резиновым компенсатором для пролётных строений мостов. Утверждён приказом Росстандарта № 1234-ст от 29.09.2026, вводится в действие с 01.11.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 72891-2026 «Ko‘prik oraliq qurilmalarining rezina kompensatorli deformatsion choklari. Malakaviy stend sinovlari usullari»",
+    "ab": "Rezina kompensatorli deformatsion choklarni ishlab chiqarishga ruxsat berishdan oldin stendda malakaviy sinovdan o‘tkazish usullarini belgilaydi. Rosstandartning 29.09.2026 dagi 1234-st buyrug‘i bilan tasdiqlangan, 01.11.2026 dan kuchga kirgan. Import qilinadigan chok mahsulotlarini sertifikatlash va sifatini tekshirish uchun O‘zbekistonda namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213729,
+  "updatedAt": 1796265213729
+ },
+ {
+  "id": "a20261203-08",
+  "ident": "YR-20261203-08",
+  "title": "ГОСТ Р 72892-2026 «Дороги автомобильные общего пользования. Вантовые системы мостовых сооружений. Правила расчета»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "vantli ko‘prik",
+   "vanta tizimi",
+   "hisoblash qoidalari",
+   "вантовые системы",
+   "мостовые сооружения",
+   "cable-stayed bridge design"
+  ],
+  "abs": "Стандарт устанавливает правила расчёта вантовых систем мостовых сооружений на автомобильных дорогах и продолжает серию стандартов о вантовых системах (ГОСТ Р 71604-2024 и др.). Утверждён приказом Росстандарта № 1235-ст от 29.09.2026, вводится в действие с 01.11.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 72892-2026 «Ko‘prik inshootlarining vanta tizimlari. Hisoblash qoidalari»",
+    "ab": "Avtomobil yo‘llaridagi vantli ko‘priklarning vanta tizimlarini hisoblash qoidalarini belgilovchi yangi standart; vanta elementlari bo‘yicha avval chiqqan standartlar seriyasini to‘ldiradi. Rosstandartning 29.09.2026 dagi 1235-st buyrug‘i bilan tasdiqlangan, 01.11.2026 dan kuchga kirgan. O‘zbekistonda katta oraliqli ko‘priklar loyihalanayotgan sharoitda zamonaviy hisoblash normasi sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213730,
+  "updatedAt": 1796265213730
+ },
+ {
+  "id": "a20261203-09",
+  "ident": "YR-20261203-09",
+  "title": "ГОСТ Р 72665-2026 «Дороги автомобильные общего пользования. Модель дорожных данных. Общие положения»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l ma’lumotlari modeli",
+   "raqamli yo‘l",
+   "axborot modellashtirish",
+   "модель дорожных данных",
+   "цифровизация",
+   "road data model"
+  ],
+  "abs": "Стандарт устанавливает общие положения модели дорожных данных — единой структуры описания сведений об автомобильных дорогах для цифровых информационных систем дорожного хозяйства. Утверждён приказом Росстандарта № 1337-ст от 14.10.2026, вводится в действие с 15.11.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 72665-2026 «Umumiy foydalanishdagi avtomobil yo‘llari. Yo‘l ma’lumotlari modeli. Umumiy qoidalar»",
+    "ab": "Yo‘llar haqidagi ma’lumotlarni raqamli axborot tizimlarida yagona tuzilmada tavsiflash uchun yo‘l ma’lumotlari modelining umumiy qoidalarini belgilaydi. Rosstandartning 14.10.2026 dagi 1337-st buyrug‘i bilan tasdiqlangan, 15.11.2026 dan kuchga kirgan. O‘zbekistonda yo‘llarning raqamli reestri va pasportizatsiyasini yaratishda bevosita foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213731,
+  "updatedAt": 1796265213731
+ },
+ {
+  "id": "a20261203-10",
+  "ident": "YR-20261203-10",
+  "title": "ГОСТ Р 72666-2026 «Дороги автомобильные общего пользования. Граф автомобильных дорог. Общие требования»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘llar grafi",
+   "yo‘l tarmog‘i",
+   "GIS",
+   "raqamli xarita",
+   "граф автомобильных дорог",
+   "road network graph"
+  ],
+  "abs": "Стандарт устанавливает общие требования к графу автомобильных дорог — цифровому топологическому представлению дорожной сети, используемому в информационных системах и навигации. Утверждён приказом Росстандарта № 1342-ст от 16.10.2026, вводится в действие с 16.11.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 72666-2026 «Umumiy foydalanishdagi avtomobil yo‘llari. Avtomobil yo‘llari grafi. Umumiy talablar»",
+    "ab": "Yo‘l tarmog‘ining raqamli topologik modeli — avtomobil yo‘llari grafiga qo‘yiladigan umumiy talablarni belgilaydi; u yo‘l ma’lumotlari modeli (ГОСТ Р 72665-2026) bilan birga ishlaydi. Rosstandartning 16.10.2026 dagi 1342-st buyrug‘i bilan tasdiqlangan, 16.11.2026 dan kuchga kirgan. O‘zbekiston yo‘l tarmog‘ining GIS asosidagi yagona raqamli xaritasini yaratishda muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213732,
+  "updatedAt": 1796265213732
+ },
+ {
+  "id": "a20261203-11",
+  "ident": "YR-20261203-11",
+  "title": "Изменение № 1 ГОСТ 32961-2014 «Дороги автомобильные общего пользования. Камни бортовые. Технические требования»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / MGS (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bordyur toshi",
+   "texnik talablar",
+   "МДГ standarti",
+   "камни бортовые",
+   "межгосударственный стандарт",
+   "curb stones"
+  ],
+  "abs": "Изменение № 1 к межгосударственному стандарту на бортовые камни для автомобильных дорог (технические требования). Утверждён приказом Росстандарта № 1341-ст от 16.10.2026, вводится в действие с 01.12.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ 32961-2014 ga 1-son o‘zgartirish «Umumiy foydalanishdagi avtomobil yo‘llari. Bordyur toshlari. Texnik talablar»",
+    "ab": "Yo‘l bordyur toshlariga qo‘yiladigan texnik talablar bo‘yicha davlatlararo standartga birinchi o‘zgartirish; Rossiyada 16.10.2026 dagi 1341-st buyrug‘i bilan 01.12.2026 dan kuchga kiritilgan. ГОСТ 32961 davlatlararo (MDH) standart bo‘lgani uchun O‘zbekiston uchun ham bevosita ahamiyatli — o‘zgartirish mamlakatimizda qabul qilinishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213733,
+  "updatedAt": 1796265213733
+ },
+ {
+  "id": "a20261203-12",
+  "ident": "YR-20261203-12",
+  "title": "Изменение № 1 ГОСТ 32962-2014 «Дороги автомобильные общего пользования. Камни бортовые. Методы контроля»",
+  "authors": [
+   "Росстандарт",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / MGS (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bordyur toshi",
+   "nazorat usullari",
+   "sinov",
+   "камни бортовые",
+   "методы контроля",
+   "curb stone testing"
+  ],
+  "abs": "Изменение № 1 к межгосударственному стандарту, устанавливающему методы контроля бортовых камней для автомобильных дорог. Утверждён приказом Росстандарта № 1340-ст от 16.10.2026, вводится в действие с 01.12.2026. Полный текст — на официальных порталах Росстандарта; ссылка ведёт на перечень утверждённых документов ТК 418.",
+  "link": "https://tk418.ru/news/?PAGEN_1=2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ 32962-2014 ga 1-son o‘zgartirish «Umumiy foydalanishdagi avtomobil yo‘llari. Bordyur toshlari. Nazorat usullari»",
+    "ab": "Bordyur toshlarini sinash va nazorat qilish usullari bo‘yicha davlatlararo standartga birinchi o‘zgartirish; Rossiyada 16.10.2026 dagi 1340-st buyrug‘i bilan 01.12.2026 dan kuchga kiritilgan. Davlatlararo standart sifatida O‘zbekiston laboratoriyalari uchun ham ahamiyatli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213734,
+  "updatedAt": 1796265213734
+ },
+ {
+  "id": "a20261203-13",
+  "ident": "YR-20261203-13",
+  "title": "Изменения в ГОСТ Р 52289-2019 «Технические средства организации дорожного движения. Правила применения дорожных знаков, разметки, светофоров, дорожных ограждений и направляющих устройств»",
+  "authors": [
+   "Росстандарт",
+   "ТК 278 «Безопасность дорожного движения»"
+  ],
+  "org": "Rosstandart (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l belgilari",
+   "yo‘l chiziqlari",
+   "svetofor",
+   "yo‘l harakati xavfsizligi",
+   "дорожные знаки",
+   "ГОСТ Р 52289",
+   "traffic control devices"
+  ],
+  "abs": "Изменения к основному стандарту о применении технических средств организации дорожного движения, вступающие в силу с 1 января 2026 года (допускается досрочное применение). Направлены на снижение визуального шума; вводятся, в частности, комбинированный знак парковки 6.4, знак рекомендуемой скорости перед искусственными неровностями и знак «Глухие» пешеходы.",
+  "link": "https://www.gostinfo.ru/News/Details/1860",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ГОСТ Р 52289-2019 ga o‘zgartirishlar «Yo‘l harakatini tashkil etishning texnik vositalari. Yo‘l belgilari, chiziqlar, svetoforlar, to‘siqlar va yo‘naltiruvchi qurilmalarni qo‘llash qoidalari»",
+    "ab": "Yo‘l belgilari, chiziqlar va svetoforlarni qo‘llash bo‘yicha asosiy Rossiya standartiga kiritilgan o‘zgartirishlar 2026-yil 1-yanvardan kuchga kirgan. Maqsad — ortiqcha belgilarni kamaytirish (vizual shovqin); yangi kombinatsiyalangan to‘xtash joyi belgisi, sun’iy notekisliklar oldida tavsiya etilgan tezlik belgisi, kar piyodalar belgisi va boshqalar kiritilgan. O‘zbekistonda yo‘l belgilari standartlari shu tizimga yaqin bo‘lgani uchun shahar ko‘chalarida harakatni tashkil etishni yangilashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213735,
+  "updatedAt": 1796265213735
+ },
+ {
+  "id": "a20261203-14",
+  "ident": "YR-20261203-14",
+  "title": "Allgemeines Rundschreiben Straßenbau Nr. 14/2026 — Standardleistungskatalog für den Straßen- und Brückenbau (STLK); Ausgabestand 06/26",
+  "authors": [
+   "Bundesministerium für Verkehr (BMV), Abteilung Bundesfernstraßen"
+  ],
+  "org": "BMV (Germaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ish turlari katalogi",
+   "tender hujjatlari",
+   "ko‘prik qurilishi",
+   "ZTV Asphalt-StB 26",
+   "Standardleistungskatalog",
+   "STLK",
+   "standard specification catalogue"
+  ],
+  "abs": "Federal road-construction circular ARS 14/2026 (Bonn, 26 June 2026) introduces edition 06/26 of the Standard Performance Catalogue for Road and Bridge Construction (STLK, 39 work areas) and repeals ARS 11/2025. New or revised areas include LB 813 asphalt construction aligned with ZTV Asphalt-StB 26, LB 814 concrete construction, LB 829 vehicle restraint systems (replacing LB 129), LB 127 noise barriers and new landscaping areas LB 840–844.",
+  "link": "https://www.ingenieurkammer.de/fileadmin/dokumente/News/PDF-Dateien/ARS_14-2026_STLK_mit_Anlage.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilishi bo‘yicha umumiy sirkulyar № 14/2026 — Yo‘l va ko‘prik qurilishi standart ishlar katalogi (STLK), 06/26-nashr",
+    "ab": "Germaniya Transport vazirligining 26.06.2026 dagi sirkulyari federal yo‘llar uchun tender hujjatlarida qo‘llaniladigan standart ishlar katalogi STLK ning yangi 06/26 nashrini (39 ta ish sohasi) joriy etadi va ARS 11/2025 ni bekor qiladi. Yangiliklar: yangi ZTV Asphalt-StB 26 ga moslangan asfalt ishlari bo‘limi (LB 813), beton ishlari (LB 814), transport to‘siqlari bo‘yicha yangi LB 829, shovqindan himoya inshootlari va landshaft ishlari bo‘limlari. O‘zbekistonda yo‘l ishlarining smeta-tender hujjatlarini standartlashtirish uchun yaxshi namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796265213736,
+  "updatedAt": 1796265213736
  }
 ]
