@@ -27527,5 +27527,405 @@
   "fileSize": 0,
   "createdAt": 1796302082425,
   "updatedAt": 1796302082425
+ },
+ {
+  "id": "a20261203-45",
+  "ident": "YR-20261203-45",
+  "title": "Economical and crack-free high-performance concrete for pavement and transportation infrastructure construction",
+  "authors": [
+   "Kamal H. Khayat"
+  ],
+  "org": "academia.edu (AQSh)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yuqori samarali beton",
+   "sement-beton qoplama",
+   "ko‘prik",
+   "kirishish",
+   "Eco-HPC"
+  ],
+  "abs": "Research report on a new class of environmentally friendly, cost-effective high-performance concrete (Eco-HPC) in two versions: Eco-Pave-Crete for pavements and Eco-Bridge-Crete for bridge infrastructure. Binder content was limited to 320 kg/m³ and 350 kg/m³ respectively to reduce cost, CO₂ emissions and shrinkage; aggregate proportions were optimised by packing density, and shrinkage was mitigated with a CaO-based expansive agent, saturated lightweight sand and synthetic or recycled steel fibres. Source: academia.edu.",
+  "link": "https://www.academia.edu/122628198/Economical_and_crack_free_high_performance_concrete_for_pavement_and_transportation_infrastructure_construction",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplamalar va transport infratuzilmasi qurilishi uchun tejamkor va yoriqsiz yuqori samarali beton",
+    "ab": "Ekologik toza va tejamkor yuqori samarali betonning (Eco-HPC) yangi turi bo‘yicha tadqiqot hisoboti: qoplamalar uchun Eco-Pave-Crete va ko‘priklar uchun Eco-Bridge-Crete. Narx, CO₂ chiqindilari va kirishishni kamaytirish uchun bog‘lovchi miqdori mos ravishda 320 kg/m³ va 350 kg/m³ bilan cheklangan; to‘ldiruvchilar nisbati zichlik bo‘yicha optimallashtirilgan, kirishish CaO asosidagi kengaytiruvchi qo‘shimcha, suvga to‘yingan yengil qum va sintetik yoki qayta ishlangan po‘lat tolalar bilan kamaytirilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Экономичный и бестрещинный высокопрочный бетон для дорожных покрытий и транспортной инфраструктуры",
+    "ab": "Отчёт об исследовании нового класса экологичного и экономичного высококачественного бетона (Eco-HPC) в двух вариантах: Eco-Pave-Crete для дорожных покрытий и Eco-Bridge-Crete для мостовых сооружений. Содержание вяжущего ограничено 320 кг/м³ и 350 кг/м³ соответственно для снижения стоимости, выбросов CO₂ и усадки; соотношение заполнителей оптимизировано по плотности упаковки, усадка снижена расширяющей добавкой на основе CaO, насыщенным лёгким песком и синтетической или переработанной стальной фиброй. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110742,
+  "updatedAt": 1796303110742
+ },
+ {
+  "id": "a20261203-46",
+  "ident": "YR-20261203-46",
+  "title": "Evaluation of High Performance Pavement and Bridge Deck Wearing Surface Repair Materials",
+  "authors": [
+   "Jennifer Woods"
+  ],
+  "org": "Ohio DOT / Cleveland State University (AQSh)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ta’mirlash materiallari",
+   "sement-beton qoplama",
+   "ko‘prik qoplamasi",
+   "tez ta’mir",
+   "ODOT"
+  ],
+  "abs": "Project report for the Ohio Department of Transportation (ODOT) on laboratory and field testing of high-performance repair materials for concrete pavements and bridge decks, aimed at shortening road and bridge closures. Materials were installed on pavements and bridge decks in ODOT District 8 (including a cold-weather installation in March 2014 and a larger one in June 2014), monitored for two years, tested in parallel in the laboratory, and used to develop specification recommendations. Source: academia.edu.",
+  "link": "https://www.academia.edu/122298562/Evaluation_of_High_Performance_Pavement_and_Bridge_Deck_Wearing_Surface_Repair_Materials",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori samarali qoplama va ko‘prik qatnov qismi ustki qatlamini ta’mirlash materiallarini baholash",
+    "ab": "Ogayo shtati Transport departamenti (ODOT) uchun loyiha hisoboti: yo‘l va ko‘priklarni yopish muddatini qisqartirish maqsadida sement-beton qoplamalar va ko‘prik plitalari uchun yuqori samarali ta’mirlash materiallari laboratoriya va dala sharoitida sinalgan. Materiallar ODOT 8-okrugidagi qoplama va ko‘priklarga yotqizilgan (2014-yil mart oyida sovuq havoda va iyun oyida kattaroq hajmda), ikki yil kuzatilgan, laboratoriyada parallel sinalgan va ular asosida texnik talablar bo‘yicha tavsiyalar ishlab chiqilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка высокоэффективных материалов для ремонта дорожных покрытий и покрытий мостового полотна",
+    "ab": "Отчёт по проекту для Департамента транспорта штата Огайо (ODOT): лабораторные и натурные испытания высокоэффективных ремонтных материалов для цементобетонных покрытий и плит мостов с целью сокращения сроков закрытия дорог и мостов. Материалы уложены на покрытиях и мостах округа 8 ODOT (в том числе при низкой температуре в марте 2014 г. и в большем объёме в июне 2014 г.), наблюдались два года, параллельно испытаны в лаборатории; разработаны рекомендации к техническим требованиям. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110743,
+  "updatedAt": 1796303110743
+ },
+ {
+  "id": "a20261203-47",
+  "ident": "YR-20261203-47",
+  "title": "Evaluating UHP-SFRCs Performance under Flexural and Tensile Loadings and Aggressive Environment by Assessing the Applicability of Different Constituent Materials in UHPC Production",
+  "authors": [
+   "Civil Engineering Infrastructures Journal"
+  ],
+  "org": "Civil Engineering Infrastructures Journal",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘ta yuqori samarali beton",
+   "po‘lat tola",
+   "ko‘prik qurilishi",
+   "chidamlilik",
+   "UHPC"
+  ],
+  "abs": "Journal article evaluating locally available constituents for ultra-high performance concrete (UHPC), a material suited to building and bridge construction. The best mix was tested with 0–2.5% crimped steel fibre for compressive, flexural and tensile strength, length change, chloride migration, sorptivity, porosity and sulfate resistance. Silica fume combined with glass powder gave the highest strength (above 150 MPa); 2.5% fibre raised flexural and tensile strength by about 95% and 25%, but increased permeability. Source: academia.edu.",
+  "link": "https://www.academia.edu/122119754/Evaluating_UHP_SFRCs_Performance_under_Flexural_and_Tensile_Loadings_and_Aggressive_Environment_by_Assessing_the_Applicability_of_Different_Constituent_Materials_in_UHPC_Production",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli tarkibiy materiallarni UHPC ishlab chiqarishda qo‘llash imkoniyatini baholash orqali UHP-SFRC ning egilish, cho‘zilish va agressiv muhitdagi ishini baholash",
+    "ab": "Bino va ko‘prik qurilishiga mos o‘ta yuqori samarali beton (UHPC) uchun mahalliy materiallarni baholagan jurnal maqolasi. Eng yaxshi tarkib 0–2,5% to‘lqinsimon po‘lat tola bilan siqilish, egilish va cho‘zilishdagi mustahkamlik, uzunlik o‘zgarishi, xlorid migratsiyasi, kapillyar so‘rish, g‘ovaklik va sulfatga chidamlilik bo‘yicha sinalgan. Mikrokremnezyom va shisha kukuni birgalikda eng yuqori mustahkamlikni (150 MPa dan ortiq) bergan; 2,5% tola egilish va cho‘zilishdagi mustahkamlikni taxminan 95% va 25% ga oshirgan, lekin o‘tkazuvchanlikni ko‘paytirgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка работы UHP-SFRC при изгибе, растяжении и в агрессивной среде с анализом применимости различных компонентов для производства UHPC",
+    "ab": "Журнальная статья об оценке местных компонентов для сверхвысокопрочного бетона (UHPC), применимого в строительстве зданий и мостов. Лучший состав испытан с 0–2,5% волнистой стальной фибры на прочность при сжатии, изгибе и растяжении, изменение длины, миграцию хлоридов, капиллярный подсос, пористость и сульфатостойкость. Микрокремнезём вместе со стеклянным порошком дал наибольшую прочность (более 150 МПа); 2,5% фибры повысили прочность при изгибе и растяжении примерно на 95% и 25%, но увеличили проницаемость. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110744,
+  "updatedAt": 1796303110744
+ },
+ {
+  "id": "a20261203-48",
+  "ident": "YR-20261203-48",
+  "title": "The Influence of Nanodiamonds and Aluminum Oxide Nanoparticles on the Structure and Properties of High-Strength Concrete",
+  "authors": [
+   "Civil Engineering Journal"
+  ],
+  "org": "Civil Engineering Journal",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yuqori mustahkam beton",
+   "nanoqo‘shimchalar",
+   "nanoolmos",
+   "alyuminiy oksidi",
+   "HPC"
+  ],
+  "abs": "Journal article on modifying high-performance concrete with KHA-HC nanodiamond and nano aluminium oxide admixtures at 0–1.4% in 0.2% steps. With 0.6% nanodiamond and 1.0% nano-Al₂O₃ separately, compressive strength rose by 47.1% and 17.0% and flexural strength by 44.9% and 16.3%; combined, compressive strength rose by 58.2%, flexural by 54.1% and water absorption fell by 49.1%. Source: academia.edu.",
+  "link": "https://www.academia.edu/164467749/The_Influence_of_Nanodiamondsand_Aluminum_Oxide_Nanoparticles_on_the_Structure_and_Properties_of_High_Strength_Concrete",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nanoolmos va alyuminiy oksidi nanozarrachalarining yuqori mustahkam beton tuzilishi va xususiyatlariga ta’siri",
+    "ab": "Yuqori samarali betonni KHA-HC nanoolmos va nano alyuminiy oksidi qo‘shimchalari bilan 0–1,4% oralig‘ida 0,2% qadam bilan modifikatsiyalash bo‘yicha jurnal maqolasi. 0,6% nanoolmos va 1,0% nano-Al₂O₃ alohida qo‘llanganda siqilishdagi mustahkamlik 47,1% va 17,0% ga, egilishdagi mustahkamlik 44,9% va 16,3% ga oshgan; birgalikda siqilishdagi mustahkamlik 58,2% ga, egilishdagi 54,1% ga oshib, suv shimuvchanlik 49,1% ga kamaygan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние наноалмазов и наночастиц оксида алюминия на структуру и свойства высокопрочного бетона",
+    "ab": "Журнальная статья о модификации высококачественного бетона добавками наноалмазов KHA-HC и нанооксида алюминия в количестве 0–1,4% с шагом 0,2%. При раздельном введении 0,6% наноалмазов и 1,0% нано-Al₂O₃ прочность при сжатии выросла на 47,1% и 17,0%, при изгибе — на 44,9% и 16,3%; при совместном введении прочность при сжатии выросла на 58,2%, при изгибе — на 54,1%, водопоглощение снизилось на 49,1%. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110745,
+  "updatedAt": 1796303110745
+ },
+ {
+  "id": "a20261203-49",
+  "ident": "YR-20261203-49",
+  "title": "Nondestructive Evaluation of Elastic Properties of Concrete Using Simulation of Surface Waves",
+  "authors": [
+   "Pape Arago Bodian"
+  ],
+  "org": "Computer-Aided Civil and Infrastructure Engineering",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "buzmasdan nazorat",
+   "sirt to‘lqinlari",
+   "beton",
+   "neyron tarmoqlar",
+   "elastiklik xususiyatlari"
+  ],
+  "abs": "Journal article on estimating in-situ elastic properties of concrete from impact-induced surface waves. Artificial neural networks trained on a stable numerical database estimate the simulation parameters, using a principal wavelet-component analysis of the wavelet-transformed signal; the estimates were validated by experiments on concrete. Source: academia.edu.",
+  "link": "https://www.academia.edu/128705161/Nondestructive_Evaluation_of_Elastic_Properties_of_Concrete_Using_Simulation_of_Surface_Waves",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sirt to‘lqinlarini modellashtirish yordamida betonning elastik xususiyatlarini buzmasdan baholash",
+    "ab": "Zarbadan hosil bo‘lgan sirt to‘lqinlari bo‘yicha betonning joyidagi elastik xususiyatlarini baholash haqida jurnal maqolasi. Barqaror sonli ma’lumotlar bazasida o‘qitilgan sun’iy neyron tarmoqlar to‘lqin signalining veyvlet-komponent tahlili orqali model parametrlarini aniqlaydi; natijalar beton namunalarida tajriba bilan tasdiqlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Неразрушающая оценка упругих свойств бетона с помощью моделирования поверхностных волн",
+    "ab": "Журнальная статья об оценке упругих свойств бетона на месте по поверхностным волнам, вызванным ударом. Искусственные нейронные сети, обученные на устойчивой численной базе данных, определяют параметры модели по вейвлет-компонентному анализу сигнала; результаты подтверждены экспериментами на бетоне. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110746,
+  "updatedAt": 1796303110746
+ },
+ {
+  "id": "a20261203-50",
+  "ident": "YR-20261203-50",
+  "title": "A Critical Review on the Effects of Silica Fume on Concrete Performance",
+  "authors": [
+   "Maather Al Barami"
+  ],
+  "org": "Self published",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "mikrokremnezyom",
+   "beton qo‘shimchalari",
+   "mustahkamlik",
+   "chidamlilik",
+   "silica fume"
+  ],
+  "abs": "Critical review of research on silica fume as a supplementary cementitious material. It summarises its effects on strength, workability, durability and long-term performance: higher compressive and flexural strength, lower permeability and better chemical resistance, but reduced workability requiring mix design adjustments. Source: academia.edu.",
+  "link": "https://www.academia.edu/128622668/A_Critical_Review_on_the_Effects_of_Silica_Fume_on_Concrete_Performance",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mikrokremnezyomning beton xususiyatlariga ta’siri bo‘yicha tanqidiy sharh",
+    "ab": "Mikrokremnezyomni qo‘shimcha sement materiali sifatida qo‘llash bo‘yicha tadqiqotlarning tanqidiy sharhi. Uning mustahkamlik, qulay yotqizilish, chidamlilik va uzoq muddatli ishga ta’siri umumlashtirilgan: siqilish va egilishdagi mustahkamlik oshadi, o‘tkazuvchanlik kamayadi, kimyoviy chidamlilik yaxshilanadi, lekin qulay yotqizilish pasayib, tarkibni tuzatish talab etiladi. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Критический обзор влияния микрокремнезёма на свойства бетона",
+    "ab": "Критический обзор исследований микрокремнезёма как минеральной добавки к цементу. Обобщено его влияние на прочность, удобоукладываемость, долговечность и долгосрочную работу: повышаются прочность при сжатии и изгибе, снижается проницаемость, улучшается химическая стойкость, но снижается удобоукладываемость и требуется корректировка состава. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110747,
+  "updatedAt": 1796303110747
+ },
+ {
+  "id": "a20261203-51",
+  "ident": "YR-20261203-51",
+  "title": "A Review of Sustainable Supplementary Cementitious Materials as an Alternative to All-Portland Cement Mortar and Concrete",
+  "authors": [
+   "Haider M. Owaid"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qo‘shimcha sement materiallari",
+   "kul",
+   "shlak",
+   "beton",
+   "SCM"
+  ],
+  "abs": "Review of supplementary cementitious materials (fly ash, silica fume, ground granulated blast-furnace slag, rice husk ash, metakaolin, palm oil fuel ash) as partial replacements for Portland cement in mortar and concrete. It discusses their economic and environmental benefits and the effect of binary and combined blends on strength, workability and durability. Source: academia.edu.",
+  "link": "https://www.academia.edu/128095581/A_Review_of_Sustainable_Supplementary_Cementitious_Materials_as_an_Alternative_to_All_Portland_Cement_Mortar_and_Concrete",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Portlandsementli qorishma va betonga muqobil sifatida barqaror qo‘shimcha sement materiallari sharhi",
+    "ab": "Qorishma va betonda portlandsementning bir qismi o‘rnida qo‘llanadigan qo‘shimcha sement materiallari (kul, mikrokremnezyom, maydalangan domna shlaki, guruch qobig‘i kuli, metakaolin, palma moyi yoqilg‘isi kuli) sharhi. Ularning iqtisodiy va ekologik afzalliklari hamda ikki va ko‘p komponentli aralashmalarning mustahkamlik, qulay yotqizilish va chidamlilikka ta’siri muhokama qilingan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Обзор устойчивых минеральных добавок как альтернативы чисто портландцементным растворам и бетонам",
+    "ab": "Обзор минеральных добавок (зола-унос, микрокремнезём, молотый доменный шлак, зола рисовой шелухи, метакаолин, зола пальмового топлива) как частичной замены портландцемента в растворах и бетонах. Рассмотрены их экономические и экологические преимущества и влияние двух- и многокомпонентных смесей на прочность, удобоукладываемость и долговечность. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110748,
+  "updatedAt": 1796303110748
+ },
+ {
+  "id": "a20261203-52",
+  "ident": "YR-20261203-52",
+  "title": "Effect of different curing conditions on the mechanical properties of UHPFC",
+  "authors": [
+   "Bassam Tayeh"
+  ],
+  "org": "academia.edu",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘ta yuqori samarali beton",
+   "parvarishlash",
+   "bug‘lash",
+   "mustahkamlik",
+   "UHPFC"
+  ],
+  "abs": "Experimental study of how six different curing conditions affect the mechanical properties of ultra-high performance fibre concrete (UHPFC). Steam and boiling-water curing gave the most promising results, particularly at early age. Source: academia.edu.",
+  "link": "https://www.academia.edu/126061671/Effect_of_different_curing_conditions_on_the_mechanical_properties_of_UHPFC",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli parvarishlash sharoitlarining UHPFC mexanik xususiyatlariga ta’siri",
+    "ab": "Olti xil parvarishlash sharoitining o‘ta yuqori samarali tolali beton (UHPFC) mexanik xususiyatlariga ta’siri bo‘yicha tajriba tadqiqoti. Bug‘ va qaynoq suvda parvarishlash, ayniqsa erta yoshda, eng yaxshi natija bergan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние различных условий твердения на механические свойства UHPFC",
+    "ab": "Экспериментальное исследование влияния шести режимов твердения на механические свойства сверхвысокопрочного фибробетона (UHPFC). Пропаривание и выдерживание в кипящей воде показали наилучшие результаты, особенно в раннем возрасте. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110749,
+  "updatedAt": 1796303110749
+ },
+ {
+  "id": "a20261203-53",
+  "ident": "YR-20261203-53",
+  "title": "The Recent Development of Ultra High Performance Concrete (UHPC) in Indonesia",
+  "authors": [
+   "Harianto Hardjasaputra"
+  ],
+  "org": "EACEF – International Conference of Civil Engineering",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘ta yuqori samarali beton",
+   "mahalliy materiallar",
+   "kvars qumi",
+   "Indoneziya",
+   "UHPC"
+  ],
+  "abs": "Conference paper on developing UHPC from local Indonesian materials: quartz sand finer than 0.5 mm, marble powder, OPC and white Portland cement (42.5 MPa), micro silica and superplasticiser. 32 cylinders 10/20 cm per cement type were tested with and without 2-day heating; maximum strength reached 140–150 MPa, the modulus of elasticity was 50 GPa, and white cement gave higher strength than OPC. Source: academia.edu.",
+  "link": "https://www.academia.edu/125712941/The_Recent_Development_of_Ultra_High_Performance_Concrete_Uhpc_in_Indonesia",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Indoneziyada o‘ta yuqori samarali beton (UHPC) sohasidagi so‘nggi ishlanmalar",
+    "ab": "Indoneziyaning mahalliy materiallaridan UHPC olish bo‘yicha konferensiya maqolasi: 0,5 mm dan mayda kvars qumi, marmar kukuni, oddiy va oq portlandsement (42,5 MPa), mikrokremnezyom va superplastifikator. Har bir sement turi uchun 10/20 sm li 32 ta silindr 2 kunlik qizdirish bilan va qizdirmasdan sinalgan; eng yuqori mustahkamlik 140–150 MPa, elastiklik moduli 50 GPa bo‘lgan, oq sement oddiy sementdan yuqori mustahkamlik bergan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Последние разработки сверхвысокопрочного бетона (UHPC) в Индонезии",
+    "ab": "Доклад конференции о получении UHPC из местных материалов Индонезии: кварцевый песок мельче 0,5 мм, мраморный порошок, обычный и белый портландцемент (42,5 МПа), микрокремнезём и суперпластификатор. Испытаны по 32 цилиндра 10/20 см на каждый вид цемента с 2-суточным прогревом и без него; максимальная прочность составила 140–150 МПа, модуль упругости — 50 ГПа, белый цемент дал более высокую прочность, чем обычный. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110750,
+  "updatedAt": 1796303110750
+ },
+ {
+  "id": "a20261203-54",
+  "ident": "YR-20261203-54",
+  "title": "Development of ultra high performance fiber reinforced concrete",
+  "authors": [
+   "Adnan Syed"
+  ],
+  "org": "academia.edu (Finlyandiya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘ta yuqori samarali beton",
+   "tolali beton",
+   "mahalliy materiallar",
+   "Finlyandiya",
+   "UHPFRC"
+  ],
+  "abs": "Study developing white and grey ultra-high performance fibre-reinforced concrete (UHPFRC) from locally available materials in Finland: local cement, quartz and limestone fillers, silica fume and superplasticisers, with filler content optimised by the Puntke water demand test. Under standard curing, compressive strength reached 148 MPa (grey) and 155.5 MPa (white), and flexural strength 29 MPa (grey). Source: academia.edu.",
+  "link": "https://www.academia.edu/120144450/Development_of_ultra_high_performance_fiber_reinforced_concrete",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘ta yuqori samarali tolali betonni ishlab chiqish",
+    "ab": "Finlyandiyadagi mahalliy materiallardan — sement, kvars va ohaktosh to‘ldiruvchilari, mikrokremnezyom va superplastifikatorlardan oq va kulrang o‘ta yuqori samarali tolali beton (UHPFRC) olish bo‘yicha tadqiqot; to‘ldiruvchi miqdori Puntke suv talabi sinovi bilan optimallashtirilgan. Oddiy parvarishlashda siqilishdagi mustahkamlik 148 MPa (kulrang) va 155,5 MPa (oq), egilishdagi mustahkamlik 29 MPa (kulrang) bo‘lgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Разработка сверхвысокопрочного фибробетона",
+    "ab": "Исследование по получению белого и серого сверхвысокопрочного фибробетона (UHPFRC) из местных материалов Финляндии: цемент, кварцевый и известняковый наполнители, микрокремнезём и суперпластификаторы; содержание наполнителя оптимизировано по методу водопотребности Пунтке. При нормальном твердении прочность при сжатии составила 148 МПа (серый) и 155,5 МПа (белый), прочность при изгибе — 29 МПа (серый). Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796303110751,
+  "updatedAt": 1796303110751
  }
 ]
