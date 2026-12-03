@@ -1,0 +1,995 @@
+{
+ "id": "yol-servis-obyektlari",
+ "title": "Yo‘l-servis obyektlari, avtobus bekatlari va dam olish maydonchalari",
+ "subject": "Avtomobil yo‘llarini loyihalash",
+ "date": "2026-12-03",
+ "checked": "2026-12-03",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "yo‘l servisi",
+  "avtobus bekati",
+  "dam olish maydonchasi",
+  "yoqilg‘i quyish shoxobchasi",
+  "avariya maydonchasi",
+  "og‘irlik va gabarit nazorati",
+  "ShNQ 2.05.02-23"
+ ],
+ "src": {
+  "r": {
+   "s": "ShNQ 2.05.02-23",
+   "t": "ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 23-avgustdagi 01/2-61-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7205692",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘li faqat qatnov qismi va yo‘l to‘shamasidan iborat emas. Uzoq masofaga yo‘lga chiqqan haydovchi va yo‘lovchiga dam olish, ovqatlanish, yoqilg‘i quyish, avtomobilni ko‘zdan kechirish va ta’mirlash imkoniyati kerak; jamoat transportidan foydalanuvchiga esa xavfsiz va qulay bekat zarur. Yo‘lning o‘zini saqlash uchun ham binolar, ustaxonalar, mashinalar turargohlari va materiallar omborlari talab etiladi. Bularning barchasi birgalikda yo‘l va avtotransport servisi tizimini tashkil qiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu masalalar amaldagi **ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»** shaharsozlik normalari va qoidalarining 12-bobida tartibga solingan. Bob beshta paragrafdan iborat: yo‘l va avtotransport xizmati bino va inshootlariga umumiy talablar [[r|421-band]]–[[r|446-band]], avariya holatida to‘xtash maydonchalari va maxsus to‘xtash joylari [[r|447-band]]–[[r|453-band]], og‘irlik va gabarit nazorati postlari [[r|454-band]]–[[r|462-band]], nogironligi bo‘lgan shaxslar uchun qulaylik [[r|463-band]]–[[r|464-band]] hamda servis obyektlarini joylashtirish qoidalari [[r|465-band]]–[[r|473-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ushbu ma’ruzada avtobus bekatlari, dam olish maydonchalari, yoqilg‘i quyish va texnik xizmat ko‘rsatish shoxobchalari, motel va kempinglar, avariya holatida to‘xtash maydonchalari hamda servis majmualarini yo‘lga nisbatan joylashtirish talablari ko‘rib chiqiladi. Barcha raqamli qiymatlar me’yorning tegishli bandi ko‘rsatilgan holda beriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga servis obyektlarining turlari, ularni yo‘l toifasi va harakat jadalligiga qarab joylashtirish hamda o‘lchamlarini tanlashning me’yoriy asoslarini tushuntirish, loyiha yechimini me’yor bandlari bilan asoslash ko‘nikmasini shakllantirishdir.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l va avtotransport servisi obyektlarining tarkibi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor yo‘lda uch guruh bino va inshootlarni loyihalashni talab qiladi: yo‘l xizmati, avtotransport xizmati va harakatga xizmat ko‘rsatish obyektlari [[r|421-band]]. Ularning vazifalari turlicha: birinchisi yo‘lni saqlaydi, ikkinchisi avtomobil va yo‘lovchiga xizmat ko‘rsatadi, uchinchisi esa harakat xavfsizligi va tartibini ta’minlaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Yo‘l xizmati** tarkibiga ma’muriy-xo‘jalik binolari, avtomobillarga texnik xizmat ko‘rsatish va ta’mirlash ustaxonalari, yo‘l xizmati bo‘linmalari uchun isitiladigan va isitilmaydigan turargohlar hamda muzlashga qarshi kimyoviy moddalar omborlari kiradi [[r|422-band]]. Yo‘l xizmatining asosiy va quyi bo‘g‘inlari obyektlari aholi punktlari yoki yo‘llar yaqinida birgalikda joylashtirilishi tavsiya etiladi [[r|423-band]]. Bunday majmualar uchun elektr, suv, kanalizatsiya, issiqlik va aloqa tarmoqlari umumiy qilib loyihalanadi [[r|424-band]] — bu qurilish va ishlatish xarajatlarini kamaytiradi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l xizmati obyektlari mahalliy, mintaqaviy yoki mahalliy-mintaqaviy saqlash tizimiga muvofiq loyihalanadi, xizmat ko‘rsatiladigan yo‘l qismlarining uzunligi esa me’yorning 65-jadvali bo‘yicha belgilanadi [[r|426-band]]. Jadvalga berilgan izohlar ham muhim: I toifali yo‘llar uchun uzunliklar to‘rt tasmali yo‘lga mo‘ljallangan, olti yoki sakkiz tasmali yo‘llarda esa ular mos ravishda 0,7 va 0,5 koeffitsientga ko‘paytiriladi [[r|426-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yo‘l xizmatiga oid 65-jadval izohlaridagi asosiy qoidalar",
+   "head": [
+    "Holat",
+    "Talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Tog‘li, qor yoki qum bosadigan hududlar, murakkab inshootlar, yuqori jadallik",
+     "Uzunlikning kichik qiymatlari qabul qilinadi",
+     "[[r|426-band]], 65-jadval"
+    ],
+    [
+     "I toifali yo‘l, 6 tasmali",
+     "Uzunlik 0,7 ga ko‘paytiriladi",
+     "[[r|426-band]], 65-jadval"
+    ],
+    [
+     "I toifali yo‘l, 8 tasmali",
+     "Uzunlik 0,5 ga ko‘paytiriladi",
+     "[[r|426-band]], 65-jadval"
+    ],
+    [
+     "Katta ko‘priklar",
+     "Uzunligi 300 m dan katta ko‘priklarda qo‘riqlash va saqlash joyi",
+     "[[r|426-band]], 65-jadval"
+    ],
+    [
+     "Ochiluvchi ko‘priklar",
+     "Uzunligidan qat’i nazar xizmat joyi",
+     "[[r|426-band]], 65-jadval"
+    ],
+    [
+     "Suzuvchi ko‘priklar va paromlar",
+     "Kechuvlarda xizmat ko‘rsatish joyi",
+     "[[r|426-band]], 65-jadval"
+    ]
+   ],
+   "src": "r|426-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Avtotransport xizmati** obyektlarining quvvati va o‘lchamlari kelajakdagi 10 yillik harakat jadalligiga mo‘ljallab belgilanadi [[r|427-band]]. Avtovokzal va avtostansiyalar transportni rivojlantirish sxemasi asosida aniqlanadi [[r|428-band]], avtomobillarga xizmat ko‘rsatish obyektlarini joylashtirishda esa ularning istiqboldagi rivojlanishi hisobga olinadi [[r|436-band]]. Servis obyektlari ushbu ShNQ va GOST 33062-2014 talablariga muvofiq joylashtiriladi [[r|465-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l va avtomashinalar turargohlari ishlab chiqarish sharoitlarini hisobga olgan holda loyihalanadi [[r|425-band]]. Amalda bu shuni anglatadiki, turargoh hajmi bo‘linmadagi mashinalar parki, ularning ish rejimi va mavsumiy ishlar (masalan, qishki saqlash) bilan bog‘lab hisoblanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bu tizimning mantig‘i oddiy: yo‘l qancha ko‘p tasmali va jadal bo‘lsa, bitta xizmat bo‘linmasi shuncha qisqa qismga xizmat qiladi. Murakkab sharoitlarda — tog‘da, qor yoki qum ko‘chishi xavfi bo‘lgan joyda — ham xizmat qismlari qisqartiriladi, chunki u yerda saqlash ishlari hajmi ko‘p va tez bajarilishi kerak [[r|426-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l xizmati obyektlarini aholi punktlari yaqinida joylashtirish tavsiyasi [[r|423-band]] amaliy sabablarga ega: ishchi kuchi, muhandislik tarmoqlari va kirish yo‘llari tayyor bo‘ladi. Shu bilan birga, muzlashga qarshi kimyoviy moddalar omborlari [[r|422-band]] uy-joydan, suv manbalaridan va ekin maydonlaridan yetarlicha uzoqda bo‘lishi, materiallarning tuproq va suvga o‘tishiga yo‘l qo‘ymaydigan qilib loyihalanishi kerak. Loyihachi bu obyektlarni majmua sifatida joylashtirganda umumiy tarmoqlarni [[r|424-band]] hisobga olib, ularni eng kam uzunlikda o‘tkazishga intiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtobus bekatlarini joylashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtobus bekatlari yo‘lovchilarni xavfsiz tushirish va chiqarish uchun mo‘ljallangan; ular to‘xtash maydonchasi, qo‘nish (chiqish) maydonchasi va kutish pavilonidan iborat bo‘ladi [[r|429-band]]. Bekat joyini tanlashda asosiy talab — avtobus to‘xtab-qo‘zg‘alayotganda va piyoda yo‘lni kesib o‘tayotganda ko‘rinish yetarli bo‘lishi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Aholi punktlaridan tashqarida bekatlar yo‘lning to‘g‘ri qismlarida yoki rejadagi radiusi yetarlicha katta egriliklarda joylashtiriladi. Radius I va II toifali yo‘llarda kamida 1000 m, III toifali yo‘llarda kamida 600 m, IV toifali yo‘llarda kamida 400 m bo‘lishi, bo‘ylama nishablik esa ko‘pi bilan 40 ‰ bo‘lishi kerak [[r|433-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Aholi punktlaridan tashqaridagi avtobus bekatlari uchun yo‘l geometriyasi talablari",
+   "head": [
+    "Yo‘l toifasi",
+    "Rejadagi egrilikning eng kichik radiusi, m",
+    "Eng katta bo‘ylama nishablik, ‰"
+   ],
+   "rows": [
+    [
+     "I va II",
+     "1000",
+     "40"
+    ],
+    [
+     "III",
+     "600",
+     "40"
+    ],
+    [
+     "IV",
+     "400",
+     "40"
+    ]
+   ],
+   "src": "r|433-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qarama-qarshi yo‘nalishdagi bekatlarning o‘zaro joylashuvi ham me’yorlangan. I toifali yo‘llarda ular bir-birining qarshisida joylashtiriladi; II–IV toifali yo‘llarda esa harakat yo‘nalishi bo‘yicha surilib, pavilonlar devorlari orasidagi masofa kamida 30 m bo‘lishi kerak [[r|433-band]]. Surib joylashtirish piyodani to‘xtab turgan avtobus orqasidan emas, haydovchiga ko‘rinib turgan joydan o‘tishga undaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishma va tutashmalardagi bekatlar harakat yo‘nalishi bo‘yicha kesishmadan **keyin**, me’yorning 15-jadvalida keltirilgan ko‘rinish masofasida joylashtiriladi [[r|434-band]]. Shunda to‘xtab turgan avtobus kesishmaga yaqinlashayotgan haydovchilarning ko‘rinishini to‘smaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I–III toifali yo‘llarda bekatlar orasidagi masofa 3 km dan, dam olish maskanlari va aholi zich joylashgan hududlarda esa 1,5 km dan oshmasligi kerak [[r|435-band]]. Bu talab yo‘lovchining bekatgacha piyoda yuradigan masofasini cheklaydi.",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "II–IV toifali yo‘lda qarama-qarshi bekatlarni surib joylashtirish (sxematik)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Bekatlarni surib joylashtirish (II–IV toifa)</text>\n<rect x=\"30\" y=\"120\" width=\"760\" height=\"70\" fill=\"#9aa7b5\"/>\n<line x1=\"30\" y1=\"155\" x2=\"790\" y2=\"155\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"20 14\"/>\n<rect x=\"150\" y=\"90\" width=\"150\" height=\"26\" fill=\"#cfe2f7\" stroke=\"#0d5aa7\"/><text x=\"225\" y=\"108\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">bekat (←)</text>\n<rect x=\"460\" y=\"194\" width=\"150\" height=\"26\" fill=\"#cfe2f7\" stroke=\"#0d5aa7\"/><text x=\"535\" y=\"212\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">bekat (→)</text>\n<line x1=\"300\" y1=\"245\" x2=\"460\" y2=\"245\" stroke=\"#c0392b\" stroke-width=\"2\"/><line x1=\"300\" y1=\"80\" x2=\"300\" y2=\"252\" stroke=\"#c0392b\" stroke-dasharray=\"4 4\"/><line x1=\"460\" y1=\"80\" x2=\"460\" y2=\"252\" stroke=\"#c0392b\" stroke-dasharray=\"4 4\"/>\n<text x=\"380\" y=\"270\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\">pavilonlar orasi ≥ 30 m (433-band)</text>\n<text x=\"410\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">Radius: I–II ≥ 1000 m; III ≥ 600 m; IV ≥ 400 m; nishablik ≤ 40 ‰</text>\n<text x=\"410\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">Bekatlar oralig‘i: ≤ 3 km; dam olish maskanlari va zich hududlarda ≤ 1,5 km (435-band)</text>\n</svg>",
+   "src": "r|433-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Hisob namunasi: bekatlar oralig‘ini tekshirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Masalan, III toifali yo‘lning 9 km uzunlikdagi qismida qishloqlar oralig‘ida to‘rtta bekat loyihalangan, ular orasidagi masofalar 2,4 km, 3,4 km va 3,2 km. Me’yor I–III toifali yo‘llarda bekatlar oralig‘ini 3 km dan oshirmaslikni talab qiladi [[r|435-band]], shuning uchun 3,4 km va 3,2 km lik oraliqlarda qo‘shimcha bekat kerak bo‘ladi. Agar bu qism dam olish maskani hududidan o‘tsa, chegaraviy qiymat 1,5 km ga tushadi [[r|435-band]] va bekatlar soni yanada ortadi. Har bir yangi bekat joyi uchun radius va nishablik talablari alohida tekshiriladi: III toifali yo‘lda egrilik radiusi kamida 600 m, nishablik ko‘pi bilan 40 ‰ [[r|433-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bekat joyini tanlashda loyihachi odatda yo‘lovchi oqimi manbalarini — qishloq markazi, maktab, bozor, ishlab chiqarish korxonasini — xaritaga tushiradi va bekatni ularga eng yaqin, lekin me’yor geometriya talablari bajariladigan nuqtaga qo‘yadi. Agar eng qulay nuqta kichik radiusli egrilikka yoki tik qiyalikka to‘g‘ri kelsa, bekat to‘g‘ri qismga ko‘chiriladi va unga piyoda yo‘lagi o‘tkaziladi [[r|432-band]], [[r|433-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Bekat va unga olib boruvchi piyoda yo‘lagi bitta loyihaviy element sifatida ko‘riladi. Qo‘nish maydonchasi mavjud yo‘laklarga ulanmagan bo‘lsa, yo‘lovchi qatnov qismi yoki yo‘l yoqasi bo‘ylab yurishga majbur bo‘ladi; shuning uchun me’yor maydonchani mavjud yo‘laklar bilan piyodalar yo‘laklari orqali bog‘lashni talab qiladi [[r|432-band]]. Qarama-qarshi bekatlar orasida piyoda yo‘lni kesib o‘tadigan joy ham aniq belgilanishi, kechasi esa bekat va uning atrofi yoritilishi zarur [[r|33-band]]. Yoritgichlarning yarmini o‘chirish rejimida ham bekatlardagi yoritgichlar ishlab turadi [[r|39-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Bekat maydonchalari va tezlikni o‘zgartirish tasmalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘xtash maydonchasining kengligi qatnov qismi asosiy tasmasining kengligiga teng qilib olinadi. Uning uzunligi bir vaqtda to‘xtaydigan avtobuslar soniga bog‘liq, lekin kamida 10 m bo‘lishi kerak [[r|430-band]]. Ia toifali yo‘llarda bekatlar yo‘l poyi chegarasidan tashqarida joylashtirilib, qatnov qismidan ajratiladi; Ib–III toifali yo‘llarda to‘xtash maydonchalari qatnov qismidan ajratuvchi tasma bilan ajratiladi [[r|430-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qo‘nish (chiqish) maydonchalari to‘xtash maydonchasi yuzasidan 0,2 m ga ko‘tariladi; ularning o‘lchamlari bekatdan o‘tadigan jamoat transporti yo‘nalishlari soniga qarab belgilanadi [[r|431-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Qo‘nish maydonchalarining o‘lchamlari",
+   "head": [
+    "Jamoat transporti yo‘nalishlari soni",
+    "Kengligi, m",
+    "Uzunligi, kamida, m"
+   ],
+   "rows": [
+    [
+     "1 yoki 2 (turli yo‘nalishlarda)",
+     "1,8",
+     "12"
+    ],
+    [
+     "3 yoki 4",
+     "2,4",
+     "24"
+    ],
+    [
+     "4 va undan ortiq",
+     "2,4",
+     "36"
+    ]
+   ],
+   "src": "r|431-band",
+   "k": 1
+  },
+  {
+   "t": "note",
+   "x": "Me’yor matnida ikkinchi va uchinchi guruh chegarasida «4» soni ikkala qatorda ham uchraydi; aynan to‘rtta yo‘nalish bo‘lganda loyiha tashkiloti katta qiymatni (36 m) qabul qilishi xavfsizlik nuqtai nazaridan maqsadga muvofiq [[r|431-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bekatlardagi bordyur to‘xtash tasmasi va tezlikni o‘zgartirish tasmalari chetiga bir sathda o‘rnatiladi. Qo‘nish maydonchalari mavjud yo‘laklar bilan piyodalar yo‘laklari orqali bog‘lanadi [[r|432-band]]. Shunday qilib, bekat yo‘lovchi uchun piyodalar tarmog‘ining bir qismiga aylanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtobus asosiy oqimdan chiqib to‘xtashi va qayta qo‘shilishi uchun tezlikni o‘zgartirish tasmalari zarur. I–IV toifali yo‘llarda avtobus va trolleybus bekatlari joylashgan maydonchalarda bunday tasmalar ko‘zda tutiladi [[r|205-band]]. I–III toifali yo‘llarda bekatlarning to‘xtash maydonchalari tashqarisida 20 m uzunlikdagi tezlikni o‘zgartirish tasmalari asosiy tasmalardan ajratuvchi tasma bilan ajratiladi: uning kengligi I va II toifali yo‘llarda 0,75 m, III toifali yo‘llarda 0,5 m [[r|211-band]]. Tezlikni o‘zgartirish tasmasining kengligi asosiy tasmalar kengligiga teng [[r|210-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Bekatlardagi asosiy o‘lchamlar",
+   "head": [
+    "Element",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "To‘xtash maydonchasi kengligi",
+     "asosiy tasma kengligiga teng",
+     "[[r|430-band]]"
+    ],
+    [
+     "To‘xtash maydonchasi uzunligi",
+     "kamida 10 m",
+     "[[r|430-band]]"
+    ],
+    [
+     "Qo‘nish maydonchasi balandligi",
+     "0,2 m",
+     "[[r|431-band]]"
+    ],
+    [
+     "Maydoncha tashqarisidagi tezlikni o‘zgartirish tasmasi (I–III toifa)",
+     "20 m",
+     "[[r|211-band]]"
+    ],
+    [
+     "Ajratuvchi tasma kengligi, I–II toifa",
+     "0,75 m",
+     "[[r|211-band]]"
+    ],
+    [
+     "Ajratuvchi tasma kengligi, III toifa",
+     "0,5 m",
+     "[[r|211-band]]"
+    ]
+   ],
+   "src": "r|430-band",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Avtobus bekati elementlari (sxematik reja)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 320\" width=\"820\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"320\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Avtobus bekati: reja (I–III toifa, sxematik)</text>\n<rect x=\"20\" y=\"70\" width=\"780\" height=\"60\" fill=\"#9aa7b5\"/><text x=\"410\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"#fff\">asosiy qatnov qismi</text>\n<rect x=\"20\" y=\"130\" width=\"780\" height=\"8\" fill=\"#fff\" stroke=\"#555\"/>\n<polygon points=\"80,180 200,140 620,140 740,180\" fill=\"#c9d3dd\" stroke=\"#555\"/>\n<rect x=\"200\" y=\"140\" width=\"420\" height=\"40\" fill=\"#b7c3cf\" stroke=\"#555\"/>\n<text x=\"410\" y=\"165\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">to‘xtash maydonchasi ≥ 10 m (430-band)</text>\n<rect x=\"260\" y=\"182\" width=\"300\" height=\"24\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"410\" y=\"199\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0e7a52\">qo‘nish maydonchasi, +0,2 m (431-band)</text>\n<text x=\"140\" y=\"215\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">tezlikni o‘zgartirish</text><text x=\"140\" y=\"232\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">tasmasi 20 m (211-band)</text>\n<text x=\"680\" y=\"215\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">tezlikni o‘zgartirish</text><text x=\"680\" y=\"232\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">tasmasi 20 m (211-band)</text>\n<text x=\"410\" y=\"262\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">Ajratuvchi tasma: I–II toifa 0,75 m; III toifa 0,5 m (211-band)</text>\n<text x=\"410\" y=\"290\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">Yorqin rangli qoplama (32-band), tungi yoritish (33-band)</text>\n</svg>",
+   "src": "r|211-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bekatlar xavfsizlik nuqtai nazaridan alohida ajratib ko‘rsatiladi. To‘siqlar qoplama fonida yomon ko‘rinadigan joylar qatorida avtobus bekatlari va tezlikni o‘zgartirish tasmalarida yorqin rangli qoplamalar qo‘llanadi [[r|32-band]]. Kechasi yoqiladigan elektr yoritgichlar avtobus bekatlarida ham ko‘zda tutiladi [[r|33-band]], tungi vaqtda yoritgichlarning yarmini o‘chirish orqali yoritishni kamaytirishda esa jamoat transporti bekatlaridagi yoritgichlar o‘chirilmaydi [[r|39-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tezlikni o‘zgartirish tasmalari bekat yonidagi oqimni ikkiga ajratadi: asosiy tasmada transport hisobiy tezlikda harakatlanishda davom etadi, avtobus esa sekinlashishni asosiy oqimdan tashqarida bajaradi. Ajratuvchi tasma qo‘shni tasmalar sathida bajariladi va yo‘l chiziqlari bilan belgilanadi [[r|211-band]] — bu avtobus to‘xtash maydonchasiga kirayotganda haydovchiga aniq yo‘nalish beradi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ia toifali yo‘llarda bekatni yo‘l poyi chegarasidan tashqariga chiqarish talabi [[r|430-band]] eng yuqori tezlikli oqimdan avtobus va yo‘lovchini butunlay ajratish maqsadini ko‘zlaydi. Ib–III toifali yo‘llarda esa ajratuvchi tasma yetarli deb hisoblanadi [[r|430-band]]. Bordyurning to‘xtash va tezlikni o‘zgartirish tasmalari chetiga bir sathda o‘rnatilishi [[r|432-band]] avtobusning maydonchaga silliq kirishini ta’minlaydi, qo‘nish maydonchasining 0,2 m ga ko‘tarilishi [[r|431-band]] esa yo‘lovchining avtobusga chiqishini osonlashtiradi va maydonchani to‘xtash yuzasidan aniq ajratadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Dam olish maydonchalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Dam olish maydonchalari haydovchining charchog‘ini kamaytirish va avtomobilni qisqa muddat to‘xtatish uchun mo‘ljallangan. Ular orasidagi masofa yo‘l toifasiga bog‘liq: I va II toifali yo‘llarda har 15–20 km da, III toifali yo‘llarda har 25–35 km da, IV toifali yo‘llarda har 45–55 km da joylashtiriladi [[r|437-band]]. Dam olish maydonchalarida avtomobillarni ko‘zdan kechirish binolari va savdo shoxobchalari ham joylashtirilishi mumkin [[r|438-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Maydonchaning sig‘imi — bir vaqtda to‘xtaydigan avtomobillar soni — yo‘l toifasiga qarab belgilanadi. Joriy harakat jadalligi 30000 dona/sutkagacha bo‘lgan yo‘llar uchun I toifali yo‘llarda kamida 20–50 ta, II va III toifali yo‘llarda 10–15 ta, IV toifali yo‘llarda 10 ta avtomobil hisobga olinadi; I toifali yo‘llarda maydonchalar ikki tomonlama joylashtirilganda sig‘im ikki marta kamaytiriladi [[r|439-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Dam olish maydonchalarining oralig‘i va sig‘imi",
+   "head": [
+    "Yo‘l toifasi",
+    "Oraliq, km",
+    "Sig‘im, avtomobil"
+   ],
+   "rows": [
+    [
+     "I",
+     "15–20",
+     "kamida 20–50 (ikki tomonlama joylashuvda ikki marta kam)"
+    ],
+    [
+     "II",
+     "15–20",
+     "10–15"
+    ],
+    [
+     "III",
+     "25–35",
+     "10–15"
+    ],
+    [
+     "IV",
+     "45–55",
+     "10"
+    ]
+   ],
+   "src": "r|437-band, 439-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Dam olish maydonchalaridagi obyektlar yo‘ldan kengligi 6–20 m bo‘lgan ko‘kalamzorlashtirilgan hudud bilan ajratiladi [[r|473-band]]. Bu yashil tasma shovqin va changni kamaytiradi, dam olayotganlarni qatnov qismidan himoyalaydi. Ovqatlanish, savdo, birinchi tibbiy yordam va ichimlik suvi kabi ko‘p to‘xtaladigan joylar oldida qisqa muddatli to‘xtash uchun turargohlar ko‘zda tutiladi [[r|446-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I–III toifali yo‘llarda dam olish maydonchalari yaqinida ham tezlikni o‘zgartirish tasmalari joylashtiriladi [[r|205-band]], shuning uchun maydonchaga kirish va chiqish asosiy oqimga xalaqit bermaydi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Hisob namunasi: dam olish maydonchalari soni",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "II toifali yo‘lning uzunligi 120 km. Me’yor bo‘yicha maydonchalar har 15–20 km da joylashtiriladi [[r|437-band]]. Eng katta oraliq 20 km olinsa, 120 : 20 = 6 ta oraliq hosil bo‘ladi va har bir yo‘nalish bo‘yicha kamida 5–6 ta maydoncha kerak bo‘ladi; har birining sig‘imi 10–15 ta avtomobil [[r|439-band]]. Aniq joylar relyef, manzarali joylar, suv manbalari va aholi punktlarining joylashuvini hisobga olib tanlanadi, lekin oraliq belgilangan chegaradan chiqmasligi kerak.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Dam olish maydonchasini rejalashda uning ichida ham harakat bir tomonlama bo‘lishi, to‘xtab turgan avtomobildan xizmat obyektigacha masofa qisqa bo‘lishi talablari qo‘llanadi [[r|470-band]]. Shu bois maydoncha odatda yo‘lga parallel cho‘zilgan shaklda loyihalanadi: kirish va chiqish uning ikki uchida, turargoh qatorlari va xizmat binolari esa o‘rtada joylashadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Sig‘imni tanlashda me’yor oraliq qiymatlar beradi — masalan, I toifali yo‘lda kamida 20–50 ta avtomobil [[r|439-band]]. Yuqori chegara odatda jadallik ko‘p, tranzit va yuk harakati ulushi katta bo‘lgan yo‘llarda, quyi chegara esa nisbatan tinch yo‘nalishlarda qabul qilinadi. Maydoncha yo‘lning ikkala tomonida joylashtirilsa, har bir tomondagi sig‘im ikki marta kamaytiriladi [[r|439-band]], chunki oqim ikki yo‘nalish bo‘yicha taqsimlanadi. Maydonchani yo‘ldan ajratuvchi 6–20 m lik yashil hudud [[r|473-band]] kengligi joy sharoiti va obyektlar tarkibiga qarab tanlanadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Dam olish maydonchasida avtomobillarni ko‘zdan kechirish binosi va savdo shoxobchasi joylashtirilishi mumkinligi [[r|438-band]] uni kichik servis majmuasiga aylantiradi. Bunday holda ko‘p to‘xtaladigan obyektlar oldida qisqa muddatli turargohlar [[r|446-band]] va majmuani rejalash talablari [[r|470-band]] ham qo‘llanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yoqilg‘i quyish va texnik xizmat ko‘rsatish shoxobchalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobillarga yoqilg‘i quyish shoxobchalari (AYoQSh) va texnik xizmat ko‘rsatish stansiyalari (TXKSh) iqtisodiy va statistik o‘rganish asosida joylashtiriladi [[r|440-band]]. AYoQSh ning quvvati (bir sutkadagi yoqilg‘i quyishlar soni) va ular orasidagi masofa harakat jadalligiga qarab 66-jadval bo‘yicha qabul qilinadi [[r|441-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yoqilg‘i quyish shoxobchalarining quvvati va oralig‘i (66-jadval)",
+   "head": [
+    "Harakat jadalligi, dona/sutka",
+    "Quvvati, quyish/sutka",
+    "Oraliq, km",
+    "Joylashuvi"
+   ],
+   "rows": [
+    [
+     "1000–2000",
+     "250",
+     "30–40",
+     "bir tomonlama"
+    ],
+    [
+     "2000–3000",
+     "500",
+     "40–50",
+     "bir tomonlama"
+    ],
+    [
+     "3000–5000",
+     "750",
+     "40–50",
+     "bir tomonlama"
+    ],
+    [
+     "5000–7000",
+     "750",
+     "50–60",
+     "ikki tomonlama"
+    ],
+    [
+     "7000–20000",
+     "1000",
+     "40–50",
+     "ikki tomonlama"
+    ],
+    [
+     "20000 dan ortiq",
+     "1000",
+     "20–25",
+     "ikki tomonlama"
+    ]
+   ],
+   "src": "r|441-band, 66-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinib turibdiki, jadallik 5000 dona/sutkadan oshganda shoxobchalar yo‘lning ikkala tomonida joylashtiriladi — haydovchi qarama-qarshi oqimni kesib o‘tmasligi kerak [[r|441-band]]. Agar AYoQSh kesishma hududida joylashsa, uning quvvati yaqin yo‘llardagi harakat ma’lumotlari asosida aniqlashtiriladi [[r|441-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "AYoQSh joyini tanlashda yo‘l geometriyasi ham cheklanadi: bo‘ylama nishablik 40 ‰ dan oshmasligi, rejadagi egrilik radiusi 1000 m dan, qavariq vertikal egrilik radiusi 10000 m dan katta bo‘lishi kerak; shoxobcha temir yo‘l kesishmalaridan kamida 250 m, ko‘prik o‘tish joylaridan kamida 1000 m uzoqlikda bo‘lishi, ko‘tarma balandligi esa 2 m dan oshmasligi lozim [[r|442-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "AYoQSh joylashadigan yo‘l qismiga talablar",
+   "head": [
+    "Ko‘rsatkich",
+    "Talab"
+   ],
+   "rows": [
+    [
+     "Bo‘ylama nishablik",
+     "40 ‰ dan oshmaydi"
+    ],
+    [
+     "Rejadagi egrilik radiusi",
+     "1000 m dan katta"
+    ],
+    [
+     "Qavariq vertikal egrilik radiusi",
+     "10000 m dan katta"
+    ],
+    [
+     "Temir yo‘l kesishmasigacha",
+     "kamida 250 m"
+    ],
+    [
+     "Ko‘prik o‘tish joyigacha",
+     "kamida 1000 m"
+    ],
+    [
+     "Ko‘tarma balandligi",
+     "2 m dan oshmaydi"
+    ]
+   ],
+   "src": "r|442-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "TXKSh dagi postlar soni stansiyalar orasidagi masofa va harakat jadalligiga qarab 67-jadval bo‘yicha belgilanadi; TXKSh larda AYoQSh joylashtirishga ham ruxsat beriladi [[r|443-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "TXKSh postlari soni (67-jadvaldan tanlab olingan qatorlar)",
+   "head": [
+    "Jadallik, dona/sutka",
+    "80 km",
+    "100 km",
+    "150 km",
+    "200 km",
+    "250 km",
+    "Joylashuvi"
+   ],
+   "rows": [
+    [
+     "2000",
+     "1",
+     "2",
+     "2",
+     "3",
+     "3",
+     "bir tomonlama"
+    ],
+    [
+     "3000",
+     "2",
+     "2",
+     "3",
+     "3",
+     "5",
+     "bir tomonlama"
+    ],
+    [
+     "5000",
+     "2",
+     "2",
+     "2",
+     "2",
+     "3",
+     "ikki tomonlama"
+    ],
+    [
+     "6000",
+     "2",
+     "2",
+     "3",
+     "3",
+     "3",
+     "ikki tomonlama"
+    ],
+    [
+     "8000",
+     "2",
+     "3",
+     "3",
+     "3",
+     "5",
+     "ikki tomonlama"
+    ],
+    [
+     "10000",
+     "3",
+     "3",
+     "3",
+     "5",
+     "5",
+     "ikki tomonlama"
+    ],
+    [
+     "15000",
+     "5",
+     "5",
+     "5",
+     "8",
+     "8",
+     "ikki tomonlama"
+    ]
+   ],
+   "src": "r|443-band, 67-jadval",
+   "k": 2
+  },
+  {
+   "t": "note",
+   "x": "Jadvalning boshqa qatorlari (1000, 4000, 20000 va 30000 dona/sutka, ayrim kataklarda «maxsus hisob») me’yorning asl matnidan olinadi [[r|443-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Hisob namunasi: yoqilg‘i quyish shoxobchasini tanlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘ldagi harakat jadalligi 6000 dona/sutka. 66-jadval bo‘yicha bu 5000–7000 oralig‘iga kiradi: shoxobcha quvvati 750 quyish/sutka, shoxobchalar oralig‘i 50–60 km, joylashuvi ikki tomonlama [[r|441-band]]. Tanlangan joyda bo‘ylama nishablik 25 ‰, rejadagi egrilik radiusi 1500 m, eng yaqin ko‘prik 1,2 km, temir yo‘l kesishmasi 400 m uzoqlikda, ko‘tarma balandligi 1,5 m bo‘lsa — barcha talablar bajariladi: 25 ‰ < 40 ‰, 1500 m > 1000 m, 1200 m ≥ 1000 m, 400 m ≥ 250 m, 1,5 m ≤ 2 m [[r|442-band]]. Agar ko‘tarma balandligi 3 m bo‘lsa, joy me’yorga javob bermaydi va boshqa joy izlanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shoxobchaga kirish va chiqish uchun I–III toifali yo‘llarda tezlikni o‘zgartirish tasmalari loyihalanadi [[r|205-band]]. Shoxobcha kesishmaga yaqin joylashsa, 466-banddagi eng kichik masofa talabi ham tekshiriladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "66-jadvaldagi oraliq qiymatlar jadallik ortishi bilan bir xilda o‘zgarmaydi: 5000–7000 dona/sutkada shoxobchalar oralig‘i 50–60 km bo‘lsa, 20000 dan ortiq jadallikda u 20–25 km gacha qisqaradi [[r|441-band]]. Ikki tomonlama joylashuvga o‘tilganda har bir tomondagi shoxobcha faqat bitta yo‘nalish oqimiga xizmat qiladi, shuning uchun oraliq vaqtincha kattalashadi. Yuqori jadallikda esa navbat va yoqilg‘i talabi keskin ortgani uchun shoxobchalar zichroq joylashtiriladi. TXKSh larda AYoQSh joylashtirishga ruxsat berilishi [[r|443-band]] bu obyektlarni birlashtirib, yo‘lga ulanish joylari sonini kamaytirish imkonini beradi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Geometrik cheklovlar [[r|442-band]] xavfsizlik bilan bog‘liq. Nishablik 40 ‰ dan katta bo‘lsa, og‘ir avtomobilning shoxobchadan chiqib tezlik olishi qiyinlashadi; kichik radiusli egrilik va qavariq vertikal egrilikda shoxobchaga kirayotgan va undan chiqayotgan avtomobil yetarli masofadan ko‘rinmaydi. Temir yo‘l kesishmasi va ko‘prikdan uzoqlik talabi esa yonuvchi materiallar saqlanadigan obyektni xavfli inshootlardan ajratadi, ko‘tarma balandligining 2 m bilan cheklanishi kirish-chiqish yo‘llarini qulay qiyalikda qurish imkonini beradi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Motel, kemping, ovqatlanish va savdo obyektlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tranzit turistlar uchun mo‘ljallangan motel va kempinglarning sig‘imi (o‘rinlar soni) tranzit turistlar sonidan kelib chiqib, xalqaro va shaharlararo qatnovni hisobga olgan holda belgilanadi. Motel va kempinglar orasidagi masofa 100 km dan oshmasligi kerak; motellar TXKSh, AYoQSh hamda ovqatlanish va savdo obyektlari bilan birgalikda loyihalanadi [[r|444-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobillarga xizmat ko‘rsatish obyektlarida ehtiyojga qarab ovqatlanish va savdo shoxobchalari ko‘zda tutiladi [[r|445-band]]. Uzoq muddatli xizmat ko‘rsatiladigan obyektlari (motel, kemping) bo‘lgan majmualarda uzoq muddat to‘xtash uchun alohida qo‘riqlanadigan turargohlar hamda kirayotgan va chiqayotgan transport uchun alohida zona loyihalanadi [[r|472-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Servis obyektlari va ularning asosiy me’yorlari",
+   "head": [
+    "Obyekt",
+    "Asosiy talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Motel va kemping",
+     "Oralig‘i 100 km dan oshmaydi",
+     "[[r|444-band]]"
+    ],
+    [
+     "Ovqatlanish va savdo",
+     "Ehtiyojga qarab",
+     "[[r|445-band]]"
+    ],
+    [
+     "Qisqa to‘xtash turargohi",
+     "Ko‘p to‘xtaladigan obyektlar oldida",
+     "[[r|446-band]]"
+    ],
+    [
+     "Uzoq muddatli turargoh",
+     "Alohida, qo‘riqlanadigan",
+     "[[r|472-band]]"
+    ]
+   ],
+   "src": "r|444-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Motelni TXKSh va AYoQSh bilan bitta majmuada joylashtirish talabi [[r|444-band]] yo‘lovchiga bir to‘xtashda barcha xizmatlardan foydalanish imkonini beradi, yo‘lga esa kamroq kirish-chiqish joylari qo‘shiladi. Kirish-chiqish joylari qanchalik kam bo‘lsa, asosiy oqimdagi to‘qnashuv nuqtalari shunchalik kam bo‘ladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Uzoq muddatli xizmat ko‘rsatiladigan majmualarda turargohlarni ajratish talabi [[r|472-band]] ikki turdagi foydalanuvchini — bir necha daqiqaga to‘xtaganlar va tunab qoladiganlarni — bir-biridan ajratadi. Qo‘riqlanadigan turargoh yuk va yo‘lovchilarning xavfsizligini ta’minlaydi, kirish va chiqish zonasi esa majmua ichidagi harakatni tartibga soladi. Motel va kempinglar orasidagi 100 km lik eng katta masofa [[r|444-band]] uzoq yo‘lga chiqqan haydovchi dam olish joyini topishi kafolatlanishini bildiradi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Servis majmualarini yo‘lga nisbatan joylashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Servis binolarini transport oqimlari kesishadigan yo‘l qismlarida qurish taqiqlanadi. Kesishmalardan servis obyektlarigacha bo‘lgan eng kichik masofa kamida 500 m bo‘lishi kerak; zarur hollarda kesishmadan chiqish yo‘li kirish yo‘li sifatida ishlatilishi mumkin [[r|466-band]]. Yo‘l bo‘yidagi servis obyektlari orasidagi eng kichik masofa ikkita tezlanish va sekinlanish tasmasi uzunligi hamda ular orasida yana 250 m joy qolishi sharti bilan aniqlanadi [[r|466-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Servis obyektlariga kirish va chiqish joylarida to‘xtash uchun eng kichik ko‘rinish masofasi ta’minlanadi [[r|467-band]]. Tranzit harakat uchun bu zonalarda tezlashtiruvchi yo‘laklar quriladi [[r|468-band]], ularning 25 m uzunlikdagi boshlang‘ich qismi yoritiladi [[r|469-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Majmua va turargohni rejalash quyidagilarni ta’minlashi kerak [[r|470-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "majmua hududida avtomobillarning bir tomonlama harakati;",
+    "yo‘l foydalanuvchilarining xizmat obyektlariga erkin yetib borishi;",
+    "to‘xtab turgan avtomobildan xizmat obyektigacha masofa 10 m dan oshmasligi;",
+    "obyektlar bo‘ylab harakat tezligining 15 km/soat belgilari bilan cheklanishi."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lning ikkala tomonida servis obyektlari joylashgan bo‘lsa, ular uchun turli sathli piyodalar o‘tish joylari loyihalanadi [[r|471-band]] — piyoda asosiy qatnov qismini bir sathda kesib o‘tmasligi kerak.",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Servis obyektlarini kesishma va bir-biriga nisbatan joylashtirish",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 280\" width=\"820\" height=\"280\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"280\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Servis obyektlari orasidagi masofalar (466-band)</text>\n<rect x=\"20\" y=\"130\" width=\"780\" height=\"40\" fill=\"#9aa7b5\"/>\n<rect x=\"40\" y=\"60\" width=\"40\" height=\"180\" fill=\"#9aa7b5\"/><text x=\"60\" y=\"255\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">kesishma</text>\n<line x1=\"80\" y1=\"195\" x2=\"300\" y2=\"195\" stroke=\"#c0392b\" stroke-width=\"2\"/><text x=\"190\" y=\"215\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\">≥ 500 m</text>\n<rect x=\"300\" y=\"80\" width=\"150\" height=\"40\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"375\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0e7a52\">servis obyekti 1</text>\n<rect x=\"620\" y=\"80\" width=\"150\" height=\"40\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"695\" y=\"105\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0e7a52\">servis obyekti 2</text>\n<line x1=\"450\" y1=\"195\" x2=\"620\" y2=\"195\" stroke=\"#0d5aa7\" stroke-width=\"2\"/><text x=\"535\" y=\"215\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0d5aa7\">2 ta tezlikni o‘zgartirish</text><text x=\"535\" y=\"232\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0d5aa7\">tasmasi + 250 m</text>\n<text x=\"410\" y=\"268\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">Tezlashtiruvchi yo‘lakning dastlabki 25 m qismi yoritiladi (469-band)</text>\n</svg>",
+   "src": "r|466-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Hisob namunasi: ikki servis obyekti orasidagi masofa",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lning bir tomonida AYoQSh va undan keyin ovqatlanish majmuasi loyihalanmoqda. Birinchi obyektning tezlanish tasmasi va ikkinchi obyektning sekinlanish tasmasi uzunligi 31-jadval bo‘yicha aniqlanadi [[r|207-band]]; me’yor bu ikki tasma oxiri va boshi orasida yana 250 m joy qolishini talab qiladi [[r|466-band]]. Demak, tasmalar uzunligi qancha bo‘lishidan qat’i nazar, ular orasidagi bo‘sh oraliq kamida 250 m bo‘lishi kerak. Agar bu bajarilmasa, obyektlar bitta majmuaga birlashtiriladi va umumiy kirish-chiqish joyi loyihalanadi [[r|444-band]], [[r|470-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bu talablarning umumiy maqsadi — yo‘ldagi «konflikt nuqtalari»ni bir-biridan uzoqlashtirish. Kesishmada haydovchi diqqati burilish va qo‘shilishga qaratilgan bo‘ladi; servis obyektiga kirish-chiqish shu joyga to‘g‘ri kelsa, xavf keskin ortadi. Shuning uchun 500 m lik masofa [[r|466-band]] va tasmalar orasidagi 250 m lik bo‘sh oraliq [[r|466-band]] manevrlarni vaqt va makon bo‘yicha ajratadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Majmua ichidagi harakat tezligining 15 km/soat bilan cheklanishi va bir tomonlama harakat [[r|470-band]] piyodalar va avtomobillar aralash harakatlanadigan hududda to‘qnashuv xavfini kamaytiradi. To‘xtab turgan avtomobildan xizmat obyektigacha 10 m dan oshmaydigan masofa [[r|470-band]] esa piyoda yo‘lini qisqartiradi va turargohni obyekt atrofida ixcham joylashtirishga undaydi. Tezlashtiruvchi yo‘lakning dastlabki 25 m qismini yoritish [[r|469-band]] kechasi asosiy oqimga qo‘shilish joyini aniq ko‘rsatadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avariya holatida to‘xtash maydonchalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l yoqasida to‘xtash taqiqlangan qismlarda avariya holatida to‘xtash maydonchalari quriladi [[r|448-band]]. Ular avtomobilga qatnov qismidan chiqib to‘xtash, shuningdek yo‘l-transport hodisasidan keyin shikastlangan yoki ishlamay qolgan avtomobilni vaqtincha saqlash imkonini beradi [[r|449-band]]. Yo‘l yoqasi bo‘lmagan yo‘llarda maxsus to‘xtash joylari va jamoat transporti bekatlari ham shu paragrafda ko‘zda tutilgan [[r|447-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Maydonchalar mustahkamlanmagan yo‘l yoqasidan tashqarida joylashtiriladi. Har biri kamida ikkita yengil yoki bitta katta gabaritli avtomobilni sig‘dirishi, kengligi 2,5 m bo‘lishi kerak; ular orasidagi masofa 68-jadval bo‘yicha qabul qilinadi [[r|450-band]]. Ikki tasmali yo‘llarda maydonchalar yo‘l bo‘ylab shaxmat tartibida joylashtiriladi [[r|451-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avariya holatida to‘xtash maydonchalari orasidagi masofa L, m (68-jadval)",
+   "head": [
+    "Bir yo‘nalishdagi hisobiy jadallik, avt./soat",
+    "IA, IB toifa",
+    "II toifa",
+    "III va IV toifa"
+   ],
+   "rows": [
+    [
+     "3000 va undan ortiq",
+     "400–800",
+     "—",
+     "—"
+    ],
+    [
+     "1000–3000",
+     "500–1000",
+     "1100",
+     "—"
+    ],
+    [
+     "500–1000",
+     "500–1200",
+     "1400",
+     "800"
+    ],
+    [
+     "300–500",
+     "700–1300",
+     "1500",
+     "1000"
+    ],
+    [
+     "100–300",
+     "—",
+     "1600",
+     "1200"
+    ],
+    [
+     "100 dan kam",
+     "—",
+     "—",
+     "1500"
+    ]
+   ],
+   "src": "r|450-band, 68-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvalning mantig‘i shundaki, jadallik qancha yuqori bo‘lsa, maydonchalar shuncha zich joylashadi: to‘xtab qolgan avtomobil ko‘p tasmali va jadal oqimda katta xavf tug‘diradi, uni tezroq yo‘ldan chiqarish kerak [[r|450-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "I toifali yo‘llarda, maxsus talablar bo‘lganda esa II–III toifali yo‘llarda ham yo‘l xizmati ishlari uchun texnologik aloqa loyihalanadi [[r|452-band]]. I toifali yo‘llarda asoslangan hollarda avariya chaqiruvi (favqulodda chaqiruv) tizimi ko‘zda tutiladi [[r|453-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Hisob namunasi: maydonchalar oralig‘ini tanlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "III toifali yo‘lda bir yo‘nalishdagi hisobiy jadallik 400 avt./soat. 68-jadvalning 300–500 qatoridan III va IV toifa uchun L = 1000 m olinadi [[r|450-band]]. 12 km uzunlikdagi qismda bir yo‘nalish bo‘yicha taxminan 12 ta maydoncha joylashadi; yo‘l ikki tasmali bo‘lgani uchun ikkala yo‘nalishdagi maydonchalar shaxmat tartibida suriladi [[r|451-band]]. Har bir maydoncha kengligi 2,5 m [[r|450-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Ikki tasmali yo‘lda avariya maydonchalarining shaxmat tartibida joylashuvi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 260\" width=\"820\" height=\"260\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"260\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Avariya maydonchalari: shaxmat tartibi (451-band)</text>\n<rect x=\"20\" y=\"110\" width=\"780\" height=\"60\" fill=\"#9aa7b5\"/><line x1=\"20\" y1=\"140\" x2=\"800\" y2=\"140\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"20 14\"/>\n<rect x=\"80\" y=\"86\" width=\"120\" height=\"22\" fill=\"#fff5df\" stroke=\"#9a6200\"/><rect x=\"480\" y=\"86\" width=\"120\" height=\"22\" fill=\"#fff5df\" stroke=\"#9a6200\"/>\n<rect x=\"280\" y=\"172\" width=\"120\" height=\"22\" fill=\"#fff5df\" stroke=\"#9a6200\"/><rect x=\"680\" y=\"172\" width=\"100\" height=\"22\" fill=\"#fff5df\" stroke=\"#9a6200\"/>\n<line x1=\"140\" y1=\"70\" x2=\"540\" y2=\"70\" stroke=\"#c0392b\" stroke-width=\"2\"/><text x=\"340\" y=\"62\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#c0392b\">L — 68-jadval bo‘yicha</text>\n<text x=\"410\" y=\"225\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">Kenglik 2,5 m; kamida 2 ta yengil yoki 1 ta katta gabaritli avtomobil (450-band)</text>\n</svg>",
+   "src": "r|450-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avariya maydonchalarining kengligi 2,5 m [[r|450-band]] va kamida ikkita yengil yoki bitta katta gabaritli avtomobil sig‘imi ularni yo‘l yoqasi bo‘lmagan yoki yo‘l yoqasida to‘xtash taqiqlangan qismlarda vaqtinchalik «xavfsiz cho‘ntak»ka aylantiradi [[r|448-band]], [[r|449-band]]. 68-jadvalda IA va IB toifali yo‘llar uchun masofa oraliq qiymat bilan berilgan (masalan, 1000–3000 avt./soat jadallikda 500–1000 m), II–IV toifali yo‘llar uchun esa aniq qiymat [[r|450-band]]. Oraliqdan aniq qiymatni tanlashda yo‘l bo‘yidagi sharoit — ko‘prik, o‘yma, tor joylar — hisobga olinadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "I toifali yo‘llarda avariya chaqiruvi tizimi [[r|453-band]] va texnologik aloqa [[r|452-band]] avariya maydonchalari bilan birgalikda ishlaydi: to‘xtab qolgan haydovchi yordam chaqira oladi, yo‘l xizmati esa hodisa joyiga tez yetib boradi. Shu bois maydonchalar va chaqiruv punktlarini bir joyda loyihalash maqsadga muvofiq.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Og‘irlik va gabarit nazorati postlari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Statsionar og‘irlik va gabarit nazorati postlari (OGNP) transport vositalari boshqa yo‘nalish orqali aylanib o‘ta olmaydigan joylarda joylashtiriladi [[r|454-band]]. Joy tanlashda qurilish va ishlatish xarajatlarining eng kami, yo‘l geometriyasi, atrof-muhitga ta’sir hamda elektr va suv ta’minoti hisobga olinadi. OGNP asosiy yo‘ldagi harakatga, kirish-chiqish yo‘llariga va tutashmalarga xalaqit bermasligi kerak [[r|455-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tortiladigan va o‘lchanadigan transport vositalari yo‘l yoqasida yoki qatnov qismida to‘xtamasligi va navbat hosil qilmasligi kerak; buning uchun post to‘xtash va navbat kutish maydonchalari hamda qo‘shimcha turargohga ega bo‘ladi [[r|456-band]]. Turargoh va navbat maydonchalarini hisoblashda uzunligi 22 m bo‘lgan avtomobil hisobiy avtomobil sifatida qabul qilinadi [[r|457-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "OGNP ga qo‘yiladigan asosiy talablar",
+   "head": [
+    "Talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Hisobiy avtomobil uzunligi — 22 m",
+     "[[r|457-band]]"
+    ],
+    [
+     "Operatorga yo‘l harakati va tortish maydonchasining to‘liq ko‘rinishi",
+     "[[r|458-band]]"
+    ],
+    [
+     "Kirishlarda «ochiq/yopiq» elektr ko‘rsatkichlari",
+     "[[r|459-band]]"
+    ],
+    [
+     "Tortish uskunasi kirishlarining ikkala tomonida temir-beton plitalar",
+     "[[r|460-band]]"
+    ],
+    [
+     "Tasmalar orasida joylashganda binolarni to‘siq bilan himoyalash",
+     "[[r|461-band]]"
+    ],
+    [
+     "Yaqinlashishda yo‘l belgilari va tezlikni cheklash belgilari",
+     "[[r|462-band]]"
+    ]
+   ],
+   "src": "r|457-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Temir-beton plitalar tortish uskunasi oldida asfalt qoplamaning erta buzilishining oldini olish uchun yotqiziladi [[r|460-band]]: og‘ir avtomobil sekin harakatlanib, to‘xtab va qo‘zg‘alganda asfaltbetonda iz va to‘lqinlar tez paydo bo‘ladi. Tezyurar o‘tish tasmasiga kirishdan oldin to‘xtash uchun eng kichik ko‘rinish masofasi ta’minlanadi, tasma boshi va oxiridan yaqin tutashmalargacha masofa esa qo‘shilish zonasi uzunligidan kam bo‘lmasligi kerak [[r|455-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Nogironligi bo‘lgan shaxslar uchun qulaylik",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llar, bino va inshootlarda nogironligining barcha toifalari bo‘lgan shaxslar uchun qulay muhit yaratish choralari ko‘riladi [[r|463-band]]. Servis obyektlari nogironligi bo‘lgan va ko‘rish qobiliyati zaif shaxslarning erkin harakatlanishini ta’minlaydigan qilib loyihalanadi [[r|464-band]]. Aholi punktlarida transport va piyodalar yo‘laklari ShNQ 2.07.01-23 va ShNQ 2.07.02-22 ga muvofiq loyihalanadi [[r|32-band]].",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "bekatlardagi qo‘nish maydonchalari piyodalar yo‘laklari orqali mavjud yo‘laklarga ulanadi [[r|432-band]];",
+    "servis majmuasida to‘xtab turgan avtomobildan xizmat obyektigacha masofa 10 m dan oshmaydi [[r|470-band]];",
+    "yo‘lning ikkala tomonidagi servis obyektlari turli sathli piyodalar o‘tish joylari bilan bog‘lanadi [[r|471-band]]."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bu talablar alohida tadbir sifatida emas, balki loyihaning har bir elementiga singdirilgan holda bajariladi: bekat, piyoda yo‘lagi, turargoh va bino kirishi bir zanjir bo‘lib, uning biror bo‘g‘ini to‘siq bo‘lsa, butun yo‘l nogironligi bo‘lgan shaxs uchun foydasiz bo‘lib qoladi [[r|463-band]], [[r|464-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzada ko‘rib chiqilgan barcha obyektlar uchun me’yor talablarini qo‘llash ketma-ketligi quyidagicha bo‘lishi mumkin: avval yo‘l toifasi va harakat jadalligi aniqlanadi, so‘ng obyektlar oralig‘i va sig‘imi tegishli jadvallardan olinadi [[r|437-band]], [[r|441-band]], [[r|450-band]], keyin har bir joyning geometriyasi va boshqa obyektlarga masofasi tekshiriladi [[r|433-band]], [[r|442-band]], [[r|466-band]], oxirida esa ulanish elementlari — tezlikni o‘zgartirish tasmalari, yoritish va piyoda yo‘laklari — loyihalanadi [[r|205-band]], [[r|211-band]], [[r|469-band]], [[r|432-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.02-23 ning 12-bobi yo‘l va avtotransport servisi obyektlarini yo‘l bilan yagona tizim sifatida ko‘radi. Avtobus bekatlari yo‘lning to‘g‘ri yoki katta radiusli qismlarida, kesishmadan keyin va belgilangan oraliqlarda joylashtiriladi; dam olish maydonchalari va yoqilg‘i quyish shoxobchalarining oralig‘i va sig‘imi yo‘l toifasi hamda harakat jadalligiga bog‘liq; servis majmualari kesishmalardan uzoqlashtiriladi va o‘zaro yetarli masofada joylashtiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihachi har bir obyekt uchun uch savolga javob berishi kerak: obyekt qayerda joylashadi (yo‘l geometriyasi va boshqa obyektlarga masofa), qancha sig‘imga ega (jadallik va yo‘l toifasi) va asosiy oqimga qanday ulanadi (tezlikni o‘zgartirish tasmalari, ko‘rinish, yoritish). Bu savollarning barchasiga javob me’yorning aniq bandlarida berilgan va loyiha hujjatlarida ularga havola qilinishi shart.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Servis obyektlari yo‘lning iqtisodiy samaradorligi va xavfsizligiga bevosita ta’sir qiladi: to‘g‘ri joylashtirilgan bekat va dam olish maydonchasi charchoq va to‘satdan to‘xtash bilan bog‘liq hodisalarni kamaytiradi, noto‘g‘ri joylashtirilgani esa yangi xavfli nuqtaga aylanadi.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "ShNQ 2.05.02-23 ga ko‘ra yo‘lda qanday uch guruh servis bino va inshootlari loyihalanadi?",
+  "Avtotransport xizmati obyektlarining quvvati necha yillik istiqbolga mo‘ljallab belgilanadi?",
+  "Aholi punktlaridan tashqarida avtobus bekatlari qanday radiusli egriliklarda va qanday bo‘ylama nishablikda joylashtiriladi?",
+  "II–IV toifali yo‘llarda qarama-qarshi bekatlar qanday joylashtiriladi va pavilonlar orasidagi masofa qancha?",
+  "Kesishmalardagi avtobus bekatlari kesishmaga nisbatan qayerda joylashtiriladi va nima uchun?",
+  "I–III toifali yo‘llarda bekatlar orasidagi eng katta masofa qancha? Dam olish maskanlarida-chi?",
+  "Qo‘nish maydonchalarining balandligi va o‘lchamlari qanday belgilanadi?",
+  "Bekatlar tashqarisidagi tezlikni o‘zgartirish tasmalarining uzunligi va ajratuvchi tasma kengligi qancha?",
+  "Dam olish maydonchalari turli toifali yo‘llarda qanday oraliqda joylashtiriladi va sig‘imi qancha?",
+  "Yoqilg‘i quyish shoxobchasi qaysi jadallikdan boshlab yo‘lning ikkala tomonida joylashtiriladi?",
+  "AYoQSh joylashadigan yo‘l qismiga qanday geometrik talablar qo‘yiladi?",
+  "Servis obyektlari kesishmalardan va bir-biridan qanday masofada joylashtiriladi?",
+  "Servis majmuasini rejalashda qanday to‘rt talab bajarilishi kerak?",
+  "Avariya holatida to‘xtash maydonchalarining kengligi, sig‘imi va oralig‘i qanday belgilanadi?",
+  "Og‘irlik va gabarit nazorati postlarida hisobiy avtomobil uzunligi qancha qabul qilinadi?"
+ ]
+}

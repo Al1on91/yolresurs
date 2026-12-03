@@ -1,5 +1,5 @@
 {
- "v": "2026-12-02",
+ "v": "2026-12-03",
  "items": [
   {
    "id": "kesishma-va-tutashmalar",
@@ -116,6 +116,35 @@
     "10": 1912,
     "15": 3571,
     "20": 5126
+   }
+  },
+  {
+   "id": "yol-servis-obyektlari",
+   "title": "Yo‘l-servis obyektlari, avtobus bekatlari va dam olish maydonchalari",
+   "subject": "Avtomobil yo‘llarini loyihalash",
+   "date": "2026-12-03",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "yo‘l servisi",
+    "avtobus bekati",
+    "dam olish maydonchasi",
+    "yoqilg‘i quyish shoxobchasi",
+    "avariya maydonchasi",
+    "og‘irlik va gabarit nazorati",
+    "ShNQ 2.05.02-23"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 2071,
+    "15": 3650,
+    "20": 4833
    }
   },
   {
