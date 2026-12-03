@@ -28208,5 +28208,246 @@
   "fileSize": 0,
   "createdAt": 1796304322800,
   "updatedAt": 1796304322800
+ },
+ {
+  "id": "a20261203-62",
+  "ident": "YR-20261203-62",
+  "title": "New Study Results: the Secondary Settlement for Vertical Total Stress on Highway Construction built on Soft Ground in the Mekong Delta",
+  "authors": [
+   "Hung Nguyen Van"
+  ],
+  "org": "academia.edu (Vyetnam)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ikkilamchi cho‘kish",
+   "bo‘sh gruntlar",
+   "avtomagistral",
+   "Mekong deltasi",
+   "polzuchest"
+  ],
+  "abs": "Article on calculating the secondary settlement of soft soil under highways. The commonly used Raymond and Wahls (1976) formula does not reflect that secondary settlement depends on the magnitude of vertical total stress, which changes with depth and preconsolidation pressure, so soft soil creep under roads differs with depth; the article addresses this problem for highways on soft ground in the Mekong Delta. Source: academia.edu.",
+  "link": "https://www.academia.edu/82102773/New_Study_Results_the_Secondary_Settlement_for_Vertical_Total_Stress_on_Highway_Construction_built_on_Soft_Ground_in_the_Mekong_Delta",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mekong deltasidagi bo‘sh zaminda qurilgan avtomagistrallarda vertikal to‘liq kuchlanish bo‘yicha ikkilamchi cho‘kish: yangi tadqiqot natijalari",
+    "ab": "Avtomagistrallar ostidagi bo‘sh gruntlarning ikkilamchi cho‘kishini hisoblash haqida maqola. Keng qo‘llanadigan Raymond va Wahls (1976) formulasi ikkilamchi cho‘kishning chuqurlik va oldindan zichlanish bosimi bilan o‘zgaradigan vertikal to‘liq kuchlanish kattaligiga bog‘liqligini aks ettirmaydi, shuning uchun yo‘l ostidagi bo‘sh grunt polzuchesti turli chuqurlikda turlicha bo‘ladi; maqolada bu masala Mekong deltasidagi bo‘sh zamindagi avtomagistrallar uchun hal qilingan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Новые результаты исследования вторичной осадки от вертикального полного напряжения для автомагистралей на слабом основании в дельте Меконга",
+    "ab": "Статья о расчёте вторичной осадки слабых грунтов под автомагистралями. Широко применяемая формула Raymond и Wahls (1976) не отражает зависимость вторичной осадки от величины вертикального полного напряжения, изменяющегося с глубиной и давлением предуплотнения, поэтому ползучесть слабого грунта под дорогой различна на разной глубине; в статье эта задача решена для автомагистралей на слабом основании в дельте Меконга. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304488089,
+  "updatedAt": 1796304488089
+ },
+ {
+  "id": "a20261203-63",
+  "ident": "YR-20261203-63",
+  "title": "Assessment of rubber sliding isolator effect on progressive collapse of bridges",
+  "authors": [
+   "Seyyed Amirhossein Moayyedi"
+  ],
+  "org": "Journal of Structural and Construction Engineering",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "progressiv qulash",
+   "seysmik izolyator",
+   "AASHTO",
+   "OpenSees"
+  ],
+  "abs": "Journal article investigating the performance of bridges undergoing progressive collapse with and without rubber-sliding isolators designed to AASHTO. Nonlinear time-history analyses in OpenSees cover two damage scenarios (loss of a side column and of a middle column), with isolator friction varying with sliding velocity and vertical load; isolator yield and deck sliding did not occur in either scenario. Source: academia.edu.",
+  "link": "https://www.academia.edu/83396459/Assessment_of_rubber_sliding_isolator_effect_on_progressive_collapse_of_bridges",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Rezina-sirpanuvchi izolyatorning ko‘priklar progressiv qulashiga ta’sirini baholash",
+    "ab": "AASHTO bo‘yicha loyihalangan rezina-sirpanuvchi izolyatorli va izolyatorsiz ko‘priklarning progressiv qulashdagi ishini o‘rgangan jurnal maqolasi. OpenSees dasturida ikki shikastlanish holati (chetki va o‘rta ustunning yo‘qolishi) uchun nochiziqli vaqt tarixi tahlili bajarilgan, izolyator ishqalanishi sirpanish tezligi va vertikal yukka bog‘liq qabul qilingan; ikkala holatda ham izolyator oquvchanligi va oraliq qurilmaning sirpanishi kuzatilmagan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Оценка влияния резино-скользящих изоляторов на прогрессирующее обрушение мостов",
+    "ab": "Журнальная статья о работе мостов при прогрессирующем обрушении с резино-скользящими изоляторами, запроектированными по AASHTO, и без них. В OpenSees выполнен нелинейный динамический расчёт для двух сценариев повреждения (потеря крайней и средней опоры) с трением изолятора, зависящим от скорости скольжения и вертикальной нагрузки; ни в одном сценарии текучести изолятора и скольжения пролётного строения не произошло. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304488090,
+  "updatedAt": 1796304488090
+ },
+ {
+  "id": "a20261203-64",
+  "ident": "YR-20261203-64",
+  "title": "A simple approach to predict settlement due to constant rate loading in clays",
+  "authors": [
+   "Denise Gerscovich"
+  ],
+  "org": "Soils and Rocks",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "konsolidatsiya",
+   "cho‘kish",
+   "loy gruntlar",
+   "bosqichma-bosqich yuklash",
+   "ko‘tarma"
+  ],
+  "abs": "Technical note on predicting consolidation settlement of clays under constant-rate (gradually applied) loading, as during embankment construction. It shows why the common approach based on instantaneous excess pore pressures gives substantial errors after the end of construction, proposes a corrected solution by superposition and a new simple approximate method, verified against analytical solutions and oedometer tests. Source: academia.edu.",
+  "link": "https://www.academia.edu/82761912/A_simple_approach_to_predict_settlement_due_to_constant_rate_loading_in_clays",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Loy gruntlarda doimiy tezlikda yuklash natijasidagi cho‘kishni bashorat qilishning oddiy usuli",
+    "ab": "Ko‘tarma qurilishidagi kabi doimiy tezlikda (asta-sekin) yuklashda loy gruntlarning konsolidatsion cho‘kishini bashorat qilish haqida texnik maqola. Oniy ortiqcha g‘ovak bosimiga asoslangan keng tarqalgan yondashuv qurilish tugagandan keyin sezilarli xatoga olib kelishi ko‘rsatilgan; superpozitsiya asosida tuzatilgan yechim va yangi oddiy taqribiy usul taklif etilgan, ular analitik yechimlar va odometr sinovlari bilan tasdiqlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Простой подход к прогнозу осадки глинистых грунтов при нагружении с постоянной скоростью",
+    "ab": "Техническая заметка о прогнозе консолидационной осадки глин при нагружении с постоянной скоростью (постепенном), как при отсыпке насыпи. Показано, почему распространённый подход на основе мгновенного избыточного порового давления даёт значительные ошибки после окончания строительства; предложены исправленное решение методом суперпозиции и новый простой приближённый метод, подтверждённые аналитическими решениями и компрессионными испытаниями. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304488091,
+  "updatedAt": 1796304488091
+ },
+ {
+  "id": "a20261203-65",
+  "ident": "YR-20261203-65",
+  "title": "Analysis of Empirical Compression Index Equations Using the Liquid Limit",
+  "authors": [
+   "Krishnanand Maillacheruvu",
+   "Amir Al-Khafaji"
+  ],
+  "org": "International Journal of Structural Engineering and Construction Materials",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "siqiluvchanlik indeksi",
+   "oquvchanlik chegarasi",
+   "loy gruntlar",
+   "cho‘kish hisobi",
+   "empirik formulalar"
+  ],
+  "abs": "Journal article proposing a method to evaluate the reliability of published empirical formulas for the compression index of clays in terms of accuracy and applicability to different soil types. New empirical equations for a wide range of liquid limits were developed using a Soil Property Line built from many published regressions and compression data, and compared with existing formulas on combined datasets. Source: academia.edu.",
+  "link": "https://www.academia.edu/107948818/Analysis_of_Empirical_Compression_Index_Equations_Using_the_Liquid_Limit",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Oquvchanlik chegarasi bo‘yicha siqiluvchanlik indeksining empirik tenglamalarini tahlil qilish",
+    "ab": "Loy gruntlar siqiluvchanlik indeksining nashr etilgan empirik formulalarini aniqlik va turli gruntlarga qo‘llanishi bo‘yicha baholash usulini taklif etgan jurnal maqolasi. Ko‘plab nashr etilgan regressiyalar va siqilish ma’lumotlari asosida tuzilgan «grunt xususiyatlari chizig‘i» yordamida keng oquvchanlik chegaralari uchun yangi empirik tenglamalar ishlab chiqilgan va mavjud formulalar bilan solishtirilgan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Анализ эмпирических уравнений индекса сжатия по пределу текучести",
+    "ab": "Журнальная статья с методом оценки надёжности опубликованных эмпирических формул индекса сжатия глин по точности и применимости к разным грунтам. С помощью «линии свойств грунта», построенной по множеству опубликованных регрессий и компрессионных данных, разработаны новые эмпирические уравнения для широкого диапазона пределов текучести и проведено сравнение с существующими формулами. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304488092,
+  "updatedAt": 1796304488092
+ },
+ {
+  "id": "a20261203-66",
+  "ident": "YR-20261203-66",
+  "title": "The Influence of Exchangeable Ions and Their Concentration in the Pore Fluid on Plastic and Strength Properties of Cohesive Soil",
+  "authors": [
+   "Mahmoud Abdelaziz"
+  ],
+  "org": "Utah State University",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sho‘rlangan gruntlar",
+   "almashinuvchi kationlar",
+   "plastiklik",
+   "siljishga qarshilik",
+   "bog‘langan grunt"
+  ],
+  "abs": "Study of how different exchangeable cations and the ion concentration in pore fluid affect the strength and plastic properties of a cohesive soil from an open drain bank at the Utah State University Irrigation and Drainage Farm. With increasing salt concentration the liquid limit generally decreased while shear strength and modulus of elasticity increased (except HCl-treated samples); strength and modulus also increased with decreasing exchangeable sodium percentage, and the cation effect on strength was in the order Na⁺ < Ca²⁺ < Mg²⁺ < K⁺. Source: academia.edu.",
+  "link": "https://www.academia.edu/107204549/The_Influence_of_Exchangeable_Ions_and_Their_Concentration_in_the_Pore_Fluid_on_Plastic_and_Strength_Properties_of_Cohesive_Soil",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Almashinuvchi ionlar va ularning g‘ovak suyuqligidagi konsentratsiyasining bog‘langan gruntning plastiklik va mustahkamlik xususiyatlariga ta’siri",
+    "ab": "Yuta shtati universitetining sug‘orish-drenaj xo‘jaligidagi ochiq zovur qirg‘og‘idan olingan bog‘langan grunt mustahkamligi va plastikligiga turli almashinuvchi kationlar va g‘ovak suyuqligidagi ionlar konsentratsiyasining ta’siri o‘rganilgan. Tuz konsentratsiyasi ortishi bilan oquvchanlik chegarasi odatda kamaygan, siljishga qarshilik va elastiklik moduli esa oshgan (HCl bilan ishlangan namunalardan tashqari); almashinuvchi natriy ulushi kamayganda ham mustahkamlik va modul oshgan, kationlarning ta’siri Na⁺ < Ca²⁺ < Mg²⁺ < K⁺ tartibida. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Влияние обменных ионов и их концентрации в поровой жидкости на пластичность и прочность связного грунта",
+    "ab": "Исследование влияния обменных катионов и концентрации ионов в поровой жидкости на прочность и пластичность связного грунта с берега открытого дренажного канала опытного хозяйства Университета штата Юта. С ростом концентрации соли предел текучести в целом снижался, а сопротивление сдвигу и модуль упругости росли (кроме образцов, обработанных HCl); прочность и модуль росли и при снижении доли обменного натрия, влияние катионов на прочность — в порядке Na⁺ < Ca²⁺ < Mg²⁺ < K⁺. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304488093,
+  "updatedAt": 1796304488093
+ },
+ {
+  "id": "a20261203-67",
+  "ident": "YR-20261203-67",
+  "title": "Strength Behavior of an Anisotropically Consolidated Remolded Clay",
+  "authors": [
+   "Raymond Krizek"
+  ],
+  "org": "Highway Research Record",
+  "cat": "article",
+  "year": 0,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "loy grunt",
+   "anizotropiya",
+   "konsolidatsiya",
+   "mustahkamlik",
+   "Highway Research Record"
+  ],
+  "abs": "Highway Research Record paper on how the consolidation stress path and the principal consolidation stress ratio (secondary inherent anisotropy) affect the strength of a homogeneous remolded clay with a given primary inherent anisotropy. Strength characteristics were found to depend both on the initial soil structure and on particle rearrangement during anisotropic consolidation, and the stress path used to reach a given stress ratio influences the soil response. Source: academia.edu.",
+  "link": "https://www.academia.edu/126949306/Strength_Behavior_of_an_Anisotropically_Consolidated_Remolded_Clay",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Anizotrop konsolidatsiyalangan qayta qoliplangan loyning mustahkamlik xususiyatlari",
+    "ab": "Highway Research Record nashridagi maqola: konsolidatsiya kuchlanish yo‘li va bosh konsolidatsiya kuchlanishlari nisbati (ikkilamchi ichki anizotropiya) berilgan birlamchi anizotropiyaga ega bir jinsli qayta qoliplangan loy mustahkamligiga qanday ta’sir qilishi o‘rganilgan. Mustahkamlik ham dastlabki grunt tuzilishiga, ham anizotrop konsolidatsiyada zarrachalarning qayta joylashuviga bog‘liqligi, berilgan nisbatga erishish yo‘li ham grunt javobiga ta’sir qilishi aniqlangan. Manba: academia.edu."
+   },
+   "ru": {
+    "t": "Прочностные свойства анизотропно консолидированной перемятой глины",
+    "ab": "Статья в Highway Research Record о влиянии траектории консолидационного нагружения и соотношения главных напряжений консолидации (вторичной анизотропии) на прочность однородной перемятой глины с заданной первичной анизотропией. Установлено, что прочность зависит как от исходной структуры грунта, так и от перестройки частиц при анизотропной консолидации, а траектория нагружения до заданного соотношения напряжений влияет на работу грунта. Источник: academia.edu."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796304488094,
+  "updatedAt": 1796304488094
  }
 ]
