@@ -1,0 +1,819 @@
+{
+ "id": "shahar-piyoda-harakatini-tashkil-etish",
+ "title": "Shaharlarda piyoda va velosiped harakatini tashkil etish",
+ "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+ "date": "2026-12-04",
+ "checked": "2026-12-04",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "piyoda yo‘lkasi",
+  "velosiped yo‘lkasi",
+  "piyoda mintaqasi",
+  "turli sathli o‘tish joyi",
+  "piyoda ko‘prigi",
+  "trotuar kengligi",
+  "ShNQ 2.07.06-24"
+ ],
+ "src": {
+  "p": {
+   "s": "ShNQ 2.07.06-24 (2-qism)",
+   "t": "ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari. Piyoda mintaqalari» 2-qism (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 27-dekabrdagi 01/2-85-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7325622",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalarida harakat faqat avtomobillardan iborat emas. Har kuni minglab odamlar ishga, o‘qishga, bozorga piyoda boradi, velosipedda harakatlanadiganlar soni ham ortib bormoqda. Piyoda va velosipedchi yo‘l harakatining eng himoyasiz ishtirokchilari hisoblanadi: ular avtomobil oqimidan to‘g‘ri ajratilmasa, jiddiy xavf ostida qoladi. Shu bois zamonaviy shahar ko‘chasini loyihalashda piyoda yo‘lkalari, velosiped yo‘lkalari, o‘tish joylari va piyoda mintaqalari avtomobil qatnov qismi bilan teng darajadagi element sifatida ko‘riladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu masalalar **ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari. Piyoda mintaqalari» 2-qism** shaharsozlik normalari va qoidalarida tartibga solingan [[p|1-band]]. Hujjat velosiped yo‘lkalariga qo‘yiladigan talablar, piyodalar yo‘lkasi, turli sathdagi piyoda o‘tish joylari, piyoda mintaqalari hamda atrof muhitni muhofaza qilish bo‘yicha boblardan va sakkizta ilovadan iborat. Ushbu ma’ruzada mana shu talablar ketma-ket ko‘rib chiqiladi, barcha raqamli qiymatlar me’yorning tegishli bandi yoki ilovasi ko‘rsatilgan holda beriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga shahar ko‘chasining piyoda va velosiped elementlarini me’yor asosida tanlash, ularning kengligi, qiyaligi va joylashuvini asoslash hamda turli sathli o‘tish joyi zarurligini baholash ko‘nikmasini berishdir.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Me’yoriy asos va asosiy tushunchalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.06-24 ning 2-qismi mustaqil hujjat emas, balki boshqa amaldagi me’yorlar bilan birgalikda qo‘llanadi. Hujjatda havola qilingan me’yorlar qatoriga aholi punktlarini shaharsozlik jihatidan rejalashtirish bo‘yicha ShNQ 2.07.01-23, avtomobil yo‘llari bo‘yicha ShNQ 2.05.02-23, ko‘priklar bo‘yicha ShNQ 2.05.03-22, nogironligi bo‘lgan shaxslar va keksalar ehtiyojini hisobga olish bo‘yicha ShNQ 2.07.02-22, tashqi yoritish bo‘yicha ShNQ 2.04.18-22, kanalizatsiya bo‘yicha QMQ 2.04.03-19, yo‘l belgilari bo‘yicha GOST 52289-2004, piyodalar o‘tish joylari bo‘yicha O‘z DSt 3644:2023 va shovqin darajasi bo‘yicha SanQvaM 0008-20 kiradi [[p|1-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Hujjatda to‘rtta asosiy atama ta’riflangan [[p|2-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**velosiped yo‘lkasi** — alohida yo‘l yoki yo‘lning qatnov qismidan ham, trotuardan ham konstruktiv ajratilgan, tegishli yo‘l belgisi bilan belgilangan qismi;",
+    "**piyodalar yo‘lkasi** — piyodalar harakati uchun qurilgan yoki moslashtirilgan, tegishli belgi bilan belgilangan va transport vositalari harakati taqiqlangan alohida yo‘l yoki sun’iy inshoot yuzasi;",
+    "**turli sathdagi piyodalar o‘tish joyi** — piyodaga qatnov qismiga chiqmasdan yo‘lning qarama-qarshi tomoniga o‘tish imkonini beruvchi sun’iy inshoot;",
+    "**piyodalar mintaqasi** — piyodalarning xavfsiz harakatlanishi uchun mo‘ljallangan, yo‘lkalar va ko‘kalamzor hududlarni o‘z ichiga olgan hudud."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ta’riflardan muhim xulosa kelib chiqadi: velosiped yo‘lkasining asosiy belgisi — uning qatnov qismidan ham, piyodalar yo‘lkasidan ham **konstruktiv ajratilganligi**. Shunchaki chiziq bilan belgilangan tasma emas, balki jismonan ajratilgan element nazarda tutiladi. Hujjat velosiped yo‘lkalari velosipedchilarni avtomobil harakatidan ajratib, ularning xavfsizligi va qulayligini oshirishi kerakligini alohida ta’kidlaydi [[p|5-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yor uch guruh masalani qamrab oladi: velosiped harakati (3-bob), piyoda harakati — yo‘lkalar, turli sathli o‘tish joylari va piyoda mintaqalari (4-bob) hamda atrof muhitni muhofaza qilish (5-bob). Ilovalarda velosiped yo‘lkasining plan va profil elementlari, birgalikdagi yo‘lkalar kengligi, ikki tomonlama yo‘lkalar kengligi, piyoda yo‘lkasining o‘tkazuvchanligi va ko‘cha toifalari bo‘yicha trotuar kengligi berilgan.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Loyihachi uchun amaliy tartib quyidagicha: avval ko‘chaning toifasi va undagi piyoda hamda velosiped oqimlari aniqlanadi, so‘ng yo‘lkalar turi va joylashuvi tanlanadi, keyin ilovalardagi jadvallar bo‘yicha kenglik va qiyaliklar belgilanadi, oxirida o‘tish joylari, yoritish, suv qochirish va ko‘kalamzorlashtirish masalalari tegishli me’yorlar bilan bog‘lanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Velosiped yo‘lkasining plan va profil elementlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Velosiped yo‘lkasini loyihalashda uning plan va bo‘ylama profil elementlarining qiymatlari 1-ilovaga muvofiq olinadi [[p|3-band]]. Ilovada elementlar hududdagi hisobiy tezlikka bog‘liq holda berilgan: tezlik qancha yuqori bo‘lsa, ko‘rish masofasi va egrilik radiuslari shuncha katta, ruxsat etilgan qiyalik esa shuncha kichik bo‘ladi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Velosiped yo‘lkasining plan va bo‘ylama profil elementlari",
+   "head": [
+    "Element",
+    "15 km/soat",
+    "20 km/soat",
+    "30 km/soat"
+   ],
+   "rows": [
+    [
+     "To‘xtash uchun eng kichik ko‘rish masofasi, m",
+     "15",
+     "22",
+     "40"
+    ],
+    [
+     "Eng katta bo‘ylama qiyalik, ‰",
+     "80",
+     "60",
+     "40"
+    ],
+    [
+     "Plandagi egrilik eng kichik radiusi, virajsiz, m",
+     "15",
+     "50",
+     "75"
+    ],
+    [
+     "Plandagi egrilik eng kichik radiusi, virajli, m",
+     "10",
+     "20",
+     "30"
+    ],
+    [
+     "Bo‘ylama profildagi qavariq egrilik eng kichik radiusi, m",
+     "400",
+     "500",
+     "600"
+    ],
+    [
+     "Bo‘ylama profildagi botiq egrilik eng kichik radiusi, m",
+     "100",
+     "150",
+     "200"
+    ]
+   ],
+   "src": "p|3-band, 1-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "1-ilovaga ko‘ra to‘xtash uchun ko‘rish masofasi tormozlanish yo‘li formulasi bilan hisoblanadi: velosipedchining reaksiya vaqti 2 s, o‘rtacha sekinlanish 1,5 m/s² deb qabul qilinadi [[p|3-band, 1-ilova]]. Masofa ikki qismdan iborat: velosipedchi xavfni sezib, tormozni bosguncha bosib o‘tgan yo‘l va tormozlanish yo‘lining o‘zi.",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ko‘rish masofasini tekshirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Hisobiy tezlik 20 km/soat, ya’ni taxminan 5,56 m/s bo‘lsin. Reaksiya davrida velosipedchi 5,56 × 2 ≈ 11,1 m yo‘l bosadi. Tormozlanish yo‘li 5,56² / (2 × 1,5) ≈ 10,3 m ni tashkil etadi. Jami ≈ 21,4 m bo‘lib, 1-ilovadagi 22 m qiymatiga mos keladi [[p|3-band, 1-ilova]]. Demak, ko‘rinishni cheklovchi to‘siqlar (daraxt, kiosk, devor) burilishda velosipedchining kamida shu masofadagi ko‘rinishini to‘smasligi kerak.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Velosiped pandusining qiyaligi 80 ‰ dan oshmasligi kerak; agar velosiped pandusi piyoda pandusi bilan birga qurilsa, umumiy qiyalik piyoda pandusi qiyaligiga teng olinadi [[p|3-band]]. Ko‘ndalang qiyalik eng ko‘pi bilan 20 ‰ bo‘lib, yomg‘ir va qor suvlarining chiqib ketishi ta’minlanadi [[p|3-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lka bo‘ylab 2,5 m dan past balandlikda yo‘l belgilari va reklama taxtalari joylashtirilmaydi; transport inshootlari tayanchlari va daraxtlargacha xavfsizlik masofasi ShNQ 2.07.01-23 bo‘yicha olinadi; velosiped harakati belgilari GOST 52289-2004 ga muvofiq o‘rnatiladi [[p|3-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l yoqasidagi ariqlar velosiped yo‘lkasidan velosipedchiga xalaqit bermaydigan panjara yoki bordyurlar bilan ajratiladi [[p|4-band]]. Velosiped yo‘lkasining qoplamasi ShNQ 2.05.02-23 ga, qoplama yoritilishi ShNQ 2.04.18-22 ga muvofiq bo‘ladi [[p|16-band]], [[p|17-band]]. Yo‘lka qatnov qismi bilan bir sathda bo‘lsa, yo‘l bo‘ylab yopiq turdagi suv qochirish tizimi QMQ 2.04.03-19 bo‘yicha loyihalanadi [[p|18-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "1-ilovada virajli egriliklar uchun qiyalik qiymatlari ham radiusga qarab berilgan; ilova izohiga ko‘ra velosiped yo‘lkalarida burilishni alohida maydonda tashkil etishga ruxsat beriladi [[p|3-band, 1-ilova]]. Plandagi radiuslarning virajsiz va virajli qiymatlari orasidagi farq katta: masalan, 30 km/soat tezlikda virajsiz radius 75 m, virajli radius esa 30 m. Tor shahar sharoitida virajdan foydalanish egrilikni ancha ixchamlashtirish imkonini beradi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Bo‘ylama profildagi egriliklar ham tezlikka bog‘liq: qavariq egrilik radiusi 400–600 m, botiq egrilik radiusi 100–200 m oralig‘ida olinadi [[p|3-band, 1-ilova]]. Qavariq egrilik radiusining kattaroq bo‘lishi tushunarli — tepalikda velosipedchining oldinga ko‘rinishi cheklanadi, shuning uchun radius to‘xtash masofasini ko‘rishga yetarli bo‘lishi kerak. Botiq egrilikda esa asosiy masala qulaylik va suvning to‘planib qolmasligi; past nuqtada suv qochirish qurilmalari joylashtiriladi [[p|3-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qiyalik masalasi O‘zbekistonning tog‘oldi shaharlarida, masalan relyefi murakkab mahallalarda alohida ahamiyatga ega. 80 ‰ eng past hisobiy tezlik uchun berilgan chegaraviy qiymat bo‘lib, tezlik 30 km/soatga yetganda u 40 ‰ gacha kamayadi [[p|3-band, 1-ilova]]. Ko‘tarilishda velosipedchi tez charchaydi, tushishda esa tezlik oshib, tormozlanish masofasi uzayadi, shuning uchun qiyalik tanlashda har ikkala holat hisobga olinadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Bir va ikki tomonlama velosiped yo‘lkalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Harakat yo‘nalishiga ko‘ra velosiped yo‘lkalari bir tomonlama va ikki tomonlama bo‘ladi. **Bir tomonlama bir tasmali** yo‘lkaning kengligi tig‘iz soatdagi velosiped oqimiga bog‘liq: oqim soatiga 400 velosipedgacha bo‘lsa 1,20 m, 400 dan ortiq bo‘lsa 2,0 m qabul qilinadi [[p|6-band]]. Qatnov qismi yonida alohida maydonda joylashgan yo‘lka uchun har ikki tomonda kamida 0,5 m xavfsizlik masofasi ko‘zda tutiladi [[p|6-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Bir tomonlama velosiped yo‘lkasining ko‘ndalang kesim elementlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 330\" width=\"820\" height=\"330\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"330\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Bir tomonlama velosiped yo‘lkasi: ko‘ndalang kesim elementlari</text>\n<rect x=\"20\" y=\"120\" width=\"250\" height=\"60\" fill=\"#d7dee7\"/><text x=\"145\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f1c2d\">Qatnov qismi</text>\n<rect x=\"270\" y=\"120\" width=\"90\" height=\"60\" fill=\"#cfe9d9\" stroke=\"#0e7a52\"/><text x=\"315\" y=\"105\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0e7a52\">Ajratuvchi tasma</text><text x=\"315\" y=\"210\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0e7a52\">≥ 0,75 m</text>\n<rect x=\"360\" y=\"120\" width=\"60\" height=\"60\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"390\" y=\"210\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#9a6200\">0,5 m</text>\n<rect x=\"420\" y=\"120\" width=\"180\" height=\"60\" fill=\"#e8f0fb\" stroke=\"#0d5aa7\" stroke-width=\"2\"/><text x=\"510\" y=\"155\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0d5aa7\">Velosiped yo‘lkasi</text>\n<rect x=\"600\" y=\"120\" width=\"60\" height=\"60\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"630\" y=\"210\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#9a6200\">0,5 m</text>\n<rect x=\"660\" y=\"120\" width=\"140\" height=\"60\" fill=\"#eceff3\"/><text x=\"730\" y=\"155\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f1c2d\">Trotuar</text>\n<text x=\"510\" y=\"210\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0d5aa7\">1,20 m / 2,0 m</text>\n<g font-size=\"13.5\" fill=\"#0f1c2d\"><text x=\"30\" y=\"260\">• Kengligi 1,20 m — tig‘iz soatda 400 velosiped/soatgacha; 2,0 m — 400 dan ortiq (6-band)</text>\n<text x=\"30\" y=\"282\">• Alohida maydonda joylashganda har ikki tomonda kamida 0,5 m xavfsizlik masofasi (6-band)</text>\n<text x=\"30\" y=\"304\">• Qatnov qismi bilan bir sathda — kamida 0,75 m ajratuvchi tasma (8-band)</text></g>\n</svg>",
+   "src": "p|6, 8-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lka qatnov qismi chetida joylashganda uch xil yechim bo‘lishi mumkin. Agar yo‘lka qatnov qismi bilan bir sathda bo‘lsa, harakat tasmasi kengligini hisobga olgan holda kamida 0,75 m ajratuvchi tasma qoldiriladi; piyoda yo‘lkasi bilan birga joylashganda ular belgilar yoki rang bilan farqlanadi; yo‘lka trotuardan 5 sm past joylashsa, kamida 0,3 m xavfsizlik masofasi beriladi [[p|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi sathidagi velosiped yo‘lkalarini loyihalashda shu ko‘chada avtomobillar uchun ruxsat etilgan tezlik hisobga olinadi [[p|10-band]]. Yo‘lka qatnov qismini kesib o‘tadigan joylarda burilish radiusi asosiy velosiped yo‘nalishlarida 5,0 m, tuman va mahalliy ahamiyatdagi yo‘llarda 2,5 m qabul qilinadi [[p|12-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asosiy velosiped yo‘nalishlarida radiusning kattaroq olinishi u yerda velosipedchilar tezroq harakatlanishi va oqim zichroq bo‘lishi bilan bog‘liq: 5,0 m radiusli burilishni velosipedchi deyarli tezlikni pasaytirmasdan o‘tadi. Tuman va mahalliy yo‘llarda esa 2,5 m radius yetarli bo‘lib, kesishma ixcham bo‘ladi va joy tejaladi [[p|12-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Ikki tomonlama** velosiped yo‘lkalari qatnov qismining bir tomonida yoki alohida yer uchastkasida 4-ilovaga muvofiq joylashtiriladi [[p|13-band]]. Ikki tomonlama ikki tasmali yo‘lkaning umumiy kengligi 5-ilova jadvali bo‘yicha olinadi; alohida uchastkada joylashganda har ikki tomonda 0,5 m xavfsizlik tasmasi qoldiriladi, ko‘ndalang va bo‘ylama kesim o‘lchamlari esa 1-ilovaga mos bo‘ladi [[p|14-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ikki tomonlama ikki tasmali velosiped yo‘lining kengligi (har yo‘nalishda bitta bo‘lak)",
+   "head": [
+    "Ko‘rsatkich",
+    "Minimum",
+    "O‘rtacha",
+    "Maksimum"
+   ],
+   "rows": [
+    [
+     "Yo‘l kengligi, m",
+     "2,50",
+     "3,00",
+     "4,00"
+    ]
+   ],
+   "src": "p|14-band, 5-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ikki tomonlama yo‘lkaning ko‘ndalang kesimi ikki tomonga qiya qilib loyihalansa, joy relyefi va suv qochirish talablariga rioya qilinadi [[p|15-band]]. Bunday kesimda suv yo‘lka o‘rtasidan ikki chetga oqadi, shuning uchun ikki tomonda ham suv qabul qiluvchi qurilmalar zarur bo‘ladi.",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: bir tomonlama yo‘lka kengligini tanlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yangi qurilayotgan magistral ko‘chada istiqbolda tig‘iz soatda bir yo‘nalishda 520 velosiped harakatlanishi kutilmoqda. Oqim 400 velosiped/soatdan ortiq bo‘lgani uchun bir tasmali yo‘lka kengligi 2,0 m qabul qilinadi [[p|6-band]]. Yo‘lka qatnov qismi yonida alohida maydonda joylashtirilsa, har ikki tomondagi 0,5 m xavfsizlik masofasi bilan egallanadigan kenglik 2,0 + 2 × 0,5 = 3,0 m bo‘ladi [[p|6-band]]. Agar yo‘lka qatnov qismi bilan bir sathda bo‘lsa, ular orasida yana kamida 0,75 m ajratuvchi tasma kerak [[p|8-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Agar oqim 350 velosiped/soat bo‘lsa, yo‘lka kengligi 1,20 m ga kamayadi [[p|6-band]]. Ammo ko‘chaning istiqboldagi rivojlanishi aniq bo‘lmasa, loyihachi kenglikni zaxira bilan olishi maqsadga muvofiq, chunki keyinchalik yo‘lkani kengaytirish uchun bordyur, ko‘kalamzor va kommunikatsiyalarni qayta qurishga to‘g‘ri keladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ikki tomonlama yo‘lka tanlanganda bir qator afzallik va kamchiliklar mavjud. Afzalligi — ko‘chaning faqat bir tomonida joy talab qilinadi va alohida uchastkada, masalan, bog‘ yoki kanal bo‘yida qulay velosiped yo‘nalishi hosil qilinadi [[p|13-band]]. Kamchiligi — chorrahalarda qarama-qarshi yo‘nalishdagi velosipedchilar haydovchi kutmagan tomondan chiqadi, shuning uchun kesishmalarda ko‘rinish va belgilar alohida e’tibor talab qiladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Trotuardan 5 sm past joylashtirilgan yo‘lka uchun 0,3 m xavfsizlik masofasi [[p|8-band]] kichik balandlik farqi bilan bog‘liq: bunday pog‘onani piyoda ham, velosipedchi ham sezmay qolishi mumkin. Masofa velosiped g‘ildiragi yoki pedali trotuar chetiga tegib, velosipedchi muvozanatini yo‘qotishining oldini oladi. Shu bilan birga, sath farqi piyodalarga velosiped qismiga chiqib qolmaslik haqida ko‘rinadigan ishora beradi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Piyoda va velosiped yo‘lkalarini birgalikda loyihalash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar sharoitida ko‘pincha piyoda va velosiped yo‘lkalarini alohida joylashtirish uchun yetarli kenglik bo‘lmaydi. Bunday hollarda ular bir sathda birgalikda loyihalanadi va kengligi 3-ilovaga muvofiq olinadi [[p|11-band]]. Yo‘lkalarning kengligi piyodalar va velosipedchilar harakati jadalligiga bog‘liq holda 2-ilova bo‘yicha belgilanadi [[p|9-band]]. Birgalikdagi yo‘lkada piyoda va velosiped qismlari yo‘l belgilari yoki rang bilan farqlanadi [[p|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Piyoda va velosiped yo‘lkalari bir sathda birgalikda loyihalanganda umumiy kenglik",
+   "head": [
+    "Ko‘cha-yo‘l turi",
+    "Kengligi, m (piyoda + velosiped)"
+   ],
+   "rows": [
+    [
+     "Kollektor yo‘llari (jamlovchi ko‘chalar)",
+     "4,2 (3 + 1,2)"
+    ],
+    [
+     "Mahalliy ahamiyatdagi ko‘cha va yo‘llar",
+     "4,2 (3 + 1,2)"
+    ],
+    [
+     "Jamoat-ishchi savdo hududlari yo‘llari",
+     "7,0 (5 + 2)"
+    ],
+    [
+     "Tijorat hududlari yo‘llari",
+     "4,6 (3 + 1,6)"
+    ],
+    [
+     "Sanoat hududi (zonasi) yo‘llari",
+     "5,0 (3 + 2)"
+    ]
+   ],
+   "src": "p|11-band, 3-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinadiki, birgalikdagi yo‘lka ikki qismdan iborat: qavs ichidagi birinchi qo‘shiluvchi piyoda qismini, ikkinchisi velosiped qismini ifodalaydi. Velosiped qismining 1,2 m kengligi bir tomonlama yo‘lka uchun belgilangan eng kichik qiymatga to‘g‘ri keladi [[p|6-band]], jamoat-ishchi savdo hududlarida esa piyoda oqimi katta bo‘lgani sababli ikkala qism ham kengroq olingan [[p|11-band, 3-ilova]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor velosiped yo‘lkasini piyodalar yo‘lkasidan **alohida** loyihalash mumkin bo‘lgan hollarni ham ko‘rsatadi: piyoda yo‘lkasining kengligi yetarli bo‘lsa yoki uni kengaytirish imkoni bo‘lsa; magistral va tuman ahamiyatidagi yo‘llarda velosiped tasmalari tashkil etilsa yoki 1 m kenglikdan 1 soatda 100 va undan ortiq piyoda o‘tsa [[p|19-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yakka tartibdagi uy-joy ko‘chalari va tor ko‘chalarda piyoda yo‘lkasini bino atrofidagi otmostka bilan birga loyihalashga ruxsat beriladi, biroq bunday otmostkada velosiped yo‘lkasi joylashtirilmaydi [[p|22-band]]. Piyoda mintaqalarida ham alohida velosiped yo‘lkalari qurish taqiqlanadi [[p|57-band]]. Bu cheklovlar piyodalar zich harakatlanadigan joylarda velosipedchi bilan to‘qnashuv xavfini oldini olishga qaratilgan.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Birgalikdagi yo‘lkaning eng muhim muammosi — piyoda va velosipedchining tezliklari orasidagi katta farq. Shuning uchun ularni rang yoki belgi bilan aniq ajratish [[p|8-band]] faqat bezak emas, balki xavfsizlik talabidir: piyoda o‘zi uchun ajratilgan qismda yurishi, velosipedchi esa o‘z tasmasidan chiqmasligi kerak. Avtobus bekatlari, do‘kon kirishlari kabi piyodalar to‘planadigan joylarda bu ajratish ayniqsa aniq bajarilishi lozim.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: birgalikdagi yoki alohida yo‘lka",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kollektor ko‘chasida piyoda va velosiped yo‘lkalarini bir sathda birga joylashtirish rejalashtirilmoqda. 3-ilovaga ko‘ra umumiy kenglik 4,2 m bo‘lib, uning 3 m i piyoda, 1,2 m i velosiped qismiga to‘g‘ri keladi [[p|11-band, 3-ilova]]. Velosiped qismi bir tomonlama yo‘lka uchun tig‘iz soatda 400 velosipedgacha bo‘lgan oqimga mos keladi [[p|6-band]]. Agar istiqboldagi velosiped oqimi bundan katta bo‘lsa, velosiped qismi 2,0 m gacha kengaytirilishi kerak bo‘ladi [[p|6-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Agar ko‘chada piyoda yo‘lkasini kengaytirish uchun joy bo‘lsa, velosiped yo‘lkasini piyodalar yo‘lkasidan alohida loyihalash afzal [[p|19-band]]. Bunda ular orasida piyodalar va velosipedchilarning o‘zaro to‘qnashuv xavfi kamayadi, ikkala oqim ham o‘z tezligida harakatlanadi. Shuning uchun birgalikdagi yo‘lka ko‘pincha tor, mavjud ko‘chalarni qayta qurishda qo‘llanadigan murosali yechim hisoblanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Piyodalar yo‘lkasi (trotuar)",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar yo‘lkalari shahar ko‘chalarining har ikki chetida loyihalanishi mumkin [[p|20-band]]. Loyihalashda piyodaning qulayligi, harakatning uzluksizligi, tozalik va xavfsizlik hamda yo‘lkada muhandislik kommunikatsiyalari bilan bog‘liq to‘siqlar bo‘lmasligi hisobga olinadi [[p|21-band]]. Yo‘lning ikkala tomonida piyoda harakati bo‘lganda, ularni bog‘lovchi o‘tish joylari transport harakatini hisobga olgan holda rejalashtiriladi [[p|25-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lka kengligi ko‘chaning toifasiga qarab 7-ilova bo‘yicha qabul qilinadi [[p|28-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘cha toifasi bo‘yicha piyodalar yo‘lkasining kengligi",
+   "head": [
+    "Ko‘cha-yo‘l turi",
+    "Yo‘lka kengligi, m"
+   ],
+   "rows": [
+    [
+     "Kollektor yo‘llari (jamlovchi ko‘chalar)",
+     "3,0–3,5"
+    ],
+    [
+     "Tuman ahamiyatidagi yo‘llar",
+     "3,0"
+    ],
+    [
+     "Mahalliy ahamiyatdagi ko‘cha va yo‘llar",
+     "3,0–4,0"
+    ],
+    [
+     "Turar joy hududlari (mahalla) ichki yo‘llari, boshi berk ko‘chalar",
+     "2,25–2,5"
+    ],
+    [
+     "Turar joy hududlari (mavze, daha) yo‘llari",
+     "2,5–3,7"
+    ],
+    [
+     "Jamoat-ishchi savdo hududlari yo‘llari",
+     "5,0–6,0"
+    ],
+    [
+     "Tijorat hududlari yo‘llari",
+     "2,5–3,0"
+    ],
+    [
+     "Sanoat hududi (zonasi) yo‘llari",
+     "3,0–5,0"
+    ],
+    [
+     "O‘tish joylari bo‘lmagan yo‘llar (halqa yo‘llar)",
+     "2,5–5,0"
+    ]
+   ],
+   "src": "p|28-band, 7-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lka bino devori, tirgak devor yoki to‘siqqa tutashsa, uning kengligi kamida 0,5 m ga oshiriladi [[p|23-band]]. Yo‘lkada yoritish ustunlari, himoya to‘siqlari, daraxtlar kabi to‘siqlar bo‘lsa, kenglik yana 0,5 m ga oshirilishi mumkin [[p|27-band]]. Bu qo‘shimchalar piyodaning devor yoki ustunga yaqin yurmasligini hisobga oladi: amalda bunday kenglik harakat uchun foydalanilmaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lkaning bo‘ylama qiyaligi 60 ‰ dan, murakkab relyefda 80 ‰ dan oshmasligi, qiyalik uzunligi esa 300 m dan ko‘p bo‘lmasligi kerak [[p|29-band]]. Piyodalar yo‘lkalarining yoritilishi ShNQ 2.04.18-22 ga muvofiq bo‘ladi [[p|30-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qizil chiziqlar bo‘ylab joylashgan yo‘lka zonalari, qatnov qismidan bir sathli o‘tish joylari va yer osti o‘tish joylarining o‘tkazuvchanligi 6-ilovaga muvofiq olinadi [[p|26-band]]. Ilova bitta harakat yo‘lakchasining me’yoriy o‘tkazuvchanligini piyoda kommunikatsiyasi turiga qarab beradi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Piyodalar yo‘lkasi bitta harakat yo‘lakchasining me’yoriy o‘tkazuvchanligi",
+   "head": [
+    "Piyoda kommunikatsiyasi elementi",
+    "Bitta yo‘lakcha o‘tkazuvchanligi, kishi/soat"
+   ],
+   "rows": [
+    [
+     "Qizil chiziq bo‘ylab do‘konlar bo‘lganda",
+     "700"
+    ],
+    [
+     "Do‘konlar yashil yo‘lakcha bilan ajratilganda",
+     "700–800"
+    ],
+    [
+     "Yashil maydonlar oralig‘ida",
+     "800–1000"
+    ],
+    [
+     "Piyodalar va sayr qiluvchilar yo‘llari",
+     "600–700"
+    ],
+    [
+     "Bir sathli kesishuvdan o‘tish",
+     "1200–1700"
+    ]
+   ],
+   "src": "p|26-band, 6-ilova",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldagi farqlar mantiqan tushunarli: do‘konlar qizil chiziqqa yaqin bo‘lsa, odamlar vitrina oldida to‘xtaydi va oqim sekinlashadi, shuning uchun o‘tkazuvchanlik eng past — 700 kishi/soat; yashil maydonlar orasidagi yo‘lkada esa harakatga hech narsa xalaqit bermaydi va u 1000 kishi/soatgacha yetadi [[p|26-band, 6-ilova]]. Sayr yo‘llarida odamlar shoshilmay yuradi, shuning uchun bu yerda qiymat 600–700 kishi/soat.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Masalan, qizil chiziq bo‘ylab do‘konlar joylashgan savdo ko‘chasida tig‘iz soatda bir yo‘nalishda 2100 kishi harakatlanadi. Bitta yo‘lakcha bu sharoitda 700 kishi/soat o‘tkazadi [[p|26-band, 6-ilova]], demak 2100 / 700 = 3 ta harakat yo‘lakchasi kerak. Agar do‘konlar yashil yo‘lakcha bilan ajratilsa, o‘tkazuvchanlik 800 kishi/soatgacha oshadi va yo‘lakchalar soni kamayishi mumkin. Yo‘lkaning yakuniy kengligi 7-ilova bo‘yicha tekshiriladi [[p|28-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "7-ilovadagi qiymatlarni solishtirish ham foydali. Eng tor yo‘lkalar mahalla ichki yo‘llari va boshi berk ko‘chalarda — 2,25–2,5 m, eng kenglari esa jamoat-ishchi savdo hududlarida — 5,0–6,0 m [[p|28-band, 7-ilova]]. Bu farq piyoda oqimining zichligini aks ettiradi: mahalla ko‘chasida asosan shu yerda yashovchilar yuradi, savdo hududida esa kun bo‘yi katta oqim bo‘ladi va odamlar vitrinalar oldida to‘xtaydi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘p qavatli turar joy binolari guruhiga olib boruvchi va 3000 dan ortiq kishiga xizmat qiluvchi yo‘lkalar ShNQ 2.07.01-23 bo‘yicha loyihalanadi [[p|24-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: trotuar kengligini aniqlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Mahalliy ahamiyatdagi ko‘chada yo‘lka bir tomonda bino devoriga tutashadi, ikkinchi chetida esa yoritish ustunlari va daraxtlar qatori joylashgan. 7-ilova bo‘yicha asosiy kenglik 3,0–4,0 m [[p|28-band, 7-ilova]]; eng kichik qiymat 3,0 m olinsa, devor yonida kamida 0,5 m qo‘shiladi [[p|23-band]], ustun va daraxtlar uchun yana 0,5 m qo‘shish mumkin [[p|27-band]]. Natijada yo‘lka kengligi 3,0 + 0,5 + 0,5 = 4,0 m bo‘ladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lka uzunligi bo‘yicha qiyalik 60 ‰ bo‘lgan 300 m li uchastkada balandlik farqi 300 × 0,060 = 18 m ni tashkil etadi. Bu me’yordagi chegaraviy holat [[p|29-band]]: undan uzun qiyalik yoki undan katta qiyalik loyihalanmaydi, aks holda yo‘lka keksalar va nogironligi bo‘lgan shaxslar uchun noqulay bo‘lib qoladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Turli sathdagi piyoda o‘tish joylari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar yo‘llarida turli sathli o‘tish joylarini loyihalashda piyodalar va nogironligi bo‘lgan shaxslarning xavfsizligi, harakat qulayligi hamda transport tizimining istiqboldagi rivojlanishi hisobga olinadi [[p|31-band]]. Me’yor bunday o‘tish joylariga ruxsat etiladigan hollarni sanab o‘tadi: uzluksiz harakatli shahar magistral ko‘chalarida, harakati boshqarilmaydigan ko‘chalarda, qatnov qismi kengligi kamida 14 m bo‘lganda, piyodalar oqimi soatiga 1500 kishidan ortiq bo‘lganda hamda o‘ngga burilish boshqarilmaydigan chorrahalarda o‘ngga buriluvchi transport soatiga 300 avtomobildan ortiq bo‘lganda [[p|32-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Turli sathli piyoda o‘tish joyiga ruxsat etiladigan hollar",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 360\" width=\"820\" height=\"360\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"360\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Turli sathli piyoda o‘tish joyiga ruxsat etiladigan hollar (32-band)</text>\n<rect x=\"290\" y=\"50\" width=\"240\" height=\"50\" rx=\"10\" fill=\"#e8f0fb\" stroke=\"#0d5aa7\" stroke-width=\"2\"/><text x=\"410\" y=\"81\" font-size=\"15\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0d5aa7\">Shahar ko‘chasi</text>\n<g stroke=\"#0d5aa7\" stroke-width=\"2\"><line x1=\"410\" y1=\"100\" x2=\"410\" y2=\"125\"/><line x1=\"90\" y1=\"125\" x2=\"730\" y2=\"125\"/>\n<line x1=\"90\" y1=\"125\" x2=\"90\" y2=\"145\"/><line x1=\"250\" y1=\"125\" x2=\"250\" y2=\"145\"/><line x1=\"410\" y1=\"125\" x2=\"410\" y2=\"145\"/><line x1=\"570\" y1=\"125\" x2=\"570\" y2=\"145\"/><line x1=\"730\" y1=\"125\" x2=\"730\" y2=\"145\"/></g>\n<g font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">\n<rect x=\"20\" y=\"145\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"90\" y=\"175\">Uzluksiz</text><text x=\"90\" y=\"195\">harakatli</text><text x=\"90\" y=\"215\">magistral</text>\n<rect x=\"180\" y=\"145\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"250\" y=\"175\">Harakati</text><text x=\"250\" y=\"195\">boshqarilmaydigan</text><text x=\"250\" y=\"215\">ko‘cha</text>\n<rect x=\"340\" y=\"145\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"410\" y=\"175\">Qatnov qismi</text><text x=\"410\" y=\"200\" font-size=\"16\" font-weight=\"700\">≥ 14 m</text>\n<rect x=\"500\" y=\"145\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"570\" y=\"175\">Piyodalar oqimi</text><text x=\"570\" y=\"200\" font-size=\"16\" font-weight=\"700\">&gt; 1500 kishi/soat</text>\n<rect x=\"660\" y=\"145\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"730\" y=\"170\">O‘ngga burilish</text><text x=\"730\" y=\"190\">boshqarilmasa:</text><text x=\"730\" y=\"212\" font-size=\"15\" font-weight=\"700\">&gt; 300 avt/soat</text></g>\n<rect x=\"60\" y=\"265\" width=\"700\" height=\"70\" rx=\"10\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/>\n<text x=\"410\" y=\"292\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0e7a52\" font-weight=\"700\">Oqimdan qat’i nazar (37-band): metro va temir yo‘l uzellari, bog‘ va stadionlar,</text>\n<text x=\"410\" y=\"315\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0e7a52\" font-weight=\"700\">magistral o‘tkazuvchanligini oshirish zarur bo‘lgan va to‘qnashuv xavfi bor joylar</text>\n</svg>",
+   "src": "p|32, 37-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bundan tashqari, turli sathli o‘tish joylari piyodalar oqimidan qat’i nazar quyidagi joylarda qurilishi mumkin: metro va temir yo‘l kabi transport uzellarida; bog‘lar, stadionlar singari tashrif buyuruvchilar ko‘p bo‘ladigan va jadal harakatli ko‘chaning ikki tomonida joylashgan hududlarda; magistral yo‘lning o‘tkazuvchanligini oshirish zarur bo‘lgan va piyoda bilan transport o‘rtasida to‘qnashuv yuzaga kelishi mumkin bo‘lgan joylarda [[p|37-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yer osti o‘tish joyining balandligi kamida 2,5 m, bo‘ylama qiyaligi 40 ‰ dan ko‘p emas, ko‘ndalang qiyaligi esa kamida 2 ‰ bo‘lishi kerak [[p|38-band]]. Yer osti o‘tish joylariga kirish va chiqish hamda ularning eng kichik kengligi ShNQ 2.07.01-23 ga muvofiq belgilanadi [[p|36-band]]. Ko‘ndalang qiyalikning eng kichik qiymati yer osti o‘tish joyida suv to‘planib qolmasligini ta’minlaydi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Turli sathli piyoda o‘tish joylarining asosiy ko‘rsatkichlari",
+   "head": [
+    "Ko‘rsatkich",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Qatnov qismi kengligi (ruxsat sharti)",
+     "≥ 14 m",
+     "[[p|32-band]]"
+    ],
+    [
+     "Piyodalar oqimi (ruxsat sharti)",
+     "> 1500 kishi/soat",
+     "[[p|32-band]]"
+    ],
+    [
+     "O‘ngga buriluvchi transport (boshqarilmaydigan chorraha)",
+     "> 300 avt/soat",
+     "[[p|32-band]]"
+    ],
+    [
+     "Yer osti o‘tish joyi balandligi",
+     "≥ 2,5 m",
+     "[[p|38-band]]"
+    ],
+    [
+     "Yer osti o‘tish joyi bo‘ylama qiyaligi",
+     "≤ 40 ‰",
+     "[[p|38-band]]"
+    ],
+    [
+     "Yer osti o‘tish joyi ko‘ndalang qiyaligi",
+     "≥ 2 ‰",
+     "[[p|38-band]]"
+    ]
+   ],
+   "src": "p|32, 38-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bir sathli va yer osti o‘tish joylarida bolalar aravachalari va nogironlar aravachalari uchun panduslar ShNQ 2.07.02-22 bo‘yicha o‘rnatiladi [[p|33-band]]. Har bir pandus ko‘tarilishining boshida kengligi pandusdan kam bo‘lmagan gorizontal maydonchalar loyihalanadi, yer osti o‘tish joyidagi pandusning umumiy kengligi ham shu me’yorga muvofiq olinadi [[p|34-band]], [[p|35-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "O‘tkazuvchanlikni oshirish va piyodalar, jumladan keksalar va aravachadagi shaxslar uchun qulaylik yaratish maqsadida harakatlanuvchi yo‘lkalar va eskalatorlar o‘rnatish mumkin; ular ikki yo‘nalishda ishlashi kerak [[p|39-band]]. Nogironligi bo‘lgan shaxslar, keksalar, aravachadagi shaxslar va bolalar aravachasi bilan yuruvchilar ko‘p foydalanadigan o‘tish joylarida liftlar o‘rnatiladi; lift yoki pandus bo‘lmasa, aravachadagi shaxslar uchun maxsus ko‘targich qurilmalari ko‘zda tutiladi [[p|40-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yer usti va yer osti piyoda o‘tish joylaridan suv QMQ 2.04.03-19 bo‘yicha yopiq turdagi tizim orqali chiqariladi; yer osti o‘tish joylarining yoritilishi ShNQ 2.04.18-22 ga, piyoda o‘tish joylarining yoritilishi esa O‘z DSt 3644:2023 ga muvofiq bo‘ladi [[p|41-band]], [[p|42-band]], [[p|47-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: turli sathli o‘tish joyi zarurligini baholash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi kengligi 21 m bo‘lgan shahar ko‘chasida tig‘iz soatda 1200 kishi yo‘lni kesib o‘tadi. Piyodalar oqimi 1500 kishi/soatdan kam bo‘lsa-da, qatnov qismi kengligi 14 m dan katta bo‘lgani uchun bu holat me’yorda sanab o‘tilgan hollardan biriga kiradi va turli sathli o‘tish joyi loyihalashga ruxsat etiladi [[p|32-band]]. Agar ko‘chaning bir tomonida stadion joylashgan bo‘lsa, oqimdan qat’i nazar ham bunday o‘tish joyi qurilishi mumkin [[p|37-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Turli sathli o‘tish joyining turini tanlashda yer usti ko‘prigi va yer osti o‘tish joyining afzalliklari solishtiriladi. Har ikkala holatda ham inshoot faqat jismoniy sog‘lom piyodalarga emas, balki aravachadagi shaxslarga ham qulay bo‘lishi kerak: panduslar, liftlar yoki ko‘targichlar bo‘lmasa, o‘tish joyi aholining bir qismi uchun to‘siqqa aylanadi [[p|33-band]], [[p|40-band]]. Ko‘pincha yaxshi yoritilgan va ozoda yer osti o‘tish joyidan piyodalar ko‘proq foydalanadi, shuning uchun yoritish va suv qochirish masalalari loyihaning ajralmas qismi hisoblanadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qiyalik cheklovining amaliy ta’sirini oddiy hisob ko‘rsatadi. Yer osti o‘tish joyida bo‘ylama qiyalik 40 ‰ dan oshmasligi kerak [[p|38-band]]. Agar o‘tish joyi tubi yer sathidan 4 m pastda bo‘lsa, shu qiyalikda tushish uchun 4 / 0,040 = 100 m uzunlikdagi qiya yo‘lak kerak bo‘ladi. Bunday uzun pandusni shahar ko‘chasida joylashtirish qiyin, shuning uchun me’yor zinapoyalar bilan birga harakatlanuvchi yo‘lkalar, eskalatorlar, liftlar va maxsus ko‘targichlardan foydalanishni nazarda tutadi [[p|39-band]], [[p|40-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lning ikki tomonida ham piyoda harakati bo‘lsa, o‘tish joylari ularni bog‘laydigan qilib rejalashtiriladi [[p|25-band]]. Bu talab piyodalarning o‘tish joyini qidirib uzoq aylanib yurmasligi va qatnov qismini noqonuniy kesib o‘tmasligi uchun muhim. O‘tish joylari orasidagi masofa katta bo‘lsa, piyodalar xavfli joydan o‘tishga moyil bo‘ladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Piyoda ko‘priklari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Piyoda ko‘prigining ko‘ndalang kesimini loyihalashda istiqboldagi hajmni ham hisobga olgan holda asosiy piyoda oqimi, har ikki tomonda to‘xtab turgan piyodalar uchun 0,8–1,2 m kenglikdagi alohida tasma va ko‘prik panjarasigacha har ikki tomonda kamida 0,5 m xavfsizlik tasmasi ko‘zda tutiladi [[p|43-band]]. Piyoda ko‘prigidagi 0,75 m kenglikdagi yo‘lakchaning o‘tkazuvchanligi soatiga 800 kishi deb olinadi [[p|44-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prikdagi piyoda yo‘lkasining kengligi kamida 3,0 m bo‘ladi; bo‘ylama qiyalik ko‘pi bilan 30 ‰, murakkab sharoitda 40 ‰ gacha, ko‘ndalang qiyalik esa 15–20 ‰ qabul qilinadi [[p|45-band]]. Ko‘priklar ostidagi gabarit va piyoda ko‘priklarining yuk ko‘tarish qobiliyati ShNQ 2.05.03-22 bo‘yicha belgilanadi [[p|46-band]], [[p|48-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Piyoda ko‘prigining ko‘ndalang kesim elementlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Piyoda ko‘prigining ko‘ndalang kesimi (43, 45-bandlar)</text>\n<line x1=\"60\" y1=\"70\" x2=\"60\" y2=\"170\" stroke=\"#556476\" stroke-width=\"5\"/><line x1=\"760\" y1=\"70\" x2=\"760\" y2=\"170\" stroke=\"#556476\" stroke-width=\"5\"/>\n<rect x=\"60\" y=\"150\" width=\"700\" height=\"20\" fill=\"#d7dee7\" stroke=\"#556476\"/>\n<rect x=\"60\" y=\"110\" width=\"70\" height=\"40\" fill=\"#fbe3c4\"/><rect x=\"130\" y=\"110\" width=\"100\" height=\"40\" fill=\"#fff5df\"/>\n<rect x=\"230\" y=\"110\" width=\"360\" height=\"40\" fill=\"#e8f0fb\"/><rect x=\"590\" y=\"110\" width=\"100\" height=\"40\" fill=\"#fff5df\"/><rect x=\"690\" y=\"110\" width=\"70\" height=\"40\" fill=\"#fbe3c4\"/>\n<g font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\"><text x=\"95\" y=\"135\">xavfsizlik</text><text x=\"180\" y=\"135\">to‘xtash</text><text x=\"410\" y=\"135\">Asosiy piyoda oqimi</text><text x=\"640\" y=\"135\">to‘xtash</text><text x=\"725\" y=\"135\">xavfsizlik</text></g>\n<g font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"95\" y=\"195\" fill=\"#9a6200\">≥ 0,5 m</text><text x=\"180\" y=\"195\" fill=\"#9a6200\">0,8–1,2 m</text><text x=\"410\" y=\"195\" fill=\"#0d5aa7\">0,75 m yo‘lakcha = 800 kishi/soat</text><text x=\"640\" y=\"195\" fill=\"#9a6200\">0,8–1,2 m</text><text x=\"725\" y=\"195\" fill=\"#9a6200\">≥ 0,5 m</text></g>\n<g font-size=\"13.5\" fill=\"#0f1c2d\"><text x=\"60\" y=\"235\">• Piyoda yo‘lkasi kengligi kamida 3,0 m (45-band)</text>\n<text x=\"60\" y=\"257\">• Bo‘ylama qiyalik ≤ 30 ‰, murakkab sharoitda ≤ 40 ‰; ko‘ndalang qiyalik 15–20 ‰ (45-band)</text>\n<text x=\"60\" y=\"279\">• Panjara — chetki tasmalar tashqarisida (43-band)</text></g>\n</svg>",
+   "src": "p|43–45-bandlar",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: piyoda ko‘prigi kengligini hisoblash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Istiqbolda ko‘prik orqali tig‘iz soatda 2400 kishi o‘tishi kutilmoqda. Bitta 0,75 m li yo‘lakcha soatiga 800 kishi o‘tkazadi [[p|44-band]], demak 2400 / 800 = 3 ta yo‘lakcha, ya’ni 3 × 0,75 = 2,25 m kerak. Biroq ko‘prikdagi piyoda yo‘lkasi kamida 3,0 m bo‘lishi lozim [[p|45-band]], shuning uchun asosiy oqim qismi 3,0 m qabul qilinadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Unga har ikki tomonda to‘xtab turgan piyodalar uchun tasma qo‘shiladi; eng kichik qiymat 0,8 m olinsa, 2 × 0,8 = 1,6 m bo‘ladi. Panjaragacha har ikki tomonda kamida 0,5 m xavfsizlik tasmasi — yana 1,0 m [[p|43-band]]. Natijada ko‘prikning foydali kengligi 3,0 + 1,6 + 1,0 = 5,6 m ni tashkil etadi. Ko‘prikdagi piyoda yo‘lkasining bo‘ylama qiyaligi esa 30 ‰ dan oshmasligi, murakkab sharoitda 40 ‰ gacha olinishi mumkin [[p|45-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "E’tibor bering: ko‘prikdagi bitta yo‘lakcha uchun olingan 800 kishi/soat [[p|44-band]] 6-ilovadagi oddiy yo‘lkalar ko‘rsatkichlari bilan bir xil tartibda — masalan, do‘konlar yashil yo‘lakcha bilan ajratilgan yo‘lka uchun 700–800 kishi/soat [[p|26-band, 6-ilova]]. Ko‘prikda piyodalar odatda to‘xtamasdan o‘tadi, ammo manzara tomosha qiluvchilar uchun alohida to‘xtash tasmalari ajratilgani [[p|43-band]] asosiy oqimning tezligini saqlab qoladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Piyoda mintaqalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Piyoda mintaqalari kun davomida katta hajmdagi piyodalarning xavfsiz va qulay harakatlanishini ta’minlashi kerak [[p|49-band]]. Ular asosiy piyoda yo‘nalishlari bo‘ylab rejalashtirilishi mumkin [[p|50-band]]. Mintaqalarni loyihalashda shahar markazidagi mavjud yo‘l tarmog‘i ichidagi bulvarlar, markazdagi maydonlar majmualari, jamoat-ishchi va savdo hududlari hamda asosiy savdo ko‘chalari hisobga olinadi [[p|51-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Piyoda mintaqasi oddiy trotuardan farqli ravishda faqat harakat uchun emas, balki dam olish, savdo va muloqot uchun ham xizmat qiladi. Shu sababli me’yor uni kun bo‘yi katta oqimni qabul qiladigan joy sifatida ko‘radi [[p|49-band]] va asosiy piyoda yo‘nalishlari bilan bog‘lashni tavsiya etadi [[p|50-band]]. Mintaqa avtomobil harakatidan ozod bo‘lgani uchun u shahar markazida xavfsiz piyoda muhitini yaratadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Mintaqaning o‘lchamlari me’yorda aniq chegaralangan: umumiy uzunligi 4 km dan oshmasligi, kengligi 10–30 m bo‘lishi, piyoda hududidan jamoat transporti bekatigacha masofa esa 400 m dan ko‘p bo‘lmasligi kerak [[p|51-band]]. Ko‘ndalang kesimda trotuarni mintaqa bilan birga loyihalashga ruxsat beriladi [[p|51-band]]. Bekatgacha bo‘lgan masofa cheklovi mintaqaning jamoat transporti bilan yaxshi bog‘langan bo‘lishini ta’minlaydi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Piyoda mintaqasining asosiy parametrlari",
+   "head": [
+    "Ko‘rsatkich",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Umumiy uzunligi",
+     "≤ 4 km",
+     "[[p|51-band]]"
+    ],
+    [
+     "Kengligi",
+     "10–30 m",
+     "[[p|51-band]]"
+    ],
+    [
+     "Bekatgacha masofa",
+     "≤ 400 m",
+     "[[p|51-band]]"
+    ],
+    [
+     "O‘rindiqlar oralig‘i",
+     "har 5–10 m",
+     "[[p|53-band]]"
+    ],
+    [
+     "Chiqindi qutilari oralig‘i",
+     "har 20–30 m",
+     "[[p|58-band]]"
+    ]
+   ],
+   "src": "p|51, 53, 58-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Mintaqa qoplamasi uchun maxsus toshlar yoki plitalardan foydalanish mumkin; nogironlar aravachasi yoki qo‘ltiqtayoq bilan harakatlanuvchilarga xalaqit beradigan sochiluvchan yoki g‘adir-budur materiallar qo‘llanmaydi; maxsus rangli belgilari bo‘lgan beton plitali qoplamalar ShNQ 2.07.02-22 bo‘yicha loyihalanadi [[p|52-band]]. Nogironligi bo‘lgan shaxslar uchun yo‘lkalar ham shu me’yorga muvofiq bo‘ladi [[p|56-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Piyoda yo‘lkasi bo‘ylab har 5–10 m da o‘rindiqlar [[p|53-band]], har 20–30 m da chiqindi qutilari joylashtiriladi [[p|58-band]]. Hududga qarab mintaqada bolalar o‘yin maydonchalari va ochiq kafelar rejalashtirilishi mumkin; yo‘lkalar, o‘yin maydonchalari va kafelar bitta sathda va bir xil qoplamada bo‘lishi mumkin [[p|54-band]], [[p|55-band]]. Piyoda mintaqalarida alohida velosiped yo‘lkalariga ruxsat berilmaydi [[p|57-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Piyoda mintaqasining rejadagi asosiy elementlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Piyoda mintaqasi: rejadagi asosiy talablar</text>\n<rect x=\"40\" y=\"70\" width=\"740\" height=\"26\" fill=\"#cfe9d9\"/><rect x=\"40\" y=\"96\" width=\"740\" height=\"90\" fill=\"#eceff3\" stroke=\"#556476\"/><rect x=\"40\" y=\"186\" width=\"740\" height=\"26\" fill=\"#cfe9d9\"/>\n<text x=\"410\" y=\"88\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0e7a52\">Ko‘kalamzor hudud (59-band)</text><text x=\"410\" y=\"204\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0e7a52\">Ko‘kalamzor hudud (59-band)</text>\n<g fill=\"#9a6200\"><rect x=\"80\" y=\"104\" width=\"14\" height=\"8\"/><rect x=\"150\" y=\"104\" width=\"14\" height=\"8\"/><rect x=\"220\" y=\"104\" width=\"14\" height=\"8\"/><rect x=\"290\" y=\"104\" width=\"14\" height=\"8\"/></g>\n<text x=\"190\" y=\"128\" font-size=\"13\" text-anchor=\"middle\" fill=\"#9a6200\">o‘rindiqlar har 5–10 m (53-band)</text>\n<g fill=\"#0d5aa7\"><circle cx=\"460\" cy=\"170\" r=\"6\"/><circle cx=\"620\" cy=\"170\" r=\"6\"/><circle cx=\"760\" cy=\"170\" r=\"6\"/></g>\n<text x=\"610\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">chiqindi qutilari har 20–30 m (58-band)</text>\n<line x1=\"800\" y1=\"96\" x2=\"800\" y2=\"186\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"805\" y=\"146\" font-size=\"13\" fill=\"#b42318\" transform=\"rotate(90 805 146)\" text-anchor=\"middle\">10–30 m</text>\n<line x1=\"40\" y1=\"232\" x2=\"780\" y2=\"232\" stroke=\"#b42318\" stroke-width=\"2\"/><text x=\"410\" y=\"252\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b42318\">Umumiy uzunligi ≤ 4 km (51-band)</text>\n<text x=\"410\" y=\"280\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">Bekatgacha ≤ 400 m (51-band) · Alohida velosiped yo‘lkasi — yo‘q (57-band)</text>\n</svg>",
+   "src": "p|51, 53, 57–59-bandlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Piyoda mintaqalarining ikki tomonida ko‘kalamzor hududlar loyihalanadi, ko‘kalamzorlashtirish esa ShNQ 2.07.01-23 bo‘yicha amalga oshiriladi [[p|59-band]], [[p|60-band]]. Piyoda mintaqalari (maydonlari) 8-ilovadagi 1 va 2-rasmlarga — mintaqalarning joylashuv sxemasi va namunaviy loyihalariga muvofiq loyihalanadi [[p|61-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: mintaqa uzunligi va jihozlar sonini baholash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shahar markazida uzunligi 1,2 km bo‘lgan savdo ko‘chasini piyoda mintaqasiga aylantirish rejalashtirilmoqda. Uzunlik 4 km dan kam bo‘lgani uchun talab bajariladi [[p|51-band]]. O‘rindiqlar orasidagi masofa eng ko‘pi bilan 10 m olinsa, bir tomonda kamida 1200 / 10 = 120 ta o‘rindiq joyi kerak bo‘ladi [[p|53-band]]; chiqindi qutilari uchun eng ko‘p oraliq 30 m olinsa, 1200 / 30 = 40 ta quti kerak [[p|58-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Piyoda hududidan jamoat transporti bekatigacha masofa 400 m dan oshmasligi kerak [[p|51-band]], demak 1,2 km uzunlikdagi ko‘chada bekatlar ko‘chaning ikki uchida va o‘rta qismida bo‘lishi maqsadga muvofiq. Ko‘cha kengligi 10–30 m oralig‘ida bo‘lishi tekshiriladi [[p|51-band]]; tor qismlarda daraxtlar va o‘rindiqlar piyodalar oqimiga xalaqit bermasligiga e’tibor beriladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lkalar, o‘yin maydonchalari va kafelarning bitta sathda va bir xil qoplamada bo‘lishiga ruxsat [[p|55-band]] mintaqani to‘siqsiz qiladi: bordyur va zinalar bo‘lmagani uchun aravachadagi shaxslar, bolalar aravachasi bilan yuruvchilar va keksalar erkin harakatlanadi. Biroq bunday yaxlit yuzada qoplama nogironlar aravachasi va qo‘ltiqtayoq uchun qulay bo‘lishi, sochiluvchan materiallar ishlatilmasligi shart [[p|52-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Atrof muhit muhofazasi",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yorning 5-bobi piyoda va velosiped infratuzilmasini loyihalashda atrof muhitni muhofaza qilish talablarini belgilaydi. Kesishmasiz halqa yo‘llarga 3000 dan ortiq aholi yashaydigan turar joy hududlari tutashgan joylarda yo‘l bo‘ylab shovqinni qaytaruvchi inshootlar rejalashtirilishi mumkin [[p|62-band]]. Transport shovqini darajasi SanQvaM 0008-20 da belgilangan chegaradan oshmasligi kerak [[p|64-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shahar yo‘llari bo‘ylab ekilgan daraxtlar piyoda va velosiped harakatini to‘smasligi lozim [[p|63-band]]. Daraxtlar, butalar va yashil maydonlarga shikast yetkazilmaydi, daraxt va butalar atrofidagi yer betonlanmaydi [[p|65-band]]. Bu talab daraxt ildizlariga suv va havo yetib borishini ta’minlaydi va yozgi issiqda piyodalar uchun soya hosil qiluvchi ko‘kalamzorlikni saqlashga xizmat qiladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Daraxtlarni joylashtirishda ikki talab birga bajariladi: velosiped yo‘lkasi tayanch va daraxtlardan ShNQ 2.07.01-23 bo‘yicha xavfsizlik masofasida bo‘lishi [[p|3-band]] va daraxtlar harakatni to‘smasligi [[p|63-band]]. Shuning uchun ko‘kalamzor tasma yo‘lkalar loyihasi bilan birga, bir vaqtda rejalashtiriladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shovqinni qaytaruvchi inshootlar haqidagi talab [[p|62-band]] kesishmasiz halqa yo‘llar bilan bog‘liq: bunday yo‘llarda transport uzluksiz va yuqori tezlikda harakatlanadi, natijada yonidagi turar joylarda shovqin darajasi oshadi. Inshoot joylashuvini tanlashda u piyoda va velosiped yo‘lkalarini to‘smasligi, ularning ko‘rinishi va yoritilishiga xalaqit bermasligi hisobga olinadi. Shovqin darajasi esa baribir sanitariya me’yori chegarasida bo‘lishi kerak [[p|64-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.06-24 ning 2-qismi shahar ko‘chasida piyoda va velosiped harakatini tashkil etishning asosiy me’yoriy talablarini belgilaydi. Bir tomonlama velosiped yo‘lkasi kengligi oqimga qarab 1,20 yoki 2,0 m, qatnov qismi bilan bir sathda bo‘lsa kamida 0,75 m ajratuvchi tasma bilan loyihalanadi; plan va profil elementlari hisobiy tezlikka qarab 1-ilovadan olinadi [[p|3-band]], [[p|6-band]], [[p|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar yo‘lkasining kengligi ko‘cha toifasiga qarab 7-ilovadan olinib, devor va to‘siqlar yonida oshiriladi, bo‘ylama qiyaligi 60 ‰ dan oshmaydi [[p|23-band]], [[p|28-band]], [[p|29-band]]. Turli sathli o‘tish joylari keng qatnov qismlarida, katta piyoda oqimida va transport uzellarida quriladi, piyoda mintaqalari esa 4 km gacha uzunlikda, 10–30 m kenglikda, bekatgacha masofa 400 m dan oshmaydigan qilib rejalashtiriladi [[p|32-band]], [[p|37-band]], [[p|51-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihachi har bir yechimni me’yorning aniq bandi bilan asoslashi, piyoda va velosipedchini himoyasiz yo‘l harakati ishtirokchisi sifatida birinchi o‘ringa qo‘yishi va nogironligi bo‘lgan shaxslar ehtiyojini unutmasligi lozim. Me’yorlar yangilanib turishini hisobga olib, loyihalashdan oldin hujjatning amaldagi tahririni lex.uz da tekshirish tavsiya etiladi.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "ShNQ 2.07.06-24 ning 2-qismi qanday masalalarni tartibga soladi va u qaysi boshqa me’yorlar bilan birga qo‘llanadi?",
+  "Me’yorga ko‘ra velosiped yo‘lkasi va piyodalar yo‘lkasi qanday ta’riflanadi?",
+  "Bir tomonlama bir tasmali velosiped yo‘lkasining kengligi velosiped oqimiga qarab qanday tanlanadi?",
+  "Velosiped yo‘lkasi qatnov qismi bilan bir sathda yoki trotuardan past joylashganda qanday ajratish talablari qo‘yiladi?",
+  "1-ilovaga ko‘ra hisobiy tezlik oshishi bilan velosiped yo‘lkasining qiyaligi va egrilik radiuslari qanday o‘zgaradi?",
+  "Velosiped pandusi va yo‘lkaning ko‘ndalang qiyaligi qanchadan oshmasligi kerak?",
+  "Ikki tomonlama ikki tasmali velosiped yo‘lining kengligi va xavfsizlik tasmalari qanday belgilanadi?",
+  "Piyoda va velosiped yo‘lkalari bir sathda birgalikda loyihalanganda ularning kengligi qanday aniqlanadi?",
+  "Qaysi joylarda velosiped yo‘lkasini joylashtirish taqiqlanadi?",
+  "Piyodalar yo‘lkasining kengligi qanday aniqlanadi va qaysi hollarda u oshiriladi?",
+  "Piyodalar yo‘lkasining bo‘ylama qiyaligi va qiyalik uzunligiga qanday cheklovlar qo‘yilgan?",
+  "Turli sathli piyoda o‘tish joylari qaysi hollarda loyihalanadi?",
+  "Yer osti piyoda o‘tish joyining balandligi va qiyaliklari qanday bo‘lishi kerak?",
+  "Piyoda ko‘prigining ko‘ndalang kesimi qanday elementlardan iborat va yo‘lka kengligi qancha bo‘ladi?",
+  "Piyoda mintaqasining uzunligi, kengligi va jihozlanishiga qanday talablar qo‘yiladi?"
+ ]
+}

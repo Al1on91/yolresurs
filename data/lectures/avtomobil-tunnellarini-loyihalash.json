@@ -1,0 +1,916 @@
+{
+ "id": "avtomobil-tunnellarini-loyihalash",
+ "title": "Avtomobil tunnellarini loyihalash: qoplama, shamollatish, yoritish va xavfsizlik",
+ "subject": "Sun’iy inshootlarni loyihalash",
+ "date": "2026-12-04",
+ "checked": "2026-12-04",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "avtomobil tunneli",
+  "tunnel qoplamasi",
+  "tunnelni shamollatish",
+  "tunnelni yoritish",
+  "xavfsizlik yo‘lagi",
+  "yong‘inga qarshi himoya",
+  "ShNQ 2.05.05-24"
+ ],
+ "src": {
+  "t": {
+   "s": "ShNQ 2.05.05-24",
+   "t": "ShNQ 2.05.05-24 «Temir yo‘l va avtomobil yo‘llari tunnellari» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 17-oktabrdagi 01/2-73-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7179741",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Tog‘li hududlardan o‘tadigan avtomobil yo‘llarida tunnel ko‘pincha yagona oqilona yechim bo‘lib qoladi: u yo‘lni qisqartiradi, xavfli qiyaliklar va ko‘chki zonalarini chetlab o‘tishga imkon beradi, yo‘lni qishki qor uyumlari va tosh qulashidan himoya qiladi. Shu bilan birga tunnel — yopiq makon. Unda havo almashinuvi, yorug‘lik, suv va yong‘in bilan bog‘liq muammolar ochiq yo‘lga qaraganda ancha keskin namoyon bo‘ladi, avariya yuz berganda esa odamlarni evakuatsiya qilish murakkablashadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekistonda temir yo‘l va avtomobil yo‘llari tunnellarini loyihalash amaldagi **ShNQ 2.05.05-24 «Temir yo‘l va avtomobil yo‘llari tunnellari»** shaharsozlik normalari va qoidalari bilan tartibga solinadi. Hujjat Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 17-oktabrdagi 01/2-73-son buyrug‘i bilan tasdiqlangan. Ushbu ma’ruzada me’yorning avtomobil tunnellariga taalluqli qismlari ko‘rib chiqiladi: reja va bo‘ylama profil, qoplama (obdelka) konstruksiyasi va materiallari, xavfsizlik inshootlari, suvni chetlatish, shamollatish, yoritish, yong‘inga qarshi himoya hamda atrof-muhitni muhofaza qilish.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga avtomobil tunnelini loyihalashning me’yoriy talablarini tizimli tushuntirish va har bir loyiha yechimini me’yorning aniq bandi bilan asoslash ko‘nikmasini shakllantirishdir. Barcha raqamli qiymatlar hujjatning tegishli bandi ko‘rsatilgan holda keltiriladi.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Me’yoriy asos va umumiy talablar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.05-24 yangi quriladigan, qayta quriladigan va mukammal ta’mirlanadigan tunnellarni loyihalashda qo‘llanadi. Avtomobil yo‘llari uchun u hisobiy tezligi 150 km/soatgacha bo‘lgan tunnellarga, temir yo‘llar uchun esa izi 1520 mm, hisobiy tezligi 200 km/soatgacha bo‘lgan tunnellarga tatbiq etiladi. Ochiq usulda quriladigan, suv osti tunnellari hamda yirik ko‘chkilar hududidagi tog‘ tunnellari me’yor qamroviga kirmaydi [[t|qo‘llanish sohasi]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor bir qator asosiy tushunchalarni belgilaydi [[t|2-band]]. **Avtomobil yo‘li tunneli** — avtotransport harakati uchun mo‘ljallangan uzun yer osti inshooti. **Tunnel portali** — tunnelning me’moriy jihatdan bezatilgan kirish yoki chiqish qismi. **Rampa** — avtomobillarni yer ustidagi qatnov qismidan tunnelga va aksincha o‘tkazuvchi inshoot. Shuningdek, **yo‘l-transport hodisasi** tushunchasi ham ta’riflangan: transport vositasi harakati vaqtida odamlar halok bo‘lgan yoki jarohatlangan, transport vositalari, inshootlar, yuk yoki boshqa mol-mulk shikastlangan voqea.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tunnellarni loyihalash va qurishda geologik, iqlim, muzlash, grunt va boshqa mahalliy sharoitlar, shuningdek inshootning atrof-muhitga ta’siri hisobga olinadi [[t|3-band]]. Tunnelni joylashtirish variantlari solishtirilganda uning rejadagi va kesimdagi o‘rni, tunnellar soni, o‘lchamlari, qoplama turi, yer osti suvlari va daydi toklardan himoya usullari o‘rganiladi [[t|5-band]]. Tunnel nazoratsiz yer osti suvlari kirib kelishidan himoyalangan va suvni chiqarib yuborish qurilmalariga ega bo‘lishi shart [[t|6-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yor tunnel elementlarining **hisobiy xizmat muddatlarini** ham belgilaydi: qoplama uchun — 120 yil, mukammal ta’mirlar oralig‘i — 50 yil, pardozlash ishlari oralig‘i — 30 yil [[t|4-band]]. Bu raqamlar tunnelning juda uzoq muddatga mo‘ljallanishini ko‘rsatadi: bugun qabul qilingan yechimlar bir necha avlod foydalanadigan inshootni belgilaydi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil tunnelining hisobiy xizmat muddatlari",
+   "head": [
+    "Element yoki ish turi",
+    "Muddat, yil"
+   ],
+   "rows": [
+    [
+     "Qoplama (obdelka)",
+     "120"
+    ],
+    [
+     "Mukammal ta’mirlar oralig‘i",
+     "50"
+    ],
+    [
+     "Pardozlash ishlari oralig‘i",
+     "30"
+    ]
+   ],
+   "src": "t|4-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor quyidagi boblardan iborat: havolalar, atamalar, umumiy qoidalar, ko‘ndalang kesim, profil va reja, qurilish konstruksiyalari va materiallar, doimiy qurilmalar (yo‘l qoplamasi, suv chetlatish, shamollatish), yong‘inga qarshi himoya va atrof-muhitni muhofaza qilish. Ilovalarda yuklar bo‘yicha ishonchlilik va birikma koeffitsiyentlari hamda temir-beton konstruksiyalarning yoriqbardoshligiga oid talablar berilgan [[t|46-band]], [[t|48-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tunnel loyihasi bir vaqtning o‘zida bir nechta muhandislik fanlarini birlashtiradi: geotexnika va konstruksiyalar hisobi qoplamani, aerodinamika va sanitariya talablari shamollatishni, yorug‘lik texnikasi yoritishni, gidravlika esa suv chetlatish va yong‘inga qarshi suv ta’minotini belgilaydi. Shuning uchun loyiha bo‘limlari bir-biri bilan muvofiqlashtirilishi muhim: masalan, tunnel uzunligi bir vaqtda xavfsizlik yo‘lagi, yong‘in signalizatsiyasi, yoritish va shamollatish talablarini o‘zgartiradi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tunnelning rejasi va bo‘ylama profili",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil tunneli ko‘ndalang kesimining o‘lchamlari va gabaritlari yo‘l toifasi va tunnel uzunligiga qarab belgilanadi hamda transport vositalarining o‘lchamlariga mos bo‘lishi kerak [[t|16-band]]. Tunnelning rejadagi joylashuvi yo‘l toifasi uchun belgilangan hisobiy tezlikka mos keladi; egrilikning eng kichik radiusi 250 m, istisno holatlarda esa 150 m qabul qilinadi [[t|19-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 300 m gacha bo‘lgan avtomobil tunnellari bir nishabli, undan uzunlari esa bir yoki ikki nishabli bo‘ladi [[t|17-band]]. Bo‘ylama nishabning eng kichik va eng katta chegaralari me’yorda belgilangan: eng kichik chegara suvning o‘zi oqib ketishini ta’minlaydi, eng kattasi esa harakat xavfsizligi va shamollatish sharoitini cheklaydi [[t|17-band]]. Murakkab joy va geologik sharoitlardagi uzunligi 500 m gacha bo‘lgan tog‘ tunnellarida, shuningdek suv osti tunnellarining rampa va qirg‘oq qismlarida bo‘ylama nishabni oshirishga yo‘l qo‘yiladi [[t|18-band]]. Nishabning aniq qiymatlari va birligi hujjatning rasmiy matnidagi 17- va 18-bandlardan olinadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Eng kichik nishabning belgilanishi suv chetlatish bilan bog‘liq: tunneldagi yer osti suvlari va yuvish suvlari nishab bo‘ylab portal tomonga oqib ketishi kerak. Profil bir nishabli bo‘lsa, yuqori portal tomonidan suvni tashqariga chiqaradigan ariq ko‘zda tutiladi [[t|57-band]]. Eng katta nishab cheklovi esa yuk avtomobillarining ko‘tarilishdagi tezligi pasayishi va chiqindi gazlar ko‘payishining oldini olishga xizmat qiladi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil tunnellarining reja va profil parametrlari",
+   "head": [
+    "Parametr",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Egrilikning eng kichik radiusi",
+     "250 m (istisno holatda 150 m)",
+     "[[t|19-band]]"
+    ],
+    [
+     "300 m gacha tunnel profili",
+     "bir nishabli",
+     "[[t|17-band]]"
+    ],
+    [
+     "300 m dan uzun tunnel profili",
+     "bir yoki ikki nishabli",
+     "[[t|17-band]]"
+    ]
+   ],
+   "src": "t|17–19-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Portal toshqin bosishi mumkin bo‘lgan hududda joylashsa, uning chiqish tarnovi suvning eng yuqori sathidan kamida 1,5 m baland bo‘lishi kerak; bunda tiqilish, muz to‘planishi yoki to‘lqin ko‘tarilishining 1:300 (0,33 foiz) ehtimoli hisobga olinadi [[t|20-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Hisobiy tezligi 80 km/soatdan yuqori bo‘lgan, uzunligi 100 m dan ortiq avtomobil tunnellarida uzunligi kamida 20 m bo‘lgan, ko‘ndalang kesim yuzasi kamida 40 foizga kattalashtirilgan kirish qismi bo‘lishi kerak [[t|22-band]]. Bunday kengaytirilgan kirish haydovchining yorug‘ muhitdan qorong‘i tunnelga o‘tishini yengillashtiradi.",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: kirish qismini aniqlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "II toifali yo‘lda hisobiy tezligi 100 km/soat bo‘lgan, uzunligi 650 m tunnel loyihalanmoqda. Tezlik 80 km/soatdan yuqori va uzunlik 100 m dan ortiq bo‘lgani uchun portal oldida kirish qismi talab etiladi. Uning uzunligi kamida 20 m, ko‘ndalang kesim yuzasi esa asosiy kesimdan kamida 40 foiz katta olinadi [[t|22-band]]. Asosiy kesim yuzasi, masalan, 60 m² bo‘lsa, kirish qismining yuzasi kamida 60 × 1,4 = 84 m² bo‘ladi. Tunnel uzunligi 300 m dan oshgani uchun profilni bir yoki ikki nishabli qilish mumkin [[t|17-band]]; reja egriligining radiusi esa kamida 250 m qabul qilinadi [[t|19-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tunnel trassasini tanlashda reja va profil talablari bir-biri bilan bog‘liq holda ko‘rib chiqiladi. Egri chiziqli tunnelda ko‘rinish yomonlashadi, shuning uchun me’yor egri tunnellar uchun yoritish talablarini qisqaroq uzunlikdan boshlab qo‘yadi (bu haqda yoritish bo‘limida). Tunnel portallari, portal devorlari va tirgak devorlarining old yuzalari qoramtir materiallar bilan qoplanadi [[t|12-band]] — bu kunduzi kirish qismidagi yorug‘lik farqini kamaytiradi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tunnel qoplamasi: konstruksiya va materiallar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tunnel butun yuzasi bo‘ylab gruntga zich yopishgan doimiy yuk ko‘taruvchi yoki to‘suvchi qoplamaga ega bo‘lishi kerak. Avariya yo‘laklarining kirish joylari va portallar mustahkamlanadi, portallarda tosh qulashidan himoya to‘siqlari va me’moriy bezak ko‘zda tutiladi [[t|21-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qoplama, yo‘laklar, portallar, tirgak devorlar va ichki konstruksiyalar materiallari mustahkamlik, sovuqqa chidamlilik, ichki va tashqi agressiv muhitga bardoshlilik, yong‘inbardoshlilikni ta’minlashi va oddiy foydalanish hamda avariya haroratlarida zaharli moddalar chiqarmasligi lozim [[t|24-band]]. Suvga to‘yingan gruntlarda quriladigan qoplama qismlari suv o‘tkazmaydigan materiallardan bajariladi va namlikdan himoyalanadi; gidroizolyatsiya qoplamada loyiha yo‘l qo‘ygan yoriq va deformatsiyalar paydo bo‘lganda ham ishdan chiqmasligi kerak [[t|25-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yor qoplama turlariga qarab betonning siqilishdagi mustahkamligi bo‘yicha eng kichik sinflarini belgilaydi [[t|26-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Qoplama betonining eng kichik sinflari",
+   "head": [
+    "Konstruksiya",
+    "Beton sinfi"
+   ],
+   "rows": [
+    [
+     "Yig‘ma temir-beton qoplamalar",
+     "B30"
+    ],
+    [
+     "Yaxlit beton qoplamalar, portallar, ichki temir-beton konstruksiyalar",
+     "B15"
+    ],
+    [
+     "Yaxlit temir-beton, beton va yaxlit preslangan qoplamalar",
+     "B25"
+    ],
+    [
+     "Sachratma-beton qoplamalar",
+     "B25"
+    ]
+   ],
+   "src": "t|26-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qoplama va portal elementlarining qalinligi hisob bilan aniqlanadi, ammo me’yorda belgilangan eng kichik qiymatlardan kam bo‘lmasligi kerak [[t|27-band]]. Masalan, yaxlit beton va temir-beton qoplamalarning devor va gumbazlari uchun eng kichik qalinlik 200 mm, sachratma-beton yuk ko‘taruvchi qoplama uchun 100 mm.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Qoplama va portal elementlarining eng kichik qalinligi",
+   "head": [
+    "Element",
+    "Eng kichik qalinlik, mm"
+   ],
+   "rows": [
+    [
+     "Yaxlit beton va temir-beton qoplama devori va gumbazi",
+     "200"
+    ],
+    [
+     "Shunday elementlar — bo‘rtib chiqqan qoyali gruntda",
+     "100"
+    ],
+    [
+     "Yig‘ma temir-beton qoplama bloklari",
+     "200"
+    ],
+    [
+     "Yig‘ma temir-beton qoplama qirralari",
+     "100"
+    ],
+    [
+     "Yaxlit portal devori: beton / xarsangtosh / temir-beton",
+     "300 / 500 / 150"
+    ],
+    [
+     "Sachratma-beton: himoya-pardoz qatlami / yuk ko‘taruvchi",
+     "50 / 100"
+    ]
+   ],
+   "src": "t|27-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ishchi armatura ustidagi betonning himoya qatlami qoplama qalinligiga bog‘liq: qalinlik 100 mm gacha bo‘lsa — 10 mm, 101–200 mm da — 20 mm, 201–500 mm da — 30 mm, 500 mm dan ortiq bo‘lsa — 40 mm; sachratma-beton qoplamalarda 100 mm dan kichik qalinlikda 15 mm, 101 mm va undan qalinlikda 20 mm [[t|28-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tunnelning asosiy konstruksiyalari — qoplama va ichki konstruksiyalar, to‘siq devorlar, shamollatish xonalari va yo‘laklar, o‘zi yopiladigan yong‘inga qarshi eshik va lyuklar, zinapoya maydonchalari va marshlari uchun minimal yong‘inbardoshlik chegaralari alohida-alohida belgilangan [[t|29-band]]. Bunda eng yuqori talab yuk ko‘taruvchi qoplama va ichki konstruksiyalarga qo‘yiladi [[t|29-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qoplama, uning metall himoyasi, qo‘yilma detallar va mahkamlagichlar korroziyadan himoyalanadi [[t|30-band]]. Seysmik hududlarda beton va temir-beton qoplamalarda antiseysmik choklar quriladi; choklar orasidagi eng kichik masofa yaxlit beton qoplamada 20 m, yaxlit temir-beton qoplamada 40 m, yig‘ma temir-beton qoplamada 60 m [[t|32-band]]. Seysmikligi 7 ball va undan yuqori hududlarda qoplama konstruksiyasi seysmik qurilish me’yorlariga muvofiq bajariladi [[t|33-band]], tektonik yoriqlar yoki mustahkamligi turlicha gruntlarni kesib o‘tgan joylarda esa inshootni ajratuvchi deformatsiya choklari ko‘zda tutiladi [[t|34-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Antiseysmik choklar orasidagi eng kichik masofa",
+   "head": [
+    "Qoplama turi",
+    "Masofa, m"
+   ],
+   "rows": [
+    [
+     "Yaxlit beton",
+     "20"
+    ],
+    [
+     "Yaxlit temir-beton",
+     "40"
+    ],
+    [
+     "Yig‘ma temir-beton",
+     "60"
+    ]
+   ],
+   "src": "t|32-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston hududining katta qismi seysmik faol ekanini hisobga olsak, bu talablar avtomobil tunnellari uchun alohida ahamiyatga ega. Antiseysmik choklar qoplamani alohida bo‘laklarga ajratadi va zilzila to‘lqini o‘tganda yoriqlarning tartibsiz tarqalishiga yo‘l qo‘ymaydi; choklarning gidroizolyatsiyasi esa yer osti suvlari kirishini to‘sadi [[t|25-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qoplamani hisoblash asoslari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qoplama va ichki konstruksiyalarning hisobiy sxemalari foydalanish sharoiti va qurilish texnologiyasini aks ettirishi, konstruksiya elementlarining atrofdagi grunt bilan o‘zaro ta’sirini hisobga olishi hamda qurilish va foydalanish davridagi yuk va ta’sirlarning eng noqulay birikmalarini qamrab olishi kerak [[t|35-band]]. Bunda doimiy, uzoq muddatli va qisqa muddatli yuklarning asosiy birikmasi hamda ularga bitta maxsus yuk qo‘shilgan maxsus birikma ko‘rib chiqiladi [[t|35-band]].",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**doimiy yuklar** — tog‘ jinsi va gidrostatik bosim, inshootning xususiy og‘irligi, oldindan zo‘riqtirish kuchlari, to‘kilgan grunt [[t|38-band]];",
+    "**uzoq muddatli yuklar** — statsionar uskunalar og‘irligi, havo harorati ta’siri, muzlash, betonning kirishishi va siljuvchanligi [[t|39-band]];",
+    "**qisqa muddatli yuklar** — qurilish jarayonidagi ta’sirlar, shuningdek foydalanish davrida tunnel ichida va ustida harakatlanadigan transport yuklari [[t|40-band]];",
+    "**maxsus yuklar** — seysmik va portlash ta’sirlari, grunt tuzilishi o‘zgarishidan deformatsiyalar, xavfli geologik jarayonlar [[t|41-band]]."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qoplama konstruksiyalari chegaraviy holatlar usulida hisoblanadi [[t|43-band]]. Birinchi guruh chegaraviy holatlari — yuk ko‘taruvchi elementlarning buzilishi, shakl va holat ustuvorligini yo‘qotish, gidroizolyatsiyasiz nam gruntdagi qoplamalarda foydalanishni to‘xtatadigan yoriqlar paydo bo‘lishi; ikkinchi guruh — chegaraviy deformatsiyalar va yoriqlarning chegaraviy ochilishi. Birinchi guruh bo‘yicha hisob barcha konstruksiyalar uchun majburiy [[t|44-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Beton va temir-beton kesimlarning mustahkamligi ish sharoiti koeffitsiyentlarini hisobga olib tekshiriladi: yaxlit qoplamaning qabul qilingan modeli haqiqiy sharoitdan chetlanishi, yig‘ma qoplama choklari ishining loyihadan farqi va gidroizolyatsiyasiz nam joylardagi beton mustahkamligining pasayishi uchun 0,9; gruntga siqib o‘rnatilgan qoplamalarda zo‘riqishning saqlanishi uchun 1,2 [[t|49-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yuklarning normativ qiymatlari tunnel chuqurligi, hududning tektonik tuzilishi (asosan darzlanganligi), gruntning fizik-mexanik xossalari, namligi va qurilish usuliga qarab belgilanadi; o‘xshash muhandislik-geologik sharoitlarda qurilgan tunnellar tajribasidan foydalaniladi [[t|42-band]]. Gruntning mustahkamlik va deformatsiya tavsiflari muhandislik-geologik qidiruvlar, dala va laboratoriya tadqiqotlari asosida aniqlanadi [[t|47-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xavfsizlik inshootlari: yo‘laklar, bo‘lmalar va to‘xtash joylari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil tunnelida avariya yoki yong‘in yuz berganda odamlarning tez va xavfsiz chiqib ketishi loyihaning eng muhim talabidir. Uzunligi 100 m dan ortiq temir yo‘l va avtomobil tunnellarida evakuatsiya, qidiruv-qutqaruv, transport, shamollatish, yer osti suvlarini chetlatish va kabellarni o‘tkazish uchun **xavfsizlik yo‘laklari** quriladi [[t|7-band]]. Tunnel va xavfsizlik yo‘lagi yoki parallel tunnellar orasida 300 m dan oshmagan masofada tutashtiruvchi sun’iy bo‘shliqlar joylashtiriladi [[t|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tunnelda favqulodda holatlar uchun xavfsizlik ashyolari, jihozlar va asboblar saqlanadigan **bo‘lmalar** (nishalar) va **shkaflar** ko‘zda tutiladi [[t|9-band]]. Bo‘lmalar tunnelning ikki tomonida shaxmat tartibida har 300 m da joylashtiriladi; uzunligi 300–400 m tunnelda o‘rtada bitta, 400–600 m tunnelda ikkita bo‘lma quriladi. Bo‘lmalar orasida, har 60 m da, shaxmat tartibida shkaflar joylashtiriladi [[t|10-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 1000 m dan ortiq avtomobil tunnellarida avtomobillarning qisqa muddatli to‘xtashi uchun har 500 m da kengaytirilgan joylar quriladi. Ularga kirish asosiy qatnov qismidan bo‘ladi, uzunligi kamida 50 m, kengligi esa kamida bitta harakat tasmasi kengligiga teng olinadi [[t|11-band]]. Bunday joylarda buzilgan avtomobil harakatni to‘smasdan to‘xtab turishi mumkin.",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Avtomobil tunnelidagi xavfsizlik elementlarining joylashuv sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 360\" width=\"820\" height=\"360\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"360\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Uzunligi 1000 m dan ortiq avtomobil tunneli (rejada, sxematik)</text>\n<rect x=\"40\" y=\"120\" width=\"740\" height=\"90\" fill=\"#d7dee7\" stroke=\"#556476\" stroke-width=\"2\"/>\n<line x1=\"40\" y1=\"165\" x2=\"780\" y2=\"165\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"14 10\"/>\n<rect x=\"430\" y=\"210\" width=\"120\" height=\"26\" fill=\"#cfe9d9\" stroke=\"#0e7a52\" stroke-width=\"2\"/>\n<text x=\"490\" y=\"228\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0e7a52\">to‘xtash joyi</text>\n<g fill=\"#0d5aa7\"><rect x=\"150\" y=\"104\" width=\"22\" height=\"16\"/><rect x=\"390\" y=\"210\" width=\"22\" height=\"16\"/><rect x=\"630\" y=\"104\" width=\"22\" height=\"16\"/></g>\n<g fill=\"#9a6200\"><rect x=\"198\" y=\"112\" width=\"8\" height=\"8\"/><rect x=\"246\" y=\"210\" width=\"8\" height=\"8\"/><rect x=\"294\" y=\"112\" width=\"8\" height=\"8\"/><rect x=\"342\" y=\"210\" width=\"8\" height=\"8\"/></g>\n<rect x=\"40\" y=\"62\" width=\"740\" height=\"26\" fill=\"#f1f4f8\" stroke=\"#556476\"/>\n<text x=\"410\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">xavfsizlik yo‘lagi (tunnel uzunligi 100 m dan ortiq bo‘lganda)</text>\n<line x1=\"250\" y1=\"88\" x2=\"250\" y2=\"120\" stroke=\"#b42318\" stroke-width=\"6\"/><line x1=\"550\" y1=\"88\" x2=\"550\" y2=\"120\" stroke=\"#b42318\" stroke-width=\"6\"/>\n<g font-size=\"13.5\" fill=\"#0f1c2d\">\n<text x=\"40\" y=\"272\"><tspan fill=\"#0d5aa7\" font-weight=\"700\">■</tspan> bo‘lmalar — har 300 m da, ikki tomonda shaxmat tartibida</text>\n<text x=\"40\" y=\"294\"><tspan fill=\"#9a6200\" font-weight=\"700\">■</tspan> shkaflar — bo‘lmalar orasida har 60 m da</text>\n<text x=\"40\" y=\"316\"><tspan fill=\"#b42318\" font-weight=\"700\">▮</tspan> tutashtiruvchi bo‘shliqlar — oralig‘i 300 m dan oshmaydi</text>\n<text x=\"40\" y=\"338\"><tspan fill=\"#0e7a52\" font-weight=\"700\">■</tspan> to‘xtash joylari — har 500 m da, uzunligi ≥ 50 m, kengligi ≥ 1 tasma</text>\n</g>\n<text x=\"20\" y=\"170\" font-size=\"13\" fill=\"#556476\">portal</text><text x=\"785\" y=\"170\" font-size=\"13\" fill=\"#556476\">→</text>\n</svg>",
+   "src": "t|7, 8, 10, 11-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bo‘lma va nishalarning o‘lchamlari me’yorning 1-jadvalida berilgan qiymatlardan kam bo‘lmasligi kerak; avtomobil tunnellarida ularning pol sathi xizmat yo‘lkasi sathi bilan bir xil olinadi [[t|23-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil tunnellaridagi bo‘lma va nishalarning eng kichik o‘lchamlari",
+   "head": [
+    "Element",
+    "Kengligi, mm",
+    "Balandligi, mm",
+    "Chuqurligi, mm"
+   ],
+   "rows": [
+    [
+     "Bo‘lma (avtomobil tunneli)",
+     "2000",
+     "2500",
+     "2000"
+    ],
+    [
+     "Nisha (avtomobil tunneli)",
+     "2000",
+     "2500",
+     "500"
+    ]
+   ],
+   "src": "t|23-band, 1-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Haydovchining tunnelga kirishdagi moslashuvi va yo‘nalishni yaxshi ko‘rishi uchun ham talablar qo‘yilgan. Avtomobil tunnellarida portaldan kamida 100 m masofagacha yoritilgan asfaltbeton qoplama bo‘lishi, xizmat yo‘lkasi sathidan 1–2 m balandlikdagi devor sirti oq rangga bo‘yalishi, bo‘lma va nishalarning tashqi burchaklari yorug‘lanuvchi bo‘yoq bilan belgilanishi kerak [[t|12-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tunnel portallarida III sinf nivelirlash reperlari o‘rnatiladi [[t|53-band]]; ular foydalanish davrida qoplama va yo‘l qoplamasining cho‘kishini kuzatish uchun asos bo‘ladi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: xavfsizlik elementlari sonini aniqlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 1800 m bo‘lgan avtomobil tunneli loyihalanmoqda. Tunnel 100 m dan uzun, shuning uchun xavfsizlik yo‘lagi talab etiladi [[t|7-band]]; tunnel va yo‘lak orasidagi tutashtiruvchi bo‘shliqlar oralig‘i 300 m dan oshmasligi kerak, ya’ni 1800 / 300 = 6 oraliq va kamida 5 ta oraliq tutashma hosil bo‘ladi [[t|8-band]]. Bo‘lmalar har 300 m da shaxmat tartibida [[t|10-band]], to‘xtash joylari esa tunnel 1000 m dan uzun bo‘lgani uchun har 500 m da — 1800 / 500 ≈ 3,6, ya’ni oraliqda 3 ta to‘xtash joyi, har biri kamida 50 m uzunlikda quriladi [[t|11-band]]. Bo‘lmalar orasidagi shkaflar har 60 m da joylashadi [[t|10-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bu misol shuni ko‘rsatadiki, tunnel uzunligi xavfsizlik talablarining asosiy mezoni: 100 m dan oshganda yo‘lak, 300 m dan oshganda yong‘inga qarshi himoya va avtomatik signalizatsiya, 1000 m dan oshganda to‘xtash joylari, 2500 m dan oshganda esa doimiy yong‘inga qarshi suv quvuri talab etiladi [[t|7-band]], [[t|11-band]], [[t|79-band]], [[t|80-band]], [[t|84-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Tunnel uzunligiga qarab qo‘yiladigan asosiy talablar",
+   "head": [
+    "Tunnel uzunligi",
+    "Talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "100 m dan ortiq",
+     "xavfsizlik yo‘lagi",
+     "[[t|7-band]]"
+    ],
+    [
+     "300 m dan ortiq",
+     "yong‘inga qarshi himoya, avtomatik yong‘in signalizatsiyasi",
+     "[[t|79-band]], [[t|84-band]]"
+    ],
+    [
+     "1000 m dan ortiq (avtomobil)",
+     "har 500 m da to‘xtash joylari",
+     "[[t|11-band]]"
+    ],
+    [
+     "2500 m dan ortiq",
+     "doimiy yong‘inga qarshi suv quvuri va suv zaxirasi",
+     "[[t|80-band]]"
+    ]
+   ],
+   "src": "t|7, 11, 79, 80, 84-bandlar",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Suvni chetlatish qurilmalari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tunnelga yer osti suvlari sizib kirishi va tunnelni yuvishda hosil bo‘ladigan suvlar qatnov qismida to‘planmasligi kerak. Portal tomonga nishabli tunnellarda va xavfsizlik yo‘laklarida bu suvlar kollektorlar yoki yopiq tarnovlar orqali chiqarilib, joyning past qismlariga oqiziladi [[t|54-band]]. Kollektor va tarnovlarda davriy tozalash uchun qulay bo‘lgan quduqlar yoki tindirgichlar bir-biridan 20 m dan oshmagan masofada joylashtiriladi [[t|55-band]]. Suffoziyaga moyil gruntlarda yer osti suvini drenaj qilishga yo‘l qo‘yilmaydi [[t|55-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tarnov yoki kollektor tubining eng kichik nishabi me’yorda belgilangan, tarnov va tindirgichlardagi hisobiy suv sathi esa yo‘l qoplamasi asosidan pastda joylashadi [[t|56-band]]. Bosimli suv quvurlari, ariqlar va suv yig‘ish inshootlari suv muzlamaydigan va qatnov qismi hamda devorlarda muz qatlami hosil bo‘lmaydigan qilib loyihalanadi; ular sovuqdan himoyalanadi va isitiladi [[t|60-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yorda nazarda tutilgan hollarda suv yig‘ish qurilmalari alohida xonalarda joylashtiriladi, suvni chiqarish qurilmalari esa rampaning pastki qismida o‘rnatiladi [[t|59-band]]. Tog‘ tunnellari portallari atrofidagi yer yuzasi yer osti suvini to‘plamaydigan grunt bilan to‘ldiriladi, zarur bo‘lsa ariqlar tarmog‘i loyihalanadi [[t|58-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Suv chetlatish tizimining ishonchliligi bevosita harakat xavfsizligiga ta’sir qiladi: qatnov qismidagi suv qishda muzga aylanadi, yozda esa avtomobil g‘ildiraklarining qoplama bilan tishlashishini kamaytiradi. Shu sababli tindirgichlarning oralig‘i va tarnov nishabi kabi parametrlar ekspluatatsiya davrida tozalash ishlarini ham hisobga olib belgilanadi [[t|55-band]], [[t|56-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tunnelni shamollatish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil dvigatellari chiqaradigan gazlar yopiq tunnelda tez to‘planadi, shuning uchun shamollatish avtomobil tunnelining hayotiy muhim tizimi hisoblanadi. Me’yor shamollatish uchta ish tartibini ta’minlashini talab qiladi [[t|61-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**A — me’yoriy tartib:** harakat jadalligi eng yuqori bo‘lgan soatlarda ruxsat etilgan eng katta tezlikda to‘xtovsiz harakat;",
+    "**B — sekinlashgan tartib:** 20 km/soatdan kam tezlikda to‘xtovsiz harakat;",
+    "**V — tirbandlik tartibi:** avtomobillarning dvigateli ishlab turgan holda 15 min gacha to‘xtab turishi."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "«A» tartibda tunnel transport qismi havosidagi uglerod oksidi miqdori me’yorning 3-jadvalidagi qiymatlardan oshmasligi kerak. «B» va «V» tartiblarida chegaraviy qiymatlar quyidagicha: uglerod oksidi — 200 mg/m³, azot oksidlari — 5 mg/m³, qurum — 4 mg/m³ [[t|62-band]]. 3-jadvalda yo‘l qo‘yiladigan uglerod oksidi konsentratsiyasi transport vositalarining tunnelda bo‘lish vaqtiga bog‘liq holda berilgan: vaqt qancha uzoq bo‘lsa, chegara shuncha past.",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Avtomobil tunnelini shamollatishning ish tartiblari va chegaraviy qiymatlar",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 330\" width=\"820\" height=\"330\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"330\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Shamollatishning hisobiy ish tartiblari</text>\n<rect x=\"30\" y=\"50\" width=\"240\" height=\"170\" rx=\"10\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/>\n<text x=\"150\" y=\"80\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0e7a52\">«A» — me’yoriy</text>\n<text x=\"150\" y=\"110\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">eng katta ruxsat etilgan</text><text x=\"150\" y=\"130\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">tezlikda to‘xtovsiz harakat</text>\n<text x=\"150\" y=\"170\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">CO — 3-jadval bo‘yicha</text>\n<rect x=\"290\" y=\"50\" width=\"240\" height=\"170\" rx=\"10\" fill=\"#fff5df\" stroke=\"#9a6200\"/>\n<text x=\"410\" y=\"80\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#9a6200\">«B» — sekinlashgan</text>\n<text x=\"410\" y=\"110\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">tezlik 20 km/soatdan kam,</text><text x=\"410\" y=\"130\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">to‘xtovsiz harakat</text>\n<rect x=\"550\" y=\"50\" width=\"240\" height=\"170\" rx=\"10\" fill=\"#fbe4e1\" stroke=\"#b42318\"/>\n<text x=\"670\" y=\"80\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b42318\">«V» — tirbandlik</text>\n<text x=\"670\" y=\"110\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">dvigatel ishlab turgan holda</text><text x=\"670\" y=\"130\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">15 min gacha to‘xtab turish</text>\n<rect x=\"290\" y=\"150\" width=\"500\" height=\"60\" rx=\"6\" fill=\"#ffffff\" stroke=\"#556476\"/>\n<text x=\"540\" y=\"174\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">«B» va «V»: CO ≤ 200 mg/m³, azot oksidlari ≤ 5 mg/m³,</text><text x=\"540\" y=\"196\" font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">qurum ≤ 4 mg/m³</text>\n<g font-size=\"13.5\" fill=\"#0f1c2d\"><text x=\"30\" y=\"255\">Yong‘inda: oqim yo‘nalishini o‘zgartirish ≤ 10 min, evakuatsiya yo‘llarida kamida 20 Pa havo ustuni</text>\n<text x=\"30\" y=\"280\">Ko‘rinish: yorug‘lik so‘nish koeffitsiyenti ≤ 0,0075 1/m</text>\n<text x=\"30\" y=\"305\">Bir tomonlama harakatli tunnelda bo‘ylama havo oqimi harakat yo‘nalishida</text></g>\n</svg>",
+   "src": "t|61–64, 69-bandlar",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil tunneli havosida uglerod oksidining yo‘l qo‘yiladigan konsentratsiyasi («A» tartib)",
+   "head": [
+    "Transport vositalarining tunnelda bo‘lish vaqti",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "15",
+    "20"
+   ],
+   "rows": [
+    [
+     "CO, mg/m³ (avtomobil yo‘li)",
+     "60",
+     "51",
+     "45",
+     "41",
+     "38",
+     "35",
+     "26",
+     "21"
+    ]
+   ],
+   "src": "t|62-band, 3-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "3-jadvalga izohda aytilishicha, jadvaldagi bog‘liqlikni logarifmik shkalada qurilgan to‘g‘ri chiziq bo‘yicha ikki tomonga davom ettirishga yo‘l qo‘yiladi [[t|62-band, 3-jadval]]. Jadval sarlavhasida vaqt birligi alohida ko‘rsatilmagan, shuning uchun loyihada uni hujjat matni bo‘yicha aniqlab olish kerak.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yong‘in sodir bo‘lganda mexanik shamollatish havo oqimi yo‘nalishini o‘zgartira olishi va quyidagilarni ta’minlashi kerak: tanlangan oqim yo‘nalishi ustun bo‘lishi; evakuatsiya tugaguniga qadar tutun evakuatsiya yo‘llariga kirmasligi, buning uchun kamida 20 Pa havo ustuni hosil qilinishi; oqim yo‘nalishini o‘zgartirish 10 min dan oshmasligi [[t|63-band]]. Yong‘inda issiq gazlarni so‘rib chiqaradigan ventilyatorlar asosiy havo berish yo‘lidan alohida chiqarish yo‘liga ega bo‘ladi [[t|63-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shamollatish usuli avtomobil tunnelida yetarli ko‘rinishni ta’minlashi kerak: yorug‘likning so‘nish koeffitsiyenti 0,0075 1/m dan oshmasligi lozim [[t|64-band]]. Bir tomonlama harakatli avtomobil tunnellarida bo‘ylama shamollatish havo oqimi harakat yo‘nalishiga mos bo‘ladi [[t|69-band]] — bunda avtomobillarning o‘zi hosil qiladigan «porshen» oqimi ventilyatorlarga yordam beradi. Avtomobil tunnellarida bo‘lma, nisha va buzilgan avtomobillar to‘xtash joylarini shamollatish tunnelning umumiy shamollatish tizimi orqali amalga oshiriladi [[t|70-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tunnel ichidagi eng yuqori havo harorati issiq kunlardagi tashqi havoning eng yuqori haroratidan sezilarli darajada yuqori, sovuq kunlarda esa eng past tashqi haroratdan past bo‘lmasligi kerak. Uzunligi 300 m dan kam avtomobil tunnellari uchun harorat va nisbiy namlik eng yaqin meteorologik stansiya ma’lumotlaridan olinadi [[t|65-band]]. Ish tartiblarida tunnelda tuman hosil bo‘lishiga yo‘l qo‘yilmaydi [[t|66-band]]. Xizmat xonalarida qishda isitish bilan havo harorati 18 °C dan past bo‘lmasligi kerak [[t|67-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Me’yorga ko‘ra transport qismi ko‘ndalang kesimidagi o‘rtacha havo oqimi tezligi transport vositalari ta’sirini hisobga olmaganda 6 m/s dan kam bo‘lmasligi kerak [[t|68-band]]. Shamollatishni boshqarish tizimi tunnel ichida va portallarda havo muhitining fizik-kimyoviy ko‘rsatkichlarini uzluksiz nazorat qiladigan texnik vositalar majmuasidan iborat bo‘ladi [[t|71-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tunnelda ishlaydigan shamollatish uskunalarining shovqini me’yorning 4-jadvalidagi darajalardan oshmasligi kerak; aholi punktlarida yer ustidagi shovqin esa amaldagi shovqindan himoya me’yorlari bilan cheklanadi [[t|72-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Tunneldagi shamollatish uskunalari shovqinining yo‘l qo‘yiladigan darajalari",
+   "head": [
+    "Oktava polosasining o‘rtacha geometrik chastotasi, Hz",
+    "62",
+    "125",
+    "250",
+    "500",
+    "1000",
+    "2000",
+    "4000",
+    "8000"
+   ],
+   "rows": [
+    [
+     "Tovush bosimi darajasi, dB",
+     "97",
+     "88",
+     "83",
+     "78",
+     "72",
+     "62",
+     "54",
+     "47"
+    ]
+   ],
+   "src": "t|72-band, 4-jadval",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: uglerod oksidi chegarasini aniqlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil tunnelini «A» tartibda loyihalashda avtomobilning tunnelda bo‘lish vaqti 10 deb aniqlandi. 3-jadvaldan avtomobil yo‘li uchun uglerod oksidining yo‘l qo‘yiladigan konsentratsiyasi 35 mg/m³ ekani topiladi [[t|62-band, 3-jadval]]. Agar tunnel uzunligi oshib, bo‘lish vaqti 15 ga yetsa, chegara 26 mg/m³ gacha pasayadi — demak, kerakli toza havo miqdori ortadi. Tirbandlik («V» tartib) holatida esa CO miqdori 200 mg/m³ dan oshmasligi tekshiriladi [[t|62-band]]. Bir tomonlama harakatli tunnelda bo‘ylama oqim harakat yo‘nalishida yo‘naltiriladi [[t|69-band]].",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Tunnelni yoritish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kunduzi yorug‘ ko‘chadan qorong‘i tunnelga kirayotgan haydovchi ko‘zi bir zumda moslasha olmaydi — kirish qismi «qora tuynuk» kabi ko‘rinadi. Shuning uchun avtomobil tunnelini yoritishda kirish qismiga alohida e’tibor beriladi. Uzunligi 200 m dan ortiq to‘g‘ri chiziqli va 100 m dan ortiq egri chiziqli temir yo‘l va avtomobil tunnellarida doimiy sun’iy yoritish me’yorning 5- va 6-jadvallariga muvofiq ko‘zda tutiladi. Tunnellar va ularning xavfsizlik yo‘laklarida umumiy yoritishdan tashqari avariya yoritishi ham bo‘lishi kerak; ta’mirlash ishlarida ko‘chma yoritgichlardan foydalaniladi [[t|73-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil tunnellarida yoritgichlarning joylashuvi va o‘rtacha gorizontal yoritilganlik 5- va 6-jadvallar bo‘yicha belgilanadi; bir tomonlama harakatli tunnellarda chiqish tomonidagi o‘rtacha gorizontal yoritilganlik 30 lk bo‘lishi kerak [[t|75-band]]. Yoritilganlikning eng katta qiymatining o‘rtacha qiymatga nisbati tunnelning har bir qismida 3:1 dan oshmasligi lozim [[t|76-band]] — bu yorug‘-qorong‘i dog‘lar hosil bo‘lishining oldini oladi.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil tunnelining o‘rtacha gorizontal yoritilganligi (5-jadval)",
+   "head": [
+    "Trassa tavsifi",
+    "Tunnel uzunligi, m",
+    "Jadvaldagi qiymat, lk"
+   ],
+   "rows": [
+    [
+     "To‘g‘ri chiziqli",
+     "61 dan 100 gacha; 100 dan ortiq",
+     "kunduzgi tartib — 6-jadval bo‘yicha; kechki va tungi tartib — 30"
+    ],
+    [
+     "Rejadagi radiusi 350 m va undan kam egri chiziqli",
+     "60 dan ortiq",
+     "30"
+    ],
+    [
+     "Har qanday",
+     "60 va undan kam",
+     "15"
+    ]
+   ],
+   "src": "t|75-band, 5-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "6-jadval kirish portalidan turli masofalarda qatnov qismi qoplamasining o‘rtacha gorizontal yoritilganlik normasini beradi. Yoritilganlik portal yaqinida eng katta bo‘lib, ichkariga qarab bosqichma-bosqich kamayadi va 150 m va undan uzoqda barcha holatlarda 30 lk ga tushadi. Normaga kirish teshigining yo‘nalishi (shimoliy yoki janubiy) va qor qoplamining davomiyligi ta’sir qiladi: janubga qaragan va qor uzoq yotadigan kirishda tashqi yorug‘lik kuchli bo‘lgani uchun norma eng yuqori [[t|75-band, 6-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Kirish portalidan masofaga qarab o‘rtacha gorizontal yoritilganlik normasi, lk (6-jadval)",
+   "head": [
+    "Kirish yo‘nalishi, qor qoplami",
+    "10 m",
+    "30 m",
+    "50 m",
+    "75 m",
+    "100 m",
+    "125 m",
+    "≥150 m"
+   ],
+   "rows": [
+    [
+     "Shimoliy, yarim yildan kam",
+     "750",
+     "750",
+     "400",
+     "150",
+     "75",
+     "30",
+     "30"
+    ],
+    [
+     "Shimoliy, yarim yildan ko‘p",
+     "1000",
+     "1000",
+     "550",
+     "250",
+     "100",
+     "50",
+     "30"
+    ],
+    [
+     "Janubiy, yarim yildan kam",
+     "1000",
+     "1000",
+     "550",
+     "250",
+     "100",
+     "50",
+     "30"
+    ],
+    [
+     "Janubiy, yarim yildan ko‘p",
+     "1500",
+     "1500",
+     "850",
+     "400",
+     "150",
+     "75",
+     "30"
+    ],
+    [
+     "Portalga qiyalik bo‘yicha tushish, shimoliy-janubiy, yil davomida",
+     "1250",
+     "1000",
+     "650",
+     "350",
+     "125",
+     "60",
+     "30"
+    ]
+   ],
+   "src": "t|75-band, 6-jadval",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Kirish qismida yoritilganlikning portaldan masofaga qarab kamayishi (6-jadval)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 380\" width=\"820\" height=\"380\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"380\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">O‘rtacha gorizontal yoritilganlik normasi, lk</text>\n<line x1=\"80\" y1=\"320\" x2=\"780\" y2=\"320\" stroke=\"#556476\" stroke-width=\"2\"/><line x1=\"80\" y1=\"320\" x2=\"80\" y2=\"50\" stroke=\"#556476\" stroke-width=\"2\"/>\n<g font-size=\"12.5\" fill=\"#556476\" text-anchor=\"end\"><text x=\"72\" y=\"324\">0</text><text x=\"72\" y=\"236\">500</text><text x=\"72\" y=\"149\">1000</text><text x=\"72\" y=\"62\">1500</text></g>\n<g stroke=\"#e3e8ef\"><line x1=\"80\" y1=\"232\" x2=\"780\" y2=\"232\"/><line x1=\"80\" y1=\"145\" x2=\"780\" y2=\"145\"/><line x1=\"80\" y1=\"58\" x2=\"780\" y2=\"58\"/></g>\n<g font-size=\"12.5\" fill=\"#0f1c2d\" text-anchor=\"middle\"><text x=\"120\" y=\"340\">10</text><text x=\"220\" y=\"340\">30</text><text x=\"320\" y=\"340\">50</text><text x=\"420\" y=\"340\">75</text><text x=\"520\" y=\"340\">100</text><text x=\"620\" y=\"340\">125</text><text x=\"720\" y=\"340\">≥150</text></g>\n<text x=\"430\" y=\"365\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\">Kirish portalidan masofa, m</text>\n<polyline points=\"120,58 220,58 320,171.25 420,250 520,293.75 620,306.88 720,314.75\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"3\"/>\n<polyline points=\"120,188.75 220,188.75 320,250 420,293.75 520,306.88 620,314.75 720,314.75\" fill=\"none\" stroke=\"#0d5aa7\" stroke-width=\"3\"/>\n<g font-size=\"12\" fill=\"#b42318\"><text x=\"128\" y=\"52\">1500</text><text x=\"328\" y=\"165\">850</text><text x=\"428\" y=\"244\">400</text></g>\n<g font-size=\"12\" fill=\"#0d5aa7\"><text x=\"128\" y=\"182\">750</text><text x=\"328\" y=\"244\">400</text><text x=\"428\" y=\"287\">150</text><text x=\"700\" y=\"306\">30</text></g>\n<rect x=\"470\" y=\"70\" width=\"300\" height=\"56\" fill=\"#fff\" stroke=\"#c9d2de\"/>\n<line x1=\"482\" y1=\"88\" x2=\"512\" y2=\"88\" stroke=\"#b42318\" stroke-width=\"3\"/><text x=\"520\" y=\"92\" font-size=\"12.5\" fill=\"#0f1c2d\">Janubiy, qor yarim yildan ko‘p</text>\n<line x1=\"482\" y1=\"112\" x2=\"512\" y2=\"112\" stroke=\"#0d5aa7\" stroke-width=\"3\"/><text x=\"520\" y=\"116\" font-size=\"12.5\" fill=\"#0f1c2d\">Shimoliy, qor yarim yildan kam</text>\n</svg>",
+   "src": "t|75-band, 6-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil tunnellarining umumiy yoritilishi tunnel tashqarisidagi tabiiy yorug‘lik o‘zgarishiga qarab avtomatik boshqariladi, shuningdek navbatchi xonasidan ham boshqarilishi mumkin. Kechki va tungi yoritish tartiblari tabiiy yorug‘lik 100 lk gacha kamayganda yoqiladi [[t|77-band]]. Ta’mirlash ishlari joylarini yoritish uchun bir va ikki tasmali tunnellarda bir tomonda har 60 m da, kengroq tunnellarda esa ikki tomonda ulanish joylari ko‘zda tutiladi; ko‘chma yoritgichlar 220/12 V transformatorlardan ta’minlanadi [[t|78-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "5-jadval izohlarida qo‘shimcha talablar bor. Uzunligi 1300 m dan ortiq avtomobil tunnellarining o‘rta qismida, kirish va chiqish portallaridan 500 m dan uzoqda, televizion kuzatuv tarmog‘i qo‘llanmasa gorizontal yoritilganlikni 30 lk dan 15 lk gacha kamaytirishga, sezgirligi yetarli bo‘lmagan kameralar ishlatilsa esa 50 lk gacha oshirishga yo‘l qo‘yiladi [[t|75-band, 5-jadval izohi]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: kirish qismi yoritilganligini aniqlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kirish teshigi janubga qaragan, qor qoplami yarim yildan ko‘p yotadigan tog‘li hududdagi to‘g‘ri chiziqli, uzunligi 900 m avtomobil tunneli uchun kunduzgi yoritish 6-jadval bo‘yicha belgilanadi [[t|75-band, 5-jadval]]. Portaldan 10 va 30 m masofada norma 1500 lk, 50 m da — 850 lk, 75 m da — 400 lk, 100 m da — 150 lk, 125 m da — 75 lk, 150 m va undan uzoqda — 30 lk [[t|75-band, 6-jadval]]. Kechki va tungi tartibda butun tunnel bo‘ylab 30 lk qabul qilinadi [[t|75-band, 5-jadval]]. Bir tomonlama harakat bo‘lsa, chiqish tomonida o‘rtacha 30 lk ta’minlanadi [[t|75-band]], har bir qismda eng katta va o‘rtacha yoritilganlik nisbati 3:1 dan oshmasligi tekshiriladi [[t|76-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Agar xuddi shu tunnelning kirishi shimolga qaragan va qor yarim yildan kam yotsa, portal oldidagi norma ikki baravar kam — 750 lk bo‘ladi [[t|75-band, 6-jadval]]. Bu farq loyihada yoritgichlar sonini va elektr energiyasi sarfini sezilarli o‘zgartiradi, shuning uchun tunnel trassasini tanlash bosqichida portalning yo‘nalishi ham hisobga olinishi foydali.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yong‘inga qarshi himoya",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 300 m dan ortiq tunnellar yong‘inga qarshi himoyaga ega bo‘lishi kerak. O‘t o‘chirgich va jihozlar bilan ta’minlangan yong‘in o‘chirish postlari (yong‘in jo‘mraklari) bo‘lma va nishalarda har 60 m da, xavfsizlik yo‘laklarida esa har 40 m da joylashtiriladi [[t|79-band]]. Uzunligi 300 m dan ortiq barcha tunnellar avtomatlashtirilgan yong‘in signalizatsiyasi tizimlari bilan jihozlanadi [[t|84-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 2500 m dan ortiq tunnellarda doimiy yong‘inga qarshi suv quvuri va kerakli suv zaxirasi bo‘lishi kerak; qo‘shimcha vositalar — suv hovuzlari va nasos stansiyalari — tashqi xonalarda yoki alohida sun’iy bo‘shliqlarda joylashtiriladi [[t|80-band]]. Suv quvuri tunnel uzunligiga qarab qismlarga bo‘linadi: har bir jo‘mrakda zarur bosim ta’minlanishi va suv eng uzoq jo‘mrakkacha 5 min dan ko‘p bo‘lmagan vaqtda yetib borishi kerak. Yong‘in o‘chirishning hisobiy vaqti 3 soat, bunda har biri diametri 65 mm, sarfi 5 l/s bo‘lgan ikkita jo‘mrak oqimi hisobga olinadi; oqimning ta’minlangan uzunligi kamida 10 m bo‘lishi lozim [[t|81-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yong‘inga qarshi himoyaning asosiy parametrlari",
+   "head": [
+    "Parametr",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Yong‘inga qarshi himoya talab etiladigan uzunlik",
+     "300 m dan ortiq",
+     "[[t|79-band]]"
+    ],
+    [
+     "Yong‘in jo‘mraklari oralig‘i: bo‘lmalarda / xavfsizlik yo‘lagida",
+     "60 m / 40 m",
+     "[[t|79-band]]"
+    ],
+    [
+     "Doimiy suv quvuri talab etiladigan uzunlik",
+     "2500 m dan ortiq",
+     "[[t|80-band]]"
+    ],
+    [
+     "Suvning eng uzoq jo‘mrakkacha yetib borish vaqti",
+     "5 min dan ko‘p emas",
+     "[[t|81-band]]"
+    ],
+    [
+     "Yong‘in o‘chirishning hisobiy vaqti",
+     "3 soat",
+     "[[t|81-band]]"
+    ],
+    [
+     "Jo‘mrak diametri / sarfi / oqimlar soni",
+     "65 mm / 5 l/s / 2",
+     "[[t|81-band]]"
+    ],
+    [
+     "Hovuzlarni to‘ldirish muddati",
+     "24 soatdan ko‘p emas",
+     "[[t|82-band]]"
+    ],
+    [
+     "Telefonlar oralig‘i",
+     "120–160 m",
+     "[[t|85-band]]"
+    ]
+   ],
+   "src": "t|79–85-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Suv quvurining har bir qismi ikkita mustaqil manbadan ta’minlanadi; quvur tunnel va xavfsizlik yo‘lagi orqali halqa shaklida o‘tkaziladi va undagi suvning muzlamasligi ta’minlanadi. Hovuzlarni tashib keltiriladigan suv bilan to‘ldirishga yo‘l qo‘yiladi, bunda to‘ldirish 24 soatdan oshmasligi kerak [[t|82-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tunnel bilan yo‘lak yoki parallel tunnellar orasidagi tutashma bo‘laklarida yong‘inga qarshi eshiklar va havoni yong‘in tomondan qarama-qarshi yo‘naltiradigan sun’iy shamollatishli shlyuz-tambur o‘tish joylari quriladi [[t|83-band]]. Tunnel xodimlari va qutqaruv xizmatlarini yong‘indan xabardor qilish uchun telefon aloqasi o‘tkaziladi, telefonlar bo‘lma va nishalarda 120–160 m oraliqda o‘rnatiladi [[t|85-band]]. Yong‘in jo‘mraklari, signalizatsiya va o‘chirish tizimlarini ishga tushirish tugmalari hamda evakuatsiya yo‘llari avariya vaqtida ham ishlaydigan ta’minotga ulangan yorug‘lik ko‘rsatkichlari bilan belgilanadi [[t|86-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: yong‘inga qarshi suv zaxirasini hisoblash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 3200 m bo‘lgan avtomobil tunneli 2500 m dan uzun, shuning uchun unda doimiy yong‘inga qarshi suv quvuri va suv zaxirasi talab etiladi [[t|80-band]]. Hisobiy sarf ikkita oqim uchun 2 × 5 = 10 l/s, hisobiy vaqt 3 soat, ya’ni 10 800 s [[t|81-band]]. U holda bitta yong‘in uchun suv hajmi 10 × 10 800 = 108 000 l, ya’ni 108 m³ ni tashkil etadi. Suv quvurining har bir qismi ikkita mustaqil manbadan ta’minlanishi [[t|82-band]] va suv eng uzoq jo‘mrakkacha 5 min ichida yetib borishi [[t|81-band]] uchun quvur tunnel uzunligi bo‘yicha zonalarga bo‘linadi. Jo‘mraklar bo‘lmalarda har 60 m da, xavfsizlik yo‘lagida har 40 m da joylashtiriladi [[t|79-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yong‘inga qarshi himoya shamollatish bilan chambarchas bog‘liq: yong‘in vaqtida havo oqimi yo‘nalishi 10 min ichida o‘zgartirilishi va evakuatsiya yo‘llarida kamida 20 Pa havo ustuni saqlanishi kerak [[t|63-band]]. Qoplama va ichki konstruksiyalar esa belgilangan yong‘inbardoshlikka ega bo‘lishi lozim [[t|29-band]]. Shu tariqa konstruktiv, muhandislik va tashkiliy choralar yagona tizimni tashkil etadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Atrof-muhitni muhofaza qilish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tunnelni loyihalashda inshoot landshaft bilan uyg‘unlashtiriladi, portal esa sodda shaklda bo‘lishi lozim [[t|88-band]]. Loyihalash va qurishda yer osti ichimlik suvlari to‘plangan linzalar buzilmasligi, foydali qazilma konlari va zaharli chiqindilar hududlari hisobga olinishi kerak [[t|89-band]]. Tunnellardan to‘plangan oqova suvlar tozalanadi va texnologik yoki boshqa maqsadlarda foydalaniladi [[t|90-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tunnelda to‘plangan ifloslangan havoni tashqariga chiqarish uchun teshiklar ko‘zda tutiladi, atmosfera havosidagi zararli moddalar konsentratsiyasi belgilangan uslub bo‘yicha hisoblanadi [[t|92-band]]. Aholi punktida shamollatish shaxtasi loyihalanganda shovqinni kamaytirish choralari ko‘riladi [[t|93-band]]. Yo‘l loyihalashda yo‘lni kesib o‘tadigan yovvoyi hayvonlar yo‘llari aniqlanadi va ular uchun maxsus ko‘prik yoki tunnellar rejalashtiriladi [[t|95-band]]. Qurilish davrida o‘rmonlarni qo‘riqlash va yong‘in xavfsizligi choralari ko‘riladi [[t|91-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.05-24 avtomobil tunnellarini loyihalashning to‘liq me’yoriy asosini beradi. Reja va profil bo‘yicha egrilik radiusi kamida 250 m (istisno holatda 150 m), uzunligi 300 m gacha tunnellar bir nishabli qilib loyihalanadi [[t|17-band]], [[t|19-band]]. Qoplama 120 yillik xizmat muddatiga mo‘ljallanadi, uning beton sinfi, qalinligi va himoya qatlami me’yorda belgilangan [[t|4-band]], [[t|26-band]], [[t|27-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Xavfsizlik talablari tunnel uzunligiga bog‘liq: 100 m dan uzun tunnelda xavfsizlik yo‘lagi, 300 m dan uzunda yong‘inga qarshi himoya va avtomatik signalizatsiya, 1000 m dan uzun avtomobil tunnelida har 500 m da to‘xtash joylari, 2500 m dan uzunda doimiy yong‘inga qarshi suv quvuri talab etiladi [[t|7-band]], [[t|11-band]], [[t|79-band]], [[t|80-band]], [[t|84-band]]. Shamollatish uchta ish tartibini va yong‘inda oqim yo‘nalishini 10 min ichida o‘zgartirishni ta’minlaydi, yoritish esa kirish qismida portal yo‘nalishi va qor qoplamiga qarab 6-jadval bo‘yicha belgilanadi [[t|61-band]], [[t|63-band]], [[t|75-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihachi har bir yechimni me’yorning aniq bandi bilan asoslashi va harakat xavfsizligini birinchi o‘ringa qo‘yishi lozim. Me’yorlar yangilanib turishini hisobga olib, loyihalashdan oldin hujjatning amaldagi tahririni lex.uz da tekshirish tavsiya etiladi.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "ShNQ 2.05.05-24 qanday avtomobil tunnellariga tatbiq etiladi va qaysi tunnellar uning qamroviga kirmaydi?",
+  "Tunnel qoplamasi, mukammal ta’mir va pardozlash ishlari uchun qanday hisobiy xizmat muddatlari belgilangan?",
+  "Avtomobil tunnelining rejadagi egrilik radiusi va bo‘ylama profiliga qanday talablar qo‘yiladi?",
+  "Qaysi hollarda avtomobil tunnelida kengaytirilgan kirish qismi talab etiladi va uning o‘lchamlari qanday?",
+  "Qoplama turlariga qarab betonning eng kichik sinflari qanday belgilangan?",
+  "Xavfsizlik yo‘laklari, tutashtiruvchi bo‘shliqlar, bo‘lma va shkaflar qanday oraliqda joylashtiriladi?",
+  "Uzun avtomobil tunnellarida to‘xtash joylariga qanday talablar qo‘yiladi?",
+  "Tunneldan suvni chetlatish qurilmalariga qanday talablar qo‘yilgan?",
+  "Shamollatishning «A», «B» va «V» ish tartiblari nimani anglatadi?",
+  "«B» va «V» tartiblarida tunnel havosidagi zararli moddalarning chegaraviy qiymatlari qanday?",
+  "Yong‘in vaqtida mexanik shamollatish qanday talablarni bajarishi kerak?",
+  "Qanday tunnellarda doimiy sun’iy yoritish talab etiladi va kirish qismining yoritilganligi nimaga bog‘liq?",
+  "Avtomobil tunnelida kechki va tungi yoritish qachon yoqiladi va yoritilganlik notekisligi qanday cheklanadi?",
+  "Tunnel uzunligiga qarab yong‘inga qarshi himoyaning qanday choralari talab etiladi?",
+  "Yong‘inga qarshi suv quvurining hisobiy parametrlari (vaqt, sarf, jo‘mrak diametri) qanday?"
+ ]
+}

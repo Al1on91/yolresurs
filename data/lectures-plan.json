@@ -54,22 +54,22 @@
    "id": "s08",
    "topic": "Avtomobil tunnellarini loyihalash: qoplama, shamollatish, yoritish va xavfsizlik",
    "basis": "ShNQ 2.05.05-24 (lex.uz 7179741)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "avtomobil-tunnellarini-loyihalash"
   },
   {
    "id": "s09",
    "topic": "Shahar ko‘cha va yo‘llarini loyihalash: tasnif va asosiy parametrlar",
    "basis": "ShNQ 2.07.06-24, 1-qism (lex.uz 7039154)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "shahar-kocha-yollarini-loyihalash"
   },
   {
    "id": "s10",
    "topic": "Shaharlarda piyoda va velosiped harakatini tashkil etish",
    "basis": "ShNQ 2.07.06-24, 2-qism (lex.uz 7325622)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "shahar-piyoda-harakatini-tashkil-etish"
   },
   {
    "id": "s11",

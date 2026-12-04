@@ -1,0 +1,1035 @@
+{
+ "id": "shahar-kocha-yollarini-loyihalash",
+ "title": "Shahar ko‘cha va yo‘llarini loyihalash: tasnif va asosiy parametrlar",
+ "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+ "date": "2026-12-04",
+ "checked": "2026-12-04",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "shahar ko‘chalari",
+  "ko‘cha-yo‘l klassifikatsiyasi",
+  "magistral ko‘cha",
+  "harakat jadalligi",
+  "hisobiy tezlik",
+  "egrilik radiusi",
+  "ko‘rish masofasi",
+  "ShNQ 2.07.06-24"
+ ],
+ "src": {
+  "s": {
+   "s": "ShNQ 2.07.06-24 (1-qism)",
+   "t": "ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari. Loyihalash talablari» 1-qism (O‘zbekiston Respublikasi Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 25-iyundagi 01/2-23-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7039154",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalari avtomobil yo‘llaridan tubdan farq qiladi: ularda transport oqimi bilan bir qatorda piyodalar, velosipedchilar, jamoat transporti, to‘xtab turgan avtomobillar va ko‘cha bo‘yidagi binolarga xizmat ko‘rsatish ehtiyojlari bir joyda uchrashadi. Shuning uchun shahar ko‘cha-yo‘l tarmog‘ini loyihalash ko‘chaning shahardagi vazifasini aniqlashdan, ya’ni uni to‘g‘ri tasniflashdan boshlanadi. Ko‘chaning turi hisobiy tezlikni, harakat tasmalari sonini va kengligini, egriliklar radiusini, piyoda yo‘laklari o‘lchamlarini va kesishmalar tavsifini belgilab beradi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu masalalar amaldagi **ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari. Loyihalash talablari»** shaharsozlik normalari va qoidalarida tartibga solingan. Ushbu ma’ruzada me’yorning qo‘llanish sohasi, shahar ko‘cha-yo‘llarining asosiy klassifikatsiyasi, har bir ko‘cha turi uchun belgilangan harakat jadalligi va uzunlik, 2-ilovadagi geometrik ko‘rsatkichlar, ko‘ndalang kesim elementlari, shuningdek reja va bo‘ylama kesim elementlarini hisoblash talablari ko‘rib chiqiladi. Barcha raqamli qiymatlar me’yorning tegishli bandi yoki ilovasi ko‘rsatilgan holda keltiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga shahar ko‘chasining turini uning funksiyasi va harakat jadalligiga qarab aniqlash, so‘ngra shu turga mos asosiy loyiha parametrlarini me’yor jadvallaridan to‘g‘ri tanlash ko‘nikmasini berishdir.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Me’yoriy asos va qo‘llanish sohasi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.06-24 O‘zbekiston Respublikasi Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 25-iyundagi 01/2-23-son buyrug‘i bilan tasdiqlangan; buyruq Favqulodda vaziyatlar vazirligi, Transport vazirligi hamda Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo‘mitasi bilan kelishilgan va rasmiy e’lon qilingan kundan kuchga kiradi [[s|1-band]], [[s|2-band]], [[s|3-band]]. (Bu yerda 1–3-bandlar tasdiqlovchi buyruqning bandlaridir.)",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorning kirish qismiga ko‘ra, u shahar ko‘cha-yo‘llarining asosiy klassifikatsiyasi, texnik talablari, loyiha elementlari, namunaviy loyihalari va ularni joylashtirishning rejaviy sxemalariga oid talablarni belgilaydi. Shu bilan birga, uning talablari velosiped va piyoda yo‘lkalarini yoritish elementlariga, obodonlashtirish va jihozlashga tatbiq etilmaydi. Demak, yoritish va obodonlashtirish masalalari boshqa me’yoriy hujjatlar bilan hal qilinadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorning 1-bobida u tayanadigan hujjatlar ro‘yxati berilgan: avtomobil yo‘llari, aholi punktlari hududlarini shaharsozlik jihatidan rejalashtirish, kanalizatsiya tarmoqlari, shovqin darajasi va yo‘l belgilarini o‘rnatish qoidalariga oid hujjatlar [[s|1-band]]. Masalan, shahar aholi punktlaridan tashqarida o‘tadigan yo‘llar avtomobil yo‘llari me’yoriga muvofiq loyihalanadi [[s|11-band]], yo‘l chetidagi yopiq drenajlar esa kanalizatsiya me’yori talablari bo‘yicha loyihalanadi [[s|14-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shaharsozlik hujjatlarining transport bo‘limida aholiga transport xizmati ko‘rsatishni tashkil etish, transport infratuzilmasini shakllantirish, ko‘cha-yo‘l tarmog‘ini rivojlantirish, joriy transport holati va yo‘lovchi hamda yuk tashish hajmlari prognozi hisobga olinadi [[s|4-band]]. Shaharning ko‘cha-yo‘l tarmog‘i bosh rejasida esa prognoz hajmlari, asosiy transport tugunlari va chorrahalarining joylashuvi va soni, turli funksional hududlardagi harakat tezligi rejimlari bo‘yicha tadqiqotlar nazarda tutiladi [[s|5-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Loyiha hujjatlarida ko‘cha-yo‘l tarmog‘ining qatnov qismlari va harakat tasmalari soni va kengligi, piyoda yo‘laklarining uzunligi va kengligi, avtomobil to‘xtash va saqlash joylari, jamoat transporti yo‘nalishlari hamda ko‘kalamzorlashtirish elementlari aniqlanishi lozim [[s|7-band]]. Transport xizmati bo‘yicha loyihalar 1:10 000 va 1:5000 masshtablarda [[s|8-band]], chiziqli obyektlar uchun yechimlar esa 1:2000 va 1:500 masshtablarda ishlab chiqiladi [[s|9-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Shahar ko‘cha-yo‘llarining tasnifi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorda **shahar ko‘cha-yo‘llarining asosiy klassifikatsiyasi** ko‘cha yoki yo‘lning shaharsozlik ahamiyatini, funksional maqsadini va loyiha parametrlarini belgilaydigan xususiyat sifatida ta’riflanadi [[s|2-band]]. Boshqacha aytganda, ko‘chaning qaysi turga kirishi uning keyingi barcha geometrik o‘lchamlarini oldindan belgilab beradi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘cha-yo‘llari o‘nta turga bo‘linadi: shahar ahamiyatidagi magistral ko‘cha-yo‘llar; kollektor yo‘llar (jamlovchi ko‘chalar); tuman ahamiyatidagi yo‘llar; mahalliy ahamiyatdagi ko‘cha-yo‘llar; turar joy hududlari (mahalla) ichki yo‘llari, ya’ni boshi berk ko‘chalar; turar joy hududlari (mavze, daha) yo‘llari; jamoat-ishchi va savdo hududlari yo‘llari; tijorat (hududlari) tumanlaridagi yo‘llar; sanoat hududi (zonasi) yo‘li hamda o‘tish joylari bo‘lmagan yo‘llar (halqa yo‘llar) [[s|3-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Shahar ko‘cha-yo‘llarining turlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 400\" width=\"820\" height=\"400\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"400\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Shahar ko‘cha-yo‘llarining asosiy klassifikatsiyasi (3-band)</text>\n<rect x=\"300\" y=\"44\" width=\"220\" height=\"40\" rx=\"6\" fill=\"#0d5aa7\"/>\n<text x=\"410\" y=\"69\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#fff\">Shahar ko‘cha-yo‘llari</text>\n<line x1=\"410\" y1=\"84\" x2=\"410\" y2=\"104\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<line x1=\"140\" y1=\"104\" x2=\"680\" y2=\"104\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<line x1=\"140\" y1=\"104\" x2=\"140\" y2=\"120\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<line x1=\"410\" y1=\"104\" x2=\"410\" y2=\"120\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<line x1=\"680\" y1=\"104\" x2=\"680\" y2=\"120\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<rect x=\"30\" y=\"120\" width=\"220\" height=\"34\" rx=\"5\" fill=\"#dbe8f6\" stroke=\"#0d5aa7\"/>\n<text x=\"140\" y=\"142\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Magistral va jamlovchi</text>\n<rect x=\"300\" y=\"120\" width=\"220\" height=\"34\" rx=\"5\" fill=\"#e3f1e3\" stroke=\"#2e7d32\"/>\n<text x=\"410\" y=\"142\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#1b5e20\">Tuman va mahalliy</text>\n<rect x=\"570\" y=\"120\" width=\"220\" height=\"34\" rx=\"5\" fill=\"#fdf0dc\" stroke=\"#c77700\"/>\n<text x=\"680\" y=\"142\" font-size=\"13\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#8a5300\">Hududlar yo‘llari</text>\n<g font-size=\"12.5\" fill=\"#222\">\n<rect x=\"30\" y=\"166\" width=\"220\" height=\"44\" fill=\"#f5f9fd\" stroke=\"#9bb8d8\"/>\n<text x=\"140\" y=\"184\" text-anchor=\"middle\">Shahar ahamiyatidagi</text><text x=\"140\" y=\"200\" text-anchor=\"middle\">magistral ko‘cha-yo‘llar</text>\n<rect x=\"30\" y=\"218\" width=\"220\" height=\"44\" fill=\"#f5f9fd\" stroke=\"#9bb8d8\"/>\n<text x=\"140\" y=\"236\" text-anchor=\"middle\">Kollektor yo‘llar</text><text x=\"140\" y=\"252\" text-anchor=\"middle\">(jamlovchi ko‘chalar)</text>\n<rect x=\"30\" y=\"270\" width=\"220\" height=\"44\" fill=\"#f5f9fd\" stroke=\"#9bb8d8\"/>\n<text x=\"140\" y=\"288\" text-anchor=\"middle\">O‘tish joylari bo‘lmagan</text><text x=\"140\" y=\"304\" text-anchor=\"middle\">yo‘llar (halqa yo‘llar)</text>\n<rect x=\"300\" y=\"166\" width=\"220\" height=\"44\" fill=\"#f6fbf6\" stroke=\"#a5d6a7\"/>\n<text x=\"410\" y=\"192\" text-anchor=\"middle\">Tuman ahamiyatidagi yo‘llar</text>\n<rect x=\"300\" y=\"218\" width=\"220\" height=\"44\" fill=\"#f6fbf6\" stroke=\"#a5d6a7\"/>\n<text x=\"410\" y=\"236\" text-anchor=\"middle\">Mahalliy ahamiyatdagi</text><text x=\"410\" y=\"252\" text-anchor=\"middle\">ko‘cha-yo‘llar</text>\n<rect x=\"300\" y=\"270\" width=\"220\" height=\"44\" fill=\"#f6fbf6\" stroke=\"#a5d6a7\"/>\n<text x=\"410\" y=\"288\" text-anchor=\"middle\">Mahalla ichki yo‘llari</text><text x=\"410\" y=\"304\" text-anchor=\"middle\">(boshi berk ko‘chalar)</text>\n<rect x=\"300\" y=\"322\" width=\"220\" height=\"44\" fill=\"#f6fbf6\" stroke=\"#a5d6a7\"/>\n<text x=\"410\" y=\"340\" text-anchor=\"middle\">Turar joy hududlari</text><text x=\"410\" y=\"356\" text-anchor=\"middle\">(mavze, daha) yo‘llari</text>\n<rect x=\"570\" y=\"166\" width=\"220\" height=\"44\" fill=\"#fffaf2\" stroke=\"#e0b070\"/>\n<text x=\"680\" y=\"184\" text-anchor=\"middle\">Jamoat-ishchi va savdo</text><text x=\"680\" y=\"200\" text-anchor=\"middle\">hududlari yo‘llari</text>\n<rect x=\"570\" y=\"218\" width=\"220\" height=\"44\" fill=\"#fffaf2\" stroke=\"#e0b070\"/>\n<text x=\"680\" y=\"236\" text-anchor=\"middle\">Tijorat (hududlari)</text><text x=\"680\" y=\"252\" text-anchor=\"middle\">tumanlaridagi yo‘llar</text>\n<rect x=\"570\" y=\"270\" width=\"220\" height=\"44\" fill=\"#fffaf2\" stroke=\"#e0b070\"/>\n<text x=\"680\" y=\"296\" text-anchor=\"middle\">Sanoat hududi (zonasi) yo‘li</text>\n</g>\n<text x=\"410\" y=\"392\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#555\">Guruhlash o‘quv maqsadida; me’yorda o‘nta tur ro‘yxat sifatida keltirilgan</text>\n</svg>",
+   "src": "s|3-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tasniflash mezonlari ham aniq ko‘rsatilgan: klassifikatsiya harakat jadalligi, transport qatnovining tezligi va tarkibi, shaharning funksional vazifasi hisobga olinib, me’yorning 1-ilovasiga muvofiq qabul qilinadi [[s|18-band]]. Shaharsozlik hujjatini ishlab chiqishda tarmoq tarkibi shaharning kattaligi, rejalashtirish tuzilmasi, iqlimi, relyefi va transport hajmiga qarab shakllantiriladi [[s|15-band]]; bunda mavjud oqim tarkibi bilan birga istiqboldagi harakat jadalligi va shaharning rivojlanishi ham inobatga olinadi [[s|16-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tarmoqning rejaviy yechimi barcha funksional zonalar orasida qulay aloqani ta’minlashi, avtomobillarning tranzit oqimini markaziy va tarixiy zonalardan chetlatishi hamda yuk va yengil avtomobillar oqimlarini ajratishi kerak [[s|17-band]]. Shu sababli to‘xtovsiz harakat magistrallari aholi punkti markazidan chetda loyihalanadi [[s|19-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ayrim terminlarning ta’riflari ham amaliy ahamiyatga ega. **Kollektor yo‘l** bir necha ko‘cha bilan kesishib, ularni magistral ko‘cha-yo‘llar bilan bog‘lovchi tarmoq qismidir; **sanoat hududi yo‘li** sanoat obyektlari va omborlarni bog‘laydi; **tijorat tumanlaridagi yo‘llar** alohida turuvchi binolar va ularning avtomobil to‘xtash joylari bo‘lgan katta yer uchastkalariga xizmat qiladi [[s|2-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "1-ilova: ko‘chalarning vazifasi va sinflari",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "1-ilovada asosiy shahar yo‘llari ikki sinfga ajratiladi. **1-sinf — yuqori tezlikdagi harakat**: harakat uzluksiz, transport vositalari turli darajadagi chorrahalar (razvyazkalar) orqali kiradi, barcha toifadagi yo‘llar bilan kesishmalar turli darajalarda bo‘ladi va piyoda o‘tish joylari yo‘l tashqarisida quriladi. **2-sinf — boshqariladigan harakat**: shahar tumanlari orasidagi aloqani ta’minlaydi, chorraha va tutashuvlar orqali kirish 300–400 m dan oshmaydi, kesishmalar bir yoki turli darajalarda bo‘lishi mumkin [[s|18-band, 1-ilova]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shahar ahamiyatidagi asosiy ko‘chalar uch sinfga bo‘linadi: 1-sinf — asosiy yo‘nalishda to‘xtovsiz harakat, tutash binolarga xizmat yon yoki mahalliy o‘tish yo‘llari orqali; 2-sinf — boshqariladigan harakat, piyoda o‘tish joylari qatnov qismidan tashqarida yoki svetofor bilan boshqariladigan holda qatnov qismi darajasida; 3-sinf — shahar tumanlarini bir-biri bilan bog‘laydi, harakat boshqariladi va o‘zini o‘zi tartibga soladi [[s|18-band, 1-ilova]]. Mahalliy ko‘chalar guruhida turar joy, jamoat-biznes va savdo, ishlab chiqarish hududlari ko‘chalari hamda piyodalar ko‘chalari va maydonlari ajratiladi; piyodalar ko‘chalarida barcha transport turlarining harakati istisno qilinadi, faqat maxsus transportning o‘tishi ta’minlanadi [[s|18-band, 1-ilova]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘cha turlari bo‘yicha harakat jadalligi va uzunlik",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Har bir ko‘cha turi uchun me’yorning 4-bobida ta’minlanishi lozim bo‘lgan harakat jadalligi soatiga avtomobillar sonida (avt/soat) va ko‘chaning tavsiya etilgan uzunligi belgilangan. Bu ko‘rsatkichlar loyihachiga ko‘chaning turini tekshirish uchun miqdoriy mezon beradi: agar istiqboldagi oqim tanlangan turga mos diapazondan chiqib ketsa, ko‘cha boshqa turga o‘tkazilishi yoki tarmoq qayta ko‘rib chiqilishi kerak.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘cha turlari bo‘yicha harakat jadalligi va uzunligi",
+   "head": [
+    "Ko‘cha turi",
+    "Harakat jadalligi, avt/soat",
+    "Uzunligi, m",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Shahar ahamiyatidagi magistral",
+     "1000–2500 (bir tomonlama harakat uchun)",
+     "—",
+     "[[s|24-band]]"
+    ],
+    [
+     "Kollektor (jamlovchi)",
+     "400–800 (bir tomonlama harakat uchun)",
+     "300–1000",
+     "[[s|31-band]], [[s|32-band]]"
+    ],
+    [
+     "Tuman ahamiyatidagi",
+     "500–2000",
+     "100–1000",
+     "[[s|38-band]], [[s|40-band]]"
+    ],
+    [
+     "Mahalliy ahamiyatdagi",
+     "500–1500",
+     "300–600",
+     "[[s|47-band]], [[s|48-band]]"
+    ],
+    [
+     "Mahalla ichki (boshi berk)",
+     "150–300",
+     "ichki yo‘l kamida 100",
+     "[[s|55-band]], [[s|56-band]]"
+    ],
+    [
+     "Mavze, daha yo‘llari",
+     "400",
+     "kirish yo‘li 30 dan oshmaydi",
+     "[[s|63-band]], [[s|64-band]]"
+    ],
+    [
+     "Jamoat-ishchi va savdo",
+     "800–1000 (bir tomonlama harakat uchun)",
+     "—",
+     "[[s|68-band]]"
+    ],
+    [
+     "Tijorat tumanlari",
+     "400–1000 (bir tomonlama harakat uchun)",
+     "200–1000",
+     "[[s|78-band]], [[s|79-band]]"
+    ],
+    [
+     "Sanoat hududi",
+     "800–1500",
+     "500–1000",
+     "[[s|84-band]], [[s|85-band]]"
+    ],
+    [
+     "Halqa yo‘llar",
+     "2000–2500",
+     "—",
+     "[[s|90-band]]"
+    ]
+   ],
+   "src": "s|24–90-bandlar",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Ko‘cha turlari bo‘yicha harakat jadalligi diapazonlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 410\" width=\"820\" height=\"410\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"410\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Ko‘cha turlari bo‘yicha ta’minlanadigan harakat jadalligi, avt/soat</text>\n<line x1=\"290\" y1=\"56\" x2=\"290\" y2=\"372\" stroke=\"#ccc\" stroke-dasharray=\"3,3\"/><text x=\"290\" y=\"390\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#444\">0</text><line x1=\"386\" y1=\"56\" x2=\"386\" y2=\"372\" stroke=\"#ccc\" stroke-dasharray=\"3,3\"/><text x=\"386\" y=\"390\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#444\">500</text><line x1=\"482\" y1=\"56\" x2=\"482\" y2=\"372\" stroke=\"#ccc\" stroke-dasharray=\"3,3\"/><text x=\"482\" y=\"390\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#444\">1000</text><line x1=\"578\" y1=\"56\" x2=\"578\" y2=\"372\" stroke=\"#ccc\" stroke-dasharray=\"3,3\"/><text x=\"578\" y=\"390\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#444\">1500</text><line x1=\"675\" y1=\"56\" x2=\"675\" y2=\"372\" stroke=\"#ccc\" stroke-dasharray=\"3,3\"/><text x=\"675\" y=\"390\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#444\">2000</text><line x1=\"771\" y1=\"56\" x2=\"771\" y2=\"372\" stroke=\"#ccc\" stroke-dasharray=\"3,3\"/><text x=\"771\" y=\"390\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#444\">2500</text>\n<text x=\"280\" y=\"77\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Shahar magistrali (bir yo‘nalish)</text><rect x=\"482\" y=\"65\" width=\"288\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"280\" y=\"111\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Kollektor (bir yo‘nalish)</text><rect x=\"367\" y=\"99\" width=\"77\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"450\" y=\"111\" font-size=\"11.5\" fill=\"#333\">400–800 (32-b.)</text><text x=\"280\" y=\"145\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Tuman ahamiyatidagi</text><rect x=\"386\" y=\"133\" width=\"288\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"681\" y=\"145\" font-size=\"11.5\" fill=\"#333\">500–2000 (40-b.)</text><text x=\"280\" y=\"179\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Mahalliy ahamiyatdagi</text><rect x=\"386\" y=\"167\" width=\"192\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"584\" y=\"179\" font-size=\"11.5\" fill=\"#333\">500–1500 (48-b.)</text><text x=\"280\" y=\"213\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Mahalla ichki (berk)</text><rect x=\"319\" y=\"201\" width=\"29\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"354\" y=\"213\" font-size=\"11.5\" fill=\"#333\">150–300 (56-b.)</text><text x=\"280\" y=\"247\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Jamoat-ishchi, savdo (bir yo‘n.)</text><rect x=\"444\" y=\"235\" width=\"38\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"488\" y=\"247\" font-size=\"11.5\" fill=\"#333\">800–1000 (68-b.)</text><text x=\"280\" y=\"281\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Tijorat tumanlari (bir yo‘n.)</text><rect x=\"367\" y=\"269\" width=\"115\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"488\" y=\"281\" font-size=\"11.5\" fill=\"#333\">400–1000 (79-b.)</text><text x=\"280\" y=\"315\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Sanoat hududi</text><rect x=\"444\" y=\"303\" width=\"135\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"584\" y=\"315\" font-size=\"11.5\" fill=\"#333\">800–1500 (85-b.)</text><text x=\"280\" y=\"349\" font-size=\"12.5\" text-anchor=\"end\" fill=\"#222\">Halqa yo‘llar</text><rect x=\"675\" y=\"337\" width=\"96\" height=\"16\" fill=\"#0d5aa7\" opacity=\"0.85\"/><text x=\"669\" y=\"349\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#333\">2000–2500 (90-b.)</text>\n<text x=\"767\" y=\"77\" font-size=\"11.5\" text-anchor=\"end\" fill=\"#fff\">1000–2500 (24-b.)</text>\n<text x=\"540\" y=\"406\" font-size=\"11\" text-anchor=\"middle\" fill=\"#555\">avt/soat</text>\n</svg>",
+   "src": "s|24–90-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinadiki, eng yuqori jadallik o‘tish joylari bo‘lmagan halqa yo‘llar va shahar magistrallariga to‘g‘ri keladi, eng past jadallik esa mahalla ichidagi boshi berk ko‘chalarda. Bir qator turlar uchun jadallik aynan bir tomonlama harakat uchun berilganiga e’tibor berish kerak: magistral, kollektor, jamoat-ishchi va savdo hamda tijorat tumanlari ko‘chalari [[s|24-band]], [[s|32-band]], [[s|68-band]], [[s|79-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "1-ilovada ham turar joy ko‘chalarini ajratish uchun jadallik chegaralari keltirilgan: asosan terrasali va yakka tartibdagi uylar bilan qurilgan kirish yo‘llari harakat jadalligi 150 transport/soatdan past bo‘lgan joylar uchun, turar joy hududidagi yo‘llar esa 400 transport/soatdan past jadallikdagi kirish yo‘llari uchun mo‘ljallangan [[s|18-band, 1-ilova]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ko‘cha turini jadallik bo‘yicha tekshirish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yangi turar joy massivida ko‘cha loyihalanmoqda. Istiqbolda unda bir tomonlama harakat uchun soatiga 650 avtomobil kutilmoqda, ko‘cha bir necha mahalla ko‘chalarini yig‘ib, shahar magistraliga olib chiqadi, uzunligi esa 900 m. Vazifasiga ko‘ra bu kollektor yo‘l ta’rifiga mos keladi [[s|2-band]]. Jadallik 400–800 avt/soat oralig‘ida [[s|32-band]], uzunlik esa 300–1000 m oralig‘ida [[s|31-band]] bo‘lgani uchun ko‘chani kollektor yo‘l sifatida loyihalash asosli.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Agar istiqboldagi oqim bir tomonlama harakatda soatiga 1200 avtomobilgacha oshishi kutilsa, u kollektor yo‘l diapazonidan chiqadi va shahar ahamiyatidagi magistral uchun belgilangan 1000–2500 avt/soat oralig‘iga kiradi [[s|24-band]]. Bu holda ko‘chaning turi, demak, hisobiy tezligi va tasmalar soni ham qayta ko‘rib chiqiladi. Shuning uchun tasniflashda joriy emas, balki istiqboldagi jadallik hisobga olinadi [[s|16-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘cha turlarining namunaviy loyihalariga qo‘yiladigan talablar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorning 4-bobida har bir ko‘cha turi uchun alohida paragraf ajratilgan bo‘lib, ularda harakat jadalligidan tashqari joylashtirish, piyodalar va jamoat transportiga oid talablar beriladi. Har bir tur uchun namunaviy ko‘ndalang kesimlar me’yorning 3–12-ilovalaridagi rasmlarda keltirilgan [[s|30-band]], [[s|36-band]], [[s|45-band]], [[s|54-band]], [[s|62-band]], [[s|66-band]], [[s|77-band]], [[s|83-band]], [[s|88-band]], [[s|95-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Shahar ahamiyatidagi magistrallar.** Uzluksiz harakatlanadigan yo‘llar markaziy qatnov qismlarining boshqa yo‘llar va temir yo‘llar bilan barcha kesishmalari turli sathlarda bajariladi va kamida 1500–2000 m masofada joylashtiriladi [[s|23-band]]. Shahar yo‘lovchi transporti bekatlari orasidagi masofa 400–600 m bo‘lishi lozim [[s|26-band]]. Kesishmalarda xavfsizlik orolchalari va kichik aylanma yo‘llar rejalashtirilishi mumkin, qatnov qismi bilan piyoda yo‘lagi orasida esa himoya hududi loyihalanadi [[s|27-band]], [[s|29-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**To‘xtovsiz harakat magistrallari** markaziy qatnov qismlari va bir tomonlama harakatli mahalliy o‘tishlar bilan loyihalanadi; mahalliy o‘tishlarning eni aholi punkti ichida ko‘pi bilan 11,25 m, aholi punktidan tashqarida 7,5 m bo‘ladi [[s|21-band]]. Bunday magistrallarning markaziy qatnov qismlaridan piyoda o‘tish joylari turli sathlarda loyihalanadi [[s|33-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Mahalliy ko‘chalar.** Piyoda yo‘laklari harakat tasmasidan 20–30 sm balandlikda alohida qilib loyihalanadi [[s|49-band]]; ko‘cha bo‘yida parallel vaqtinchalik avtoturargohlar bo‘lsa, kesishmalarda avtotransportning erkin harakati uchun yetarli maydon qoldiriladi [[s|50-band]]. Umuman, shahar ko‘chalarida piyoda o‘tish joylari oralig‘i piyodalar oqimini hisobga olib 300–500 m masofada loyihalanadi [[s|12-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Boshi berk ko‘chalar.** Mahalla ichki yo‘llarining qatnov qismlari aylanish radiusi kamida 15 m bo‘lgan yoki 20×20 m o‘lchamli aylanib olish maydonchalari bilan tugaydi [[s|57-band]]. Bunday maydonchalarda jamoat transportining oxirgi bekatlari va avtotransport to‘xtash joylarini joylashtirish taqiqlanadi [[s|58-band]]. Mavze va daha ichki yo‘llaridan avtomobil saqlash joyi sifatida foydalanishga ham yo‘l qo‘yilmaydi [[s|65-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Savdo, tijorat va sanoat hududlari.** Savdo hududlarida piyoda yo‘laklari harakat tasmasidan alohida loyihalanadi, piyodalar va transport kesishadigan joylarda belgilangan tezlik va ko‘rish uchburchagi ta’minlanadi [[s|69-band]], [[s|71-band]]. Tijorat tumanlarida tashrif buyuruvchilar uchun ko‘chaning kirish yoki chiqishida maxsus avtoturargoh nazarda tutiladi [[s|80-band]]. Sanoat hududi ko‘chalarining ko‘ndalang kesimida yuk mashinalari va yarim tirkamali mashinalar uchun to‘xtash joylari loyihalanadi [[s|87-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Halqa yo‘llar.** O‘tish joylari bo‘lmagan yo‘llar aholi punktlaridan tashqarida rejalashtiriladi, piyodalar va velosipedchilar harakati qatnov qismidan alohida tashkil etiladi [[s|89-band]], [[s|92-band]]. Yaqin joylashgan aholi punktlarini transport shovqinidan himoya qilish tadbirlari ishlab chiqiladi, shovqin darajasi esa sanitariya me’yorlariga mos bo‘lishi kerak [[s|93-band]], [[s|94-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Tijorat tumanlari va sanoat hududlari.** Tijorat tumanlaridagi yo‘llarni boshqa avtomobil yo‘llari bilan bog‘lashda yo‘l o‘tkazgichlar va piyoda ko‘priklari kabi inshootlarni loyihalashga ruxsat beriladi [[s|82-band]], ko‘kalamzorlashtirilgan hudud ichida esa «yashil» avtoturargohlar joylashtirilishi mumkin [[s|81-band]]. Sanoat hududi ko‘chalarida muntazam avtobus qatnovini tashkil etishda aholi punktlarini rejalashtirish me’yori talablari hisobga olinadi [[s|86-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shahar ahamiyatidagi magistrallarda tezlikni pasaytirish va o‘tish imkoniyatini ta’minlash uchun ko‘chani qismlarga bo‘lib loyihalashga [[s|25-band]], binolarning funksiyasidan kelib chiqib yo‘l yoqasida vaqtinchalik avtomobil saqlash joylarini ajratishga ruxsat beriladi [[s|28-band]]. Kollektor yo‘llarda esa tezlikni cheklash yoki oshirish belgilarining o‘rnatilishi loyiha bosqichidayoq inobatga olinadi [[s|35-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jamoat transporti ham ko‘cha turini tanlashda muhim omil hisoblanadi. Avtobus va trolleybus to‘xtash joylari aholi punktlarini rejalashtirish me’yori bo‘yicha loyihalanadi [[s|13-band]]; kollektor yo‘llarda bekatlar piyoda o‘tish joylari bilan bog‘liq holda joylashtiriladi [[s|34-band]], mahalliy ko‘chalarda esa avtobus yoki tramvay qatnovi yo‘lovchilar oqimini hisobga olib yo‘lga qo‘yiladi [[s|51-band]]. Shu tariqa bekat, piyoda o‘tish joyi va kesishma bir-biri bilan muvofiqlashtirilgan tizim sifatida ko‘riladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tuman ahamiyatidagi magistral ko‘chalardagi turar joy, jamoat va dam olish hududlarida nogironligi bo‘lgan shaxslarning aravachalari o‘ta oladigan piyoda yo‘laklari loyihalanadi [[s|42-band]]; shu ko‘chalarda qatnov qismidan maxsus chiziqlar bilan ajratilgan velosiped yo‘laklarini loyihalashga ruxsat beriladi [[s|43-band]]. Tramvay qatnovi bor kesishmalarda tramvay ta’minot liniyasi ustunlari hisobga olinadi [[s|53-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Savdo ko‘chalarida savdo markazlariga keluvchilar harakatini yaxshilash maqsadida taksi, yuk mashinalari, velosiped va ba’zi hollarda jamoat transporti harakatini cheklashga yo‘l qo‘yiladi [[s|74-band]]. Bu yondashuv piyodalar ustuvorligini oshiradi, ammo yetkazib berish va yuklash uchun muqobil kirish yo‘llarini oldindan rejalashtirishni talab qiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Hisobiy tezlik va asosiy geometrik ko‘rsatkichlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘cha turi aniqlangach, uning asosiy loyiha ko‘rsatkichlari me’yorning 2-ilovasidagi 1-jadvaldan olinadi [[s|22-band]]. Jadvalda har bir tur uchun hisobiy harakat tezligi, harakat tasmasining kengligi, ikkala yo‘nalishdagi tasmalar soni, bo‘ylama qiyalik, vertikal qavariq va botiq egriliklarning eng kichik radiuslari hamda trotuardagi piyoda yo‘lagi kengligi berilgan [[s|22-band, 2-ilova 1-jadval]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘cha turlari bo‘yicha hisobiy tezlik, tasmalar va piyoda yo‘lagi",
+   "head": [
+    "Ko‘cha turi",
+    "Hisobiy tezlik, km/soat",
+    "Tasma kengligi, m",
+    "Tasmalar soni (jami)",
+    "Piyoda yo‘lagi, m"
+   ],
+   "rows": [
+    [
+     "Shahar magistrali, 1-toifa",
+     "130; 110; 90",
+     "3,0–3,50",
+     "4–10",
+     "—"
+    ],
+    [
+     "Shahar magistrali, 2-toifa",
+     "90; 80; 70",
+     "3,0–3,25 (90); 2,75–3,0 (80)",
+     "4–8",
+     "—"
+    ],
+    [
+     "Umumiy foydalanishdagi magistral, 1-toifa",
+     "90; 80; 70",
+     "3,0–3,50 (90); 3,0–3,25 (80)",
+     "4–10",
+     "4,5"
+    ],
+    [
+     "Umumiy foydalanishdagi magistral, 2-toifa",
+     "80; 70; 60",
+     "2,75–3,0",
+     "4–10",
+     "3,0"
+    ],
+    [
+     "Umumiy foydalanishdagi magistral, 3-toifa",
+     "70; 60; 50",
+     "2,75–3,0",
+     "4–6",
+     "3,0"
+    ],
+    [
+     "Tuman ahamiyatidagi magistral",
+     "70; 60; 50",
+     "3,0–3,50",
+     "2–4",
+     "2,25"
+    ],
+    [
+     "Jamoat-ishchi va savdo hududlari",
+     "50; 40; 30",
+     "3,0–3,5",
+     "2–4",
+     "2,0"
+    ],
+    [
+     "Sanoat hududi",
+     "50",
+     "3,5",
+     "2–4",
+     "2,0"
+    ],
+    [
+     "Kvartal ichki: asosiy / ikkinchi darajali",
+     "40 / 30",
+     "3,0 / 3,5",
+     "2 / 1",
+     "1,0 / 0,75"
+    ]
+   ],
+   "src": "s|22-band, 2-ilova 1-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ikki muhim qonuniyat ko‘rinadi. Birinchidan, ko‘chaning ahamiyati pasaygan sari hisobiy tezlik ham kamayadi: shahar magistralining 1-toifasida 130 km/soatgacha, kvartal ichidagi ikkinchi darajali yo‘lda esa 30 km/soat [[s|22-band, 2-ilova 1-jadval]]. Ikkinchidan, har bir tur uchun bir nechta hisobiy tezlik berilgan; loyihachi shahar sharoitiga, relyefga va qayta qurish cheklovlariga qarab ulardan birini tanlaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Turar joy hududidagi yo‘llar uchun 2-ilovada hisobiy tezlik 50, 40 va 30 km/soat, tasmalar soni 2–4 va piyoda yo‘lagi kengligi 2,0 m deb berilgan [[s|22-band, 2-ilova 1-jadval]]. Velosiped yo‘laklari uchun tasma kengligi bir tomonlama harakatda 1,50 m, ikki tomonlama harakatda 1,00 m qilib ko‘rsatilgan; dam olish va turar joy hududlari tarkibidagi velosiped yo‘laklari uchun hisobiy tezlik 20 km/soat [[s|22-band, 2-ilova 1-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Hisobiy tezlikka bog‘liq geometrik ko‘rsatkichlar (2-ilova, 1-jadvaldan tanlangan qatorlar)",
+   "head": [
+    "Ko‘cha turi va hisobiy tezlik",
+    "Reja ustuni (ikki qiymat), m",
+    "Bo‘ylama qiyalik, ‰",
+    "Qavariq egrilik radiusi, m",
+    "Botiq egrilik radiusi, m"
+   ],
+   "rows": [
+    [
+     "Shahar magistrali 1-toifa, 130",
+     "1200/1900",
+     "40",
+     "21500",
+     "2600"
+    ],
+    [
+     "Shahar magistrali 1-toifa, 110",
+     "760/1100",
+     "45",
+     "12500",
+     "1900"
+    ],
+    [
+     "Shahar magistrali 2-toifa, 90",
+     "430/580",
+     "55",
+     "5700",
+     "1300"
+    ],
+    [
+     "Umumiy magistral 2-toifa, 80",
+     "310/420",
+     "60",
+     "3900",
+     "1000"
+    ],
+    [
+     "Umumiy magistral 2-toifa, 70",
+     "230/310",
+     "65",
+     "2600",
+     "800"
+    ],
+    [
+     "Tuman ahamiyatidagi, 60",
+     "170/220",
+     "70",
+     "1700",
+     "600"
+    ],
+    [
+     "Tuman ahamiyatidagi, 50",
+     "110/140",
+     "70",
+     "1000",
+     "400"
+    ],
+    [
+     "Turar joy hududidagi, 40",
+     "70/80",
+     "80",
+     "600",
+     "250"
+    ],
+    [
+     "Turar joy hududidagi, 30",
+     "40/40",
+     "80",
+     "600",
+     "200"
+    ]
+   ],
+   "src": "s|22-band, 2-ilova 1-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jadval ustunlarining nomlanishiga e’tibor bering. Me’yor matnida ikki qiymatli ustun «virajsiz yo‘lning eng kam qiyaligi» deb, metrda berilgan; qiyalik ustuni esa «eng kam bo‘ylama qiyalik» deb nomlangan [[s|22-band, 2-ilova 1-jadval]]. Holbuki tezlik kamayishi bilan bu qiymat 40 ‰ dan 80 ‰ gacha ortadi, 13-ilovaning 1-jadvalida esa xuddi shunday ustun «eng katta bo‘ylama nishablik» deb atalgan [[s|98-band, 13-ilova 1-jadval]]. Shuning uchun amaliyotda bu qiymatlarni chegaraviy (ruxsat etilgan eng katta) qiyalik sifatida o‘qish mantiqan to‘g‘ri, nomlanishdagi noaniqlikni esa loyiha ekspertizasida aniqlashtirish tavsiya etiladi.",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: magistral ko‘cha parametrlarini tanlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shahar ahamiyatidagi magistralning 2-toifasi 80 km/soat hisobiy tezlikda loyihalanmoqda. 2-ilovaga ko‘ra harakat tasmasining kengligi 2,75–3,0 m, ikkala yo‘nalishdagi tasmalar soni 4–8 olinadi [[s|22-band, 2-ilova 1-jadval]]. Masalan, olti tasmali variantda tasmalar 3,0 m dan olinsa, qatnov qismining sof kengligi 6 × 3,0 = 18,0 m bo‘ladi (ajratuvchi tasma va yo‘l chetidagi elementlar bundan tashqari).",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shu tezlik uchun bo‘ylama qiyalik 60 ‰, vertikal qavariq egrilikning eng kichik radiusi 3900 m, botiq egrilikniki 1000 m [[s|22-band, 2-ilova 1-jadval]]. Agar to‘xtovsiz harakat magistralining markaziy ajratuvchi tasmasi loyihalansa, uning kengligi 4 m qilib olinishi mumkin, to‘siq qo‘llanganda esa 2 m gacha kamaytiriladi [[s|109-band]]. Natijada loyihachi qatnov qismi, ajratuvchi tasma va piyoda yo‘laklarining kengliklarini qo‘shib, qizil chiziqlar orasidagi zarur kenglikni dastlabki baholashi mumkin.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘ndalang kesim elementlari va tor ko‘chalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘chaning ko‘ndalang kesimi qatnov qismi, ajratuvchi tasmalar, piyoda yo‘laklari va ko‘kalamzor hududlardan iborat. Me’yorning 5-bobida turar joy ko‘chalari va tor sharoitlar uchun alohida o‘lchamlar berilgan. Ko‘p qavatli uylarda yashovchi aholi soni 3 ming kishidan ortiq bo‘lsa, uylar guruhiga olib boruvchi yo‘l eni 5,5 m va ikki tasmali, piyoda yo‘laklari esa 1,5 m qilib olinadi [[s|106-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 150 m dan oshmagan boshi berk tor ko‘chalar piyoda yo‘lagi bilan birlashtirilgan holda kamida 3,5 m enida loyihalanadi; boshi berk ko‘chalar 12×12 m o‘lchamli aylanish maydonchasi yoki yo‘l o‘qi bo‘yicha radiusi kamida 20 m bo‘lgan halqa bilan tugashi kerak [[s|106-band]]. Bir tomonlama harakatli, uzunligi 300 m dan oshmaydigan va piyoda yo‘laklari bor yo‘llarda qatnov qismi eni 3,5 m olinishi mumkin; bir tasmali yo‘llarda esa transportni o‘tkazib yuborish uchun kengligi 6 m va uzunligi 15 m bo‘lgan kengaytirilgan joylar loyihalanadi [[s|107-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘ndalang kesim va tor ko‘chalar uchun asosiy o‘lchamlar",
+   "head": [
+    "Element",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Ko‘p qavatli uylar guruhiga yo‘l (aholi 3 mingdan ortiq)",
+     "eni 5,5 m, ikki tasma; piyoda yo‘lagi 1,5 m",
+     "[[s|106-band]]"
+    ],
+    [
+     "Boshi berk tor ko‘cha (uzunligi 150 m gacha)",
+     "eni kamida 3,5 m",
+     "[[s|106-band]]"
+    ],
+    [
+     "Boshi berk ko‘chaning tugashi",
+     "12×12 m maydoncha yoki R ≥ 20 m halqa",
+     "[[s|106-band]]"
+    ],
+    [
+     "Bir tomonlama yo‘l (300 m gacha)",
+     "qatnov qismi eni 3,5 m",
+     "[[s|107-band]]"
+    ],
+    [
+     "Bir tasmali yo‘ldagi kengaytirilgan joy",
+     "6 m × 15 m",
+     "[[s|107-band]]"
+    ],
+    [
+     "Trotuar va ajratuvchi tasma chetidagi burilish radiusi",
+     "kamida 15 m (qayta qurishda 5 m gacha)",
+     "[[s|108-band]]"
+    ],
+    [
+     "Markaziy ajratuvchi tasma (to‘xtovsiz magistral)",
+     "4 m; to‘siq bilan 2 m gacha",
+     "[[s|109-band]]"
+    ]
+   ],
+   "src": "s|106–109-bandlar",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Boshi berk ko‘chaning tugash variantlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 290\" width=\"820\" height=\"290\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"290\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Boshi berk ko‘chaning tugash variantlari</text>\n<g transform=\"translate(0,-70)\"><g>\n<rect x=\"40\" y=\"170\" width=\"150\" height=\"40\" fill=\"#d9d9d9\"/>\n<rect x=\"190\" y=\"120\" width=\"120\" height=\"120\" fill=\"#d9d9d9\" stroke=\"#555\" stroke-dasharray=\"5,4\"/>\n<text x=\"250\" y=\"186\" font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">12 × 12 m</text>\n<text x=\"115\" y=\"196\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">eni ≥ 3,5 m</text>\n<text x=\"175\" y=\"275\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#222\">a) aylanish maydonchasi</text>\n<text x=\"175\" y=\"293\" font-size=\"12\" text-anchor=\"middle\" fill=\"#555\">(106-band)</text>\n</g>\n<g>\n<rect x=\"330\" y=\"170\" width=\"120\" height=\"40\" fill=\"#d9d9d9\"/>\n<circle cx=\"510\" cy=\"190\" r=\"70\" fill=\"#d9d9d9\" stroke=\"#555\"/>\n<circle cx=\"510\" cy=\"190\" r=\"34\" fill=\"#fff\" stroke=\"#555\"/>\n<circle cx=\"510\" cy=\"190\" r=\"52\" fill=\"none\" stroke=\"#c62828\" stroke-dasharray=\"6,4\"/>\n<line x1=\"510\" y1=\"190\" x2=\"547\" y2=\"153\" stroke=\"#c62828\" stroke-width=\"2\"/>\n<text x=\"560\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#c62828\">R ≥ 20 m</text>\n<text x=\"490\" y=\"275\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#222\">b) yo‘l o‘qi bo‘yicha halqa</text>\n<text x=\"490\" y=\"293\" font-size=\"12\" text-anchor=\"middle\" fill=\"#555\">(106-band)</text>\n</g>\n<g>\n<rect x=\"620\" y=\"170\" width=\"70\" height=\"40\" fill=\"#d9d9d9\"/>\n<rect x=\"690\" y=\"130\" width=\"110\" height=\"120\" fill=\"#e9eef5\" stroke=\"#0d5aa7\"/>\n<text x=\"745\" y=\"182\" font-size=\"12.5\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">20 × 20 m</text>\n<text x=\"745\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0b3a6e\">yoki R ≥ 15 m</text>\n<text x=\"715\" y=\"275\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#222\">d) mahalla ichki yo‘li</text>\n<text x=\"715\" y=\"293\" font-size=\"12\" text-anchor=\"middle\" fill=\"#555\">(57-band)</text>\n</g>\n</g><text x=\"410\" y=\"280\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#555\">Sxema masshtabsiz; o‘lchamlar me’yor matnidan olingan</text>\n</svg>",
+   "src": "s|106-band, 57-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Trotuarlar cheti va ajratuvchi tasmalarda qatnov qismidagi burilish radiusi kamida 15 m qilib hisoblanadi; murakkab qayta qurish sharoitida uni 5 m gacha kamaytirishga ruxsat beriladi [[s|108-band]]. Markaziy ajratuvchi tasmaning kengligi 5 m dan kam bo‘lmasa, unda harakat xavfsizligi bilan bog‘liq bo‘lmagan inshootlarni ham joylashtirish mumkin [[s|110-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Piyoda yo‘lakchalarida bo‘ylama qiyalik 60 ‰ dan, tog‘li hududlarda 80 ‰ dan oshmasligi, bunday qiyalikdagi uchastka uzunligi esa 30 m dan oshmasligi kerak [[s|111-band]]. Asfaltbeton va sementbeton qoplamali yo‘llar chetidagi yon ariqlarning bo‘ylama qiyaligi 4 ‰ dan kam bo‘lmaydi [[s|112-band]], yopiq turdagi suv chetlatuvchi inshootlarniki ham 4 ‰ dan kam olinmaydi [[s|114-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tor ko‘chalarni loyihalashda transport va piyodalar xavfsizligini birgalikda ko‘rib chiqish muhim. Me’yor turar joy hududiga kirish-chiqish joylarida ko‘rish uchburchagini ta’minlashni talab qiladi [[s|60-band]], boshi berk ko‘chalarda esa yo‘l kengligi velosiped va transport vositalarining bir sathda to‘siqsiz harakatlanishiga imkon berishi kerak [[s|59-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: boshi berk ko‘chani tekshirish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yakka tartibdagi uylar orasida uzunligi 140 m bo‘lgan boshi berk ko‘cha loyihalanmoqda, uning piyoda yo‘lagi qatnov qismi bilan birlashtirilgan. Uzunlik 150 m dan oshmagani uchun eni kamida 3,5 m bo‘lishi yetarli [[s|106-band]]. Ko‘cha oxirida 12×12 m aylanish maydonchasi yoki o‘q bo‘yicha radiusi kamida 20 m bo‘lgan halqa nazarda tutiladi [[s|106-band]]. Agar bu ko‘cha mahalla ichki yo‘li sifatida loyihalansa, 57-band talabi ham tekshiriladi: aylanish radiusi kamida 15 m yoki maydoncha 20×20 m [[s|57-band]]; maydonchada avtomobil to‘xtash joyi ko‘zda tutilmaydi [[s|58-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Rejadagi elementlar: egrilik radiusi, o‘tish egriligi va kengaytirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chasining rejasi harakat xavfsizligi va qulayligini, shuningdek kelajakda qayta qurish imkoniyatini ta’minlashi kerak [[s|96-band]]. Rejadagi egriliklarning minimal radiusi 1-formula bo‘yicha hisoblab topiladi va 13-ilovaning 1-jadvalidagi talablarga javob berishi lozim [[s|98-band]]. Formulada hisobiy tezlik, ko‘ndalang kuch koeffitsiyenti μ va qatnov qismining ko‘ndalang qiyaligi qatnashadi; tezlik va μ qiymatlari 13-ilovaning 4-jadvalidan olinadi [[s|125-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Hisobiy tezlikka qarab egrilik radiuslari va ko‘rish masofalari",
+   "head": [
+    "Hisobiy tezlik, km/soat",
+    "Eng katta bo‘ylama nishablik, ‰",
+    "To‘xtash uchun ko‘rish, m",
+    "Qarama-qarshi avtomobil uchun ko‘rish, m",
+    "Rejadagi radius: asosiy / tog‘li, m",
+    "Qavariq radius, m",
+    "Botiq radius: asosiy / tog‘li, m"
+   ],
+   "rows": [
+    [
+     "150",
+     "30",
+     "300",
+     "—",
+     "1200 / 1000",
+     "30000",
+     "8000 / 4000"
+    ],
+    [
+     "120",
+     "40",
+     "250",
+     "450",
+     "800 / 600",
+     "15000",
+     "5000 / 2500"
+    ],
+    [
+     "100",
+     "50",
+     "200",
+     "350",
+     "600 / 400",
+     "10000",
+     "3000 / 1500"
+    ],
+    [
+     "80",
+     "60",
+     "150",
+     "250",
+     "300 / 250",
+     "5000",
+     "2000 / 1000"
+    ],
+    [
+     "60",
+     "70",
+     "85",
+     "170",
+     "150 / 125",
+     "2500",
+     "1500 / 600"
+    ],
+    [
+     "50",
+     "80",
+     "75",
+     "130",
+     "100 / 100",
+     "1500",
+     "1200 / 400"
+    ],
+    [
+     "40",
+     "90",
+     "55",
+     "110",
+     "60 / 60",
+     "1000",
+     "1000 / 300"
+    ],
+    [
+     "30",
+     "100",
+     "45",
+     "90",
+     "30 / 30",
+     "600",
+     "600 / 200"
+    ]
+   ],
+   "src": "s|98-band, 13-ilova 1-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Rejada bir tomonga yo‘nalgan ikki egrilik orasida qisqa to‘g‘ri qism qoldirishga yo‘l qo‘yilmaydi: uning uzunligi 100 m dan kam bo‘lsa, ikkala egrilik katta radiusli bitta egrilik bilan almashtiriladi, 100–300 m bo‘lsa, to‘g‘ri qism uzun o‘tish egriligi bilan almashtiriladi [[s|102-band]]. Yo‘l o‘qining alohida elementi sifatida to‘g‘ri qism tuman va mahalliy ahamiyatdagi yo‘llarda 700 m dan, turar joy hududlari yo‘llarida 300 m dan uzun qilib loyihalanishi mumkin [[s|102-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Radiusi 750 m gacha bo‘lgan egriliklarda bir yo‘nalishda bir va ikki qatorli harakatlanadigan yo‘llarning har bir harakat tasmasi 13-ilovaning 2-jadvali bo‘yicha kengaytirilishi mumkin [[s|100-band]]. Bitta tasmani transport vositasining uzunligiga qarab kengaytirish qiymati 3-formula bilan ham aniqlanadi [[s|127-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Egrilikda har bir harakat tasmasini kengaytirish",
+   "head": [
+    "Radius, m",
+    "551–750",
+    "401–550",
+    "301–400",
+    "201–300",
+    "151–200",
+    "91–150",
+    "51–90"
+   ],
+   "rows": [
+    [
+     "Kengaytirish, m",
+     "0,2",
+     "0,25",
+     "0,3",
+     "0,35",
+     "0,6",
+     "0,7",
+     "0,8"
+    ]
+   ],
+   "src": "s|100-band, 13-ilova 2-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "O‘tish egriligining eng kam uzunligi 2-formula bilan hisoblanadi; unda markazdan qochma tezlanishning o‘sish ko‘rsatkichi magistral ko‘chalar uchun 0,8 m/s³, qolgan ko‘cha va yo‘llar uchun 1,0 m/s³ qabul qilinadi [[s|126-band]]. Virajdagi o‘tish egriligi uzunligi esa 4-formula bo‘yicha aniqlanadi; bunda bo‘ylama qiyalikning o‘sish qiymati 10 ‰ dan, murakkab sharoitlarda 20 ‰ dan katta olinmaydi [[s|128-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘ndalang kuch koeffitsiyenti",
+   "head": [
+    "Hisobiy tezlik, km/soat",
+    "150",
+    "120",
+    "100",
+    "80",
+    "60",
+    "50",
+    "40",
+    "30 dan kam"
+   ],
+   "rows": [
+    [
+     "μ",
+     "0,08",
+     "0,09",
+     "0,12",
+     "0,14",
+     "0,15",
+     "0,16",
+     "0,17",
+     "0,18"
+    ]
+   ],
+   "src": "s|125-band, 13-ilova 4-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "4-jadvalga izohda μ ning oraliq qiymatlari interpolyatsiya bilan topilishi ko‘rsatilgan [[s|125-band, 13-ilova 4-jadval]]. Jadvaldan ko‘rinadiki, tezlik oshgan sari ruxsat etilgan ko‘ndalang kuch koeffitsiyenti kamayadi: yuqori tezlikda haydovchi va yo‘lovchilar qulayligi hamda shinaning yo‘l bilan ilashishi uchun zaxira kattaroq olinadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Reja va bo‘ylama kesimni o‘zaro muvofiqlashtirish ham talab qilinadi. Rejadagi egriliklar bo‘ylama kesimdagi egriliklar bilan birga joylashganda, ular bo‘ylama egriliklardan 100–150 m uzun bo‘lishi, egrilik cho‘qqilarining siljishi esa kichik egrilik uzunligining 1/4 qismidan oshmasligi kerak [[s|104-band]]. Rejadagi egrilik oxiri bo‘ylama kesimdagi egrilik boshiga tutashtirilmaydi, ular orasidagi masofa 150 m dan kam bo‘lmaydi [[s|105-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Agar uzunligi 500 m dan ortiq va qiyaligi 30 ‰ dan katta tushishning oxirida rejadagi egrilik joylashsa, uning radiusi 13-ilova 1-jadvalidagi qiymatlarga nisbatan 1,5 marta oshiriladi va bu egrilik botiq vertikal egrilik bilan bir joyga to‘g‘ri keltiriladi [[s|105-band]]. Bu talab uzoq tushishda tezlik oshib ketadigan avtomobil uchun burilishni xavfsizroq qiladi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: egrilik radiusi va kengaytirishni aniqlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tuman ahamiyatidagi ko‘cha 60 km/soat hisobiy tezlikda, tekis joyda loyihalanmoqda. 13-ilovaning 1-jadvaliga ko‘ra asosiy joylar uchun rejadagi eng kichik radius 150 m [[s|98-band, 13-ilova 1-jadval]]. Loyihachi joy sharoitiga ko‘ra radiusni 180 m qabul qildi deylik. Bu radius 151–200 m oralig‘iga kiradi, demak, har bir harakat tasmasini 0,6 m ga kengaytirish mumkin [[s|100-band, 13-ilova 2-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘ndalang kuch koeffitsiyentini 70 km/soat uchun topish talab qilinsa, 4-jadvaldagi 80 km/soat (0,14) va 60 km/soat (0,15) qiymatlari orasida chiziqli interpolyatsiya qilinadi: (0,14 + 0,15) / 2 = 0,145 [[s|125-band, 13-ilova 4-jadval]]. Agar shu egrilik uzunligi 500 m dan ortiq va qiyaligi 30 ‰ dan katta tushish oxirida joylashsa, jadvaldagi 150 m 1,5 marta oshirilib, kamida 225 m qabul qilinadi [[s|105-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Bo‘ylama kesim va ko‘rinishni ta’minlash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bo‘ylama kesimda uzun to‘g‘ri qismlarga yo‘l qo‘yilmaydi, uning chegaraviy uzunligi 13-ilovaning 3-jadvali bo‘yicha belgilanadi [[s|103-band]]. Bu jadvalda botiq egriliklar radiusi va bo‘ylama qiyaliklarning algebraik farqiga qarab to‘g‘ri qismning eng katta uzunligi berilgan [[s|103-band, 13-ilova 3-jadval]]. Bo‘ylama qiyaligi katta va uzunligi 300 m dan ortiq bo‘lgan ko‘tarilishlarda qo‘shimcha harakat tasmasini loyihalashga ruxsat beriladi [[s|101-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘cha va yo‘llarda uch turdagi ko‘rinish masofasi ta’minlanadi: to‘siq oldida to‘xtash uchun eng kichik masofa, rejadagi egrilikda yondan ko‘rinishning eng kam masofasi va kesishmalardagi eng kichik ko‘rinish masofasi [[s|118-band]]. Haqiqiy ko‘rinish masofalari minimal qiymatlardan katta bo‘lishi mumkin [[s|119-band]]. To‘xtash uchun ko‘rish masofasi 13-ilova bo‘yicha aniqlanadi [[s|121-band]]; u haydovchi ko‘zi qatnov qismidan 1,2 m balandlikda bo‘lganda, harakat tasmasi o‘rtasida turgan balandligi 0,2 m va undan katta predmetlarni ko‘rishni ta’minlashi kerak [[s|99-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "To‘xtash uchun ko‘rish masofasi sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 230\" width=\"820\" height=\"230\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"230\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">To‘xtash uchun ko‘rish masofasining sxemasi</text>\n<g transform=\"translate(0,-70)\">\n<rect x=\"40\" y=\"200\" width=\"740\" height=\"18\" fill=\"#bdbdbd\"/>\n<line x1=\"40\" y1=\"209\" x2=\"780\" y2=\"209\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"20,14\"/>\n<rect x=\"70\" y=\"170\" width=\"70\" height=\"30\" rx=\"6\" fill=\"#0d5aa7\"/>\n<circle cx=\"125\" cy=\"140\" r=\"5\" fill=\"#c62828\"/>\n<line x1=\"125\" y1=\"140\" x2=\"125\" y2=\"200\" stroke=\"#c62828\" stroke-dasharray=\"4,3\"/>\n<text x=\"135\" y=\"125\" font-size=\"12.5\" fill=\"#c62828\">ko‘z balandligi 1,2 m (99-band)</text>\n<rect x=\"700\" y=\"182\" width=\"18\" height=\"18\" fill=\"#8a5300\"/>\n<text x=\"709\" y=\"172\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#8a5300\">predmet ≥ 0,2 m</text>\n<line x1=\"125\" y1=\"140\" x2=\"709\" y2=\"182\" stroke=\"#0d5aa7\" stroke-width=\"1.5\"/>\n<line x1=\"125\" y1=\"248\" x2=\"709\" y2=\"248\" stroke=\"#333\"/>\n<line x1=\"125\" y1=\"240\" x2=\"125\" y2=\"256\" stroke=\"#333\"/><line x1=\"709\" y1=\"240\" x2=\"709\" y2=\"256\" stroke=\"#333\"/>\n<text x=\"417\" y=\"272\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">To‘xtash uchun eng kichik ko‘rish masofasi — 13-ilova 1-jadval (masalan, 60 km/soatda 85 m)</text>\n<text x=\"417\" y=\"292\" font-size=\"11.5\" text-anchor=\"middle\" fill=\"#555\">Predmet harakat tasmasining o‘rtasida joylashgan deb qabul qilinadi</text></g>\n</svg>",
+   "src": "s|99-band, 13-ilova 1-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Rejadagi egrilikda haydovchi qatnov qismi o‘rtasida turgan balandligi 1 m va undan ortiq obyektlarni ko‘ra oladigan darajada yondan ko‘rinish ta’minlanadi [[s|123-band]]. Murakkab shaharsozlik sharoitida va qayta qurishda buni ta’minlashning iloji bo‘lmasa, hisobiy tezlikni minimal ko‘rinish masofasini ta’minlaydigan darajagacha kamaytirishga yo‘l qo‘yiladi [[s|124-band]]. Ikki qatorli ko‘chalarda quvib o‘tish mumkin bo‘lgan joylarda vertikal qavariq egrilikning minimal radiusi qarama-qarshi avtomobilni ko‘rish masofasi bo‘yicha hisoblanadi [[s|117-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "E’tibor bering: me’yorning 120-bandida to‘xtash uchun ko‘rinish masofasini aniqlashda haydovchi ko‘zining balandligi 1,0 m deb ko‘rsatilgan, 99-bandda esa 1,2 m [[s|99-band]], [[s|120-band]]. Bu tafovut loyihalashda qaysi qiymat qo‘llanganini hisob-kitob tushuntirish xatida aniq ko‘rsatish zarurligini bildiradi.",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Bo‘ylama kesimdagi to‘g‘ri qismning eng katta uzunligi, m",
+   "head": [
+    "Botiq egrilik radiusi, m",
+    "20 ‰",
+    "30 ‰",
+    "40 ‰",
+    "50 ‰",
+    "60 ‰",
+    "80 ‰",
+    "100 ‰"
+   ],
+   "rows": [
+    [
+     "2000",
+     "120",
+     "100",
+     "50",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "4000",
+     "150",
+     "100",
+     "50",
+     "—",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "6000",
+     "550",
+     "440",
+     "320",
+     "220",
+     "140",
+     "60",
+     "—"
+    ],
+    [
+     "8000",
+     "360",
+     "250",
+     "200",
+     "170",
+     "140",
+     "110",
+     "—"
+    ],
+    [
+     "10000",
+     "—",
+     "—",
+     "680",
+     "600",
+     "420",
+     "300",
+     "200"
+    ],
+    [
+     "12000",
+     "680",
+     "500",
+     "400",
+     "350",
+     "250",
+     "200",
+     "—"
+    ],
+    [
+     "15000",
+     "—",
+     "—",
+     "—",
+     "—",
+     "—",
+     "800",
+     "600"
+    ],
+    [
+     "20000",
+     "—",
+     "—",
+     "850",
+     "700",
+     "600",
+     "550",
+     "—"
+    ],
+    [
+     "25000",
+     "—",
+     "—",
+     "—",
+     "—",
+     "900",
+     "800",
+     "—"
+    ]
+   ],
+   "src": "s|103-band, 13-ilova 3-jadval",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Jadval ustunlari bo‘ylama qiyaliklarning algebraik farqini bildiradi. Masalan, botiq egrilik radiusi 8000 m va qiyaliklar farqi 40 ‰ bo‘lsa, bo‘ylama kesimdagi to‘g‘ri qismning eng katta uzunligi 200 m dan oshmasligi kerak [[s|103-band, 13-ilova 3-jadval]]. Loyihachi bo‘ylama kesimni chizishda har bir to‘g‘ri qismni shu jadval bilan solishtirib chiqadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "13-ilovaning 1-jadvali ko‘rish masofalarining tezlikka qanchalik bog‘liqligini yaqqol ko‘rsatadi: 30 km/soatda to‘xtash uchun ko‘rish masofasi 45 m bo‘lsa, 60 km/soatda 85 m, 100 km/soatda esa 200 m [[s|98-band, 13-ilova 1-jadval]]. Tezlik ikki barobar oshganda ko‘rish masofasi ikki barobardan ko‘proq ortadi, chunki tormozlanish yo‘li tezlikning kvadratiga bog‘liq. Shuning uchun turar joy ko‘chalarida past hisobiy tezlik nafaqat piyodalar xavfsizligi, balki ixcham geometriya uchun ham foydali.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalarida suvni chetlatish ham bo‘ylama kesimga bog‘liq. Suv chetlatuvchi ariqlar yo‘l o‘qi bo‘ylab alohida bo‘ylama kesimda loyihalanishi mumkin [[s|115-band]], qurilishdan tashqaridagi ochiq tizimlarning minimal qiyaligi esa normalanmaydi [[s|113-band]]. Shuning uchun qatnov qismi deyarli gorizontal bo‘lgan uchastkalarda ham yon ariqlar va yopiq tarmoq uchun kamida 4 ‰ qiyalikni alohida ta’minlash zarur [[s|112-band]], [[s|114-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ko‘cha kengligini dastlabki baholash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tuman ahamiyatidagi magistral ko‘cha 60 km/soat hisobiy tezlikda, to‘rt tasmali qilib loyihalanmoqda. 2-ilovaga ko‘ra tasma kengligi 3,0–3,50 m, tasmalar soni 2–4, trotuardagi piyoda yo‘lagi 2,25 m [[s|22-band, 2-ilova 1-jadval]]. Tasmalar 3,5 m dan olinsa, qatnov qismi 4 × 3,5 = 14,0 m bo‘ladi; ikki tomondagi piyoda yo‘laklari 2 × 2,25 = 4,5 m qo‘shiladi. Jami 18,5 m — bu ajratuvchi tasmalar, ko‘kalamzor hududlar va himoya zonalarisiz minimal kenglikdir; qurilish chiziqlari orasidagi masofa esa aholi punktlarini rejalashtirish me’yori bo‘yicha belgilanadi [[s|39-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shu ko‘cha bo‘ylab piyodalar o‘tish joylari oralig‘i 300–500 m bo‘lishi kerak [[s|12-band]]. Ko‘cha uzunligi 1800 m bo‘lsa, eng katta oraliqda (500 m) ham 1800 / 500 = 3,6, ya’ni kamida to‘rtta oraliq kerak; demak, ko‘cha uchlaridagi kesishmalardan tashqari kamida uchta oraliq o‘tish joyi joylashtiriladi. Eng kichik oraliq (300 m) qabul qilinsa, oraliqlar soni 1800 / 300 = 6 ga yetadi. Aniq joylashuv piyodalar oqimi tortiladigan obyektlar — maktablar, bekatlar va savdo markazlariga qarab tanlanadi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Ikki ilova jadvallarini solishtirish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Talabalar ko‘pincha 2-ilova va 13-ilova jadvallaridagi qiymatlarni aralashtirib yuboradi. 2-ilovaning 1-jadvali ko‘cha turiga bog‘langan: unda, masalan, 50 km/soatli tuman ahamiyatidagi yo‘l uchun ikki qiymatli reja ustunida 110/140 m, qavariq egrilik uchun 1000 m, botiq egrilik uchun 400 m berilgan [[s|22-band, 2-ilova 1-jadval]]. 13-ilovaning 1-jadvali esa faqat hisobiy tezlikka bog‘langan bo‘lib, 50 km/soatda asosiy joylar uchun rejadagi eng kichik radius 100 m, qavariq radius 1500 m, botiq radius 1200 m [[s|98-band, 13-ilova 1-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘rinib turibdiki, bir xil tezlikda ham ikki jadval qiymatlari mos tushmasligi mumkin. Shuning uchun loyihada qaysi band talabi tekshirilayotgani aniq ko‘rsatiladi: rejadagi minimal radius uchun me’yor 1-formula bo‘yicha hisob va 13-ilovaning 1-jadvaliga moslikni talab qiladi [[s|98-band]], ko‘cha turining umumiy ko‘rsatkichlari uchun esa 2-ilovaga havola qilinadi [[s|22-band]]. Amalda har ikkala talab bajarilishi uchun ikki qiymatdan qat’iyrog‘i, ya’ni kattaroq radius tanlanadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Velosiped harakatini tashkil etishga oid loyiha yechimlari avtomobil harakatining jadalligini hisobga olgan holda avtomobil yo‘llari me’yori talablariga muvofiq ishlab chiqiladi [[s|75-band]]. Shahar ichida velosiped yo‘laklari ko‘cha ko‘ndalang kesimi tarkibida yoki dam olish va turar joy hududlari ichida joylashishi mumkin; har ikki holat uchun 2-ilovada bir xil tasma kengliklari berilgan [[s|22-band, 2-ilova 1-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chasini loyihalash uning turini aniqlashdan boshlanadi. ShNQ 2.07.06-24 ko‘chalarni o‘nta turga ajratadi [[s|3-band]] va tasniflashni harakat jadalligi, tezlik, oqim tarkibi va shahardagi funksiyaga bog‘laydi [[s|18-band]]. Har bir tur uchun ta’minlanadigan jadallik, masalan, magistrallar uchun bir tomonlama harakatda 1000–2500 avt/soat, mahalla ichki yo‘llari uchun 150–300 avt/soat belgilangan [[s|24-band]], [[s|56-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘cha turi tanlangach, hisobiy tezlik, tasmalar soni va kengligi, piyoda yo‘lagi va vertikal egriliklar radiuslari 2-ilovadan olinadi [[s|22-band]]; rejadagi radius, ko‘rish masofalari va tasmani kengaytirish 13-ilova jadvallari va hisoblash formulalari asosida aniqlanadi [[s|98-band]], [[s|100-band]], [[s|125-band]]. Tor ko‘chalar, boshi berk ko‘chalar va ajratuvchi tasmalar uchun me’yor alohida o‘lchamlarni belgilaydi [[s|106-band]], [[s|107-band]], [[s|109-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihachi har bir parametrni me’yorning aniq bandi bilan asoslashi, matndagi noaniqliklarni esa tushuntirish xatida ochiq ko‘rsatishi lozim. Me’yorlar yangilanib turishini hisobga olib, loyihalashdan oldin hujjatning amaldagi tahririni lex.uz da tekshirish tavsiya etiladi.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "Shahar ko‘cha-yo‘llarining asosiy klassifikatsiyasi qanday ta’riflanadi va u nimani belgilaydi?",
+  "ShNQ 2.07.06-24 bo‘yicha shahar ko‘cha-yo‘llari qaysi turlarga bo‘linadi?",
+  "Ko‘chalarni tasniflashda qaysi mezonlar hisobga olinadi?",
+  "Shahar ahamiyatidagi magistral va kollektor yo‘llar uchun qanday harakat jadalligi ta’minlanishi kerak?",
+  "Mahalla ichki (boshi berk) ko‘chalari uchun harakat jadalligi va tugash maydonchasiga qanday talablar qo‘yiladi?",
+  "Uzluksiz harakatli magistrallarda kesishmalar qanday joylashtiriladi va bekatlar orasidagi masofa qancha bo‘ladi?",
+  "1-ilovadagi asosiy shahar yo‘llarining 1- va 2-sinflari bir-biridan nimasi bilan farq qiladi?",
+  "2-ilovaning 1-jadvalida qaysi ko‘rsatkichlar berilgan? Shahar magistralining 1-toifasi uchun hisobiy tezliklar qanday?",
+  "Boshi berk tor ko‘chalarning eni va tugash variantlariga qanday talablar qo‘yiladi?",
+  "Trotuar chetidagi burilish radiusi va markaziy ajratuvchi tasma kengligi qanday me’yorlangan?",
+  "Rejadagi egrilikning minimal radiusi qanday aniqlanadi va unda qaysi jadvallardan foydalaniladi?",
+  "Egrilikda harakat tasmasi qaysi radiuslarda va qancha kengaytiriladi?",
+  "Rejada bir tomonga yo‘nalgan ikki egrilik orasidagi qisqa to‘g‘ri qism qanday hal qilinadi?",
+  "To‘xtash uchun ko‘rish masofasi qanday shartlarda aniqlanadi?",
+  "Bo‘ylama kesimdagi to‘g‘ri qismning chegaraviy uzunligi nimaga bog‘liq?"
+ ]
+}

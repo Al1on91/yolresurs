@@ -2,6 +2,35 @@
  "v": "2026-12-04",
  "items": [
   {
+   "id": "avtomobil-tunnellarini-loyihalash",
+   "title": "Avtomobil tunnellarini loyihalash: qoplama, shamollatish, yoritish va xavfsizlik",
+   "subject": "Sun’iy inshootlarni loyihalash",
+   "date": "2026-12-04",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "avtomobil tunneli",
+    "tunnel qoplamasi",
+    "tunnelni shamollatish",
+    "tunnelni yoritish",
+    "xavfsizlik yo‘lagi",
+    "yong‘inga qarshi himoya",
+    "ShNQ 2.05.05-24"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 1964,
+    "15": 3566,
+    "20": 5005
+   }
+  },
+  {
    "id": "kesishma-va-tutashmalar",
    "title": "Avtomobil yo‘llarida kesishma va tutashmalarni loyihalash",
    "subject": "Avtomobil yo‘llarini loyihalash",
@@ -88,6 +117,65 @@
     "10": 1997,
     "15": 3615,
     "20": 5033
+   }
+  },
+  {
+   "id": "shahar-kocha-yollarini-loyihalash",
+   "title": "Shahar ko‘cha va yo‘llarini loyihalash: tasnif va asosiy parametrlar",
+   "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+   "date": "2026-12-04",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "shahar ko‘chalari",
+    "ko‘cha-yo‘l klassifikatsiyasi",
+    "magistral ko‘cha",
+    "harakat jadalligi",
+    "hisobiy tezlik",
+    "egrilik radiusi",
+    "ko‘rish masofasi",
+    "ShNQ 2.07.06-24"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 2055,
+    "15": 3598,
+    "20": 5069
+   }
+  },
+  {
+   "id": "shahar-piyoda-harakatini-tashkil-etish",
+   "title": "Shaharlarda piyoda va velosiped harakatini tashkil etish",
+   "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+   "date": "2026-12-04",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "piyoda yo‘lkasi",
+    "velosiped yo‘lkasi",
+    "piyoda mintaqasi",
+    "turli sathli o‘tish joyi",
+    "piyoda ko‘prigi",
+    "trotuar kengligi",
+    "ShNQ 2.07.06-24"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 2060,
+    "15": 3604,
+    "20": 4910
    }
   },
   {
