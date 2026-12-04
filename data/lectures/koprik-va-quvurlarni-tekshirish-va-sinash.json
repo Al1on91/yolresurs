@@ -1,0 +1,842 @@
+{
+ "id": "koprik-va-quvurlarni-tekshirish-va-sinash",
+ "title": "Ko‘prik va quvurlarni tekshirish, sinash va diagnostika qilish",
+ "subject": "Sun’iy inshootlardan foydalanish",
+ "date": "2026-12-04",
+ "checked": "2026-12-04",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "ko‘prikni tekshirish",
+  "diagnostika",
+  "statik sinov",
+  "dinamik sinov",
+  "qisman sinov",
+  "inshoot pasporti",
+  "monitoring",
+  "ShNQ 3.06.07-23"
+ ],
+ "src": {
+  "t": {
+   "s": "ShNQ 3.06.07-23",
+   "t": "ShNQ 3.06.07-23 «Ko‘priklar va quvurlar. Tekshirish, sinash va diagnostika qilish qoidalari» (Qurilish va uy-joy kommunal xo‘jaligi vazirining 2023-yil 14-iyuldagi 185-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/6579145",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik qurib bitkazilgani uning loyihadagidek ishlashini hali kafolatlamaydi. Materiallar sifati, yig‘ish aniqligi, yashirin ishlar va foydalanish davrida paydo bo‘ladigan nuqsonlar inshootning yuk ko‘tarish qobiliyatiga bevosita ta’sir qiladi. Shu sababli ko‘priklar va quvurlar foydalanishga topshirilishidan oldin va butun xizmat muddati davomida muntazam tekshirib, zarur hollarda sinab turiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu ishlar amaldagi **ShNQ 3.06.07-23 «Ko‘priklar va quvurlar. Tekshirish, sinash va diagnostika qilish qoidalari»** bilan tartibga solinadi. Me’yor Qurilish va uy-joy kommunal xo‘jaligi vazirining 2023-yil 14-iyuldagi 185-son buyrug‘i bilan tasdiqlangan va avvalgi ShNQ 3.06.07-08 o‘rnini egallagan.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzada tekshirish, diagnostika va sinash qachon majburiy ekani, ish dasturi, ko‘zdan kechirish va instrumental o‘lchashlar, statik, dinamik va qisman sinovlar, natijalarni baholash, hisobot va pasport tuzish, monitoring hamda mehnat muhofazasi talablari ko‘rib chiqiladi. Barcha raqamli qiymatlar me’yorning tegishli bandi bilan keltiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — yo‘l xo‘jaligi mutaxassisiga ko‘prik va quvurlarning texnik holatini me’yor asosida aniqlash, sinov dasturini tuzish va natijalarni to‘g‘ri baholash ko‘nikmasini berishdir.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Me’yorning qo‘llanish sohasi va asosiy tushunchalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor temir yo‘llar, metro va tramvay liniyalari, avtomobil yo‘llari, shahar va aholi punktlari ko‘chalaridagi harakatlanuvchi vaqtinchalik yuklarga mo‘ljallangan ko‘priklarni — yo‘l o‘tkazgichlar, jar ko‘priklar, estakadalar va piyodalar ko‘priklarini — hamda ko‘tarmalar ostidagi quvurlarni tekshirish, diagnostika qilish, statik, dinamik va qisman sinashga taalluqli [[t|Qo‘llanish sohasi]]. U qurilish tugagandan keyin, rekonstruksiyadan (kuchaytirish, kengaytirish, uzaytirish, tabiiy ofatdan keyingi tiklash) oldin va keyin hamda foydalanilayotgan inshootlarga qo‘llaniladi [[t|Qo‘llanish sohasi]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor cheklangan ma’lumot olish uchun loyiha, ilmiy va oliy ta’lim tashkilotlari o‘tkazadigan to‘liq bo‘lmagan tadqiqotlarga, inshootni to‘liq buzilguncha olib boriladigan ilmiy sinovlarga va konstruksiyalarni tayyorlash hamda yig‘ish jarayonidagi nazoratga tatbiq etilmaydi [[t|Qo‘llanish sohasi]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yorda uch xil ish farqlanadi [[t|1-band]] [[t|18-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**tekshirish** — inshootning texnik holatini va loyihaga muvofiqligini aniqlash; diagnostika va sinovsiz alohida bajarilishi mumkin;",
+    "**diagnostika** — texnik holatni davriy baholash, uning natijasi bo‘yicha inshoot pasporti ham tuzilishi mumkin;",
+    "**sinash** — inshootni sinov yuki bilan yuklab, uning kuchlanganlik-deformatsiyalanish holatini va loyihaviy ko‘rsatkichlarga mosligini tekshirish; **qisman sinash** esa shu tarmoqda harakatlanadigan eng og‘ir yuk ostida inshoot ishini o‘rganishdir."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sinash va qisman sinash faqat tekshirish natijalari hisobga olingan holda, tekshirishdan keyin o‘tkaziladi [[t|1-band]]. Barcha ishlarni texnik topshiriq va dastur bo‘yicha ixtisoslashgan tashkilot — ijrochi bajaradi; u yuk ko‘tarish qobiliyatini aniqlash uchun zarur jihozlarga ega bo‘lishi kerak [[t|2-band]]. Suv osti poydevorlarini tekshirish yoki kontakt tarmog‘ini vaqtincha o‘chirish kabi maxsus masalalar uchun buyurtmachi ijrochining taklifi bilan ixtisoslashgan tashkilotlarni jalb qilishi mumkin [[t|3-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tekshirish va diagnostika turlari me’yorda alohida sanab o‘tilgan: diagnostika davriy, birlamchi, rekonstruksiya yoki kapital ta’mirdan keyingi, favqulodda vaziyatlardan keyingi va loyihalash oldidan bo‘ladi; tekshirish esa davriy, birlamchi, rekonstruksiyadan keyingi, rejadan tashqari maxsus va loyihalash oldidan o‘tkaziladi [[t|18-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ijrochining taklifi bilan jalb qilinadigan tashkilotlar qatoriga suv osti ishlari stansiyalari, burg‘ulash brigadalari, grunt laboratoriyalari va elektr hamda kontakt tarmoqlarini nazorat qiluvchi guruhlar kiradi; kelishuvga ko‘ra yo‘l harakati xavfsizligi va boshqa davlat organlari vakillari ham taklif etilishi mumkin. Ijrochi jalb qilingan tashkilotlar ma’lumotlarini o‘z qarorlarida hisobga olishi shart [[t|3-band]]. Diagnostika bilan shug‘ullanuvchi ijrochilar materiallarning asosiy parametrlarini o‘rganish uchun kamida minimal jihozlar to‘plamiga ega bo‘lishi kerak [[t|2-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Foydalanilayotgan inshootlarni tekshirish va diagnostika qilish maxsus masalalarni hal qilish uchun ham o‘tkazilishi mumkin: ta’mir va rekonstruksiya (kuchaytirish) loyihalarini tayyorlash, hisobiy yuk ko‘tarish qobiliyatini aniqlashtirish, og‘ir yuk tashuvchi transport vositalarini o‘tkazishdan oldin va boshqalar [[t|18-band]]. Shunday qilib, tekshirish nafaqat nazorat, balki loyihaviy qarorlar uchun dastlabki ma’lumot manbai hamdir.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tekshirish va sinash qachon majburiy",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Foydalanishga topshirilayotgan barcha yangi ko‘priklar va quvurlar tekshirilishi yoki diagnostika qilinishi shart; 5-bandda sanab o‘tilgan inshootlar sinaladi, 6-bandda ko‘rsatilganlari esa qisman sinaladi [[t|4-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Foydalanishga topshirishdan oldin quyidagi inshootlar albatta sinaladi [[t|5-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Foydalanishga topshirishdan oldin majburiy sinaladigan ko‘priklar",
+   "head": [
+    "№",
+    "Inshoot turi"
+   ],
+   "rows": [
+    [
+     "1",
+     "Tajriba konstruksiyalari, birinchi marta qo‘llanilayotgan texnologiya yoki materiallar"
+    ],
+    [
+     "2",
+     "Murakkab statik noaniq tizimli ko‘priklar, shu jumladan vantli va osma ko‘priklar"
+    ],
+    [
+     "3",
+     "Bir necha turdagi transport harakatlanadigan ko‘priklar"
+    ],
+    [
+     "4",
+     "Oralig‘i 100 m dan ortiq metall va 60 m dan ortiq po‘lat-temirbeton ko‘priklar"
+    ],
+    [
+     "5",
+     "Oralig‘i 50 m dan ortiq temirbeton ko‘priklar"
+    ],
+    [
+     "6",
+     "Individual loyiha bo‘yicha qurilgan piyodalar ko‘priklari"
+    ],
+    [
+     "7",
+     "Polimer kompozit ko‘priklar va ustidagi grunt qalinligi 3 m dan oshmagan polimer kompozit suv o‘tkazuvchi quvurlar"
+    ]
+   ],
+   "src": "t|5-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Boshqa ko‘priklar qabul komissiyasining qarori bilan, loyihachi va foydalanuvchi korxonaning talabiga ko‘ra, masalan, tekshirishda ishonchlilikka shubha tug‘ilganda sinaladi; bunda sinov zarurati asoslanadi [[t|5-band]]. 5-band bo‘yicha sinalishi talab etilmaydigan temir yo‘l va metro ko‘priklari hamda ShNQ 2.05.03-22 bo‘yicha AB yukiga mo‘ljallangan avtomobil yo‘li ko‘priklari qisman sinaladi [[t|6-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Foydalanilayotgan ko‘priklar va quvurlar jadval asosida muntazam tekshiriladi: **tekshirish kamida 10 yilda bir marta, diagnostika kamida 5 yilda bir marta** o‘tkaziladi [[t|11-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Foydalanilayotgan ko‘prikni davriy tekshirish va diagnostika qilish muddatlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 170\" width=\"560\" height=\"170\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"560\" height=\"170\" fill=\"#fff\"/><line x1=\"30\" y1=\"90\" x2=\"530\" y2=\"90\" stroke=\"#333\" stroke-width=\"2\"/><g text-anchor=\"middle\"><text x=\"30\" y=\"115\">0</text><text x=\"155\" y=\"115\">5</text><text x=\"280\" y=\"115\">10</text><text x=\"405\" y=\"115\">15</text><text x=\"530\" y=\"115\">20 yil</text></g><g fill=\"#1f5fa8\"><circle cx=\"155\" cy=\"90\" r=\"7\"/><circle cx=\"280\" cy=\"90\" r=\"7\"/><circle cx=\"405\" cy=\"90\" r=\"7\"/><circle cx=\"530\" cy=\"90\" r=\"7\"/></g><g fill=\"none\" stroke=\"#c00\" stroke-width=\"3\"><rect x=\"272\" y=\"60\" width=\"16\" height=\"16\"/><rect x=\"522\" y=\"60\" width=\"16\" height=\"16\"/></g><circle cx=\"40\" cy=\"145\" r=\"6\" fill=\"#1f5fa8\"/><text x=\"52\" y=\"150\">diagnostika — kamida 5 yilda bir marta</text><rect x=\"320\" y=\"138\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#c00\" stroke-width=\"3\"/><text x=\"342\" y=\"150\">tekshirish — kamida 10 yilda bir marta</text><text x=\"30\" y=\"35\">Foydalanish davri (topshirilgandan keyin)</text></svg>",
+   "src": "t|11-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prikda avariya (tabiiy yoki texnogen favqulodda vaziyat, vagonlarning relsdan chiqishi, gabaritdan katta yuk zarbasi va h.k.) sodir bo‘lsa, tiklash masalasini hal qilishdan oldin asosiy yuk ko‘taruvchi konstruksiyalar tekshiriladi yoki diagnostika qilinadi [[t|7-band]]. Tekshirish yoki diagnostika, zarur bo‘lsa sinov o‘tkazilmaguncha rekonstruksiya loyihalari ishlab chiqilmaydi [[t|8-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yuk cheklovi bo‘lgan ko‘prik kengaytirilsa yoki uzaytirilsa, mavjud ko‘prik, qoida tariqasida, bir vaqtda kuchaytiriladi; buning iloji bo‘lmasa, yangi qism amaldagi me’yorlar bo‘yicha loyihalanadi, cheklov esa yetarli yuk ko‘tarish qobiliyatiga ega bo‘lmagan qism kuchaytirilguncha butun ko‘prikka tatbiq etiladi [[t|9-band]]. Rekonstruksiyadan keyin inshoot yangi qurilgan inshoot hajmida qayta tekshiriladi [[t|10-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Agar inshootdan foydalanish masalasi tekshirish ma’lumotlari bo‘yicha hisob bilan hal etilmasa, sinov o‘tkaziladi [[t|12-band]]. Kapital ta’mir yoki rekonstruksiyadan keyin sinov qism va elementlarda nosozlik aniqlanganda, hisobiy yuk ko‘tarish qobiliyatini aniqlashtirishda, o‘ta og‘ir yuklarni xavfsiz o‘tkazish choralarining samaradorligini baholashda va boshqa asoslangan hollarda kerak bo‘lishi mumkin; sinov zaruratini ijrochi asoslaydi, qarorni inshootdan foydalanuvchi tashkilot qabul qiladi [[t|12-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Oralig‘i 55 m bo‘lgan yangi temirbeton yo‘l o‘tkazgich foydalanishga topshirilmoqda. Temirbeton ko‘priklar uchun chegara 50 m [[t|5-band]], demak bu inshoot topshirishdan oldin albatta sinaladi. Agar xuddi shu oraliq po‘lat-temirbeton bo‘lsa, chegara 60 m bo‘lgani uchun [[t|5-band]] sinov majburiy emas, lekin u AB yukiga mo‘ljallangan bo‘lsa, qisman sinov talab etiladi [[t|6-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yuqoridagi talablar mantiqan bir-biriga bog‘langan: avval inshoot tekshiriladi, natijalarga ko‘ra hisob bilan yuk ko‘tarish qobiliyati aniqlanadi, agar hisob yetarli javob bermasa — sinov o‘tkaziladi [[t|1-band]] [[t|12-band]]. Rekonstruksiya loyihasi esa faqat shu ma’lumotlar asosida tuziladi [[t|8-band]]. Bu tartib loyihachini noaniq boshlang‘ich ma’lumotlarga tayanib qaror qabul qilishdan saqlaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ish dasturi, tayyorgarlik va ob-havo sharoiti",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tekshirish, diagnostika va sinash ijrochi tuzgan dastur asosida bajariladi. Dasturda hal qilinadigan asosiy masalalar va maqsad, tekshirish mazmuni va hajmi, sinovda o‘rganiladigan konstruksiyalar va elementlar, statik va dinamik sinov yuklari hamda texnik hisobot hujjatlarining turi va tarkibi ko‘rsatiladi [[t|13-band]]. Avtomobil yo‘li va shahar ko‘priklarini sinash dasturining sinov yuki miqdori va sxemasiga oid qismi loyihaviy hisob hujjatlari asosida ishlab chiqiladi; dastur buyurtmachi bilan kelishiladi va ijrochi tashkilot rahbari tomonidan tasdiqlanadi [[t|13-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Inshoot xususiyatlari va mahalliy sharoitni hisobga olib, ishlar rahbari dasturning ayrim bandlarini o‘zgartirishi mumkin: qo‘shimcha ishlarni belgilash, tayyorgarlik ishlari tarkibini aniqlash, nazorat o‘lchashlari hajmini, o‘lchov asboblari joyi va yuklash sxemasini aniqlashtirish, yuklashning eng qulay tartibini belgilash [[t|14-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tayyorgarlik ishlarini — vaqtinchalik zinapoyalar va ko‘rik qurilmalarini o‘rnatish, ishchi kuchi va materiallar ajratish, sinov yukini ta’minlash, sinov paytida ko‘prik ustida va ostida harakatni boshqarish — yangi inshootlarda qurilishni bajargan korxona, foydalanilayotgan inshootlarda esa inshoot tegishli bo‘lgan korxona bajaradi [[t|15-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tayyorgarlik ishlarining tarkibi va hajmini tekshirish va sinovni bajaruvchi ijrochi belgilaydi [[t|15-band]]. Agar loyiha tashkilotlarida sinov dasturi uchun zarur hisoblar mavjud bo‘lmasa, buyurtmachi ularni bajarishni ijrochiga yoki loyiha tashkilotlariga topshirishi mumkin; ijrochining so‘roviga ko‘ra loyiha tashkilotlari mavjud hisoblarni taqdim etadi [[t|13-band]]. Diagnostika uchun ijrochi tuzgan namunaviy dasturlardan foydalanishga ruxsat etiladi [[t|13-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qulay ob-havo sharoiti deganda inshootning barcha qismlarini ko‘rish mumkin bo‘lgan, o‘rnatilgan asboblarga salbiy ta’sir bo‘lmagan, sinov yukining xavfsiz harakatiga hech narsa to‘sqinlik qilmaydigan va ishchilar uchun barcha xavfsizlik talablarini bajarish mumkin bo‘lgan sharoit tushuniladi [[t|16-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ishlar qulay ob-havo sharoitida bajariladi. Qor, kuchli yomg‘ir, tuman, tashqi havo harorati **+35 °C dan yuqori yoki –20 °C dan past** bo‘lganda diagnostika, tekshirish va sinash o‘tkazilmaydi; konstruksiyalarda qor, muz yoki qirov bo‘lganda, daryoda muz oqimi yoki muz tiqilishi paytida daryo ustidagi dala ishlari taqiqlanadi [[t|16-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Dala ishlari o‘tkazilmaydigan sharoitlar",
+   "head": [
+    "Omil",
+    "Me’yor talabi"
+   ],
+   "rows": [
+    [
+     "Ob-havo",
+     "Qor, kuchli yomg‘ir, tuman"
+    ],
+    [
+     "Havo harorati",
+     "+35 °C dan yuqori yoki –20 °C dan past"
+    ],
+    [
+     "Konstruksiya yuzasi",
+     "Qor, muz yoki qirov bo‘lsa"
+    ],
+    [
+     "Daryo ustidagi ishlar",
+     "Muz oqimi yoki muz tiqilishi paytida"
+    ]
+   ],
+   "src": "t|16-band",
+   "k": 1
+  },
+  {
+   "t": "h2",
+   "x": "Tekshirish tarkibi va texnik hujjatlarni o‘rganish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tekshirish (diagnostika) jarayonida quyidagi asosiy ishlar bajariladi [[t|19-band]]: texnik hujjatlarni o‘rganish; inshootni ko‘zdan kechirish; nazorat o‘lchashlari va asboblar bilan qayd etish; texnik holat to‘g‘risida hisobot yoki inshootning texnik pasportini tayyorlash.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yangi qurilgan va rekonstruksiya qilingan inshootlarni topshirishdan oldin tekshirishning asosiy vazifasi — ularning tasdiqlangan loyihaga va ShNQ 3.06.04 dagi ishlar sifati talablariga mosligini aniqlash; foydalanilayotgan inshootlarda esa — ularning holati va belgilangan talablarga javob berishini aniqlash [[t|18-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Inshoot holatiga qarab qo‘shimcha ishlar bajarilishi mumkin [[t|20-band]]:",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "material sifatini buzmaydigan usullar (ultratovush, sklerometrik, akustik emissiya va boshqalar) bilan tekshirish;",
+    "temirbeton elementlarda armaturani ochib ko‘rish;",
+    "material talablarga javob bermasa, laboratoriya sinovlari uchun namunalar olish;",
+    "o‘zan holatini o‘rganish va asboblar bilan uzoq muddatli kuzatuvlarni tashkil etish;",
+    "avtomobil yo‘li va shahar ko‘priklarida qatnov qismi qatlamlarini ochib, ularning qalinligini va gidroizolyatsiya holatini aniqlash."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Namunalar inshootning ikkinchi darajali va oldindan zo‘riqtirilmagan qism va elementlaridan olinadi; namuna olingan joylar yopiladi, zarur bo‘lsa kuchaytiriladi [[t|20-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Texnik hujjatlarni o‘rganishda inshoot tavsiflari, hujjat yuritishning to‘liqligi va sifati, qurilishda loyihadan chetga chiqishlar, materiallar sifatining loyihaga mosligi, foydalanish davrida holatning o‘zgarishi, aniqlangan nuqsonlar va ta’mir hajmlari aniqlanadi [[t|26-band]]. Agar texnik hujjatlar mavjud bo‘lmasa va ularni tiklab bo‘lmasa, barcha tekshirish ishlari eng to‘liq hajmda bajariladi [[t|26-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Topshirilayotgan inshootlar hujjatlarini o‘rganishda loyihadan chetga chiqishlarning to‘g‘ri rasmiylashtirilganiga, qurilish materiallarining fizik-mexanik va kimyoviy xossalari loyihaga mosligiga, yig‘ma konstruksiyalarning oraliq qabul qilinishi va muhim yashirin ishlarning rasmiylashtirilganiga e’tibor beriladi [[t|24-band]]. Foydalanilayotgan inshootlarda oldingi tekshiruv, diagnostika va sinov ma’lumotlari hamda ulardagi tavsiyalarning bajarilishi o‘rganiladi [[t|25-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Texnik hujjatlarni yangi inshootlar uchun bosh pudratchi, foydalanilayotgan inshootlar uchun inshoot tegishli bo‘lgan korxona ijrochiga taqdim etadi [[t|23-band]]. Tekshirishda inshoot texnik hujjatlarida qabul qilingan belgilash tizimidan foydalaniladi; hujjatlar bo‘lmasa, idoraviy ko‘rsatmalar bo‘yicha belgilanadi [[t|21-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Texnik hujjatlarni o‘rganish natijasida keyingi ishlarning mazmuni va hajmi aniqlanadi. Masalan, hujjatlarda material sifati bo‘yicha laboratoriya dalolatnomalari to‘liq bo‘lsa, buzmaydigan usullardagi tekshiruv tanlab olingan joylarda bajariladi; agar hujjatlar yo‘qolgan va tiklab bo‘lmasa, me’yor bo‘yicha barcha ishlar eng to‘liq hajmda bajariladi [[t|26-band]]. Namunalar olishda va buzmaydigan usullarni qo‘llashda standartlar va 2-ilova ko‘rsatmalariga amal qilinadi [[t|20-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘zdan kechirish va instrumental o‘lchashlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘zdan kechirishda asosiy e’tibor konstruksiya qism va elementlaridagi nuqsonlarni aniqlashga qaratiladi: yoriqlar, beton ko‘chishi, bo‘shliq va bo‘rtiqlar, choklar va birikmalarning buzilishi, korroziya, ko‘tarma qiyaliklari, yo‘naltiruvchi va qirg‘oqni himoyalovchi damba, suv qochirish, gidroizolyatsiya, deformatsiya choklari va qatnov qismi nuqsonlari [[t|27-band]]. Loy, suv, qor, muz va muzga qarshi reagentlar to‘planib, korroziya yoki himoya qatlami ko‘chishiga olib kelishi mumkin bo‘lgan joylar ham aniqlanadi [[t|27-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sel yoki zilzila xavfi bo‘lgan hududlarda himoya qurilmalari va inshootlari (dambalar, seysmik tayanchlar, tayanch qismlar) holatiga alohida e’tibor beriladi [[t|28-band]]. Aniqlangan nuqsonlar dala hujjatlarida paydo bo‘lish vaqti va sabablari bilan iloji boricha to‘liq tavsiflanadi, eng xavfli va eng ko‘p uchraydiganlari chiziladi yoki suratga olinadi [[t|29-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Barcha aniqlangan nuqsonlar belgilanadi va ahamiyatiga ko‘ra baholanadi; ko‘prik va quvurlarning turli konstruksiyalarida eng ko‘p uchraydigan nosozlik va shikastlar me’yorning 3-ilovasida berilgan [[t|22-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Geodezik asboblar bilan qayd etish harakat sharoitlarining talablarga mosligini baholash, yangi inshootlarda montaj sifatini aniqlash, qiyaliklarni tekshirish va keyingi tekshiruvlarda deformatsiyalarni aniqlash uchun qism va elementlar holatini aniq qayd etish maqsadida bajariladi [[t|31-band]]. Avtomobil yo‘li va shahar ko‘priklarida qatnov qismining bo‘ylama va ko‘ndalang profili, bosh to‘sinlar rejasi va tayanch asosiy qismlarining balandlik holati aniqlanadi [[t|32-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Avtomobil yo‘li ko‘prigida geodezik qayd etiladigan ko‘rsatkichlar",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 230\" width=\"560\" height=\"230\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"560\" height=\"230\" fill=\"#fff\"/><rect x=\"40\" y=\"70\" width=\"480\" height=\"18\" fill=\"#bbb\" stroke=\"#666\"/><rect x=\"60\" y=\"88\" width=\"24\" height=\"100\" fill=\"#d6d6d6\" stroke=\"#666\"/><rect x=\"268\" y=\"88\" width=\"24\" height=\"100\" fill=\"#d6d6d6\" stroke=\"#666\"/><rect x=\"476\" y=\"88\" width=\"24\" height=\"100\" fill=\"#d6d6d6\" stroke=\"#666\"/><g fill=\"#c00\"><circle cx=\"72\" cy=\"66\" r=\"4\"/><circle cx=\"176\" cy=\"66\" r=\"4\"/><circle cx=\"280\" cy=\"66\" r=\"4\"/><circle cx=\"384\" cy=\"66\" r=\"4\"/><circle cx=\"488\" cy=\"66\" r=\"4\"/></g><text x=\"150\" y=\"50\" fill=\"#c00\">1 — qatnov qismining bo‘ylama profili</text><g fill=\"#1f5fa8\"><rect x=\"66\" y=\"184\" width=\"12\" height=\"8\"/><rect x=\"274\" y=\"184\" width=\"12\" height=\"8\"/><rect x=\"482\" y=\"184\" width=\"12\" height=\"8\"/></g><text x=\"110\" y=\"215\" fill=\"#1f5fa8\">4 — tayanch asosiy qismlarining balandlik holati</text><text x=\"300\" y=\"110\">2 — ko‘ndalang profil</text><text x=\"300\" y=\"128\">3 — bosh to‘sinlar rejasi</text><polygon points=\"20,190 30,170 40,190\" fill=\"#333\"/><text x=\"5\" y=\"205\">reper</text></svg>",
+   "src": "t|32-band, 34-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Instrumental qayd etish mustahkam o‘rnatilgan nuqtalar yoki uzoq muddatli belgilardan, qulay ob-havoda (quyosh past va shamolsiz paytda) bajariladi. Barcha nivelirlash belgilari har safar inshootdan tashqarida o‘rnatilgan yagona doimiy reperdan o‘lchanadi; hujjatlarda qayd vaqti, ob-havo, asboblar turi va aniqligi hamda foydalanilgan reperlar ko‘rsatiladi [[t|34-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l o‘tkazgich va estakadalar ostidagi gabarit balandligini tekshirishda kesib o‘tilayotgan pastki yo‘llarning bo‘ylama va ko‘ndalang profillari qayd etiladi [[t|33-band]]. Tayanchlar cho‘kishi yoki og‘ishi, oraliq qurilmalar siljishi, yoriqlar rivojlanishi, dumaloq quvurlar ovalligining oshishi aniqlanganda uzoq muddatli kuzatuv uchun maxsus belgilar o‘rnatiladi [[t|35-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Asosiy o‘lchamlarni nazorat tekshirish inshootning haqiqiy geometrik o‘lchamlari (ruxsat etilgan og‘ishlarni hisobga olib) loyiha, ijro va foydalanish hujjatlaridagi o‘lchamlarga mosligini baholash uchun bajariladi; o‘lchashlar turi va hajmini ishlar rahbari belgilaydi [[t|30-band]]. Suv o‘tkazuvchi quvurlarda nazorat o‘lchashlari 3-ilovadagi talablar bo‘yicha bajariladi [[t|36-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l va metro ko‘priklarida geodezik asboblar bilan rels yo‘lining bo‘ylama profili va rejasi, bosh fermalar (to‘sinlar) bo‘ylama profili va rejasi hamda tayanch asosiy qismlarining balandlik holati aniqlanadi [[t|32-band]]. Qayd etish turlari, ko‘ndalang kesimlar va nuqtalar soni tekshirish dasturida belgilanadi, ishlar rahbari ularni joyida aniqlashtirishi mumkin [[t|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Uzoq muddatli kuzatuvlar turi va davriyligi o‘rganilayotgan hodisaning xususiyati va kutilayotgan rivojlanish tezligini hisobga olgan holda maxsus dasturlarda belgilanadi; kuzatuvlarni maqsadiga qarab ijrochi yoki foydalanuvchi tashkilot olib boradi [[t|35-band]]. Maxsus belgilar ijrochining tavsiyasiga ko‘ra inshootdan foydalanuvchi tashkilot tomonidan o‘rnatiladi [[t|35-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Sinovlarga umumiy talablar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va quvurlarni sinashdan maqsad — ularning kuchlanganlik-deformatsiyalanish holatini va foydalanishdagi ishlash xususiyatlarini tekshirish, loyihaviy ko‘rsatkichlar va hisoblarga mosligini aniqlash [[t|37-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sinov yoki qisman sinov boshlanishidan oldin inshoot quyidagilarni aniqlash imkonini beradigan darajada tekshirilgan bo‘lishi kerak [[t|73-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ol",
+   "x": [
+    "inshootni sinov yuki bilan yuklash mumkinligi (yuk ko‘tarish qobiliyatini pasaytiradigan nuqsonlar va kirish yo‘llarida to‘siqlar yo‘qligi);",
+    "loyihaviy me’yorlar va mavjud nuqsonlarni hisobga olgan holda sinov yukining eng katta ruxsat etilgan qiymati;",
+    "yuklash natijasidagi o‘zgarishlarni aniqlash uchun inshootning dastlabki holati;",
+    "dinamik sinovlarda yuk harakati sharoitlari — yo‘l rejasi, profili va qatnov qismidagi notekisliklar."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prikda bir nechta bir xil konstruksiya (oraliq, tayanch) bo‘lsa, to‘liq hajmdagi sinov ulardan biriga, qolganlariga qisqartirilgan hajmda o‘tkazilishi mumkin [[t|38-band]]. O‘lchov asboblari kerakli aniqlikda barqaror ko‘rsatkich berishi, odatda tekshirilgan standart asboblar bo‘lishi kerak; havo haroratining asboblarga ta’siriga tuzatishlar kiritiladi [[t|39-band]] [[t|40-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Agar asboblar ko‘rsatkichi kutilgan qiymatlardan sezilarli oshsa yoki konstruksiyada kutilmagan o‘zgarishlar (po‘lat elementlarda yoriq va bo‘rtiqlar, temirbetonda beton ko‘chishi va ezilishi) paydo bo‘lsa, ishlar rahbarining qarori bilan sinov to‘xtatiladi va sinov yuki olib tashlanadi; sinov faqat inshoot holati batafsil o‘rganilib, hodisa sababi va xavfi baholangandan keyin davom ettiriladi [[t|42-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sinovdan oldin ishlar rahbari to‘siqlarni bartaraf etish, ko‘prikka yaqinlashish yo‘llarida transport va piyodalar xavfsizligini ta’minlash choralarini ishlab chiqadi; harakat to‘liq to‘xtatilmasa, toraygan sharoitda xavfsiz harakat va asbob ko‘rsatkichlarini olish paytida harakatni to‘xtatish ko‘zda tutiladi [[t|41-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Me’yorga ko‘ra o‘lchov asboblarining ko‘rsatkichlari — aniqligi, o‘lchash chegarasi, chastota tavsiflari — va ularni o‘rnatish usullari barqaror natija olishni ta’minlashi kerak. Standart bo‘lmagan asboblardan uslubiy ko‘rsatmalar mavjud bo‘lganda foydalanish mumkin; sinov paytida asboblar mexanik, iqlimiy va boshqa ta’sirlardan himoyalanadi [[t|39-band]] [[t|40-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Statik sinovlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sinov yukidan inshoot elementlaridagi kuchlanish (zo‘riqish, moment) quyidagidan oshmasligi kerak [[t|43-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Statik sinovda sinov yukidan kuchlanishning yuqori chegarasi",
+   "head": [
+    "Konstruksiya",
+    "Yuqori chegara"
+   ],
+   "rows": [
+    [
+     "Chegaraviy holatlar bo‘yicha hisoblangan",
+     "Hisobiy harakatlanuvchi vaqtinchalik vertikal yukdan kuchlanish (yuk koeffitsiyenti 1, to‘liq dinamik koeffitsiyent bilan)"
+    ],
+    [
+     "Ruxsat etilgan kuchlanishlar bo‘yicha hisoblangan (1962-yilgacha amalda bo‘lgan me’yorlar)",
+     "Hisobiy vaqtinchalik vertikal yukdan kuchlanishning 120 % i"
+    ],
+    [
+     "Kam quvvatli elementli yoki texnik hujjatsiz konstruksiyalar",
+     "Hisobiy yuk ko‘tarish qobiliyatiga mos vaqtinchalik vertikal yukdan kuchlanish"
+    ]
+   ],
+   "src": "t|43-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qoida tariqasida, sinov yukidan kuchlanish **kamida** quyidagicha bo‘lishi kerak: temir yo‘l, tramvay, metro ko‘priklari va AB yukiga mo‘ljallangan ko‘priklarda — shu tarmoqda harakatlanadigan eng og‘ir yukdan kuchlanish; avtomobil yo‘li va shahar ko‘priklarida — 43-bandda ko‘rsatilgan kuchlanishning 70 % i [[t|44-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Avtomobil yo‘li ko‘prigi to‘sinida hisobiy vaqtinchalik yukdan (yuk koeffitsiyenti 1, to‘liq dinamik koeffitsiyent bilan) eguvchi moment 2400 kN·m deb hisoblangan. Sinov yukidan moment 2400 kN·m dan oshmasligi [[t|43-band]] va kamida 0,70 × 2400 = 1680 kN·m bo‘lishi kerak [[t|44-band]]. Demak sinov yuki sxemasi momentni 1680–2400 kN·m oralig‘ida beradigan qilib tanlanadi.",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Statik sinov yukining ruxsat etilgan oralig‘i (avtomobil yo‘li ko‘prigi)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 150\" width=\"540\" height=\"150\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"540\" height=\"150\" fill=\"#fff\"/><line x1=\"40\" y1=\"80\" x2=\"500\" y2=\"80\" stroke=\"#333\" stroke-width=\"2\"/><rect x=\"362\" y=\"65\" width=\"138\" height=\"30\" fill=\"#cfe7cf\" stroke=\"#2e7d32\"/><text x=\"390\" y=\"60\" fill=\"#2e7d32\">ruxsat etilgan</text><line x1=\"362\" y1=\"55\" x2=\"362\" y2=\"105\" stroke=\"#c00\" stroke-width=\"2\"/><line x1=\"500\" y1=\"55\" x2=\"500\" y2=\"105\" stroke=\"#c00\" stroke-width=\"2\"/><text x=\"335\" y=\"125\" fill=\"#c00\">70 %</text><text x=\"480\" y=\"125\" fill=\"#c00\">100 %</text><text x=\"40\" y=\"125\">0</text><text x=\"40\" y=\"30\">Hisobiy vaqtinchalik yukdan kuchlanishga nisbatan (43- va 44-bandlar)</text></svg>",
+   "src": "t|43-band, 44-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Statik sinov yuki sifatida harakatlanuvchi yuklar — lokomotivlar, temir yo‘l tarkibi, metro va tramvay poyezdlari, avtomobillar ishlatiladi; ayrim elementlarni sinash yoki polimer kompozit quvurlarning bikrligini aniqlashda domkratlar va alohida yuklardan foydalanish mumkin [[t|45-band]]. Sinovda ishlatiladigan transport vositalarining og‘irligi sinovdan oldin kamida 5 % aniqlik bilan aniqlanadi [[t|46-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yuklash sxemasi inshoot qism va elementlaridagi kuchlanishlarning ta’sir chiziqlari (sirtlari) bo‘yicha ishlab chiqiladi va 43-banddagi chegaralar doirasida eng katta kuchlanishlarni olishga intiladi [[t|47-band]]. Dastlabki yuklash bosqichma-bosqich, har bosqichda inshoot ishini alohida asboblar bilan kuzatgan holda bajariladi [[t|48-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Har bir yuk holatida ushlab turish vaqti asbob ko‘rsatkichining barqarorlashishi bilan belgilanadi: o‘rganilayotgan deformatsiyalarning o‘sishi **5 daqiqa ichida 5 % dan** oshmasligi kerak [[t|49-band]]. Qoldiq deformatsiyalar dastlabki yuklash natijalari bo‘yicha aniqlanadi; aniqlikni oshirish uchun yuklash, qoida tariqasida, takrorlanadi [[t|49-band]] [[t|50-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Statik sinovda inshoot va uning qismlarining umumiy siljish va deformatsiyalari, element kesimlaridagi kuchlanishlar (nisbiy deformatsiyalar) hamda mahalliy deformatsiyalar — yoriq va choklar ochilishi, birikmalardagi siljishlar o‘lchanadi [[t|51-band]]. O‘lchov nuqtalari yuk ostida eng ko‘p kuchlanadigan qism va elementlarda, shuningdek tekshirish natijalariga ko‘ra o‘rganilishi zarur bo‘lgan joylarda tanlanadi [[t|52-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Inshoot turi va holati hamda sinov maqsadiga qarab burchak deformatsiyalari, qismlarning nisbiy siljishi va vantlar kabi elementlardagi kuchlanishlar ham o‘lchanishi mumkin [[t|51-band]]. Ko‘p hollarda eng katta deformatsiyalarni aniqlash kerak bo‘lganda ushlab turish vaqti kuzatilayotgan deformatsiya o‘sishi, material, birikmalar turi va holati hamda oldingi yuklashlarga qarab belgilanadi [[t|49-band]]. Takroriy yuklashlar sonini sinov natijalariga qarab ishlar rahbari belgilaydi [[t|50-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Sinovda yuk qo‘yilgandan keyin egilish o‘lchagich 10-daqiqada 20,0 mm, 15-daqiqada 20,6 mm ko‘rsatdi. 5 daqiqa ichidagi o‘sish (20,6 – 20,0) / 20,0 = 3 %, bu 5 % dan kam — ko‘rsatkich barqarorlashgan va yukni keyingi holatga o‘tkazish mumkin [[t|49-band]]. Sinovda ishlatiladigan avtomobillar og‘irligi kamida 5 % aniqlik bilan aniqlanadi; yuksiz transport og‘irligini texnik pasportdan olish mumkin [[t|46-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Dinamik va qisman sinovlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Dinamik sinovlar harakatlanuvchi yuklarning dinamik ta’sirini hamda inshootning asosiy dinamik tavsiflari — xususiy tebranishlar chastotasi va shakli, dinamik bikrlik va tebranishlarning so‘nishini aniqlash uchun o‘tkaziladi; piyodalar ko‘priklarida dinamik koeffitsiyent aniqlanmaydi [[t|53-band]]. Dinamik sinovlarda ham kuchlanishlar 43-banddagi qiymatlardan oshmasligi kerak [[t|56-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yuklarning turli tezlikdagi ta’sirini aniqlash uchun ular inshoot ustidan turli tezliklarda o‘tkaziladi; har bir tezlikda kamida 10 marta o‘tish bajariladi [[t|58-band]]. Avtomobil yo‘li va shahar ko‘priklarida zarur bo‘lsa dinamik ta’sir sun’iy notekisliklar — harakat yo‘nalishiga ko‘ndalang yotqizilgan taxtalar orqali kuchaytiriladi; taxtalar orasidagi masofa avtomobil o‘qlari orasidagi masofaga teng olinadi [[t|57-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar ko‘priklarida xususiy tebranishlarni qo‘zg‘atish uchun inshootni silkitish, yuk tashlash, piyodalar yoki ularning guruhlarini yurgizish yoki yugurtirish mumkin; yuk tashlanganda konstruksiya mahalliy shikastdan qum yostiqlar bilan himoyalanadi [[t|55-band]]. Dinamik sinovda siljishlar o‘ziyozar asboblar bilan, afzalroq elektron o‘lchov tizimlari bilan qayd etiladi [[t|59-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qisman sinov shu tarmoq yoki yo‘lda harakatlanishi mumkin bo‘lgan eng og‘ir yuk ostida inshoot ishini o‘rganish uchun o‘tkaziladi; AB avtomobil yukiga mo‘ljallangan ko‘priklar og‘ir avtomobillar bilan qisman sinaladi, oraliq o‘rtasidagi egilish nivelirlash kabi oddiy usullar bilan o‘lchanishi mumkin [[t|60-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ikki va undan ortiq harakat tasmasiga ega AB yukiga mo‘ljallangan ko‘priklarni qisman sinashda bir chetki tasmada avtomobillar qatori joylashtiriladi, bunda oldingi avtomobilning orqa o‘qi bilan keyingisining old o‘qi orasidagi masofa **10 m** bo‘ladi; qo‘shni bo‘sh tasmadan alohida avtomobillar **10–40 km/soat** tezlikda o‘tkaziladi, o‘tishlar soni, qoida tariqasida, kamida beshta [[t|62-band]]. So‘ng qator ikkinchi chetki tasmaga o‘tkaziladi; bir tasmali ko‘priklarda faqat alohida avtomobillar o‘tkaziladi [[t|62-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "AB yukiga mo‘ljallangan ko‘prikni qisman sinash sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\" width=\"560\" height=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"560\" height=\"200\" fill=\"#fff\"/><rect x=\"20\" y=\"40\" width=\"520\" height=\"110\" fill=\"#eee\" stroke=\"#666\"/><line x1=\"20\" y1=\"95\" x2=\"540\" y2=\"95\" stroke=\"#fff\" stroke-width=\"3\" stroke-dasharray=\"14 10\"/><g fill=\"#1f5fa8\"><rect x=\"50\" y=\"52\" width=\"80\" height=\"30\"/><rect x=\"190\" y=\"52\" width=\"80\" height=\"30\"/><rect x=\"330\" y=\"52\" width=\"80\" height=\"30\"/></g><line x1=\"130\" y1=\"67\" x2=\"190\" y2=\"67\" stroke=\"#c00\" stroke-width=\"2\"/><text x=\"145\" y=\"48\" fill=\"#c00\">10 m</text><text x=\"420\" y=\"72\">avtomobillar qatori (chetki tasma)</text><rect x=\"240\" y=\"108\" width=\"80\" height=\"30\" fill=\"#ef8a2f\"/><line x1=\"330\" y1=\"123\" x2=\"400\" y2=\"123\" stroke=\"#333\" stroke-width=\"2\"/><polygon points=\"400,117 412,123 400,129\" fill=\"#333\"/><text x=\"415\" y=\"128\">10–40 km/soat, kamida 5 o‘tish</text><text x=\"20\" y=\"180\">Orqa o‘q va old o‘q orasidagi masofa 10 m (62-band)</text></svg>",
+   "src": "t|62-band",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Sinovlarning asosiy raqamli talablari",
+   "head": [
+    "Talab",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Avtomobil og‘irligini aniqlash aniqligi",
+     "kamida 5 %",
+     "46"
+    ],
+    [
+     "Yuk holatida barqarorlik mezoni",
+     "5 daqiqada deformatsiya o‘sishi 5 % dan oshmasin",
+     "49"
+    ],
+    [
+     "Har bir tezlikdagi o‘tishlar soni (dinamik sinov)",
+     "kamida 10",
+     "58"
+    ],
+    [
+     "Qisman sinovda qatordagi avtomobillar oralig‘i (AB)",
+     "10 m",
+     "62"
+    ],
+    [
+     "Alohida avtomobillar tezligi (AB)",
+     "10–40 km/soat",
+     "62"
+    ],
+    [
+     "Alohida avtomobil o‘tishlari soni (AB)",
+     "kamida 5",
+     "62"
+    ],
+    [
+     "Poyezd o‘tishlari soni (temir yo‘l, metro)",
+     "kamida 12, birinchi 2–3 tasi 5–10 km/soat",
+     "61"
+    ]
+   ],
+   "src": "t|46-, 49-, 58-, 61-, 62-bandlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinib turibdiki, qisman sinov to‘liq sinovga nisbatan soddaroq: unda inshoot holati kuzatiladi, egilish esa nivelirlash kabi oddiy usullar bilan o‘lchanishi mumkin [[t|60-band]]. Shu bilan birga, u shu yo‘lda harakatlanadigan eng og‘ir yuk ostida inshoot qanday ishlashini real sharoitda ko‘rsatadi [[t|60-band]]. Temir yo‘l va metro ko‘priklari og‘ir poyezdlar bilan, AB yukiga mo‘ljallangan avtomobil yo‘li ko‘priklari esa og‘ir avtomobillar bilan qisman sinaladi; egilishni o‘lchash kerak bo‘lsa, poyezd to‘xtatiladi [[t|60-band]] [[t|61-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l va metro ko‘priklarini qisman sinashda muntazam poyezd harakatidan foydalanish tavsiya etiladi; turli tezlikdagi o‘tishlar soni, qoida tariqasida, kamida 12 ta, birinchi ikki-uch o‘tish past tezlikda (5–10 km/soat) bajariladi [[t|61-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Harakatlanuvchi yuklarning dinamik ta’sirini aniqlash uchun yo‘l rejasi yoki qatnov qismidagi notekisliklar sababli inshootda tebranish, zarba va mahalliy kuchlanishlarni keltirib chiqaradigan og‘ir yuklardan foydalaniladi [[t|54-band]]. Dinamik tavsiflarni o‘rganish uchun esa harakatlanuvchi, zarbali, tebratuvchi, shamol va boshqa barqaror tebranish beradigan yuklar ishlatiladi; yuk va o‘lchov nuqtalari kutilayotgan tebranish shakliga qarab joylashtiriladi [[t|55-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Ikki tasmali AB ko‘prigini qisman sinashda avval birinchi chetki tasmada qator turadi va ikkinchi tasmadan kamida 5 marta alohida avtomobil o‘tadi, so‘ng qator ikkinchi chetki tasmaga ko‘chiriladi va bo‘shagan tasmadan yana kamida 5 marta o‘tiladi [[t|62-band]]. Dinamik sinovda esa, masalan, uch xil tezlik tanlansa, har bir tezlikda kamida 10 marta, jami kamida 30 marta o‘tish bajariladi [[t|58-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Natijalarni tahlil qilish va inshootni baholash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Inshootning texnik holati va ish qobiliyati barcha tekshirish, diagnostika va sinov ishlari natijalarini har tomonlama tahlil qilish orqali baholanadi; bunda 4-ilovadagi tavsiyalar va nuqsonlarni darajalarga ajratish usulidan foydalanish mumkin [[t|63-band]]. Nazorat o‘lchashlari ShNQ 3.06.04 dagi tayyorlash va yig‘ishning ruxsat etilgan og‘ishlari bilan solishtiriladi [[t|64-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Nuqsonlarni toifalarga ajratishda ularning yuk ko‘tarish qobiliyati, uzoq muddatlilik va foydalanish sifatiga ta’siri baholanadi. Bunda quyidagi omillar hisobga olinadi [[t|65-band]]:",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "nuqsonning o‘lchami, soni va takrorlanishi;",
+    "paydo bo‘lish vaqti va sababi;",
+    "boshqa nuqsonlarning paydo bo‘lishi va rivojlanishiga ta’siri;",
+    "rivojlanish tezligi va xavfliligi;",
+    "ta’mirlashning texnik imkoniyati va texnik-iqtisodiy maqsadga muvofiqligi, bartaraf etish usullari."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tekshirish va sinov natijalari bo‘yicha hisobiy yuk ko‘tarish qobiliyati 5-ilovadagi me’yoriy hujjatlar asosida hisoblanadi [[t|66-band]]. Natijalarga ko‘ra inshootdan xavfsiz foydalanish choralari ishlab chiqiladi: turli ta’mir ishlari, ayrim elementlarni kuchaytirish, o‘tadigan yuklarni cheklash (avtomobil yo‘li va shahar ko‘priklarida harakat tasmalari sonini kamaytirish yoki avtomobillar orasidagi masofani oshirish), tezlikni pasaytirish [[t|67-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Baholash natijasida ko‘riladigan choralar",
+   "head": [
+    "Chora",
+    "Izoh"
+   ],
+   "rows": [
+    [
+     "Ta’mirlash",
+     "Aniqlangan nuqson va shikastlarni bartaraf etish"
+    ],
+    [
+     "Kuchaytirish",
+     "Ayrim elementlar yuk ko‘tarish qobiliyatini oshirish"
+    ],
+    [
+     "Yukni cheklash",
+     "Tasmalar sonini kamaytirish yoki avtomobillar orasidagi masofani oshirish"
+    ],
+    [
+     "Tezlikni pasaytirish",
+     "Dinamik ta’sirni kamaytirish"
+    ],
+    [
+     "Monitoring",
+     "Nuqson sababi va ta’sirini ishonchli baholab bo‘lmaganda"
+    ]
+   ],
+   "src": "t|67-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Agar nuqsonlar sabablari va ularning foydalanish xossalariga ta’sirini ishonchli baholab bo‘lmasa, inshoot loyiha shartlariga muvofiq ishlashini tasdiqlash uchun yetarli muddatga ekspluatatsion monitoring tashkil etiladi [[t|67-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Baholashda nuqsonlarni darajalarga ajratish usuli qo‘llanilishi mumkin: har bir nuqson inshootning asosiy ko‘rsatkichlariga ta’sir darajasi va uni bartaraf etish murakkabligiga qarab baholanadi [[t|63-band]] [[t|65-band]]. Ruxsat etilgan og‘ishlar yoki boshqa talablar buzilgan bo‘lsa, aniqlangan og‘ishlarning yuk ko‘tarish qobiliyati va foydalanish sifatiga ta’siri baholanadi [[t|64-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Hisobot, pasport va monitoring",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Diagnostika natijasida texnik hisobot tuziladi, buyurtmachining topshirig‘i bilan unga inshoot pasporti ham kiritilishi mumkin [[t|68-band]]. Tekshirish natijasida tuziladigan texnik hisobot hujjatlari tarkibiga inshoot pasportini tayyorlash kiradi [[t|70-band]]. Hisobot olingan barcha ma’lumotlar to‘liq tahlil qilingandan keyingina tuziladi [[t|71-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tekshirish hisobotining asosiy bo‘limlari [[t|71-band]]:",
+   "k": 2
+  },
+  {
+   "t": "ol",
+   "x": [
+    "titul varag‘i va mas’ul ijrochilar ro‘yxati, mundarija, kirish;",
+    "inshoot haqida qisqacha ma’lumot va texnik hujjatlar tahlili;",
+    "tekshirish bo‘yicha inshoot holati (fotosurat, chizma va sxemalar bilan) va o‘lchov chizmalari;",
+    "geodezik o‘lchashlar, instrumental tadqiqotlar, sinov va maxsus tadqiqotlar natijalari;",
+    "yuk ko‘tarish qobiliyatini aniqlash va inshoot pasporti;",
+    "nuqsonlar dalolatnomasi (loyihalash oldidan tekshirilganda);",
+    "inshoot holati bo‘yicha xulosalar, nuqsonlarni bartaraf etish va kelgusida foydalanish bo‘yicha tavsiyalar."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Sinov yoki qisman sinov o‘tkazilganda hisobotga qo‘shimcha ravishda sinov zarurati asoslanishi, sinov dasturi, asosiy bosqichlar fotosuratlari va olingan natijalar kiritiladi [[t|72-band]]. Inshoot pasportida qisqacha ma’lumot, texnik holat ma’lumotlari, o‘lchov chizmalari, fotomateriallar, xulosa va tavsiyalar bo‘ladi [[t|75-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Zarur hollarda loyihalarda qurilish (rekonstruksiya) va foydalanish davrida ko‘prik va quvurlar monitoringi ko‘zda tutiladi; qurilish va ekspluatatsion monitoring o‘zaro bog‘langan bo‘lishi kerak [[t|76-band]]. Monitoring davriy tekshirish, diagnostika va sinovlarni, fizik tavsiflarni (kuchlanish, deformatsiya, egilish, yoriq ochilishi) muntazam instrumental o‘lchashni va boshqaruv qarorlari uchun natijalarni tahlil qilishni o‘z ichiga oladi [[t|78-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Vantli va osma ko‘priklar uchun yuk ko‘taruvchi elementlarning xususiy chastotalari ko‘rsatilgan dinamik pasport tuziladi va bu tavsiflar foydalanish davrida kuzatiladi [[t|79-band]]. Polimer kompozitdan qurilgan ko‘prik va quvurlarda kuchlanganlik-deformatsiyalanish holati monitoringi foydalanish boshlangandan keyin 1, 3, 5, 7 va 10 yilda, so‘ngra har 5–10 yilda o‘tkazilishi tavsiya etiladi [[t|81-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Monitoring dasturida uning maqsadi va vazifalari, kuzatuvlar hajmi va usullari, kuzatuvlarning umumiy davomiyligi va oraliqlari, mas’ul ijrochilar va moliyalashtirish manbalari hamda oraliq va yakuniy natijalarni rasmiylashtirish tartibi ko‘rsatiladi [[t|80-band]]. Qurilish davridagi monitoring elementlardagi deformatsiya va kuchlanishlarni ular qurilayotgan paytda nazorat qiladi, chunki qurilishda eng ko‘p yuklangan elementlar foydalanishdagilardan farq qilishi mumkin [[t|77-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Diagnostika hisobotida titul varag‘i, mundarija, kirish, inshoot haqida ma’lumot, hujjatlar va oldingi ishlar tahlili, ko‘prik osti maydoni, tayanchlar, oraliq qurilmalar, tayanch qismlar, qatnov qismi va kirish yo‘llari holati, o‘lchov chizmalari, zarur hollarda nuqsonlar dalolatnomasi hamda xulosa va keyingi foydalanish bo‘yicha tavsiyalar bo‘ladi [[t|69-band]]. Inshoot pasporti tekshirish jarayonida tayyorlanadi, buyurtmachining topshirig‘i bilan diagnostikada ham tuzilishi yoki alohida ish sifatida bajarilishi mumkin [[t|74-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ekspluatatsion monitoring boshlang‘ich holat va shikastlar rivojlanish tezligi noma’lum bo‘lgan va kuchlanganlik-deformatsiyalanish holatini baholash zarur bo‘lgan inshootlarda o‘tkaziladi; yuk ko‘tarish qobiliyatiga ta’sir qiluvchi shikastlar rivojlanayotgan bo‘lsa, monitoring ular bartaraf etilguncha davom ettiriladi [[t|77-band]]. Monitoring ShNQ 2.05.03, O‘z DSt 1015 va GOST 31937 asosida tashkil etiladi [[t|76-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Mehnat muhofazasi va xavfsizlik",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tekshirish, diagnostika va sinash ishlari QMQ 3.01.02 dagi mehnat muhofazasi va xavfsizlik texnikasi qoidalari hamda me’yorning 1-ilovasiga rioya qilgan holda bajariladi [[t|17-band]]. Dala ishlari boshlanishidan oldin barcha ishchilar xavfsiz ish usullarini va inshoot holati o‘zgarganda qanday harakat qilishni bilishi kerak [[t|1-ilova, 2-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Asosiy xavfsizlik talablari (1-ilova)",
+   "head": [
+    "Talab",
+    "Qiymat yoki shart"
+   ],
+   "rows": [
+    [
+     "Kuchlanish ostidagi yoki izolyatsiyalanmagan simlarga yaqinlashish",
+     "2 m dan yaqin emas; aks holda liniya vaqtincha o‘chiriladi"
+    ],
+    [
+     "42 V dan yuqori qo‘l elektr mashinalari",
+     "Faqat maxsus yo‘riqnomani biladigan shaxslar"
+    ],
+    [
+     "Yerdan, suvdan yoki konstruksiyadan balandligi 1 m dan ortiq yo‘laklar",
+     "Panjara bilan to‘siladi"
+    ],
+    [
+     "Narvonlar qiyaligi",
+     "60° dan oshmasligi kerak"
+    ],
+    [
+     "Kengligi 100 m dan ortiq daryolar ustidagi ko‘priklar",
+     "Qutqaruv vositalari ishdan oldin tekshiriladi"
+    ],
+    [
+     "Muz ustida turib ishlash",
+     "Taqiqlanadi"
+    ]
+   ],
+   "src": "t|1-ilova, 6-, 7-, 11-, 12-, 17-, 18-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ishchilar inshoot ustida himoya kaskalarida, foydalanilayotgan inshootning harakat qismida esa to‘q sariq rangli signal kamzullarida ishlaydi [[t|1-ilova, 21-band]]. Sinov paytida avtomobil yo‘li va shahar ko‘priklariga yaqinlashish yo‘llari amaldagi yo‘l harakati qoidalariga muvofiq yopiladi, sinovda ishtirok etmaydigan shaxslarning inshoot ustida va ostida bo‘lishi taqiqlanadi [[t|1-ilova, 23-band]] [[t|1-ilova, 24-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Suv ustida ishlaganda ijrochi xodimlarni qutqaruv vositalari bilan ta’minlaydi; qishda ishchilarning vaqti-vaqti bilan isinishi tashkil etiladi; polimer asosli yelimlar bilan rezina qo‘lqoplarda ishlanadi [[t|1-ilova, 10-band]] [[t|1-ilova, 16-band]] [[t|1-ilova, 13-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Inshootga egalik qiluvchi tashkilot ko‘zdan kechirish, instrumental o‘lchash, asboblarni o‘rnatish va yechish ishlarida xavfsizlik choralarini amalga oshiradi, ishlar rahbari esa mehnat muhofazasi talablari bajarilishini nazorat qiladi [[t|1-ilova, 3-band]] [[t|1-ilova, 4-band]]. Harakat qisman to‘xtatilgan inshootlarda ishlar harakat xavfsizligiga ta’sir qilmasligi va ishchilar himoyalangan bo‘lishi kerak [[t|1-ilova, 5-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘tarish moslamalari, domkratlar va maxsus qurilmalar bilan ishlar tajribali shaxs rahbarligida bajariladi; bir necha qavatda bir vaqtda ishlanganda pastdagilar himoyalanadi [[t|1-ilova, 8-band]] [[t|1-ilova, 9-band]]. Xodimlar maxsus kiyim, poyafzal va himoya vositalari, dori-darmon va birinchi yordam vositalari bilan ta’minlanadi; tor joylarda (to‘sinlar orasi, yopiq konstruksiyalar ichi) keskin harakat qilmaslik va yugurmaslik talab etiladi [[t|1-ilova, 14-band]] [[t|1-ilova, 15-band]] [[t|1-ilova, 19-band]]. To‘liq tugallanmagan inshootlar xavfli holat ehtimolini hisobga olib ko‘zdan kechiriladi [[t|1-ilova, 22-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 3.06.07-23 ko‘prik va quvurlarning butun hayotiy davri — foydalanishga topshirishdan tortib rekonstruksiya va monitoringgacha — texnik holatini nazorat qilishning yagona tartibini belgilaydi. Yangi inshootlar topshirishdan oldin tekshiriladi, murakkab va katta oraliqli ko‘priklar esa albatta sinaladi [[t|4-band]] [[t|5-band]]. Foydalanilayotgan inshootlar kamida 10 yilda bir marta tekshirilib, kamida 5 yilda bir marta diagnostika qilinadi [[t|11-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sinovlarda asosiy qoida — sinov yuki inshootni hisobiy yukdan ortiq kuchlantirmasligi, lekin avtomobil yo‘li ko‘priklarida uning kamida 70 % iga yetishi kerak [[t|43-band]] [[t|44-band]]. Natijalar inshootdan xavfsiz foydalanish choralari — ta’mir, kuchaytirish, yuk yoki tezlikni cheklash va monitoring uchun asos bo‘ladi [[t|67-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Amaliyotda bu me’yor ko‘priklarni loyihalash me’yori ShNQ 2.05.03-22 va qurilish ishlari sifati talablari ShNQ 3.06.04 bilan birga qo‘llaniladi [[t|Qo‘llanish sohasi]].",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "Tekshirish, diagnostika va sinash bir-biridan nimasi bilan farq qiladi?",
+  "Qaysi ko‘priklar foydalanishga topshirishdan oldin albatta sinaladi? Oraliq uzunligi bo‘yicha chegaralarni ayting.",
+  "Qaysi ko‘priklar qisman sinaladi?",
+  "Foydalanilayotgan ko‘priklar qanday davriylikda tekshiriladi va diagnostika qilinadi?",
+  "Qanday ob-havo va harorat sharoitida dala ishlari o‘tkazilmaydi?",
+  "Avtomobil yo‘li ko‘prigida geodezik asboblar bilan qaysi ko‘rsatkichlar aniqlanadi? Reperga qanday talab qo‘yiladi?",
+  "Sinov boshlanishidan oldin tekshirish qanday masalalarni hal qilishi kerak?",
+  "Statik sinovda sinov yukidan kuchlanishning yuqori va quyi chegaralari qanday belgilanadi?",
+  "Har bir yuk holatida ushlab turish vaqti qanday mezon bilan aniqlanadi?",
+  "Qaysi hollarda sinov to‘xtatiladi?",
+  "AB yukiga mo‘ljallangan ko‘prikni qisman sinash tartibini tushuntiring.",
+  "Tekshirish natijalariga ko‘ra qanday choralar ishlab chiqiladi?",
+  "Polimer kompozit ko‘prik va quvurlar monitoringi qanday muddatlarda o‘tkazilishi tavsiya etiladi?"
+ ]
+}

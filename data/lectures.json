@@ -31,6 +31,36 @@
    }
   },
   {
+   "id": "koprik-va-quvurlarni-tekshirish-va-sinash",
+   "title": "Ko‘prik va quvurlarni tekshirish, sinash va diagnostika qilish",
+   "subject": "Sun’iy inshootlardan foydalanish",
+   "date": "2026-12-04",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "ko‘prikni tekshirish",
+    "diagnostika",
+    "statik sinov",
+    "dinamik sinov",
+    "qisman sinov",
+    "inshoot pasporti",
+    "monitoring",
+    "ShNQ 3.06.07-23"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 2086,
+    "15": 3691,
+    "20": 5010
+   }
+  },
+  {
    "id": "kopriklar-va-quvurlarni-loyihalash",
    "title": "Ko‘priklar va quvurlarni loyihalashning asosiy talablari",
    "subject": "Sun’iy inshootlarni loyihalash",
