@@ -1,5 +1,5 @@
 {
- "v": "2026-12-03",
+ "v": "2026-12-04",
  "items": [
   {
    "id": "kesishma-va-tutashmalar",
@@ -28,6 +28,36 @@
     "10": 1937,
     "15": 3450,
     "20": 4788
+   }
+  },
+  {
+   "id": "kopriklar-va-quvurlarni-loyihalash",
+   "title": "Ko‘priklar va quvurlarni loyihalashning asosiy talablari",
+   "subject": "Sun’iy inshootlarni loyihalash",
+   "date": "2026-12-04",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "ko‘prik",
+    "suv o‘tkazuvchi quvur",
+    "oraliq qurilma",
+    "gabarit",
+    "toshqin ehtimolligi",
+    "yuvilish",
+    "AK yuki",
+    "ShNQ 2.05.03-22"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 1997,
+    "15": 3615,
+    "20": 5033
    }
   },
   {

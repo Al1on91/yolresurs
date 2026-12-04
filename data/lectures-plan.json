@@ -40,8 +40,8 @@
    "id": "s06",
    "topic": "Ko‘priklar va quvurlarni loyihalashning asosiy talablari",
    "basis": "ShNQ 2.05.03-22 (lex.uz 6130301)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "kopriklar-va-quvurlarni-loyihalash"
   },
   {
    "id": "s07",
@@ -272,5 +272,5 @@
   "a20261130-08",
   "a20261130-09"
  ],
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }

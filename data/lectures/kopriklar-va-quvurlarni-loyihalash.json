@@ -1,0 +1,810 @@
+{
+ "id": "kopriklar-va-quvurlarni-loyihalash",
+ "title": "Ko‘priklar va quvurlarni loyihalashning asosiy talablari",
+ "subject": "Sun’iy inshootlarni loyihalash",
+ "date": "2026-12-04",
+ "checked": "2026-12-04",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "ko‘prik",
+  "suv o‘tkazuvchi quvur",
+  "oraliq qurilma",
+  "gabarit",
+  "toshqin ehtimolligi",
+  "yuvilish",
+  "AK yuki",
+  "ShNQ 2.05.03-22"
+ ],
+ "src": {
+  "k": {
+   "s": "ShNQ 2.05.03-22",
+   "t": "ShNQ 2.05.03-22 «Ko‘priklar va quvurlar» (Qurilish vazirligining 2022-yil 15-iyundagi 109-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/6130301",
+   "st": "amended"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘priklar va suv o‘tkazuvchi quvurlar avtomobil yo‘lining eng mas’uliyatli va eng qimmat inshootlari hisoblanadi. Yo‘l poyi bir necha yilda ta’mirlanishi mumkin bo‘lsa, ko‘prik o‘nlab yillar davomida harakatni to‘xtovsiz o‘tkazishi, toshqin suvlarini zararsiz o‘tkazib yuborishi va og‘ir transport yuklariga bardosh berishi kerak. Shuning uchun ularni loyihalashda yo‘lning boshqa elementlariga qaraganda qat’iyroq talablar qo‘yiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida bu masalalar amaldagi **ShNQ 2.05.03-22 «Ko‘priklar va quvurlar»** shaharsozlik normalari va qoidalari bilan tartibga solinadi. Me’yor Qurilish vazirligining 2022-yil 15-iyundagi 109-son buyrug‘i bilan tasdiqlangan va avvalgi ShNQ 2.05.03-12 o‘rnini egallagan. U umumiy foydalanishdagi avtomobil yo‘llari, shahar va aholi punktlari ko‘chalari hamda xo‘jalik yo‘llaridagi ko‘priklar, yo‘l o‘tkazgichlar, quvurlar va yer osti yo‘llarining asosiy konstruksiyalarini loyihalashga taalluqli.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ushbu ma’ruzada ko‘prik va quvurlarni joylashtirish, ularning konstruksiyasiga, gabaritlariga, suv oqimi ta’siriga, qatnov qismiga, yo‘l bilan tutashtirishga, suv qochirishga, foydalanish jihozlariga hamda yuklarga qo‘yiladigan asosiy talablar ko‘rib chiqiladi. Barcha raqamli qiymatlar me’yorning tegishli bandi ko‘rsatilgan holda keltiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga ko‘prik va quvurlarni loyihalashning me’yoriy asoslarini tushuntirish, loyihaviy yechimni yo‘l toifasi, suv rejimi va yuklar bilan bog‘lab asoslash ko‘nikmasini shakllantirishdir. Konstruksiyalarni (beton, temirbeton, po‘lat, yog‘och) mustahkamlikka hisoblashning batafsil qoidalari me’yorning keyingi boblarida berilgan va alohida mavzu sifatida o‘rganiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Me’yorning qo‘llanish sohasi va umumiy qoidalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor ko‘prik va quvurlarni barcha iqlim sharoitlarida hamda hisobiy seysmikligi 9 ballgacha bo‘lgan hududlarda loyihalash talablarini belgilaydi [[k|3-band]]. U soatiga 200 km va undan yuqori tezlikdagi yo‘lovchi temir yo‘llaridagi ko‘priklarga, ochiladigan ko‘priklar mexanizmlariga hamda sanoat korxonalariga tegishli xizmat estakadalari va galereyalariga tatbiq etilmaydi [[k|3-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yangi qurilayotgan yoki rekonstruksiya qilinayotgan inshoot loyihasi quyidagilarni ta’minlashi kerak [[k|3-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "inshootdan uzoq muddat uzluksiz foydalanish;",
+    "transport vositalarining xavfsiz va bir tekis harakati hamda piyodalarning xavfsiz o‘tishi;",
+    "ehtimoliy toshqin suvlarini inshootga zarar yetkazmasdan o‘tkazish;",
+    "amaldagi shaharsozlik normalari va davlat standartlariga muvofiqlik;",
+    "ekologik muvozanatni saqlash va atrof-muhitga xavfli oqibatlarning oldini olish;",
+    "arxitekturaviy ifodalilik."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyiha yechimi asosiy texnik yechimlarni tanlash va raqobatdosh variantlarning texnik-iqtisodiy ko‘rsatkichlarini taqqoslash orqali asoslanadi [[k|4-band]]. Rekonstruksiyada inshootning texnik holati, yuk ko‘tarish qobiliyati va rekonstruksiyadan keyingi xizmat muddati hisobga olinadi; yo‘l toifasi oshirilganda mavjud inshootlar va ularning kengligini imkon qadar saqlab qolish tavsiya etiladi. Bunday inshootlar ShNQ 3.06.07 bo‘yicha tekshiriladi va sinaladi, natijalarga ko‘ra ular saqlanadi, kuchaytiriladi yoki to‘liq almashtiriladi [[k|5-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘priklar va quvurlar mukammal (kapital) inshoot sifatida loyihalanadi [[k|6-band]]. Yog‘och quvurlar qo‘llanilmaydi. Yog‘och ko‘priklarga faqat III toifadan past avtomobil yo‘llarida hamda mahalliy ko‘cha va yo‘llarda ruxsat etiladi; issiq yuk (suyuq cho‘yan, shlak va h.k.) tashiladigan yo‘llarda ular taqiqlanadi [[k|6-band]]. Yog‘och oraliq qurilmalar beton yoki temirbeton tayanchlarga o‘rnatilsa, kelgusida ularni temirbeton oraliq qurilmalar bilan almashtirish imkoniyati ko‘zda tutiladi [[k|6-band]].",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘prik va quvurlarni joylashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik joyini tanlash, uni oraliqlarga bo‘lish, rejadagi va profildagi holatini belgilashda yo‘l trassasi yoki shaharsozlik yechimi, daryo o‘zani, geologiya, gidrogeologiya, ekologiya, landshaft va boshqa mahalliy sharoitlar hisobga olinadi [[k|7-band]]. Suv o‘tkazuvchi inshootlarning soni va o‘lchamlari ularning tabiatga ta’sirini hisobga olgan holda gidravlik hisoblar bilan aniqlanadi; bir nechta suv oqimini bitta inshoot ostidan o‘tkazish asoslangan bo‘lishi kerak [[k|7-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kichik va o‘rta avtomobil yo‘li hamda shahar ko‘priklari yo‘lning qabul qilingan uchastkasidagi istalgan profil va rejada joylashtirilishi mumkin [[k|8-band]]. Uzunligi 150 m dan ortiq ko‘priklarda qatnov qismining bo‘ylama qiyaligi avtomobil yo‘li ko‘priklarida 30 ‰ dan, shahar ko‘priklarida 40 ‰ dan, yog‘och qoplamali barcha ko‘priklarda 20 ‰ dan oshmasligi kerak [[k|8-band]]. Muz qatlami tez-tez hosil bo‘ladigan joylarda 20 ‰ dan katta qiyalik tavsiya etilmaydi; tog‘li hududlarda tik qiyaliklarda qatnov qismi yuzasi g‘adir-budur qilinadi [[k|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Uzunligi 150 m dan ortiq ko‘priklarda qatnov qismining eng katta bo‘ylama qiyaligi",
+   "head": [
+    "Ko‘prik turi",
+    "Bo‘ylama qiyalik, ‰ ko‘pi bilan"
+   ],
+   "rows": [
+    [
+     "Avtomobil yo‘li ko‘priklari",
+     "30"
+    ],
+    [
+     "Shahar ko‘priklari",
+     "40"
+    ],
+    [
+     "Yog‘och qoplamali barcha ko‘priklar",
+     "20"
+    ]
+   ],
+   "src": "k|8-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Quvurlar (shu jumladan piyodalar tunnellari) va ko‘prik gumbazlari ustidagi tuproq qatlami qalinligi 1-jadvaldagi qiymatlardan kam bo‘lmasligi kerak [[k|9-band]]. Qalinlik quvur yoki gumbaz konstruksiyasining eng yuqori nuqtasidan qatnov qismi qatlamlarining ostigacha o‘lchanadi [[k|9-band, 1-jadval]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Quvurlar va gumbazlar ustidagi tuproqning eng kam qalinligi, m (avtomobil yo‘llari)",
+   "head": [
+    "Yo‘l turi",
+    "Temirbeton quvurlar",
+    "Metall quvurlar",
+    "Ko‘prik gumbazlari"
+   ],
+   "rows": [
+    [
+     "Umumiy foydalanishdagi avtomobil yo‘llari, shahar va aholi punktlari ko‘chalari, xo‘jalik yo‘llari",
+     "0,5",
+     "0,5*",
+     "0,2"
+    ],
+    [
+     "Xo‘jaliklar ichidagi avtomobil yo‘llari va mahalliy ahamiyatdagi yo‘llar",
+     "0,2**",
+     "—",
+     "—"
+    ]
+   ],
+   "src": "k|9-band, 1-jadval",
+   "k": 1
+  },
+  {
+   "t": "note",
+   "x": "* Metall quvur konstruksiyasi ustidan yo‘l to‘shamasining ustigacha bo‘lgan masofa kamida 0,8 m bo‘lishi kerak. ** Tuproq ko‘tarmaning yelka sathigacha masofa kamida 0,5 m bo‘lishi kerak [[k|9-band, 1-jadval]]. Asoslar yetarli bo‘lsa, avtomobil yo‘llari va ko‘chalar ostidagi quvurlar ustidagi qatlam 0,5 m dan kam qabul qilinishi mumkin; bunda vaqtinchalik yuklarning dinamik ta’siri hisobga olinadi [[k|9-band]].",
+   "k": 3
+  },
+  {
+   "t": "fig",
+   "cap": "Metall quvur ustidagi tuproq qatlami",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 260\" width=\"520\" height=\"260\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"520\" height=\"260\" fill=\"#fff\"/><polygon points=\"20,230 140,70 380,70 500,230\" fill=\"#e8dcc0\" stroke=\"#7a6a48\"/><rect x=\"140\" y=\"58\" width=\"240\" height=\"12\" fill=\"#555\"/><text x=\"260\" y=\"50\" text-anchor=\"middle\">yo‘l to‘shamasi</text><circle cx=\"260\" cy=\"175\" r=\"45\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"3\"/><text x=\"260\" y=\"180\" text-anchor=\"middle\">quvur</text><line x1=\"320\" y1=\"58\" x2=\"320\" y2=\"130\" stroke=\"#c00\"/><line x1=\"312\" y1=\"58\" x2=\"328\" y2=\"58\" stroke=\"#c00\"/><line x1=\"312\" y1=\"130\" x2=\"328\" y2=\"130\" stroke=\"#c00\"/><text x=\"330\" y=\"100\" fill=\"#c00\">≥ 0,8 m</text><line x1=\"205\" y1=\"70\" x2=\"205\" y2=\"130\" stroke=\"#06c\"/><line x1=\"197\" y1=\"70\" x2=\"213\" y2=\"70\" stroke=\"#06c\"/><line x1=\"197\" y1=\"130\" x2=\"213\" y2=\"130\" stroke=\"#06c\"/><text x=\"150\" y=\"105\" fill=\"#06c\">≥ 0,5 m</text><line x1=\"230\" y1=\"130\" x2=\"300\" y2=\"130\" stroke=\"#999\" stroke-dasharray=\"4 3\"/><text x=\"20\" y=\"252\">0,5 m — quvur ustidan to‘shama qatlamlari ostigacha; 0,8 m — to‘shama ustigacha</text></svg>",
+   "src": "k|9-band, 1-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Umumiy foydalanishdagi yo‘l ostida metall gofrlangan quvur loyihalanmoqda. Quvur ustidan to‘shama qatlamlari ostigacha bo‘lgan masofa kamida 0,5 m bo‘lishi bilan birga, to‘shama ustigacha jami kamida 0,8 m bo‘lishi kerak [[k|9-band, 1-jadval]]. Agar to‘shama qatlamlarining umumiy qalinligi 0,25 m bo‘lsa, birinchi shart bo‘yicha 0,5 + 0,25 = 0,75 m chiqadi, bu 0,8 m dan kam; demak, hal qiluvchi shart — 0,8 m, ya’ni quvur ustidagi tuproq kamida 0,55 m qabul qilinadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Konstruksiyalarga qo‘yiladigan asosiy talablar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va quvurlarning konstruksiyasi, arxitekturasi, materiallari va jihozlari foydalanish (shu jumladan ta’mirlash), joriy saqlash, rekonstruksiya va qurilish uchun texnologik jihatdan qulay bo‘lishi kerak; oraliq qurilma, tayanch va quvurlarning asosiy o‘lchamlarini belgilashda unifikatsiya va modullik tamoyillari qo‘llaniladi [[k|10-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik o‘qi yo‘lning to‘g‘ri uchastkasiga perpendikulyar bo‘lganda hisobiy oraliq uzunliklari 3, 6, 9, 12, 15, 18, 21, 24, 33 va 42 m qabul qilinadi; katta oraliqlarda uzunlik 21 m ga karrali olinadi [[k|11-band]]. Kesilgan (alohida) oraliq qurilmalar temirbetondan 42 m gacha, boshqa materiallardan 33 m gacha shu qatordan tanlanadi [[k|11-band]]. Murakkab tizimli ko‘priklarning ayrim oraliqlarida, 9 m dan kichik yog‘och ko‘prik oraliqlarida va boshqa hollarda texnik-iqtisodiy asoslash bilan bu qatordan chetga chiqishga ruxsat etiladi [[k|12-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Daryo kechuvlarida oqimni yo‘naltirish yoki yuvilishdan himoya qilish zarur bo‘lsa, yo‘naltiruvchi va qirg‘oqni himoyalovchi inshootlar loyihalanadi. Bu o‘zandagi suv miqdori umumiy hisobiy suv miqdorining kamida 15 % ini tashkil etganda yoki ko‘prik ostidagi o‘rtacha hisobiy oqim tezligi 1 m/s dan oshganda talab etiladi [[k|15-band]]. Quvurlar va kichik ko‘priklarning (25 m gacha) kirish va chiqish tomonlarida gidravlik hisob asosida suv tezligini pasaytiruvchi qurilmalar ko‘zda tutiladi [[k|15-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Suv o‘tkazuvchi quvurlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Quvurning teshik o‘lchami (eni va balandligi) uning uzunligiga bog‘liq: uzunligi (yoki ko‘rish quduqlari orasidagi masofa) 20 m gacha bo‘lganda kamida 1,0 m, 20 m va undan ortiq bo‘lganda kamida 1,25 m qabul qilinadi [[k|16-band]]. Quvurlar va kichik ko‘priklarning teshiklari piyodalar va chorva o‘tishi, zarur bo‘lsa past va tor qishloq xo‘jaligi texnikasi o‘tishi uchun kattalashtirilishi mumkin [[k|16-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Suv o‘tkazuvchi quvurlar, qoida tariqasida, bosimsiz rejimda ishlashga loyihalanadi; umumiy tarmoqdagi yo‘llarda yarim bosimli yoki bosimli rejimga faqat katta suv sarflari uchun ruxsat etiladi [[k|17-band]]. Quvur ichidagi suv oqimi tezligi o‘zanga kirish joyidagi tezlikdan 1,2–1,5 marta katta qabul qilinadi [[k|17-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Quvurlar kirish va chiqish bosh qismlari bilan birga loyihalanadi. Metall quvurlarni bosh qismsiz ham loyihalash mumkin; bunda kesilmagan quvur ko‘tarmadan kamida 0,2 m, qiya kesilgan quvur esa kamida 0,5 m chiqib turishi kerak [[k|18-band]]. Muz yoki qor parchalari oqadigan, sel o‘tishi mumkin bo‘lgan joylarda quvurlar qo‘llanilmaydi; sel va muzli suvni o‘tkazish uchun teshigi kamida 4 m bo‘lgan bir oraliqli ko‘priklar yoki sel o‘tkazgichlar ko‘zda tutiladi [[k|19-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bosimsiz rejimda hisobiy toshqin paytida suv sathi bilan quvurning ichki yuzasining eng yuqori nuqtasi orasida bo‘sh oraliq qoldiriladi [[k|26-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Bosimsiz quvurlarda suv sathidan quvur shipigacha bo‘lgan eng kam oraliq",
+   "head": [
+    "Quvur kesimi",
+    "Balandligi 3,0 m gacha",
+    "Balandligi 3,0 m dan ortiq"
+   ],
+   "rows": [
+    [
+     "Dumaloq va gumbazsimon",
+     "quvur balandligining 1/4 qismi",
+     "0,75 m"
+    ],
+    [
+     "To‘g‘ri to‘rtburchakli",
+     "quvur balandligining 1/6 qismi",
+     "0,5 m"
+    ]
+   ],
+   "src": "k|26-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sug‘oriladigan hududlarda yo‘llar ostidagi sun’iy suv oqimlari quvurlarida bu oraliq balandligi 1,0 m gacha bo‘lgan quvurlar uchun kamida 0,1 m, balandligi 1,0 m dan 3,0 m gacha bo‘lganlar uchun balandlikning kamida 1/10 qismi qabul qilinadi [[k|26-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Balandligi 12 m dan ortiq ko‘tarmalar ostidagi quvurlarda qurilish ko‘tarilishi (strelka) tuproq og‘irligidan kutilayotgan cho‘kishni hisobga olib belgilanadi [[k|51-band]]. Ko‘tarma balandligi 12 m va undan kam bo‘lsa, quvur novining qurilish ko‘tarilishi asos gruntiga qarab olinadi [[k|51-band]]:",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Quvurlarning qurilish ko‘tarilishi (h — ko‘tarma balandligi, 12 m gacha)",
+   "head": [
+    "Asos grunti",
+    "Qurilish ko‘tarilishi"
+   ],
+   "rows": [
+    [
+     "Qum, shag‘al va chaqiq aralash gruntlar",
+     "1/80 h"
+    ],
+    [
+     "Gil, supes va qumloq gruntlar",
+     "1/50 h"
+    ],
+    [
+     "Qum-shag‘al yoki qum-mayda chaqiq to‘shamaga yotqizilgan quvurlar",
+     "1/40 h"
+    ]
+   ],
+   "src": "k|51-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Balandligi h = 6 m bo‘lgan ko‘tarma ostida qumli asosga quvur yotqiziladi. Qurilish ko‘tarilishi 1/80 h = 6/80 = 0,075 m, ya’ni 7,5 sm bo‘ladi [[k|51-band]]. Agar asos gilli bo‘lsa, 1/50 h = 6/50 = 0,12 m. Qoyali gruntlarda va qoziqli poydevorlarda bu ko‘tarilish qo‘llanilmaydi [[k|51-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Muz to‘planishi va muzlab qolishi mumkin bo‘lgan joylarda eni kamida 3 m va balandligi kamida 2 m bo‘lgan to‘g‘ri to‘rtburchakli temirbeton quvurlardan foydalanish mumkin [[k|19-band]]. Loyiha hujjatlarida qurilish davrida ko‘prik, quvur va ko‘tarmalarni ifloslanish va zararli ta’sirlardan himoya qilish choralari ko‘zda tutiladi [[k|20-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Gabaritlar, piyodalar yo‘laklari va o‘tish joylari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihalanayotgan inshoot gabaritlari umumiy foydalanishdagi avtomobil yo‘llari, shahar va aholi punktlari ko‘chalari hamda xo‘jalik yo‘llari uchun me’yorning 2-ilovasiga muvofiq qabul qilinadi [[k|23-band]]. Agar yo‘l tarmog‘i rejasida yo‘lni yuqori toifaga o‘tkazish ko‘zda tutilgan bo‘lsa, gabaritlar va yuk ko‘tarish qobiliyati yuqori toifali yo‘l talablariga moslab belgilanadi [[k|23-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar ko‘prigi va yer osti o‘tish joyining kengligi istiqboldagi eng katta piyodalar oqimidan kelib chiqib belgilanadi, lekin ko‘prik uchun kamida 2,25 m, yer osti o‘tish joyi uchun kamida 3,0 m bo‘ladi; yer osti o‘tish joyining ichki balandligi kamida 2,30 m [[k|24-band]]. Kenglikning 1 m iga hisobiy o‘tkazish qobiliyati soatiga ko‘priklar va o‘tish joylari uchun 2000 kishi, zinapoyalar uchun 1500 kishi [[k|24-band]]. Aholi punktlaridan tashqarida piyodalar ko‘priklari va tunnellari 1,5 m kenglikda qabul qilinishi mumkin [[k|24-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Piyodalar inshootlarining eng kam o‘lchamlari",
+   "head": [
+    "Ko‘rsatkich",
+    "Qiymat"
+   ],
+   "rows": [
+    [
+     "Piyodalar ko‘prigi kengligi",
+     "kamida 2,25 m"
+    ],
+    [
+     "Yer osti o‘tish joyi kengligi",
+     "kamida 3,0 m"
+    ],
+    [
+     "Yer osti o‘tish joyi balandligi",
+     "kamida 2,30 m"
+    ],
+    [
+     "O‘tkazish qobiliyati (1 m kenglikka): ko‘prik va o‘tish joyi",
+     "2000 kishi/soat"
+    ],
+    [
+     "O‘tkazish qobiliyati (1 m kenglikka): zinapoya",
+     "1500 kishi/soat"
+    ],
+    [
+     "Aholi punktidan tashqaridagi piyodalar ko‘prigi va tunneli",
+     "1,5 m"
+    ]
+   ],
+   "src": "k|24-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ko‘priklarda joylashuv va sharoitga qarab ikki tomonda piyodalar yoki xizmat yo‘laklari ko‘zda tutiladi, ularning tashqi chetlari balandligi 1,10 m bo‘lgan panjara bilan to‘siladi [[k|72-band]]. Piyodalar sutkasiga 200 va undan kam bo‘lgan avtomobil yo‘li ko‘priklarida faqat xizmat yo‘laklari qilinadi; aholi punktlaridan tashqarida uzunligi 50 m gacha bo‘lgan va piyodalar harakati bo‘lmagan ko‘priklarda xizmat yo‘laklarini qurmaslik tavsiya etiladi [[k|72-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Xizmat yo‘lagining kengligi 0,75 m. Piyodalar yo‘lagining kengligi istiqboldagi «tig‘iz» soatlardagi hisobiy piyodalar zichligidan hisoblanadi: 0,75 m kenglikdagi yo‘lakning hisobiy o‘tkazish qobiliyati soatiga 1500 kishi [[k|72-band]]. Bir qatorli yo‘lak kamida 1,0 m, shahar, shaharcha va qishloqlarda piyodalar yo‘lagi kamida 1,50 m bo‘ladi; yo‘lak kengligi faqat 0,75 m ga karrali qilib belgilanadi [[k|72-band]]. Yo‘laklar, qoida tariqasida, kamida 40 mm qalinlikdagi sement-beton qoplama bilan qoplanadi [[k|72-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Shahar ko‘prigida istiqboldagi tig‘iz soatda bir tomondagi piyodalar oqimi 2800 kishi/soat deb hisoblangan. 0,75 m li bitta qator 1500 kishi/soat o‘tkazadi [[k|72-band]], demak 2800 / 1500 ≈ 1,87, ya’ni 2 qator kerak: 2 × 0,75 = 1,50 m. Bu shahardagi eng kam qiymat — 1,50 m ga ham mos keladi [[k|72-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Dala yo‘llari va chorva o‘tish joylari uchun, maxsus talablar bo‘lmasa, dala yo‘li inshooti balandligi kamida 4,5 m, kengligi 6,0 m (lekin shu yo‘ldagi qishloq xo‘jaligi texnikasining eng katta kengligidan 1,0 m ortiq bo‘lishi kerak), chorva o‘tish joyi balandligi kamida 3,0 m qabul qilinadi [[k|24-band]]. Ko‘prik ostidan yoki quvur ichidan o‘tadigan dala yo‘li yoki chorva yo‘li to‘liq kengligi bo‘yicha va inshootning har ikki tomonida kamida 10,0 m masofada mustahkamlanadi [[k|24-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Suv oqimi ta’siri, toshqin ehtimolligi va yuvilish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik elementlarining suv sathidan balandligi me’yorning 2-jadvalidagi qiymatlardan kam bo‘lmasligi kerak; bu balandliklar maksimal toshqin sathidan, to‘lqin va suv ko‘tarilishini hisobga olgan holda o‘lchanadi [[k|25-band]]. Kemalar qatnamaydigan va yog‘och oqizilmaydigan suv omborlari ustidagi ko‘priklarda oraliq qurilmaning pastki nuqtasi suv omborining yuqori statik sathi va 0,75 m lik hisobiy shamol to‘lqini balandligiga yana 0,25 m qo‘shilgan sathdan past bo‘lmasligi kerak [[k|25-band, 2-jadval izohi]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Suv oqimining ko‘prik va quvurlarga ta’siri hisobiy toshqin grafigi va gidrografi bo‘yicha hisoblanadi [[k|27-band]]. Maksimal suv sarfining oshib ketish ehtimolligi inshoot turi va yo‘l toifasiga qarab 3-jadvaldan olinadi [[k|27-band]]:",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil yo‘llari va shahar ko‘chalarida maksimal toshqin sarfining oshib ketish ehtimolligi, %",
+   "head": [
+    "Inshoot",
+    "Yo‘l toifasi",
+    "Hisobiy ehtimollik, %"
+   ],
+   "rows": [
+    [
+     "Katta va o‘rta ko‘priklar",
+     "I–III, I-v, I-k, II-k, shahar ko‘chalari va yo‘llari",
+     "1"
+    ],
+    [
+     "Katta va o‘rta ko‘priklar",
+     "IV, V, I-s, II-s, II-v, III-v, IV-v, III-k, IV-k",
+     "2"
+    ],
+    [
+     "Kichik ko‘priklar va quvurlar",
+     "I",
+     "1"
+    ],
+    [
+     "Kichik ko‘priklar va quvurlar",
+     "II, III, I-v, I-k, II-k, shahar ko‘chalari va yo‘llari",
+     "2"
+    ],
+    [
+     "Kichik ko‘priklar va quvurlar",
+     "IV, V, II-v, III-v, IV-v, III-k, IV-k",
+     "3"
+    ]
+   ],
+   "src": "k|27-band, 3-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l tarmog‘i yaxshi rivojlangan hududlarda texnik-iqtisodiy asoslash bilan kichik yo‘llardagi kichik ko‘prik va quvurlar uchun 1 % o‘rniga 2 %, 2 % o‘rniga 3 % qabul qilinishi mumkin [[k|27-band, 3-jadval izohi]]. Yo‘llarning tasnifi mahalliy bo‘lmagan yo‘llar uchun ShNQ 2.05.02, mahalliy ko‘cha va yo‘llar uchun ShNQ 2.07.01 bo‘yicha olinadi [[k|27-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Hisobiy suv sarfini aniqlash uchun qor erishi, muz va yomg‘ir suvlarining, tog‘li hududlarda esa aralash oqimning ham maksimal sarflari aniqlanadi va ularni taqqoslab eng kattasi tanlanadi [[k|28-band]]. Kichik ko‘prik va quvurlarning teshik o‘lchamlari suv oqimining o‘rtacha tezligi bo‘yicha, inshoot oldida to‘planadigan suv hajmini hisobga olgan holda aniqlanishi mumkin; yomg‘ir toshqinlarida to‘planish hisobiga sarfni kamaytirish 3 martadan oshmasligi kerak [[k|29-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Katta va o‘rta ko‘priklarning teshigi suvning dimlanishi, yo‘naltiruvchi inshootlar, tayanchlar va konuslar, umumiy va mahalliy yuvilishni hisobga olib aniqlanadi; teshikning ochiq kengligi o‘zanning doimiy kengligidan kam bo‘lmasligi kerak [[k|30-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik ostidagi umumiy yuvilish o‘zan uchastkasining cho‘kindi muvozanati tenglamasini yechish yo‘li bilan hisoblanadi; umumiy yuvilishning hisobiy eng katta chuqurligi 15 % ga oshiriladi [[k|31-band]]. Eng katta yuvilish chegarasini belgilashda tayanchlar oldidagi mahalliy yuvilish ham hisobga olinadi, ammo seysmik hisoblar mahalliy yuvilishni hisobga olmasdan bajariladi [[k|32-band]]. Ko‘prik ostidagi umumiy yuvilish koeffitsiyenti texnik-iqtisodiy hisoblar bilan asoslanadi va kamida 2 qabul qilinadi [[k|33-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Hisob natijasida umumiy yuvilishning eng katta chuqurligi 2,0 m chiqdi. Me’yor bo‘yicha u 15 % ga oshiriladi [[k|31-band]]: 2,0 × 1,15 = 2,3 m. Tayanch poydevorining chuqurligini belgilashda bunga tayanch oldidagi mahalliy yuvilish qo‘shiladi [[k|32-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kichik ko‘priklar va quvurlar uchun yo‘l poyi chetining toshqin sathidan (dimlanish va to‘lqin chayqalishini hisobga olgan holda) balandligi kamida 0,5 m, bosimli va yarim bosimli quvurlarda kamida 1,0 m bo‘ladi [[k|36-band]]. Katta va o‘rta ko‘priklarda tuproq ko‘tarmalar va yo‘naltiruvchi inshootlar uchun bu zaxira kamida 0,5 m [[k|36-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Hisob asoslari, deformatsiyalar va bo‘ylama profil",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va quvurlar butun xizmat muddati davomidagi haqiqiy ish sharoitiga — yuklar, gruntlar, materiallar va geometrik tavsiflarning o‘zgaruvchanligiga — mo‘ljallab loyihalanadi; hisoblar GOST 27751 dagi chegaraviy holatlar usuli bo‘yicha bajariladi [[k|37-band]]. Oraliq qurilmalar fazoviy tizim sifatida hisoblanadi, hisob sxemalari va usullarini tanlash kompyuterda sonli usullarga tayanadi [[k|39-band]]. Bir yoki bir necha elementning ketma-ket buzilishiga yo‘l qo‘ymaydigan konstruktiv yechimlar ko‘zda tutiladi [[k|39-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Hisobiy eng past harorat sifatida eng sovuq besh kunlikning tashqi havo harorati qabul qilinadi: beton va temirbeton konstruksiyalar uchun 0,92, po‘lat konstruksiyalar va po‘lat-temirbeton konstruksiyalarning po‘lat qismlari uchun 0,98 ta’minlanganlik bilan [[k|41-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ag‘darilishga turg‘unlik tekshirilganda ish sharoiti koeffitsiyenti m alohida tayanchlarga tayangan konstruksiyalar uchun qurilish bosqichida 0,95, doimiy foydalanishda 1,0; beton konstruksiyalar va poydevor qismlari uchun qoyali asosda 0,9, qoyali bo‘lmagan asosda 0,8 qabul qilinadi. Vazifa bo‘yicha ishonchlilik koeffitsiyenti γn doimiy foydalanish hisoblarida 1,1, qurilish bosqichida 1,0 [[k|42-band]]. Siljishga turg‘unlik tekshiruvida m = 0,9; yotqizilgan beton bo‘yicha ishqalanish koeffitsiyenti 0,55 [[k|43-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Oraliq qurilmalar ko‘prik ustidan transportning ravon o‘tishini ta’minlashi kerak; bunga vaqtinchalik harakatlanuvchi yuklardan elastik egilishlarni cheklash orqali erishiladi [[k|44-band]]. Po‘lat va po‘lat-temirbeton oraliq qurilmalarda vaqtinchalik yuklardan vertikal elastik siljishlar hisobiy oraliqning 1/600 qismidan oshmasligi kerak [[k|45-band]]. Yog‘och konstruksiyalarda egilishlarni 50 % gacha oshirib olishga ruxsat etiladi [[k|45-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Hisobiy oralig‘i 42 m bo‘lgan po‘lat-temirbeton oraliq qurilmada vaqtinchalik yukdan vertikal elastik egilish 42 / 600 = 0,07 m, ya’ni 70 mm dan oshmasligi kerak [[k|45-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘sinli oraliq qurilmalarning qurilish ko‘tarilishi ravon egri chiziq shaklida belgilanadi; ko‘tarilish doimiy yuklardan deformatsiya hisobga olingandan keyin vaqtinchalik vertikal yukdan elastik egilishning 40 % iga teng bo‘ladi [[k|46-band]]. Doimiy va harakatlanuvchi yuklardan egilish oraliqning 1/1600 qismidan oshmasa, qurilish ko‘tarilishi ko‘zda tutilmasligi mumkin [[k|46-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘li va shahar ko‘priklarining temirbeton oraliq qurilmalarida beton kirishishi va siljuvchanligidan keyin (doimiy yuklar ostida ikki yildan oshmagan davr uchun) harakat tasmalari o‘qlari bo‘ylab bo‘ylama profilning oraliq qurilmalar va yo‘l bilan tutashgan joylardagi sinish burchagi, ko‘prikda harakatlanuvchi yuk bo‘lmaganda, 4-jadvaldagi qiymatlardan oshmasligi kerak [[k|47-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘prik bilan tutashgan yo‘l uchastkasidagi hisobiy tezlikka qarab bo‘ylama profil sinish burchagining chegarasi",
+   "head": [
+    "Yengil avtomobillarning hisobiy tezligi, km/soat",
+    "Sinish burchagi (jadval sarlavhasida «% da»)"
+   ],
+   "rows": [
+    [
+     "150–100",
+     "8"
+    ],
+    [
+     "80",
+     "9"
+    ],
+    [
+     "70",
+     "11"
+    ],
+    [
+     "60",
+     "13"
+    ],
+    [
+     "40",
+     "17"
+    ]
+   ],
+   "src": "k|47-band, 4-jadval",
+   "k": 2
+  },
+  {
+   "t": "note",
+   "x": "Oraliq qurilmalarning bo‘ylama choklari yoki yo‘l bilan tutashgan joylari orasidagi masofa 50 m dan ortiq bo‘lsa, sinish burchagi chegarasi 1,2 ga ko‘paytirilishi mumkin [[k|47-band, 4-jadval izohi]]. Harakatlanuvchi vertikal yuk o‘qlar bo‘ylab joylashtirilganda chegaralar: AK yukidan K = 11 da 24 ‰, K = 14 da 22 ‰; NK-80 va NG-60 yuklaridan 13 ‰, NK-100 dan 11 ‰ [[k|47-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qo‘shni tayanchlarning har xil cho‘kishidan bo‘ylama profilda qo‘shimcha sinish burchaklari avtomobil yo‘li va shahar ko‘priklarida 2 ‰ dan, temir yo‘l ko‘priklarida 1 ‰ dan oshmasligi kerak [[k|49-band]]. Tashqi statik noaniq tizimlarda tayanch uchlarining cho‘kishi va gorizontal siljishi hisobga olinadi [[k|48-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘prikning qatnov qismi va to‘siqlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi konstruksiyasi va parametrlari tegishli yo‘l yoki ko‘cha uchun ShNQ 2.05.02 va ShNQ 2.07.01 talablariga javob berishi, piyodalar va transport uchun qulaylik va xavfsizlikni, qoplamani mexanizatsiyalashgan usulda qurish va saqlashni, shu jumladan qatnov qismi va yo‘laklarni loy va qordan tozalashni ta’minlashi kerak [[k|61-band]]. Piyodalar va shahar ko‘priklarida doimiy elektr yoritish ko‘zda tutiladi [[k|62-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Temirbeton plitali qatnov qismining qoplamasi ko‘p qatlamli bo‘lishi mumkin: tekislovchi qatlam (zarur bo‘lsa), gidroizolyatsiya, himoya qatlami va asfaltbeton qoplama; barcha qatlamlar o‘zaro mahkam bog‘lanishi, yuqori qatlam esa g‘adir-budur bo‘lishi kerak [[k|63-band]] [[k|64-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Temirbeton plita ustidagi ko‘p qatlamli qatnov qismi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 220\" width=\"520\" height=\"220\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"520\" height=\"220\" fill=\"#fff\"/><rect x=\"40\" y=\"30\" width=\"260\" height=\"34\" fill=\"#444\"/><text x=\"310\" y=\"52\">asfaltbeton qoplama (kamida 70 mm)</text><rect x=\"40\" y=\"64\" width=\"260\" height=\"22\" fill=\"#b9b9b9\"/><text x=\"310\" y=\"80\">himoya qatlami (kamida 40 mm, B30, W6)</text><rect x=\"40\" y=\"86\" width=\"260\" height=\"10\" fill=\"#1f5fa8\"/><text x=\"310\" y=\"95\">gidroizolyatsiya</text><rect x=\"40\" y=\"96\" width=\"260\" height=\"18\" fill=\"#e0d6b8\"/><text x=\"310\" y=\"110\">tekislovchi qatlam (kamida 30 mm)</text><rect x=\"40\" y=\"114\" width=\"260\" height=\"70\" fill=\"#d6d6d6\" stroke=\"#666\"/><text x=\"310\" y=\"152\">temirbeton plita</text><text x=\"40\" y=\"210\">Qatlamlar ketma-ketligi: 64- va 65-bandlar</text></svg>",
+   "src": "k|64-band, 65-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asfaltbeton qoplama GOST 9128 bo‘yicha II va undan yuqori markali B, V yoki G turdagi mayda donali aralashmadan ikki qatlamli qilib, kamida 70 mm qalinlikda, yoki kamida 80 mm qalinlikdagi armaturalangan sement-betondan quriladi [[k|64-band]]. Himoya qatlami betonining suv-sement nisbati 0,42 dan oshmasligi, qalinligi kamida 40 mm, siqilishdagi mustahkamligi kamida B30, suv o‘tkazmasligi kamida W6, sovuqbardoshligi F200–300 bo‘lishi kerak [[k|64-band]]. Himoya qatlami GOST 23279 bo‘yicha payvandlangan yupqa to‘r bilan armaturalanadi, to‘r gidroizolyatsiya ustiga yotqizilmaydi; ko‘p qatlamli qoplamada tekislovchi qatlam kamida 30 mm bo‘ladi [[k|65-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Gidroizolyatsiya va himoya qatlamlarida qurilish hududidagi harorat oralig‘ida ishlaydigan, yetarli mustahkamlik, asosga yopishqoqlik va issiqbardoshlikka ega, suv, ishqorli va tuzli eritmalar hamda mikroorganizmlarga chidamli mastikali, o‘ramli va polimer materiallar qo‘llaniladi [[k|69-band]]. Po‘lat oraliq qurilmalarning ortotrop plitali qatnov qismida qoplamaning metall bilan ishonchli bog‘lanishi va korroziyaning oldini olish ta’minlanadi [[k|70-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tezyurar yo‘llar va magistral ko‘chalarda piyodalar yo‘laklari qatnov qismidan to‘siqlar bilan ajratiladi: shaharlarda va I–III toifali yo‘llarda balandligi 0,75 m bo‘lgan temirbeton parapetlar yoki metall to‘siqlar, I–V toifali yo‘llarda hamda shaharcha va qishloqlardagi ko‘prik inshootlarida faqat 0,6 m balandlikdagi to‘siqlar, yog‘och ko‘priklarda 0,25 m balandlikdagi g‘ildirak qaytargich to‘sinlar qo‘llaniladi [[k|73-band]]. To‘siq balandligi qoplama ustidan to‘siqning yuqori chetigacha o‘lchanadi [[k|73-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar yoki xizmat yo‘laklari bo‘lmasa, to‘siqlar oraliq qurilma plitasining chetidan 0,5 m masofada o‘rnatiladi [[k|73-band]]. Inshootning har ikki uchida va har ikki tomonida to‘siqlar inshoot boshlanishi va oxiridan kamida 18 m masofagacha davom ettiriladi, ularning birinchi 6 m qismi ko‘prik to‘sig‘i bilan bitta to‘g‘ri chiziqda bo‘ladi; rejada ko‘prik to‘sig‘idan yo‘l to‘sig‘iga burilish 1:20 tangensdan oshmasligi kerak [[k|73-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Deformatsiya choklari harakat ravonligini buzmasligi, tayanch qismlari va konstruksiyaning pastki qismlariga axlat va suv tushishiga yo‘l qo‘ymasligi kerak [[k|74-band]]. Suv o‘tkazmaydigan choklarda chokka tushgan suv qiyaligi kamida 50 ‰ bo‘lgan novlar orqali chiqariladi [[k|74-band]]. Sement-beton qoplamalar deformatsiya choklari ustida doim kesiladi; asfaltbeton qoplamani I–V toifali yo‘llarda chok siljishi 5 mm gacha, past toifali yo‘llarda 10 mm gacha bo‘lganda uzluksiz qilish mumkin [[k|74-band]]. Harorat siljishi 1,5 sm gacha bo‘lgan to‘sinli konstruksiyalarda chaqiq-mastikali choklar, undan katta siljishda maxsus rezina-metall deformatsiya choklari tavsiya etiladi [[k|74-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘prikni yo‘l bilan tutashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘li va shahar ko‘priklarida yer polotnosi kengligi panjaralar orasidagi masofaga har bir tomondan 0,5 m qo‘shilgan qiymatdan kam bo‘lmasligi kerak; kengaytirilgan qism 15–25 m uzunlikda normal kenglikka o‘tadi [[k|75-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prikni tuproq ko‘tarma bilan tutashtirish uchun temirbeton o‘tish plitalari loyihalanadi. Plita uzunligi uning ostidagi gruntning kutilayotgan cho‘kishiga bog‘liq va 8 m dan oshmaydi; tayanchlari bevosita ko‘tarmaga tayangan ko‘priklarda plita uzunligi kamida 2 m [[k|77-band]]. O‘tish plitasi vazifasi — oraliq qurilmaga ravon kirishni ta’minlash va tayanch devorlari, ustunlari va qoziqlariga gorizontal bosimni kamaytirish [[k|77-band]]. Ko‘tarma asosi mayda gilli grunt bo‘lsa, kutilayotgan cho‘kish ko‘tarma balandligining 0,5–0,7 % i qabul qilinadi [[k|77-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik tayanchining (yoki konsolining) ko‘tarmaga tutashgan qismi ko‘tarma va konus cho‘kkandan keyin konusga ko‘tarma balandligi 6 m gacha bo‘lganda kamida 0,75 m, 6 m dan ortiq bo‘lganda kamida 1,0 m kirib turishi kerak [[k|78-band]]. Ko‘milmaydigan tayanchlarda konus yuzasining qiyaligi qatnov qismi chetidan pastga birinchi 6 m balandlikda 1:1,25 dan, keyingi 6 m da 1:1,5 dan tik bo‘lmasligi kerak; 12 m dan baland ko‘tarmalarda qiyalik turg‘unlik hisobi bilan aniqlanadi [[k|78-band]]. Ko‘miladigan tayanchlarda va toshqin suvi bosadigan barcha ko‘priklarda konus qiyaligi 1:1,5 dan tik bo‘lmaydi [[k|78-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Ko‘prikning ko‘tarma bilan tutashishi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 260\" width=\"560\" height=\"260\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"560\" height=\"260\" fill=\"#fff\"/><rect x=\"20\" y=\"50\" width=\"200\" height=\"16\" fill=\"#888\"/><text x=\"30\" y=\"44\">oraliq qurilma</text><rect x=\"200\" y=\"66\" width=\"22\" height=\"160\" fill=\"#bbb\" stroke=\"#555\"/><polygon points=\"222,66 540,66 540,230 140,230\" fill=\"#e8dcc0\" stroke=\"#7a6a48\"/><rect x=\"222\" y=\"58\" width=\"150\" height=\"10\" fill=\"#555\"/><text x=\"240\" y=\"52\">o‘tish plitasi ≤ 8 m</text><line x1=\"140\" y1=\"230\" x2=\"222\" y2=\"66\" stroke=\"#7a6a48\" stroke-width=\"2\"/><text x=\"60\" y=\"160\">konus</text><text x=\"60\" y=\"178\">1:1,25 (birinchi 6 m)</text><text x=\"60\" y=\"196\">1:1,5 (keyingi 6 m)</text><line x1=\"200\" y1=\"90\" x2=\"222\" y2=\"90\" stroke=\"#c00\" stroke-width=\"2\"/><text x=\"300\" y=\"110\" fill=\"#c00\">tayanchning konusga kirishi:</text><text x=\"300\" y=\"128\" fill=\"#c00\">H ≤ 6 m — kamida 0,75 m</text><text x=\"300\" y=\"146\" fill=\"#c00\">H &gt; 6 m — kamida 1,0 m</text><text x=\"300\" y=\"190\">drenajlovchi to‘kma: Kf ≥ 2,0 m/sut</text><text x=\"300\" y=\"208\">zichlash koeffitsiyenti ≥ 0,98</text></svg>",
+   "src": "k|77-band, 78-band, 80-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Konus oldida va tayanch ortida to‘kiladigan grunt yuqori qismida ko‘tarma balandligiga 2,0 m qo‘shilgan uzunlikda, pastki qismida kamida 2,0 m uzunlikda, zichlangandan keyin filtratsiya koeffitsiyenti kamida 2,0 m/sutka bo‘lgan qumli yoki namlikni ushlab qolmaydigan gruntdan bajariladi; drenajlovchi to‘kmaning zichlash koeffitsiyenti kamida 0,98 [[k|80-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Balandligi 5 m bo‘lgan ko‘tarmada ko‘prik tayanchi ortidagi drenajlovchi grunt yuqori qismida kamida 5 + 2,0 = 7,0 m uzunlikda to‘kiladi [[k|80-band]], tayanchning konusga kirishi esa kamida 0,75 m bo‘ladi, chunki ko‘tarma 6 m dan past [[k|78-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va yo‘l o‘tkazgichlarning konus qiyaliklari pastdan yuqorigacha mustahkamlanadi; himoyalangan yuzalarning yuqori nuqtalari suv sathidan (dimlanish va to‘lqinni hisobga olgan holda) katta va o‘rta ko‘priklarda kamida 0,50 m, kichik ko‘priklar va quvurlarda kamida 0,25 m yuqorida bo‘ladi [[k|81-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Suv qochirish va foydalanish jihozlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi va suv tushishi mumkin bo‘lgan boshqa yuzalar ko‘ndalang qiyaligi 20 ‰ dan oshmagan holda loyihalanadi; avtomobil yo‘li va shahar ko‘priklarida qatnov qismining bo‘ylama qiyaligi kamida 5 ‰ [[k|82-band]]. Bo‘ylama qiyalik 10 ‰ dan katta va ikki qiyalikning geometrik yig‘indisi kamida 20 ‰ bo‘lsa, ko‘ndalang qiyalikni kamaytirish mumkin [[k|82-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Suv qochirish quvurlarining ichki diametri kamida 150 mm, ularning ko‘ndalang kesimi qatnov qismining har 1 m² maydoniga kamida 5 sm² bo‘ladi [[k|85-band]]. Avtomobil yo‘li va shahar ko‘priklarining qatnov qismida quvurlar orasidagi masofa bo‘ylama qiyalik 5 % gacha bo‘lganda 6 m dan, 5 dan 10 % gacha bo‘lganda 12 m dan oshmasligi kerak [[k|85-band]]. Suv tayanchlar ostiga hamda temir yo‘l yoki avtomobil yo‘li qatnov qismiga tushmasligi kerak [[k|84-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘prikdan suv qochirishning asosiy parametrlari",
+   "head": [
+    "Parametr",
+    "Qiymat"
+   ],
+   "rows": [
+    [
+     "Qatnov qismining ko‘ndalang qiyaligi",
+     "20 ‰ dan oshmasin"
+    ],
+    [
+     "Qatnov qismining bo‘ylama qiyaligi",
+     "kamida 5 ‰"
+    ],
+    [
+     "Suv qochirish quvurining ichki diametri",
+     "kamida 150 mm"
+    ],
+    [
+     "Quvur kesimi 1 m² maydonga",
+     "kamida 5 sm²"
+    ],
+    [
+     "Quvurlar oralig‘i, qiyalik 5 % gacha",
+     "6 m dan ko‘p emas"
+    ],
+    [
+     "Quvurlar oralig‘i, qiyalik 5–10 %",
+     "12 m dan ko‘p emas"
+    ],
+    [
+     "Deformatsiya choki novlarining qiyaligi",
+     "kamida 50 ‰"
+    ]
+   ],
+   "src": "k|82-band, 85-band, 74-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** Qatnov qismi kengligi 10 m bo‘lgan ko‘prikda bitta quvurga 6 m uzunlikdagi uchastka to‘g‘ri kelsa, suv yig‘iladigan maydon 10 × 6 = 60 m². Bunda quvur kesimi kamida 60 × 5 = 300 sm² bo‘lishi kerak [[k|85-band]]. Diametri 150 mm bo‘lgan quvurning kesimi taxminan 177 sm², ya’ni yetarli emas — diametrni oshirish yoki quvurlarni zichroq joylashtirish kerak.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Oraliq qurilmaning barcha qismlari, tayanch va quvurlarning ko‘rinadigan yuzalari ko‘zdan kechirish uchun ochiq bo‘lishi kerak; buning uchun yo‘laklar, zinapoyalar, lyuklar, balandligi kamida 1,10 m bo‘lgan panjaralar va maxsus ko‘rik qurilmalari ko‘zda tutiladi [[k|87-band]]. Ko‘prik va quvurlarning har bir uchida avtomobil yo‘li inshootlari oldidagi ko‘tarma balandligi 4,0 m dan ortiq bo‘lsa, konus qiyaliklarida kengligi 0,75 m bo‘lgan doimiy zinapoya o‘rnatiladi [[k|88-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Barcha ko‘priklarda neft va neft mahsulotlari quvurlari hamda kuchlanishi 1000 V dan yuqori bo‘lgan elektr uzatish liniyalari o‘tkazish taqiqlanadi [[k|95-band]]. Avtomobil yo‘li, shahar va piyodalar ko‘priklarida alohida asoslangan hollarda issiqlik tarmoqlari, suv quvurlari va ishchi bosimi 0,6 MPa dan oshmagan gaz quvurlari yotqizilishi mumkin; bunda quvur shikastlanganda ham ko‘prik butunligi va harakat xavfsizligi saqlanishi kerak [[k|95-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘prik va quvurlarga ta’sir etuvchi yuklar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va quvurlar 5-jadvalda keltirilgan yuklar va ta’sirlar bilan birgalikda hisoblanadi. Ular doimiy (xususiy og‘irlik, oldindan zo‘riqtirish, ko‘tarma og‘irligidan grunt bosimi, gidrostatik bosim, beton kirishishi va siljuvchanligi, grunt cho‘kishi) va vaqtinchalik (harakatlanuvchi tarkib va piyodalardan, shamol, muz, harorat, seysmik va boshqalar) yuklarga bo‘linadi [[k|108-band, 5-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yuklarning birgalikda ta’siri koeffitsiyenti ψ doimiy yuklar uchun va faqat bitta vaqtinchalik yuk hisobga olinganda 1,0 qabul qilinadi; ikki yoki undan ortiq vaqtinchalik yuk hisobga olinganda ulardan biri uchun 0,8, qolganlari uchun 0,7 olinadi [[k|109-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘llari va ko‘chalardagi transportdan normativ vaqtinchalik vertikal yuk **AK** tasmasimon yuk ko‘rinishida qabul qilinadi: har bir o‘qi 9,81K kN bo‘lgan ikki o‘qli aravacha va ikki g‘ildirak izi bo‘ylab intensivligi 0,98K kN/m bo‘lgan tekis taqsimlangan yuk [[k|119-band]]. Yuk sinfi K V toifali yo‘llardagi yog‘och ko‘priklar uchun 8, qolgan barcha ko‘priklar uchun 14 qabul qilinadi; rekonstruksiya qilinadigan inshootlar kamida A11 sinfiga loyihalanadi [[k|119-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Misol.** K = 14 bo‘lganda AK yukining bitta o‘qiga to‘g‘ri keladigan yuk 9,81 × 14 = 137,34 kN, tekis taqsimlangan yuk intensivligi esa 0,98 × 14 = 13,72 kN/m bo‘ladi [[k|119-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Og‘ir yakka yuklar: A14 sinfiga loyihalanadigan ko‘prik va quvurlar uchun to‘rt o‘qli bitta mashinadan iborat jami 981 kN li NK-100 g‘ildirakli yuki; A11 uchun jami 785 kN li NK-80; A8 uchun jami 588 kN li NG-60 zanjirli yuki qabul qilinadi [[k|119-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtomobil yo‘li va shahar ko‘priklari uchun normativ vertikal yuklar",
+   "head": [
+    "Yuk",
+    "Tavsif",
+    "Qiymat"
+   ],
+   "rows": [
+    [
+     "AK (K = 14)",
+     "Aravacha o‘qiga yuk / tekis yuk",
+     "9,81K kN / 0,98K kN/m"
+    ],
+    [
+     "NK-100",
+     "To‘rt o‘qli g‘ildirakli yuk (A14)",
+     "981 kN"
+    ],
+    [
+     "NK-80",
+     "To‘rt o‘qli g‘ildirakli yuk (A11)",
+     "785 kN"
+    ],
+    [
+     "NG-60",
+     "Zanjirli yuk (A8)",
+     "588 kN"
+    ],
+    [
+     "Yakka o‘q (A8 / A11)",
+     "Qatnov qismi elementlarini tekshirish",
+     "108 kN / 137 kN"
+    ]
+   ],
+   "src": "k|119-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "AK yuk tasmalari soni hisobiy harakat tasmalari sonidan oshmasligi kerak; qo‘shni yuk tasmalari o‘qlari orasidagi masofa kamida 3,0 m bo‘ladi [[k|119-band]]. Mustahkamlik va turg‘unlik hisoblarida ikki holat ko‘riladi: birinchisida chetki AK o‘qi qatnov qismi chetidan, ikkinchisida bordyurdan kamida 1,5 m masofada joylashtiriladi [[k|119-band]]. NK yukining o‘qi qatnov qismi chetidan kamida 1,75 m masofada bo‘ladi; ikkita NK yuki 12 m oraliq bilan joylashtirilganda 0,75 kamaytiruvchi koeffitsiyent bilan tekshiriladi [[k|119-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "AK yukini qatnov qismi bo‘ylab joylashtirish (ko‘ndalang kesim)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 200\" width=\"560\" height=\"200\" font-family=\"Arial, sans-serif\" font-size=\"13\"><rect width=\"560\" height=\"200\" fill=\"#fff\"/><rect x=\"40\" y=\"130\" width=\"480\" height=\"20\" fill=\"#bbb\" stroke=\"#666\"/><text x=\"280\" y=\"170\" text-anchor=\"middle\">qatnov qismi</text><line x1=\"40\" y1=\"100\" x2=\"40\" y2=\"150\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"160\" y1=\"60\" x2=\"160\" y2=\"130\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><line x1=\"320\" y1=\"60\" x2=\"320\" y2=\"130\" stroke=\"#1f5fa8\" stroke-width=\"3\"/><text x=\"140\" y=\"50\" fill=\"#1f5fa8\">AK o‘qi</text><text x=\"300\" y=\"50\" fill=\"#1f5fa8\">AK o‘qi</text><line x1=\"40\" y1=\"115\" x2=\"160\" y2=\"115\" stroke=\"#c00\"/><text x=\"70\" y=\"108\" fill=\"#c00\">≥ 1,5 m</text><line x1=\"160\" y1=\"80\" x2=\"320\" y2=\"80\" stroke=\"#c00\"/><text x=\"210\" y=\"74\" fill=\"#c00\">≥ 3,0 m</text><text x=\"40\" y=\"195\">o‘q kuchi 9,81K kN; tekis yuk 0,98K kN/m; K = 14</text></svg>",
+   "src": "k|119-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Doimiy yuklar uchun yuk bo‘yicha ishonchlilik koeffitsiyenti γf 8-jadvaldan olinadi: masalan, avtomobil yo‘li ko‘priklarida piyodalar yo‘lagi va qatnov qismi qoplamasi og‘irligi uchun 1,5, shahar ko‘priklarida 2,0, tekislovchi, gidroizolyatsiya va himoya qatlamlari og‘irligi uchun 1,3, ko‘tarma og‘irligidan ko‘prik tayanchlariga gorizontal bosim uchun 1,4; noqulay holatda qavs ichidagi kichik qiymatlar (0,9; 0,7 va boshqalar) olinadi [[k|117-band, 8-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.05.03-22 ko‘prik va quvurlarni loyihalashning yagona me’yoriy asosini yaratadi. Loyihachi avvalo inshoot joyini va oraliqlar sxemasini unifikatsiyalangan uzunliklar qatori asosida tanlaydi [[k|11-band]], keyin suv oqimi, toshqin ehtimolligi va yuvilishni hisoblab, teshik o‘lchamlarini belgilaydi [[k|27-band]] [[k|31-band]]. Qatnov qismi, to‘siqlar, suv qochirish va yo‘l bilan tutashtirish yechimlari transportning ravon va xavfsiz harakatini ta’minlaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorning eng muhim g‘oyasi — inshoot butun xizmat muddati davomida ishonchli ishlashi: konstruksiyalar ko‘rikdan o‘tkazish, ta’mirlash va kelajakda yo‘l toifasini oshirish imkoniyatini hisobga olib loyihalanadi [[k|23-band]] [[k|87-band]]. AK, NK va NG yuklari ko‘priklarni istiqboldagi transport oqimiga mo‘ljallab hisoblash imkonini beradi [[k|119-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Amaliy loyihalashda ushbu ma’ruzada keltirilgan talablar bilan cheklanmasdan, me’yorning konstruksiyalarni hisoblashga oid boblaridan (beton va temirbeton, po‘lat, yog‘och konstruksiyalar, poydevorlar), shuningdek yo‘l uchun ShNQ 2.05.02-23 va ko‘priklarni sinash uchun ShNQ 3.06.07-23 talablaridan foydalanish zarur.",
+   "k": 3
+  }
+ ],
+ "questions": [
+  "ShNQ 2.05.03-22 qaysi inshootlarga tatbiq etilmaydi va qanday seysmiklikkacha bo‘lgan hududlarni qamrab oladi?",
+  "Qaysi hollarda yog‘och ko‘priklarni qo‘llashga ruxsat etiladi va qaysi hollarda taqiqlanadi?",
+  "Uzunligi 150 m dan ortiq ko‘priklarda qatnov qismining bo‘ylama qiyaligi qanday cheklanadi?",
+  "Avtomobil yo‘li ostidagi temirbeton va metall quvurlar ustidagi tuproq qalinligiga qanday talablar qo‘yiladi?",
+  "Unifikatsiyalangan hisobiy oraliq uzunliklari qatorini sanab bering. Undan chetga chiqish qachon mumkin?",
+  "Bosimsiz quvurda suv sathi ustidagi bo‘sh oraliq quvur shakli va balandligiga qarab qanday belgilanadi?",
+  "Piyodalar ko‘prigi, yer osti o‘tish joyi va ko‘prikdagi piyodalar yo‘lagining eng kam o‘lchamlari qanday?",
+  "Katta va o‘rta ko‘priklar uchun maksimal toshqin sarfining oshib ketish ehtimolligi yo‘l toifasiga qarab qanday olinadi?",
+  "Umumiy yuvilishning hisobiy chuqurligi qanday tuzatiladi va umumiy yuvilish koeffitsiyenti qanday cheklangan?",
+  "Po‘lat oraliq qurilmalarda vaqtinchalik yukdan egilish chegarasi qanday? 33 m li oraliq uchun hisoblang.",
+  "Ko‘prik bilan tutashgan uchastkada bo‘ylama profil sinish burchagi hisobiy tezlikka qarab qanday cheklanadi?",
+  "Qatnov qismi qoplamasining qatlamlari va himoya qatlami betoniga qo‘yiladigan talablarni ayting.",
+  "O‘tish plitasining vazifasi va uzunligiga qanday talablar qo‘yiladi? Tayanch konusga qancha kirishi kerak?",
+  "Ko‘prikdan suv qochirish quvurlarining diametri, kesimi va oralig‘i qanday belgilanadi?",
+  "AK yukining tarkibini tushuntiring va K = 14 uchun o‘q yuki hamda tekis yuk intensivligini hisoblang."
+ ]
+}
