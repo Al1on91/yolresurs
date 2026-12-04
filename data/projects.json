@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-04",
  "note": "Xaritadagi belgilar loyiha hududini taxminiy ko‘rsatadi (tuman yoki shahar markazi bo‘yicha); aniq trassa loyiha hujjatlarida.",
  "items": [
   {
@@ -450,24 +450,89 @@
   },
   {
    "id": "d213-ebrd",
-   "st": "tender",
+   "st": "construction",
    "fin": "YTTB (EBRD)",
    "title": "D213 «Urganch–Xonqa–Hazorasp–Amudaryo–A380» yo‘lini rekonstruksiya qilish",
    "region": "Xorazm",
    "len": "84 km",
-   "cost": "—",
-   "years": "2025–",
-   "desc": "Ikki lot: 0–43 km va 43–84 km. Tender e’loni YTTB mijozlarining elektron xarid portalida (ECEPP) joylashtirilgan.",
+   "cost": "238 mln AQSh dollari (YTTB krediti)",
+   "years": "2026–",
+   "desc": "84 km yo‘l 2 polosali asfaltdan 4 polosali sement-beton qoplamaga o‘tkaziladi, Amudaryo ustida yangi ko‘prik quriladi. Pudrat shartnomalari 2026-yil aprelda imzolangan (1-lot — CNI22nd, 2-lot — CR20); loyiha ishga tushirilgani 27.11.2026 dagi rasmiy bayonotda tasdiqlangan.",
    "pts": [
     [
-     41.4,
-     60.9
+     41.55,
+     60.63
+    ],
+    [
+     41.47,
+     60.78
+    ],
+    [
+     41.32,
+     61.07
     ]
    ],
+   "line": true,
    "src": [
     {
-     "t": "Avtomobil yo‘llari qo‘mitasi — tender e’loni",
-     "u": "https://gov.uz/en/uzavtoyul/sections/view/65301"
+     "t": "Avtomobil yo‘llari qo‘mitasi — loyiha haqida ma’lumot (04.05.2026)",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/161543"
+    },
+    {
+     "t": "Tuproqqal’a tumani hokimligi — yangilik, 10.04.2026",
+     "u": "https://gov.uz/oz/tuproqqala/news/view/155122"
+    },
+    {
+     "t": "Trend — Prezident matbuot kotibi bayonoti, 27.11.2026",
+     "u": "https://www.trend.az/casia/uzbekistan/4251257.html"
+    },
+    {
+     "t": "YTTB ECEPP — tender e’loni (02.07.2025)",
+     "u": "https://ecepp.ebrd.com/delta/viewNotice.html?locale=ru&accessCode=87APU6588T"
+    }
+   ]
+  },
+  {
+   "id": "m37-aiib",
+   "st": "plan",
+   "fin": "AIIB",
+   "title": "M37 «Samarqand–Buxoro–Turkmanboshi» yo‘lining 207–276 km uchastkasi va Buxoro aylanma yo‘li",
+   "region": "Navoiy va Buxoro viloyatlari (Qiziltepa, G‘ijduvon, Vobkent, Buxoro)",
+   "len": "≈73,5 km (69 km + 4,5 km aylanma yo‘l)",
+   "cost": "203,6 mln AQSh dollari (AIIB, taklif etilgan)",
+   "years": "2027– (reja)",
+   "desc": "AIIB loyihasi hali tasdiqlanmagan; 2026-yil sentyabrda bozor bilan dastlabki muloqot e’lon qilingan, qurilish ikki lotda (≈42 km va ≈31,5 km) rejalashtirilgan. 27.11.2026 dagi rasmiy bayonotga ko‘ra, 2027-yilda boshlanishi rejalashtirilgan.",
+   "pts": [
+    [
+     40.03,
+     64.85
+    ],
+    [
+     40.1,
+     64.68
+    ],
+    [
+     40.03,
+     64.52
+    ],
+    [
+     39.77,
+     64.42
+    ]
+   ],
+   "line": true,
+   "src": [
+    {
+     "t": "AIIB — loyiha sahifasi (000811)",
+     "u": "https://www.aiib.org/en/projects/details/2025/proposed/uzbekistan-m37-corridor-improvement-project-bukhara-navoiy.html"
+    },
+    {
+     "t": "Avtomobil yo‘llari qo‘mitasi — bozor bilan dastlabki muloqot (23.09.2026)",
+     "u": "https://gov.uz/en/uzavtoyul/sections/view/223555"
+    },
+    {
+     "t": "Trend — Prezident matbuot kotibi bayonoti, 27.11.2026",
+     "u": "https://www.trend.az/casia/uzbekistan/4251257.html"
     }
    ]
   }
