@@ -35624,5 +35624,1256 @@
   "fileSize": 0,
   "createdAt": 1796306517543,
   "updatedAt": 1796306517543
+ },
+ {
+  "id": "a20261204-01",
+  "ident": "YR-20261204-01",
+  "title": "令和６年度 道路調査費等年度報告（国土技術政策総合研究所資料 第1329号）",
+  "authors": [
+   "NILIM: Road Traffic Department, Road Structures Department, Research Center for Infrastructure Management"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l tadqiqotlari",
+   "ETC2.0",
+   "halqa chorrahalar",
+   "harakat xavfsizligi",
+   "avtonom yuk mashinalari",
+   "дорожные исследования",
+   "road research"
+  ],
+  "abs": "NILIM annual summary (Technical Note No. 1329, September 2025) of road research carried out in fiscal 2024: smooth mobility, traffic safety, ITS, road space use, bridges, structures, pavements and seismic protection. It reports, for example, measured two-lane expressway capacity of about 3,745 pcu/h (≈15% below the design value), accident reductions at roundabouts and speed humps, and about 100 automated-truck test runs on the Shin-Tomei Expressway.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1329pdf/ks1329.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "2024-moliya yili bo‘yicha yo‘l tadqiqotlari yillik hisoboti (NILIM texnik eslatmasi №1329)",
+    "ab": "Yaponiya NILIM institutining 2024-moliya yilida bajarilgan yo‘l tadqiqotlari bo‘yicha yillik hisoboti (2025-yil sentyabr): harakat ravonligi, xavfsizlik, ITS, yo‘l maydonidan foydalanish, ko‘priklar, qoplamalar va zilzilaga chidamlilik. Masalan, ikki polosali tezyurar yo‘lning o‘lchangan o‘tkazuvchanligi taxminan 3745 pcu/soat bo‘lib, me’yordan ~15% past; 25 ta halqa chorrahaning 11 tasida avariyalar 21 tadan 13 taga kamaygan; tezlik to‘siqlari 30 km/soatdan oshiruvchilar ulushini 51,2% dan 13,4% gacha tushirgan; Shin-Tomei yo‘lida avtonom yuk mashinalarining ~100 ta sinov qatnovi o‘tkazilgan. O‘zbekiston uchun ahamiyati: zamonaviy yo‘l tadqiqotlari dasturini qanday tashkil etish va natijalarni o‘lchash bo‘yicha tayyor namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836802,
+  "updatedAt": 1796351836802
+ },
+ {
+  "id": "a20261204-02",
+  "ident": "YR-20261204-02",
+  "title": "Analysis of the features of rust on weathering steel by means of AI",
+  "authors": [
+   "Masahiro Shirato",
+   "Koichi Temamoto",
+   "Hiroe Yoshinobu"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "atmosferaga chidamli po‘lat",
+   "zang",
+   "sun’iy intellekt",
+   "мосты",
+   "weathering steel",
+   "AI"
+  ],
+  "abs": "NILIM Annual Report 2024 article on AI classification of rust on weathering steel in road bridges. A ResNet model trained on 120 anaglyph image sets reproduced inspectors' 7-grade rust scale; Grad-CAM showed reliance on colour tone, and adding surface-height data fixed misclassifications. The classifier is published as a web app.",
+  "link": "https://www.nilim.go.jp/english/annual/annual2024/pdf_file/ar2024_418.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Atmosferaga chidamli po‘latdagi zang xususiyatlarini sun’iy intellekt yordamida tahlil qilish",
+    "ab": "NILIM 2024 yillik hisobotidagi maqola: yo‘l ko‘priklarida ishlatiladigan atmosferaga chidamli po‘lat zangini SI yordamida baholash. 120 ta 3D (anaglif) tasvir to‘plamida o‘qitilgan ResNet modeli inspektorlarning 7 bosqichli zang shkalasini takrorlagan, sirt balandligi ma’lumoti qo‘shilganda xatolar kamaygan; klassifikator NILIM saytida veb-ilova sifatida e’lon qilingan. O‘zbekiston uchun ahamiyati: po‘lat ko‘priklarni ko‘rikdan o‘tkazishni raqamlashtirish va inspektor xulosalarini standartlashtirish uchun namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836803,
+  "updatedAt": 1796351836803
+ },
+ {
+  "id": "a20261204-03",
+  "ident": "YR-20261204-03",
+  "title": "Study of techniques for detecting near-miss images by utilizing AI image recognition technologies",
+  "authors": [
+   "Takeshi Ikeda",
+   "Hiroyuki Tanno",
+   "Maho Murakami",
+   "Wataru Inoue"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakat xavfsizligi",
+   "xavfli vaziyatlar",
+   "video kuzatuv",
+   "YOLO",
+   "безопасность движения",
+   "near-miss"
+  ],
+  "abs": "NILIM Annual Report 2024 article on automatic detection of near-miss events from roadside cameras at two national-highway intersections using YOLO object detection and a 6 m proximity rule. Accuracy was 67.0% and 80.3%, but precision was only about 30–36%, because distance alone ignores direction of movement; revised rules are planned.",
+  "link": "https://www.nilim.go.jp/english/annual/annual2024/pdf_file/ar2024_415.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SI asosidagi tasvirni tanish texnologiyalari yordamida xavfli vaziyatlarni (near-miss) aniqlash usullarini o‘rganish",
+    "ab": "Ikki chorrahada yo‘l bo‘yi kameralari tasvirlaridan YOLO yordamida transport, velosiped va piyodalarni aniqlab, ular orasidagi masofa 6 m dan kam bo‘lsa «xavfli vaziyat» deb belgilash usuli sinovdan o‘tkazilgan. Aniqlik 67,0% va 80,3% bo‘lsa-da, to‘g‘ri signallar ulushi atigi 30–36% ni tashkil etgan, chunki faqat masofa harakat yo‘nalishini hisobga olmaydi. O‘zbekiston uchun ahamiyati: avariya sodir bo‘lishidan oldin xavfli chorrahalarni aniqlash uchun mavjud kameralardan foydalanish yo‘lini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836804,
+  "updatedAt": 1796351836804
+ },
+ {
+  "id": "a20261204-04",
+  "ident": "YR-20261204-04",
+  "title": "道路トンネル 定期点検結果の分析",
+  "authors": [
+   "佐藤 正",
+   "藤原 茜",
+   "澤口 啓希",
+   "西田 秀明"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tonnellar",
+   "davriy ko‘rik",
+   "beton qoplama",
+   "nuqsonlar",
+   "тоннели",
+   "tunnel inspection"
+  ],
+  "abs": "NILIM Report 2023 article (in Japanese) analysing statutory five-yearly inspections of Japanese road tunnels. In the first cycle (2014–2018) 1,421 NATM tunnels were rated about 3% Category I, 63% II, 34% III and 0.2% IV; 92% of serious lining defects were loose or delaminated concrete, mostly near joints and earlier repairs, which shaped the 2019 guideline revision.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2023report/ar2023hp070.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l tonnellari: davriy ko‘rik natijalari tahlili",
+    "ab": "Yaponiyada yo‘l tonnellarining qonun bo‘yicha har 5 yilda o‘tkaziladigan ko‘riklari tahlili. Birinchi siklda (2014–2018) NATM usulida qurilgan 1421 ta tonnelning ~3% I, 63% II, 34% III va 0,2% IV toifaga baholangan; jiddiy nuqsonlarning 92% bo‘shashgan yoki ko‘chgan beton bo‘lib, ular asosan choklar va avvalgi ta’mir joylarida uchragan; 2019-yilgi yo‘riqnomada bolg‘a bilan tekshirish shu joylarga qaratilgan. O‘zbekistonda (masalan, Qamchiq dovonidagi) tonnellarni ko‘rikdan o‘tkazish tartibini ishlab chiqishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836805,
+  "updatedAt": 1796351836805
+ },
+ {
+  "id": "a20261204-05",
+  "ident": "YR-20261204-05",
+  "title": "道路橋の定期点検要領の改定に伴った技術情報の充実",
+  "authors": [
+   "白戸 真大",
+   "岡田 太賀雄",
+   "手間本 康一",
+   "青野 裕也"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "davriy ko‘rik",
+   "yo‘riqnoma",
+   "inspektorlar tayyorlash",
+   "мосты",
+   "bridge inspection"
+  ],
+  "abs": "NILIM Report 2025 article (in Japanese) on the March 2024 revision of Japan's periodic inspection guidelines for road bridges: soundness ratings must now reflect load-carrying capacity and durability, and a coded damage-recording format was standardised. About 8,000 people attended briefings, and the inspector training curriculum was updated (NILIM Document No. 1307).",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2025report/ar2025hp064.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l ko‘priklarini davriy ko‘rikdan o‘tkazish yo‘riqnomasining qayta ko‘rib chiqilishi munosabati bilan texnik axborotni boyitish",
+    "ab": "2024-yil mart oyida Yaponiyada yo‘l ko‘priklarini davriy ko‘rikdan o‘tkazish yo‘riqnomasi yangilandi: endi holat bahosi faqat ko‘rinadigan shikastga emas, balki yuk ko‘tarish qobiliyati va chidamlilikka asoslanishi, shikast joyi va turi esa yagona kodlangan shaklda qayd etilishi shart. Tushuntirish seminarlarida ~8000 kishi qatnashgan, inspektorlar o‘quv dasturi yangilangan. O‘zbekistonda ko‘priklar holatini baholash tizimini isloh qilishda tayyor andoza."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836806,
+  "updatedAt": 1796351836806
+ },
+ {
+  "id": "a20261204-06",
+  "ident": "YR-20261204-06",
+  "title": "道路構造物管理実務者研修（橋梁初級Ｉ）道路橋の定期点検に関するテキスト（その２）2025年版（国総研資料 第1307号）",
+  "authors": [
+   "白戸 真大",
+   "手間本 康一",
+   "青野 祐也",
+   "西森 聖人"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "ja",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "inspektorlar o‘qitish",
+   "o‘quv qo‘llanma",
+   "davriy ko‘rik",
+   "обучение",
+   "bridge inspection training"
+  ],
+  "abs": "Official 2025 training text (NILIM Technical Note No. 1307, in Japanese) for engineers performing statutory periodic inspections of road bridges, updated after the second inspection cycle. It covers training and test rules, syllabus, lectures, sample test questions and condition-assessment reference material; it replaces Document No. 1232 (2022).",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1307.htm",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l inshootlarini boshqarish amaliyotchilari uchun o‘quv kursi (ko‘priklar, boshlang‘ich I): yo‘l ko‘priklarini davriy ko‘rik bo‘yicha matn (2-qism), 2025-yil nashri",
+    "ab": "Yaponiyada yo‘l ko‘priklarini majburiy davriy ko‘rikdan o‘tkazuvchi muhandislar uchun rasmiy o‘quv matni (NILIM №1307, 2025). Unda o‘qitish va attestatsiya qoidalari, o‘quv dasturi, 4.1–4.11 ma’ruzalar, namunaviy test savollari va holatni baholash bo‘yicha ma’lumotnomalar berilgan; 2022-yilgi №1232 hujjatni almashtiradi. O‘zbekistonda ko‘prik inspektorlarini tayyorlash va attestatsiya qilish tizimini yaratishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836807,
+  "updatedAt": 1796351836807
+ },
+ {
+  "id": "a20261204-07",
+  "ident": "YR-20261204-07",
+  "title": "AIを活用した道路橋メンテナンスの効率化に関する共同研究報告書（Ⅰ-1）－橋梁診断支援AIシステムの開発－（共同研究報告書 第579号）",
+  "authors": [
+   "PWRI CAESAR",
+   "Diagnosis AI Development Group"
+  ],
+  "org": "PWRI (Yaponiya)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "diagnostika",
+   "sun’iy intellekt",
+   "ekspert tizim",
+   "мосты",
+   "bridge diagnosis AI"
+  ],
+  "abs": "PWRI joint research report No. 579 (in Japanese) on the Bridge Diagnosis Support AI System Ver. 1.0, a rule-based expert system derived from specialists' diagnostic reasoning. For 12 member types it sets out damage mechanisms, inspection points, follow-up investigations and example repairs, classifying actions into 6 levels; it covers about 90% of bridge types.",
+  "link": "https://www.pwri.go.jp/caesar/profile/pdf/kyoudou579.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SI yordamida yo‘l ko‘priklarini saqlash samaradorligini oshirish bo‘yicha qo‘shma tadqiqot hisoboti (I-1): ko‘priklarni diagnostika qilishni qo‘llab-quvvatlovchi SI tizimini ishlab chiqish",
+    "ab": "PWRI (CAESAR) va hamkorlarning 2018–2023 yillardagi tadqiqoti natijasi — mutaxassislar tajribasi asosida qurilgan «Ko‘prik diagnostikasi SI tizimi» 1.0 versiyasi. Temir-beton plitalar, PC to‘sinlar, po‘lat to‘sinlar, tayanchlar, deformatsiya choklari va boshqa 12 element turi uchun shikastlanish mexanizmi, ko‘rikda nimaga e’tibor berish, qo‘shimcha tekshiruvlar va ta’mir usullari keltirilgan; choralar 6 darajaga bo‘lingan, tizim ko‘prik turlarining ~90% ini qamraydi. O‘zbekistonda ko‘priklarni diagnostika qilishni tizimlashtirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836808,
+  "updatedAt": 1796351836808
+ },
+ {
+  "id": "a20261204-08",
+  "ident": "YR-20261204-08",
+  "title": "アスファルト混合物の持続的循環を目指した再生利用に関する共同研究（共同研究報告書 第590号）",
+  "authors": [
+   "藪 雅行",
+   "川上 篤史",
+   "掛札 さくら",
+   "新田 弘之",
+   "川島 陽子",
+   "日本アスファルト合材協会"
+  ],
+  "org": "PWRI (Yaponiya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton",
+   "qayta ishlash",
+   "RAP",
+   "iliq asfalt",
+   "регенерация асфальта",
+   "asphalt recycling"
+  ],
+  "abs": "PWRI joint research report No. 590 (March 2024, in Japanese) on high-RAP and warm-mix recycled asphalt mixtures. In Japan recycled mixtures are 70–80% of hot-mix output with 40–70% RAP. Lab tests at 0–80% RAP and a full-scale trial showed reduced crack resistance at high RAP; the report proposes crack-resistance limits and a practical indirect-tensile test for reclaimed aggregate.",
+  "link": "http://thesis.pwri.go.jp/files/19518285676824361dd4c78.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarini barqaror aylanishga yo‘naltirilgan qayta foydalanish bo‘yicha qo‘shma tadqiqot (hisobot №590)",
+    "ab": "Yaponiyada issiq asfalt aralashmalarining 70–80% i qayta ishlangan, RAP ulushi odatda 40–70%, ayrim prefekturalarda 70% dan ortiq. Laboratoriyada 0/30/60/80% RAP bilan sinovlar va to‘liq masshtabli sinov yuqori RAP ulushida yoriqbardoshlik pasayishini ko‘rsatgan (80% RAP uchastkasida yuklashdan keyin 48% yoriqlar). Hisobotda yoriqbardoshlik chegaralari va RAPni baholash uchun amaliy bilvosita cho‘zilish sinovi taklif qilingan. O‘zbekistonda eski asfaltni qayta ishlatish me’yorlarini ishlab chiqishda muhim manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836809,
+  "updatedAt": 1796351836809
+ },
+ {
+  "id": "a20261204-09",
+  "ident": "YR-20261204-09",
+  "title": "断層変位等の影響を考慮した道路橋の地震時応答に関する共同研究（共同研究報告書 第576号）",
+  "authors": [
+   "大住 道生",
+   "二宮 智大",
+   "横澤 直人",
+   "中尾 尚史",
+   "河原井 耕介",
+   "庄司 学",
+   "山本 翔吾",
+   "皆川 大雅",
+   "北島 祐"
+  ],
+  "org": "PWRI (Yaponiya)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "ja",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "seysmik barqarorlik",
+   "yer yorig‘i siljishi",
+   "zilzila",
+   "сейсмостойкость мостов",
+   "seismic bridge"
+  ],
+  "abs": "PWRI joint research report No. 576 (June 2023, in Japanese) with the University of Tsukuba on seismic response analysis of road bridges subject to fault displacement. Several teams independently modelled a bridge damaged in the 2016 Kumamoto earthquake; widely varying results led to the conclusion that risk must be managed by several approaches, and a 'damage scenario' design method is demonstrated.",
+  "link": "http://thesis.pwri.go.jp/public_detail/1001132/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yer yorig‘i siljishi ta’sirini hisobga olgan holda yo‘l ko‘priklarining zilziladagi javobi bo‘yicha qo‘shma tadqiqot (hisobot №576)",
+    "ab": "PWRI va Tsukuba universiteti tadqiqoti: 2016-yilgi Kumamoto zilzilasida shikastlangan ko‘prikni bir necha jamoa mustaqil modellashtirib, natijalarni o‘zaro va haqiqiy shikast bilan solishtirgan. Modellash usullari juda turli (ba’zan xavfli tomonga) natija bergani sababli, xavfni faqat hisob bilan emas, bir necha yondashuv bilan boshqarish kerakligi xulosa qilingan va «shikastlanish ssenariysi» asosida loyihalash usuli taklif etilgan. Seysmik faol O‘zbekiston uchun ko‘priklarni loyihalashda dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836810,
+  "updatedAt": 1796351836810
+ },
+ {
+  "id": "a20261204-10",
+  "ident": "YR-20261204-10",
+  "title": "(RR-25-10) Study on the Development of an Ex-post Evaluation Methodology for PPP Roads",
+  "authors": [
+   "KWON Hyug",
+   "KIM Beom-il",
+   "CHO Yun-ji"
+  ],
+  "org": "KOTI (Koreya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "DXSh",
+   "pullik yo‘llar",
+   "VfM baholash",
+   "ГЧП",
+   "платные дороги",
+   "PPP roads"
+  ],
+  "abs": "KOTI Basic Report (October 2025) developing an ex-post value-for-money method for privately financed toll roads, focused on the BTO-a risk-sharing model. It replaces original demand, cost and revenue assumptions with actual data, applies the method to an operating expressway, and proposes amending the Toll Road Act to require ex-post VfM evaluation when government risk-sharing payments are triggered.",
+  "link": "https://koti.re.kr/eng/bbs/generalRschView.do?bbs_no=74830&pg=&pp=&b_type=&year=&month=&sort=&stype=&skey=&quarter=",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "DXSh asosidagi yo‘llarni amalga oshirilgandan keyin baholash metodikasini ishlab chiqish",
+    "ab": "Koreya transport instituti hisoboti (2025): xususiy sarmoya bilan qurilgan pullik yo‘llar (BTO-a modeli) uchun «pul qiymati» (VfM) ni ekspluatatsiyadan keyin haqiqiy trafik, xarajat va daromad ma’lumotlari bilan qayta baholash usuli. Ishlayotgan tezyurar yo‘lda sinovdan o‘tkazilib, haqiqiy trafik natijaga kuchli ta’sir qilishi ko‘rsatilgan; davlat xavfni bo‘lishish to‘lovlari yuzaga kelganda baholashni majburiy qilish uchun Pullik yo‘llar to‘g‘risidagi qonunga o‘zgartirish taklif etilgan. O‘zbekistonda DXSh asosida pullik yo‘llar tashkil etilayotgani uchun bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836811,
+  "updatedAt": 1796351836811
+ },
+ {
+  "id": "a20261204-11",
+  "ident": "YR-20261204-11",
+  "title": "(RR-25-11) A Study on Climate Change Response Measures in PPP Highway Projects",
+  "authors": [
+   "Eunsu Jun",
+   "Hyunjung Lee",
+   "Hanbyeol Jang",
+   "Kyungsu Yoo"
+  ],
+  "org": "KOTI (Koreya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iqlim o‘zgarishi",
+   "DXSh",
+   "avtomagistrallar",
+   "uglerod neytralligi",
+   "климат",
+   "climate adaptation"
+  ],
+  "abs": "KOTI Basic Report (October 2025) on how Korea's 23 operating PPP highways can cut emissions and adapt to climate change in line with the 2050 carbon-neutrality goal. It identifies key climate-response items with illustrative costs, proposes cost-sharing among concessionaire, authority and users, and recommends measures for each project stage.",
+  "link": "https://koti.re.kr/eng/bbs/generalRschView.do?bbs_no=74831&pg=&pp=&b_type=&year=&month=&sort=&stype=&skey=&quarter=",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "DXSh asosidagi avtomagistral loyihalarida iqlim o‘zgarishiga javob choralari",
+    "ab": "Koreyadagi 23 ta DXSh avtomagistralining iqlim o‘zgarishiga moslashish va chiqindilarni kamaytirish darajasi juda turlicha ekani aniqlangan. Hisobotda asosiy iqlim choralari va ularning taxminiy narxi, xarajatni konsessioner, davlat va foydalanuvchilar o‘rtasida taqsimlash usullari hamda taklif, baholash, qurilish va ekspluatatsiya bosqichlari uchun tavsiyalar berilgan. O‘zbekistonda yangi DXSh yo‘l shartnomalariga iqlim talablarini kiritishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836812,
+  "updatedAt": 1796351836812
+ },
+ {
+  "id": "a20261204-12",
+  "ident": "YR-20261204-12",
+  "title": "(RR-25-05) Improvement of Road Signs and Markings for Advancement of Driving Culture",
+  "authors": [
+   "Seungkook Wu",
+   "Kyunguk Park",
+   "Dongyoun Lee",
+   "Jaeik Shim",
+   "Hyoeun Kim"
+  ],
+  "org": "KOTI (Koreya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l belgilari",
+   "yo‘l chiziqlari",
+   "harakat xavfsizligi",
+   "MUTCD",
+   "дорожные знаки",
+   "road signs"
+  ],
+  "abs": "KOTI Basic Report (October 2025) finding that contradictory, excessive and inconsistent road signs and markings reduce compliance in Korea. Using error cases, a driver survey and comparison with US MUTCD and Japanese manuals, it proposes principles of clarity, consistency and acceptability, an 'Error Casebook' checklist and a sign-based intersection pilot.",
+  "link": "https://koti.re.kr/eng/bbs/generalRschView.do?bbs_no=74824&pg=&pp=&b_type=&year=&month=&sort=&stype=&skey=&quarter=",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Haydovchilik madaniyatini oshirish uchun yo‘l belgilari va chiziqlarini takomillashtirish",
+    "ab": "Koreyada qarama-qarshi (masalan, bir joyda «To‘xta» va «Yo‘l ber»), ortiqcha va nomuvofiq belgilar hamda chiziqlar qoidaga rioyani pasaytirayotgani dala misollari, haydovchilar so‘rovi va AQSh (MUTCD), Yaponiya qo‘llanmalari bilan qiyoslash orqali ko‘rsatilgan. Aniqlik, izchillik va qabul qilinuvchanlik tamoyillari, xatolar katalogi-cheklist va «belgilarga asoslangan chorraha» tajriba loyihasi taklif qilingan. O‘zbekistonda yo‘l belgilari o‘rnatish amaliyotini tekshirishda qo‘l keladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836813,
+  "updatedAt": 1796351836813
+ },
+ {
+  "id": "a20261204-13",
+  "ident": "YR-20261204-13",
+  "title": "Maintaining bridge safer; Digital sensing-based monitoring system",
+  "authors": [
+   "Dong-woo Seo",
+   "KICT"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar monitoringi",
+   "raqamli datchiklar",
+   "egilish",
+   "arzon tizim",
+   "мониторинг мостов",
+   "bridge monitoring"
+  ],
+  "abs": "KICT news release (November 2024) on a low-cost smart monitoring system for ageing small and medium bridges, developed with Vietnam's University of Transport and Communications. Digital sensors on a shared serial bus simplify installation; real-time analysis of deformation and vibration matched measured deflection with over 95% accuracy in Vietnamese field tests.",
+  "link": "https://www.eurekalert.org/news-releases/1065682",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarni xavfsizroq saqlash: raqamli datchiklarga asoslangan monitoring tizimi",
+    "ab": "KICT Vyetnam transport universiteti bilan kichik va o‘rta eskirgan ko‘priklar uchun arzon aqlli monitoring tizimini yaratgan: raqamli datchiklar elektr shovqinga chidamli, bitta sim orqali ulanadi, dastur deformatsiya va tebranishni real vaqtda tahlil qiladi. Vyetnamdagi dala sinovlarida egilish 95% dan yuqori aniqlikda o‘lchangan, texnologiya tijoratlashtirishga topshirilgan. O‘zbekistondagi ko‘plab eski kichik ko‘priklar uchun arzon monitoring yechimi sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836814,
+  "updatedAt": 1796351836814
+ },
+ {
+  "id": "a20261204-14",
+  "ident": "YR-20261204-14",
+  "title": "KICT develops road pothole filtering program based on AI",
+  "authors": [
+   "Moonsup Lee",
+   "KICT"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "chuqurchalar",
+   "sun’iy intellekt",
+   "yo‘l saqlash",
+   "mobil ilova",
+   "выбоины",
+   "pothole detection"
+  ],
+  "abs": "KICT news release (September 2023) on a server-based AI filter for pothole detections from a mobile app, removing false positives such as shadows, lane markings and tyres. Verified pothole data are sent to maintenance staff every three hours to shorten emergency repair times.",
+  "link": "https://www.eurekalert.org/news-releases/1001242",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "KICT SI asosida yo‘l chuqurchalarini saralash dasturini ishlab chiqdi",
+    "ab": "Koreyada mobil ilova aniqlagan «chuqurchalar» orasida soya, chiziq va shinalar ham uchragani uchun KICT server asosidagi SI filtrini yaratgan: u faqat haqiqiy chuqurchalarni qoldiradi va natijalar modelni qayta o‘qitishga ishlatiladi. Tasdiqlangan ma’lumot har 3 soatda ta’mirchilarga avtomatik yuboriladi, bu shoshilinch ta’mir muddatini qisqartiradi. O‘zbekistonda yo‘l nuqsonlarini fuqarolar ilovasi orqali yig‘ish tizimlari uchun namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836815,
+  "updatedAt": 1796351836815
+ },
+ {
+  "id": "a20261204-15",
+  "ident": "YR-20261204-15",
+  "title": "Newly developed BIM-based digital design workflow for road safety improvement",
+  "authors": [
+   "Hyounseok Moon",
+   "KICT"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "BIM",
+   "xavfli uchastkalar",
+   "yo‘l geometriyasi",
+   "harakat xavfsizligi",
+   "ТИМ",
+   "BIM road design"
+  ],
+  "abs": "KICT news release (July 2023) on a BIM-based workflow that identifies accident-prone curved and sloped road sections from 37,128 accidents (2012–2020) and generates 3D geometric design alternatives compared by risk and earthwork. It claims 30–35% average savings in design cost and time.",
+  "link": "https://www.eurekalert.org/news-releases/996079",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l harakati xavfsizligini oshirish uchun BIM asosidagi raqamli loyihalash jarayoni",
+    "ab": "KICT 2012–2020 yillardagi 37 128 ta avariya ma’lumoti asosida egri va qiya uchastkalardagi xavfli joylarni aniqlab, ularning geometriyasini yaxshilovchi 3D loyiha variantlarini avtomatik yaratuvchi BIM jarayonini ishlab chiqqan; variantlar xavf va yer ishlari hajmi bo‘yicha solishtiriladi. Loyihalash xarajati va muddati o‘rtacha 30–35% ga qisqargan. O‘zbekistonda xavfli uchastkalarni rekonstruksiya qilishni raqamlashtirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836816,
+  "updatedAt": 1796351836816
+ },
+ {
+  "id": "a20261204-16",
+  "ident": "YR-20261204-16",
+  "title": "Photocatalytic concrete for clean air in underground tunnels",
+  "authors": [
+   "Jong-Won Kwark",
+   "KICT"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "fotokatalitik beton",
+   "tonnellar",
+   "havo ifloslanishi",
+   "NOx",
+   "фотокаталитический бетон",
+   "photocatalytic concrete"
+  ],
+  "abs": "KICT news release (June 2023) on photocatalytic concrete that breaks down NOx and SOx from vehicle exhaust. Applied in May 2023 to the inner walls of Seoul's Banpo underground road tunnel with artificial lighting, it reduced NOx by about 18% over 24 hours; reaction products wash away, so little maintenance is needed.",
+  "link": "https://www.eurekalert.org/news-releases/991104",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yer osti tonnellarida havoni tozalash uchun fotokatalitik beton",
+    "ab": "KICT avtomobil chiqindilaridagi azot va oltingugurt oksidlarini yorug‘lik ta’sirida parchalovchi fotokatalitik beton yaratgan; katalizator narxini pasaytirish uchun oqova suv cho‘kindisidan olinadi. 2023-yil may oyida Seul Banpo yer osti yo‘l tonneli devorlariga qo‘llanilganda NOx 24 soatda ~18% ga kamaygan. Shaharlardagi tonnellar va gavjum yo‘llar atrofida havo sifatini yaxshilash uchun O‘zbekistonda ham qiziqarli texnologiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836817,
+  "updatedAt": 1796351836817
+ },
+ {
+  "id": "a20261204-17",
+  "ident": "YR-20261204-17",
+  "title": "New way to predict the damage and aging of bridges by using D.N.A. technologies",
+  "authors": [
+   "Ki-Tae Park",
+   "KICT"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar eskirishi",
+   "bashorat",
+   "LSTM",
+   "BMAPS",
+   "прогноз износа мостов",
+   "bridge ageing AI"
+  ],
+  "abs": "KICT news release (February 2023): bridges aged 30+ years are projected to rise from 12.5% of Korean bridges (2021) to 39.3% by 2031. KICT trained an LSTM model on over 5 million ageing data points to predict damage progression including carbonation, reaching 90.8% accuracy, served via the BMAPS bridge maintenance platform.",
+  "link": "https://www.eurekalert.org/news-releases/979946",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarning shikastlanishi va eskirishini D.N.A. (ma’lumot, tarmoq, SI) texnologiyalari bilan bashorat qilishning yangi usuli",
+    "ab": "Koreyada 30 yoshdan oshgan ko‘priklar ulushi 2021-yildagi 12,5% dan 2031-yilda 39,3% ga oshishi kutilmoqda. KICT 5 mln dan ortiq eskirish ma’lumoti asosida LSTM modelini o‘qitib, karbonatlanish kabi shikastlar rivojini 90,8% aniqlikda bashorat qilgan; natijalar BMAPS ko‘priklarni saqlash platformasi orqali beriladi. O‘zbekistonda ko‘priklarni ta’mirlashni rejalashtirishda bashoratli yondashuvga namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836818,
+  "updatedAt": 1796351836818
+ },
+ {
+  "id": "a20261204-18",
+  "ident": "YR-20261204-18",
+  "title": "Act on the Promotion of and Support for Commercialization of Autonomous Vehicles",
+  "authors": [
+   "MOLIT",
+   "KLRI (English translation)"
+  ],
+  "org": "MOLIT / KLRI (Koreya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtonom transport",
+   "qonun",
+   "HD xaritalar",
+   "kooperativ boshqaruv",
+   "беспилотные автомобили",
+   "autonomous vehicles law"
+  ],
+  "abs": "English translation of Korea's Act No. 16421 on commercialisation of autonomous vehicles as last amended in March 2026. It defines autonomous vehicles, cooperative driving systems, HD road maps and pilot zones, requires a five-year master plan, allows regulatory exceptions in pilot zones, and regulates insurance, data protection and certification.",
+  "link": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=73957&lang=ENG",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtonom transport vositalarini tijoratlashtirishni rag‘batlantirish va qo‘llab-quvvatlash to‘g‘risidagi qonun (Koreya, 2026-yil tahriri)",
+    "ab": "Koreya qonuni (2019, oxirgi o‘zgartirish 2026-yil 17-mart): qisman va to‘liq avtonom avtomobillar, kooperativ boshqaruv tizimi, yuqori aniqlikdagi yo‘l xaritalari va sinov zonalari tushunchalarini belgilaydi; vazirlikka 5 yillik bosh reja tuzish, tezyurar yo‘llarda avtonom harakat uchun xavfsiz uchastkalar belgilash, sinov zonalarida pullik yo‘lovchi va yuk tashishga ruxsat berish vakolatini beradi; sug‘urta, video ma’lumotlarni 5 yil ichida yo‘q qilish talablari ham bor. O‘zbekistonda avtonom transport uchun huquqiy baza yaratishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836819,
+  "updatedAt": 1796351836819
+ },
+ {
+  "id": "a20261204-19",
+  "ident": "YR-20261204-19",
+  "title": "Enforcement Decree of Act on the Promotion of and Support for Commercialization of Autonomous Vehicles",
+  "authors": [
+   "Government of the Republic of Korea",
+   "KLRI (English translation)"
+  ],
+  "org": "MOLIT / KLRI (Koreya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtonom transport",
+   "ijro qarori",
+   "sinov zonalari",
+   "sug‘urta",
+   "беспилотники",
+   "enforcement decree"
+  ],
+  "abs": "English translation of Presidential Decree No. 35947 (amended December 2025) implementing Korea's autonomous vehicle commercialisation act: pilot-zone application and 90-day decision procedure, annual reporting, temporary operating permits for passenger and freight services, minimum insurance amounts and delegation of cooperative-driving certification to the Korea Transportation Safety Authority.",
+  "link": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=73943&lang=ENG",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtonom transport vositalarini tijoratlashtirish to‘g‘risidagi qonunning ijro qarori (Koreya, 2025)",
+    "ab": "Prezident qarori №35947 (2025-yil 30-dekabr tahriri): sinov zonasini tashkil etish uchun hokimlik ariza beradi, vazirlik 90 kunda qaror qiladi; operatorlar har yili 31-martgacha hisobot beradi; yo‘lovchi va yuk tashish uchun vaqtinchalik ruxsatnoma, transport soni chegarasi va minimal sug‘urta (o‘lim uchun 150 mln von, jarohat uchun 30 mln von, mulk uchun 1 mlrd von) belgilangan. O‘zbekistonda avtonom transportni sinovdan o‘tkazish tartibini ishlab chiqishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836820,
+  "updatedAt": 1796351836820
+ },
+ {
+  "id": "a20261204-20",
+  "ident": "YR-20261204-20",
+  "title": "Code of Practice for Works on Public Streets (April 2026 Edition)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘chalarda ishlar",
+   "qoplamani tiklash",
+   "ruxsatnoma",
+   "kommunikatsiyalar",
+   "работы на улицах",
+   "street works"
+  ],
+  "abs": "LTA's April 2026 code of practice for utility and engineering works on public streets: permits, technical requirements, reinstatement and a contractor demerit system. Roads may not be opened for 1 year after resurfacing or 2 years after construction; only one lane may be occupied, never in peak hours; steel decking needs at least 65 BPN skid resistance.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/Street_Work_Proposals/codes_of_practice/Code_of_Practice_for_Works_on_Public_Streets_Apr_2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Jamoat ko‘chalarida ishlarni bajarish bo‘yicha amaliyot kodeksi (2026-yil aprel nashri)",
+    "ab": "Singapur LTA kodeksi kommunal va muhandislik ishlarida ruxsatnoma tartibi, qoplamani tiklash talablari va pudratchilar uchun jarima ballari tizimini belgilaydi. Asosiy qoidalar: kamida 1 mln S$ sug‘urta; qazish chuqurligi 1,5 m gacha bo‘lsa kafolat 1 yil (chuqurroq — 2 yil); yangi asfaltlangan yo‘lni 1 yil, yangi qurilganini 2 yil qazish taqiqlanadi; bir vaqtda faqat bitta polosa, tig‘iz soatlarda esa umuman egallanmaydi; po‘lat qopqoqlar ilashuvi ≥65 BPN. O‘zbekiston shaharlarida yangi asfaltni qayta-qayta buzishning oldini olish uchun ayniqsa dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836821,
+  "updatedAt": 1796351836821
+ },
+ {
+  "id": "a20261204-21",
+  "ident": "YR-20261204-21",
+  "title": "Code of Practice for Traffic Control at Work Zone (November 2026 Edition)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ish zonasi",
+   "vaqtinchalik harakat tashkil etish",
+   "ogohlantirish belgilari",
+   "TMA",
+   "организация движения",
+   "work zone traffic control"
+  ],
+  "abs": "LTA code (November 2026, effective 30 November 2026) for temporary traffic control during works on public streets. It tabulates taper lengths (200 m at 90 km/h to 20 m at 40 km/h), advance warning sign spacing and safety buffers, and newly adds safe work practices for truck-mounted attenuators and self-weighted barricades.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/Street_Work_Proposals/codes_of_practice/Code_of_Practice_for_Traffic_Control_at_Work_Zone_Nov_2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ish zonasida harakatni boshqarish bo‘yicha amaliyot kodeksi (2026-yil noyabr nashri)",
+    "ab": "Singapurda yo‘l ishlari paytida vaqtinchalik harakatni tashkil etish standartlari: toraytirish uzunligi 90 km/soatda 200 m dan 40 km/soatda 20 m gacha; 80–90 km/soatli yo‘llarda uchta ogohlantiruvchi belgi 240/360/480 m oldin; xavfsizlik oralig‘i 80 km/soat va undan yuqorida 60 m; vaqtinchalik piyoda yo‘lagi ≥1,0 m, velo yo‘lak ≥1,8 m. Yangi nashrda TMA (zarba yutuvchi yuk mashinasi) ishlatish qoidalari va o‘z og‘irligi bilan turuvchi to‘siqlar qo‘shilgan. O‘zbekistonda yo‘l ta’miri paytidagi baxtsiz hodisalarni kamaytirish uchun bevosita qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836822,
+  "updatedAt": 1796351836822
+ },
+ {
+  "id": "a20261204-22",
+  "ident": "YR-20261204-22",
+  "title": "Civil Design Criteria for Civil & Structural Works, E/GD/09/106/A3 (Revision A3)",
+  "authors": [
+   "Land Transport Authority",
+   "Infrastructure Design & Engineering Group"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "loyihalash mezonlari",
+   "ko‘priklar",
+   "estakadalar",
+   "yuklamalar",
+   "Eurocode",
+   "нормы проектирования",
+   "design criteria"
+  ],
+  "abs": "LTA's main civil and structural design criteria for road and rail infrastructure, Revision A3 (December 2025), in 15 chapters including actions, foundations, above-ground structures, roads and a new chapter on active mobility infrastructure. Traffic loading follows SS EN 1991-2 with special vehicles SV100/SV196; pier collision loads are 1650/825 kN; parapets must meet BS EN 1317 N2 or H4a.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/TransportInfrastructure/civil_standards/pdf/EGD09106A3-Overall.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qurilish va konstruktiv ishlar uchun loyihalash mezonlari, E/GD/09/106/A3 (A3 tahriri, 2025)",
+    "ab": "Singapur LTAning yo‘l va temir yo‘l infratuzilmasi uchun asosiy loyihalash mezonlari: yuklamalar, poydevorlar, yer usti inshootlari (ko‘priklar, estakadalar), yo‘llar, tashqi ishlar va yangi 15-bob — faol harakat (piyoda/velo) infratuzilmasi. Transport yuklamasi SS EN 1991-2 bo‘yicha (SV100 va SV196 maxsus transport), tayanchga urilish yuklamasi 1650 kN/825 kN, to‘siqlar BS EN 1317 N2 yoki H4a darajasida. A3 tahririda M&E boblari alohida hujjatga ajratilgan. O‘zbekistonda Eurocode tizimiga o‘tishda amaliy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836823,
+  "updatedAt": 1796351836823
+ },
+ {
+  "id": "a20261204-23",
+  "ident": "YR-20261204-23",
+  "title": "Standard Details of Road Elements (SDRE), April 2014 Edition – Revision J (September 2026)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l elementlari",
+   "namunaviy chizmalar",
+   "yo‘l belgilari",
+   "velosiped yo‘laklari",
+   "типовые детали",
+   "road standard details"
+  ],
+  "abs": "Index of LTA's Standard Details of Road Elements, Revision J (September 2026, effective 1 March 2027), superseding Revision I. Its 23 chapters cover rigid and flexible pavements, drains, kerbs, guardrails and crash cushions, signs and gantries, markings, traffic calming, bus stops, cycling paths and typical junction layouts.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/Street_Work_Proposals/Standards_and_Specifications/SDRE/Content_Page_September_2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l elementlarining namunaviy detallari (SDRE), J tahriri (2026-yil sentyabr)",
+    "ab": "Singapurdagi yo‘l elementlari namunaviy chizmalar to‘plamining mundarijasi (J tahriri, 2027-yil 1-martdan kuchga kiradi). 23 bobda qattiq va nobikr qoplamalar, drenaj va quvurlar, bordyurlar, panjaralar, to‘siqlar va zarba yutgichlar, belgilar va portallar, chiziqlar, tezlikni pasaytirish vositalari, avtobus bekatlari, velosiped yo‘laklari va chorrahalarning namunaviy sxemalari keltirilgan. O‘zbekistonda yo‘l elementlarining yagona albomini yangilashda qiyosiy manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836824,
+  "updatedAt": 1796351836824
+ },
+ {
+  "id": "a20261204-24",
+  "ident": "YR-20261204-24",
+  "title": "Infrastructure Design Criteria, Volume C: Commuter Infrastructure, E/GD/09/130/VOLC/A1 (Revision A1)",
+  "authors": [
+   "Land Transport Authority",
+   "Infrastructure Design & Engineering Group"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtobus bekatlari",
+   "yer usti piyoda ko‘priklari",
+   "velosiped yo‘laklari",
+   "piyodalar",
+   "остановки",
+   "commuter infrastructure"
+  ],
+  "abs": "LTA Infrastructure Design Criteria Volume C, Revision A1 (November 2022), for commuter infrastructure: bus stops and bays, pedestrian overhead bridges, active mobility, E&M, operation and safety, with checklists. Examples: overhead bridge headroom 5.7 m over expressways, cycling paths 2.0–2.5 m wide with ≥45 BPN skid resistance, standard footpath 1.8 m.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/TransportInfrastructure/IDC_revA1_2023/IDC_VOLC_CH1to6_with%20_checklists2.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Infratuzilmani loyihalash mezonlari, C jild: yo‘lovchilar infratuzilmasi (A1 tahriri, 2022)",
+    "ab": "Avtobus bekatlari (yo‘lovchi oqimiga qarab 9×3 m dan 36×3 m gacha), avtobus cho‘ntaklari, yer usti piyoda ko‘priklari (tezyurar yo‘l ustida 5,7 m balandlik, kengligi ≥2,0 m), velosiped yo‘laklari (2,0–2,5 m, qizil qoplama, ilashuv ≥45 BPN, 25 km/soat) va piyoda yo‘laklari (1,8 m) uchun loyihalash talablari. O‘zbekiston shaharlarida jamoat transporti va piyoda infratuzilmasini loyihalashda tayyor parametrlar."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836825,
+  "updatedAt": 1796351836825
+ },
+ {
+  "id": "a20261204-25",
+  "ident": "YR-20261204-25",
+  "title": "Design Guide: Active Mobility, for Development Submissions (Version 1.3)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "faol harakat",
+   "velosiped yo‘laklari",
+   "piyoda yo‘laklari",
+   "ko‘rinish masofasi",
+   "велодорожки",
+   "active mobility"
+  ],
+  "abs": "LTA guide (version 1.3, content updated May 2025) setting walking and cycling requirements for development submissions: cycling paths, sight lines at accesses, bicycle parking and end-of-trip facilities. It specifies a 2 m cycling path beside a 1.5 m footpath, design speeds of 15 and 25 km/h, and lighting levels of 5–10 lux.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/ActiveMobilityProposalsandRequirements/LTA%20Active%20Mobility%20Design%20Guide%20(Version%201.3).pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Faol harakat bo‘yicha loyihalash qo‘llanmasi (1.3-versiya, 2025)",
+    "ab": "Singapurda yangi qurilish loyihalari uchun piyoda va velosiped infratuzilmasi talablari: 1,5 m piyoda yo‘lagi yonida 2 m velo yo‘lak (yoki 2,5 m umumiy yo‘lak), qatnov qismidan 0,6 m oraliq; hisobiy tezlik piyoda yo‘lida 15, velo yo‘lakda 25 km/soat, to‘xtash ko‘rinish masofasi 12 va 23 m; yoritilganlik 5–10 lyuks. O‘zbekiston shaharlarida velo yo‘laklar tarmog‘ini rejalashtirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836826,
+  "updatedAt": 1796351836826
+ },
+ {
+  "id": "a20261204-26",
+  "ident": "YR-20261204-26",
+  "title": "Design Guide for Pick-up and Drop-off Points (PUDOs) at Developments – Improving commuter experience and vehicular movement efficiency",
+  "authors": [
+   "Land Transport Authority",
+   "Urban Redevelopment Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘lovchi tushirish joylari",
+   "taksi",
+   "avtonom transport",
+   "inklyuziv dizayn",
+   "посадка-высадка",
+   "PUDO"
+  ],
+  "abs": "LTA–URA guide (2025) for pick-up and drop-off points at developments, serving commuters, drivers and autonomous vehicles. It recommends left-side orientation, no U-turn approach, kerb-less layouts, hybrid berths, wheelchair waiting zones, and bollards 1,000 mm high with non-mirrored finish so as not to disturb AV sensors.",
+  "link": "https://isomer-user-content.by.gov.sg/467/dd7d3078-891b-4c53-b4ec-92f692d72077/Design Guide for PUDO Final_3Mar2025.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Binolar oldidagi yo‘lovchilarni olish va tushirish joylari (PUDO) uchun loyihalash qo‘llanmasi (2025)",
+    "ab": "Singapur LTA va URA qo‘llanmasi: binolar oldidagi taksi va avtomobil to‘xtash joylarini yo‘lovchilar, haydovchilar va avtonom transport uchun qulay qilish — chap tomonlama joylashuv, U-burilishsiz kirish, bordyursiz yoki 1200 mm pandusli yechim, nogironlar aravachasi uchun kutish zonasi, AV sensorlariga xalaqit bermaydigan 1000 mm balandlikdagi matli bollardlar. O‘zbekistondagi yangi savdo markazlari va turar joy majmualari oldida tirbandlikni kamaytirishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836827,
+  "updatedAt": 1796351836827
+ },
+ {
+  "id": "a20261204-27",
+  "ident": "YR-20261204-27",
+  "title": "Technical Requirements for Temporary Directional Signs within Public Street",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "vaqtinchalik belgilar",
+   "yo‘nalish ko‘rsatkichlari",
+   "ko‘chalar",
+   "reklama",
+   "временные указатели",
+   "directional signs"
+  ],
+  "abs": "LTA requirements (updated January 2025) for temporary directional signs to developments on public streets: single-sided, max 1.2 m high, at least 30 m from junctions, max 6 per application, not on expressways, plain background without red/orange/yellow, and limited display periods.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/Street_Work_Proposals/PDF/Technical_Requirements_for_Temporary_Directional_Signs_Feb_2025.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Jamoat ko‘chalarida vaqtinchalik yo‘nalish belgilariga texnik talablar (2025)",
+    "ab": "Singapurda yangi binolarga yo‘l ko‘rsatuvchi vaqtinchalik belgilar uchun talablar: bir tomonlama, balandligi ≤1,2 m, bordyurdan ≥0,6 m va chorrahadan ≥30 m uzoqda, bir arizada ko‘pi bilan 6 ta, tezyurar yo‘llarda taqiqlangan; yo‘l ishlari belgilari bilan adashtirmaslik uchun qizil, to‘q sariq va sariq fon taqiqlangan; faqat strelka va ob’ekt nomi. O‘zbekiston shaharlarida yo‘l bo‘yidagi tartibsiz ko‘rsatkich va reklamalarni tartibga solishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836828,
+  "updatedAt": 1796351836828
+ },
+ {
+  "id": "a20261204-28",
+  "ident": "YR-20261204-28",
+  "title": "LTA Annual Report 2023/24 – Moving Lite Towards a Greener Tomorrow",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yillik hisobot",
+   "North-South Corridor",
+   "ERP 2.0",
+   "velosiped tarmog‘i",
+   "годовой отчёт",
+   "annual report"
+  ],
+  "abs": "LTA annual report for FY2023/24 covering roads, rail, active mobility and ITS: the 21.5 km North-South Corridor, Seletar Link Flyover, S$2.9 billion in project awards, cycling network growth to 1,300 km by 2030, Silver Zones and Friendly Streets, and the GNSS-based ERP 2.0 rollout.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_AR2324.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "LTA yillik hisoboti 2023/24",
+    "ab": "Singapur Quruqlik transporti boshqarmasining 2023/24 moliya yili hisoboti: 21,5 km li Shimol–Janub yo‘lagi (poydevorlarning 60% dan ortig‘i tayyor), Seletar Link estakadasi ochilishi, 2,9 mlrd S$ lik shartnomalar, velo yo‘laklar tarmog‘ini 2030-yilgacha ~600 km dan 1300 km ga yetkazish, keksalar uchun xavfsiz zonalar va GNSS asosidagi ERP 2.0 yo‘l to‘lovi tizimi. O‘zbekistonda yo‘l agentligi faoliyati hisobotlari va aqlli yo‘l to‘lovi tizimlari uchun namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836829,
+  "updatedAt": 1796351836829
+ },
+ {
+  "id": "a20261204-29",
+  "ident": "YR-20261204-29",
+  "title": "LTA Sustainability Report 2023/24 – Sustainable Practices in Land Transport",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "barqarorlik",
+   "plastik-asfalt",
+   "uglerod",
+   "aqlli yoritish",
+   "устойчивое развитие",
+   "sustainability"
+  ],
+  "abs": "LTA sustainability report for FY2023: plastic-asphalt premix up to 30% more durable with over 15% long-term savings, to be used from 2025 and divert up to 575 t of plastic; carbon-mineralised concrete saved over 1,700 t CO2; over 110,000 smart streetlights save about 8.75 GWh a year.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_SR2324.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "LTA barqarorlik hisoboti 2023/24",
+    "ab": "Singapurda plastik chiqindi qo‘shilgan asfalt oddiy asfaltdan 30% gacha uzoqqa chidaydi va uzoq muddatda 15% dan ortiq tejash beradi; 2025-yildan tonnellar, estakadalar va ta’mir shartnomalarida qo‘llanib, 575 t gacha plastikni qayta ishlatadi. CO2 bilan mineralizatsiya qilingan beton 1700 t dan ortiq CO2 tejagan, 110 mingdan ortiq ko‘cha chirog‘i aqlli yoritishga o‘tkazilgan. O‘zbekistonda «yashil» yo‘l materiallarini joriy etishda foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836830,
+  "updatedAt": 1796351836830
+ },
+ {
+  "id": "a20261204-30",
+  "ident": "YR-20261204-30",
+  "title": "Автомобиль йўлларидаги темирбетон кўприкларнинг икки таврли тўсинлардан иборат оралиқ қурилмалари конструкцияларини такомиллаштириш",
+  "authors": [
+   "Жўраев Қахрамон Махмуджон ўғли"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "temirbeton",
+   "qo‘sh tavrli to‘sinlar",
+   "oraliq qurilmalar",
+   "мосты",
+   "PhD"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 05.09.02 – Geotexnika (ko‘priklar, transport tonnellari va metropolitenlar). Himoya TDTrU huzuridagi DSc.10/2025.27.12.T.01.01 raqamli ilmiy kengashda 2026-yil 28-noyabr kuni soat 13:00 da e’lon qilingan. Havola UzA dagi himoya to‘g‘risidagi e’longa olib boradi; ish avtomobil yo‘llaridagi qo‘sh tavrli to‘sinli temirbeton ko‘priklar oraliq qurilmalarini takomillashtirishga bag‘ishlangan.",
+  "link": "https://uza.uz/posts/940021",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836831,
+  "updatedAt": 1796351836831
+ },
+ {
+  "id": "a20261204-31",
+  "ident": "YR-20261204-31",
+  "title": "Йўл қопламаси учун майда донадор бетонларнинг самарадор таркибларини ишлаб чиқиш",
+  "authors": [
+   "Худойназарова Қундуз Джуманазаровна"
+  ],
+  "org": "Toshkent arxitektura-qurilish universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasi",
+   "mayda donador beton",
+   "beton tarkibi",
+   "qurilish materiallari",
+   "бетонные покрытия",
+   "PhD"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 05.09.05 – Qurilish materiallari va buyumlari. Himoya TAQU huzuridagi DSc.03/2026.09.01.T.02.M raqamli ilmiy kengashda 2026-yil 10-noyabr soat 10:00 da e’lon qilingan. Havola UzA dagi himoya e’loniga olib boradi; ish yo‘l qoplamalari uchun mayda donador betonlarning samarali tarkiblarini ishlab chiqishga bag‘ishlangan.",
+  "link": "https://uza.uz/posts/927324",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836832,
+  "updatedAt": 1796351836832
+ },
+ {
+  "id": "a20261204-32",
+  "ident": "YR-20261204-32",
+  "title": "Нефть, газ ва ёғ-мой саноати иккиламчи хом ашё ва чиқиндилари асосида муқобил йўл битумни олиш ва унинг коллоид-кимёвий хоссалари",
+  "authors": [
+   "Рахимов Бекзод Бахтиёрович"
+  ],
+  "org": "O‘zR FA Umumiy va noorganik kimyo instituti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l bitumi",
+   "ikkilamchi xomashyo",
+   "kolloid kimyo",
+   "neft chiqindilari",
+   "дорожный битум",
+   "DSc"
+  ],
+  "abs": "Texnika fanlari doktori (DSc) dissertatsiyasi, ixtisosliklar 02.00.08 – Neft va gaz kimyosi va texnologiyasi hamda 02.00.11 – Kolloid va membrana kimyosi. Himoya O‘zR FA Umumiy va noorganik kimyo instituti huzuridagi DSc.05/2025.27.12.K/T.19.01 (bir martalik) ilmiy kengashda 2026-yil 26-noyabr soat 10:00 da e’lon qilingan. Havola UzA dagi e’longa olib boradi; ish neft, gaz va yog‘-moy sanoati chiqindilaridan muqobil yo‘l bitumi olish va uning kolloid-kimyoviy xossalarini o‘rganishga bag‘ishlangan.",
+  "link": "https://uza.uz/posts/940405",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836833,
+  "updatedAt": 1796351836833
+ },
+ {
+  "id": "a20261204-33",
+  "ident": "YR-20261204-33",
+  "title": "Нефть ва газ-кимё саноати иккиламчи хомашёлари асосида эксплуатацион хусусиятлари яхшиланган йўл битумни олиш технологиясини такомиллаштириш",
+  "authors": [
+   "Саидмуродов Рашид Арслон ўғли"
+  ],
+  "org": "O‘zR FA Umumiy va noorganik kimyo instituti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l bitumi",
+   "ekspluatatsion xossalar",
+   "neft-gaz kimyosi",
+   "ikkilamchi xomashyo",
+   "дорожный битум",
+   "PhD"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 02.00.08 – Neft va gaz kimyosi va texnologiyasi. Himoya O‘zR FA Umumiy va noorganik kimyo instituti huzuridagi DSc.05/2025.27.12.K/T.19.01 ilmiy kengashda 2026-yil 26-noyabr soat 15:00 da e’lon qilingan. Havola UzA dagi e’longa olib boradi; ish neft va gaz-kimyo sanoati ikkilamchi xomashyosidan ekspluatatsion xossalari yaxshilangan yo‘l bitumi olish texnologiyasini takomillashtirishga bag‘ishlangan.",
+  "link": "https://uza.uz/posts/940565",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796351836834,
+  "updatedAt": 1796351836834
  }
 ]
