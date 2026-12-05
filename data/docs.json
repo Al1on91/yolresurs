@@ -37353,5 +37353,1088 @@
   "fileSize": 0,
   "createdAt": 1796351836834,
   "updatedAt": 1796351836834
+ },
+ {
+  "id": "a20261205-01",
+  "ident": "YR-20261205-01",
+  "title": "MCHW 2025 update: DMRB amendments (15 new and 52 amended DMRB documents aligned with the new Manual of Contract Documents for Highway Works)",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "MCHW",
+   "DMRB",
+   "yo‘l standartlari",
+   "shartnoma hujjatlari",
+   "Specification for Highway Works",
+   "стандарты дорог"
+  ],
+  "abs": "Official MCHW Information Hub note on the September 2025 release: 15 DMRB documents were created and 52 amended to match the renewed Manual of Contract Documents for Highway Works. The seven old MCHW volumes are consolidated into three sets (Specification for Highway Works, Instructions for Specifiers, Method of Measurement) with DMRB-aligned numbering; the new MCHW applies to contracts from 30 September 2025.",
+  "link": "https://information-hub.standardsforhighways.co.uk/?p=1721",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "MCHW 2025 yangilanishi: DMRB o‘zgartirishlari (yangi shartnoma hujjatlari to‘plamiga moslashtirilgan 15 ta yangi va 52 ta o‘zgartirilgan hujjat)",
+    "ab": "Buyuk Britaniya magistral yo‘llari standartlari 2025-yil sentabrda tubdan yangilandi: avtomobil yo‘llari ishlari shartnoma hujjatlari (MCHW) yetti jilddan uchta to‘plamga — Ishlar spetsifikatsiyasi (SHW), Spetsifikatsiya tuzuvchilar uchun ko‘rsatmalar (IfS) va O‘lchash usuli (MMHW) — birlashtirildi, raqamlash DMRB bilan uyg‘unlashtirildi. Shu munosabat bilan 15 ta yangi DMRB hujjati (CD 120, CD 130–133, CD 241, CD 536, CD 601, TD 132–138) yaratildi, 52 tasi (qoplama loyihalash CD 225–227, CD 236, CS 229, ko‘priklar CD 350–377, drenaj CD 521–535 va b.) o‘zgartirildi; yangi talablar 2025-yil 30-sentabrdan tuzilgan shartnomalarga qo‘llanadi, jumladan shag‘al-mastikali asfaltbeton (SMA) uchun yangi spetsifikatsiya kiritildi. O‘zbekistonda yo‘l me’yorlari va namunaviy shartnoma spetsifikatsiyalarini isloh qilishda loyihalash standartlari bilan qurilish spetsifikatsiyasini bir tizimga keltirish tajribasi sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366823,
+  "updatedAt": 1796438366823
+ },
+ {
+  "id": "a20261205-02",
+  "ident": "YR-20261205-02",
+  "title": "CD 226 Design for new pavement construction (formerly HD 26/06), Version 0.2.0",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasini loyihalash",
+   "yangi qoplama",
+   "DMRB",
+   "CD 226",
+   "pavement design",
+   "проектирование дорожной одежды"
+  ],
+  "abs": "DMRB standard setting design requirements for new pavements and for widening, upgrading and reconstruction of carriageways on UK motorways and all-purpose trunk roads, including design outputs, recycled materials and the pavement design report. Version 0.2.0 (September 2025) replaces Version 0.1.0 of November 2021 as part of the MCHW alignment. The link leads to the current listing in the IHS Construction Information Service catalogue; the document itself is free on standardsforhighways.co.uk.",
+  "link": "https://cis.ihs.com//CIS/document/351375",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CD 226 Yangi yo‘l qoplamasini loyihalash (avvalgi HD 26/06), 0.2.0-versiya",
+    "ab": "Buyuk Britaniyaning avtomagistrallar va asosiy yo‘llar uchun yangi yo‘l qoplamasini loyihalash standarti: yangi qurilish, kengaytirish, toifasini oshirish va qayta qurishda qoplama konstruksiyasiga qo‘yiladigan talablar, qayta ishlangan materiallardan foydalanish va qoplama loyihasi hisobotining tarkibi belgilangan. 2025-yil sentabrdagi 0.2.0-versiya 2021-yildagi 0.1.0-versiya o‘rnini egalladi va yangi MCHW spetsifikatsiyasiga moslashtirildi (Angliya ilovasida butun hayot sikli xarajatlari va transport kechikishi xarajatlarini hisoblash usuli saqlangan). O‘zbekistonda yo‘l qoplamalarini loyihalash me’yorlarini yangilashda Yevropaning zamonaviy amaliy yondashuvi bilan solishtirish uchun asosiy manbalardan biri."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366824,
+  "updatedAt": 1796438366824
+ },
+ {
+  "id": "a20261205-03",
+  "ident": "YR-20261205-03",
+  "title": "CD 241 Design for pavement maintenance of footways and cycle tracks, Version 1.0.0",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "piyodalar yo‘lagi",
+   "velosiped yo‘lagi",
+   "qoplamani ta’mirlash",
+   "DMRB",
+   "footway maintenance",
+   "ремонт тротуаров"
+  ],
+  "abs": "New DMRB pavement standard (September 2025) created in the MCHW review for the maintenance design of footways and cycle tracks. It covers asphalt, concrete and modular surfaces, tactile paving and kerbs. The link leads to the current listing in the IHS CIS catalogue; the official text is free on standardsforhighways.co.uk.",
+  "link": "https://cis.ihs.com//CIS/document/351465",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CD 241 Piyodalar va velosiped yo‘laklari qoplamasini ta’mirlashni loyihalash, 1.0.0-versiya",
+    "ab": "2025-yil sentabrda birinchi marta chiqarilgan yangi DMRB standarti: piyodalar yo‘laklari va velosiped yo‘laklarining asfalt, beton va modulli (plitka) qoplamalarini, taktil plitkalar va bordyur toshlarini ta’mirlashni loyihalash talablarini belgilaydi. Avval bu masala avtomobil qatnov qismi standartlari ichida tarqoq holda edi, endi alohida hujjatga ajratildi. Toshkent va viloyat markazlarida piyoda va velosiped infratuzilmasi kengayayotgan sharoitda bunday maxsus ta’mirlash me’yori O‘zbekiston uchun ham dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366825,
+  "updatedAt": 1796438366825
+ },
+ {
+  "id": "a20261205-04",
+  "ident": "YR-20261205-04",
+  "title": "CD 377 Requirements for road restraint systems, Version 5.0.1",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "to‘siq qurilmalari",
+   "yo‘l xavfsizligi",
+   "parapet",
+   "DMRB",
+   "road restraint systems",
+   "дорожные ограждения"
+  ],
+  "abs": "DMRB requirements for permanent and temporary road restraint systems: safety barriers, vehicle parapets, terminals, crash cushions, pedestrian guardrails, arrester beds, anti-glare systems. It sets containment and impact severity levels, working width, length of need and set-back rules. Version 5.0.0 came with the September 2025 MCHW release and 5.0.1 followed in February 2026 (previous: Revision 4, 2021); link is the IHS CIS catalogue listing.",
+  "link": "https://cis.ihs.com//CIS/document/352738",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CD 377 Yo‘l to‘siq tizimlariga qo‘yiladigan talablar, 5.0.1-versiya",
+    "ab": "Doimiy va vaqtinchalik yo‘l to‘siqlari — xavfsizlik to‘siqlari, ko‘prik parapetlari, terminallar, zarbani yutuvchi qurilmalar, piyodalar to‘siqlari, avariya to‘xtatish yo‘laklari va ko‘zni qamashtirishdan himoya ekranlari uchun Buyuk Britaniya standarti. Unda tutib qolish darajalari, zarba og‘irligi, ishchi kenglik, to‘siqning kerakli uzunligi, tayanch va ko‘prik ustunlari oldidagi masofalar belgilangan; 5.0.0-versiya 2025-yil sentabrda, 5.0.1-versiya 2026-yil fevralda chiqdi. Respublika yo‘llarida to‘siqlarni o‘rnatish me’yorlarini EN 1317 bilan uyg‘unlashtirish va halokatli YTH sonini kamaytirish uchun muhim namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366826,
+  "updatedAt": 1796438366826
+ },
+ {
+  "id": "a20261205-05",
+  "ident": "YR-20261205-05",
+  "title": "CD 120 Design of permanent traffic signs, road markings and road studs, Version 1.0.0",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l belgilari",
+   "yo‘l chiziqlari",
+   "yo‘l nurqaytargichlari",
+   "DMRB",
+   "traffic signs",
+   "дорожные знаки"
+  ],
+  "abs": "New DMRB road layout standard (September 2025) on the design of permanent traffic signs, road markings and road studs, also covering crossing globes, refuge indicator lamps, twin amber flashing lights, bollards and marker posts. Its construction counterpart in the new MCHW is CC 120, replacing old SHW Series 1200. Link: IHS CIS catalogue listing.",
+  "link": "https://cis.ihs.com//CIS/document/350981",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CD 120 Doimiy yo‘l belgilari, yo‘l chiziqlari va yo‘l nurqaytargichlarini loyihalash, 1.0.0-versiya",
+    "ab": "2025-yil MCHW islohoti doirasida yaratilgan yangi DMRB standarti: doimiy yo‘l belgilari, chiziqlar, yo‘l nurqaytargichlari (road studs), piyodalar o‘tish joyi chiroqlari, orolcha ko‘rsatkichlari, ikki sariq miltillovchi chiroqlar, bollardlar va signal ustunchalarini loyihalash talablari bir hujjatga jamlangan. Uning qurilish bo‘yicha jufti — CC 120 spetsifikatsiyasi eski 1200-seriya o‘rnini egalladi. O‘zbekistonda yo‘l belgilari va chiziqlar standartlarini qayta ko‘rib chiqish hamda loyihalash–qurilish talablarini bog‘lash uchun foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366827,
+  "updatedAt": 1796438366827
+ },
+ {
+  "id": "a20261205-06",
+  "ident": "YR-20261205-06",
+  "title": "GG 119 Road safety audit, Version 2.0.1",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi auditi",
+   "DMRB",
+   "GG 119",
+   "loyiha ekspertizasi",
+   "road safety audit",
+   "аудит безопасности дорог"
+  ],
+  "abs": "DMRB requirement for road safety audit of highway schemes. Version 2.0.1 (April 2025) supersedes Revision 2 of January 2020 and brings incremental updates from the cyclical review with technical changes throughout. The link is the official DMRB index (GG 000, April 2025) on standardsforhighways.co.uk listing this publication.",
+  "link": "https://www.standardsforhighways.co.uk/tses/attachments/611c0c2a-c7f8-411e-ae33-6b82d14645d9",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GG 119 Yo‘l harakati xavfsizligi auditi, 2.0.1-versiya",
+    "ab": "Buyuk Britaniyada avtomobil yo‘llari loyihalarining barcha bosqichlarida yo‘l harakati xavfsizligi auditini o‘tkazish tartibini belgilovchi DMRB talabi. 2025-yil apreldagi 2.0.1-versiya 2020-yildagi 2-tahrir o‘rnini egalladi va davriy qayta ko‘rib chiqish natijasida butun matn bo‘yicha texnik aniqliklar kiritildi; havola ushbu nashr qayd etilgan rasmiy DMRB ro‘yxatiga (GG 000) olib boradi. O‘zbekistonda yo‘l xavfsizligi auditini majburiy amaliyotga aylantirish (CAREC qo‘llanmalari bilan birga) uchun asosiy xalqaro namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366828,
+  "updatedAt": 1796438366828
+ },
+ {
+  "id": "a20261205-07",
+  "ident": "YR-20261205-07",
+  "title": "CD 354 Design of minor structures, Version 2.0.0",
+  "authors": [
+   "National Highways / Standards for Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "kichik inshootlar",
+   "yoritish ustunlari",
+   "shovqin to‘siqlari",
+   "DMRB",
+   "minor structures",
+   "малые сооружения"
+  ],
+  "abs": "DMRB standard for minor highway structures such as lighting columns, sign posts and noise barriers. Version 2.0.0 (July 2024) moved fatigue, flange plate, planted socket and foundation design to PD 6547:2023, renamed environmental barriers as noise barriers and added a note on smart devices on lighting columns (PAS 191). The link is the official DMRB index (GG 000, July 2024) with the release notes.",
+  "link": "https://standardsforhighways.co.uk/tses/attachments/5e2ca037-2573-4d3c-9094-f82666ae1db9",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CD 354 Kichik yo‘l inshootlarini loyihalash, 2.0.0-versiya",
+    "ab": "Yoritish ustunlari, belgi tayanchlari va shovqindan himoya to‘siqlari kabi kichik yo‘l inshootlarini loyihalash bo‘yicha DMRB standarti. 2024-yil iyuldagi 2.0.0-versiyada charchoqqa hisoblash, flanets plitalari, gruntga o‘rnatiladigan tayanchlar va temir-beton poydevorlarni hisoblash PD 6547:2023 ga ko‘chirildi, «ekologik to‘siq» atamasi «shovqin to‘sig‘i»ga o‘zgartirildi, yoritish ustunlariga o‘rnatiladigan «aqlli» qurilmalar bo‘yicha qism qo‘shildi. Shahar ko‘chalarida yoritish va aqlli qurilmalar ko‘payayotgan O‘zbekiston uchun ustunlar va poydevorlarni hisoblashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366829,
+  "updatedAt": 1796438366829
+ },
+ {
+  "id": "a20261205-08",
+  "ident": "YR-20261205-08",
+  "title": "PPR2073 Trial of laser-based requirements for ride quality and texture depth of newly laid asphalt surfaces",
+  "authors": [
+   "M J Greene",
+   "TRL"
+  ],
+  "org": "TRL (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qoplama ravonligi",
+   "tekstura chuqurligi",
+   "lazer o‘lchash",
+   "asfalt qabul qilish",
+   "ride quality",
+   "ровность покрытия"
+  ],
+  "abs": "TRL report for National Highways (November 2025, 27 pp.) on a non-contact laser method to check that newly laid asphalt surfaces meet ride quality and texture depth requirements. It describes the field trial, the proposed thresholds and the results, aimed at making the strategic road network smoother cost-effectively.",
+  "link": "https://www.trl.co.uk/uploads/trl/documents/PPR2073-Trial-of-laser-based-requirements-for-ride-quality-and-texture-depth-of-newly-laid-asphalt-surfaces_-Issue1.0.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PPR2073 Yangi yotqizilgan asfalt qoplamaning ravonligi va tekstura chuqurligini lazer yordamida baholash talablarini sinash",
+    "ab": "TRL tomonidan National Highways buyurtmasi bilan 2025-yil noyabrda tayyorlangan hisobot: yangi yotqizilgan asfalt qoplama qabul qilinayotganda uning ravonligi (ride quality) va makrotekstura chuqurligini kontaktsiz lazer profilometr bilan tekshirish usuli ishlab chiqilgan va dala sinovidan o‘tkazilgan. Hisobotda chegaraviy qiymatlar va sinov natijalari keltirilgan, maqsad — magistral tarmoqni arzon usulda tekisroq qilish. O‘zbekistonda yangi qoplamalarni qabul qilishda 3 metrli reyka o‘rniga zamonaviy lazer o‘lchovlariga o‘tish uchun amaliy asos."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366830,
+  "updatedAt": 1796438366830
+ },
+ {
+  "id": "a20261205-09",
+  "ident": "YR-20261205-09",
+  "title": "PPR2083 PAS 2161 Road Condition Monitoring Trials 2025 Report",
+  "authors": [
+   "B Muller",
+   "S Brittain",
+   "C Thomas",
+   "W Mohamed",
+   "R Workman",
+   "TRL"
+  ],
+  "org": "TRL (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l holatini monitoring qilish",
+   "PAS 2161",
+   "avtomatlashtirilgan diagnostika",
+   "mahalliy yo‘llar",
+   "road condition monitoring",
+   "мониторинг состояния дорог"
+  ],
+  "abs": "TRL/DfT report (February 2026) on trials in Cumberland, Essex and Liverpool comparing automated road condition monitoring technologies with ratings from 19 engineers under the PAS 2161 method. About 20% of engineer data was used for calibration and the rest for evaluation against accuracy and repeatability criteria; nine technologies were approved for local authority networks.",
+  "link": "https://www.trl.co.uk/uploads/trl/documents/TRL-PAS2161-2025-RCM-Trials-Final-Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PPR2083 PAS 2161 bo‘yicha yo‘l holatini monitoring qilish sinovlari — 2025 yil hisoboti",
+    "ab": "Buyuk Britaniya Transport vazirligi uchun TRL hisoboti (2026-yil fevral): Cumberland, Essex va Liverpool tarmoqlarida yo‘l holatini avtomatik baholovchi yangi texnologiyalar (videotasvir, sun’iy intellekt va h.k.) natijalari 19 nafar muhandisning vizual baholari bilan PAS 2161 usulida solishtirildi. Muhandis ma’lumotlarining ~20 foizi kalibrlash, qolgani aniqlik va takrorlanuvchanlikni baholash uchun ishlatildi; natijada 9 ta texnologiya mahalliy yo‘l tarmoqlarida qo‘llashga tasdiqlandi. Mahalliy va qishloq yo‘llarini arzon usulda inventarizatsiya qilish va ta’mirlashni rejalashtirish O‘zbekiston uchun ham dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366831,
+  "updatedAt": 1796438366831
+ },
+ {
+  "id": "a20261205-10",
+  "ident": "YR-20261205-10",
+  "title": "PPR2062 Well Managed Highways Infrastructure (WMHI) Code of Practice Update: Commissioning and delivery options",
+  "authors": [
+   "TRL"
+  ],
+  "org": "TRL (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l aktivlarini boshqarish",
+   "amaliyot kodeksi",
+   "mahalliy yo‘llar",
+   "iqlimga chidamlilik",
+   "asset management",
+   "управление дорожными активами"
+  ],
+  "abs": "TRL gap analysis for DfT (May 2025) of the UK highway asset management Code of Practice, based on a steering group, UKRLG boards, a survey with 164 responses and a check of its 305 links. It found inconsistent implementation, outdated content and weak leadership engagement, and recommends a digital searchable code adding carbon, climate resilience, active travel, EV charging and AI, delivered in an 8-work-package plan of about 18 months.",
+  "link": "https://www.trl.co.uk/uploads/trl/documents/PPR2062_Well-Managed-Highways-Infrastructure-Code-of-Practice-Update.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PPR2062 «Yaxshi boshqariladigan yo‘l infratuzilmasi» amaliyot kodeksini yangilash: buyurtma va amalga oshirish variantlari",
+    "ab": "Buyuk Britaniyada mahalliy yo‘llarni boshqarishning asosiy hujjati — WMHI amaliyot kodeksining TRL tomonidan 2025-yilda o‘tkazilgan tahlili: 164 ta so‘rovnoma javobi va mutaxassislar guruhi asosida kodeksning bir xil qo‘llanmasligi, eskirgan mazmuni va 305 havoladan 81 tasi ishlamasligi aniqlangan. Hisobot kodeksni raqamli, qidiruvli shaklga o‘tkazish, unga uglerod, iqlimga chidamlilik, faol harakat, elektromobil zaryadlash va sun’iy intellekt bo‘limlarini qo‘shish, 8 ish paketi va ~18 oylik reja bilan yangilashni tavsiya qiladi. O‘zbekistonda yo‘l aktivlarini boshqarish bo‘yicha milliy qo‘llanma yaratishda tayyor tuzilma namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366832,
+  "updatedAt": 1796438366832
+ },
+ {
+  "id": "a20261205-11",
+  "ident": "YR-20261205-11",
+  "title": "Tackling Potholes with Technology (CPR4262)",
+  "authors": [
+   "TRL"
+  ],
+  "org": "TRL (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "chuqurchalar",
+   "yo‘l ta’miri",
+   "profilaktik ta’mirlash",
+   "yangi texnologiyalar",
+   "potholes",
+   "ямочный ремонт"
+  ],
+  "abs": "TRL review for DfT (May 2024) of UK and overseas technologies to find, prevent and repair potholes, covering asset management, construction, preventative maintenance, repair materials and plant. It concludes there is no single solution and no process to assure new technologies, and recommends rapid cost-effective repairs, PAS 2161 condition monitoring, a benchmarking process and accelerated pavement testing.",
+  "link": "https://www.trl.co.uk/Uploads/TRL/Documents/CPR4262_DfT - Tackling Potholes with Technology_full.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Texnologiyalar yordamida yo‘l chuqurchalariga qarshi kurash (CPR4262)",
+    "ab": "Buyuk Britaniya Transport vazirligi buyurtmasi bilan TRL 2024-yilda tayyorlagan sharh: chuqurchalarni aniqlash, oldini olish va ta’mirlash bo‘yicha Buyuk Britaniya va xorijdagi texnologiyalar — aktivlarni boshqarish, qurilish sifati, profilaktik ta’mirlash, ta’mirlash materiallari va texnikasi tahlil qilingan. Xulosa: yagona yechim yo‘q, yangi texnologiyalarni sinash va baholashning tizimli jarayoni ham mavjud emas; tezkor arzon ta’mir, PAS 2161 bo‘yicha monitoring, benchmarking tizimi va tezlashtirilgan qoplama sinovlari tavsiya etiladi. Bahordagi chuqurchalar muammosi keskin bo‘lgan O‘zbekiston yo‘llari uchun bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366833,
+  "updatedAt": 1796438366833
+ },
+ {
+  "id": "a20261205-12",
+  "ident": "YR-20261205-12",
+  "title": "PPR2059 Systems Thinking in Transport Safety",
+  "authors": [
+   "I Guy",
+   "S Bozorg",
+   "S Glaze",
+   "TRL"
+  ],
+  "org": "TRL (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati xavfsizligi",
+   "tizimli yondashuv",
+   "xavfsiz tizim",
+   "risklarni boshqarish",
+   "systems thinking",
+   "системный подход к безопасности"
+  ],
+  "abs": "Introductory primer by TRL for DfT's Cross Modal Safety Change Programme (2025) on applying systems thinking to transport safety. It reviews the literature and assesses 22 well-known systems tools for performance and suitability for driving change, to help those who plan, run and use transport systems reduce safety risk.",
+  "link": "https://www.trl.co.uk/uploads/trl/documents/Systems-Thinking-in-Transport-Safety_PPR2059.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PPR2059 Transport xavfsizligida tizimli fikrlash",
+    "ab": "TRL tomonidan Buyuk Britaniya Transport vazirligi uchun 2025-yilda tayyorlangan qo‘llanma: transport xavfsizligi muammolarini alohida aybdorni izlash emas, balki butun tizim (yo‘l, transport vositasi, boshqaruv, inson) o‘zaro ta’siri nuqtai nazaridan tahlil qilish usullari tushuntiriladi. Adabiyotlar sharhi asosida 22 ta mashhur tizimli tahlil vositasi samaradorligi va o‘zgarishlarni boshqarishga yaroqliligi bo‘yicha baholangan. O‘zbekistonda «Xavfsiz tizim» yondashuvini joriy etishda YTH sabablarini chuqur tahlil qilish uchun foydali metodik manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366834,
+  "updatedAt": 1796438366834
+ },
+ {
+  "id": "a20261205-13",
+  "ident": "YR-20261205-13",
+  "title": "AP-T382-25 An Evaluation of Methods for Estimating Remaining Asphalt Fatigue Life",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt charchoq resursi",
+   "qoplamani rekonstruksiya qilish",
+   "deflektsiya",
+   "mexanik-empirik loyihalash",
+   "asphalt fatigue",
+   "остаточный ресурс асфальтобетона"
+  ],
+  "abs": "Austroads research report (August 2025, project APT6329) testing two methods for estimating the remaining fatigue life of existing asphalt against the in-service performance of a thick asphalt pavement on a national highway. It combined deflection testing, sampling and laboratory modulus and fatigue tests on cores, and produced a framework for rehabilitation designs that credit remaining asphalt fatigue life instead of assuming none.",
+  "link": "https://austroads.gov.au/publications/pavement/ap-t382-25",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-T382-25 Asfaltbetonning qolgan charchoq resursini baholash usullarini baholash",
+    "ab": "Avstraliyada qoplamani rekonstruksiya qilishni loyihalashda mavjud bog‘langan qatlamlarning charchoq resursi nolga teng deb olinadi; Austroads 2025-yilgi tadqiqoti (APT6329) milliy magistraldagi qalin asfalt qoplama misolida qolgan resursni baholashning ikki usulini sinadi. Deflektsiya o‘lchovlari, namunalar olish va kernlarning laboratoriya modul hamda charchoq sinovlari asosida mavjud asfaltning qolgan resursini hisobga oluvchi loyihalash tizimi ishlab chiqildi. O‘zbekistonda kapital ta’mirlashda eski qoplamani to‘liq olib tashlash o‘rniga undan unumli foydalanish va mablag‘ni tejash uchun muhim yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366835,
+  "updatedAt": 1796438366835
+ },
+ {
+  "id": "a20261205-14",
+  "ident": "YR-20261205-14",
+  "title": "AP-T390-26 Fatigue Performance Evaluation and Design of Thin Asphalt Surfaced Granular Pavement",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yupqa asfalt qoplama",
+   "shag‘al asos",
+   "charchoq yorilishi",
+   "tezlashtirilgan sinov",
+   "thin asphalt",
+   "тонкослойное покрытие"
+  ],
+  "abs": "Austroads report (January 2026) using accelerated pavement testing and survival analysis of cracking data from the Queensland TMR network to refine design of thin asphalt-surfaced unbound granular pavements. Field fatigue performance exceeded design predictions, supporting a higher shift factor for surfacings up to 50 mm in warm climates, and a mechanistic-empirical framework for project-level curvature limits is proposed.",
+  "link": "https://austroads.gov.au/publications/pavement/ap-t390-26",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-T390-26 Yupqa asfalt qoplamali shag‘al asosli yo‘l to‘shamasining charchoqqa chidamliligini baholash va loyihalash",
+    "ab": "Austroads 2026-yil yanvar hisoboti: Kvinslend yo‘l tarmog‘idagi yorilish ma’lumotlarini «omon qolish» tahlili va tezlashtirilgan qoplama sinovlari yordamida yupqa (50 mm gacha) asfalt qoplamali bog‘lanmagan shag‘al asosli konstruksiyalarni loyihalash aniqlashtirildi. Dala sharoitida charchoq chidamliligi loyihaviy hisobdan yuqori chiqqani issiq iqlimda «shift factor»ni oshirishni asoslaydi, erta yorilish xavfini kamaytirish uchun egrilik chegaralari bo‘yicha mexanik-empirik usul taklif qilingan. Issiq iqlimli va mahalliy yo‘llari asosan shu turdagi konstruksiyadan iborat O‘zbekiston uchun bevosita qo‘llanadigan tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366836,
+  "updatedAt": 1796438366836
+ },
+ {
+  "id": "a20261205-15",
+  "ident": "YR-20261205-15",
+  "title": "AP-G109-25 Bridge Assessment Guideline: Heavy Vehicles (Edition 1.0)",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklarni baholash",
+   "og‘ir transport vositalari",
+   "yuk ko‘tarish qobiliyati",
+   "ISO 13822",
+   "bridge assessment",
+   "оценка мостов"
+  ],
+  "abs": "Austroads guideline (September 2025) giving a framework for risk-informed decisions on heavy-vehicle access to bridges beyond simple rating factors. It helps reduce conservatism for bridges not meeting AS 5100:2017 or the NZ Bridge Manual, gives bridge-specific guidance on the ISO 13822:2010 plausibility check, and separates structural assessment from heavy vehicle access management.",
+  "link": "https://austroads.gov.au/publications/bridges/ap-g109-25",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-G109-25 Ko‘priklarni baholash qo‘llanmasi: og‘ir transport vositalari (1.0-nashr)",
+    "ab": "Austroads 2025-yil sentabr qo‘llanmasi: og‘ir yuk mashinalarining ko‘priklardan o‘tishiga ruxsat berishda oddiy yuk ko‘tarish koeffitsiyentlaridan tashqari risklarga asoslangan qaror qabul qilish tizimi taklif etiladi. Joriy AS 5100:2017 me’yoriga to‘liq javob bermaydigan eski ko‘priklarni ortiqcha ehtiyotkorliksiz baholash, hisob natijalari dala kuzatuvlariga zid bo‘lganda ISO 13822:2010 bo‘yicha «ishonchlilik tekshiruvi»ni qo‘llash yoritilgan, konstruktiv baholash va og‘ir transportga ruxsat berish jarayonlari ajratilgan. Sovet davrida qurilgan ko‘priklari ko‘p va o‘ta og‘ir yuklar nazorati dolzarb bo‘lgan O‘zbekiston uchun juda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366837,
+  "updatedAt": 1796438366837
+ },
+ {
+  "id": "a20261205-16",
+  "ident": "YR-20261205-16",
+  "title": "AP-G110-25 Austroads Guideline for Flood Response and Recovery for Bridges",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "toshqin",
+   "yuvilish (scour)",
+   "tiklash",
+   "flood resilience",
+   "паводки и мосты"
+  ],
+  "abs": "Austroads guideline (October 2025) providing a framework to manage flood risk to bridges with focus on resilience, operational performance and safety. It covers scour and structural vulnerability, scour risk assessment, operations during floods and post-flood recovery, for engineers, asset managers and decision-makers.",
+  "link": "https://austroads.gov.au/publications/bridges/ap-g110-25",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-G110-25 Ko‘priklar uchun toshqinga javob choralari va tiklash bo‘yicha Austroads qo‘llanmasi",
+    "ab": "Austroads 2025-yil oktabr qo‘llanmasi ko‘priklarga toshqin xavfini boshqarish tizimini beradi: tayanchlar atrofidagi yuvilish (scour) va konstruktiv zaiflikni baholash, yuvilish xavfini tahlil qilish, toshqin paytida ko‘prikdan foydalanishni boshqarish va toshqindan keyingi tekshiruv hamda tiklash ishlari yoritilgan. Qo‘llanma muhandislar, aktivlar boshqaruvchilari va qaror qabul qiluvchilarga mo‘ljallangan. Tog‘li hududlarda sel va toshqinlar ko‘priklarga jiddiy zarar yetkazadigan O‘zbekiston uchun dolzarb manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366838,
+  "updatedAt": 1796438366838
+ },
+ {
+  "id": "a20261205-17",
+  "ident": "YR-20261205-17",
+  "title": "AP-R716-24 Incorporating Climate Change Resilience in Asset Management",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iqlim o‘zgarishi",
+   "chidamlilik",
+   "aktivlarni boshqarish",
+   "zaiflikni baholash",
+   "climate resilience",
+   "климатическая устойчивость"
+  ],
+  "abs": "Austroads report (November 2024) with practical guidance and case studies for transport asset managers on embedding climate resilience into asset management. It addresses management systems, the asset lifecycle, criticality and vulnerability assessment, valuing resilience measures and asset information, with recommendations for each area.",
+  "link": "https://austroads.gov.au/publications/asset-management/ap-r716-24",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-R716-24 Iqlim o‘zgarishiga chidamlilikni yo‘l aktivlarini boshqarishga kiritish",
+    "ab": "Austroads 2024-yil noyabr hisoboti transport aktivlari boshqaruvchilariga iqlim o‘zgarishiga chidamlilikni aktivlarni boshqarish tizimiga kiritish bo‘yicha amaliy tavsiyalar va keys-tadqiqotlarni taqdim etadi. Boshqaruv tizimi, aktivning hayot sikli, muhimlik va zaiflikni baholash, chidamlilik choralarining iqtisodiy qiymatini aniqlash hamda aktivlar haqidagi axborotni boshqarish bo‘yicha alohida tavsiyalar berilgan. Issiqlik to‘lqinlari, sel va suv toshqinlari ko‘payayotgan O‘zbekistonda yo‘l tarmog‘ini rejalashtirish uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366839,
+  "updatedAt": 1796438366839
+ },
+ {
+  "id": "a20261205-18",
+  "ident": "YR-20261205-18",
+  "title": "AP-T385-25 Review of Speed Management Evidence and Guidance",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tezlikni boshqarish",
+   "xavfsiz tezlik",
+   "yo‘l harakati xavfsizligi",
+   "tezlik chegaralari",
+   "speed management",
+   "управление скоростью"
+  ],
+  "abs": "Austroads report (October 2025) commissioned to inform the update of the Guide to Road Safety Part 3: Safe Speeds. It combines a literature review, including grey literature, with stakeholder engagement to identify gaps in current speed management guidance, and its findings will shape the revised guide.",
+  "link": "https://austroads.gov.au/publications/road-safety/ap-t385-25",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-T385-25 Tezlikni boshqarish bo‘yicha dalillar va qo‘llanmalar sharhi",
+    "ab": "Austroads 2025-yil oktabr hisoboti «Yo‘l harakati xavfsizligi qo‘llanmasi, 3-qism: Xavfsiz tezlik»ni yangilash uchun tayyorlangan: ilmiy va amaliy (kulrang) adabiyotlar sharhi hamda yo‘l idoralari bilan maslahatlar asosida tezlikni boshqarish bo‘yicha mavjud tavsiyalardagi bo‘shliqlar aniqlangan. Natijalar yangi qo‘llanmaning tuzilishi va mazmunini belgilaydi. Tezlik YTHda halok bo‘lishning asosiy omili bo‘lgan O‘zbekistonda tezlik chegaralarini yo‘l funksiyasi va xavfiga qarab belgilashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366840,
+  "updatedAt": 1796438366840
+ },
+ {
+  "id": "a20261205-19",
+  "ident": "YR-20261205-19",
+  "title": "AP-G117-26 Guidelines for Transport Network Management in Flooding and Wet Weather Events",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "toshqin",
+   "yomg‘irli ob-havo",
+   "yo‘l tarmog‘ini boshqarish",
+   "ISO 31000",
+   "flood management",
+   "управление сетью при паводках"
+  ],
+  "abs": "Austroads guideline (September 2026) giving a risk-based framework for agencies managing flood and wet-weather impacts on road networks. It follows a seven-step process aligned with AS ISO 31000:2018 and provides an Impact Pathways Tool, scoring matrices and mitigation tables organised around prevention, preparedness, response and recovery.",
+  "link": "https://austroads.gov.au/publications/network/ap-g117-26",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AP-G117-26 Toshqin va yomg‘irli ob-havo sharoitida transport tarmog‘ini boshqarish bo‘yicha qo‘llanma",
+    "ab": "Austroads 2026-yil sentabr qo‘llanmasi yo‘l idoralari uchun toshqin va kuchli yog‘ingarchilik ta’sirini boshqarishning risklarga asoslangan tizimini beradi: AS ISO 31000:2018 ga mos yetti bosqichli jarayon, «ta’sir yo‘llari» vositasi, baholash matritsalari va oldini olish, tayyorgarlik, javob choralari hamda tiklash bo‘yicha choralar jadvallari keltirilgan. Barcha yo‘l transporti turlari, idoralararo hamkorlik va iqlimga moslashish qamrab olingan. O‘zbekistonda favqulodda vaziyatlarda yo‘l tarmog‘i ishlashini ta’minlash rejalari uchun tayyor metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366841,
+  "updatedAt": 1796438366841
+ },
+ {
+  "id": "a20261205-20",
+  "ident": "YR-20261205-20",
+  "title": "Standardbeskrivning för Basunderhåll Väg (SBV)",
+  "authors": [
+   "Trafikverket"
+  ],
+  "org": "Trafikverket (Shvetsiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "sv",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘llarni saqlash",
+   "qishki saqlash",
+   "shartnoma talablari",
+   "chuqurchalar",
+   "road maintenance",
+   "содержание дорог"
+  ],
+  "abs": "Trafikverket's standard specification (dated 2025-09-01) for basic maintenance contracts on Swedish state roads, covering winter maintenance, road surface, drainage, roadside areas, rest areas, road equipment and special works. Inspection frequency depends on road class (three times a week on class 1 to every 14 days on classes 4–5), acute defects must be addressed within 1–2 hours, and limits are set for cracks and potholes.",
+  "link": "https://bransch.trafikverket.se/contentassets/df7c513d065a405fbf2e0e412b36d3a7/standardbeskrivning-basunderhall-vag-sbv_250930.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llarini asosiy saqlash bo‘yicha standart tavsif (SBV)",
+    "ab": "Shvetsiya Transport boshqarmasining davlat yo‘llarini saqlash shartnomalari uchun 2025-yil 1-sentabrdagi standart spetsifikatsiyasi: qishki saqlash, qoplama, drenaj, yo‘l bo‘yi hududi, dam olish maskanlari, yo‘l jihozlari va maxsus ishlar bo‘yicha talablar belgilangan. Ko‘rik chastotasi yo‘l sinfiga bog‘liq (1-sinfda haftasiga uch marta, 4–5-sinflarda 14 kunda bir), xavfli nuqsonni bartaraf etish 1-sinf yo‘llarida 1 soat, boshqalarida 2 soat ichida boshlanishi, 1–3-sinf yo‘llarida chuqurchalar kengligi 10 sm, chuqurligi 2 sm dan oshmasligi talab qilinadi. O‘zbekistonda yo‘llarni saqlashni natijaga asoslangan shartnomalar orqali tashkil etishda aniq ko‘rsatkichlar namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366842,
+  "updatedAt": 1796438366842
+ },
+ {
+  "id": "a20261205-21",
+  "ident": "YR-20261205-21",
+  "title": "Handledning för upprättande av TB och MF för underhåll och förbättring av bro (version 1)",
+  "authors": [
+   "Trafikverket"
+  ],
+  "org": "Trafikverket (Shvetsiya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "sv",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklarni saqlash",
+   "texnik tavsif",
+   "ishlar hajmi",
+   "AMA Anläggning 23",
+   "bridge maintenance",
+   "содержание мостов"
+  ],
+  "abs": "Trafikverket guidance (2026-05-08) on preparing technical descriptions (TB) and bills of quantities (MF) for bridge maintenance and improvement contracts under AMA Anläggning 23. Activities are organised by building part, element and activity using BSAB 96 codes and the BaTMan bridge management system, with practical rules such as separate items for edge beam replacement and waterproofing.",
+  "link": "https://bransch.trafikverket.se/contentassets/ba6314d650754a108b9e67a665858be7/20260508_handledning_ama-23.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarni saqlash va yaxshilash ishlari uchun texnik tavsif va ishlar hajmi qaydnomasini tuzish bo‘yicha qo‘llanma (1-versiya)",
+    "ab": "Shvetsiya Transport boshqarmasining 2026-yil may qo‘llanmasi: ko‘priklarni ta’mirlash shartnomalarida texnik tavsif (TB) va ishlar hajmi qaydnomasini (MF) AMA Anläggning 23 asosida qanday tuzish tushuntiriladi. Ishlar BSAB 96 kodlari va BaTMan ko‘priklarni boshqarish tizimi atamalari bo‘yicha inshoot qismi (poydevor, yuk ko‘taruvchi konstruksiya, oraliq qurilma, qo‘shimcha jihozlar), element va faoliyat turlariga ajratiladi; masalan, chekka to‘sinni almashtirishda impregnatsiya va tekislash, gidroizolyatsiyani almashtirishda drenaj alohida pozitsiya sifatida ko‘rsatiladi. O‘zbekistonda ko‘priklar boshqaruvi tizimini va ta’mirlash smetalarini standartlashtirish uchun foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366843,
+  "updatedAt": 1796438366843
+ },
+ {
+  "id": "a20261205-22",
+  "ident": "YR-20261205-22",
+  "title": "CROW Richtlijn Warm Mix Asfalt (WMA), versie 1.01",
+  "authors": [
+   "CROW"
+  ],
+  "org": "CROW (Niderlandiya)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "nl",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "iliq asfalt",
+   "WMA",
+   "past haroratli asfalt",
+   "ko‘pikli bitum",
+   "warm mix asphalt",
+   "тёплые асфальтобетонные смеси"
+  ],
+  "abs": "CROW guideline (October 2024, ISBN 978 90 6628 715 0) on asphalt produced at 100–140 °C for base, binder and surface layers, SMA-NL, porous asphalt and thin noise-reducing layers within RAW 2020. Approved WMA mix and technique combinations are treated as equivalent to hot mix but each needs its own type test; four techniques (two foam variants, surface-tension and viscosity-reducing additives) are covered. Link: copy hosted by the Dutch asphalt sector body NTP.",
+  "link": "https://ntp.nl/wp-content/uploads/2025/10/WMA-1.01_totaal.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CROW iliq asfalt (WMA) bo‘yicha yo‘riqnoma, 1.01-versiya",
+    "ab": "Niderlandiyaning CROW tashkiloti 2024-yil oktabrda chiqargan yo‘riqnoma 100–140 °C da tayyorlanadigan iliq asfalt aralashmalarini (asos, bog‘lovchi va ustki qatlamlar, SMA, g‘ovakli ZOAB va yupqa shovqin pasaytiruvchi qatlamlar) qo‘llash shartlarini belgilaydi. Tasdiqlangan WMA aralashmalari issiq asfaltga to‘liq teng deb hisoblanadi, ammo har biri o‘z ish haroratida tur sinovidan o‘tishi shart; to‘rt texnologiya — ikki xil ko‘piklash, sirt tarangligini va qovushqoqlikni pasaytiruvchi qo‘shimchalar ko‘rib chiqilgan. Yoqilg‘i tejash va chiqindilarni kamaytirish maqsadida O‘zbekiston asfalt zavodlarida iliq asfaltni joriy etish uchun tayyor me’yoriy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366844,
+  "updatedAt": 1796438366844
+ },
+ {
+  "id": "a20261205-23",
+  "ident": "YR-20261205-23",
+  "title": "Handreiking voorlopige inrichtingskenmerken GOW30 (eindrapport, versie 1.0)",
+  "authors": [
+   "CROW",
+   "Mobycon"
+  ],
+  "org": "CROW (Niderlandiya)",
+  "cat": "guide",
+  "year": 2023,
+  "lang": "nl",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "30 km/soat",
+   "shahar ko‘chalari",
+   "velosiped yo‘lagi",
+   "ko‘chalarni loyihalash",
+   "GOW30",
+   "улицы 30 км/ч"
+  ],
+  "abs": "CROW provisional design guidance (May 2023) for the new GOW30 road type: urban distributor roads redesigned for 30 km/h where 50 km/h cannot be made safe. It gives carriageway widths (5.80–8.40 m narrow, 8.40–10.70 m wide profile), traffic volume limits of about 6,000–10,000 vehicles per day, cycle lanes of at least 1.70 m, and prefers humps or plateaus at junctions. Link: copy published by Amersfoort municipality.",
+  "link": "https://www.amersfoort.nl/sites/default/files/2025-09/2023-crow-handreiking-voorlopige-inrichtingskenmerken-gow30.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GOW30 (30 km/soatli shahar taqsimlovchi ko‘chalari) uchun dastlabki loyihalash ko‘rsatmalari",
+    "ab": "CROW 2023-yil may qo‘llanmasi Niderlandiyada joriy etilayotgan yangi ko‘cha turi — 50 km/soat tezlikda xavfsizlikni ta’minlab bo‘lmaydigan joylarda 30 km/soatga qayta loyihalangan shahar taqsimlovchi ko‘chalari uchun parametrlarni beradi. Qatnov qismi kengligi 5,80–8,40 m (tor profil) yoki 8,40–10,70 m (keng profil), sutkalik intensivlik taxminan 6 000–10 000 avtomobilgacha, velosiped yo‘lagi kamida 1,70 m (ideal 2,20 m), chorrahalarda sun’iy notekisliklar yoki platolar tavsiya etiladi. Toshkent kabi shaharlarda tezlikni pasaytirish va piyoda-velosiped xavfsizligini oshirish loyihalari uchun aniq raqamlar beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366845,
+  "updatedAt": 1796438366845
+ },
+ {
+  "id": "a20261205-24",
+  "ident": "YR-20261205-24",
+  "title": "Design manual for pedestrians (English edition of Ontwerpwijzer voetgangers 2024)",
+  "authors": [
+   "CROW"
+  ],
+  "org": "CROW (Niderlandiya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "piyodalar infratuzilmasi",
+   "piyodalar uchun loyihalash",
+   "yo‘laklar",
+   "shahar muhiti",
+   "pedestrian design",
+   "проектирование для пешеходов"
+  ],
+  "abs": "CROW design manual released 1 October 2025 (ISBN 978 90 6628 723 5), the English edition of the 2024 Dutch Ontwerpwijzer voetgangers: about 200 pages with 39 design sheets on pedestrian policy, the walking network, pedestrian-friendly design, and management and maintenance. Paid publication (about EUR 135); the link leads to the official CROW product page.",
+  "link": "https://www.crow.nl/kennisproducten/design-manual-for-pedestrians/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Piyodalar uchun loyihalash qo‘llanmasi (2024-yilgi gollandcha nashrning inglizcha varianti)",
+    "ab": "CROW 2025-yil 1-oktabrda chiqargan ~200 betlik qo‘llanma: 39 ta loyihalash varag‘i orqali piyodalar siyosati, piyoda yurish tarmog‘i, piyodalar uchun qulay ko‘cha loyihalash hamda yo‘laklarni boshqarish va saqlash masalalari yoritilgan; loyihachilar, yo‘l idoralari va jamoat joylari boshqaruvchilariga mo‘ljallangan. Shaharlarni piyodalar uchun qulay qilish va piyodalar bilan bog‘liq YTHni kamaytirish O‘zbekiston uchun ustuvor vazifa bo‘lgani sababli dolzarb manba. To‘liq matn pullik — havola rasmiy sahifaga olib boradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366846,
+  "updatedAt": 1796438366846
+ },
+ {
+  "id": "a20261205-25",
+  "ident": "YR-20261205-25",
+  "title": "Enhancing the connectivity, sustainability, and resilience of regional freight transport in Central Asia",
+  "authors": [
+   "International Transport Forum"
+  ],
+  "org": "ITF / OECD (xalqaro)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "Markaziy Osiyo",
+   "yuk tashish",
+   "O‘zbekiston",
+   "bog‘liqlik",
+   "chidamlilik",
+   "грузоперевозки Центральной Азии"
+  ],
+  "abs": "ITF case-specific policy analysis (July 2025) on regional freight in Central Asia with focus on Kazakhstan, Mongolia and Uzbekistan, organised around connectivity, decarbonisation and resilience. It combines a stakeholder survey, transport modelling of policy scenarios and a disruption case study; the ITF model projects regional freight demand to nearly double by 2050.",
+  "link": "https://www.itf-oecd.org/sites/default/files/docs/freight-transport-connectivity-sustainability-resilience-central-asia_2.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Markaziy Osiyoda mintaqaviy yuk tashishning bog‘liqligi, barqarorligi va chidamliligini oshirish",
+    "ab": "Xalqaro transport forumining 2025-yil iyuldagi tahliliy hisoboti Markaziy Osiyo, ayniqsa Qozog‘iston, Mo‘g‘uliston va O‘zbekistonda mintaqaviy yuk tashishni uch yo‘nalishda — bog‘liqlik, dekarbonizatsiya va chidamlilik nuqtai nazaridan o‘rganadi. Manfaatdor tomonlar so‘rovi, siyosat ssenariylarini transport modellashtirish va uzilishlar bo‘yicha keys-tadqiqot birlashtirilgan; ITF modeli mintaqada yuk tashish hajmi 2050-yilgacha qariyb ikki baravar o‘sishini ko‘rsatadi, so‘rov qatnashchilari samarali avtomobil yuk tashish uchun yagona monitoring va Euro 5 yoqilg‘isining barqaror ta’minoti zarurligini ta’kidlagan. Hisobot O‘zbekistonning tranzit yo‘laklari va yo‘l tarmog‘ini rivojlantirish strategiyasi uchun bevosita ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366847,
+  "updatedAt": 1796438366847
+ },
+ {
+  "id": "a20261205-26",
+  "ident": "YR-20261205-26",
+  "title": "ITF Policy Recommendation on Comprehensive Road Safety Policy (ITF 2025(3))",
+  "authors": [
+   "International Transport Forum"
+  ],
+  "org": "ITF / OECD (xalqaro)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati xavfsizligi",
+   "xavfsiz tizim",
+   "tezlik chegaralari",
+   "vazirlar tavsiyasi",
+   "road safety policy",
+   "политика безопасности дорожного движения"
+  ],
+  "abs": "Recommendation adopted by the ITF Council of Ministers in Leipzig on 22 May 2025 calling for a comprehensive, risk-based road safety approach integrating infrastructure, vehicles, traffic management and road-user behaviour. Its eight recommendations include data-driven policy addressing under-reporting, speed limits set by road function and risk, vehicle safety technology via the UN World Forum, private-sector engagement and interministerial road safety councils.",
+  "link": "https://2025.itf-oecd.org/wp-content/uploads/2025/05/ITF-Policy-Recommendation-on-Comprehensive-Road-Safety-Policy.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ITF ning yo‘l harakati xavfsizligi bo‘yicha kompleks siyosat to‘g‘risidagi tavsiyasi (ITF 2025(3))",
+    "ab": "Xalqaro transport forumi Vazirlar kengashi 2025-yil 22-mayda Leyptsigda qabul qilgan rasmiy tavsiya: yo‘l infratuzilmasi, transport vositalari, harakatni boshqarish va yo‘l foydalanuvchilari xulqini birlashtiruvchi kompleks, risklarga asoslangan yo‘l xavfsizligi yondashuvi taklif etiladi. Sakkiz tavsiya orasida ma’lumotlarga asoslangan siyosat (YTHlarni to‘liq qayd etmaslik muammosini hal qilish), tezlik chegaralarini yo‘l funksiyasi va xavfiga qarab belgilash, aylanma chorrahalar va yo‘l dizaynidan foydalanish, avtomobil xavfsizlik texnologiyalari va idoralararo yo‘l xavfsizligi kengashlarini tuzish bor. O‘zbekiston ITF a’zosi sifatida milliy yo‘l xavfsizligi strategiyasini shu tavsiyalarga moslashtirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366848,
+  "updatedAt": 1796438366848
+ },
+ {
+  "id": "a20261205-27",
+  "ident": "YR-20261205-27",
+  "title": "How governments can bring low-emission trucks to our roads – and fast (ITF Policy Papers No. 127)",
+  "authors": [
+   "International Transport Forum"
+  ],
+  "org": "ITF / OECD (xalqaro)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "past emissiyali yuk mashinalari",
+   "elektr yuk mashinalari",
+   "zaryadlash infratuzilmasi",
+   "dekarbonizatsiya",
+   "zero-emission trucks",
+   "грузовики с низким уровнем выбросов"
+  ],
+  "abs": "ITF policy paper (2023) noting that heavy-duty vehicles produce 24% of global transport greenhouse gas emissions and road freight demand may double by 2050, so all new truck sales must be zero-carbon by around 2040. Battery-electric trucks with stationary charging are rated most ready; charging for 100,000 electric trucks would cost an estimated USD 4–5 billion, and delay could cost more in environmental damage.",
+  "link": "https://www.itf-oecd.org/sites/default/files/docs/low-emission-trucks.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Hukumatlar past emissiyali yuk mashinalarini yo‘llarga qanday tez olib kirishi mumkin (ITF siyosat hujjati №127)",
+    "ab": "ITF 2023-yilgi hisoboti: og‘ir yuk mashinalari transportdagi global issiqxona gazlari chiqindilarining 24 foizini beradi, avtomobil yuk tashish hajmi 2050-yilgacha ikki baravar oshishi kutiladi, shuning uchun taxminan 2040-yilga borib barcha yangi yuk mashinalari uglerodsiz bo‘lishi kerak. Statsionar zaryadlanadigan akkumulyatorli elektr yuk mashinalari eng tayyor texnologiya deb baholangan; ular dizeldan 2–3 baravar qimmat, ammo hayot siklidagi uglerod intensivligi ~40% past, 100 ming elektr yuk mashinasi uchun zaryadlash tarmog‘i 4–5 mlrd AQSh dollariga baholanadi. O‘zbekistonning tranzit magistrallarida kelajakda zaryadlash infratuzilmasi va yo‘l bo‘yi servisini rejalashtirish uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366849,
+  "updatedAt": 1796438366849
+ },
+ {
+  "id": "a20261205-28",
+  "ident": "YR-20261205-28",
+  "title": "Project Summary Information – Uzbekistan: M37 Corridor Improvement Project (Bukhara–Navoiy), P000811 (updated)",
+  "authors": [
+   "Asian Infrastructure Investment Bank"
+  ],
+  "org": "AIIB (xalqaro, O‘zbekiston uchun)",
+  "cat": "project",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "M37 yo‘li",
+   "Buxoro–Navoiy",
+   "rekonstruksiya",
+   "aylanma yo‘l",
+   "AIIB",
+   "реконструкция М37"
+  ],
+  "abs": "Updated AIIB project summary (19 November 2026) for the M37 corridor between Bukhara and Navoiy: about 73.5 km, of which 62.0 km reconstruction and 11.5 km new road including a 4.5 km Bukhara bypass, in two civil-works lots with road safety and climate-resilience features. Total cost USD 259 million (AIIB loan USD 203.6 million, government USD 55.4 million); environmental and social category A, with financing approval estimated for January 2027 and loan closing in June 2033.",
+  "link": "https://www.aiib.org/en/projects/details/2026/_download/Uzbekistan/Updated-PSI_P000811-UZB-M37-Bukhara-Navoiy.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘zbekiston: M37 yo‘lagini yaxshilash loyihasi (Buxoro–Navoiy), P000811 — loyiha haqida yangilangan qisqacha ma’lumot",
+    "ab": "Osiyo infratuzilma investitsiyalari banki (AIIB) 2026-yil 19-noyabrda yangilagan hujjat: M37 avtomobil yo‘lining Buxoro–Navoiy qismida taxminan 73,5 km — 62,0 km rekonstruksiya va 11,5 km yangi yo‘l, shu jumladan 4,5 km Buxoro aylanma yo‘li, yo‘l xavfsizligi va iqlimga chidamlilik choralari bilan ikki lotda quriladi. Umumiy qiymati 259 mln AQSh dollari (AIIB krediti 203,6 mln, hukumat ulushi 55,4 mln), ekologik-ijtimoiy toifa A; moliyalashtirishni tasdiqlash 2027-yil 31-yanvarga, kreditni yopish 2033-yil iyunga mo‘ljallangan. Bu O‘zbekistonning asosiy xalqaro yo‘laklaridan birini modernizatsiya qilish bo‘yicha birlamchi rasmiy manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366850,
+  "updatedAt": 1796438366850
+ },
+ {
+  "id": "a20261205-29",
+  "ident": "YR-20261205-29",
+  "title": "Kazakhstan – Transport Resilience and Connectivity Enhancement Project (P500565): Project Information Document, Appraisal Stage (PIDIA00472)",
+  "authors": [
+   "World Bank"
+  ],
+  "org": "World Bank (Qozog‘iston)",
+  "cat": "project",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "O‘rta yo‘lak",
+   "Jezqazg‘an–Qarag‘andi",
+   "ikki qatnov qismli yo‘l",
+   "iRAP",
+   "WIM",
+   "Middle Corridor"
+  ],
+  "abs": "World Bank appraisal-stage PID (26 July 2024) for upgrading 513 km of the Jezkazgan–Karagandy section of the Middle Corridor to dual carriageway, plus about 40 km of local roads and bridges, non-motorised paths, electronic tolling, EV charging, weigh-in-motion and iRAP-based safety audits. Total cost USD 1,531 million (IBRD 650, AIIB 650, government 231) with performance-based contracts including 7 years of maintenance. Link: official text rendition on documents1.worldbank.org.",
+  "link": "https://documents1.worldbank.org/curated/en/099072624101015195/text/P500565-948a612e-56a8-46af-81d5-43dbe5ac220c.txt",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston — Transport chidamliligi va bog‘liqligini oshirish loyihasi (P500565): loyiha haqida axborot hujjati, baholash bosqichi",
+    "ab": "Jahon bankining 2024-yil 26-iyuldagi hujjati: «O‘rta yo‘lak»ning Jezqazg‘an–Qarag‘andi qismidagi 513 km yo‘lni ikki qatnov qismli yo‘lga aylantirish, ~40 km mahalliy yo‘l va ko‘priklar, piyoda-velosiped yo‘laklari, elektron yo‘l haqi, elektromobil zaryadlash, harakatdagi tortish (WIM) tizimlari va iRAP asosidagi xavfsizlik auditlarini ko‘zda tutadi. Umumiy qiymati 1 531 mln AQSh dollari (XTTB 650, AIIB 650, hukumat 231 mln), pudrat shartnomalari natijaga asoslangan bo‘lib 7 yillik saqlashni o‘z ichiga oladi; mavjud yo‘lning iRAP bahosi o‘rtacha 2,8 yulduz. Qo‘shni davlatning tranzit yo‘lagi tajribasi O‘zbekiston yo‘llarini O‘rta yo‘lakka ulash va WIM/iRAP talablarini joriy etish uchun bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796438366851,
+  "updatedAt": 1796438366851
  }
 ]
