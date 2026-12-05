@@ -5047,7 +5047,17 @@
   "summary": "Qamchiq yo‘l IYFK ma’lumotiga ko‘ra, A373 “Toshkent–Angren–Qo‘qon–Andijon” yo‘lining 80–163-km oralig‘ida qor, 163–201-km oralig‘ida yomg‘ir yog‘moqda. Havo harorati –2 °C, ayrim joylarda tuman sababli ko‘rinish taxminan 500 metrgacha pasaygan. Haydovchilarga tezlikni kamaytirish, masofani saqlash va chiroqlarni yoqib harakatlanish tavsiya etildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90378",
-  "createdAt": 1796389017896
+  "createdAt": 1796389017896,
+  "tr": {
+   "ru": {
+    "t": "Снег и дождь на участке перевала Камчик дороги A373: предупреждение водителям",
+    "s": "По данным предприятия «Камчик йул», на участке 80–163 км дороги A373 «Ташкент–Ангрен–Коканд–Андижан» идёт снег, на участке 163–201 км — дождь. Температура воздуха –2 °C, местами из-за тумана видимость снизилась примерно до 500 метров. Водителям рекомендовано снизить скорость, соблюдать дистанцию и двигаться с включёнными фарами."
+   },
+   "en": {
+    "t": "Snow and rain on the Kamchik Pass section of the A373 road: warning to drivers",
+    "s": "According to the Kamchik Yo‘l enterprise, snow is falling on km 80–163 of the A373 “Tashkent–Angren–Kokand–Andijan” road and rain on km 163–201. The air temperature is –2 °C, and in some places fog has reduced visibility to about 500 metres. Drivers are advised to reduce speed, keep their distance and drive with headlights on."
+   }
+  }
  },
  {
   "id": "d20261204-02",
@@ -5059,7 +5069,17 @@
   "summary": "O‘zyo‘lko‘prik klasterining Qoraqalpog‘iston filiali 95V001 “Nukus kichik halqa yo‘li”, D232 “Nukus–Xo‘jayli”, D234 “Nukus–Chimboy–Taxtako‘pir” yo‘llari hamda A380 yo‘lining 689–736-km oralig‘idagi yo‘l va ko‘priklarda qishki saqlash ishlarini bajarmoqda. Tepalik va tog‘li hududlarda qor yog‘ayotgani sababli ishlar kuchaytirilgan.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90393",
-  "createdAt": 1796389017895
+  "createdAt": 1796389017895,
+  "tr": {
+   "ru": {
+    "t": "В Каракалпакстане ведутся работы по зимнему содержанию дорог и мостов в окрестностях Нукуса",
+    "s": "Каракалпакский филиал кластера «Узавтойулкуприк» выполняет работы по зимнему содержанию дорог и мостов на дорогах 95V001 «Малая кольцевая дорога Нукуса», D232 «Нукус–Ходжейли», D234 «Нукус–Чимбай–Тахтакупыр», а также на участке 689–736 км дороги A380. В связи со снегопадом в возвышенных и горных районах работы усилены."
+   },
+   "en": {
+    "t": "Winter maintenance of roads and bridges around Nukus under way in Karakalpakstan",
+    "s": "The Karakalpakstan branch of the O‘zyo‘lko‘prik cluster is carrying out winter maintenance of roads and bridges on the 95V001 “Nukus Small Ring Road”, D232 “Nukus–Khojeyli” and D234 “Nukus–Chimbay–Takhtakupyr” roads, as well as on km 689–736 of the A380 road. Work has been intensified because of snowfall in hilly and mountainous areas."
+   }
+  }
  },
  {
   "id": "d20261204-03",
@@ -5071,7 +5091,17 @@
   "summary": "Namangan viloyati Uychi tumani yo‘llardan foydalanish korxonasi 2026-yil 5-oktabrdagi 51 va 52-son buyruqlar asosida qishki mavsumga tayyorgarlik va xavfsizlik ishlarini olib bormoqda. Xususan, yo‘llarda 1.15 “Sirpanchiq yo‘l” ogohlantiruvchi belgilari o‘rnatilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90395",
-  "createdAt": 1796389017894
+  "createdAt": 1796389017894,
+  "tr": {
+   "ru": {
+    "t": "В Уйчинском районе в рамках подготовки к зиме устанавливаются знаки «Скользкая дорога»",
+    "s": "Предприятие по эксплуатации дорог Уйчинского района Наманганской области на основании приказов № 51 и 52 от 5 октября 2026 года ведёт работы по подготовке к зимнему сезону и обеспечению безопасности. В частности, на дорогах устанавливаются предупреждающие знаки 1.15 «Скользкая дорога»."
+   },
+   "en": {
+    "t": "“Slippery road” signs being installed in Uychi District as part of winter preparations",
+    "s": "The road maintenance enterprise of Uychi District, Namangan Region, is carrying out winter-season preparation and safety work on the basis of orders No. 51 and 52 of 5 October 2026. In particular, warning signs 1.15 “Slippery road” are being installed on the roads."
+   }
+  }
  },
  {
   "id": "d20261204-04",
@@ -5083,7 +5113,17 @@
   "summary": "Navoiy viloyati Konimex tumanida Dongalak qishlog‘idan Paxtakor qishlog‘igacha bo‘lgan yo‘lda ta’mirlash ishlari boshlandi. Ishlar “Tashabbusli byudjet” dasturi doirasida viloyat yo‘l buyurtmachi xizmati topshirig‘iga ko‘ra tuman yo‘llardan foydalanish korxonasi tomonidan bajarilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90400",
-  "createdAt": 1796389017893
+  "createdAt": 1796389017893,
+  "tr": {
+   "ru": {
+    "t": "В Канимехском районе дорога между кишлаками Дангалак и Пахтакор ремонтируется за счёт «Инициативного бюджета»",
+    "s": "В Канимехском районе Навоийской области начались ремонтные работы на дороге от кишлака Дангалак до кишлака Пахтакор. Работы выполняются в рамках программы «Инициативный бюджет» по заданию областной службы дорожного заказчика районным предприятием по эксплуатации дорог."
+   },
+   "en": {
+    "t": "Road between Dongalak and Paxtakor villages in Konimex District being repaired under the “Initiative Budget”",
+    "s": "Repair work has begun on the road from Dongalak village to Paxtakor village in Konimex District, Navoi Region. The work is being carried out under the “Initiative Budget” programme by the district road maintenance enterprise on assignment from the regional road customer service."
+   }
+  }
  },
  {
   "id": "d20261204-05",
@@ -5095,7 +5135,17 @@
   "summary": "Sirdaryo viloyati Mirzaobod tumanida M34 “Toshkent–Dushanbe” yo‘lining 107–108-km oralig‘idagi suv qochirish tizimlari tozalanmoqda. Maqsad — yomg‘ir paytida qatnov qismida suv to‘planib qolishining oldini olish va harakat xavfsizligini ta’minlash.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90406",
-  "createdAt": 1796389017892
+  "createdAt": 1796389017892,
+  "tr": {
+   "ru": {
+    "t": "На 107–108 км дороги M34 Ташкент–Душанбе очищаются водоотводные системы",
+    "s": "В Мирзаабадском районе Сырдарьинской области очищаются водоотводные системы на участке 107–108 км дороги M34 «Ташкент–Душанбе». Цель — предотвратить скопление воды на проезжей части во время дождя и обеспечить безопасность движения."
+   },
+   "en": {
+    "t": "Drainage systems being cleaned at km 107–108 of the M34 Tashkent–Dushanbe road",
+    "s": "Drainage systems on km 107–108 of the M34 “Tashkent–Dushanbe” road are being cleaned in Mirzaobod District, Syrdarya Region. The aim is to prevent water from accumulating on the carriageway during rain and to ensure traffic safety."
+   }
+  }
  },
  {
   "id": "d20261204-06",
@@ -5107,7 +5157,17 @@
   "summary": "Surxondaryo viloyati Boysun tumanida mahallalardagi ichki yo‘llarni ta’mirlash va yo‘l infratuzilmasini obodonlashtirish ishlari davom etmoqda. Ishlar tuman yo‘l xo‘jaligi tashkilotlari tomonidan olib borilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90392",
-  "createdAt": 1796389017891
+  "createdAt": 1796389017891,
+  "tr": {
+   "ru": {
+    "t": "В Байсунском районе ремонтируются внутренние дороги махаллей",
+    "s": "В Байсунском районе Сурхандарьинской области продолжаются работы по ремонту внутренних дорог в махаллях и благоустройству дорожной инфраструктуры. Работы ведутся районными организациями дорожного хозяйства."
+   },
+   "en": {
+    "t": "Internal mahalla roads being repaired in Boysun District",
+    "s": "Work continues in Boysun District, Surkhandarya Region, on repairing internal roads in mahallas and improving road infrastructure. The work is being carried out by district road-sector organisations."
+   }
+  }
  },
  {
   "id": "d20261204-07",
@@ -5119,7 +5179,17 @@
   "summary": "Toshshahartransxizmat qor va muzlama sharoitida, ayniqsa qishki shinasi bo‘lmagan avtomobil egalarini shaxsiy mashina o‘rniga jamoat transportidan foydalanishga chaqirdi. Ayrim yo‘nalishlarda avtobuslar kechikishi mumkinligi aytildi; O‘zgidromet tunda –2…+1 °C, kunduzi +1…+4 °C harorat va dam olish kunlari vaqti-vaqti bilan yomg‘ir yoki qor bashorat qilmoqda.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/12/04/buses/",
-  "createdAt": 1796389017890
+  "createdAt": 1796389017890,
+  "tr": {
+   "ru": {
+    "t": "Снег и гололёд в Ташкенте: жителей призвали пользоваться общественным транспортом",
+    "s": "«Тошшахартрансхизмат» в условиях снега и гололёда призвал, особенно владельцев автомобилей без зимних шин, пользоваться общественным транспортом вместо личного автомобиля. Сообщается, что на отдельных маршрутах автобусы могут задерживаться; Узгидромет прогнозирует ночью –2…+1 °C, днём +1…+4 °C и в выходные дни временами дождь или снег."
+   },
+   "en": {
+    "t": "Snow and ice in Tashkent: residents urged to use public transport",
+    "s": "Toshshahartransxizmat urged residents, especially owners of cars without winter tyres, to use public transport instead of private cars in snowy and icy conditions. It said buses may be delayed on some routes; Uzhydromet forecasts –2…+1 °C at night, +1…+4 °C during the day and occasional rain or snow at the weekend."
+   }
+  }
  },
  {
   "id": "d20261204-08",
@@ -5131,7 +5201,17 @@
   "summary": "Toshkent shahar IIBB ma’lumotiga ko‘ra, ommaviy tadbirlar munosabati bilan 4-dekabr kuni 16:00–17:00 da Furqat, Islom Karimov, Sharof Rashidov, Alisher Navoiy, Shahrisabz, Mustaqillik va boshqa ko‘chalarda, 17:00–20:00 da Yangi O‘zbekiston va Cho‘lpon ko‘chalarida harakat vaqti-vaqti bilan cheklanadi. Haydovchilarga parallel ko‘chalardan foydalanish tavsiya etildi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/12/03/road/",
-  "createdAt": 1796389017889
+  "createdAt": 1796389017889,
+  "tr": {
+   "ru": {
+    "t": "4 декабря на 13 улицах Ташкента временно ограничат движение",
+    "s": "По данным ГУВД города Ташкента, в связи с массовыми мероприятиями 4 декабря с 16:00 до 17:00 движение будет периодически ограничиваться на улицах Фуркат, Ислама Каримова, Шарафа Рашидова, Алишера Навои, Шахрисабз, Мустакиллик и других, а с 17:00 до 20:00 — на улицах Янги Узбекистан и Чулпан. Водителям рекомендовано пользоваться параллельными улицами."
+   },
+   "en": {
+    "t": "Traffic to be temporarily restricted on 13 Tashkent streets on 4 December",
+    "s": "According to the Tashkent City Internal Affairs Department, due to public events on 4 December traffic will be intermittently restricted from 16:00 to 17:00 on Furqat, Islam Karimov, Sharof Rashidov, Alisher Navoiy, Shahrisabz, Mustaqillik and other streets, and from 17:00 to 20:00 on Yangi O‘zbekiston and Cho‘lpon streets. Drivers are advised to use parallel streets."
+   }
+  }
  },
  {
   "id": "d20261204-09",
@@ -5143,7 +5223,17 @@
   "summary": "Uychi, Chust, Namangan, Mingbuloq, Yangiqo‘rg‘on va To‘raqo‘rg‘on tumanlari yo‘l korxonalari yo‘l zonasi va suv o‘tkazish novlarini barg, begona o‘t va chiqindilardan tozalamoqda. Shu bilan birga qoplamadagi yoriqlar bitum bilan to‘ldirilib, eskirgan yo‘l belgilari almashtirilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90372",
-  "createdAt": 1796389017888
+  "createdAt": 1796389017888,
+  "tr": {
+   "ru": {
+    "t": "В Наманганской области в рамках «Актуальных 15 дней» очищаются обочины и трещины заливаются битумом",
+    "s": "Дорожные предприятия Уйчинского, Чустского, Наманганского, Мингбулакского, Янгикурганского и Туракурганского районов очищают полосу отвода и водопропускные лотки от листьев, сорной травы и мусора. Одновременно трещины в покрытии заливаются битумом, а изношенные дорожные знаки заменяются."
+   },
+   "en": {
+    "t": "Roadsides being cleaned and cracks sealed with bitumen in Namangan Region during the “Urgent 15 Days” campaign",
+    "s": "Road enterprises of Uychi, Chust, Namangan, Mingbuloq, Yangiqo‘rg‘on and To‘raqo‘rg‘on districts are clearing the road zone and drainage channels of leaves, weeds and debris. At the same time, cracks in the pavement surface are being filled with bitumen and worn road signs are being replaced."
+   }
+  }
  },
  {
   "id": "d20261204-10",
@@ -5155,7 +5245,17 @@
   "summary": "Arxangelskdagi Severodvinsk ko‘prigining shahar markazi tomon yo‘nalishida paydo bo‘lgan qoplama cho‘kishi bartaraf etildi. Ertalab ta’mirlangan qism tekshirilib, aralashma qotgani tasdiqlangach, to‘siqlar olib tashlandi va harakat cheklovsiz ochildi.",
   "source": "29.ru",
   "url": "https://29.ru/text/transport/2026/12/04/76810536/",
-  "createdAt": 1796389017887
+  "createdAt": 1796389017887,
+  "tr": {
+   "ru": {
+    "t": "На Северодвинском мосту в Архангельске устранена просадка покрытия, движение полностью восстановлено",
+    "s": "Устранена просадка покрытия, возникшая на Северодвинском мосту в Архангельске в направлении центра города. Утром отремонтированный участок был проверен, и после подтверждения затвердевания смеси ограждения были сняты, а движение открыто без ограничений."
+   },
+   "en": {
+    "t": "Surface settlement on Severodvinsk Bridge in Arkhangelsk repaired, traffic fully restored",
+    "s": "The settlement of the pavement surface that appeared on the Severodvinsk Bridge in Arkhangelsk in the city-centre direction has been eliminated. In the morning the repaired section was inspected, and once it was confirmed that the mix had hardened, the barriers were removed and traffic was reopened without restrictions."
+   }
+  }
  },
  {
   "id": "d20261204-11",
@@ -5167,7 +5267,17 @@
   "summary": "Voronej viloyati yillik yo‘l dasturini muddatidan oldin bajargan 11 ta mintaqadan biri bo‘ldi. “Hayot uchun infratuzilma” milliy loyihasi doirasida 39 ta mintaqaviy va munitsipalitetlararo yo‘l qismi, jami 163 km dan ortiq ta’mirlandi, buning uchun 6 mlrd rubl atrofida mablag‘ sarflandi. 2027-yilgi ishlarning aksariyati bo‘yicha shartnomalar allaqachon imzolangan.",
   "source": "Vesti Voronej",
   "url": "https://vestivrn.ru/news/2026/12/04/v-voronezhskoi-oblasti-dosrochno-zavershili-godovuyu-programmu-dorozhnykh-rabot/",
-  "createdAt": 1796389017886
+  "createdAt": 1796389017886,
+  "tr": {
+   "ru": {
+    "t": "Воронежская область досрочно завершила дорожную программу 2026 года: отремонтировано более 163 км дорог",
+    "s": "Воронежская область стала одним из 11 регионов, досрочно выполнивших годовую дорожную программу. В рамках национального проекта «Инфраструктура для жизни» отремонтировано 39 участков региональных и межмуниципальных дорог общей протяжённостью более 163 км, на что израсходовано около 6 млрд рублей. Контракты на большую часть работ 2027 года уже подписаны."
+   },
+   "en": {
+    "t": "Voronezh Region completes its 2026 road programme ahead of schedule: over 163 km of roads repaired",
+    "s": "Voronezh Region became one of 11 regions to complete its annual road programme ahead of schedule. Under the national project “Infrastructure for Life”, 39 sections of regional and inter-municipal roads totalling more than 163 km were repaired at a cost of about 6 billion roubles. Contracts for most of the 2027 works have already been signed."
+   }
+  }
  },
  {
   "id": "d20261204-12",
@@ -5179,7 +5289,17 @@
   "summary": "Zabaykalye o‘lkasi transport vazirligiga ko‘ra, milliy loyiha doirasida 10 ta ko‘prik yangilanadi; ulardan ikkitasi — Urulyungui daryosi va Kuchertay yaqinidagi ko‘priklar tayyor. Dekabr oxirigacha Mongoy daryosi ko‘prigi va Mogoytuy–Sretensk–Olochi yo‘lining 126-km dagi temiryo‘l o‘tkazgichi tugatiladi, qolgan ishlar 2027-yilga rejalashtirilgan.",
   "source": "ChitaMedia",
   "url": "https://chitamedia.su/news/2702445/",
-  "createdAt": 1796389017885
+  "createdAt": 1796389017885,
+  "tr": {
+   "ru": {
+    "t": "В Забайкалье за два года отремонтируют 10 мостов на региональных дорогах",
+    "s": "По данным министерства транспорта Забайкальского края, в рамках национального проекта будут обновлены 10 мостов; два из них — мосты через реку Урулюнгуй и вблизи Кучертая — готовы. До конца декабря будут завершены мост через реку Монгой и путепровод через железную дорогу на 126 км дороги Могойтуй–Сретенск–Олочи, остальные работы запланированы на 2027 год."
+   },
+   "en": {
+    "t": "10 bridges on regional roads in Zabaykalsky Krai to be repaired over two years",
+    "s": "According to the Zabaykalsky Krai Ministry of Transport, 10 bridges will be renewed under the national project; two of them — the bridges over the Urulyungui River and near Kuchertay — are complete. By the end of December the bridge over the Mongoy River and the railway overpass at km 126 of the Mogoytuy–Sretensk–Olochi road will be finished, with the remaining work planned for 2027."
+   }
+  }
  },
  {
   "id": "d20261204-13",
@@ -5191,7 +5311,17 @@
   "summary": "Oltoy o‘lkasining Zmeinogorsk tumanida Pospelixa–Kurya–Tretyakovo–Qozog‘iston chegarasi yo‘lini kapital ta’mirlash davom etmoqda, bu qism uchun 432 mln rubldan ortiq mablag‘ ajratilgan. Gubernator ishlarning asosiy qismi 2027-yilda yakunlanishini va o‘lkaning 2027-yilgi yo‘l rejalari dekabr oxirigacha tasdiqlanishini ma’lum qildi.",
   "source": "TOLK",
   "url": "https://tolknews.ru/obsestvo/230969-kogda-v-altayskom-krae-zavershat-remont-trassi-ot-zmeinogorska-do-kazahstana",
-  "createdAt": 1796389017884
+  "createdAt": 1796389017884,
+  "tr": {
+   "ru": {
+    "t": "В Алтайском крае на капитальный ремонт дороги к границе с Казахстаном выделено 432 млн рублей",
+    "s": "В Змеиногорском районе Алтайского края продолжается капитальный ремонт дороги Поспелиха–Курья–Третьяково–граница с Казахстаном; на этот участок выделено более 432 млн рублей. Губернатор сообщил, что основная часть работ будет завершена в 2027 году, а дорожные планы края на 2027 год будут утверждены до конца декабря."
+   },
+   "en": {
+    "t": "432 million roubles allocated for major repair of road to the Kazakhstan border in Altai Krai",
+    "s": "Major repair of the Pospelikha–Kurya–Tretyakovo–Kazakhstan border road continues in Zmeinogorsk District of Altai Krai, with more than 432 million roubles allocated for this section. The governor said the bulk of the work will be completed in 2027 and the krai’s 2027 road plans will be approved by the end of December."
+   }
+  }
  },
  {
   "id": "d20261204-14",
@@ -5203,7 +5333,17 @@
   "summary": "Kuchli qor va jala tufayli Olmaota–Toshkent–Termiz trassasining 159–238-km oralig‘i (Kenen–Qaynar, yangi Qo‘rdoy dovoni bilan) barcha transport uchun yopildi. Jambil viloyatida taxminan 2 800 ta yuk mashinasi yo‘llarda to‘planib qoldi, 3 420 kishiga mo‘ljallangan 11 ta isinish punkti ochildi.",
   "source": "Tengrinews.kz",
   "url": "https://tengrinews.kz/autonews/snegopad-yuge-kazahstana-tyisyachi-gruzovikov-skopilis-614508/",
-  "createdAt": 1796389017883
+  "createdAt": 1796389017883,
+  "tr": {
+   "ru": {
+    "t": "В Жамбылской области из-за снега закрыта дорога Алматы–Ташкент, остановлено около 2,8 тыс. грузовиков",
+    "s": "Из-за сильного снега и ливня участок 159–238 км трассы Алматы–Ташкент–Термез (Кенен–Кайнар, включая новый Кордайский перевал) закрыт для всех видов транспорта. В Жамбылской области на дорогах скопилось около 2 800 грузовиков, открыто 11 пунктов обогрева на 3 420 человек."
+   },
+   "en": {
+    "t": "Almaty–Tashkent road closed by snow in Zhambyl Region, nearly 2,800 trucks stranded",
+    "s": "Due to heavy snow and downpours, km 159–238 of the Almaty–Tashkent–Termez highway (Kenen–Kaynar, including the new Korday Pass) has been closed to all traffic. About 2,800 trucks have built up on the roads of Zhambyl Region, and 11 warming points for 3,420 people have been opened."
+   }
+  }
  },
  {
   "id": "d20261204-15",
@@ -5215,7 +5355,17 @@
   "summary": "Tsinyuan–Xuadu tezyurar yo‘lining asosiy chizig‘ida ustki asfalt qatlami yotqizildi va asosiy qoplama ishlari tugadi. Taxminan 54 km uzunlikdagi, 120 km/soat tezlikka mo‘ljallangan yo‘l Tsinyuandagi Taixe shaharchasidan Guanchjouning Xuadu tumanigacha boradi va 2026-yil oxirida ochilishi rejalashtirilgan.",
   "source": "21经济网 (21st Century Business Herald)",
   "url": "https://www.21jingji.com/article/20261204/herald/52d8d0a637c441cb235dc20fd1379c88.html",
-  "createdAt": 1796389017882
+  "createdAt": 1796389017882,
+  "tr": {
+   "ru": {
+    "t": "На 54-километровой скоростной дороге Синьхуа, связывающей с Гуанчжоу, завершена укладка асфальта",
+    "s": "На основной линии скоростной дороги Цинъюань–Хуаду уложен верхний слой асфальта, и основные работы по покрытию завершены. Дорога протяжённостью около 54 км с расчётной скоростью 120 км/ч идёт от посёлка Тайхэ в Цинъюане до района Хуаду Гуанчжоу; её открытие запланировано на конец 2026 года."
+   },
+   "en": {
+    "t": "Asphalt paving completed on the 54 km Xinhua expressway linking to Guangzhou",
+    "s": "The asphalt surface course has been laid on the main line of the Qingyuan–Huadu expressway, completing the main paving works. The approximately 54 km road, designed for 120 km/h, runs from Taihe town in Qingyuan to Huadu District of Guangzhou and is scheduled to open at the end of 2026."
+   }
+  }
  },
  {
   "id": "d20261204-16",
@@ -5227,7 +5377,17 @@
   "summary": "Markaziy Kowloon yo‘li 6-dekabr soat 7:00 da to‘liq ochilib, Tseung Kwan O–Lam Tin tunneli bilan birga 6-yo‘nalishni tashkil etadi. Barcha transport turlari uchun Autotoll orqali kun bo‘yi bir xil 8 Gonkong dollari yo‘l haqi olinadi; bir qator avtobus yo‘nalishlari ham yangi yo‘lga ko‘chiriladi.",
   "source": "星岛头条 (Sing Tao Headline)",
   "url": "https://www.stheadline.com/zh-hans/society/3644301/%E4%B8%AD%E4%B9%9D%E9%BE%99%E7%BB%95%E9%81%93%E5%85%A8%E7%BA%BF%E9%80%9A%E8%BD%A6%E6%87%92%E4%BA%BA%E5%8C%8512%E6%9C%886%E6%97%A5%E5%90%AF%E7%94%A8-%E6%98%93%E9%80%9A%E8%A1%8C%E6%94%B6%E8%B4%B9%E8%A1%8C%E8%BD%A6%E8%B7%AF%E7%BA%BF%E5%B7%B4%E5%A3%AB%E6%94%B9%E9%81%93%E4%B8%80%E8%A7%88",
-  "createdAt": 1796389017881
+  "createdAt": 1796389017881,
+  "tr": {
+   "ru": {
+    "t": "В Гонконге Центральная Коулунская объездная дорога полностью откроется 6 декабря, плата за проезд 8 HK$",
+    "s": "Центральная Коулунская дорога полностью откроется 6 декабря в 7:00 и вместе с тоннелем Цзянцзюньао–Ламтинь образует маршрут № 6. Для всех видов транспорта через Autotoll будет взиматься единая круглосуточная плата 8 гонконгских долларов; ряд автобусных маршрутов также переводится на новую дорогу."
+   },
+   "en": {
+    "t": "Hong Kong’s Central Kowloon Bypass to fully open on 6 December, toll HK$8",
+    "s": "The Central Kowloon Route will fully open at 7:00 on 6 December and, together with the Tseung Kwan O–Lam Tin Tunnel, will form Route 6. A uniform all-day toll of 8 Hong Kong dollars will be charged for all vehicle types via Autotoll; a number of bus routes will also be moved to the new road."
+   }
+  }
  },
  {
   "id": "d20261204-17",
@@ -5239,7 +5399,17 @@
   "summary": "Meinerzhagen yaqinida 700 tonnalik kran yordamida vaqtinchalik ko‘prikning uchta yig‘ma po‘lat qismi o‘rnatildi; ular asfalt va to‘siqlar bilan oldindan jihozlangan, tayanchlari esa armaturalangan gruntdan qurilgan. Harakat vaqtinchalik ko‘prikka o‘tkazilgach, asosiy ko‘prikning birinchi yarmini buzish boshlanadi.",
   "source": "Autobahn GmbH",
   "url": "https://www.autobahn.de/aktuelles/aktuell/a45-traeger-der-behelfsbruecke-darmcher-weg-aufgelegt",
-  "createdAt": 1796389017880
+  "createdAt": 1796389017880,
+  "tr": {
+   "ru": {
+    "t": "Рядом с мостом Darmcher Weg на автомагистрали A45 установлены балки временного моста",
+    "s": "Вблизи Майнерцхагена с помощью 700-тонного крана установлены три сборные стальные секции временного моста; они заранее оборудованы асфальтом и ограждениями, а опоры сооружены из армированного грунта. После переключения движения на временный мост начнётся снос первой половины основного моста."
+   },
+   "en": {
+    "t": "Temporary bridge girders installed next to the Darmcher Weg bridge on the A45 motorway",
+    "s": "Near Meinerzhagen, three prefabricated steel sections of a temporary bridge were installed using a 700-tonne crane; they were pre-fitted with asphalt and barriers, and their supports were built of reinforced soil. Once traffic is switched to the temporary bridge, demolition of the first half of the main bridge will begin."
+   }
+  }
  },
  {
   "id": "d20261204-18",
@@ -5251,7 +5421,17 @@
   "summary": "CROW 400 yo‘riqnomasida ifloslangan gruntda ishlash xavfsizlik sinflari 61 ta modda uchun qayta hisoblangan qiymatlar asosida yangilandi; xrom III va VI alohida ajratildi, PFOS, PFOA va GenX qayta hisoblandi. Tayyorlanayotgan loyihalar uchun e’lon qilingan kundan boshlab olti oylik o‘tish davri belgilandi.",
   "source": "CROW",
   "url": "https://www.crow.nl/actueel/praktische-toepassing-crow-400-verandert-door-nieuwe-stoffenlijst/",
-  "createdAt": 1796389017879
+  "createdAt": 1796389017879,
+  "tr": {
+   "ru": {
+    "t": "CROW 400: классы безопасности для работ на загрязнённом грунте изменяются на основе нового перечня веществ",
+    "s": "В руководстве CROW 400 классы безопасности работ на загрязнённом грунте обновлены на основе пересчитанных значений для 61 вещества; хром III и VI выделены отдельно, PFOS, PFOA и GenX пересчитаны. Для разрабатываемых проектов установлен шестимесячный переходный период с даты публикации."
+   },
+   "en": {
+    "t": "CROW 400: safety classes for work in contaminated soil change on the basis of a new list of substances",
+    "s": "In the CROW 400 guideline, the safety classes for working in contaminated soil have been updated on the basis of recalculated values for 61 substances; chromium III and VI are now listed separately, and PFOS, PFOA and GenX have been recalculated. A six-month transition period from the date of publication has been set for projects in preparation."
+   }
+  }
  },
  {
   "id": "d20261204-19",
@@ -5263,7 +5443,17 @@
   "summary": "LTA ma’lumotiga ko‘ra, Singapurda 30 ta avtonom transport vositasi faoliyatga ruxsat olgan, ular 2026-yilning yanvar–sentabr oylarida taxminan 189 300 km avtonom rejimda yurgan. Hozircha jarohat yoki o‘limga olib kelgan YTH qayd etilmagan, ammo kichik hodisalar oshkor qilindi va ayrim joylarda sinovlar to‘xtatildi; hisobot har chorakda e’lon qilinadi.",
   "source": "LTA (Singapur)",
   "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/launch-of-autonomous-vehicle-pulse-report-to--track-deployment-a.html",
-  "createdAt": 1796389017878
+  "createdAt": 1796389017878,
+  "tr": {
+   "ru": {
+    "t": "LTA Сингапура опубликовало первый ежеквартальный отчёт по автономному транспорту",
+    "s": "По данным LTA, в Сингапуре разрешение на эксплуатацию получили 30 автономных транспортных средств, которые в январе–сентябре 2026 года проехали в автономном режиме около 189 300 км. ДТП с травмами или гибелью людей пока не зафиксировано, однако раскрыты мелкие инциденты, и в некоторых местах испытания были приостановлены; отчёт будет публиковаться ежеквартально."
+   },
+   "en": {
+    "t": "Singapore’s LTA publishes its first quarterly report on autonomous vehicles",
+    "s": "According to the LTA, 30 autonomous vehicles have been approved to operate in Singapore, covering about 189,300 km in autonomous mode in January–September 2026. No crashes causing injury or death have been recorded so far, but minor incidents were disclosed and trials were suspended at some locations; the report will be published every quarter."
+   }
+  }
  },
  {
   "id": "d20261204-20",
@@ -5275,7 +5465,17 @@
   "summary": "Trimble Earthworks tizimi 22–45 tonnali Liebherr 8-avlod gusenitsali ekskavatorlariga integratsiya qilinadi: operator rukoyatni boshqaradi, tizim esa strela va cho‘michni loyiha belgisini ushlab turish uchun muvofiqlashtiradi. Tizim dekabrdan boshlab bosqichma-bosqich taqdim etiladi va avtomobil yo‘li poyi hamda drenaj ishlarida qo‘llanishi mumkin.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/12/04/trimble-liebherr-semi-automatic-excavation/",
-  "createdAt": 1796389017877
+  "createdAt": 1796389017877,
+  "tr": {
+   "ru": {
+    "t": "Trimble и Liebherr внедряют полуавтоматическую систему копания на экскаваторах",
+    "s": "Система Trimble Earthworks интегрируется в гусеничные экскаваторы Liebherr 8-го поколения массой 22–45 тонн: оператор управляет рукоятью, а система согласует движения стрелы и ковша для удержания проектной отметки. Система будет поэтапно предлагаться с декабря и может применяться при работах по земляному полотну автомобильных дорог и дренажу."
+   },
+   "en": {
+    "t": "Trimble and Liebherr introduce a semi-automatic digging system on excavators",
+    "s": "The Trimble Earthworks system is being integrated into Liebherr Generation 8 crawler excavators of 22–45 tonnes: the operator controls the stick while the system coordinates the boom and bucket to hold the design grade. The system will be rolled out in stages from December and can be used for highway subgrade and drainage works."
+   }
+  }
  },
  {
   "id": "d20261204-21",
@@ -5287,7 +5487,17 @@
   "summary": "MLIT yo‘l byurosiga ko‘ra, ayrimlari yer osti yo‘l maydonida joylashgan 14 ta davlat avtoturargohini saqlash va boshqarish loyihasining muddati 2027-yil martidan 2029-yil martigacha uzaytirildi. Bunga 2025-yil sentabrida Yokkaichi yer osti turargohini suv bosgani sababli toshqin xatarlarini taqsimlash shartlarini qayta ko‘rib chiqish zarurati sabab bo‘ldi.",
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/road01_hh_002178.html",
-  "createdAt": 1796389017876
+  "createdAt": 1796389017876,
+  "tr": {
+   "ru": {
+    "t": "В Японии срок PFI-проекта по управлению государственными автостоянками продлён до 2029 года",
+    "s": "По данным дорожного бюро MLIT, срок проекта по содержанию и управлению 14 государственными автостоянками, часть которых расположена в подземном пространстве дорог, продлён с марта 2027 года до марта 2029 года. Причиной стала необходимость пересмотреть условия распределения рисков наводнения после затопления подземной стоянки Йоккаити в сентябре 2025 года."
+   },
+   "en": {
+    "t": "Japan extends PFI project for managing state-owned parking facilities to 2029",
+    "s": "According to the MLIT Road Bureau, the project for maintaining and managing 14 state-owned parking facilities, some of which are located in underground road space, has been extended from March 2027 to March 2029. The reason was the need to revise flood-risk allocation terms after the Yokkaichi underground car park was flooded in September 2025."
+   }
+  }
  },
  {
   "id": "d20261204-22",
@@ -5299,7 +5509,17 @@
   "summary": "Syamen–Jinmen ko‘prigining dengiz qismida oxirgi 3 318 tonnalik po‘lat quti seksiya o‘rnatilib, oraliqlar tutashtirildi. 8 qatorli, 100 km/soat tezlikka mo‘ljallangan asosiy yo‘l uzunligi 17,34 km, Liuwudian osma ko‘prigining asosiy oralig‘i 928 m; qoplama va tizimlar o‘rnatilgach, 2026-yil oxirida ochilishi kutilmoqda.",
   "source": "Мосты Китая (Telegram)",
   "url": "https://t.me/mostyCN/935",
-  "createdAt": 1796389017875
+  "createdAt": 1796389017875,
+  "tr": {
+   "ru": {
+    "t": "Сомкнута морская часть моста Сямынь–Цзиньмэнь длиной 14,2 км, открытие запланировано на конец года",
+    "s": "На морской части моста Сямынь–Цзиньмэнь установлена последняя стальная коробчатая секция массой 3 318 тонн, и пролёты сомкнуты. Длина основной дороги с 8 полосами и расчётной скоростью 100 км/ч составляет 17,34 км, главный пролёт висячего моста Люудянь — 928 м; после устройства покрытия и монтажа систем открытие ожидается в конце 2026 года."
+   },
+   "en": {
+    "t": "14.2 km sea section of the Xiamen–Kinmen bridge joined, opening planned for year-end",
+    "s": "The final 3,318-tonne steel box section has been installed on the sea section of the Xiamen–Kinmen bridge, closing the spans. The main road, with 8 lanes and a design speed of 100 km/h, is 17.34 km long, and the main span of the Liuwudian suspension bridge is 928 m; once paving and systems are installed, opening is expected at the end of 2026."
+   }
+  }
  },
  {
   "id": "d20261204-23",
@@ -5311,7 +5531,17 @@
   "summary": "Qurilish texnikasi assotsiatsiyasi (CEA) hisobotiga ko‘ra, Britaniya 2025-yilda 56 mingdan ortiq qurilish mashinasi ishlab chiqargan, bu Yevropa ishlab chiqarishining qariyb 28 foizi. Sohaning yillik daromadi 16 mlrd funtdan oshadi, eksport 4,16 mlrd funtni tashkil etdi; Angliyaning 2026–2031 yillarga mo‘ljallangan uchinchi yo‘l investitsiya strategiyasi 27 mlrd funtdan ortiq.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/12/03/britain-equipment-industry-holds-its-ground/",
-  "createdAt": 1796389017874
+  "createdAt": 1796389017874,
+  "tr": {
+   "ru": {
+    "t": "Британская отрасль строительной техники: в 2025 году произведено более 56 тысяч машин",
+    "s": "Согласно отчёту Ассоциации строительной техники (CEA), в 2025 году Великобритания произвела более 56 тысяч строительных машин, что составляет почти 28 процентов европейского производства. Годовой доход отрасли превышает 16 млрд фунтов, экспорт составил 4,16 млрд фунтов; третья дорожная инвестиционная стратегия Англии на 2026–2031 годы превышает 27 млрд фунтов."
+   },
+   "en": {
+    "t": "UK construction equipment industry: over 56,000 machines produced in 2025",
+    "s": "According to a Construction Equipment Association (CEA) report, the UK produced more than 56,000 construction machines in 2025, almost 28 per cent of European output. The sector’s annual revenue exceeds £16 billion and exports amounted to £4.16 billion; England’s third Road Investment Strategy for 2026–2031 exceeds £27 billion."
+   }
+  }
  },
  {
   "id": "d20261204-24",
@@ -5323,6 +5553,16 @@
   "summary": "CROW bilimlar bazasidagi integratsiyalashgan pudrat shartnomalari uchun UAV-GC 2025 umumiy shartlarida maxsus atamalar CROW tezaurusidagi ta’riflarga bog‘landi. Ta’riflar UAV-GC va Davlat xaridlari to‘g‘risidagi qonunga asoslangan bo‘lib, yo‘l, gidrotexnika va boshqa infratuzilma loyihalari ishtirokchilari uchun mo‘ljallangan.",
   "source": "CROW",
   "url": "https://www.crow.nl/actueel/online-uav-gc-2025-uitgebreid-met-begripsdefinities/",
-  "createdAt": 1796389017873
+  "createdAt": 1796389017873,
+  "tr": {
+   "ru": {
+    "t": "CROW дополнил онлайн-версию условий UAV-GC 2025 определениями терминов",
+    "s": "В общих условиях UAV-GC 2025 для интегрированных подрядных контрактов в базе знаний CROW специальные термины связаны с определениями тезауруса CROW. Определения основаны на UAV-GC и Законе о государственных закупках и предназначены для участников дорожных, гидротехнических и других инфраструктурных проектов."
+   },
+   "en": {
+    "t": "CROW adds term definitions to the online UAV-GC 2025 conditions",
+    "s": "In the UAV-GC 2025 general conditions for integrated contracts in the CROW knowledge base, specific terms have been linked to definitions in the CROW thesaurus. The definitions are based on the UAV-GC and the Public Procurement Act and are intended for participants in road, hydraulic engineering and other infrastructure projects."
+   }
+  }
  }
 ]
