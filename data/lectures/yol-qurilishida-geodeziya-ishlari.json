@@ -1,0 +1,828 @@
+{
+ "id": "yol-qurilishida-geodeziya-ishlari",
+ "title": "Yo‘l qurilishida geodeziya ishlari",
+ "subject": "Muhandislik geodeziyasi",
+ "date": "2026-12-05",
+ "checked": "2026-12-05",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "geodezik rejalash asosi",
+  "GIBL",
+  "ijroiy s’yomka",
+  "rejalash aniqligi",
+  "yer ishlarini nazorat qilish",
+  "deformatsiyalarni kuzatish",
+  "ShNQ 3.01.03-24"
+ ],
+ "src": {
+  "g": {
+   "s": "ShNQ 3.01.03-24",
+   "t": "ShNQ 3.01.03-24 «Qurilishda geodeziya ishlari» (Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 11-sentabrdagi 01/2-67-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7165467",
+   "st": "active"
+  }
+ },
+ "questions": [
+  "ShNQ 3.01.03-24 qachon va qaysi hujjat bilan tasdiqlangan, u qaysi me’yor o‘rniga kelgan?",
+  "Qurilishdagi geodeziya ishlari tarkibiga qanday ishlar kiradi?",
+  "Geodeziya ishlari loyihasi (GIBL) nima uchun kerak va u qaysi davrlar uchun tuziladi?",
+  "Qurilishning geodezik asosi sifatida qaysi punktlardan foydalanish mumkin?",
+  "Qurilish to‘rining tomonlari qanday uzunlikda olinadi?",
+  "Chiziqli inshootlar o‘qi belgilari va nivelirlash reperlari qanday oraliqda o‘rnatiladi?",
+  "2-jadvalga ko‘ra qurilish hududi ichidagi va tashqarisidagi yo‘llar uchun rejalash to‘ri aniqligi qanday farq qiladi?",
+  "3-jadvalda yo‘llar va yer inshootlari uchun qanday aniqlik talablari berilgan?",
+  "Rejalashni tekshirishda ruxsat etilgan chetlanish qanday aniqlanadi?",
+  "Yo‘l poyini tayyorlashda yer ishlari aniqligi qanday nazorat qilinadi?",
+  "O‘lchash xatosi va asbob bo‘linmasi ruxsat etilgan chetlanish bilan qanday bog‘langan?",
+  "O‘zi oqar quvurlar trassasida reperlar qanday joylashtiriladi va xandaq nishabi qanday beriladi?",
+  "Ijroiy s’yomka va ijroiy chizmalarga qanday talablar qo‘yiladi?",
+  "Deformatsiyalarni o‘lchashda grunt turiga qarab qanday chegaraviy xatolar belgilangan?",
+  "Yo‘l qurilishida geodeziya ishlarini bajarishda mehnat muhofazasining qanday talablari mavjud?"
+ ],
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Har qanday yo‘l, ko‘prik yoki muhandislik inshooti avval qog‘ozda — loyiha chizmalarida koordinata va balandlik belgilari ko‘rinishida mavjud bo‘ladi. Uni joyga to‘g‘ri ko‘chirish, qurilish davomida o‘lchamlarni nazorat qilish va tayyor obyektning haqiqiy holatini qayd etish vazifasini geodeziya ishlari bajaradi. Geodezik xato tuzatilmasa, u keyingi barcha ishlarga o‘tadi: o‘q noto‘g‘ri ko‘chirilsa, yer poyi, to‘shama, suv o‘tkazuvchi quvurlar va jihozlar ham noto‘g‘ri joylashadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekistonda qurilishdagi geodeziya ishlari **ShNQ 3.01.03-24 «Qurilishda geodeziya ishlari»** shaharsozlik normalari va qoidalari bilan tartibga solinadi. Hujjat Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 11-sentabrdagi 01/2-67-son buyrug‘i bilan tasdiqlangan va avvalgi ShNQ 3.01.03-19 ni o‘z kuchini yo‘qotgan deb topgan [[g|buyruq, 2-band]]. Me’yor bino va inshootlarni barpo etish, rekonstruksiya qilish, kapital va joriy ta’mirlashda bajariladigan geodeziya ishlarini belgilaydi [[g|qo‘llanish sohasi]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor asosan bino va inshootlar uchun yozilgan, biroq uning aniqlik jadvallarida yo‘llar, muhandislik tarmoqlari va yer inshootlari uchun alohida qatorlar mavjud, yer ishlarini nazorat qilish bo‘limlarida esa yo‘l poyini tayyorlash bevosita tilga olinadi [[g|49-band]], [[g|289-band]]. Ushbu ma’ruzada me’yorning yo‘l qurilishiga taalluqli talablari tizimli ko‘rib chiqiladi; barcha raqamlar tegishli band yoki jadval ko‘rsatilgan holda beriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Hujjat 13 bob va 459 banddan iborat: havolalar, atamalar, umumiy qoidalar, geodeziya ishlari loyihasi, geodezik rejalash asosi, qurilish jarayonida rejalash, poydevor va yer osti qismi, yer usti qismi, geometrik parametrlar aniqligini nazorat qilish, muhandislik tarmoqlari, ijroiy s’yomkalar, deformatsiyalarni kuzatish va mehnat muhofazasi [[g|1–459-bandlar]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yorda havola qilingan hujjatlar — ShNQ 1.02.08-19 «Qurilish uchun muhandislik-geodezik qidiruvlar», GOST 23615-79 va GOST 23616-79 [[g|1-band]]. Birinchisi qidiruv bosqichidagi geodezik ishlarni, ikkinchi va uchinchisi o‘lchash aniqligini statistik baholash usullarini belgilaydi; ShNQ 3.01.03-24 esa qurilish bosqichiga qaratilgan.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Asosiy tushunchalar va geodeziya ishlari tarkibi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorda bir qator atamalar ta’riflangan; yo‘l qurilishi uchun eng muhimlari quyidagilar [[g|2-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**geodezik rejalash asosi** — kapital obyektlar uchun berilgan koordinata va balandlik tizimidagi geodezik punktlar to‘ri;",
+    "**ijroiy s’yomka** — qurilgan inshootlarning loyiha o‘qlariga nisbatan haqiqiy holatini aniqlash;",
+    "**chegaraviy xato** — berilgan ehtimollik bilan oshib ketmasligi kerak bo‘lgan xato;",
+    "**loyiha belgisi** — berilgan sath (datum)ga nisbatan loyihaviy balandlik;",
+    "**qurilish geodezik to‘ri** — tomonlari bino o‘qlariga parallel kvadrat yoki to‘g‘ri to‘rtburchak shaklidagi to‘r;",
+    "**stvor** — ikki nuqta orqali o‘tuvchi vertikal tekislik."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Geodeziya ishlari loyihada ko‘rsatilgan geometrik parametrlarni ta’minlaydigan hajm va aniqlikda bajarilishi kerak [[g|4-band]]. Ular quyidagilarni o‘z ichiga oladi: geodeziya ishlari loyihasini (GIBL) tayyorlash; qurilish maydoni rejalash to‘rini va geodezik asosni yaratish; asosiy va chiziqli inshootlarni rejalash; ichki to‘rlar; batafsil rejalash; aniqlikni nazorat qilish va ijroiy s’yomkalar; deformatsiyalarni o‘lchash [[g|5-band]]. Geometrik parametrlar va ijroiy s’yomkalar qurilishning barcha bosqichlarida nazorat qilinadi [[g|6-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Qurilishdagi geodeziya ishlari ketma-ketligi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 240\" width=\"820\" height=\"240\" font-family=\"Arial, sans-serif\"><rect width=\"820\" height=\"240\" fill=\"#fff\"/><text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Geodeziya ishlari tarkibi (5-band)</text><g font-size=\"13\" text-anchor=\"middle\">\n<rect x=\"20\" y=\"60\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"90\" y=\"86\">GIBL</text><text x=\"90\" y=\"104\">(loyiha)</text>\n<rect x=\"180\" y=\"60\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"250\" y=\"86\">Rejalash</text><text x=\"250\" y=\"104\">asosi</text>\n<rect x=\"340\" y=\"60\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"410\" y=\"86\">Rejalash</text><text x=\"410\" y=\"104\">(o‘qlar, belgilar)</text>\n<rect x=\"500\" y=\"60\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"570\" y=\"86\">Aniqlik</text><text x=\"570\" y=\"104\">nazorati</text>\n<rect x=\"660\" y=\"60\" width=\"140\" height=\"60\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"730\" y=\"86\">Ijroiy</text><text x=\"730\" y=\"104\">s’yomka</text>\n<path d=\"M160 90 H180 M320 90 H340 M480 90 H500 M640 90 H660\" stroke=\"#333\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"160\" width=\"320\" height=\"44\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"410\" y=\"187\">Deformatsiyalarni kuzatish (loyihada nazarda tutilsa)</text>\n</g></svg>",
+   "src": "g|5-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ishlar umumqurilish, montaj va maxsus ishlar bilan bog‘langan yagona jadval asosida bajariladi [[g|8-band]]. Rejalashdan oldin chizmalardagi o‘lchamlar, koordinatalar va balandlik belgilari tekshiriladi [[g|10-band]]. Geodeziya ishlari boshlanishidan oldin maydon tozalanadi va vertikal rejalash bajariladi [[g|14-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Atamalardagi «chegaraviy xato» tushunchasi aniqlik talablarini tushunish uchun kalit hisoblanadi: me’yordagi o‘rtacha kvadratik xatolar o‘lchash natijasining tarqoqligini tavsiflaydi, chegaraviy xato esa amaliyotda oshib ketmasligi kerak bo‘lgan qiymatdir [[g|2-band]]. Ular orasidagi bog‘lanish keyingi bo‘limlarda ko‘riladigan t koeffitsiyenti orqali beriladi [[g|93-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Geodeziya ishlari loyihasi (GIBL)",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Geodeziya ishlari uchun ishchi chizmalar — geodeziya ishlari loyihasi (GIBL) tayyorlanishi shart [[g|9-band]]. GIBL ishlarning tarkibi, hajmi, usullari, aniqligi va muddatlarini eng kam xarajat bilan belgilashi kerak [[g|21-band]]; loyihadagi o‘zgarishlar unga kiritiladi [[g|22-band]]. GIBL uch davr uchun tuziladi: tayyorgarlik, qurilish va (loyihada nazarda tutilgan bo‘lsa) deformatsiyalarni kuzatish [[g|36-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "GIBL tarkibi",
+   "head": [
+    "Bo‘lim",
+    "Mazmuni"
+   ],
+   "rows": [
+    [
+     "Qurilishgacha",
+     "maydon to‘rining joylashuvi, materiallar, ish jadvali"
+    ],
+    [
+     "Obyektni qurish",
+     "o‘qlarni ko‘chirish aniqligi va usullari, batafsil rejalash va nazorat, ijroiy s’yomkalar"
+    ],
+    [
+     "Deformatsiyalarni kuzatish",
+     "aniqlik, usullar, to‘rlar, belgilar, jadval"
+    ]
+   ],
+   "src": "g|23-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yer osti qismi uchun GIBLda batafsil rejalash aniqligi va usullari, kotlovan va tarmoqlar konturlarini rejalash, yer ishlari davomidagi nazorat va ijroiy s’yomkalar ko‘rsatiladi [[g|25-band]]. Mavjud maydon to‘ri yaroqsiz bo‘lsa, talab etilgan aniqlikdagi mahalliy to‘r quriladi; uning boshlang‘ich nuqtasi sifatida to‘rning bitta punkti va bitta yo‘nalish azimuti olinadi [[g|28-band]], [[g|29-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Har bir ish turi uchun shakllar GIBLga ilova qilinadigan alohida albom sifatida tayyorlanadi [[g|34-band]]. Asosiy o‘qlarning aniqligi batafsil rejalash uchun yetarli bo‘lishi kerak; agar u me’yorda ko‘rsatilmagan bo‘lsa, o‘qlar orasidagi eng kichik o‘lcham asosida alohida hisoblanadi [[g|27-band]], [[g|30-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Geodezik rejalash asosi va qurilish to‘ri",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qurilishning geodezik asosi obyekt holatini aniqlash imkonini beradigan, kam xarajat va yetarli aniqlik bilan mahkamlangan punktlardan iborat [[g|37-band]]. U maydon yaqinidagi mavjud geodezik punktlarga bog‘lanadi [[g|38-band]]. Asos sifatida davlat geodezik to‘ri punktlari, sun’iy yo‘ldosh punktlari bilan birga bazaviy to‘r punktlari, rejalash asosi punktlari yoki plan-balandlik s’yomka to‘ri ishlatilishi mumkin [[g|39-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asos chiziqli-burchakli tuzilma, tomonlari 50, 100 yoki 200 m bo‘lgan maydon (geodezik) to‘rlari yoki qizil/qurilish chiziqlari ko‘rinishida bo‘lishi mumkin [[g|45-band]]. Qurilish to‘rining asosiy tomonlari 50, 100, 200 yoki 400 m, ko‘p qavatli qurilishda esa 25, 30 yoki 50 m qilib olinadi [[g|70-band]]. To‘r punktlari yer ishlari olib boriladigan joylardan uzoqda joylashtiriladi [[g|71-band]]; to‘rni joyga ko‘chirishda elektron taxeometr va GPS/GLONASS qabul qilgichlaridan foydalanish mumkin [[g|72-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Chiziqli inshootlar — yo‘llar va tarmoqlar uchun asosni topshirishda alohida talab bor: o‘qning boshlanish, tugash va burilish nuqtalari belgilari kamida har 0,5 km da va burilishlarda o‘rnatiladi; nivelirlash reperlari tarmoqlar bo‘ylab kamida har 0,5 km da bittadan qo‘yiladi [[g|19-band]], [[g|51-band]]. Har bir o‘q bo‘yicha kamida 4 ta belgi bo‘lishi kerak [[g|19-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Asos topshirilganda belgilar bilan birga koordinata va balandliklar kataloglari hamda abrislar ham topshiriladi [[g|19-band]]. Geodezik belgilar qurilish bosh planida va chizmalarida ko‘rsatiladi [[g|53-band]], foydalanish davomida ularning barqarorligi asbobiy va dala nazorati bilan tekshirib turiladi [[g|54-band]]. Uzun yo‘l trassasida belgilar texnika ta’sirida tez-tez buzilgani sababli bu tekshiruv ayniqsa muhim.",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Qurilish maydoni rejalash to‘rining aniqligi",
+   "head": [
+    "Obyekt tavsifi",
+    "Burchak o‘lchash, sek",
+    "Chiziqli o‘lchash",
+    "Nisbiy balandlik, 1 km yurishda, mm"
+   ],
+   "rows": [
+    [
+     "Maydoni 1 km² dan katta korxona va bino guruhlari; maydoni 100 000 m² dan katta alohida bino va inshootlar",
+     "3",
+     "1/25000",
+     "4"
+    ],
+    [
+     "Maydoni 1 km² dan kichik guruhlar; maydoni 10 000–100 000 m² alohida binolar",
+     "5",
+     "1/10000",
+     "6"
+    ],
+    [
+     "Maydoni 10 000 m² dan kichik alohida bino va inshootlar; qurilish hududi ichidagi yo‘llar va muhandislik tarmoqlari",
+     "10",
+     "1/5000",
+     "10"
+    ],
+    [
+     "Qurilish hududidan tashqaridagi yo‘llar va muhandislik tarmoqlari; yer ishlari, shu jumladan vertikal rejalash",
+     "30",
+     "1/2000",
+     "15"
+    ]
+   ],
+   "src": "g|49-band, 2-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "2-jadvaldan ko‘rinadiki, qurilish hududidan tashqaridagi yo‘llar uchun rejalash to‘riga talab eng past aniqlik guruhiga kiradi: burchak 30″, chiziqli o‘lchash 1/2000, nivelirlashda 1 km yurishga 15 mm. Hudud ichidagi yo‘llar uchun esa talab ancha qat’iy — 10″, 1/5000 va 10 mm [[g|49-band, 2-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Yo‘llar uchun rejalash to‘ri aniqligi: hudud ichida va tashqarisida",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 260\" width=\"820\" height=\"260\" font-family=\"Arial, sans-serif\"><rect width=\"820\" height=\"260\" fill=\"#fff\"/><text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">2-jadval: yo‘llar va muhandislik tarmoqlari</text><g font-size=\"13\" text-anchor=\"middle\">\n<text x=\"190\" y=\"62\" font-weight=\"700\">Qurilish hududi ichida</text><text x=\"630\" y=\"62\" font-weight=\"700\">Qurilish hududidan tashqarida</text>\n<rect x=\"60\" y=\"80\" width=\"260\" height=\"44\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"190\" y=\"107\">burchak: 10″</text>\n<rect x=\"60\" y=\"134\" width=\"260\" height=\"44\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"190\" y=\"161\">chiziqli: 1/5000</text>\n<rect x=\"60\" y=\"188\" width=\"260\" height=\"44\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"190\" y=\"215\">nivelirlash: 10 mm / 1 km</text>\n<rect x=\"500\" y=\"80\" width=\"260\" height=\"44\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"630\" y=\"107\">burchak: 30″</text>\n<rect x=\"500\" y=\"134\" width=\"260\" height=\"44\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"630\" y=\"161\">chiziqli: 1/2000</text>\n<rect x=\"500\" y=\"188\" width=\"260\" height=\"44\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"630\" y=\"215\">nivelirlash: 15 mm / 1 km</text>\n</g></svg>",
+   "src": "g|49-band, 2-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Balandlik asosi doimiy belgilar orqali yaratiladi; balandlikni o‘tkazishda ko‘pi bilan 2 ta belgi va 3 ta nivelirlash stansiyasidan foydalaniladi [[g|75-band]]. Devor belgilari kamida 2 yil oldin qurilgan kapital binolar devorlariga yerdan 1,5–1,7 m balandlikda o‘rnatiladi; grunt reperlari faqat bino bo‘lmagan joylarda qo‘yiladi. Devor belgilari o‘rnatilganidan 3 kundan keyin, grunt reperlari 10 kundan keyin nivelirlanadi [[g|76-band]], [[g|77-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qurilish to‘ri erkin to‘r sifatida tenglashtiriladi: balandlik sathi uchun maydonning o‘rtacha belgisi olinadi, koordinatalar boshi janubi-g‘arbiy nuqtada joylashadi [[g|74-band]]. To‘r kamida 2 ta davlat yoki shahar punktiga va kamida 2 ta boshlang‘ich yo‘nalishga bog‘lanadi [[g|73-band]]. Plan to‘rlari va II, III klass nivelirlash qat’iy, 1–2 razryadli geodezik to‘rlar va IV klass nivelirlash taqribiy usulda tenglashtiriladi [[g|81-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Asosni loyihalashda mavjud va rejalashtirilgan imoratlar joylashuvi, belgilar barqarorligi, geologik, harorat va dinamik ta’sirlar hamda kelgusidagi kengaytirish va rekonstruksiya hisobga olinadi [[g|42-band]]. Punktlarning plan va balandlik aniqligi, zichligi va mahkamlanish sharti loyihalash, rejalash, monitoring va topografik planlarni yangilash imkonini berishi kerak [[g|40-band]]. Yo‘l qurilishida bu, ayniqsa, uzun trassa bo‘ylab asos punktlarini yer ishlari olib boriladigan joylardan uzoqda joylashtirishni anglatadi [[g|71-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: doimiy belgi chuqurligini tanlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Uzoq muddatli (0,5 yildan ortiq) yo‘l qurilishi uchun trassa bo‘ylab doimiy belgilar o‘rnatilmoqda, shuning uchun 7-ilovadagi belgi turi qo‘llanadi [[g|52-band]]. Hududda gruntning eng chuqur muzlash chuqurligi h1 = 1,2 m. Suglinokli gruntda 7-ilova jadvali bo‘yicha h2 = 1,4 m, qumli gruntda esa h2 = 0,3 m [[g|52-band, 7-ilova]]. Ko‘rinib turibdiki, suglinokli gruntda belgi ancha chuqurroq mahkamlanadi; bu belgining qishda siljib, asos punkti balandligi buzilishining oldini olishga qaratilgan.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Muhandislik tarmoqlari (jumladan yo‘l bo‘yidagi tashqi tarmoqlar) uchun trassa bo‘ylab plan va balandlik belgilari o‘rnatiladi: plan holati chiziqli-burchakli tuzilmalar bilan, balandlik nivelirlash bilan aniqlanadi [[g|63-band]]. Balandlik tarmoqlari ShNQ 1.02.08-19 bo‘yicha nivelirlash yo‘llari, shuningdek texnik va trigonometrik nivelirlash bilan yaratiladi [[g|66-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Rejalashni boshlashdan oldin asos o‘zgarmaganligi tarmoq elementlarini qayta o‘lchash orqali tekshiriladi [[g|85-band]]. Ko‘chirish uchun faqat asosiy va bosh o‘qlardan foydalaniladi; o‘q va belgilar raqamlari, joylashuvi va mahkamlash usullari ishlarni bajarish yoki geodeziya loyihasida ko‘rsatiladi [[g|87-band]]. O‘zaro bog‘liq yoki texnologik jihatdan bog‘langan obyektlar uchun aniqlik yagona obyekt kabi hisoblanadi [[g|84-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kotlovan tashqarisida kamida ikkita ishchi reper o‘rnatiladi [[g|109-band]]. Grunt ishchi reperi 1–1,2 m chuqurlikka o‘rnatilgan, ankerli beton yoki quvurdan iborat bo‘ladi [[g|110-band]]. Reper bir stansiyadan nivelirlash masofasi 100 m dan oshmaydigan va maydonning eng katta qismini qamraydigan qilib joylashtiriladi [[g|111-band]]. Qazishdan keyin belgilar to‘g‘ri va teskari yo‘nalishdagi nivelirlash bilan aniqlanadi [[g|113-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Asos belgilarining turi obyektga qarab tanlanadi: 5 qavatgacha, 15 m gacha va 0,5 yilgacha muddatli ishlar uchun — 5-ilova, undan katta obyektlar uchun 0,5 yilgacha — 6-ilova, 0,5 yildan uzoq ishlar uchun — 7-ilovadagi belgilar; chiziqli inshootlar uchun belgi turlari 9-ilovada berilgan [[g|52-band]]. 7-ilovadagi jadval belgini o‘rnatishda gruntning eng chuqur muzlash chuqurligi h1 va grunt turiga qarab h2 qiymatini beradi [[g|52-band, 7-ilova]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Belgi turini tanlashda grunt muzlash chuqurligiga bog‘liq h2 qiymati, m",
+   "head": [
+    "Muzlash chuqurligi h1, m",
+    "0,6",
+    "0,8",
+    "1,0",
+    "1,2",
+    "1,4",
+    "1,6",
+    "1,8",
+    "2,0"
+   ],
+   "rows": [
+    [
+     "Qumli grunt",
+     "0,1",
+     "0,2",
+     "0,2",
+     "0,3",
+     "0,4",
+     "0,5",
+     "0,6",
+     "0,7"
+    ],
+    [
+     "Suglinokli grunt",
+     "0,6",
+     "0,9",
+     "1,1",
+     "1,4",
+     "1,6",
+     "1,8",
+     "2,0",
+     "2,1"
+    ]
+   ],
+   "src": "g|52-band, 7-ilova",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "O‘lchash asboblari va o‘lchash aniqligi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ishlar talab etilgan aniqlikni ta’minlaydigan asboblar bilan bajariladi [[g|7-band]], [[g|11-band]]. Chiziqli inshootlarni rejalashda lazer asboblari afzal ko‘riladi [[g|12-band]]. Qurilish geodeziyasida qo‘llanadigan asosiy o‘lchash turlari uchun o‘rtacha kvadratik xatolar va asboblar 1-jadvalda berilgan [[g|15-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Rejalash deganda o‘qlar va sathlarni geodezik asos punktlaridan talab etilgan aniqlikda loyiha holatiga (planda va balandlikda) ko‘chirish tushuniladi [[g|16-band]]. Rejalash natijasi aniqligi rejalashdan past bo‘lmagan nazorat yo‘llari yoki o‘lchashlari bilan tekshiriladi [[g|17-band]]. Tekshiruvda ruxsat etilgan chetlanish nazorat chetlanishini K koeffitsiyentiga bo‘lish orqali topiladi; K = 2,0; 2,5 yoki 3,0 qiymatlaridan biri GIBL yoki ishlarni bajarish loyihasida belgilanadi [[g|18-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "O‘lchashlarning o‘rtacha kvadratik xatolari",
+   "head": [
+    "O‘lchash turi",
+    "O‘rtacha kvadratik xato",
+    "Asboblar"
+   ],
+   "rows": [
+    [
+     "Burchak o‘lchash",
+     "mβ = 2″ ÷ 30″",
+     "optik va elektron teodolitlar, elektron taxeometrlar"
+    ],
+    [
+     "Chiziqli o‘lchash (nisbiy)",
+     "mS/S = 1/1000 ÷ 1/25000",
+     "reflektorsiz lazer masofa o‘lchagichlar, po‘lat ruletkalar, taxeometrlar"
+    ],
+    [
+     "Nuqtalarning nisbiy balandligi va loyiha belgilarini aniqlash",
+     "mH = 1 ÷ 10 mm",
+     "optik, raqamli va lazer nivelirlar"
+    ],
+    [
+     "Balandliklarni boshlang‘ich gorizontdan montaj gorizontiga o‘tkazish",
+     "mH = 1 ÷ 3 mm",
+     "teodolitlar, taxeometrlar, lazer masofa o‘lchagichlar, ruletkalar, lazer nivelirlar"
+    ],
+    [
+     "Nuqta, o‘q va asos punktlarini vertikal o‘tkazish",
+     "mпр = 2 ÷ 4 mm",
+     "teodolitlar, taxeometrlar, vertikal proyeksiyalovchi lazer asboblari"
+    ]
+   ],
+   "src": "g|15-band, 1-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Rejalash ishlari tekshiriladi: nazorat o‘lchashlarining aniqligi rejalash aniqligidan past bo‘lmasligi kerak. Ruxsat etilgan chetlanish δ = t·m formulasi bilan aniqlanadi, bunda m — 1-jadvaldagi o‘rtacha kvadratik xato, t — 2; 2,5 yoki 3 ga teng koeffitsiyent [[g|93-band]].",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: rejalashni tekshirishda ruxsat etilgan chetlanish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyiha belgisini nivelir bilan joyga ko‘chirishda o‘rtacha kvadratik xato m = 3 mm deb qabul qilingan bo‘lsin (1-jadvaldagi 1 ÷ 10 mm oralig‘ida). GIBLda t = 2,5 belgilangan bo‘lsa, nazorat o‘lchashida ruxsat etilgan chetlanish δ = 2,5 × 3 = 7,5 mm ni tashkil etadi [[g|93-band]]. Nazorat o‘lchashi 6 mm farq ko‘rsatsa, rejalash qabul qilinadi; 9 mm farq ko‘rsatsa, belgi qayta ko‘chiriladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor tavsiya etilgan asboblar ro‘yxatini ham beradi: GNSS pozitsiyalash asboblari va elektron taxeometrlar — plan-balandlik asosi, topografik s’yomka va rejalash uchun; optik va raqamli nivelirlar — balandlik asosi, rejalash va belgilarni o‘tkazish uchun; lazer nivelirlari, elektron teodolitlar, elektron ruletkalar, shuningdek yer osti kommunikatsiyalari trassasini aniqlash uchun kabel izlagichlar [[g|13-band, 2-ilova]]. Asboblar aniqlik talablariga qarab tanlanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Asboblar muntazam tekshiruvdan o‘tkaziladi; 1-ilovada har bir asbob turi uchun tekshirish davriyligi berilgan. Masalan, elektron taxeometrlar, geodezik sun’iy yo‘ldosh apparaturasi va metall ruletkalar uchun davriylik 1, yorug‘lik masofa o‘lchagichlari uchun 2 deb ko‘rsatilgan [[g|13-band, 1-ilova]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘llar va yer inshootlari uchun aniqlik talablari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bino va inshootlarning asosiy o‘qlarini rejalash aniqligi 3-jadval bo‘yicha olinadi [[g|49-band]], [[g|91-band]]. Jadvalning oxirgi ikki qatori yo‘l qurilishiga bevosita taalluqli.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Rejalash aniqligi: yo‘llar va yer inshootlari",
+   "head": [
+    "Inshoot tavsifi",
+    "Chiziqli o‘lchash",
+    "Burchak, sek",
+    "Stansiyadagi nisbiy balandlik, mm"
+   ],
+   "rows": [
+    [
+     "Yog‘och konstruksiyalar, muhandislik tarmoqlari, yo‘llar, shoxobcha yo‘llar",
+     "1/2000",
+     "30",
+     "5"
+    ],
+    [
+     "Yer inshootlari, shu jumladan vertikal rejalash",
+     "1/1000",
+     "45",
+     "10"
+    ]
+   ],
+   "src": "g|49-band, 3-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Taqqoslash uchun: 5 qavatgacha, 15 m gacha balandlikdagi binolar uchun xuddi shu ko‘rsatkichlar 1/3000, 30″ va 3 mm, 15 qavatdan baland binolar uchun esa 1/10000, 10″ va 2 mm [[g|49-band, 3-jadval]]. Demak yo‘l va yer inshootlari uchun talablar binolarga nisbatan yumshoqroq, chunki ularning geometrik o‘lchamlari katta va ruxsat etilgan chetlanishlar ham kattaroq.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "3-jadval: bino va inshootlar toifalari bo‘yicha rejalash aniqligi (to‘liq)",
+   "head": [
+    "Tavsif",
+    "Chiziqli",
+    "Burchak, sek",
+    "Stansiyada, mm",
+    "Montaj gorizonti, mm",
+    "Vertikal o‘tkazish, mm"
+   ],
+   "rows": [
+    [
+     "Frezerlangan kontakt yuzali metall konstruksiyalar; balandligi 100–120 m yoki tayanchlar oralig‘i 30–36 m",
+     "1/15000",
+     "5",
+     "1",
+     "6",
+     "4"
+    ],
+    [
+     "15 qavatdan baland, 60–100 m yoki oraliq 18–30 m",
+     "1/10000",
+     "10",
+     "2",
+     "5",
+     "3"
+    ],
+    [
+     "5–15 qavat, 15–60 m yoki oraliq 6–18 m",
+     "1/5000",
+     "20",
+     "2,5",
+     "4",
+     "2,5"
+    ],
+    [
+     "5 qavatgacha, 15 m gacha yoki oraliq 6 m gacha",
+     "1/3000",
+     "30",
+     "3",
+     "3",
+     "3"
+    ],
+    [
+     "Yog‘och konstruksiyalar, muhandislik tarmoqlari, yo‘llar",
+     "1/2000",
+     "30",
+     "5",
+     "—",
+     "—"
+    ],
+    [
+     "Yer inshootlari, vertikal rejalash",
+     "1/1000",
+     "45",
+     "10",
+     "—",
+     "—"
+    ]
+   ],
+   "src": "g|49-band, 3-jadval",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "3-jadval izohlariga ko‘ra, ikki yoki undan ortiq ko‘rsatkich bo‘yicha obyekt turli qatorlarga to‘g‘ri kelsa, yuqoriroq aniqlik talab etadigan ko‘rsatkich hal qiluvchi hisoblanadi. Noyob va murakkab obyektlar uchun aniqlik maxsus texnik shartlar va loyihadagi talablar asosida hisoblab topiladi [[g|49-band, 3-jadval]]. Masalan, katta oraliqli ko‘prik uchun yo‘l qatori emas, balki tayanchlar oralig‘iga mos keladigan yuqori aniqlikdagi qator qo‘llanishi mumkin.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: chiziqli o‘lchash xatosini baholash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l o‘qida ikki piket orasidagi masofa 100 m. Yo‘llar uchun nisbiy chiziqli xato 1/2000 bo‘lishi kerak [[g|49-band, 3-jadval]]. Demak, o‘rtacha kvadratik xato 100 / 2000 = 0,05 m, ya’ni 5 sm dan oshmasligi kerak. Yer inshooti — masalan, vertikal rejalash maydoni uchun 1/1000 talabi qo‘llanadi va xuddi shu 100 m da 10 sm gacha xatoga yo‘l qo‘yiladi.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Yer ishlari va geometrik parametrlarni nazorat qilish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Geometrik parametrlar quyidagicha nazorat qilinadi: montaj va vaqtincha mahkamlash davomida asbobiy tekshiruvlar; yakuniy mahkamlashdan keyin plan-balandlik ijroiy s’yomkasi; yer osti tarmoqlari xandaq ko‘mib tashlanishidan oldin s’yomka qilinadi [[g|279-band]]. Parametrlar, usullar va hajm GIBLda belgilanadi [[g|281-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Obodonlashtirish, vertikal rejalash, **yo‘l poyini tayyorlash**, xandaqlar, kotlovanlar va ko‘tarmalar bo‘yicha yer ishlarining aniqligi planda va balandlikda nazorat qilinadi [[g|289-band]], [[g|304-band]]. Planda rejalangan nazorat nuqtalarining (to‘r burchaklari, xandaq konturlari, burilishlar) kamida 10 % i tekshiriladi; qo‘lda tekislangan poydevor asosining balandligi to‘liq (100 %) nazorat qilinadi, xandaq tubi geometrik nivelirlash bilan tekshiriladi [[g|290-band]], [[g|291-band]], [[g|305-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘lchash xatosi nazorat qilinayotgan parametr aniqligiga ta’sir etmasligi uchun me’yor ikkita qoida beradi. Birinchidan, o‘lchash xatosining geometrik aniqlikka hissasi, shu jumladan tarmoqlar ijroiy s’yomkasida, tolerantlikning 0,2 qismidan oshmasligi kerak [[g|285-band]]. Ikkinchidan, o‘rtacha kvadratik xato δx ruxsat etilgan chetlanish Δx bilan δx ≤ Δx/5 nisbatda bo‘lishi, asbobning eng kichik bo‘linmasi esa tolerantlikning 0,1 qismidan katta bo‘lmasligi kerak [[g|300-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "O‘lchash aniqligi va ruxsat etilgan chetlanish nisbati",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 230\" width=\"820\" height=\"230\" font-family=\"Arial, sans-serif\"><rect width=\"820\" height=\"230\" fill=\"#fff\"/><text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Nazorat o‘lchashlari aniqligi</text><g font-size=\"13\" text-anchor=\"middle\">\n<rect x=\"60\" y=\"70\" width=\"700\" height=\"40\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"410\" y=\"95\">Ruxsat etilgan chetlanish Δx (tolerantlik)</text>\n<rect x=\"60\" y=\"130\" width=\"140\" height=\"40\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"130\" y=\"155\">δx ≤ Δx/5</text>\n<rect x=\"60\" y=\"185\" width=\"70\" height=\"30\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"95\" y=\"205\">≤ 0,1 Δx</text>\n<text x=\"420\" y=\"155\" text-anchor=\"start\">o‘lchashning o‘rtacha kvadratik xatosi (300-band)</text>\n<text x=\"150\" y=\"205\" text-anchor=\"start\">asbobning eng kichik bo‘linmasi (300-band)</text>\n</g></svg>",
+   "src": "g|300-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: nivelir tanlash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyi ustki qismining belgisi bo‘yicha ruxsat etilgan chetlanish loyihada Δx = 50 mm deb berilgan bo‘lsin (bu qiymat yo‘l loyihasi yoki tegishli ShNQdan olinadi). Me’yorga ko‘ra nazorat o‘lchashining o‘rtacha kvadratik xatosi 50 / 5 = 10 mm dan, asbobning eng kichik bo‘linmasi esa 0,1 × 50 = 5 mm dan oshmasligi kerak [[g|300-band]]. Oddiy texnik nivelir va santimetrli reyka bu shartni qanoatlantiradi; agar Δx 10 mm bo‘lsa, o‘lchash xatosi 2 mm dan oshmasligi kerak bo‘lib, aniqroq nivelir talab etiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Teodolit, po‘lat ruletka va nivelir bilan nazorat qilishda, masofa d ≤ 100 m bo‘lganda burchak xatosi mβ ≤ 4″, masofa xatosi md ≤ 2 mm va δx ≤ Δx/3 bo‘lishi kerak [[g|301-band]]. Nazorat ikki bosqichda — vaqtincha mahkamlash va yakuniy qabul qilishda o‘tkaziladi [[g|293-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qurilishida bu qoidalar ko‘tarma va o‘yiqlar qiyaliklari, yo‘l poyi ustki qismi, suv qochirish ariqlari va quvurlar tubi belgilarini nazorat qilishda qo‘llanadi. Har bir nazorat natijasi ijroiy sxemalar, chizmalar, profillar va kesimlarda, shuningdek s’yomka hisobotlari va dala jurnallarida qayd etiladi [[g|280-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: teodolit va ruletka bilan nazorat",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik tayanchlari orasidagi masofa d = 80 m, loyiha bo‘yicha ruxsat etilgan chetlanish Δx = 30 mm deb berilgan bo‘lsin (qiymat loyihadan olinadi). Masofa 100 m dan oshmagani uchun burchak o‘lchash xatosi 4″ dan, masofa o‘lchash xatosi 2 mm dan oshmasligi, o‘lchashning o‘rtacha kvadratik xatosi esa 30 / 3 = 10 mm dan katta bo‘lmasligi kerak [[g|301-band]]. Shu shartlar bajarilsa, nazorat natijasi tayanchlar holatini baholash uchun ishonchli hisoblanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Muhandislik tarmoqlari va trassalarni rejalash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qurilishida suv qochirish quvurlari, kollektorlar va yo‘l bo‘yidagi kommunikatsiyalar trassasini joyga ko‘chirish muhim o‘rin tutadi. Trassa uchun dastlabki ma’lumotlar: plan va balandlik asoslari bilan loyiha o‘qi; davlat geodezik punktlari va shahar to‘ri; boshlanish, tugash va burilish nuqtalari koordinatalari; to‘g‘ri va egri elementlar uzunliklari [[g|314-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zi oqar quvurlar uchun doimiy devor yoki grunt reperlari kamida har 0,5 km da va burilishlar yaqinida o‘rnatiladi. Nishablik i ≤ 0,008 bo‘lsa, balandliklar III klass nivelirlash bilan, i > 0,005 bo‘lsa, yuqori klass reperlarga bog‘langan IV klass va uzunligi 1 km gacha texnik nivelirlash bilan aniqlanadi [[g|312-band]]. Qo‘shimcha reperlar nivelirdan eng yaqin repergacha masofa 100 m dan oshmaydigan qilib joylashtiriladi [[g|326-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Xandaq tubining nishabi doimiy va yuguruvchi vizirkalar yordamida optik nivelir yoki lazer bilan beriladi. Vizirkalar orasidagi balandlik farqi h = i·d formulasi bilan hisoblanadi, bu yerda i — loyiha nishabi, d — vizirkalar orasidagi masofa, m [[g|329-band]].",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: vizirkalar orasidagi balandlik farqi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l ostidan o‘tadigan o‘zi oqar quvurning loyiha nishabi i = 0,005, doimiy vizirkalar orasidagi masofa d = 40 m. Balandlik farqi h = 0,005 × 40 = 0,20 m bo‘ladi [[g|329-band]]. Demak, quyi vizirka yuqorisidan 20 sm past o‘rnatiladi va yuguruvchi vizirka yordamida xandaq tubi shu chiziq bo‘yicha tekislanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Trassani ruletka bilan o‘lchashda nishab (1,5° dan katta), harorat va komparirlash tuzatmalari 1:10000 ga yetganda kiritiladi; ko‘chirishning nisbiy xatosi 1:2000 dan oshmasligi kerak. Trassa belgilari to‘g‘ri uchastkalarda har 40–50 m da, burilishlarda va quduqlar yonida qo‘yiladi [[g|323-band]], [[g|324-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Chiziqli kesishtirish usulida tomonlar 50 m gacha, kamida 3 ta, kesishish burchaklari 30° dan 120° gacha bo‘lishi kerak [[g|321-band]]. Perpendikulyarlar usulida perpendikulyar uzunligi 4 m dan oshsa, natija chiziqli kesishtirish bilan nazorat qilinadi [[g|322-band]]. 100–150 m li to‘g‘ri quvur uchastkasini lazer bilan yotqizishda lazer o‘q nuqtasidan 0,3–0,5 m masofada quvur markazi balandligida o‘rnatiladi [[g|347-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "O‘zi oqar quvurlar va kollektorlar quduqlarda plan va balandlik bo‘yicha asbobiy tekshiruv bilan qabul qilinadi; kanal belgilarining chetlanishi ±5 mm dan oshmasligi kerak [[g|340-band]]. Nishabi 0,001 dan kichik quvurlarda xandaq tubi 5 mm gacha aniqlikda tekislanadi [[g|330-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ijroiy s’yomka va ijroiy hujjatlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ijroiy s’yomka nuqtalari, parametrlari, usullari va hajmi loyihada (GIBL yoki ishlarni bajarish loyihasida) belgilanadi [[g|351-band]]. S’yomka maydon asosi belgilari, o‘q belgilari va kuzatish belgilaridan boshlanadi; undan oldin asos belgilarining barqarorligi tekshiriladi [[g|352-band]]. Ijroiy sxemalar loyiha chizmalari asosida, ularga s’yomka ma’lumotlarini tushirish yo‘li bilan tuziladi [[g|353-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ijroiy chizmalar ishchi chizmalar masshtabida tayyorlanadi [[g|286-band]]; natijalar 1:5000, 1:2000, 1:1000 yoki 1:500 masshtabda shartli belgilar bilan tasvirlanadi [[g|287-band]]. Loyihadagi o‘zgarishlar va chetlanishlar ijroiy bosh planda qayd etiladi [[g|288-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yer inshootlarida kotlovan, xandaq va ko‘tarmalar chetlari planda s’yomka qilinadi; chuqurlik yoki balandlik 3 m dan oshsa, yuqori va quyi chetlar s’yomka qilinadi [[g|357-band]]. Yer osti tarmoqlari xandaq ko‘mib tashlanishidan oldin s’yomka qilinadi [[g|390-band]]; to‘g‘ri uchastkalarda nuqtalar orasidagi masofa 1:500, 1:1000 va 1:2000 masshtabli chizmalar uchun mos ravishda 20, 30 va 50 m dan oshmasligi kerak [[g|392-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Ijroiy s’yomkaga oid asosiy raqamli talablar",
+   "head": [
+    "Talab",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Ko‘tarma/kotlovan chetlarini ikki tomondan s’yomka qilish",
+     "chuqurlik yoki balandlik 3 m dan katta bo‘lsa",
+     "357"
+    ],
+    [
+     "Tarmoq nuqtalari oralig‘i (1:500 / 1:1000 / 1:2000)",
+     "20 / 30 / 50 m gacha",
+     "392"
+    ],
+    [
+     "Trassa bo‘ylab s’yomka polosasi",
+     "o‘qdan har tomonga kamida 20 m",
+     "397"
+    ],
+    [
+     "Planli bog‘lanish xatosi",
+     "50 m da 0,2 mm dan oshmasligi",
+     "412"
+    ],
+    [
+     "Bo‘ylama profil vertikal masshtabi",
+     "gorizontal masshtabdan 10 marta yirik",
+     "419"
+    ]
+   ],
+   "src": "g|357–419-bandlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Aniqlikni statistik baholash GOST 23615-79 va GOST 23616-79 bo‘yicha o‘rtacha qiymat va standart chetlanish S yoki kenglik R yordamida bajariladi [[g|354-band]]. 5–10 ta ko‘rsatkich uchun R ≤ A·S sharti tekshiriladi; A koeffitsiyenti ko‘rsatkichlar soniga qarab 5 ta uchun 4,89, 6 ta uchun 5,04, 7 ta uchun 5,16, 8 ta uchun 5,26, 9 ta uchun 5,34, 10 ta uchun 5,43 [[g|356-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: o‘lchashlar tarqoqligini tekshirish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l poyi ustki qismining 8 ta nuqtasida loyihadan chetlanishlar o‘lchangan; ularning standart chetlanishi S = 6 mm, eng katta va eng kichik chetlanishlar farqi (kenglik) R = 28 mm. 8 ta ko‘rsatkich uchun A = 5,26, demak A·S = 5,26 × 6 ≈ 31,6 mm [[g|356-band]]. R = 28 mm bu qiymatdan kichik, ya’ni o‘lchashlar orasida keskin ajralib turuvchi natija yo‘q va to‘plam statistik baholash uchun yaroqli.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tayyor ijroiy chizmada trassa plani, bo‘ylama profil (gorizontal masshtab plan masshtabiga teng, vertikal masshtab undan 10 marta yirik) va quduqlar o‘lchamlari ko‘rsatiladi; loyihadan chetga chiqib yotqizilgan tarmoqlarning haqiqiy holati ishchi chizmalarda qizil rangda ko‘rsatiladi [[g|419-band]], [[g|421-band]]. Qog‘oz bilan birga vektorli raqamli formatlardan foydalanishga ruxsat beriladi [[g|422-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yer osti tarmoqlarini planli s’yomka qilishda chiziqli kesishtirish (kamida 3 nuqtadan, chiziqlar 20–50 m gacha, burchaklar 30–120°), perpendikulyarlar (4 m gacha) va qutbiy usullar qo‘llanadi [[g|406-band]]. Qutbiy usulda taxeometr bilan masofa 500 m gacha, teodolit va ruletka bilan 30 m gacha, lazer bilan 100 m gacha olinadi [[g|407-band]]. Har qanday usulda masofalarni nazorat o‘lchash majburiy [[g|408-band]]. Balandlik s’yomkasi barcha nuqtalarda bajariladi, ixtiyoriy balandlik tizimlaridan foydalanish taqiqlanadi [[g|413-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "S’yomka trassa o‘qidan har tomonga kamida 20 m kenglikdagi polosada (agar texnik topshiriqda boshqacha ko‘rsatilmagan bo‘lsa) bajariladi; ochiq xandaqda uni kesib o‘tuvchi barcha yer osti inshootlari va yonidagi binolar ham s’yomka qilinadi [[g|397-band]], [[g|398-band]]. Ijroiy chizmada s’yomkachi, obyekt manzili, loyiha tashkiloti, kelishuv va ish buyurtmasi raqamlari va sanalari hamda s’yomka sanasi ko‘rsatiladi [[g|420-band]]. Ijroiy chizmalar tarmoqlar qayta yotqizilgunga yoki rekonstruksiya qilinib yangi chizma tuzilgunga qadar saqlanadi [[g|423-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Statistik baholashda chetlanish ∆ ≥ 2tS sharti bilan solishtiriladi; q = 0,25 % da t = 3, q = 0,65 % da t = 2,7 qabul qilinadi, boshqa hollarda natijalar ruxsat etilgan chetlanishlar bilan taqqoslanadi [[g|355-band]]. Ko‘prik qoziqlari kabi diametri 0,5 m dan katta qoziqlar ikkala o‘q bo‘yicha s’yomka qilinadi, qoziq balandligining chetlanishi 2–3 sm aniqlikda aniqlanadi [[g|360-band]], [[g|361-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qurilish davomida loyiha o‘zgarishlari davom etsa, operativ ijroiy geodezik plan (OIGR) yuritiladi; u ma’lum sanadagi maydon inshootlari holatini qayd etadi [[g|424-band]], [[g|425-band]]. OIGRning asosiy chizmalari: hudud sharhi 1:10000–1:50000, asosiy obyektlar va tashqi tarmoqlar 1:2000–1:10000, maydon 1:500–1:2000 masshtabda; maydoni 10 km² dan katta obyektlar uchun sharh xaritasi tuziladi [[g|426-band]], [[g|428-band]]. Yo‘l qurilishida OIGR uzun trassa bo‘yicha bajarilgan ishlar holatini yagona hujjatda kuzatish imkonini beradi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Deformatsiyalarni kuzatish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Deformatsiyalarni kuzatishdan maqsad — hisoblash usullarini tajribada tekshirish, grunt turiga qarab ruxsat etilgan chegaralarni aniqlash va foydalanish davrida deformatsiya sabablari va xavfini baholash [[g|436-band]]. Cho‘kish, siljish va og‘ish loyiha tashkiloti tomonidan maxsus topshiriq asosida kuzatiladi [[g|437-band]]. Kuzatish poydevor qurilishi bosqichida yoki kuchli deformatsiya belgilari paydo bo‘lganda boshlanadi va shartli barqarorlashuvgacha davom etadi [[g|438-band]], [[g|439-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Deformatsiyalarni o‘lchashning chegaraviy xatolari",
+   "head": [
+    "Grunt yoki inshoot turi",
+    "Cho‘kish, mm",
+    "Gorizontal siljish, mm"
+   ],
+   "rows": [
+    [
+     "Qoya va yarim qoya gruntlar",
+     "1",
+     "1"
+    ],
+    [
+     "Qum, gil va siqiluvchan gruntlar",
+     "2",
+     "3"
+    ],
+    [
+     "Kuchli siqiluvchan gruntlar (to‘kma, cho‘kuvchan)",
+     "5",
+     "10"
+    ],
+    [
+     "Yer inshootlari",
+     "—",
+     "15"
+    ]
+   ],
+   "src": "g|441-band, 442-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Og‘ish optik yoki mexanik usullar bilan o‘lchanadi; xato fuqarolik va sanoat binolari devorlari uchun devor balandligining 0,0001 qismidan, machtalar, elektr uzatish liniyalari tayanchlari va mo‘rilar uchun 0,0005 qismidan, mashina poydevorlari uchun 0,00001 qismidan oshmasligi kerak [[g|443-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qurilishi nuqtai nazaridan yer inshootlari uchun gorizontal siljishni 15 mm chegaraviy xato bilan o‘lchash talabi muhim: baland ko‘tarmalar va tirgak devorlarining siljishini kuzatishda shu aniqlik ta’minlanadi [[g|442-band]]. Har bir kuzatish sikli dala jurnallarini tekshirish, to‘rni tenglashtirish, cho‘kish va siljish jadvallarini tuzish va xatolarni baholashni o‘z ichiga oladi [[g|445-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Har bir davr uchun oraliq va yakuniy hisobot tuziladi: maqsad, geologik sharoit, inshoot va poydevor tavsifi, o‘rnatilgan belgilar, usullar, koordinatalar va siljishlar jurnallari, grafiklar, xavfli holatlar ro‘yxati va xulosalar [[g|446-band]]. Kuzatish dasturi bazaviy punktlarni loyihalash va joylashtirish, plan-balandlik bog‘lanishi, inshootga belgilar o‘rnatish va davriy o‘lchash sikllarini o‘z ichiga oladi [[g|440-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Geodeziya ishlarida mehnat muhofazasi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Balandlik farqi 1,3 m dan katta bo‘lgan ish joylari to‘siq bilan o‘raladi yoki belgilar qo‘yiladi [[g|448-band]]. Mustahkamlanmagan xandaq devorlari yaqinida, kran strelasi ostida yoki ishlayotgan yuk ko‘tarish mexanizmlari yonida turish taqiqlanadi [[g|450-band]]. Quduqlarda ishlashdan oldin zaharli yoki zararli gazlar yo‘qligi tekshiriladi [[g|457-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qurilishi uchun alohida ahamiyatli talab: avtomagistrallarning qatnov qismida va temir yo‘l transporti gabariti zonasida s’yomka qilish taqiqlanadi. Shuningdek shamol 6 balldan kuchli bo‘lganda, kuchli qor yoki yomg‘irda, tumanda va ko‘rinish yomon bo‘lganda s’yomka o‘tkazilmaydi [[g|458-band]]. Lazer asboblari bilan ishlaganda korpus yerga ulanadi, nur bosh balandligidan yuqori yoki bel sathidan pastda yo‘naltiriladi, nur yo‘lida oyna va yaltiroq buyumlar bo‘lmasligi kerak [[g|459-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Lazer blokining kuchlanishi 1500–2500 V bo‘lgani uchun u tok ostida ochilmaydi va o‘chirilganidan kamida 1,5 daqiqa o‘tgach elektrdan uziladi [[g|459-band]]. Geodezist xavfli zonadan tashqarida turadi; asboblar element balandligining kamida 1,5 baravariga teng masofada o‘rnatiladi [[g|456-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Balandlikda ishlovchi shaxslar tibbiy ko‘rikdan o‘tgan bo‘lishi kerak [[g|449-band]]. Elektr bilan isitiladigan muzlagan grunt yoki betonda ruletkalar tok ostidagi armaturaga tegmasligi, izolyatsiyalanmagan liniyalar yaqinida tok o‘chirilishi lozim [[g|451-band]]. Montaj gorizontidagi geodezist uchun xavfli bo‘lgan teshiklar yopiladi, tom teshiklari orqali vertikal proyeksiyalashda atrof to‘siladi [[g|454-band]], [[g|455-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Harakatdagi yo‘lni rekonstruksiya qilishda s’yomkani qatnov qismidan tashqarida — yo‘l yoqasi, ajratuvchi polosa yoki maxsus to‘silgan zonadan bajarish rejalashtiriladi; harakat to‘xtatilmagan qatnov qismiga chiqish 458-band bilan taqiqlangan [[g|458-band]]. Bu talab GIBLda ish o‘rinlari va asbob turish nuqtalarini tanlashda hisobga olinadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 3.01.03-24 qurilishdagi geodeziya ishlarining yagona tizimini belgilaydi: GIBL tayyorlash, rejalash asosini yaratish, o‘qlarni joyga ko‘chirish, aniqlikni nazorat qilish, ijroiy s’yomka va deformatsiyalarni kuzatish [[g|5-band]]. Yo‘l qurilishi uchun eng muhim raqamli talablar 2- va 3-jadvallarda: qurilish hududidan tashqaridagi yo‘llar uchun rejalash to‘ri 30″, 1/2000 va 1 km ga 15 mm aniqlikda, yo‘llar uchun rejalash esa 1/2000, 30″ va stansiyada 5 mm aniqlikda bajariladi; yer inshootlari uchun talablar 1/1000, 45″ va 10 mm [[g|49-band, 2-jadval]], [[g|49-band, 3-jadval]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Chiziqli inshootlar o‘qi belgilari va reperlar kamida har 0,5 km da o‘rnatiladi [[g|19-band]]; yo‘l poyini tayyorlash va boshqa yer ishlari planda va balandlikda nazorat qilinadi, nazorat nuqtalarining kamida 10 % i tekshiriladi [[g|289-band]], [[g|290-band]]. O‘lchash xatosi tolerantlikning beshdan bir qismidan oshmasligi kerak [[g|300-band]]. Avtomagistral qatnov qismida s’yomka taqiqlanadi [[g|458-band]]. Me’yor yo‘l loyihasi va yo‘l qurilishi ShNQlari bilan birga qo‘llanadi: ruxsat etilgan chetlanishlar loyihadan, ularni o‘lchash aniqligi va tartibi esa ShNQ 3.01.03-24 dan olinadi.",
+   "k": 1
+  }
+ ]
+}

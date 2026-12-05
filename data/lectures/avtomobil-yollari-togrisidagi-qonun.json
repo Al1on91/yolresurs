@@ -1,0 +1,707 @@
+{
+ "id": "avtomobil-yollari-togrisidagi-qonun",
+ "title": "«Avtomobil yo‘llari to‘g‘risida»gi Qonun (O‘RQ-1162): asosiy qoidalar",
+ "subject": "Yo‘l sohasi qonunchiligi",
+ "date": "2026-12-05",
+ "checked": "2026-12-05",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "O‘RQ-1162",
+  "avtomobil yo‘llari tasnifi",
+  "ajratilgan mintaqa",
+  "yo‘l bo‘yi mintaqasi",
+  "pullik avtomobil yo‘li",
+  "Avtomobil yo‘llari qo‘mitasi",
+  "yo‘l faoliyati"
+ ],
+ "src": {
+  "q": {
+   "s": "O‘RQ-1162",
+   "t": "O‘zbekiston Respublikasining 2026-yil 5-avgustdagi O‘RQ-1162-son «Avtomobil yo‘llari to‘g‘risida»gi Qonuni",
+   "u": "https://lex.uz/docs/8380201",
+   "st": "active"
+  }
+ },
+ "questions": [
+  "O‘RQ-1162-son Qonun qachon qabul qilingan, ma’qullangan va imzolangan, u qaysi qonun o‘rniga keldi?",
+  "Qonunda yo‘l sohasidagi faoliyatning qaysi beshta tamoyili belgilangan?",
+  "Qonunga ko‘ra «avtomobil yo‘li», «rekonstruksiya», «ta’mirlash» va «saqlash» tushunchalari qanday ta’riflanadi?",
+  "Avtomobil yo‘llari qanday turlarga bo‘linadi va ularning har biri kimning tasarrufida bo‘ladi?",
+  "Umumiy foydalanishdagi yo‘llar ahamiyatiga ko‘ra qanday guruhlarga bo‘linadi va ular qanday raqamlanadi?",
+  "Ajratilgan mintaqaning eng kam kengligi yo‘l toifasiga qarab qancha?",
+  "Yo‘l bo‘yi mintaqasi qayerda belgilanadi, kengligi qancha va unda qanday cheklovlar amal qiladi?",
+  "Yo‘l sohasida davlat boshqaruvini qaysi organlar amalga oshiradi va Avtomobil yo‘llari qo‘mitasining asosiy vakolatlari nimalardan iborat?",
+  "Umumiy foydalanishdagi yo‘llar qanday manbalardan moliyalashtiriladi va bu mablag‘larga qanday cheklov qo‘yilgan?",
+  "Loyihalash va qurishda muhandislik tarmoqlari bo‘yicha Qonun qanday talablarni qo‘yadi?",
+  "Yo‘l egalarining asosiy majburiyatlari nimalardan iborat?",
+  "Harakat qaysi hollarda vaqtincha cheklanishi yoki taqiqlanishi mumkin?",
+  "Pullik yo‘l tashkil etish uchun qanday shartlar bajarilishi kerak va to‘lov qanday belgilanadi?",
+  "Pullik yo‘llarda kimlar to‘lovdan ozod qilinadi va to‘lov undirish qachon to‘xtatiladi?",
+  "Qonun va uning 6-bobi qachon kuchga kiradi, Vazirlar Mahkamasiga qanday muddat belgilangan?"
+ ],
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘llari mamlakat iqtisodiyotining qon tomirlari hisoblanadi: yuk va yo‘lovchi tashishning asosiy qismi, qishloqlarning shaharlar bilan aloqasi, xalqaro tranzit yo‘laklari aynan ularga tayanadi. Yo‘l tarmog‘ini qurish, saqlash va undan foydalanish bilan bog‘liq munosabatlar ko‘plab ishtirokchilarni — davlat organlarini, mahalliy hokimiyatlarni, pudratchilarni, yo‘ldan foydalanuvchilarni va yo‘l bo‘yidagi yer egalarini — qamrab oladi. Shu sababli bu sohaning huquqiy asosi qonun darajasida belgilanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "2026-yil 5-avgustda O‘zbekiston Respublikasining **«Avtomobil yo‘llari to‘g‘risida»gi O‘RQ-1162-son Qonuni** imzolandi. U Qonunchilik palatasi tomonidan 2025-yil 23-sentabrda qabul qilingan va Senat tomonidan 2026-yil 7-aprelda ma’qullangan [[q|sarlavha]]. Yangi Qonun 2007-yil 2-oktabrdagi O‘RQ-117-son «Avtomobil yo‘llari to‘g‘risida»gi Qonunni to‘liq o‘z kuchini yo‘qotgan deb topdi [[q|52-modda]]. Qonun Respublikadagi barcha avtomobil yo‘llariga, ularning mulkchilik shakli va ahamiyatidan qat’i nazar, tatbiq etiladi [[q|1-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — yo‘l sohasi mutaxassisiga yangi Qonunning tuzilishi, asosiy tushunchalari, yo‘llar tasnifi, yo‘l yerlari rejimi, davlat organlari vakolatlari, yo‘l faoliyati va undan foydalanish qoidalari hamda pullik yo‘llarni tashkil etish tartibini tushuntirishdir. Barcha raqamlar va muddatlar Qonunning tegishli moddasi ko‘rsatilgan holda beriladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qonun yetti bob va 55 moddadan iborat: umumiy qoidalar; yo‘llar uchun yerlardan foydalanish; davlat tomonidan tartibga solish; yo‘l faoliyati; yo‘llardan foydalanish; pullik avtomobil yo‘llari; yakuniy qoidalar [[q|1–55-moddalar]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "O‘RQ-1162 Qonunining tuzilishi",
+   "head": [
+    "Bob",
+    "Mazmuni",
+    "Moddalar"
+   ],
+   "rows": [
+    [
+     "1",
+     "Umumiy qoidalar",
+     "1–15"
+    ],
+    [
+     "2",
+     "Avtomobil yo‘llari uchun yerlardan foydalanish",
+     "16–18"
+    ],
+    [
+     "3",
+     "Davlat tomonidan tartibga solish",
+     "19–26"
+    ],
+    [
+     "4",
+     "Yo‘l faoliyati",
+     "27–32"
+    ],
+    [
+     "5",
+     "Avtomobil yo‘llaridan foydalanish",
+     "33–40"
+    ],
+    [
+     "6",
+     "Pullik avtomobil yo‘llari",
+     "41–48"
+    ],
+    [
+     "7",
+     "Yakuniy qoidalar",
+     "49–55"
+    ]
+   ],
+   "src": "q|1–55-moddalar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l sohasidagi qonunchilik ushbu Qonun va boshqa hujjatlardan iborat. Agar O‘zbekistonning xalqaro shartnomasida yo‘llar haqidagi qonunchilikdagidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llanadi [[q|2-modda]]. Bu xalqaro yo‘l tarmog‘iga kiruvchi yo‘llar va tranzit tashishlar uchun ayniqsa muhim.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Asosiy tamoyillar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qonun yo‘l sohasidagi faoliyatning beshta asosiy tamoyilini belgilaydi [[q|4-modda]]: qonuniylik; ilmiy asoslanganlik; ochiqlik va oshkoralik; xavfsizlik va atrof muhitni muhofaza qilish; foydalanishda teng va qulay imkoniyatlar.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Qonunda belgilangan tamoyillar mazmuni",
+   "head": [
+    "Tamoyil",
+    "Asosiy mazmuni",
+    "Modda"
+   ],
+   "rows": [
+    [
+     "Qonuniylik",
+     "rejalashtirishdan foydalanishgacha barcha ishlar Konstitutsiya, ushbu Qonun va boshqa qonunchilikka muvofiq bajariladi",
+     "5"
+    ],
+    [
+     "Ilmiy asoslanganlik",
+     "ilm-fan yutuqlari, zamonaviy texnologiyalar, e’tirof etilgan xalqaro va milliy standartlar qo‘llanadi",
+     "6"
+    ],
+    [
+     "Ochiqlik va oshkoralik",
+     "ishlar, buyurtmachi va pudratchilar, mablag‘lar sarfi, vaqtinchalik cheklovlar haqidagi axborot erkin e’lon qilinadi",
+     "7"
+    ],
+    [
+     "Xavfsizlik va ekologiya",
+     "hayot va sog‘liqni, atrof muhitni muhofaza qilish; ekologik xavfsizlik choralari ko‘rilmasdan ishlar boshlanmaydi",
+     "8"
+    ],
+    [
+     "Teng va qulay foydalanish",
+     "umumiy foydalanishdagi yo‘llardan bepul foydalanishda teng huquq; pullik yo‘l faqat bepul muqobil yo‘nalish bo‘lganda quriladi",
+     "9"
+    ]
+   ],
+   "src": "q|4–9-moddalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ochiqlik tamoyili amaliy ahamiyatga ega: bajarilayotgan va rejalashtirilgan yo‘l ishlari, ularning buyurtmachi va pudratchilari, mablag‘larning ishlatilishi, respublika yo‘llari tarmog‘idagi o‘zgarishlar hamda harakatni vaqtincha cheklash yoki taqiqlash haqidagi axborot erkin foydalanish uchun e’lon qilinishi kerak [[q|7-modda]]. Bu yo‘l ishlari ustidan jamoatchilik nazoratini kuchaytiradi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Xavfsizlik va atrof muhitni muhofaza qilish tamoyiliga ko‘ra rejalashtirish, loyihalash, qurilish, rekonstruksiya, ta’mirlash va saqlash ishlari faqat ekologik xavfsizlik choralari ko‘rilgandan keyin boshlanishi mumkin [[q|8-modda]]. Teng foydalanish tamoyili esa pullik yo‘l faqat bepul muqobil yo‘nalish mavjud bo‘lgandagina qurilishi va to‘lov iqtisodiy asoslangan bo‘lishini talab qiladi [[q|9-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ilmiy asoslanganlik tamoyili yo‘l muhandisi uchun alohida ahamiyatli: Qonun yo‘l sifati va xizmat muddatini oshiradigan zamonaviy texnologiyalar, e’tirof etilgan xalqaro standartlar va milliy standartlarni qo‘llashni talab qiladi [[q|6-modda]]. Bu qoida davlat siyosatining ilg‘or texnologiyalar va innovatsion materiallarni joriy etish yo‘nalishi bilan uyg‘un [[q|19-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Asosiy tushunchalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qonunning 3-moddasida o‘n beshta atama ta’riflangan. Ulardan yo‘l muhandisi uchun eng muhimlari quyidagilar [[q|3-modda]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**avtomobil yo‘li** — transport vositalarining belgilangan tezlik, yuklama va gabaritlarda uzluksiz va xavfsiz harakatlanishi uchun mo‘ljallangan transport infratuzilmasi; u ajratilgan mintaqa doirasidagi yerni, uning ustida va ostidagi konstruksiyalarni (yo‘l poyi, to‘shama va boshqalar), yo‘l inshootlarini va harakatni tashkil etish vositalarini o‘z ichiga oladi;",
+    "**rekonstruksiya** — yo‘lning transport-ekspluatatsion ko‘rsatkichlarini, jumladan texnik toifasini o‘zgartiradigan ishlar;",
+    "**ta’mirlash** — konstruktiv elementlarni almashtirish yoki tiklash, dastlabki ekspluatatsion xususiyatlarni tiklash va ta’mirlanayotgan toifa me’yorlari doirasida geometrik ko‘rsatkichlarni yer poyini kengaytirmasdan oshirish ishlari;",
+    "**saqlash** — yo‘lni yil davomida butun uzunligi bo‘yicha lozim holatda tutish, kichik nuqsonlarning oldini olish va bartaraf etish, harakatni tashkil etish, qishki saqlash va obodonlashtirish ishlari;",
+    "**yo‘l faoliyati** — yo‘llarni loyihalash, qurish, rekonstruksiya qilish, ta’mirlash va saqlash hamda buning uchun zarur boshqa ishlar va xizmatlar."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bu ta’riflar loyiha hujjatlari va shartnomalarda ish turini to‘g‘ri belgilash uchun muhim. Masalan, yer poyini kengaytirish bilan bog‘liq ish «ta’mirlash» doirasiga kirmaydi: ta’rifga ko‘ra ta’mirlashda geometrik ko‘rsatkichlar faqat yer poyini kengaytirmasdan oshiriladi, texnik toifani o‘zgartiradigan ish esa rekonstruksiya hisoblanadi [[q|3-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l inshootlari tushunchasi keng: unga sun’iy inshootlar (ko‘priklar, estakadalar, viaduklar, quvurlar, tunnellar), himoya inshootlari (qor ko‘chkisi, surilma, shovqin va shamoldan), yo‘l jihozlari elementlari (bekatlar, yo‘lovchi ayvonlari, dam olish joylari, avtoturargohlar, to‘lov undirish punktlari) hamda yo‘l bo‘linmalari binolari kiradi [[q|3-modda]]. Yo‘l bo‘yi infratuzilmasi va servis obyektlariga yoqilg‘i va elektr quvvatlash stansiyalari, mehmonxonalar, kempinglar, motellar, savdo va ovqatlanish, tibbiy yordam punktlari, texnik xizmat stansiyalari, hojatxonalar, dam olish joylari va avtoturargohlar kiradi [[q|3-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Pullik yo‘llar bilan bog‘liq yangi atamalar ham kiritilgan: **pullik avtomobil yo‘li** — pullik asosda foydalaniladigan yo‘l yoki uning uchastkasi; **operator** — pullik yo‘lni ta’mirlash, saqlash, undan foydalanish va to‘lov undirish vazifasi yuklatilgan yuridik shaxs; **to‘lov undirish punkti** — nazorat o‘tkazish joylari, muhandislik-texnik jihozlar, tezlikni o‘zgartirish tasmalari va qo‘riqlanadigan avtoturargohga ega element; **yo‘l taloni** — pullik yo‘lda yurish uchun to‘lov hujjati, shu jumladan avtomatik to‘lovni tasdiqlovchi elektron hujjat [[q|3-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘ldan foydalanuvchilar — harakatda qatnashuvchi yoki ajratilgan mintaqa va yo‘l bo‘yi mintaqasida ruxsat etilgan faoliyatni amalga oshiruvchi yuridik va jismoniy shaxslar; yo‘l egalari — yo‘lni boshqaruvi, egaligi, foydalanishi yoki mulkida saqlovchi respublika va mahalliy ijro organlari, jismoniy va yuridik shaxslar; ixtisoslashtirilgan yo‘l tashkilotlari esa ega yoki operator bilan shartnoma asosida ta’mirlash va saqlash ishlarini bajaruvchi yuridik shaxslardir [[q|3-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l taloni tushunchasi zamonaviy to‘lov usullarini hisobga oladi: bu chipta yoki transport vositasiga yopishtiriladigan stiker bo‘lishi mumkin, shuningdek elektron qurilmalar (dasturiy ta’minot, transponderlar) yordamida, jumladan transport vositasining davlat raqami asosida avtomatik to‘lovni tasdiqlovchi elektron hujjat ham yo‘l taloni hisoblanadi [[q|3-modda]]. Bu qoida to‘lov punktlarida to‘xtamasdan harakatlanish tizimlarini joriy etish uchun huquqiy asos yaratadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtomobil yo‘llarining tasnifi, toifalari va raqamlanishi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qonunga ko‘ra avtomobil yo‘llari uch turga bo‘linadi: umumiy foydalanishdagi yo‘llar; shahar va aholi punktlari ko‘chalari (ichki yo‘llar); xo‘jalik yo‘llari. Foydalanish rejimiga ko‘ra yo‘llar bepul yoki pullik bo‘lishi mumkin [[q|10-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Umumiy foydalanishdagi yo‘llar** davlat mulki bo‘lib, Transport vazirligi huzuridagi Avtomobil yo‘llari qo‘mitasi tasarrufida bo‘ladi va cheklanmagan harakat uchun ochiq. Ular xalqaro, davlat va mahalliy ahamiyatdagi yo‘llarga bo‘linadi [[q|11-modda]]. **Ko‘chalar** shahar, shaharcha, qishloq va ovullar hududidan o‘tadi (umumiy foydalanishdagi yo‘llar ro‘yxatiga kiritilgan uchastkalardan tashqari), davlat mulki hisoblanadi va mahalliy ijro organlari tasarrufida bo‘ladi [[q|12-modda]]. **Xo‘jalik yo‘llari** texnologik maqsadlarga xizmat qiladi — kirish, xizmat, patrul va shu kabi yo‘llar; ular davlat, yuridik yoki jismoniy shaxslar mulki bo‘lishi mumkin [[q|13-modda]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Umumiy foydalanishdagi yo‘llarning ahamiyati bo‘yicha bo‘linishi",
+   "head": [
+    "Ahamiyati",
+    "Qaysi yo‘llar kiradi",
+    "Raqamlanishi"
+   ],
+   "rows": [
+    [
+     "Xalqaro",
+     "xalqaro shartnomalar bo‘yicha xalqaro yo‘l tarmog‘iga kiruvchi yoki qo‘shni davlatlar bilan aloqani ta’minlovchi yo‘llar",
+     "«A» yoki «M» harfi + tartib raqami"
+    ],
+    [
+     "Davlat",
+     "viloyat va tuman markazlarini, viloyatga bo‘ysunuvchi shaharlarni, madaniyat va sanoat markazlarini bog‘lovchi va ularni xalqaro yo‘llar, transport uzellari va qo‘shni davlatlar bilan tutashtiruvchi yo‘llar",
+     "«D» harfi + tartib raqami"
+    ],
+    [
+     "Mahalliy",
+     "tuman markazlarini shaharchalar, qishloqlar va ovullar hamda davlat yo‘llari bilan bog‘lovchi yo‘llar",
+     "hudud kodi (ikki raqam) + «V» harfi + uch xonali tartib raqami"
+    ]
+   ],
+   "src": "q|11-modda, 15-modda",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llar transport-ekspluatatsion tavsiflari va iste’mol xususiyatlariga qarab milliy standartlar va texnik jihatdan tartibga solish hujjatlariga muvofiq birinchi, ikkinchi, uchinchi, to‘rtinchi yoki beshinchi toifaga kiritiladi [[q|14-modda]]. Umumiy foydalanishdagi yo‘llarga ular o‘tadigan yoki bog‘laydigan hudud va aholi punktlari nomi beriladi; pullik yo‘l «T» harfi va tartib raqami bilan belgilanadi [[q|15-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Mahalliy yo‘l raqamining birinchi qismi Qoraqalpog‘iston Respublikasi, viloyatlar yoki Toshkent shahri uchun belgilangan ikki xonali son, ikkinchi qismi «V» harfi, uchinchi qismi esa uch xonali tartib raqamidir [[q|15-modda]]. Shunday qilib, raqamning o‘zidanoq yo‘lning ahamiyati va joylashgan hududini aniqlash mumkin: bir harf va raqamdan iborat belgi xalqaro yoki davlat yo‘lini, hudud kodi bilan boshlanadigan uch qismli belgi esa mahalliy yo‘lni bildiradi.",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Yo‘llar tasnifi (O‘RQ-1162, 10–13-moddalar)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\"><rect width=\"820\" height=\"300\" fill=\"#fff\"/><text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Avtomobil yo‘llarining tasnifi</text><rect x=\"320\" y=\"45\" width=\"180\" height=\"40\" rx=\"6\" fill=\"#0b3a6e\"/><text x=\"410\" y=\"70\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\">Avtomobil yo‘llari</text>\n<line x1=\"410\" y1=\"85\" x2=\"410\" y2=\"105\" stroke=\"#333\"/><line x1=\"140\" y1=\"105\" x2=\"680\" y2=\"105\" stroke=\"#333\"/>\n<line x1=\"140\" y1=\"105\" x2=\"140\" y2=\"120\" stroke=\"#333\"/><line x1=\"410\" y1=\"105\" x2=\"410\" y2=\"120\" stroke=\"#333\"/><line x1=\"680\" y1=\"105\" x2=\"680\" y2=\"120\" stroke=\"#333\"/>\n<rect x=\"40\" y=\"120\" width=\"200\" height=\"50\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"140\" y=\"142\" font-size=\"14\" text-anchor=\"middle\">Umumiy foydalanishdagi</text><text x=\"140\" y=\"160\" font-size=\"12\" text-anchor=\"middle\">Avtomobil yo‘llari qo‘mitasi</text>\n<rect x=\"310\" y=\"120\" width=\"200\" height=\"50\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"410\" y=\"142\" font-size=\"14\" text-anchor=\"middle\">Ko‘chalar (ichki yo‘llar)</text><text x=\"410\" y=\"160\" font-size=\"12\" text-anchor=\"middle\">mahalliy ijro organlari</text>\n<rect x=\"580\" y=\"120\" width=\"200\" height=\"50\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"680\" y=\"142\" font-size=\"14\" text-anchor=\"middle\">Xo‘jalik yo‘llari</text><text x=\"680\" y=\"160\" font-size=\"12\" text-anchor=\"middle\">davlat yoki xususiy egalar</text>\n<line x1=\"140\" y1=\"170\" x2=\"140\" y2=\"190\" stroke=\"#333\"/><line x1=\"50\" y1=\"190\" x2=\"230\" y2=\"190\" stroke=\"#333\"/>\n<rect x=\"20\" y=\"200\" width=\"70\" height=\"44\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"55\" y=\"220\" font-size=\"12\" text-anchor=\"middle\">Xalqaro</text><text x=\"55\" y=\"236\" font-size=\"12\" text-anchor=\"middle\">A / M</text>\n<rect x=\"105\" y=\"200\" width=\"70\" height=\"44\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"140\" y=\"220\" font-size=\"12\" text-anchor=\"middle\">Davlat</text><text x=\"140\" y=\"236\" font-size=\"12\" text-anchor=\"middle\">D</text>\n<rect x=\"190\" y=\"200\" width=\"70\" height=\"44\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"225\" y=\"220\" font-size=\"12\" text-anchor=\"middle\">Mahalliy</text><text x=\"225\" y=\"236\" font-size=\"12\" text-anchor=\"middle\">V</text>\n<text x=\"410\" y=\"285\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Foydalanish rejimi bo‘yicha: bepul yoki pullik («T»); toifalar: I–V</text></svg>",
+   "src": "q|10–15-moddalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tasnif mulk va mas’uliyat masalasini aniq hal qiladi. Umumiy foydalanishdagi yo‘lda nuqson aniqlansa, unga Avtomobil yo‘llari qo‘mitasi javob beradi; shahar ko‘chasida — mahalliy ijro organi; xo‘jalik yo‘lida — uning egasi [[q|11-modda]], [[q|12-modda]], [[q|13-modda]]. Moliyalashtirish manbalari ham shunga mos ravishda farqlanadi [[q|28-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l yerlari: ajratilgan mintaqa va yo‘l bo‘yi mintaqasi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llarni qurish, rekonstruksiya qilish, ta’mirlash, saqlash va ulardan foydalanish hamda yo‘l bo‘yi infratuzilmasini qurish uchun zarur yerlar yer qonunchiligiga muvofiq ajratiladi [[q|16-modda]]. Qonun yo‘l atrofida ikki xil hududni belgilaydi: ajratilgan mintaqa va yo‘l bo‘yi mintaqasi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Ajratilgan mintaqa** — yo‘l, uning elementlari, muhandislik inshootlari, foydalanish uchun zarur boshqa inshootlar hamda himoya va manzarali daraxtzorlar uchun doimiy foydalanishga berilgan yer [[q|3-modda]]. Uning kengligi yo‘l toifasiga, rivojlanish istiqboliga va yo‘l elementlari uchun ehtiyojga bog‘liq; u toifaga ko‘ra yo‘lning ikki tomonidagi himoya zonalarini ham o‘z ichiga oladi. Ajratilgan mintaqada yo‘lga xizmat ko‘rsatish va harakatni tashkil etish bilan bog‘liq bo‘lmagan qurilish taqiqlanadi [[q|17-modda]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Umumiy foydalanishdagi yo‘llar ajratilgan mintaqasining eng kam kengligi",
+   "head": [
+    "Yo‘l toifasi",
+    "Eng kam kenglik, m"
+   ],
+   "rows": [
+    [
+     "I",
+     "80"
+    ],
+    [
+     "II",
+     "60"
+    ],
+    [
+     "III va IV",
+     "40"
+    ],
+    [
+     "V",
+     "25"
+    ]
+   ],
+   "src": "q|17-modda",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘chalar uchun ajratilgan mintaqa kengligi shaharsozlik normalari va qoidalari bilan belgilanadi. Ajratilgan mintaqada muhandislik kommunikatsiyalarini qurish va rekonstruksiya qilish yo‘l egasi bilan kelishiladi; atrof muhit muhofazasi va harakat xavfsizligi ta’minlangan holda mintaqaning bir qismi yo‘l bo‘yi infratuzilmasi uchun ijaraga berilishi mumkin [[q|17-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "**Yo‘l bo‘yi mintaqasi** — ajratilgan mintaqaga ikki tomondan tutashgan, harakat xavfsizligi uchun yerdan foydalanishning alohida shartlari amal qiladigan yer. U IV va V toifali yo‘llar hamda aholi punktlari ichidagi yo‘llarga belgilanmaydi. Xalqaro va davlat ahamiyatidagi yo‘llarda u ajratilgan mintaqa chegarasidan har tomonga kamida 50 m, mahalliy yo‘llarda kamida 25 m. Yo‘l bo‘yi mintaqasida bino va inshootlar qurish taqiqlanadi, yo‘l egasi bilan kelishilgan yo‘l bo‘yi infratuzilmasi va servis obyektlari bundan mustasno [[q|18-modda]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Ajratilgan mintaqa va yo‘l bo‘yi mintaqasi (I toifali davlat yo‘li misolida)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 280\" width=\"820\" height=\"280\" font-family=\"Arial, sans-serif\"><rect width=\"820\" height=\"280\" fill=\"#fff\"/><text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Yo‘l yerlari: ko‘ndalang sxema (masshtabsiz)</text><rect x=\"40\" y=\"110\" width=\"160\" height=\"80\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"120\" y=\"145\" font-size=\"13\" text-anchor=\"middle\">Yo‘l bo‘yi</text><text x=\"120\" y=\"162\" font-size=\"13\" text-anchor=\"middle\">mintaqasi</text>\n<rect x=\"620\" y=\"110\" width=\"160\" height=\"80\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"700\" y=\"145\" font-size=\"13\" text-anchor=\"middle\">Yo‘l bo‘yi</text><text x=\"700\" y=\"162\" font-size=\"13\" text-anchor=\"middle\">mintaqasi</text>\n<rect x=\"200\" y=\"110\" width=\"420\" height=\"80\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><rect x=\"330\" y=\"135\" width=\"160\" height=\"30\" fill=\"#94a3b8\"/><text x=\"410\" y=\"155\" font-size=\"13\" text-anchor=\"middle\" fill=\"#fff\">qatnov qismi</text>\n<text x=\"410\" y=\"127\" font-size=\"13\" text-anchor=\"middle\">Ajratilgan mintaqa</text>\n<line x1=\"200\" y1=\"215\" x2=\"620\" y2=\"215\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><text x=\"410\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#1d4ed8\">I toifa: kamida 80 m</text>\n<line x1=\"40\" y1=\"215\" x2=\"200\" y2=\"215\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"120\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b45309\">≥ 50 m</text>\n<line x1=\"620\" y1=\"215\" x2=\"780\" y2=\"215\" stroke=\"#d97706\" stroke-width=\"2\"/><text x=\"700\" y=\"235\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b45309\">≥ 50 m</text>\n<text x=\"410\" y=\"268\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Mahalliy yo‘llarda yo‘l bo‘yi mintaqasi ≥ 25 m; IV–V toifa va aholi punktlarida belgilanmaydi</text></svg>",
+   "src": "q|17-modda, 18-modda",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: yerdan foydalanish cheklovlari kengligi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "I toifali davlat ahamiyatidagi yo‘l uchun ajratilgan mintaqa kamida 80 m [[q|17-modda]]. Unga ikki tomondan kamida 50 m dan yo‘l bo‘yi mintaqasi qo‘shiladi [[q|18-modda]]. Demak, alohida yerdan foydalanish rejimi amal qiladigan polosaning umumiy kengligi kamida 80 + 2 × 50 = 180 m ni tashkil etadi. III toifali mahalliy yo‘l uchun esa bu kenglik kamida 40 + 2 × 25 = 90 m bo‘ladi. IV toifali yo‘lda yo‘l bo‘yi mintaqasi belgilanmaydi, shu sababli cheklov faqat kamida 40 m li ajratilgan mintaqa bilan chegaralanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ajratilgan mintaqa va yo‘l bo‘yi mintaqasidagi taqiqlar loyihachi va yer egalari uchun amaliy oqibatlarga ega. Masalan, yo‘l bo‘yi mintaqasida joylashgan yer egalari shu yerda tosh, shox-shabba, konstruksiyalar yoki boshqa materiallar uyumlarini saqlashga yo‘l qo‘ymasligi kerak [[q|36-modda]]. Yo‘lga tutash yerlar egalari esa yo‘lga ulanadigan kirish yo‘llarini texnik soz holatda saqlashi va ajratilgan mintaqadagi daraxtzorlarni asrashga ko‘maklashishi shart [[q|36-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ega roziligisiz ajratilgan mintaqada obodonlashtirish ishlarini bajarish, yo‘lga tutash shlyuzlar, to‘g‘onlar va boshqa meliorativ yoki gidrotexnik inshootlarni ta’mirlash, yo‘l yoqalari yaqinida yoki ko‘tarma va o‘yiqlarda aloqa va elektr uzatish liniyalarini rekonstruksiya qilish ham mumkin emas [[q|38-modda]]. Bu talablar yo‘l konstruksiyasining butunligini va suv qochirish tizimining ishlashini himoya qiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Davlat boshqaruvi va organlar vakolatlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l sohasida davlat boshqaruvini Vazirlar Mahkamasi, Transport vazirligi, Transport vazirligi huzuridagi Avtomobil yo‘llari qo‘mitasi, Transport vazirligi huzuridagi Transport nazorati inspeksiyasi, Ichki ishlar vazirligi Jamoat xavfsizligi departamentining Yo‘l harakati xavfsizligi xizmati hamda mahalliy davlat hokimiyati organlari amalga oshiradi [[q|20-modda]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Asosiy organlarning yo‘l sohasidagi vakolatlari (tanlab olingan)",
+   "head": [
+    "Organ",
+    "Asosiy vakolatlari",
+    "Modda"
+   ],
+   "rows": [
+    [
+     "Vazirlar Mahkamasi",
+     "yo‘llarni rivojlantirish dasturlarini va umumiy foydalanishdagi yo‘llar ro‘yxatini tasdiqlaydi; transport vositalarining ruxsat etilgan vazn va gabarit me’yorlarini belgilaydi; pullik yo‘llar tashkil etish haqidagi takliflarni ko‘rib chiqadi",
+     "21"
+    ],
+    [
+     "Transport vazirligi",
+     "davlat siyosatini amalga oshiradi; yo‘l tarmog‘i istiqbolini belgilaydi; normativ va texnik hujjatlar loyihalarini ishlab chiqadi; pullik yo‘llardagi to‘lovning eng yuqori stavkalarini tasdiqlaydi",
+     "22"
+    ],
+    [
+     "Avtomobil yo‘llari qo‘mitasi (maxsus vakolatli organ)",
+     "umumiy foydalanishdagi yo‘llar bo‘yicha yagona buyurtmachi; ta’mirlash va saqlashni tashkil etadi; og‘ir va katta gabaritli transport uchun maxsus ruxsatnoma beradi; yo‘llar davlat kadastrini yuritadi",
+     "23"
+    ],
+    [
+     "Transport nazorati inspeksiyasi (davlat nazorati organi)",
+     "texnik va mualliflik nazorati ustidan nazorat; qurib bitkazilgan obyektni foydalanishga topshirishga ruxsat beradi; vazn va gabarit me’yorlariga rioya etilishini tekshiradi",
+     "24"
+    ],
+    [
+     "Yo‘l harakati xavfsizligi xizmati",
+     "«Yo‘l harakati to‘g‘risida»gi Qonun va boshqa qonunchilikka muvofiq vakolatlar",
+     "25"
+    ]
+   ],
+   "src": "q|20–25-moddalar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘llari qo‘mitasi umumiy foydalanishdagi yo‘llar va sun’iy inshootlarni loyihalash, qurish, rekonstruksiya qilish va ta’mirlash, yo‘llardagi tabiiy ofatlarning oldini olish va favqulodda vaziyatlarga javob berish bo‘yicha yagona buyurtmachi vazifasini bajaradi [[q|23-modda]]. U shuningdek loyiha standartlariga rioya etilishini ta’minlaydi va qurilish, rekonstruksiya hamda ta’mirlash sifatini tekshiradi, innovatsion axborot texnologiyalari asosida raqamlashtirish choralarini ko‘radi [[q|23-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Vazirlar Mahkamasining vakolatlari orasida respublika yo‘llarida yuk bilan yoki yuksiz transport vositalarining ruxsat etilgan vazn va gabarit me’yorlarini belgilash, yo‘l sohasidagi qonunchilikka rioya etilishi ustidan davlat nazorati tartibini belgilash hamda yo‘llarni loyihalash, qurish, rekonstruksiya qilish, ta’mirlash va saqlash tartibini belgilash alohida o‘rin tutadi [[q|21-modda]]. Avtomobil yo‘llari qo‘mitasi esa umumiy foydalanishdagi va pullik yo‘llarning davlat kadastrini yuritadi hamda umumiy foydalanishdagi yo‘llar ro‘yxatini shakllantiradi [[q|23-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Mahalliy darajada Qoraqalpog‘iston Respublikasi Vazirlar Kengashi, viloyatlar va Toshkent shahri hokimliklari ko‘chalarni rivojlantirish hududiy dasturlarini Transport vazirligi va maxsus vakolatli organ bilan birgalikda ishlab chiqadi, ko‘chalar va xo‘jalik yo‘llari hisobini va ko‘chalar davlat kadastrini yuritadi, yo‘l qurilishi uchun yer ajratish masalalarini hal qiladi; tuman va shahar hokimliklari mavjud ko‘chalar tarmog‘ining butligi va lozim transport holatini ta’minlaydi [[q|26-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Davlat siyosatining asosiy yo‘nalishlari ham Qonunda sanab o‘tilgan: yo‘llarning texnik darajasini oshirish va yuqori servisli pullik yo‘llar tarmog‘ini yaratish; tranzit va logistika salohiyatini oshirib, tarmoqni xalqaro standartlar asosida xalqaro transport tarmog‘iga integratsiyalash; samarali boshqaruv va qulay investitsiya muhitini shakllantirish; byudjet mablag‘laridan samarali foydalanish, jumladan davlat-xususiy sheriklik orqali muqobil moliyalashtirishni kengaytirish; ilg‘or texnologiyalar va innovatsion materiallarni joriy etish [[q|19-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Vakillik organlari o‘z vakolatlari doirasida ko‘chalarni rivojlantirish hududiy dasturlarini tasdiqlaydi va ularning bajarilishini nazorat qiladi. Hududiy dasturlarni Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi yoki viloyatlar va Toshkent shahar xalq deputatlari kengashlari tasdiqlaydi, tuman va shahar hokimliklari esa ularni ishlab chiqib, ijrosini ta’minlaydi. Mahalliy organlar pullik yo‘llar qurish bo‘yicha Vazirlar Mahkamasiga taklif kiritishi ham mumkin [[q|26-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Transport vazirligi vakolatlari qatoriga xalqaro tranzit avtomobil yo‘laklarini shakllantirish, yo‘l sohasi kadrlarini tayyorlash va malakasini oshirishni tashkil etish hamda xalqaro hamkorlikni amalga oshirish ham kiradi [[q|22-modda]]. Transport nazorati inspeksiyasi esa butun mamlakat bo‘ylab (chegara o‘tish punktlaridan tashqari) vazn va gabarit me’yorlariga rioya etilishini va pullik yo‘llarda harakat va xizmat qoidalariga amal qilinishini tekshiradi [[q|24-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l faoliyati: rejalashtirish, moliyalashtirish, loyihalash va saqlash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Umumiy foydalanishdagi yo‘llar bo‘yicha yo‘l faoliyatini rejalashtirish davlat va hududiy ijtimoiy-iqtisodiy dasturlar doirasida, ko‘chalar bo‘yicha esa shaharsozlik faoliyati doirasida amalga oshiriladi. Rejalashtirishda to‘siqsiz muhit yaratish, piyodalar xavfsizligi ustuvorligi, xalqaro standartlarga mos zamonaviy yo‘l bo‘yi infratuzilmasi, atrof muhitga zarar yetkazmaslik va mahalliy aholi bilan maslahatlashuv nazarda tutiladi [[q|27-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Umumiy foydalanishdagi yo‘llar respublika byudjeti, davlat-xususiy sheriklik mablag‘lari va qonun bilan taqiqlanmagan boshqa manbalardan moliyalashtiriladi. Bu mablag‘lar maqsadli bo‘lib, qonunda nazarda tutilgan hollardan tashqari, yo‘llarni qurish, rekonstruksiya qilish, ta’mirlash va saqlashdan boshqa maqsadlarga ishlatilishi mumkin emas. Ko‘chalar mahalliy byudjetlardan, xo‘jalik yo‘llari esa ularning egalari hisobidan moliyalashtiriladi [[q|28-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihalash, qurish va rekonstruksiya bo‘yicha Qonun bir qator muhim talablarni belgilaydi [[q|29-modda]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "loyiha hujjatlari davlat ekspertizasidan va yo‘l harakati xavfsizligi auditidan o‘tkaziladi; atrof muhitga ta’sir materiallari davlat ekologik ekspertizasidan o‘tadi;",
+    "ishlar ajratilgan mintaqadagi mavjud muhandislik tarmoqlarini to‘liq rekonstruksiya qilish va yangilarini qurishdan keyingina boshlanadi;",
+    "umumiy foydalanishdagi yo‘l qatnov qismi ostidan bo‘ylama yo‘nalishda yangi muhandislik tarmoqlarini o‘tkazish mumkin emas;",
+    "ajratilgan mintaqadagi kommunikatsiya ishlari yo‘l egasi bilan kelishiladi, yo‘l va mintaqani tiklash xarajatlari kommunikatsiya egasi zimmasida bo‘ladi;",
+    "yo‘l egalari ishlar tugash muddatlari va aylanib o‘tish yo‘nalishlari haqida foydalanuvchilarni oldindan xabardor qiladi."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ta’mirlash va saqlashni yo‘l egalari, shu jumladan ixtisoslashtirilgan yo‘l tashkilotlarini jalb qilgan holda amalga oshiradi; ta’mirlash loyiha hujjatlari ham davlat ekspertizasi va yo‘l harakati xavfsizligi auditidan o‘tkaziladi [[q|30-modda]]. Yo‘llardagi temir yo‘l kesishmalari, estakadalar, parom o‘tish joylari, tramvay yo‘llari va boshqa inshootlarni ularning egalari saqlaydi [[q|30-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l bo‘yi infratuzilmasi va servis obyektlari avtoturargoh joylari hamda yo‘lga kirish yo‘llari (kirish, chiqish, tutashmalar) bilan ta’minlanishi kerak. Kirish yo‘li boshqa yo‘lga tutashadigan joyda tezlikni o‘zgartirish tasmalari va xavfsizlikni ta’minlovchi elementlar quriladi; ularni qurish va saqlash obyekt egasi zimmasida bo‘ladi [[q|31-modda]]. Ishlarning kafolat muddatlari va standartlarga rioya etmaganlik uchun javobgarlik choralari qonunchilik va davlat-xususiy sheriklik shartnomalarida belgilanadi [[q|32-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Agar umumiy foydalanishdagi yo‘lga tutashgan yoki uni kesib o‘tgan yo‘l shaharsozlik normalari buzilgan holda qurilgan bo‘lsa, maxsus vakolatli organ yoki uning hududiy bo‘linmasi uni qayta qurish yoki joyni dastlabki holatiga keltirish to‘g‘risida qaror qabul qilishi mumkin [[q|29-modda]]. Bu qoida ruxsatsiz tutashmalar sababli yuzaga keladigan xavfli joylarni bartaraf etishga qaratilgan.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llarni loyihalash, qurish va rekonstruksiya qilish belgilangan tartibda yuridik shaxslar tomonidan amalga oshiriladi va davlat-xususiy sheriklik loyihalari doirasida ham bajarilishi mumkin [[q|29-modda]]. Yo‘l egalari loyihalarni tasdiqlash va kelishishda hamda ta’mirlashni tashkil etishda ishtirok etish, o‘z boshqaruvi yoki mulkidagi yo‘llardan qonunga muvofiq foydalanish huquqiga ega [[q|35-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Rejalashtirishga qo‘yilgan talablar yo‘l muhandisi uchun loyiha topshirig‘ining tarkibiy qismiga aylanadi: to‘siqsiz muhit — nogironligi bo‘lgan shaxslar uchun yo‘laklar va rampalar, piyodalar xavfsizligi ustuvorligi — o‘tish joylari va ajratilgan yo‘lkalar, zamonaviy yo‘l bo‘yi infratuzilmasi — dam olish joylari va servis obyektlari, mahalliy aholi bilan maslahatlashuv esa loyiha yechimlarini muhokama qilish bosqichini anglatadi [[q|27-modda]]. Bu talablar texnik normalar bilan birga qo‘llanadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l qurilishi uchun maqsadli jamg‘armalar tashkil etilishi mumkin; davlat-xususiy sheriklik shartnomasi bo‘yicha xususiy sherikka berilgan yo‘llar davlat-xususiy sheriklik to‘g‘risidagi qonunchilik va shartnomaga muvofiq moliyalashtiriladi [[q|28-modda]]. Yo‘l egasining balansidagi yordamchi binolar qatoriga yo‘l bo‘linmalari, zavodlar, ustaxonalar, yo‘l texnikasi garajlari, omborlar va qo‘riqlanadigan obyektlar binolari kirishi mumkin [[q|30-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘llardan foydalanish: huquq va majburiyatlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘ldan foydalanuvchilar umumiy foydalanishdagi yo‘llarda, ko‘chalarda va foydalanish uchun ochiq xo‘jalik yo‘llarida erkin va bepul harakatlanish, yil davomida xavfsiz va qulay sharoitda yurish, yo‘l holati, vaqtinchalik cheklovlar, ruxsat etilgan tezlik, vazn va gabaritlar haqida o‘z vaqtida axborot olish hamda yo‘l nuqsonlari tufayli yetkazilgan zararni belgilangan tartibda undirish huquqiga ega. Ular yo‘lni soz holatda saqlaydigan, ruxsat etilgan vazn va gabarit me’yorlariga mos transportdan foydalanishi, atrof muhitni va ajratilgan mintaqani ifloslantirmasligi, yo‘l va inshootlarga zarar yetkazmasligi shart [[q|33-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l egalari yo‘lni lozim holatda saqlash va xavfsiz harakatni ta’minlash, ajratilgan mintaqada davlat standartlariga mos yo‘l belgilari va xavfsizlik vositalarini o‘rnatish, ish olib borilayotgan joylarni kunduz va tunda yaxshi ko‘rinadigan to‘siqlar, belgilar va ko‘rsatkichlar bilan jihozlash, yo‘nalishli transport to‘xtaydigan joylarda yo‘lovchilar chiqish-tushish maydonchalarini yaratish, dam olish joylarida avtoturargohlar qurish va yo‘l sharoiti bilan bog‘liq yo‘l-transport hodisalari sabablarini Ichki ishlar vazirligi bilan hamkorlikda doimiy o‘rganib borish majburiyatini oladi. Bu majburiyatlar ular jalb qilgan ixtisoslashtirilgan yo‘l tashkilotlariga ham tatbiq etiladi [[q|35-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llarda sun’iy notekisliklar va to‘siqlar yaratish taqiqlanadi, qonunda nazarda tutilgan hollar bundan mustasno [[q|37-modda]]. Ega roziligisiz ajratilgan mintaqada yo‘l axboroti bilan bog‘liq bo‘lmagan reklama va e’lonlar o‘rnatish, sport musobaqalari va ommaviy tadbirlar o‘tkazish, yo‘llarni muhandislik tarmoqlari bilan kesib o‘tish, tutashma va chiqish yo‘llari qurish, ko‘prik va quvurlar yaqinida daryo va kanal o‘zanlarini chuqurlashtirish taqiqlanadi [[q|38-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l egalari Ichki ishlar vazirligi va Favqulodda vaziyatlar vazirligi bilan birgalikda tabiiy ofatlar, yong‘inlar, yo‘l yoki inshootlar yuk ko‘tarish qobiliyatining yo‘qolishi hamda qurilish va ta’mirlash ishlari hollarida harakatni vaqtincha cheklashi yoki taqiqlashi mumkin. Transport vazirligi Ichki ishlar vazirligi bilan birgalikda yuk ko‘tarish qobiliyatini pasaytiradigan noqulay iqlim sharoitida asfalt-beton qoplamali yo‘llarda og‘ir yuk avtomobillari harakatini vaqtincha cheklashi mumkin. Qarorda yo‘llar yoki uchastkalar, muddat va zarur bo‘lsa ruxsat etilgan vaznlar ko‘rsatiladi [[q|39-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llardan foydalanish tartibi yo‘l turiga qarab turli organlar tomonidan belgilanadi: umumiy foydalanishdagi yo‘llar bo‘yicha — Transport vazirligi, shahar ko‘chalari bo‘yicha — mahalliy ijro organlari, xo‘jalik yo‘llari bo‘yicha — ularning egalari. Xorijiy transport vositalari O‘zbekistonning xalqaro shartnomalari va qonunchiligiga muvofiq harakatlanadi [[q|37-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Katta gabaritli va (yoki) og‘ir vaznli transport vositalarining harakati faqat maxsus vakolatli organ yoki uning tizimi beradigan maxsus ruxsatnoma bilan amalga oshiriladi. Ruxsatnomada yo‘nalish ko‘rsatiladi va u to‘lov to‘langandan keyin beriladi; yo‘nalish pullik yo‘ldan o‘tsa, operator bilan kelishiladi. To‘lov stavkalari va harakat qoidalarini Vazirlar Mahkamasi belgilaydi [[q|40-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lga zarar yetkazgan foydalanuvchilar belgilangan tartibda javob beradi va tiklash ishlari xarajatini qoplaydi; pullik yo‘l uchun to‘lovni o‘z vaqtida yoki to‘liq to‘lamaganlar Ma’muriy javobgarlik to‘g‘risidagi kodeksga muvofiq javobgar bo‘ladi va operatorga zararni qoplaydi [[q|34-modda]]. Vaqtinchalik cheklovlar tabiiy ofat yoki favqulodda vaziyat oqibatlarini bartaraf etish uchun zarur yuklarni tashishga hamda avariya va ta’mirlash ishlarida ishlatiladigan yo‘l texnikasi va materiallariga tatbiq etilmaydi [[q|39-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ish turini to‘g‘ri tasniflash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ikki tasmali III toifali yo‘lda qoplama yeyilgan, notekislik oshgan va shina bilan tishlashish pasaygan. Buyurtmachi qoplamani almashtirish va yo‘l chetlarini me’yor doirasida mustahkamlashni rejalashtirmoqda. Ta’rifga ko‘ra bu ish ta’mirlash hisoblanadi: konstruktiv elementlar almashtiriladi, dastlabki ekspluatatsion xususiyatlar tiklanadi, yer poyi esa kengaytirilmaydi [[q|3-modda]]. Agar loyihada yo‘lni to‘rt tasmaga kengaytirish va toifasini oshirish nazarda tutilsa, bu endi rekonstruksiya bo‘ladi, chunki transport-ekspluatatsion ko‘rsatkichlar, jumladan texnik toifa o‘zgaradi [[q|3-modda]]. Har ikki holatda ham loyiha hujjatlari davlat ekspertizasi va yo‘l harakati xavfsizligi auditidan o‘tkaziladi [[q|29-modda]], [[q|30-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: og‘ir yuk tashish uchun ruxsatnoma olish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tashuvchi respublika yo‘llari bo‘ylab ruxsat etilgan vazn me’yoridan og‘ir yukni olib o‘tmoqchi. Buning uchun u maxsus vakolatli organdan — Avtomobil yo‘llari qo‘mitasi yoki uning tizimidan — maxsus ruxsatnoma oladi; ruxsatnomada harakat yo‘nalishi ko‘rsatiladi va u to‘lov to‘langandan keyin beriladi [[q|40-modda]]. Agar yo‘nalish pullik yo‘ldan o‘tsa, u operator bilan kelishiladi. Muntazam tashishlar uchun belgilangan tartibda ko‘p martalik ruxsatnoma berilishi mumkin; to‘lov stavkalari va ko‘p martalik ruxsatnoma olish mumkin bo‘lgan toifalarni Vazirlar Mahkamasi belgilaydi [[q|40-modda]]. Yo‘l bo‘ylab vazn va gabarit me’yorlariga rioya etilishini Transport nazorati inspeksiyasi tekshiradi [[q|24-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Pullik avtomobil yo‘llari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Pullik yo‘lni qurish, rekonstruksiya qilish va undan foydalanish to‘g‘risidagi qarorni O‘zbekiston Respublikasi Prezidenti yoki o‘z vakolati doirasida Vazirlar Mahkamasi qabul qiladi. Qaror faqat xizmat ko‘rsatiladigan hududlar o‘rtasida lozim darajadagi va foydalanishga yaroqli bepul muqobil yo‘nalish mavjud bo‘lgandagina qabul qilinadi. Qarorda yo‘nalish, boshlanish va tugash nuqtalari, texnik tavsiflar, pullik foydalanish uzunligi va muddati hamda bepul muqobil yo‘l ko‘rsatiladi [[q|41-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "To‘lov faqat butun yo‘nalish bo‘ylab yuqori tezlikdagi harakat va yuqori darajadagi xizmat ta’minlangandagina joriy etiladi. To‘lov miqdorini operator belgilaydi va u, davlat-xususiy sheriklik shartnomasida boshqacha nazarda tutilmagan bo‘lsa, belgilangan eng yuqori stavkadan oshmasligi kerak. Bir toifadagi transport vositalari uchun to‘lov barcha foydalanuvchilarga bir xil bo‘ladi; u qat’iy, bosib o‘tilgan kilometr bo‘yicha yoki transport toifasi, sutka vaqti, hafta kuni yoki yil oyiga qarab tabaqalashtirilgan bo‘lishi mumkin [[q|46-modda]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Pullik yo‘lni tashkil etish shartlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 290\" width=\"820\" height=\"290\" font-family=\"Arial, sans-serif\"><rect width=\"820\" height=\"290\" fill=\"#fff\"/><text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Pullik yo‘l: asosiy shartlar</text><rect x=\"30\" y=\"50\" width=\"240\" height=\"70\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"150\" y=\"80\" font-size=\"14\" text-anchor=\"middle\">Bepul muqobil yo‘nalish</text><text x=\"150\" y=\"100\" font-size=\"13\" text-anchor=\"middle\">mavjud (41-modda)</text>\n<rect x=\"290\" y=\"50\" width=\"240\" height=\"70\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"410\" y=\"80\" font-size=\"14\" text-anchor=\"middle\">Yuqori tezlik va yuqori</text><text x=\"410\" y=\"100\" font-size=\"13\" text-anchor=\"middle\">xizmat darajasi (46-modda)</text>\n<rect x=\"550\" y=\"50\" width=\"240\" height=\"70\" rx=\"6\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"670\" y=\"80\" font-size=\"14\" text-anchor=\"middle\">Prezident yoki Vazirlar</text><text x=\"670\" y=\"100\" font-size=\"13\" text-anchor=\"middle\">Mahkamasi qarori (41-modda)</text>\n<line x1=\"150\" y1=\"120\" x2=\"410\" y2=\"170\" stroke=\"#333\"/><line x1=\"410\" y1=\"120\" x2=\"410\" y2=\"170\" stroke=\"#333\"/><line x1=\"670\" y1=\"120\" x2=\"410\" y2=\"170\" stroke=\"#333\"/>\n<rect x=\"290\" y=\"170\" width=\"240\" height=\"50\" rx=\"6\" fill=\"#0b3a6e\"/><text x=\"410\" y=\"200\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\">Pullik yo‘l («T»)</text>\n<text x=\"410\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Bepul muqobil yo‘ldan foydalanib bo‘lmasa — to‘lov undirish to‘xtatiladi;</text>\n<text x=\"410\" y=\"270\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">qaror holat yuzaga kelgandan keyin bir kun ichida qabul qilinadi (47-modda)</text></svg>",
+   "src": "q|41-modda, 46-modda, 47-modda",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Pullik yo‘llar davlat mulki bo‘lib, maxsus vakolatli organ tasarrufida bo‘ladi; davlat-xususiy sheriklik asosida qurilgan yoki foydalaniladigan pullik yo‘llar loyiha muddatiga xususiy sherikka egalik yoki foydalanish uchun berilishi mumkin [[q|42-modda]]. Pullik yo‘ldan foydalanish foydalanuvchi va operator o‘rtasidagi ommaviy shartnoma asosida amalga oshiriladi; shartnoma pullik yo‘lga kirish, to‘lov undirish punktida to‘lov qilish yoki yo‘l taloni sotib olish orqali tuziladi [[q|45-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "To‘lovdan ozod qilinadiganlar qatoriga yo‘l harakati xavfsizligi, yong‘in va qutqaruv xizmatlari, tez va shoshilinch tibbiy yordam, davlat transport nazorati organining maxsus transport vositalari, Qurolli Kuchlar tarkibidagi vazirlik va idoralarning maxsus transport vositalari va ularni kuzatib boruvchi transport, shuningdek favqulodda holat, tabiiy va texnogen favqulodda vaziyatlar yoki urush davrida barcha transport vositalari kiradi. Bepul muqobil yo‘nalishdan foydalanib bo‘lmasa, to‘lov undirish shu holatlar bartaraf etilguncha to‘xtatiladi; qaror holat yuzaga kelgandan keyin bir kun ichida qabul qilinadi [[q|47-modda]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Davlat-xususiy sheriklik asosidagi pullik yo‘l shartnomasida tomonlarning xarajat majburiyatlari, o‘tkazuvchanlik va ishlash rejimi talablari, to‘lovni belgilash va o‘zgartirish tartibi, to‘lov punktlarida yo‘lning boshlanishi, uzunligi, to‘lov miqdori va bepul muqobil yo‘nalishlar haqida axborot joylashtirish majburiyati hamda shartnoma muddati tugagach yo‘lni davlat sherigiga topshirish tartibi nazarda tutilishi shart [[q|44-modda]]. Operator shartnoma tuzishdan oldin foydalanuvchiga xizmatlar, to‘lov miqdori va shakllari, yo‘l sxemasi, bepul o‘tish huquqiga ega shaxslar ro‘yxati va favqulodda xizmatlar aloqa ma’lumotlarini davlat tilida taqdim etishi kerak [[q|45-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Pullik yo‘ldan foydalanish qarorda belgilangan muddat tugaganda yoki davlat-xususiy sheriklik shartnomasida nazarda tutilgan hollarda tugatiladi. Agar yo‘lning sifati va holati yuqori tezlikda xavfsiz foydalanish imkonini bermaydigan darajada yomonlashsa, ega foydalanishni qisman cheklashi yoki to‘xtatishi shart [[q|48-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: pullik yo‘l to‘g‘risidagi qaror loyihasini tekshirish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Viloyat hokimligi mavjud yo‘lga parallel yangi tezyurar yo‘lni pullik qilib qurishni taklif etmoqda deylik. Qonun bo‘yicha taklifni Vazirlar Mahkamasiga kiritish mumkin [[q|26-modda]]. Qaror loyihasi tekshirilganda quyidagilar aniqlanadi: hududlar o‘rtasida foydalanishga yaroqli bepul muqobil yo‘l bormi; qarorda yo‘nalish, boshlanish va tugash nuqtalari, texnik tavsiflar, pullik foydalanish uzunligi va muddati hamda bepul muqobil yo‘l ko‘rsatilganmi; davlat-xususiy sheriklik loyihasi bo‘lsa, konsepsiya, texnik-iqtisodiy asoslash va loyiha oldi hujjatlari tasdiqlanganmi [[q|41-modda]]. Shuningdek butun yo‘nalish bo‘ylab yuqori tezlikdagi harakat va yuqori xizmat darajasi ta’minlanishi kerak, aks holda to‘lov joriy etilmaydi [[q|46-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Pullik yo‘llar loyihalari shakliga qarab investorlar, xalqaro moliya institutlari, davlat-xususiy sheriklik mablag‘lari va qonun bilan taqiqlanmagan boshqa manbalar hisobidan moliyalashtiriladi [[q|43-modda]]. Ommaviy shartnoma tuzishda operator bir foydalanuvchiga boshqalarga nisbatan ustunlik berishi mumkin emas [[q|45-modda]]. Pullik yo‘lda foydalanuvchi operator belgilagan harakat tartibi va tezlik rejimiga rioya qilishi, to‘lovni tasdiqlangan stavkalar bo‘yicha o‘z vaqtida va to‘liq to‘lashi, avtomatik elektron to‘lov jihozi yoki yo‘l taloni bo‘lmasa, faqat to‘lov undirish punktlari orqali harakatlanishi shart [[q|33-modda]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qonunda sanab o‘tilganlardan tashqari boshqa toifalar ham qonun bilan pullik yo‘ldan bepul o‘tishga ozod qilinishi mumkin, biroq bu davlat-xususiy sheriklik asosida tashkil etilgan yoki foydalaniladigan yo‘llarga tatbiq etilmaydi; bunday yo‘llarda boshqa foydalanuvchilarga bepul o‘tish berish, shartnomada boshqacha nazarda tutilmagan bo‘lsa, xususiy sherikning roziligini talab qiladi. Operator bepul o‘tish huquqiga ega transport vositalarining to‘lov punktlaridan o‘tishini ta’minlashi shart [[q|47-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yakuniy qoidalar va kuchga kirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l sohasidagi nizolar belgilangan tartibda hal etiladi, qonunchilikni buzganlik uchun aybdor shaxslar belgilangan tartibda javobgar bo‘ladi [[q|49-modda]], [[q|50-modda]]. Qonun rasmiy e’lon qilingan kundan kuchga kiradi; pullik yo‘llarga oid 6-bob (41–48-moddalar) esa rasmiy e’lon qilinganidan uch oy o‘tgach kuchga kiradi [[q|55-modda]]. Vazirlar Mahkamasi rasmiy e’lon qilingandan keyin uch oy ichida pullik yo‘llarda harakat va xizmat ko‘rsatish qoidalarini hamda to‘lovni hisoblash metodikasini qabul qilishi kerak [[q|54-modda]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Kuchini yo‘qotgan hujjatlar",
+   "head": [
+    "Hujjat",
+    "Kuchini yo‘qotgan qism"
+   ],
+   "rows": [
+    [
+     "2007-yil 2-oktabrdagi O‘RQ-117-son «Avtomobil yo‘llari to‘g‘risida»gi Qonun",
+     "to‘liq"
+    ],
+    [
+     "2014-yil 11-dekabrdagi O‘RQ-381-son Qonun",
+     "20-modda"
+    ],
+    [
+     "2018-yil 23-iyuldagi O‘RQ-486-son Qonun",
+     "25-modda"
+    ],
+    [
+     "2021-yil 21-apreldagi O‘RQ-683-son Qonun",
+     "185-modda"
+    ],
+    [
+     "2023-yil 23-oktabrdagi O‘RQ-871-son Qonun",
+     "7-modda"
+    ],
+    [
+     "2025-yil 23-yanvardagi O‘RQ-1021-son Qonun",
+     "4-modda"
+    ]
+   ],
+   "src": "q|52-modda",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qonun Soliq kodeksiga ham o‘zgartish kiritdi: tegishli moddalarda umumiy foydalanishdagi avtomobil yo‘llari qatoriga pullik avtomobil yo‘llari ham qo‘shib ko‘rsatildi [[q|51-modda]]. Transport vazirligi va boshqa manfaatdor organlar Qonun ijrosini ta’minlashi va uning mazmunini aholiga tushuntirishi kerak [[q|53-modda]]; respublika ijro organlari esa Qonunga zid normativ hujjatlarini qayta ko‘rib chiqishi va bekor qilishi lozim [[q|54-modda]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘RQ-1162-son Qonun eski 2007-yilgi qonun o‘rniga yo‘l sohasining yaxlit huquqiy asosini yaratdi. U beshta tamoyilni, yo‘llarning uch turga bo‘linishini (umumiy foydalanishdagi, ko‘chalar, xo‘jalik yo‘llari), I–V toifalarni va «A»/«M», «D», «V», «T» belgilariga asoslangan raqamlash tizimini belgilaydi [[q|4-modda]], [[q|10-modda]], [[q|14-modda]], [[q|15-modda]]. Ajratilgan mintaqaning eng kam kengligi toifaga qarab 80, 60, 40 va 25 m, yo‘l bo‘yi mintaqasi esa xalqaro va davlat yo‘llarida kamida 50 m, mahalliy yo‘llarda kamida 25 m [[q|17-modda]], [[q|18-modda]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qonun davlat organlari — Vazirlar Mahkamasi, Transport vazirligi, Avtomobil yo‘llari qo‘mitasi, Transport nazorati inspeksiyasi va mahalliy hokimiyatlar vakolatlarini aniq ajratadi, loyihalar uchun davlat ekspertizasi va yo‘l harakati xavfsizligi auditini majburiy qiladi, foydalanuvchilar va yo‘l egalarining huquq va majburiyatlarini belgilaydi [[q|20-modda]], [[q|29-modda]], [[q|33-modda]], [[q|35-modda]]. Pullik yo‘llar faqat bepul muqobil yo‘nalish mavjud bo‘lganda va yuqori xizmat darajasi ta’minlanganda tashkil etiladi [[q|41-modda]], [[q|46-modda]]. Yo‘l sohasi mutaxassisi o‘z ishida Qonunni texnik normalar — ShNQ va standartlar bilan birga qo‘llashi lozim.",
+   "k": 1
+  }
+ ]
+}

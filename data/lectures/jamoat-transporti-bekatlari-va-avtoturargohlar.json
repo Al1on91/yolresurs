@@ -1,0 +1,923 @@
+{
+ "id": "jamoat-transporti-bekatlari-va-avtoturargohlar",
+ "title": "Shaharlarda jamoat transporti bekatlari, avtobus yo‘laklari va ko‘cha chetidagi avtoturargohlarni loyihalash",
+ "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+ "date": "2026-12-05",
+ "checked": "2026-12-05",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "avtobus bekati",
+  "avtobus yo‘lagi",
+  "cho‘ntakli bekat",
+  "chapga burilish yo‘lagi",
+  "kesishma",
+  "qisqa muddatli avtoturargoh",
+  "ShNQ 2.07.06-24"
+ ],
+ "src": {
+  "a": {
+   "s": "ShNQ 2.07.06-24 (3-qism)",
+   "t": "ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari. Harakat xavfsizligi» 3-qism (Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 27-dekabrdagi 01/2-86-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7327695",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chasida jamoat transporti va yengil avtomobillar bir xil qatnov qismidan foydalanadi. Avtobus bekatga kirib-chiqayotganda, haydovchi chapga burilish uchun to‘xtab turganda yoki avtomobil ko‘cha chetida to‘xtash joyi qidirayotganda harakat oqimi sekinlashadi, to‘siqlar paydo bo‘ladi va baxtsiz hodisa xavfi ortadi. Shu sababli bekatlar, avtobus yo‘laklari, kesishmalar va qisqa muddatli avtoturargohlar ko‘chaning tasodifiy qo‘shimchalari emas, balki loyihaning puxta hisoblanadigan elementlaridir.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekistonda bu masalalar **ShNQ 2.07.06-24 «Shahar ko‘cha-yo‘llari. Harakat xavfsizligi» 3-qism** shaharsozlik normalari va qoidalari bilan tartibga solinadi. Hujjat Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 27-dekabrdagi 01/2-86-son buyrug‘i bilan tasdiqlangan. Me’yor shahar ko‘chalarida avtobus yo‘laklari, avtobus bekatlari, qatnov qismining tashqi chetidagi qisqa muddatli avtoturargohlar hamda kesishma va tutashmalarni loyihalashda geometrik parametrlar va harakat xavfsizligi talablarini belgilaydi. Metro, tramvay va trolleybus yo‘laklari hamda ularning bekatlariga u tatbiq etilmaydi [[a|qo‘llanish sohasi]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga avtobus bekatining turini tanlash va uning o‘lchamlarini belgilash, avtobus yo‘lagining joylashuvi va kengligini asoslash, kesishmada chapga burilish yo‘lagi zarurligini baholash hamda ko‘cha chetida qisqa muddatli avtoturargoh joylashtirish mumkinligini va uning o‘lchamlarini me’yor asosida aniqlash ko‘nikmasini berishdir. Barcha raqamli qiymatlar me’yorning tegishli bandi yoki ilovasi ko‘rsatilgan holda keltiriladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Hujjat oltita bobdan iborat: havola qilingan me’yorlar, atamalar, avtobus bekatlari, avtobus yo‘laklari, kesishma va tutashmalar, harakat xavfsizligi va uni tashkil etish. Unga to‘qqizta ilova biriktirilgan: bekatlarning namunaviy sxemalari, avtobus yo‘laklarini joylashtirish usullari va kengliklari, himoyalangan chapga burilish yo‘lagi sxemasi hamda qisqa muddatli avtoturargohlarning qo‘llanishi, o‘lchamlari va rejalashtirish namunasi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yor yangi ko‘chani loyihalashda ham, mavjud ko‘chani rekonstruksiya qilishda ham birdek kerak bo‘ladi. Masalan, ko‘cha chetidagi avtoturargohlar jadvalida qurilish va rekonstruksiya holatlari alohida ko‘rsatilgan [[a|53-band, 7-ilova]]. Shuning uchun loyihachi avval qaysi holat bilan ishlayotganini aniqlab olishi lozim.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Me’yoriy asos va asosiy atamalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.06-24 ning 3-qismi boshqa amaldagi me’yorlar bilan birga qo‘llanadi. Hujjatning birinchi bobida havola qilingan hujjatlar quyidagilardir [[a|1-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "ShNQ 2.07.01-23 — aholi punktlari hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish;",
+    "ShNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»;",
+    "ShNQ 2.04.18-22 — shahar va qishloq aholi punktlarini tashqi yoritish;",
+    "ShNQ 2.10.01-23 — maydonli va chiziqli inshootlar uchun yer uchastkalari o‘lchamlarini aniqlash;",
+    "ShNQ 2.04.03-24 — oqova suvlarni chiqarish, tashqi tarmoqlar va inshootlar;",
+    "ShNQ 2.07.02-22 — qurilish obyektlarini nogironligi bo‘lgan shaxslar va keksalar ehtiyojini hisobga olgan holda loyihalash;",
+    "GOST 23457-86 — yo‘l belgilari, chiziqlari, svetoforlar, yo‘l to‘siqlari va yo‘naltiruvchi qurilmalarni qo‘llash qoidalari."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bu ro‘yxatdan ko‘rinib turibdiki, 3-qism ko‘p masalalarda o‘zi raqam bermaydi, balki boshqa me’yorga yo‘naltiradi. Masalan, bekatlar orasidagi masofa, eng yaqin bekatgacha piyoda yurish masofasi, yoritish va suv qochirish talablari tegishli hujjatlardan olinadi. Ma’ruzada bunday hollarda faqat qaysi me’yorga murojaat qilinishi ko‘rsatiladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "k": 3,
+   "x": "Me’yorni tasdiqlagan buyruq Favqulodda vaziyatlar vazirligi, Transport vazirligi, Ichki ishlar vazirligi hamda Sog‘liqni saqlash vazirligi huzuridagi Sanitariya-epidemiologik osoyishtalik va jamoat salomatligi qo‘mitasi bilan kelishilgan va rasmiy e’lon qilingan kundan kuchga kiradi [[a|buyruq, 2–3-bandlar]]. Kelishuvchi idoralar tarkibi hujjatning mazmunini aks ettiradi: unda transport tizimi, harakat xavfsizligi, favqulodda xizmatlar harakati va aholi salomatligi masalalari birlashgan. Masalan, maxsus xizmat avtomobillarining avtobus yo‘laklaridan foydalanishi haqidagi qoida [[a|27-band]] shu idoralar manfaatlari bilan bevosita bog‘liq."
+  },
+  {
+   "t": "p",
+   "x": "Me’yorda to‘rtta asosiy atama ta’riflangan [[a|2-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**avtobus bekati** — muntazam yo‘nalishdagi transport vositalari to‘xtashi, yo‘lovchilar chiqishi-tushishi va kutishi uchun jihozlangan, yo‘lning chetida yoki o‘rtasida joylashgan joy;",
+    "**avtobus yo‘lagi** — jamoat transporti uchun ajratilgan harakat tasmasi;",
+    "**kesishma** — ikki avtomobil yo‘li kesishadigan, ikkala yo‘l ham uzilmaydigan transport tuguni;",
+    "**qatnov qismi tashqi chetidagi avtoturargoh** — qatnov qismining tashqi chetida faqat yengil avtomobillarning qisqa muddatli to‘xtab turishi uchun ajratilgan maydon."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ta’riflardagi ikki jihatga e’tibor qaratish kerak. Birinchidan, avtobus yo‘lagi faqat jamoat transporti uchun mo‘ljallangan; boshqa avtomobillar unda harakatlana olmasligi loyihada hisobga olinadi [[a|26-band]]. Ikkinchidan, ko‘cha chetidagi avtoturargoh faqat yengil avtomobillar uchun va faqat qisqa muddatli to‘xtab turish uchun mo‘ljallanadi [[a|2-band]], [[a|49-band]]. Yuk avtomobillari yoki uzoq muddatli saqlash uchun bunday joylar loyihalanmaydi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "ShNQ 2.07.06-24 3-qismining tuzilishi",
+   "head": [
+    "Bob",
+    "Mazmuni",
+    "Bandlar"
+   ],
+   "rows": [
+    [
+     "1",
+     "Havola qilingan me’yoriy hujjatlar",
+     "1"
+    ],
+    [
+     "2",
+     "Atamalar va ta’riflar",
+     "2"
+    ],
+    [
+     "3",
+     "Avtobus bekatlari",
+     "3–23"
+    ],
+    [
+     "4",
+     "Avtobus yo‘laklari",
+     "24–35"
+    ],
+    [
+     "5",
+     "Kesishma va tutashmalar",
+     "36–45"
+    ],
+    [
+     "6",
+     "Harakat xavfsizligi va uni tashkil etish",
+     "46–55"
+    ]
+   ],
+   "src": "a|1-band",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Avtobus bekatlarining turlari va joylashuvi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalarida avtobus bekatlari to‘rt xil joylashuvda loyihalanadi [[a|3-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ol",
+   "x": [
+    "qatnov qismining yon tomonidagi cho‘ntakda (karmanda);",
+    "qatnov qismiga parallel, cho‘ntaksiz;",
+    "kesishma atrofida — to‘xtash chizig‘idan oldin yoki kesishmadan keyin;",
+    "yo‘l bo‘ylab qatnov qismining o‘rtasida."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Turni tanlashda yo‘lovchi almashinuvi hajmi hal qiluvchi ahamiyatga ega. Transport uzellarida yo‘lovchi almashinuvi katta bo‘lgan joylarda bekatlar hududdagi bo‘sh yer hisobga olingan holda yon cho‘ntaklarda loyihalanadi [[a|4-band]]. Cho‘ntakli bekatning afzalligi shundaki, avtobus yo‘lovchilarni olayotganda asosiy oqimga to‘siq bo‘lmaydi; uning kamchiligi — qo‘shimcha yer talab qiladi.",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Cho‘ntakli bekat",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Cho‘ntakli bekatda maydoncha (pavilon) uzunligi eng uzun avtobus uzunligidan kelib chiqib tanlanadi [[a|5-band]]. Cho‘ntak uzunligi 20 m dan 40 m gacha bo‘lishi mumkin. Bir vaqtda kelgan avtobuslarga maydoncha yetmasa, uzunlik 60 m gacha uzaytiriladi va ikki yoki uch qatorli maydoncha loyihalanadi [[a|6-band]]. Cho‘ntakka kirish va undan chiqish tasmasining uzunligi 20 m bo‘lishi kerak [[a|7-band]]. Bekatning namunaviy sxemasi 1-ilovada berilgan [[a|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Cho‘ntakli avtobus bekatining bo‘ylama elementlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Cho‘ntakli avtobus bekati (sxematik, masshtabsiz)</text>\n<rect x=\"20\" y=\"170\" width=\"780\" height=\"70\" fill=\"#d7dee7\"/>\n<text x=\"410\" y=\"212\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f1c2d\">Qatnov qismi — asosiy oqim →</text>\n<polygon points=\"160,170 260,120 560,120 660,170\" fill=\"#e8edf3\" stroke=\"#5a6b80\" stroke-width=\"1.5\"/>\n<rect x=\"260\" y=\"92\" width=\"300\" height=\"28\" fill=\"#cfe9d9\" stroke=\"#2f7d4f\"/>\n<text x=\"410\" y=\"111\" font-size=\"14\" text-anchor=\"middle\" fill=\"#14532d\">Bekat maydonchasi (pavilon)</text>\n<line x1=\"160\" y1=\"262\" x2=\"260\" y2=\"262\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"210\" y=\"284\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b45309\">kirish 20 m</text>\n<line x1=\"260\" y1=\"262\" x2=\"560\" y2=\"262\" stroke=\"#0b3a6e\" stroke-width=\"2\"/><text x=\"410\" y=\"284\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0b3a6e\">cho‘ntak 20–40 m (60 m gacha)</text>\n<line x1=\"560\" y1=\"262\" x2=\"660\" y2=\"262\" stroke=\"#b45309\" stroke-width=\"2\"/><text x=\"610\" y=\"284\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b45309\">chiqish 20 m</text>\n<line x1=\"160\" y1=\"255\" x2=\"160\" y2=\"269\" stroke=\"#333\"/><line x1=\"260\" y1=\"255\" x2=\"260\" y2=\"269\" stroke=\"#333\"/><line x1=\"560\" y1=\"255\" x2=\"560\" y2=\"269\" stroke=\"#333\"/><line x1=\"660\" y1=\"255\" x2=\"660\" y2=\"269\" stroke=\"#333\"/>\n<text x=\"410\" y=\"60\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Maydoncha uzunligi eng uzun avtobus bo‘yicha tanlanadi</text>\n</svg>",
+   "src": "a|6-band, 7-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: cho‘ntakli bekatning umumiy uzunligi",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lovchi almashinuvi katta bo‘lgan transport uzelida bir vaqtda bir necha avtobus to‘planadi va 40 m li cho‘ntak yetmaydi. Me’yor bu holda cho‘ntakni 60 m gacha uzaytirishga ruxsat beradi [[a|6-band]]. Unga kirish va chiqish tasmalarining har biri 20 m dan qo‘shiladi [[a|7-band]]. Natijada bekat egallaydigan ko‘cha uzunligi 20 + 60 + 20 = 100 m ni tashkil etadi. Agar shu uchastkada to‘g‘ri yo‘l bo‘lagi yoki bo‘sh yer yetarli bo‘lmasa, loyihachi bekatni boshqa joyga ko‘chirish yoki uning turini o‘zgartirish masalasini ko‘rib chiqadi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Cho‘ntaksiz (parallel) bekat",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi chetida cho‘ntaksiz joylashgan bekat maydonchasining uzunligi 20 m dan 60 m gacha bo‘ladi [[a|9-band]]. Bunday bekatlarda tashqi chetdagi tasma qoplamasiga avtobus harakati chiziqlari yoki belgilari qo‘yiladi [[a|10-band]]. Muhim cheklov: to‘xtash va chiqish maydonchalarini ko‘chaning qatnov qismini toraytirish hisobiga qurish mumkin emas [[a|11-band]]. Parallel bekatlar 2-ilovaga muvofiq loyihalanadi [[a|12-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Cho‘ntaksiz bekat yer tejaydi, lekin avtobus to‘xtab turganda chetki tasma band bo‘ladi. Shu sababli bunday bekat odatda yo‘lovchi oqimi o‘rtacha bo‘lgan joylarga mos keladi, katta transport uzellarida esa 4-bandga ko‘ra cho‘ntakli yechim afzal ko‘riladi [[a|4-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Kesishma yaqinidagi bekat",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishmadan keyin joylashadigan bekatgacha bo‘lgan masofa ShNQ 2.07.01-23 bo‘yicha olinadi. Agar shu masofa bekatni kesishmaning to‘xtash chizig‘idan oldin joylashtirishga olib kelsa, harakat xavfsizligi uchun kamida 70 m qabul qilinadi [[a|13-band]]. Bu talab avtobus kesishma oldida to‘xtab, svetofor oldidagi navbat bilan aralashib ketmasligi va boshqa haydovchilarning ko‘rinishini to‘smasligi uchun qo‘yilgan.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtobus bekatlari turlari bo‘yicha asosiy o‘lchamlar",
+   "head": [
+    "Bekat turi",
+    "Me’yoriy talab",
+    "Manba"
+   ],
+   "rows": [
+    [
+     "Cho‘ntakli",
+     "cho‘ntak uzunligi 20–40 m, zarurat bo‘lsa 60 m gacha; kirish va chiqish tasmasi 20 m",
+     "6-, 7-band"
+    ],
+    [
+     "Cho‘ntaksiz (parallel)",
+     "maydoncha uzunligi 20–60 m; qatnov qismini toraytirish taqiqlanadi",
+     "9-, 11-band"
+    ],
+    [
+     "Kesishma yaqinida",
+     "masofa ShNQ 2.07.01-23 bo‘yicha; to‘xtash chizig‘idan oldin bo‘lsa — kamida 70 m",
+     "13-band"
+    ]
+   ],
+   "src": "a|6-13-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bekatlar orasidagi masofalar (avtobus, trolleybus, tezyurar avtobus, tramvay, metro va elektrlashtirilgan temir yo‘l uchun) ShNQ 2.07.01-23 ga muvofiq belgilanadi [[a|19-band]]. Yirik shaharlarning zich turar joy hududlarida eng yaqin bekatgacha piyoda yurish masofasi ham shu me’yor bo‘yicha olinadi [[a|20-band]]. Avtovokzallar, avtostansiyalar va shahar atrofi yo‘nalishlarining oxirgi bekatlari ham ShNQ 2.07.01-23 asosida loyihalanishi mumkin [[a|21-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Turli transport turlari orasida yo‘lovchi almashadigan joylarda piyodalar o‘tish joylari ShNQ 2.07.01-23 bo‘yicha, yo‘lovchilarning bir bekatdan boshqasiga o‘tishi uchun zarur vaqt hisobga olingan holda loyihalanadi [[a|14-band]]. Demak, transport uzelini loyihalashda bekatlarni alohida emas, yagona tizim sifatida, piyoda yo‘llari bilan bog‘lab ko‘rish talab etiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Bekat maydonchasi va uning jihozlanishi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtobus bekatlari yo‘lovchilar uchun ayvon (soyabon) bilan loyihalanadi [[a|15-band]]. Bekat maydonchasining yo‘lovchi chiqadigan qismi transport qatnov qismidan 20 sm baland qilib o‘rnatiladi [[a|16-band]]. Bu balandlik yo‘lovchining avtobusga chiqishini osonlashtiradi va maydonchani qatnov qismidan aniq ajratib turadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor bekatda bo‘lishi shart bo‘lgan jihozlar ro‘yxatini beradi [[a|17-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "to‘xtash joyi;",
+    "yo‘lovchi chiqishi va tushishi joyi;",
+    "maydoncha yoki usti yopiq kutish joyi;",
+    "o‘rindiq;",
+    "chiqindi qutisi;",
+    "harakatni boshqarish vositalari — yo‘l belgilari va chiziqlari;",
+    "yoritish;",
+    "piyodalar o‘tish joyi;",
+    "piyodalar yo‘lkasi;",
+    "maxsus reklama taxtalari;",
+    "axborot taxtasi."
+   ],
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Bekat maydonchasining ko‘ndalang kesimi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 280\" width=\"820\" height=\"280\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"280\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Bekat maydonchasi: qatnov qismiga nisbatan balandlik</text>\n<rect x=\"30\" y=\"200\" width=\"420\" height=\"40\" fill=\"#d7dee7\"/><text x=\"240\" y=\"226\" font-size=\"15\" text-anchor=\"middle\" fill=\"#0f1c2d\">Qatnov qismi</text>\n<rect x=\"450\" y=\"170\" width=\"340\" height=\"70\" fill=\"#cfe9d9\" stroke=\"#2f7d4f\"/><text x=\"620\" y=\"215\" font-size=\"15\" text-anchor=\"middle\" fill=\"#14532d\">Bekat maydonchasi</text>\n<rect x=\"520\" y=\"70\" width=\"230\" height=\"10\" fill=\"#94a3b8\"/><line x1=\"530\" y1=\"80\" x2=\"530\" y2=\"170\" stroke=\"#64748b\" stroke-width=\"4\"/><line x1=\"740\" y1=\"80\" x2=\"740\" y2=\"170\" stroke=\"#64748b\" stroke-width=\"4\"/>\n<text x=\"635\" y=\"62\" font-size=\"14\" text-anchor=\"middle\" fill=\"#334155\">Ayvon (soyabon)</text>\n<line x1=\"430\" y1=\"170\" x2=\"430\" y2=\"200\" stroke=\"#b45309\" stroke-width=\"2\"/><line x1=\"422\" y1=\"170\" x2=\"438\" y2=\"170\" stroke=\"#b45309\"/><line x1=\"422\" y1=\"200\" x2=\"438\" y2=\"200\" stroke=\"#b45309\"/>\n<text x=\"420\" y=\"160\" font-size=\"15\" text-anchor=\"end\" fill=\"#b45309\">20 sm</text>\n<text x=\"410\" y=\"268\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Rampalar va yo‘laklar — ShNQ 2.07.02-22 bo‘yicha</text>\n</svg>",
+   "src": "a|15-band, 16-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lovchilar chiqib-tushadigan joylarda nogironligi bo‘lgan shaxslar uchun yo‘laklar va rampalar ShNQ 2.07.02-22 ga muvofiq loyihalanadi [[a|18-band]]. Piyodalar bekatga o‘tish joylari va xavfsizlik orolchalari orqali yetib keladi [[a|22-band]]. Bekat maydoni uchun yer uchastkasi — ochiq yoki yarim yopiq maydoncha, o‘tirish joylari, axborot va chiqindi joylari — ShNQ 2.10.01-23 bo‘yicha hisoblanishi mumkin [[a|23-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jihozlar ro‘yxatini funksional guruhlarga ajratish loyihachiga qulay. Birinchi guruh — transport bilan bog‘liq elementlar: to‘xtash joyi, belgi va chiziqlar. Ikkinchi guruh — yo‘lovchining qulayligi: ayvon, o‘rindiq, axborot taxtasi, yoritish. Uchinchi guruh — piyodalar aloqasi: o‘tish joyi va piyoda yo‘lkasi. To‘rtinchi guruh — sanitariya va obodonlashtirish: chiqindi qutisi, reklama taxtalari [[a|17-band]]. Har bir guruhning yo‘qligi bekatdan foydalanish xavfsizligi yoki qulayligini pasaytiradi.",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Bekat jihozlarining funksional guruhlari",
+   "head": [
+    "Guruh",
+    "Elementlar (17-band bo‘yicha)"
+   ],
+   "rows": [
+    [
+     "Transport",
+     "to‘xtash joyi; yo‘l belgilari va chiziqlari"
+    ],
+    [
+     "Yo‘lovchi qulayligi",
+     "chiqish-tushish joyi; maydoncha yoki yopiq kutish joyi; o‘rindiq; yoritish; axborot taxtasi"
+    ],
+    [
+     "Piyodalar aloqasi",
+     "piyodalar o‘tish joyi; piyodalar yo‘lkasi"
+    ],
+    [
+     "Obodonlashtirish",
+     "chiqindi qutisi; maxsus reklama taxtalari"
+    ]
+   ],
+   "src": "a|17-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Bekatni yoritish va undagi o‘tish joyining xavfsizligi qorong‘i vaqtda ayniqsa muhim: yo‘lovchi avtobusdan tushib, ko‘chani kesib o‘tishga harakat qiladi. Me’yor yoritish va piyodalar o‘tish joyini bekatning majburiy elementi sifatida belgilaganligi shu bilan izohlanadi [[a|17-band]]. Piyodalarning bekatga faqat o‘tish joylari va xavfsizlik orolchalari orqali yetib kelishi ham qatnov qismini tartibsiz kesib o‘tishning oldini oladi [[a|22-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtobus yo‘laklari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalarida avtobus yo‘laklari uch usulda loyihalanadi [[a|24-band]]: qatnov qismi bo‘ylab alohida tasma sifatida; yo‘l o‘qi bo‘ylab qatnov qismining o‘rtasida, ikki tomonlama; qatnov qismida umumiy harakat bilan aralash holda. Qatnov qismi chetidagi va o‘rtasidagi avtobus yo‘laklari 3-ilovaga muvofiq joylashtiriladi [[a|29-band]]. Ilovada chetki yo‘laklarning bir yoki ikki tomonlama, doimiy yoki vaqtinchalik variantlari, o‘rtadagi yo‘laklarning esa bir yo‘nalishli va ikki yo‘nalishli variantlari ko‘rsatilgan [[a|29-band, 3-ilova]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi o‘rtasidagi avtobus yo‘lagiga quyidagi hollarda ruxsat beriladi [[a|25-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "shahar va tuman ahamiyatidagi magistral yo‘llarda bir yo‘nalishdagi harakat jadalligi soatiga 2500 avtomobildan oshganda;",
+    "shahar ahamiyatidagi tezyurar yo‘llarda;",
+    "harakat oqimida yuk va og‘ir tirkamali transport vositalari ko‘paygan yo‘llarda."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘rtadagi alohida avtobus yo‘lagini loyihalashda unda yengil, og‘ir va boshqa xususiy avtomobillar harakatlanmasligi hisobga olinadi [[a|26-band]]. Shu bilan birga yo‘laklar maxsus xizmat transportining foydalanishi mumkin bo‘ladigan qilib loyihalanishi mumkin: ko‘k, qizil yoki ko‘k-qizil yalt-yalt chiroqli va maxsus rang sxemasi va yozuvlari bor tez yordam va shoshilinch xizmat avtomobillari hamda yong‘in-qutqaruv avtomobillari [[a|27-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtobus yo‘laklarining barcha turlari avtobus o‘lchamlariga asoslanib loyihalanadi [[a|30-band]], harakat tasmasining o‘lchamlari esa 4-ilova bo‘yicha olinadi [[a|31-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Alohida avtobus yo‘lagi tasmasining kengligi",
+   "head": [
+    "Yo‘l toifasi",
+    "Kenglik, m"
+   ],
+   "rows": [
+    [
+     "Shahar ahamiyatidagi magistral yo‘llar va tezyurar yo‘llar",
+     "3,50 – 3,75"
+    ],
+    [
+     "Halqa yo‘llar (kesishmasiz)",
+     "3,75"
+    ],
+    [
+     "Tuman ahamiyatidagi ko‘chalar",
+     "3,25"
+    ],
+    [
+     "Mahalliy ahamiyatdagi ko‘chalar",
+     "3,25"
+    ]
+   ],
+   "src": "a|31-band, 4-ilova",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Avtobus yo‘lagi tasmasi kengligi yo‘l toifasi bo‘yicha",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Alohida avtobus yo‘lagi kengligi, m</text>\n<line x1=\"300\" y1=\"50\" x2=\"300\" y2=\"260\" stroke=\"#333\"/>\n<text x=\"290\" y=\"85\" font-size=\"14\" text-anchor=\"end\">Magistral va tezyurar</text>\n<rect x=\"300\" y=\"68\" width=\"350\" height=\"26\" fill=\"#93c5fd\"/><rect x=\"650\" y=\"68\" width=\"25\" height=\"26\" fill=\"#1d4ed8\"/><text x=\"685\" y=\"86\" font-size=\"14\">3,50–3,75</text>\n<text x=\"290\" y=\"135\" font-size=\"14\" text-anchor=\"end\">Halqa yo‘l (kesishmasiz)</text>\n<rect x=\"300\" y=\"118\" width=\"375\" height=\"26\" fill=\"#1d4ed8\"/><text x=\"685\" y=\"136\" font-size=\"14\">3,75</text>\n<text x=\"290\" y=\"185\" font-size=\"14\" text-anchor=\"end\">Tuman ahamiyatidagi</text>\n<rect x=\"300\" y=\"168\" width=\"325\" height=\"26\" fill=\"#60a5fa\"/><text x=\"635\" y=\"186\" font-size=\"14\">3,25</text>\n<text x=\"290\" y=\"235\" font-size=\"14\" text-anchor=\"end\">Mahalliy ahamiyatdagi</text>\n<rect x=\"300\" y=\"218\" width=\"325\" height=\"26\" fill=\"#60a5fa\"/><text x=\"635\" y=\"236\" font-size=\"14\">3,25</text>\n<text x=\"410\" y=\"285\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Ustun uzunligi kenglikka mutanosib (1 m = 100 px)</text>\n</svg>",
+   "src": "a|31-band, 4-ilova",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtobus yo‘laklaridan tashqi suv yopiq drenaj orqali ShNQ 2.04.03-24 bo‘yicha qochiriladi [[a|28-band]], tashqi yoritgichlar ShNQ 2.04.18-22 bo‘yicha o‘rnatiladi [[a|32-band]]. O‘rtadagi alohida avtobus yo‘lagida bekatlar orasidagi masofa ShNQ 2.07.01-23 bo‘yicha olinadi [[a|33-band]]. Qatnov qismi o‘rtasidagi bekatlar uchun piyodalar o‘tish joylari — yer usti yoki yer osti piyoda yo‘laklari — albatta rejalashtiriladi [[a|34-band]]. Alohida avtobus yo‘laklarining namunaviy sxemalari 5-ilovada berilgan [[a|35-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "O‘rtadagi avtobus yo‘lagining asosiy afzalligi — avtobus ko‘cha chetidagi to‘xtab turgan avtomobillar, burilayotgan transport va kirish-chiqish joylari ta’siridan xoli bo‘ladi. Ammo bunda yo‘lovchi bekatga qatnov qismini kesib o‘tib yetadi. Shuning uchun me’yor o‘rtadagi bekatlar uchun piyodalar o‘tish joylarini majburiy qilib qo‘yadi [[a|34-band]]. Loyihachi o‘rtadagi yo‘lak variantini tanlaganda o‘tish joylari uchun joy borligini oldindan tekshirishi kerak.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: avtobus yo‘lagini joylashtirish shartini tekshirish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shahar ahamiyatidagi magistral ko‘chada tig‘iz soatda bir yo‘nalishdagi jadallik soatiga 2800 avtomobil deb o‘lchangan bo‘lsin. Bu qiymat 25-banddagi soatiga 2500 avtomobillik chegaradan katta, demak qatnov qismi o‘rtasida avtobus yo‘lagini loyihalash mumkin [[a|25-band]]. Tasma kengligi magistral yo‘l uchun 3,50–3,75 m oralig‘ida olinadi [[a|31-band, 4-ilova]]. Ikki yo‘nalishli o‘rtadagi yo‘lak uchun ikki tasma kerak bo‘ladi, ya’ni kamida 2 × 3,50 = 7,0 m. Bundan tashqari bekatlar va piyodalar o‘tish joylari uchun joy rejalashtiriladi [[a|34-band]]. Agar jadallik soatiga 2000 avtomobil bo‘lganida, o‘rtadagi yo‘lak uchun 25-banddagi jadallik sharti bajarilmagan bo‘lardi va boshqa shartlar (tezyurar yo‘l yoki og‘ir transport ulushining ortishi) tekshiriladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Vaqtinchalik avtobus yo‘lagi — 3-ilovada keltirilgan variantlardan biri bo‘lib, tasma faqat ma’lum vaqtda jamoat transportiga ajratiladi [[a|29-band, 3-ilova]]. Bunday yechim tig‘iz soatlarda avtobuslar ustuvorligini ta’minlab, qolgan vaqtda tasmadan umumiy harakat uchun foydalanish imkonini beradi. Vaqtga bog‘liq rejim yo‘l belgilari va chiziqlar orqali GOST 23457-86 ga muvofiq ko‘rsatiladi [[a|48-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtobus yo‘lagini loyihalash ketma-ketligini quyidagicha tasavvur qilish mumkin: avval ko‘cha toifasi va jadallik aniqlanadi; keyin 24- va 25-bandlar bo‘yicha joylashuv usuli tanlanadi; so‘ng 4-ilova bo‘yicha tasma kengligi belgilanadi; oxirida bekatlar, o‘tish joylari, suv qochirish va yoritish masalalari tegishli me’yorlar bilan bog‘lanadi [[a|24-band]], [[a|25-band]], [[a|31-band]], [[a|28-band]], [[a|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "k": 3,
+   "x": "Uchinchi usul — avtobuslarning umumiy oqim bilan aralash harakati [[a|24-band]] — eng sodda yechim bo‘lib, alohida tasma talab qilmaydi. Biroq bunda avtobus tirbandlikdan himoyalanmaydi va jadvalga rioya qilish qiyinlashadi. Shuning uchun aralash harakat odatda jadallik past bo‘lgan ko‘chalarda qoladi, magistral va tezyurar yo‘llarda esa 25-bandda ko‘rsatilgan sharoitlarda alohida yo‘lak masalasi ko‘riladi [[a|25-band]]. Barcha holatlarda yo‘lak o‘lchamlari avtobus gabaritidan kelib chiqib tanlanadi [[a|30-band]]."
+  },
+  {
+   "t": "h2",
+   "x": "Kesishma va tutashmalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishma va tutashmalar kesishuvchi va tutashuvchi yo‘llarning to‘g‘ri uchastkalarida va foydalanilmaydigan yerlarda joylashtiriladi [[a|36-band]]. Kesishmaga yaqinlashishda ko‘rish masofasi uzunligidagi bo‘ylama qiyalik ShNQ 2.05.02-23 bo‘yicha loyihalanadi [[a|37-band]]. Temir yo‘llarning ko‘chalar, yo‘llar va elektr jamoat transporti yo‘nalishlari bilan bir sathda kesishuvi ShNQ 2.05.02-23 va ShNQ 2.05.09-22 ga muvofiq bo‘ladi [[a|39-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bir sathdagi kesishma yoki tutashmaning yechimi kutilayotgan umumiy harakat jadalligiga bog‘liq [[a|40-band]]:",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Bir sathdagi kesishmalar yechimini tanlash",
+   "head": [
+    "Kutilayotgan umumiy jadallik, avt/soat",
+    "Yechim"
+   ],
+   "rows": [
+    [
+     "2000 dan kam",
+     "oddiy bir sathdagi kesishma va tutashma"
+    ],
+    [
+     "2000 – 8000",
+     "harakatni tashkil etish sxemalari, xavfsizlik orolchalari va zonalari bilan loyihalanadi"
+    ]
+   ],
+   "src": "a|40-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Turli sathdagi kesishma va tutashmalar (transport yechimlari) shahar ko‘chalarida asosan quyidagi hollarda qo‘llanadi [[a|38-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ol",
+   "x": [
+    "shahar ahamiyatidagi magistral yo‘llarning kollektor yo‘llar, tuman va mahalliy ahamiyatdagi yo‘llar, sanoat hududi yo‘llari va kesishmasiz halqa yo‘llar bilan kesishuvida;",
+    "kollektor yo‘llarning tuman va mahalliy ahamiyatdagi yo‘llar hamda jamoat va savdo hududi yo‘llari bilan kesishuvida;",
+    "tuman ahamiyatidagi yo‘llarning mahalliy ahamiyatdagi yo‘llar, mahalla ichki yo‘llari, turar joy hududi (mikrorayon, daha) yo‘llari va jamoat-savdo hududi yo‘llari bilan kesishuvida."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shaharlarda kesishmalar ixchamlashtirilgan «romb» shaklida loyihalanishi mumkin [[a|38-band]]. Bu shakl shahar sharoitida yer tanqisligini hisobga oladi: ulanish rampalari asosiy yo‘lga yaqin joylashadi va tugun egallaydigan maydon kamayadi.",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Kesishma yechimini jadallik bo‘yicha tanlash",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 220\" width=\"820\" height=\"220\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"220\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Bir sathdagi kesishma: umumiy jadallik, avt/soat</text>\n<rect x=\"60\" y=\"70\" width=\"240\" height=\"60\" fill=\"#dcfce7\" stroke=\"#16a34a\"/><text x=\"180\" y=\"98\" font-size=\"14\" text-anchor=\"middle\">&lt; 2000</text><text x=\"180\" y=\"118\" font-size=\"13\" text-anchor=\"middle\">oddiy bir sathli yechim</text>\n<rect x=\"300\" y=\"70\" width=\"460\" height=\"60\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"530\" y=\"98\" font-size=\"14\" text-anchor=\"middle\">2000 – 8000</text><text x=\"530\" y=\"118\" font-size=\"13\" text-anchor=\"middle\">harakat sxemalari, xavfsizlik orolchalari va zonalari</text>\n<line x1=\"60\" y1=\"160\" x2=\"760\" y2=\"160\" stroke=\"#333\" stroke-width=\"1.5\"/>\n<line x1=\"300\" y1=\"152\" x2=\"300\" y2=\"168\" stroke=\"#333\"/><text x=\"300\" y=\"186\" font-size=\"14\" text-anchor=\"middle\">2000</text>\n<line x1=\"760\" y1=\"152\" x2=\"760\" y2=\"168\" stroke=\"#333\"/><text x=\"760\" y=\"186\" font-size=\"14\" text-anchor=\"middle\">8000</text>\n<text x=\"410\" y=\"210\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Turli sathli yechim — yo‘l toifalari juftligiga qarab (38-band)</text>\n</svg>",
+   "src": "a|40-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "38-banddagi ro‘yxat yo‘llar ierarxiyasiga asoslangan: turli sathli yechim asosan toifasi bir-biridan farq qiladigan yo‘llar kesishganda nazarda tutiladi — yuqori toifali yo‘lning uzluksiz oqimini saqlash uchun past toifali yo‘l uning ustidan yoki ostidan o‘tkaziladi [[a|38-band]]. 40-banddagi jadallik chegaralari esa bir sathli kesishmaning murakkablik darajasini belgilaydi [[a|40-band]]. Loyihachi ikki mezonni birga qo‘llaydi: avval yo‘llar toifasi bo‘yicha turli sathli yechim nazarda tutilganmi, yo‘qmi aniqlanadi, keyin bir sathli variant uchun jadallik tekshiriladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishmani to‘g‘ri uchastkada joylashtirish talabi [[a|36-band]] ko‘rinish bilan bevosita bog‘liq: egri uchastkada yoki bo‘ylama profilning qavariq qismida haydovchi kesishuvchi yo‘ldan kelayotgan transportni kech ko‘radi. Shu sababli kesishmaga yaqinlashishda qiyalik ShNQ 2.05.02-23 talablari bo‘yicha tekshiriladi [[a|37-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "k": 3,
+   "x": "Shahar ichidagi temir yo‘l kesishmalari alohida e’tibor talab qiladi. 3-qism bu masalani mustaqil hal qilmaydi: temir yo‘lning ko‘chalar, yo‘llar va elektr jamoat transporti yo‘nalishlari bilan bir sathdagi kesishuvi ShNQ 2.05.02-23 va ShNQ 2.05.09-22 bo‘yicha loyihalanadi [[a|39-band]]. Shu tariqa loyihachi bir tugunda bir necha me’yorni birga qo‘llashiga to‘g‘ri keladi, va ularning har biri o‘z bandiga havola bilan asoslanadi."
+  },
+  {
+   "t": "h2",
+   "x": "Himoyalangan chapga burilish yo‘lagi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalarida 1 soat ichida chapga buriluvchi transport umumiy oqimning 20–30 foizidan oshsa, bir sathli kesishmada chapga burilish harakatini alohida tasmada (cho‘ntakda) tashkil etish mumkin [[a|41-band]]. Chapga burilish uchun to‘xtab turgan avtomobil to‘g‘riga ketayotgan oqimni to‘sib qo‘ymasligi bu yechimning asosiy maqsadidir.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bir sathli kesishmada ajratilgan chapga burilish yo‘lagining boshlanish nuqtasi kesishmadan 70 m oldin rejalashtiriladi. Buning imkoni bo‘lmasa, texnik-iqtisodiy asoslash bilan bu masofa 20 m gacha qisqartirilishi mumkin [[a|42-band]]. Ajratilgan chapga burilish yo‘lagi quyidagilar bilan ta’minlanadi [[a|43-band]]: chapga burilish yo‘l belgilari; qarama-qarshi yo‘nalish tasmalaridan ajratuvchi maydon (yashil tasma); kesishmadan to‘g‘riga o‘tish yo‘l belgilari; alohida chapga burilish chizig‘i. Namunaviy sxema 6-ilovada berilgan [[a|45-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Himoyalangan chapga burilish yo‘lagi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Ajratilgan chapga burilish yo‘lagi (sxematik)</text>\n<rect x=\"20\" y=\"70\" width=\"640\" height=\"150\" fill=\"#d7dee7\"/>\n<rect x=\"660\" y=\"40\" width=\"140\" height=\"230\" fill=\"#e5e7eb\"/><text x=\"730\" y=\"160\" font-size=\"14\" text-anchor=\"middle\">Kesishma</text>\n<rect x=\"20\" y=\"70\" width=\"640\" height=\"45\" fill=\"#cbd5e1\"/><text x=\"160\" y=\"98\" font-size=\"13\" text-anchor=\"middle\">← qarama-qarshi yo‘nalish</text>\n<polygon points=\"20,115 380,115 560,115 660,115 660,125 560,125 380,135 20,135\" fill=\"#86efac\"/>\n<text x=\"200\" y=\"130\" font-size=\"12\" text-anchor=\"middle\" fill=\"#14532d\">ajratuvchi yashil tasma</text>\n<rect x=\"420\" y=\"135\" width=\"240\" height=\"38\" fill=\"#fde68a\"/><text x=\"540\" y=\"159\" font-size=\"13\" text-anchor=\"middle\">chapga burilish tasmasi ↰</text>\n<text x=\"200\" y=\"185\" font-size=\"13\" text-anchor=\"middle\">to‘g‘riga harakat →</text>\n<line x1=\"420\" y1=\"245\" x2=\"660\" y2=\"245\" stroke=\"#b45309\" stroke-width=\"2\"/><line x1=\"420\" y1=\"238\" x2=\"420\" y2=\"252\" stroke=\"#b45309\"/><line x1=\"660\" y1=\"238\" x2=\"660\" y2=\"252\" stroke=\"#b45309\"/>\n<text x=\"540\" y=\"268\" font-size=\"14\" text-anchor=\"middle\" fill=\"#b45309\">70 m (asoslab — 20 m gacha)</text>\n<text x=\"410\" y=\"292\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Shart: chapga buriluvchilar 1 soatda umumiy oqimning 20–30 % idan ko‘p</text>\n</svg>",
+   "src": "a|41-band, 42-band, 43-band",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: chapga burilish yo‘lagi zarurligini baholash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishmaga yaqinlashuvda bir soatda jami 900 avtomobil o‘tishi, ulardan 300 tasi chapga burilishi kuzatilgan bo‘lsin. Chapga buriluvchilar ulushi 300 / 900 ≈ 0,33, ya’ni taxminan 33 % ni tashkil etadi. Bu 41-banddagi 20–30 % chegarasidan yuqori, demak chapga burilishni alohida tasmada tashkil etish asosli [[a|41-band]]. Tasmaning boshlanishi kesishmadan 70 m oldin rejalashtiriladi; mavjud imoratlar yoki boshqa cheklovlar tufayli bu imkonsiz bo‘lsa, texnik-iqtisodiy asoslash bilan 20 m gacha qisqartirish mumkin [[a|42-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yor chapga burilish yo‘lagini faqat chiziq bilan emas, balki ajratuvchi maydon — yashil tasma yoki bordyur bilan qarama-qarshi oqimdan ajratishni talab qiladi [[a|43-band]], [[a|45-band, 6-ilova]]. Bu haydovchilarning qarama-qarshi tasmaga chiqib ketishining oldini oladi va burilishni kutayotgan avtomobilni himoyalaydi; shuning uchun bunday yo‘lak «himoyalangan» deb ataladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lak uzunligi bevosita burilishni kutayotgan avtomobillar navbatini sig‘dirish bilan bog‘liq: uzunlik qancha katta bo‘lsa, navbat to‘g‘riga harakatlanuvchi tasmaga shuncha kam chiqadi. 70 m asosiy qiymat bo‘lib, 20 m faqat istisno sifatida, asoslash bilan qo‘llanadi [[a|42-band]]. Kesishma va tutashmalardagi barcha yo‘l belgilari va chiziqlar GOST 23457-86 ga mos bo‘lishi shart [[a|44-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Harakat xavfsizligini ta’minlash talablari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘chalarining loyiha yechimlari quyidagilarni ta’minlashi kerak [[a|46-band]]: transport vositalarining hisobiy tezlikda xavfsiz, tartibli va qulay harakati; kesishma va tutashmalarning xavfsiz joylashuvi; yo‘l qoplamasi va shina orasidagi me’yoriy tishlashish; harakat sharoitida haydovchilarning ko‘rish masofasi. Loyihada harakat xavfsizligi ShNQ 2.05.02-23 hisobga olingan holda ta’minlanadi [[a|47-band]], xavfsizlikni ta’minlovchi yo‘l belgilari, svetoforlar va chiziqlar esa GOST 23457-86 ga mos bo‘ladi [[a|48-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Loyiha yechimlari ta’minlashi kerak bo‘lgan xavfsizlik shartlari",
+   "head": [
+    "Shart",
+    "Qaysi elementda tekshiriladi"
+   ],
+   "rows": [
+    [
+     "Hisobiy tezlikda xavfsiz, tartibli va qulay harakat",
+     "reja, profil, tasmalar soni va kengligi"
+    ],
+    [
+     "Kesishma va tutashmalarning xavfsiz joylashuvi",
+     "to‘g‘ri uchastkalarda joylashtirish (36-band), yaqinlashuv qiyaligi (37-band)"
+    ],
+    [
+     "Qoplama va shina orasidagi me’yoriy tishlashish",
+     "yo‘l qoplamasi"
+    ],
+    [
+     "Haydovchining ko‘rish masofasi",
+     "kesishmalar, bekatlar va avtoturargohlar atrofi"
+    ]
+   ],
+   "src": "a|46-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bu talablar avvalgi boblardagi alohida qoidalarni bir tizimga bog‘laydi. Masalan, bekatni kesishmadan kamida 70 m uzoqroqqa joylashtirish talabi [[a|13-band]] ko‘rish va xavfsiz kesishma shartiga xizmat qiladi; chapga burilish yo‘lagi [[a|41-band]] hisobiy tezlikdagi tartibli harakatni ta’minlaydi; avtoturargohlarni ko‘chaning o‘tkazuvchanligini kamaytirmasdan joylashtirish talabi [[a|50-band]] esa harakat sharoitini saqlab qoladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shuni ta’kidlash kerakki, 3-qism qoplama tishlashishi yoki ko‘rish masofasi uchun alohida raqam bermaydi — bu qiymatlar ShNQ 2.05.02-23 dan olinadi [[a|47-band]]. Ma’ruzada ham ular shu sababli keltirilmaydi: loyihachi tegishli bandlarni bevosita avtomobil yo‘llari me’yoridan oladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qatnov qismi chetidagi qisqa muddatli avtoturargohlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismining o‘tkazuvchanligi va ko‘cha kengligi zaxirasi imkon bersa, qatnov qismining tashqi chetida faqat yengil avtomobillar uchun qisqa muddatli avtoturargohlar rejalashtirilishi mumkin [[a|49-band]]. Shahar va tuman ahamiyatidagi ko‘chalarda va boshqa tarmoqlarda restoranlar, kafelar va boshqa jamoat binolari yaqinida tashrif buyuruvchilar uchun shunday avtoturargoh loyihalanishi mumkin. Biroq avtoturargoh o‘tkazuvchanlikni kamaytirmasligi va piyodalar yo‘lkasi kengligini qisqartirish hisobiga qilinmasligi shart [[a|50-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtoturargoh joylashtirishda quyidagilar hisobga olinadi [[a|51-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "transport vositalari va piyodalar harakati xavfsizligi;",
+    "avtoturargoh joylashtirilgandan keyin qolgan tasmalarning o‘tkazuvchanligi;",
+    "mavjud harakat hajmi;",
+    "kelgusi 4–5 yil uchun qatnov qismi o‘tkazuvchanligining zaxirasi."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jamoat transporti bekatlari uchun ajratilgan cho‘ntaklarda qisqa muddatli avtoturargoh joylashtirishga yo‘l qo‘yilmaydi [[a|52-band]]. Avtoturargohlar 7-ilova bo‘yicha loyihalanadi [[a|53-band]], to‘xtash burchagiga qarab joy parametrlari 8-ilovadan olinadi [[a|54-band]], rejalashtirish sxemasi esa 9-ilovaga muvofiq tuziladi [[a|55-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "7-ilova yo‘l toifasi va to‘xtash burchagi (0°, 30°, 45°, 60°, 75°, 90°) bo‘yicha avtoturargohga ruxsat beriladimi yoki yo‘qmi, shuni ko‘rsatadi; har bir katakda qurilish va rekonstruksiya uchun ikki belgi beriladi: «+» — ruxsat etiladi, «−» — ruxsat etilmaydi, «(+)» — cho‘ntaklarda yoki maxsus joylarda ruxsat etiladi [[a|53-band, 7-ilova]]. Ilovadan aniq o‘qiladigan qatorlar quyidagilardir.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘cha chetida qisqa muddatli avtoturargohga ruxsat (qurilish / rekonstruksiya)",
+   "head": [
+    "Yo‘l toifasi",
+    "0°",
+    "30°",
+    "45°",
+    "60°",
+    "75°",
+    "90°"
+   ],
+   "rows": [
+    [
+     "Shahar tezyurar yo‘llari",
+     "−",
+     "−",
+     "−",
+     "−",
+     "−",
+     "−"
+    ],
+    [
+     "Halqa yo‘llar (kesishmasiz)",
+     "−",
+     "−",
+     "−",
+     "−",
+     "−",
+     "−"
+    ],
+    [
+     "Turar joy hududi yo‘llari (mikrorayon, daha)",
+     "+/+",
+     "+/+",
+     "+/+",
+     "+/+",
+     "(+)/(+)",
+     "(+)/(+)"
+    ],
+    [
+     "Savdo hududi yo‘llari",
+     "+/+",
+     "+/+",
+     "+/+",
+     "+/+",
+     "(+)/(+)",
+     "(+)/(+)"
+    ]
+   ],
+   "src": "a|53-band, 7-ilova",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinadiki, uzluksiz harakatga mo‘ljallangan tezyurar va halqa yo‘llarda ko‘cha chetida to‘xtash umuman taqiqlanadi, turar joy va savdo hududlari yo‘llarida esa 0°–60° burchakda ruxsat etiladi, 75° va 90° burchakda esa faqat cho‘ntaklarda yoki maxsus joylarda [[a|53-band, 7-ilova]]. Magistral, kollektor, tuman, mahalliy va sanoat hududi yo‘llari bo‘yicha qiymatlar uchun loyihachi 7-ilovaning rasmiy matniga murojaat qiladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kelgusi 4–5 yil uchun zaxirani hisobga olish talabi [[a|51-band]] muhim: bugun avtoturargoh ko‘chaga xalaqit bermasligi mumkin, lekin harakat o‘sib borgani sari chetki tasma kerak bo‘lib qoladi. Shuning uchun avtoturargoh loyihasi faqat hozirgi emas, balki istiqboldagi jadallik bo‘yicha ham asoslanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtoturargoh joylarining o‘lchamlari va rejalashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "8-ilovada to‘xtash burchagiga bog‘liq ravishda bitta avtomobil joyining o‘lchamlari va avtoturargoh qatorining kengligi berilgan [[a|54-band, 8-ilova]]. Joy kengligi barcha burchaklarda 2,5 m; uzunligi parallel (0°) joylashuvda kamida 6,5 m, qolgan burchaklarda 5,0 m [[a|54-band, 8-ilova]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Bitta avtomobil joyining o‘lchamlari",
+   "head": [
+    "Ko‘rsatkich",
+    "0°",
+    "30°",
+    "45°",
+    "60°",
+    "75°",
+    "90°"
+   ],
+   "rows": [
+    [
+     "Joy uzunligi l, m",
+     "≥ 6,5",
+     "5,0",
+     "5,0",
+     "5,0",
+     "5,0",
+     "5,0"
+    ],
+    [
+     "Joy kengligi b, m",
+     "2,5",
+     "2,5",
+     "2,5",
+     "2,5",
+     "2,5",
+     "2,5"
+    ],
+    [
+     "Joy maydoni, m²",
+     "16,25",
+     "23,3",
+     "18,8",
+     "16,1",
+     "14,2",
+     "12,5"
+    ]
+   ],
+   "src": "a|54-band, 8-ilova",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtoturargoh qatori parametrlari to‘xtash burchagi bo‘yicha",
+   "head": [
+    "Ko‘rsatkich",
+    "0°",
+    "30°",
+    "45°",
+    "60°",
+    "75°",
+    "90°"
+   ],
+   "rows": [
+    [
+     "Avtoturargoh qatori kengligi Bр, m",
+     "2,5",
+     "4,7",
+     "5,3",
+     "5,6",
+     "5,5",
+     "5,0"
+    ],
+    [
+     "Qo‘shni joylar chiziqlari orasidagi masofa d1, m",
+     "6,5",
+     "5,0",
+     "3,54",
+     "2,89",
+     "2,59",
+     "2,5"
+    ],
+    [
+     "Manyovr tasmasining eng kichik kengligi Bп, m",
+     "3,0",
+     "4,0",
+     "4,5",
+     "5,0",
+     "5,6",
+     "6,5"
+    ],
+    [
+     "Umumiy kenglik Bd (joy + manyovr tasmasi), m",
+     "5,5",
+     "8,7",
+     "9,8",
+     "10,6",
+     "11,1",
+     "11,5"
+    ]
+   ],
+   "src": "a|54-band, 8-ilova",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "To‘xtash burchagi va kerakli umumiy kenglik",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 320\" width=\"820\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"320\" fill=\"#fff\"/>\n<text x=\"410\" y=\"26\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Burchak oshgani sari: joylar zichroq, kenglik kattaroq</text>\n<line x1=\"90\" y1=\"270\" x2=\"780\" y2=\"270\" stroke=\"#333\"/><line x1=\"90\" y1=\"50\" x2=\"90\" y2=\"270\" stroke=\"#333\"/>\n<text x=\"40\" y=\"160\" font-size=\"13\" transform=\"rotate(-90 40 160)\" text-anchor=\"middle\">Bd, m</text>\n<g font-size=\"13\" text-anchor=\"middle\">\n<rect x=\"120\" y=\"215\" width=\"70\" height=\"55\" fill=\"#60a5fa\"/><text x=\"155\" y=\"207\">5,5</text><text x=\"155\" y=\"290\">0°</text>\n<rect x=\"230\" y=\"183\" width=\"70\" height=\"87\" fill=\"#60a5fa\"/><text x=\"265\" y=\"175\">8,7</text><text x=\"265\" y=\"290\">30°</text>\n<rect x=\"340\" y=\"172\" width=\"70\" height=\"98\" fill=\"#60a5fa\"/><text x=\"375\" y=\"164\">9,8</text><text x=\"375\" y=\"290\">45°</text>\n<rect x=\"450\" y=\"164\" width=\"70\" height=\"106\" fill=\"#60a5fa\"/><text x=\"485\" y=\"156\">10,6</text><text x=\"485\" y=\"290\">60°</text>\n<rect x=\"560\" y=\"159\" width=\"70\" height=\"111\" fill=\"#60a5fa\"/><text x=\"595\" y=\"151\">11,1</text><text x=\"595\" y=\"290\">75°</text>\n<rect x=\"670\" y=\"155\" width=\"70\" height=\"115\" fill=\"#1d4ed8\"/><text x=\"705\" y=\"147\">11,5</text><text x=\"705\" y=\"290\">90°</text>\n</g>\n<text x=\"410\" y=\"312\" font-size=\"13\" text-anchor=\"middle\" fill=\"#555\">Bd — joy va manyovr tasmasining umumiy kengligi (1 m = 10 px)</text>\n</svg>",
+   "src": "a|54-band, 8-ilova",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldagi qiymatlar o‘zaro bog‘liq: umumiy kenglik Bd avtoturargoh qatori kengligi Bр va manyovr tasmasi kengligi Bп yig‘indisiga teng. Masalan, 45° da 5,3 + 4,5 = 9,8 m, 90° da 5,0 + 6,5 = 11,5 m [[a|54-band, 8-ilova]]. Shuningdek, parallel joylashuvda joy maydoni 6,5 × 2,5 = 16,25 m², perpendikulyar joylashuvda 5,0 × 2,5 = 12,5 m² ga teng, bu ilovadagi qiymatlarga mos keladi.",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: 60 m frontda joylar sonini taqqoslash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kafe oldida ko‘cha chetining 60 m uzunlikdagi qismida qisqa muddatli avtoturargoh rejalashtirilmoqda deylik. Bo‘ylama joylashuvda bir joy uchun front bo‘yicha d1 = 6,5 m kerak, demak 60 / 6,5 ≈ 9,2, ya’ni 9 ta joy sig‘adi; buning uchun ko‘chadan Bd = 5,5 m kenglik talab etiladi. 45° da d1 = 3,54 m, joylar soni ≈ 16 ta (taxminan, chetki joylar geometriyasi hisobga olinmaganda), kenglik esa 9,8 m. 90° da d1 = 2,5 m, 60 / 2,5 = 24 ta joy, lekin kenglik 11,5 m ga yetadi [[a|54-band, 8-ilova]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shunday qilib, perpendikulyar joylashuv joylar sonini 2,5 baravardan ko‘proq oshiradi, ammo ko‘chadan ikki baravardan ko‘proq kenglik oladi. Turar joy va savdo hududlari yo‘llarida 90° burchakda to‘xtashga faqat cho‘ntaklarda yoki maxsus joylarda ruxsat berilishi ham shu bilan izohlanadi [[a|53-band, 7-ilova]]. Har qanday variantda avtoturargoh o‘tkazuvchanlikni kamaytirmasligi va piyodalar yo‘lkasi hisobiga qurilmasligi kerak [[a|50-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Burchak tanlashda manyovr tasmasiga e’tibor berish lozim. Burchak kichik bo‘lsa, haydovchi joyga harakat yo‘nalishida silliq kiradi va unga tor manyovr tasmasi yetadi: 30° da 4,0 m. Burchak 90° bo‘lganda esa avtomobil joyga to‘liq burilib kirishi kerak, shuning uchun manyovr tasmasi 6,5 m gacha kengayadi [[a|54-band, 8-ilova]]. Ko‘cha chetidagi avtoturargohda manyovr ko‘pincha harakat tasmasining o‘zida bajariladi, shu sababli katta burchak qo‘shni tasmadagi oqimga kuchliroq ta’sir qiladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtoturargoh rejasi 9-ilovadagi namunaviy sxema asosida tuziladi [[a|55-band]]. Rejada joylar chegaralari, manyovr tasmasi, bekat cho‘ntaklari bilan aloqasi (ularda to‘xtash taqiqlangan — [[a|52-band]]) va piyodalar yo‘lkasi ko‘rsatiladi. Belgilar va chiziqlar GOST 23457-86 bo‘yicha qo‘yiladi [[a|48-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Loyihada 8-ilovadagi joy maydoni ko‘rsatkichi ham foydali: 30° da bitta joy uchun 23,3 m² sarflanadi, 90° da esa 12,5 m² [[a|54-band, 8-ilova]]. Demak kichik burchaklarda hudud kamroq samarali ishlatiladi, lekin ko‘cha kengligiga ta’sir kamroq bo‘ladi. Loyihachi bu ikki ko‘rsatkichni — maydondan foydalanish samaradorligi va ko‘cha kengligiga ta’sirni — muvozanatlashtirishi kerak.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: rekonstruksiya qilinayotgan ko‘chada avtoturargoh",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Daha ichidagi turar joy ko‘chasi rekonstruksiya qilinmoqda, qatnov qismi chetida 6 m kenglikdagi zaxira mavjud. 7-ilova bo‘yicha turar joy hududi yo‘llarida rekonstruksiyada 0°–60° burchakli to‘xtashga ruxsat beriladi [[a|53-band, 7-ilova]]. 8-ilovaga ko‘ra 0° uchun 5,5 m kenglik kerak, 30° uchun esa 8,7 m [[a|54-band, 8-ilova]]. Zaxira 6 m bo‘lgani uchun faqat parallel (0°) joylashuv sig‘adi. Bundan tashqari, avtoturargoh piyodalar yo‘lkasi hisobiga kengaytirilmasligi [[a|50-band]] va kelgusi 4–5 yildagi o‘tkazuvchanlik zaxirasi tekshirilishi [[a|51-band]] kerak.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.06-24 ning 3-qismi shahar ko‘chasining jamoat transporti va to‘xtab turish bilan bog‘liq elementlarini — bekatlar, avtobus yo‘laklari, kesishmalar va qisqa muddatli avtoturargohlarni — yagona harakat xavfsizligi talablari asosida tartibga soladi. Bekat turi yo‘lovchi almashinuvi va bo‘sh yer mavjudligiga qarab tanlanadi; cho‘ntakli bekat 20–40 m, zarurat bo‘lsa 60 m uzunlikda, 20 m li kirish va chiqish tasmalari bilan loyihalanadi [[a|6-band]], [[a|7-band]]. Bekat maydonchasi qatnov qismidan 20 sm baland bo‘ladi va me’yorda sanalgan jihozlar bilan ta’minlanadi [[a|16-band]], [[a|17-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qatnov qismi o‘rtasidagi avtobus yo‘lagi bir yo‘nalishdagi jadallik soatiga 2500 avtomobildan oshganda, tezyurar yo‘llarda yoki og‘ir transport ulushi ortgan yo‘llarda qo‘llanadi [[a|25-band]]; tasma kengligi yo‘l toifasiga qarab 3,25 m dan 3,75 m gacha olinadi [[a|31-band, 4-ilova]]. Bir sathli kesishma yechimi kutilayotgan jadallikka bog‘liq, chapga buriluvchilar ulushi 20–30 % dan oshsa, kesishmadan 70 m oldin boshlanadigan himoyalangan chapga burilish yo‘lagi loyihalanishi mumkin [[a|40-band]], [[a|41-band]], [[a|42-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘cha chetidagi qisqa muddatli avtoturargoh faqat yengil avtomobillar uchun, o‘tkazuvchanlik va piyodalar yo‘lkasiga zarar yetkazmagan holda, istiqboldagi jadallik hisobga olinib rejalashtiriladi [[a|49-band]], [[a|50-band]], [[a|51-band]]. To‘xtash burchagini tanlash joylar soni va ko‘chadan olinadigan kenglik o‘rtasidagi murosadir: 0° da 5,5 m, 90° da 11,5 m kenglik talab etiladi [[a|54-band, 8-ilova]]. Loyihachi ushbu me’yorni ShNQ 2.07.01-23, ShNQ 2.05.02-23 va boshqa havola qilingan hujjatlar bilan birga qo‘llashi shart.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzadagi materiallarni o‘zlashtirgan mutaxassis shahar ko‘chasi loyihasini ko‘rib chiqayotganda quyidagi savollarni berishi kerak: bekat turi yo‘lovchi oqimiga mosmi; avtobus yo‘lagi uchun jadallik sharti bajarilganmi; kesishma yechimi jadallik va yo‘l toifalariga mosmi; avtoturargoh ko‘cha o‘tkazuvchanligini pasaytirmayaptimi. Bu savollarga javob me’yorning tegishli bandlarida topiladi.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "ShNQ 2.07.06-24 ning 3-qismi qaysi obyektlarni loyihalashni tartibga soladi va qaysi transport turlariga tatbiq etilmaydi?",
+  "Me’yorga ko‘ra «avtobus bekati», «avtobus yo‘lagi», «kesishma» va «qatnov qismi tashqi chetidagi avtoturargoh» qanday ta’riflanadi?",
+  "Shahar ko‘chalarida avtobus bekatlari qanday to‘rt xil joylashuvda loyihalanadi?",
+  "Cho‘ntakli bekatning uzunligi va unga kirish-chiqish tasmalarining uzunligi qanday belgilanadi? Qachon cho‘ntak 60 m gacha uzaytiriladi?",
+  "Cho‘ntaksiz bekat maydonchasi uzunligi qancha bo‘ladi va uni loyihalashda qanday cheklov mavjud?",
+  "Kesishma yaqinida joylashgan bekat uchun 70 m talabi qaysi holatda qo‘llanadi?",
+  "Bekat maydonchasining qatnov qismiga nisbatan balandligi qancha va bekat qanday jihozlar bilan ta’minlanishi kerak?",
+  "Qatnov qismi o‘rtasidagi avtobus yo‘lagi qaysi shartlarda loyihalanadi?",
+  "Alohida avtobus yo‘lagi tasmasining kengligi yo‘l toifasiga qarab qanday olinadi?",
+  "Bir sathli kesishma yechimi kutilayotgan umumiy jadallikka qarab qanday tanlanadi?",
+  "Qaysi yo‘llar kesishuvida turli sathli yechimlar qo‘llanadi?",
+  "Chapga burilish yo‘lagini qachon ajratish mumkin va uning boshlanish nuqtasi kesishmadan qancha oldin rejalashtiriladi?",
+  "Himoyalangan chapga burilish yo‘lagi qanday elementlar bilan ta’minlanadi?",
+  "Ko‘cha chetida qisqa muddatli avtoturargoh joylashtirishda qanday omillar hisobga olinadi va qayerda u taqiqlanadi?",
+  "To‘xtash burchagi 0° va 90° bo‘lganda joy o‘lchamlari va talab etiladigan umumiy kenglik qanday farq qiladi?"
+ ]
+}

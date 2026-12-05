@@ -75,22 +75,22 @@
    "id": "s11",
    "topic": "Shaharlarda jamoat transporti bekatlari va avtoturargohlarni loyihalash",
    "basis": "ShNQ 2.07.06-24, 3-qism (lex.uz 7327695)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "jamoat-transporti-bekatlari-va-avtoturargohlar"
   },
   {
    "id": "s12",
    "topic": "Yo‘l qurilishida geodeziya ishlari",
    "basis": "ShNQ 3.01.03-24 (lex.uz 7165467)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "yol-qurilishida-geodeziya-ishlari"
   },
   {
    "id": "s13",
    "topic": "«Avtomobil yo‘llari to‘g‘risida»gi Qonun (O‘RQ-1162): asosiy qoidalar",
    "basis": "O‘RQ-1162 (lex.uz/mact/8380201)",
-   "status": "queued",
-   "lecture": ""
+   "status": "done",
+   "lecture": "avtomobil-yollari-togrisidagi-qonun"
   },
   {
    "id": "s14",
@@ -272,5 +272,5 @@
   "a20261130-08",
   "a20261130-09"
  ],
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }

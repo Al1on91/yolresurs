@@ -1,5 +1,5 @@
 {
- "v": "2026-12-04",
+ "v": "2026-12-05",
  "items": [
   {
    "id": "avtomobil-tunnellarini-loyihalash",
@@ -28,6 +28,64 @@
     "10": 1964,
     "15": 3566,
     "20": 5005
+   }
+  },
+  {
+   "id": "avtomobil-yollari-togrisidagi-qonun",
+   "title": "«Avtomobil yo‘llari to‘g‘risida»gi Qonun (O‘RQ-1162): asosiy qoidalar",
+   "subject": "Yo‘l sohasi qonunchiligi",
+   "date": "2026-12-05",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "O‘RQ-1162",
+    "avtomobil yo‘llari tasnifi",
+    "ajratilgan mintaqa",
+    "yo‘l bo‘yi mintaqasi",
+    "pullik avtomobil yo‘li",
+    "Avtomobil yo‘llari qo‘mitasi",
+    "yo‘l faoliyati"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 2046,
+    "15": 3523,
+    "20": 4793
+   }
+  },
+  {
+   "id": "jamoat-transporti-bekatlari-va-avtoturargohlar",
+   "title": "Shaharlarda jamoat transporti bekatlari, avtobus yo‘laklari va ko‘cha chetidagi avtoturargohlarni loyihalash",
+   "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+   "date": "2026-12-05",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "avtobus bekati",
+    "avtobus yo‘lagi",
+    "cho‘ntakli bekat",
+    "chapga burilish yo‘lagi",
+    "kesishma",
+    "qisqa muddatli avtoturargoh",
+    "ShNQ 2.07.06-24"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 1980,
+    "15": 3569,
+    "20": 4985
    }
   },
   {
@@ -235,6 +293,35 @@
     "10": 2066,
     "15": 3656,
     "20": 4940
+   }
+  },
+  {
+   "id": "yol-qurilishida-geodeziya-ishlari",
+   "title": "Yo‘l qurilishida geodeziya ishlari",
+   "subject": "Muhandislik geodeziyasi",
+   "date": "2026-12-05",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "geodezik rejalash asosi",
+    "GIBL",
+    "ijroiy s’yomka",
+    "rejalash aniqligi",
+    "yer ishlarini nazorat qilish",
+    "deformatsiyalarni kuzatish",
+    "ShNQ 3.01.03-24"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 1986,
+    "15": 3430,
+    "20": 4744
    }
   },
   {
