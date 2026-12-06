@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "items": [
   {
    "id": "cement-concrete",
@@ -136,13 +136,18 @@
    "what": "Yo‘llarni ortiqcha yuklangan transportdan himoya qilish uchun o‘lchov uskunali nazorat punktlari va idoralararo elektron tizim.",
    "where": [
     "09.12.2025 holatiga 9 ta og‘irlik nazorati punkti ishlamoqda, 8 tasi tayyorlanmoqda; yana 35 ta ko‘chma va statsionar punkt rejalashtirilgan.",
-    "Og‘irlik va gabarit nazorati bo‘yicha idoralararo elektron tizimni ishga tushirish, intellektual transport tizimini joriy etish topshirilgan."
+    "Og‘irlik va gabarit nazorati bo‘yicha idoralararo elektron tizimni ishga tushirish, intellektual transport tizimini joriy etish topshirilgan.",
+    "27.11.2026: Avtomobil yo‘llari qo‘mitasining ilmiy-amaliyot markazida sun’iy intellektga asoslangan monitoring va tortish tizimlari o‘rnatilgan yo‘l texnikasi namoyish etildi; WIM tortish tizimi ishlatilmoqda."
    ],
    "norms": [],
    "src": [
     {
      "t": "President.uz — yo‘l xo‘jaligi bo‘yicha taqdimot, 09.12.2025",
      "u": "https://president.uz/en/lists/view/8761"
+    },
+    {
+     "t": "President.uz — Avtomobil yo‘llari qo‘mitasining ilmiy-amaliyot markazi, 27.11.2026",
+     "u": "https://president.uz/oz/lists/view/9900"
     }
    ]
   },
@@ -161,6 +166,26 @@
     {
      "t": "Avtomobil yo‘llari qo‘mitasi (gov.uz)",
      "u": "https://gov.uz/ru/uzavtoyul"
+    }
+   ]
+  },
+  {
+   "id": "rams",
+   "st": "applied",
+   "cat": "digital",
+   "year": "2026",
+   "title": "RAMS yo‘l aktivlarini boshqarish tizimi va sun’iy intellekt asosida qoplama tahlili",
+   "what": "Yo‘llar holatini baholash uchun RAMS tizimi, sun’iy intellekt yordamida qoplama holatini tahlil qilish, yo‘l texnikasini GPS orqali kuzatish va ko‘chma laboratoriyada yo‘l qatlamlarini diagnostika qilish.",
+   "where": [
+    "RAMS tizimida 42,4 ming km yo‘lning holati baholanadi.",
+    "A-373 xalqaro yo‘lining Qamchiq dovonidan o‘tuvchi 100 km qismi 9 nafar operator tomonidan real vaqt rejimida kuzatiladi.",
+    "Ilmiy-amaliyot markazida yo‘l qurilish materiallarini sinovchi 3 ta zamonaviy laboratoriya (asfaltbeton, sement-beton, inert materiallar, bitum) ishga tushdi."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "President.uz — Avtomobil yo‘llari qo‘mitasining ilmiy-amaliyot markazi, 27.11.2026",
+     "u": "https://president.uz/oz/lists/view/9900"
     }
    ]
   },
