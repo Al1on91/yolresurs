@@ -5575,7 +5575,17 @@
   "summary": "Toshkentning Yangihayot tumanidagi halqa yo‘lda ko‘cha yoritish ustuni qatnov qismiga qulagan, odamlar jabrlanmagan va avtomobillarga zarar yetmagan. Avtomobil yo‘llari qo‘mitasi hodisani tasdiqladi; ustun “Avtoyo‘lnurta’mir” korxonasiga tegishli. Yo‘l tozalanib, harakat to‘liq tiklandi, hodisa sababi ko‘rsatilmagan.",
   "source": "Nuz.uz",
   "url": "https://nuz.uz/2026/12/05/v-tashkente-fonarnyj-stolb-ruhnul-na-proezzhuyu-chast-kolczevoj-dorogi/",
-  "createdAt": 1796486009322
+  "createdAt": 1796486009322,
+  "tr": {
+   "ru": {
+    "t": "На кольцевой дороге Ташкента опора освещения упала на проезжую часть",
+    "s": "На кольцевой дороге в Янгихаётском районе Ташкента опора уличного освещения упала на проезжую часть; люди не пострадали, автомобили не повреждены. Комитет автомобильных дорог подтвердил инцидент; опора принадлежит предприятию «Avtoyo‘lnurta’mir». Дорога расчищена, движение полностью восстановлено, причина происшествия не указана."
+   },
+   "en": {
+    "t": "Lighting pole falls onto the carriageway of Tashkent ring road",
+    "s": "A street lighting pole fell onto the carriageway of the ring road in Tashkent's Yangihayot district; no one was injured and no vehicles were damaged. The Committee for Roads confirmed the incident; the pole belongs to the \"Avtoyo‘lnurta’mir\" enterprise. The road was cleared and traffic fully restored; the cause of the incident was not given."
+   }
+  }
  },
  {
   "id": "d20261205-02",
@@ -5587,7 +5597,17 @@
   "summary": "Vologda daryosi ustidagi Nekrasov ko‘prigi 5-dekabrda ochildi: yondashuvlari bilan uzunligi 1,6 km, asosiy oralig‘i 243 m, qurilish to‘rt yil davom etgan. Loyiha qiymati federal mablag‘ hisobidan 6 mlrd rubldan oshgan. Ko‘prik shahar markazidagi yuklamani taxminan 21 foizga kamaytirishi kutilmoqda, unda jamoat transporti qatnovi ham boshlandi.",
   "source": "GIPORT (Rossiyskaya gazeta asosida)",
   "url": "https://giport.ru/news/news-nnov/v-vologde-5-dekabrya-otkryli-nekrasovskij-most",
-  "createdAt": 1796486009323
+  "createdAt": 1796486009323,
+  "tr": {
+   "ru": {
+    "t": "В Вологде открыт для движения Некрасовский мост длиной 1,6 км",
+    "s": "Некрасовский мост через реку Вологду открыт 5 декабря: длина с подходами — 1,6 км, основной пролёт — 243 м, строительство длилось четыре года. Стоимость проекта за счёт федеральных средств превысила 6 млрд рублей. Ожидается, что мост снизит нагрузку на центр города примерно на 21%; по нему также запущено движение общественного транспорта."
+   },
+   "en": {
+    "t": "1.6 km Nekrasov Bridge opens to traffic in Vologda",
+    "s": "The Nekrasov Bridge over the Vologda River opened on 5 December: 1.6 km long including approaches, with a main span of 243 m; construction took four years. The project cost, funded by the federal budget, exceeded 6 billion roubles. The bridge is expected to reduce the load on the city centre by about 21%, and public transport services have also started on it."
+   }
+  }
  },
  {
   "id": "d20261205-03",
@@ -5599,7 +5619,17 @@
   "summary": "RTA Grand Hyatt Dubay yaqinida, Al Garhouddan Oud Mitha tomon 250 metrlik qismda Shayx Rashid yo‘liga beshinchi qator qo‘shdi. Natijada o‘tkazish qobiliyati soatiga 8 mingdan 10 ming avtomobilgacha oshdi. Ishlar doirasida yondosh xizmat yo‘lidagi kesishuvchi harakatlar bartaraf etildi, alohida avtobus bekati, piyodalar yo‘lkalari, to‘siqlar va yangi chiziqlar o‘rnatildi.",
   "source": "Gulf News",
   "url": "https://gulfnews.com/uae/dubai/dubais-sheikh-rashid-road-upgrade-traffic-capacity-rises-by-25-1.500772307",
-  "createdAt": 1796486009324
+  "createdAt": 1796486009324,
+  "tr": {
+   "ru": {
+    "t": "В Дубае на дороге Шейха Рашида добавлена пятая полоса, пропускная способность выросла на 25%",
+    "s": "RTA добавило пятую полосу на дороге Шейха Рашида на 250-метровом участке у Grand Hyatt Dubai в направлении от Аль-Гархуда к Уд-Мете. В результате пропускная способность выросла с 8 до 10 тысяч автомобилей в час. В ходе работ устранены пересекающиеся потоки на прилегающей служебной дороге, устроены отдельная автобусная остановка, пешеходные дорожки, ограждения и новая разметка."
+   },
+   "en": {
+    "t": "Fifth lane added to Sheikh Rashid Road in Dubai, raising capacity by 25%",
+    "s": "RTA has added a fifth lane to Sheikh Rashid Road on a 250-metre section near Grand Hyatt Dubai, from Al Garhoud towards Oud Metha. As a result, capacity increased from 8,000 to 10,000 vehicles per hour. The works eliminated weaving movements on the adjacent service road and added a dedicated bus stop, pedestrian walkways, barriers and new markings."
+   }
+  }
  },
  {
   "id": "d20261205-04",
@@ -5611,7 +5641,17 @@
   "summary": "Bihar hukumati Osiyo taraqqiyot banki ko‘magidagi Shtat avtomagistrallari loyihasining 2-bosqichi doirasida beshta loyiha bilan 266,2 km yo‘lni kengaytirish va yangilashni rejalashtirmoqda. Loyihalar Supaul, Araria, Madhubani, Sitamarhi, Buxar va Darbhanga tumanlarini qamrab oladi, umumiy qiymati 3 824,5 kror rupiy. Eng katta qism Buxar tumanidagi 80,7 km lik yo‘llar bo‘lib, 982,6 kror rupiyga baholangan.",
   "source": "Patna Press",
   "url": "https://patnapress.com/bihar-government-upgrade-266-km-roads-six-districts-rs-3824-crore",
-  "createdAt": 1796486009325
+  "createdAt": 1796486009325,
+  "tr": {
+   "ru": {
+    "t": "Штат Бихар планирует потратить 3 824 крора рупий на расширение 266 км дорог в 6 округах",
+    "s": "Правительство Бихара в рамках 2-го этапа проекта штатных автомагистралей при поддержке Азиатского банка развития планирует расширить и модернизировать 266,2 км дорог в рамках пяти проектов. Проекты охватывают округа Супаул, Арария, Мадхубани, Ситамархи, Буксар и Дарбханга, общая стоимость — 3 824,5 крора рупий. Крупнейшая часть — 80,7 км дорог в округе Буксар стоимостью 982,6 крора рупий."
+   },
+   "en": {
+    "t": "Bihar plans to spend ₹3,824 crore on widening 266 km of roads in 6 districts",
+    "s": "The Bihar government plans to widen and upgrade 266.2 km of roads through five projects under Phase 2 of the State Highways Project supported by the Asian Development Bank. The projects cover Supaul, Araria, Madhubani, Sitamarhi, Buxar and Darbhanga districts, with a total cost of ₹3,824.5 crore. The largest component is 80.7 km of roads in Buxar district, estimated at ₹982.6 crore."
+   }
+  }
  },
  {
   "id": "d20261205-05",
@@ -5623,7 +5663,17 @@
   "summary": "Jammu va Kashmir hukumati avtomagistrallardagi YTH sabablarini tahlil qilish va yo‘l bo‘yi xizmatlari bo‘yicha 2026-yilgi sxemani e’lon qildi. Unga ko‘ra milliy va shtat magistrallarida har 50 km dan oshmagan masofada kecha-kunduz ishlaydigan yo‘l yordam postlari tashkil etiladi. Har bir og‘ir yoki o‘limli YTH 24 soat ichida transport, politsiya, yo‘l muhandisligi va sog‘liqni saqlash vakillaridan iborat guruh tomonidan dron, 3D skaner va GIS yordamida tekshiriladi.",
   "source": "The Kashmir Horizon",
   "url": "https://thekashmirhorizon.com/2026/12/05/cm-omar-led-govt-notifies-road-safety-highway-amenities-scheme-2026/",
-  "createdAt": 1796486009326
+  "createdAt": 1796486009326,
+  "tr": {
+   "ru": {
+    "t": "В Джамму и Кашмире введена новая схема анализа ДТП и придорожного обслуживания на автомагистралях",
+    "s": "Правительство Джамму и Кашмира объявило схему 2026 года по анализу причин ДТП на автомагистралях и придорожному обслуживанию. Согласно ей, на национальных и штатных магистралях с интервалом не более 50 км создаются круглосуточные посты дорожной помощи. Каждое тяжёлое или смертельное ДТП в течение 24 часов расследуется группой из представителей транспорта, полиции, дорожной инженерии и здравоохранения с использованием дронов, 3D-сканеров и ГИС."
+   },
+   "en": {
+    "t": "Jammu and Kashmir introduces a new scheme for crash analysis and roadside services on highways",
+    "s": "The Government of Jammu and Kashmir has announced a 2026 scheme for analysing the causes of highway crashes and for roadside services. Under it, round-the-clock road assistance posts will be set up on national and state highways at intervals of no more than 50 km. Every serious or fatal crash will be investigated within 24 hours by a team of transport, police, road engineering and health representatives using drones, 3D scanners and GIS."
+   }
+  }
  },
  {
   "id": "d20261205-06",
@@ -5635,7 +5685,17 @@
   "summary": "4-dekabr kechqurun qor va −30 °C gacha sovuq sabab Almati, Abay va Sharqiy Qozog‘iston viloyatlaridagi bir qator respublika yo‘llarida harakat cheklangan edi. 5-dekabr soat 08:00–09:00 dan Almati–Taldiqo‘rg‘on–Ust-Kamenogorsk, Ust-Kamenogorsk–Semey, Ust-Kamenogorsk–Ridder va Konayev–Kurti (0–67 km) kabi yo‘llarning qismlari qayta ochildi.",
   "source": "Baq.kz",
   "url": "https://rus.baq.kz/v-kazahstane-otkryli-dvizhenie-na-uchastkah-dorog-v-treh-regionah-320057630/",
-  "createdAt": 1796486009327
+  "createdAt": 1796486009327,
+  "tr": {
+   "ru": {
+    "t": "На востоке и юге Казахстана вновь открыты участки дорог, закрытые из-за погоды",
+    "s": "Вечером 4 декабря из-за снега и мороза до −30 °C было ограничено движение на ряде республиканских дорог в Алматинской, Абайской и Восточно-Казахстанской областях. С 08:00–09:00 5 декабря вновь открыты участки таких дорог, как Алматы–Талдыкорган–Усть-Каменогорск, Усть-Каменогорск–Семей, Усть-Каменогорск–Риддер и Конаев–Курты (0–67 км)."
+   },
+   "en": {
+    "t": "Road sections closed due to weather in eastern and southern Kazakhstan reopened",
+    "s": "On the evening of 4 December, traffic was restricted on a number of national roads in Almaty, Abai and East Kazakhstan regions due to snow and frost down to −30 °C. From 08:00–09:00 on 5 December, sections of roads such as Almaty–Taldykorgan–Ust-Kamenogorsk, Ust-Kamenogorsk–Semey, Ust-Kamenogorsk–Ridder and Konaev–Kurty (0–67 km) were reopened."
+   }
+  }
  },
  {
   "id": "d20261205-07",
@@ -5647,7 +5707,17 @@
   "summary": "5-dekabr soat 19:00 dan Xitoy chegarasi–Maykapshag‘ay–Zaysan–Kalbatau–Semey–Pavlodar yo‘lining 1103–1256-km oralig‘ida jamoat transporti va dizel dvigatelli avtomobillar harakati vaqtincha to‘xtatildi. Cheklov −30 °C gacha sovuq bilan bog‘liq bo‘lib, 6-dekabr soat 06:30 atrofida bekor qilinishi rejalashtirilgan. Haydovchilar uchun 1403 qo‘ng‘iroq markazi ishlaydi.",
   "source": "Inbusiness.kz",
   "url": "https://inbusiness.kz/index.php/ru/last/zapret-pri-30-kakoj-uchastok-dorogi-perekryli-dlya-avtobusov-i-dizelya",
-  "createdAt": 1796486009328
+  "createdAt": 1796486009328,
+  "tr": {
+   "ru": {
+    "t": "В Абайской области из-за мороза −30 °C ограничено движение автобусов и дизельных автомобилей",
+    "s": "С 19:00 5 декабря на участке км 1103–1256 дороги граница КНР–Майкапшагай–Зайсан–Калбатау–Семей–Павлодар временно прекращено движение общественного транспорта и автомобилей с дизельными двигателями. Ограничение связано с морозом до −30 °C; его отмена запланирована примерно на 06:30 6 декабря. Для водителей работает колл-центр 1403."
+   },
+   "en": {
+    "t": "Buses and diesel vehicles restricted in Abai Region due to −30 °C frost",
+    "s": "From 19:00 on 5 December, public transport and diesel-engined vehicles were temporarily banned on km 1103–1256 of the China border–Maikapshagai–Zaisan–Kalbatau–Semey–Pavlodar road. The restriction is due to frost down to −30 °C and is scheduled to be lifted at around 06:30 on 6 December. The 1403 call centre is available for drivers."
+   }
+  }
  },
  {
   "id": "d20261205-08",
@@ -5659,7 +5729,17 @@
   "summary": "Gruziya Avtomobil yo‘llari departamenti Tbilisi–Rustavi yo‘lining 5+000–8+300-km oralig‘idagi ikkinchi qismi qurilishi uchun tender e’lon qildi, taxminiy qiymati 166,3 mln lari. Loyihaga 3,6 km lik Ponichala aylanma yo‘li hamda Mtkvari daryosi ustidagi 211 m va 170 m uzunlikdagi ikki ko‘prik kiradi. Takliflar 2027-yil 11-yanvargacha qabul qilinadi.",
   "source": "DMC Education",
   "url": "https://dmc-education.com/2026/12/05/georgia-highway-construction-tender-2027-gel-166-31-million-%E2%82%B95-7-billion-road-project-international-contractors-apply/",
-  "createdAt": 1796486009329
+  "createdAt": 1796486009329,
+  "tr": {
+   "ru": {
+    "t": "Грузия объявила тендер на 166 млн лари на второй участок дороги Тбилиси–Рустави",
+    "s": "Департамент автомобильных дорог Грузии объявил тендер на строительство второго участка дороги Тбилиси–Рустави на км 5+000–8+300 ориентировочной стоимостью 166,3 млн лари. Проект включает 3,6-километровый обход Пончала и два моста через реку Мтквари длиной 211 м и 170 м. Предложения принимаются до 11 января 2027 года."
+   },
+   "en": {
+    "t": "Georgia announces a 166 million lari tender for the second section of the Tbilisi–Rustavi road",
+    "s": "Georgia's Roads Department has announced a tender for construction of the second section of the Tbilisi–Rustavi road at km 5+000–8+300, with an estimated value of 166.3 million lari. The project includes the 3.6 km Ponichala bypass and two bridges over the Mtkvari River, 211 m and 170 m long. Bids are accepted until 11 January 2027."
+   }
+  }
  },
  {
   "id": "d20261205-09",
@@ -5671,7 +5751,17 @@
   "summary": "Bashkiravtodor Ufa tumanidagi 25 ta munitsipal yo‘l qismini (jami 125,63 km) yil davomida saqlash bo‘yicha taxminan 44 mln rubllik tender e’lon qildi. Shartnoma 2026-yil oxiridan 2027-yil oxirigacha amal qiladi. Tender shartlariga ko‘ra qor va muzni tozalash uchun 6 soat, yozgi qoplama ta’miri uchun 10 kun muddat belgilangan.",
   "source": "UFA1.ru",
   "url": "https://ufa1.ru/text/gorod/2026/12/05/76812676/",
-  "createdAt": 1796486009330
+  "createdAt": 1796486009330,
+  "tr": {
+   "ru": {
+    "t": "Тендер на круглогодичное содержание 125,6 км дорог в Уфимском районе: снег должен убираться за 6 часов",
+    "s": "Башкиравтодор объявил тендер примерно на 44 млн рублей на круглогодичное содержание 25 участков муниципальных дорог в Уфимском районе (всего 125,63 км). Контракт действует с конца 2026 года до конца 2027 года. По условиям тендера на уборку снега и льда отводится 6 часов, на летний ремонт покрытия — 10 дней."
+   },
+   "en": {
+    "t": "Tender for year-round maintenance of 125.6 km of roads in Ufa District: snow must be cleared within 6 hours",
+    "s": "Bashkiravtodor has announced a tender worth about 44 million roubles for year-round maintenance of 25 municipal road sections in Ufa District (125.63 km in total). The contract runs from the end of 2026 to the end of 2027. Under the tender terms, 6 hours are allowed for clearing snow and ice and 10 days for summer pavement repairs."
+   }
+  }
  },
  {
   "id": "d20261205-10",
@@ -5683,7 +5773,17 @@
   "summary": "Avtomobil yo‘llari qo‘mitasining ilmiy-amaliy markazi Buxoro viloyati va Qoraqalpog‘iston yo‘l boshqarmalari hamda Toshkent davlat transport universiteti delegatsiyalarini qabul qildi. Markaz faoliyati yo‘l muhandisligi yo‘nalishidagi oliy ta’lim professor-o‘qituvchilarida ham qiziqish uyg‘otmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90411",
-  "createdAt": 1796486009331
+  "createdAt": 1796486009331,
+  "tr": {
+   "ru": {
+    "t": "Научно-практический центр Комитета посетили представители дорожных управлений Бухары, Каракалпакстана и ТГТУ",
+    "s": "Научно-практический центр Комитета автомобильных дорог принял делегации дорожных управлений Бухарской области и Каракалпакстана, а также Ташкентского государственного транспортного университета. Деятельность центра вызывает интерес и у профессорско-преподавательского состава высших учебных заведений по направлению дорожной инженерии."
+   },
+   "en": {
+    "t": "Representatives of Bukhara and Karakalpakstan road administrations and TSTU visit the Committee's research and practice centre",
+    "s": "The research and practice centre of the Committee for Roads received delegations from the road administrations of Bukhara Region and Karakalpakstan, as well as from Tashkent State Transport University. The centre's activities are also attracting interest from higher-education faculty in the field of road engineering."
+   }
+  }
  },
  {
   "id": "d20261205-11",
@@ -5695,7 +5795,17 @@
   "summary": "Shchyokino tumanida Tula–Belyov yo‘lidagi Krapivna va Orlovo orasida Upa daryosi ustida yangi ko‘prik ochildi, uning qurilishi viloyat byudjetidan 1,2 mlrd rubl turgan. 1975-yilda qurilgan eski ko‘prik bahorda suv ostida qolgan edi; yangisi 120 tonna yukka mo‘ljallangan va 2027-yil iyunidagi rejadan yarim yil oldin topshirildi. Viloyatda 37 ta avariya holatidagi ko‘prik inshootidan 28 tasi ta’mirlab bo‘lingan.",
   "source": "71.ru",
   "url": "https://71.ru/text/gorod/2026/12/04/76811256/",
-  "createdAt": 1796486009332
+  "createdAt": 1796486009332,
+  "tr": {
+   "ru": {
+    "t": "В Тульской области досрочно открыт новый мост через реку Упу стоимостью 1,2 млрд рублей",
+    "s": "В Щёкинском районе на дороге Тула–Белёв между Крапивной и Орлово открыт новый мост через реку Упу, строительство которого обошлось областному бюджету в 1,2 млрд рублей. Старый мост 1975 года постройки весной оказался под водой; новый рассчитан на нагрузку 120 тонн и сдан на полгода раньше плана (июнь 2027 года). Из 37 аварийных мостовых сооружений в области отремонтировано уже 28."
+   },
+   "en": {
+    "t": "New 1.2 billion rouble bridge over the Upa River opens ahead of schedule in Tula Region",
+    "s": "A new bridge over the Upa River has opened on the Tula–Belyov road between Krapivna and Orlovo in Shchyokino District; its construction cost the regional budget 1.2 billion roubles. The old bridge, built in 1975, was submerged in spring; the new one is designed for a 120-tonne load and was handed over half a year ahead of the June 2027 plan. Of 37 bridge structures in poor condition in the region, 28 have already been repaired."
+   }
+  }
  },
  {
   "id": "d20261205-12",
@@ -5707,7 +5817,17 @@
   "summary": "4-dekabrdan Nijneleninskoye o‘tish punktida (Xitoyning Tunszyan shahri qarshisida) Amur daryosi ustidagi mavsumiy pontonli ko‘prik orqali qatnov boshlandi. Ko‘prik 23 ta pontondan iborat, uzunligi taxminan 650 m, yuk va yo‘lovchi tashish uchun mo‘ljallangan. U dushanbadan shanbagacha 09:00–18:00 da ishlaydi; suv ochiq mavsumda o‘rniga parom qatnaydi.",
   "source": "TKS.RU",
   "url": "https://www.tks.ru/logistics/2026/12/04/0004/na-granitse-rossii-i-kitaya-otkryili-dvizhenie-po-naplavnomu-mostu-cherez-amur/",
-  "createdAt": 1796486009333
+  "createdAt": 1796486009333,
+  "tr": {
+   "ru": {
+    "t": "На российско-китайской границе открыто движение по 650-метровому понтонному мосту через Амур",
+    "s": "С 4 декабря в пункте пропуска Нижнеленинское (напротив китайского города Тунцзян) началось движение по сезонному понтонному мосту через реку Амур. Мост состоит из 23 понтонов, его длина около 650 м, он предназначен для грузовых и пассажирских перевозок. Мост работает с понедельника по субботу с 09:00 до 18:00; в период открытой воды вместо него курсирует паром."
+   },
+   "en": {
+    "t": "Traffic opens on 650-metre pontoon bridge over the Amur on the Russia–China border",
+    "s": "From 4 December, traffic began on a seasonal pontoon bridge over the Amur River at the Nizhneleninskoye crossing point (opposite the Chinese city of Tongjiang). The bridge consists of 23 pontoons, is about 650 m long and is intended for freight and passenger transport. It operates Monday to Saturday from 09:00 to 18:00; during the open-water season a ferry runs instead."
+   }
+  }
  },
  {
   "id": "d20261205-13",
@@ -5719,7 +5839,17 @@
   "summary": "RTA Al Vasl yo‘lini rekonstruksiya qilish doirasida 5-dekabrdan Al Urouba ko‘chasi bilan chorrahada vaqtinchalik aylanma harakat joriy etdi. Loyiha Umm Suqeim ko‘chasidan 2-dekabr ko‘chasigacha 15 km ni va yettita yirik chorrahani qamrab oladi. Al Urouba chorrahasida soatiga 1 400 avtomobil o‘tkazadigan 565 metrlik ikki qatorli tunnel quriladi.",
   "source": "Gulf News",
   "url": "https://gulfnews.com/living-in-uae/transport/dubai-announces-traffic-diversion-on-al-wasl-road-from-december-5-1.500771771",
-  "createdAt": 1796486009334
+  "createdAt": 1796486009334,
+  "tr": {
+   "ru": {
+    "t": "В Дубае изменена схема движения на перекрёстке дороги Аль-Васль и улицы Аль-Уруба",
+    "s": "RTA в рамках реконструкции дороги Аль-Васль с 5 декабря ввело временный объезд на перекрёстке с улицей Аль-Уруба. Проект охватывает 15 км от улицы Умм-Сукейм до улицы 2 Декабря и семь крупных перекрёстков. На перекрёстке Аль-Уруба будет построен двухполосный тоннель длиной 565 м пропускной способностью 1 400 автомобилей в час."
+   },
+   "en": {
+    "t": "Traffic diverted at the Al Wasl Road and Al Urouba Street intersection in Dubai",
+    "s": "As part of the Al Wasl Road reconstruction, RTA introduced a temporary diversion at the intersection with Al Urouba Street from 5 December. The project covers 15 km from Umm Suqeim Street to 2nd December Street and seven major intersections. A 565-metre two-lane tunnel with a capacity of 1,400 vehicles per hour will be built at the Al Urouba intersection."
+   }
+  }
  },
  {
   "id": "d20261205-14",
@@ -5731,7 +5861,17 @@
   "summary": "LA Metro kengashi Los-Anjeles okrugi janubi-sharqidagi uchta loyihaga 222 mln dollar ajratdi: 91-magistralda Artesia va Cerritos orqali g‘arbga qo‘shimcha qator (139 mln), Compton orqali to‘rtta yangi qator (72 mln) va 605-magistralda Beverly bulvari rampalari (11,5 mln). Shu yig‘ilishda D Line metro liniyasining 2-qismi qiymati 300 mln dollarga oshirildi.",
   "source": "Streetsblog Los Angeles",
   "url": "https://la.streetsblog.org/2026/12/04/metro-december-2026-board-meeting-round-up-freeway-expansion-d-line-farewell-bass-and-solis",
-  "createdAt": 1796486009335
+  "createdAt": 1796486009335,
+  "tr": {
+   "ru": {
+    "t": "Совет LA Metro выделил 222 млн долларов на три проекта расширения автомагистралей",
+    "s": "Совет LA Metro выделил 222 млн долларов на три проекта на юго-востоке округа Лос-Анджелес: дополнительная полоса в западном направлении на магистрали 91 через Артезию и Серритос (139 млн), четыре новые полосы через Комптон (72 млн) и съезды у бульвара Беверли на магистрали 605 (11,5 млн). На том же заседании стоимость 2-го участка линии метро D Line увеличена на 300 млн долларов."
+   },
+   "en": {
+    "t": "LA Metro board allocates $222 million to three freeway widening projects",
+    "s": "The LA Metro board allocated $222 million to three projects in south-east Los Angeles County: an additional westbound lane on the 91 through Artesia and Cerritos ($139 million), four new lanes through Compton ($72 million) and Beverly Boulevard ramps on the 605 ($11.5 million). At the same meeting, the cost of Section 2 of the D Line subway was increased by $300 million."
+   }
+  }
  },
  {
   "id": "d20261205-15",
@@ -5743,7 +5883,17 @@
   "summary": "Monrealning G‘arbiy oroli va Vodreyl-Sulanjni bog‘lovchi 2,3 mlrd dollarlik Il-o-Turt ko‘prigi loyihasining birinchi inshooti 7-dekabrda beshta qator bilan ochiladi. Inshootda 455 ta to‘sin, 1 135 ta yig‘ma plita, taxminan 36 700 m³ beton va 10 350 tonna po‘lat ishlatilgan. Ikkinchi inshoot 2027-yilda, eski ko‘prikni buzish esa 2029-yilgacha yakunlanadi.",
   "source": "The Suburban",
   "url": "https://www.thesuburban.com/news/first-new-le-aux-tourtes-bridge-structure-to-open-dec-7/article_64d20b56-73c4-459d-b07c-42a3785292b1.html",
-  "createdAt": 1796486009336
+  "createdAt": 1796486009336,
+  "tr": {
+   "ru": {
+    "t": "Первое сооружение нового моста Иль-о-Тёрт в Монреале откроется 7 декабря",
+    "s": "Первое сооружение проекта моста Иль-о-Тёрт стоимостью 2,3 млрд долларов, соединяющего Западный остров Монреаля и Водрёй-Суланж, откроется 7 декабря с пятью полосами. В сооружении использовано 455 балок, 1 135 сборных плит, около 36 700 м³ бетона и 10 350 тонн стали. Второе сооружение откроется в 2027 году, а снос старого моста завершится к 2029 году."
+   },
+   "en": {
+    "t": "First structure of Montreal's new Île-aux-Tourtes Bridge opens on 7 December",
+    "s": "The first structure of the $2.3 billion Île-aux-Tourtes Bridge project linking Montreal's West Island and Vaudreuil-Soulanges will open on 7 December with five lanes. The structure uses 455 girders, 1,135 precast slabs, about 36,700 m³ of concrete and 10,350 tonnes of steel. The second structure will follow in 2027, and demolition of the old bridge will be completed by 2029."
+   }
+  }
  },
  {
   "id": "d20261205-16",
@@ -5755,7 +5905,17 @@
   "summary": "Moldovadagi R33 yo‘lining Hinchesht–Leushen–M1 yo‘nalishidagi 37,2 km qismi 2024-yil aprelidan 2026-yil oktabrigacha to‘liq rekonstruksiya qilindi, qiymati 38,7 mln yevro. Loyihada 7 m kenglikdagi qatnov qismi, 3 ta ko‘prik, 43 ta quvur, SMA 16 qoplamasi, 1 086 ta yo‘l belgisi va 8,3 km to‘siq bor. Ish YeTTBning “Moldova yo‘llarini tiklash IV” dasturi doirasida bajarilgan.",
   "source": "IRD Engineering",
   "url": "https://irdeng.com/2026/12/04/%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0-r33-%D0%B2-%D0%BC%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B5-%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D1%83%D0%B5%D0%BC%D0%B0%D1%8F-%D0%B5%D0%B1%D1%80%D1%80/?lang=ru",
-  "createdAt": 1796486009337
+  "createdAt": 1796486009337,
+  "tr": {
+   "ru": {
+    "t": "В Молдове полностью восстановлен финансируемый ЕБРР участок дороги R33 протяжённостью 37,2 км",
+    "s": "Участок дороги R33 в Молдове протяжённостью 37,2 км по направлению Хынчешть–Лэпушна–M1 полностью реконструирован с апреля 2024 по октябрь 2026 года, стоимость — 38,7 млн евро. Проект включает проезжую часть шириной 7 м, 3 моста, 43 трубы, покрытие SMA 16, 1 086 дорожных знаков и 8,3 км ограждений. Работы выполнены в рамках программы ЕБРР «Восстановление дорог Молдовы IV»."
+   },
+   "en": {
+    "t": "EBRD-funded 37.2 km section of Moldova's R33 road fully rehabilitated",
+    "s": "A 37.2 km section of the R33 road in Moldova along Hîncești–Lăpușna–M1 was fully reconstructed from April 2024 to October 2026 at a cost of €38.7 million. The project includes a 7 m wide carriageway, 3 bridges, 43 culverts, SMA 16 surfacing, 1,086 road signs and 8.3 km of barriers. The work was carried out under the EBRD's \"Moldova Road Rehabilitation IV\" programme."
+   }
+  }
  },
  {
   "id": "d20261205-17",
@@ -5767,7 +5927,17 @@
   "summary": "Autobahn GmbH ma’lumotiga ko‘ra, A4 avtomagistralining Engelskirxen–Bilshtayn oralig‘i Olpe yo‘nalishida bir necha haftalik yopilishdan so‘ng 4-dekabrda qayta ochildi. Ishlar davomida Wiehltal ko‘prigi oldida umumiy vazni 44 tonnadan ortiq yuk mashinalarini aniqlab, chetga buruvchi to‘siq tizimi qurildi. Kyoln yo‘nalishidagi qism esa qo‘shimcha shikastlar sabab taxminan dekabr o‘rtasigacha yopiq qoladi.",
   "source": "Siegener Zeitung",
   "url": "https://siegener-zeitung.de/lokales/kreis-olpe/wiehltalbruecke-a4-auffahrt-engelskirchen-richtung-olpe-oeffnet-wieder-IITPBINTZ5G2LIAJK7D7PV6PNI.html",
-  "createdAt": 1796486009338
+  "createdAt": 1796486009338,
+  "tr": {
+   "ru": {
+    "t": "Перед мостом Вильталь на A4 установлена шлагбаумная система задержания грузовиков тяжелее 44 тонн",
+    "s": "По данным Autobahn GmbH, участок автомагистрали A4 Энгельскирхен–Бильштайн в направлении Ольпе вновь открыт 4 декабря после нескольких недель закрытия. В ходе работ перед мостом Вильталь построена шлагбаумная система, которая выявляет и отводит грузовые автомобили общей массой более 44 тонн. Участок в направлении Кёльна из-за дополнительных повреждений останется закрытым примерно до середины декабря."
+   },
+   "en": {
+    "t": "Barrier system to stop trucks over 44 tonnes installed before the Wiehltal Bridge on the A4",
+    "s": "According to Autobahn GmbH, the Engelskirchen–Bielstein section of the A4 motorway in the direction of Olpe reopened on 4 December after several weeks of closure. During the works, a barrier system was built before the Wiehltal Bridge to detect and divert trucks with a gross weight over 44 tonnes. The section towards Cologne will remain closed until about mid-December due to additional damage."
+   }
+  }
  },
  {
   "id": "d20261205-18",
@@ -5779,7 +5949,17 @@
   "summary": "Transport vaziri National Highways’ga 2024-yilda berilgan A12 Chelmsford–A120 yo‘lini kengaytirish bo‘yicha ruxsatnomani (DCO) bekor qilishni taklif qildi, chunki hukumat loyihani moliyalashtirishni to‘xtatgan. Marshrut Boreham yaqinidagi 19-chorrahadan Marks Tey’dagi 25-chorrahagacha cho‘ziladi. Konsultatsiya 3-dekabrdan 2027-yil 22-yanvargacha davom etadi.",
   "source": "Highways Industry",
   "url": "https://www.highwaysindustry.com/a12-widening-consent-revocation/",
-  "createdAt": 1796486009339
+  "createdAt": 1796486009339,
+  "tr": {
+   "ru": {
+    "t": "В Великобритании начаты консультации об отмене разрешения на проект расширения дороги A12",
+    "s": "Министр транспорта предложил отменить выданное National Highways в 2024 году разрешение (DCO) на расширение дороги A12 Челмсфорд–A120, поскольку правительство прекратило финансирование проекта. Маршрут проходит от развязки 19 у Борема до развязки 25 в Маркс-Тей. Консультации продлятся с 3 декабря до 22 января 2027 года."
+   },
+   "en": {
+    "t": "UK consultation begins on revoking consent for the A12 widening scheme",
+    "s": "The Transport Secretary has proposed revoking the development consent order (DCO) granted to National Highways in 2024 for widening the A12 Chelmsford–A120, as the government has stopped funding the project. The route runs from junction 19 near Boreham to junction 25 at Marks Tey. The consultation runs from 3 December to 22 January 2027."
+   }
+  }
  },
  {
   "id": "d20261205-19",
@@ -5791,7 +5971,17 @@
   "summary": "MLIT yo‘l byurosi 3-dekabrdagi yo‘l siyosati kichik qo‘mitasida kelgusi o‘n yillikka mo‘ljallangan yo‘l siyosati tavsiyalarini 2027-yil yozigacha tayyorlash rejasini taqdim etdi. Uchta asosiy yo‘nalish: yo‘l siyosatining qadri va vazifasini qayta belgilash, texnologiyalardan oldinda yuradigan boshqaruv islohoti va ijro tizimini qayta loyihalash. Takliflar orasida qurilish hajmidan xizmat darajasiga e’tiborni o‘tkazish va ortiqcha inshootlarni qisqartirish bor.",
   "source": "Nikkan Kensetsu Kogyo Shimbun",
   "url": "https://www.decn.co.jp/?p=190288",
-  "createdAt": 1796486009340
+  "createdAt": 1796486009340,
+  "tr": {
+   "ru": {
+    "t": "MLIT Японии начало подготовку документа «Дорожные рекомендации 2027» на следующие 10 лет",
+    "s": "Дорожное бюро MLIT на заседании подкомитета по дорожной политике 3 декабря представило план подготовки рекомендаций по дорожной политике на следующее десятилетие к лету 2027 года. Три основных направления: переосмысление ценности и задач дорожной политики, реформа управления, опережающая технологии, и перепроектирование системы исполнения. Среди предложений — смещение акцента с объёмов строительства на уровень обслуживания и сокращение избыточных сооружений."
+   },
+   "en": {
+    "t": "Japan's MLIT begins preparing \"Road Recommendations 2027\" for the next 10 years",
+    "s": "MLIT's Road Bureau presented, at the road policy subcommittee meeting on 3 December, a plan to prepare road policy recommendations for the coming decade by summer 2027. Three main directions: redefining the value and role of road policy, management reform that stays ahead of technology, and redesigning the implementation system. Proposals include shifting the focus from construction volume to service level and reducing redundant facilities."
+   }
+  }
  },
  {
   "id": "d20261205-20",
@@ -5803,7 +5993,17 @@
   "summary": "Yaponiya Vazirlar Mahkamasi Kanalizatsiya to‘g‘risidagi qonun o‘zgarishlarini amalga oshirish uchun hukumat qarorlarini tasdiqladi; qonun 2027-yil 12-yanvardan kuchga kiradi. Qarorlar Yo‘llar to‘g‘risidagi qonun ijro qarorini ham o‘zgartiradi: ishlar davomida quriladigan yer osti inshootlarini yo‘lda joylashtirish va harakat bo‘lmaydigan joylarda elektr kabellarini yer ostiga yotqizish ruxsat mezonlari belgilandi.",
   "source": "MLIT (Yaponiya)",
   "url": "https://www.mlit.go.jp/report/press/mizukokudo13_hh_000773.html",
-  "createdAt": 1796486009341
+  "createdAt": 1796486009341,
+  "tr": {
+   "ru": {
+    "t": "В Японии обновлён правительственный указ о применении закона о дорогах: правила разрешений для подземных кабелей и сооружений",
+    "s": "Кабинет министров Японии утвердил правительственные указы для реализации изменений Закона о канализации; закон вступает в силу 12 января 2027 года. Указы также изменяют правительственный указ о применении Закона о дорогах: установлены критерии разрешений на размещение в дороге подземных сооружений, возводимых в ходе работ, и на подземную прокладку электрических кабелей в местах без движения транспорта."
+   },
+   "en": {
+    "t": "Japan updates Road Act enforcement order: permit rules for underground cables and structures",
+    "s": "Japan's Cabinet approved government orders to implement amendments to the Sewerage Act; the law takes effect on 12 January 2027. The orders also amend the Road Act Enforcement Order, setting permit criteria for placing in the road underground structures built during works and for laying electric cables underground in places without traffic."
+   }
+  }
  },
  {
   "id": "d20261205-21",
@@ -5815,7 +6015,17 @@
   "summary": "“Uprdor Severo-Zapad” ma’lumotiga ko‘ra, 5-dekabrdan Sankt-Peterburg aylanma avtomobil yo‘lining (KAD) 60–94-km oralig‘ida, Obuxovodan Gorbunkigacha yuk avtomobillari harakati cheklanadi. Ayrim vaqtlarda barcha transport uchun to‘liq yopish ham rejalashtirilgan, harakatni YHXX tartibga soladi.",
   "source": "Fontanka.ru",
   "url": "https://www.fontanka.ru/2026/12/04/76812328/",
-  "createdAt": 1796486009342
+  "createdAt": 1796486009342,
+  "tr": {
+   "ru": {
+    "t": "На КАД Санкт-Петербурга с 5 декабря ограничат движение грузовиков на участке более 30 км",
+    "s": "По данным «Упрдор Северо-Запад», с 5 декабря на участке км 60–94 кольцевой автомобильной дороги Санкт-Петербурга (КАД), от Обухово до Горбунков, ограничивается движение грузовых автомобилей. В отдельные периоды также планируется полное перекрытие для всего транспорта, движение регулирует ГАИ."
+   },
+   "en": {
+    "t": "Truck traffic to be restricted on over 30 km of St Petersburg's KAD ring road from 5 December",
+    "s": "According to Uprdor Severo-Zapad, from 5 December truck traffic will be restricted on km 60–94 of the St Petersburg ring road (KAD), from Obukhovo to Gorbunki. Full closures for all traffic are also planned at certain times, with traffic controlled by the traffic police."
+   }
+  }
  },
  {
   "id": "d20261205-22",
@@ -5827,7 +6037,17 @@
   "summary": "Summit okrugi kengashi SR-224 yo‘li ustidan Utah bulvari va Olympic Parkway orasida quriladigan piyoda ko‘prigi xarajatlarini UDOT bilan bo‘lishishga rozi bo‘ldi. Okrug 16,5 mln dollar, UDOT esa 5 mln dollar to‘laydi. Ko‘prik dizayni oktabrda ma’qullangan, qurilish jadvali hali e’lon qilinmagan.",
   "source": "KPCW",
   "url": "https://www.kpcw.org/summit-county/2026-12-04/summit-county-approves-16m-kimball-junction-pedestrian-bridge-deal",
-  "createdAt": 1796486009343
+  "createdAt": 1796486009343,
+  "tr": {
+   "ru": {
+    "t": "В штате Юта утверждено соглашение на 21,5 млн долларов по пешеходному мосту в Кимбалл-Джанкшн",
+    "s": "Совет округа Саммит согласился разделить с UDOT расходы на пешеходный мост над дорогой SR-224 между бульваром Юта и Olympic Parkway. Округ заплатит 16,5 млн долларов, UDOT — 5 млн долларов. Проект моста одобрен в октябре, график строительства пока не объявлен."
+   },
+   "en": {
+    "t": "$21.5 million agreement approved for Kimball Junction pedestrian bridge in Utah",
+    "s": "The Summit County Council agreed to share with UDOT the costs of a pedestrian bridge to be built over SR-224 between Utah Boulevard and Olympic Parkway. The county will pay $16.5 million and UDOT $5 million. The bridge design was approved in October; the construction schedule has not yet been announced."
+   }
+  }
  },
  {
   "id": "d20261205-23",
@@ -5839,6 +6059,16 @@
   "summary": "Webuild Trevi kompaniyasi aksiyalarining taxminan 90,6 foizini har biri 5,165 yevrodan sotib oldi, bu kapitalni taxminan 339 mln yevroga baholaydi. Kelishuv bilan poydevor qurilish mashinalari ishlab chiqaruvchi Soilmec ham Webuild tarkibiga o‘tadi. Trevi’ning 2025-yilgi daromadi 624 mln yevro, buyurtmalar portfeli 748 mln yevro bo‘lgan.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/12/04/webuild-trevi-acquisition/",
-  "createdAt": 1796486009344
+  "createdAt": 1796486009344,
+  "tr": {
+   "ru": {
+    "t": "Webuild приобрела более 90% акций Trevi — владельца производителя фундаментной техники Soilmec",
+    "s": "Webuild приобрела около 90,6% акций компании Trevi по 5,165 евро за акцию, что оценивает капитал примерно в 339 млн евро. По сделке в состав Webuild также переходит Soilmec — производитель машин для фундаментных работ. Выручка Trevi в 2025 году составила 624 млн евро, портфель заказов — 748 млн евро."
+   },
+   "en": {
+    "t": "Webuild acquires over 90% of Trevi, owner of foundation equipment maker Soilmec",
+    "s": "Webuild has acquired about 90.6% of Trevi's shares at €5.165 each, valuing the capital at around €339 million. With the deal, foundation construction machinery maker Soilmec also becomes part of Webuild. Trevi's 2025 revenue was €624 million and its order backlog €748 million."
+   }
+  }
  }
 ]

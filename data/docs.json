@@ -2745,6 +2745,10 @@
    "uz": {
     "t": "Markaziy Osiyoda xavfsiz va inklyuziv yo‘l loyihalari — resurslar to‘plami",
     "ab": "Qirg‘iziston, Tojikiston va O‘zbekiston yo‘l loyihachilari uchun IRF, iRAP, EASST va UNESCAP tayyorlagan to‘plam; BMT Yo‘l xavfsizligi jamg‘armasi ko‘magida, 2025-yil iyunda Toshkentdagi yakuniy seminarda taqdim etilgan. To‘plam milliy me’yorlarni almashtirmaydi, to‘ldiradi: har bir davlatning GOST/SNiP asosidagi loyihalash me’yorlari tahlil qilinadi, tezlikni pasaytirish va «kechirimli» infratuzilma kabi yechimlar beriladi, tipik ko‘ndalang kesimlar iRAP yulduzli bahosi bilan baholanadi. Ingliz va rus tillarida. O‘zbekiston yo‘llarini loyihalashda bevosita qo‘llanadi."
+   },
+   "ru": {
+    "t": "Безопасные и инклюзивные проекты дорог в Центральной Азии — пакет ресурсов",
+    "ab": "Пакет, подготовленный IRF, iRAP, EASST и UNESCAP для проектировщиков дорог Кыргызстана, Таджикистана и Узбекистана; представлен при поддержке Фонда ООН по безопасности дорожного движения на заключительном семинаре в Ташкенте в июне 2025 года. Пакет не заменяет, а дополняет национальные нормы: анализируются нормы проектирования каждой страны на основе ГОСТ/СНиП, даются такие решения, как снижение скорости и «прощающая» инфраструктура, типовые поперечные профили оцениваются по звёздному рейтингу iRAP. На английском и русском языках. Непосредственно применяется при проектировании дорог Узбекистана."
    }
   },
   "fileId": "",
@@ -2785,6 +2789,10 @@
    "uz": {
     "t": "O‘zbekiston — yo‘l infratuzilmasi loyihachilari uchun yo‘l xavfsizligi bo‘yicha qo‘llanma (ingliz tilida)",
     "ab": "Markaziy Osiyo loyihasi doirasida aynan O‘zbekiston uchun tayyorlangan qo‘llanma. Yo‘l infratuzilmasi loyihachilariga mo‘ljallangan: amaldagi milliy me’yorlar bilan birga xalqaro tajribaga asoslangan xavfsizlik choralarini loyiha qarorlariga qanday kiritish ko‘rsatilgan."
+   },
+   "ru": {
+    "t": "Узбекистан — руководство по безопасности дорожного движения для проектировщиков дорожной инфраструктуры (на английском языке)",
+    "ab": "Руководство, подготовленное в рамках центральноазиатского проекта специально для Узбекистана. Предназначено для проектировщиков дорожной инфраструктуры: показано, как наряду с действующими национальными нормами включать в проектные решения меры безопасности, основанные на международном опыте."
    }
   },
   "fileId": "",
@@ -2821,7 +2829,16 @@
   "abs": "Ruscha nashri: Markaziy Osiyoda xavfsiz va inklyuziv yo‘l loyihalash bo‘yicha O‘zbekiston uchun qo‘llanma. Mamlakatimiz mutaxassislari uchun ishchi til sifatida qulay.",
   "link": "https://www.gtkp.com/knowledge/uzbekistan-road-safety-design-guidance-for-road-infrastructure-designers-in-central-asia-russian/",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "en": {
+    "t": "Uzbekistan — Road Safety Design Guidance for Road Infrastructure Designers in Central Asia (Russian)",
+    "ab": "Russian edition: guidance for Uzbekistan on safe and inclusive road design in Central Asia. Convenient for our country's specialists as a working language."
+   },
+   "uz": {
+    "t": "O‘zbekiston — Markaziy Osiyodagi yo‘l infratuzilmasi loyihachilari uchun yo‘l xavfsizligi bo‘yicha qo‘llanma (rus tilida)",
+    "ab": "Ruscha nashri: Markaziy Osiyoda xavfsiz va inklyuziv yo‘l loyihalash bo‘yicha O‘zbekiston uchun qo‘llanma. Mamlakatimiz mutaxassislari uchun ishchi til sifatida qulay."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -2858,6 +2875,10 @@
    "uz": {
     "t": "Yo‘l aktivlari xizmat muddatini uzaytirish siyosati",
     "ab": "ITF ning 17 davlat mutaxassislari ishtirokidagi ishchi guruhi hisoboti (rais — Niderlandiya Rijkswaterstaat tashkiloti). Yo‘l tashkilotlari aktivlarning xizmat muddatini uzaytirish uchun qanday siyosiy va amaliy qarorlar qabul qilishi tahlil qilingan; yo‘l haqidagi ma’lumotlarning o‘zi ham aktiv sifatida ko‘riladi. O‘zbekistonda cheklangan ta’mir mablag‘ini taqsimlashda foydali."
+   },
+   "ru": {
+    "t": "Политика продления срока службы дорожных активов",
+    "ab": "Отчёт рабочей группы ITF с участием специалистов 17 стран (председатель — организация Rijkswaterstaat, Нидерланды). Проанализировано, какие политические и практические решения принимают дорожные организации для продления срока службы активов; сами данные о дорогах также рассматриваются как актив. Полезно при распределении ограниченных средств на ремонт в Узбекистане."
    }
   },
   "fileId": "",
@@ -2895,6 +2916,10 @@
    "uz": {
     "t": "Yo‘l sohasida aktivlarni boshqarish",
     "ab": "OECD ning yo‘l transporti tadqiqot dasturi ishchi guruhi hisoboti. Yo‘l tashkilotlari uchun aktivlarni boshqarish tushunchasi aniqlanadi, a’zo davlatlarda uning joriy etilish darajasi yoritiladi hamda bunday tizim uchun qanday ma’lumot yig‘ilishi va qanday boshqarilishi kerakligi ko‘rsatiladi. Yo‘l tarmog‘i reyestrini yuritishda uslubiy asos bo‘ladi."
+   },
+   "ru": {
+    "t": "Управление активами в дорожной отрасли",
+    "ab": "Отчёт рабочей группы исследовательской программы ОЭСР по дорожному транспорту. Определяется понятие управления активами для дорожных организаций, освещается степень его внедрения в странах-членах и показано, какие данные необходимо собирать и как управлять ими для такой системы. Служит методической основой при ведении реестра дорожной сети."
    }
   },
   "fileId": "",
@@ -2935,6 +2960,10 @@
    "uz": {
     "t": "CERCOM — yo‘l qurilishi va saqlashda sirkulyar iqtisodiyot: amaliy misollar protokoli va natijalari",
     "ab": "CEDR xalqaro yo‘l tadqiqotlari dasturi doirasidagi CERCOM loyihasi hisoboti. Yo‘l qurilishi va saqlashda materialni qayta ishlatish bo‘yicha amaliy misollarni tanlash tartibi va natijalari, shu jumladan qoplama ta’mirining iqtisodiy hayotiy sikl tahlili usuli keltirilgan. Materiallarni qayta ishlatish bo‘yicha bizdagi tajribalar uchun uslubiy namuna."
+   },
+   "ru": {
+    "t": "CERCOM — циркулярная экономика в строительстве и содержании дорог: протокол и результаты практических примеров",
+    "ab": "Отчёт проекта CERCOM в рамках международной программы дорожных исследований CEDR. Приведены порядок отбора практических примеров повторного использования материалов в строительстве и содержании дорог и результаты, включая метод экономического анализа жизненного цикла ремонта покрытия. Методический образец для нашего опыта повторного использования материалов."
    }
   },
   "fileId": "",
@@ -2975,6 +3004,10 @@
    "uz": {
     "t": "CERCOM — amaliy misollar tahlili: ilg‘or tajriba yondashuvi",
     "ab": "CERCOM loyihasining ikkinchi hisoboti. Yevropa milliy yo‘l tashkilotlari qoplamaning butun hayotiy sikli davomida qanday texnik, ijtimoiy va risk ko‘rsatkichlaridan foydalanishi, qanday ma’lumot yig‘ishi va xaridda riskka asoslangan baholash tizimi qanday qo‘llanishi tahlil qilingan."
+   },
+   "ru": {
+    "t": "CERCOM — анализ практических примеров: подход на основе передового опыта",
+    "ab": "Второй отчёт проекта CERCOM. Проанализировано, какие технические, социальные и риск-показатели используют европейские национальные дорожные организации на протяжении всего жизненного цикла покрытия, какие данные они собирают и как применяется система оценки на основе рисков при закупках."
    }
   },
   "fileId": "",
@@ -3012,6 +3045,10 @@
    "uz": {
     "t": "ERTRAC yo‘l xaritasi: sirkulyar iqtisodiyot va Yevropa yo‘l transportining raqobatbardoshligi",
     "ab": "Yevropa yo‘l transporti texnologiya platformasi ERTRAC ning yo‘l xaritasi: resurslarni qayta ishlatish va raqobatbardoshlik bo‘yicha ilmiy-tadqiqot ustuvorliklari belgilangan. Tadqiqot yo‘nalishlarini rejalashtirishda qiyosiy manba."
+   },
+   "ru": {
+    "t": "Дорожная карта ERTRAC: циркулярная экономика и конкурентоспособность европейского дорожного транспорта",
+    "ab": "Дорожная карта европейской технологической платформы дорожного транспорта ERTRAC: определены научно-исследовательские приоритеты по повторному использованию ресурсов и конкурентоспособности. Сравнительный источник при планировании направлений исследований."
    }
   },
   "fileId": "",
@@ -3048,6 +3085,10 @@
    "uz": {
     "t": "ERTRAC xavfsiz yo‘l transporti bo‘yicha tadqiqot yo‘l xaritasi",
     "ab": "ERTRAC ning yo‘l xavfsizligi tadqiqotlari bo‘yicha yo‘l xaritasi: Yevropa Ittifoqining qurbonlarni kamaytirish maqsadlariga erishish uchun qanday ilmiy tadqiqotlar zarurligi belgilangan."
+   },
+   "ru": {
+    "t": "Дорожная карта исследований ERTRAC по безопасному дорожному транспорту",
+    "ab": "Дорожная карта ERTRAC по исследованиям безопасности дорожного движения: определено, какие научные исследования необходимы для достижения целей Европейского союза по сокращению числа жертв."
    }
   },
   "fileId": "",
@@ -3084,6 +3125,10 @@
    "uz": {
     "t": "ERTRAC 2023-yilgi xavfsizlik hujjati",
     "ab": "ERTRAC ning yo‘l transporti xavfsizligi tadqiqotlari bo‘yicha pozitsion hujjati: 2021-yilgi yo‘l xaritasidan keyingi yangilangan ustuvorliklar."
+   },
+   "ru": {
+    "t": "Документ ERTRAC по безопасности 2023 года",
+    "ab": "Позиционный документ ERTRAC по исследованиям безопасности дорожного транспорта: обновлённые приоритеты после дорожной карты 2021 года."
    }
   },
   "fileId": "",
@@ -3121,6 +3166,10 @@
    "uz": {
     "t": "Infratuzilma va uzoq masofali yuk tashish hamkorligiga yo‘l ochish",
     "ab": "ERTRAC ning chuqurlashtirilgan tahlili: Yevropada yo‘l infratuzilmasi va uzoq masofali yuk tashish tadqiqotlarini qanday birlashtirish mumkinligi ko‘rib chiqilgan. Transport yo‘laklari rivojlanayotgan O‘zbekiston uchun ham dolzarb."
+   },
+   "ru": {
+    "t": "Прокладывая путь к сотрудничеству в сфере инфраструктуры и дальних грузовых перевозок",
+    "ab": "Углублённый анализ ERTRAC: рассмотрено, как в Европе можно объединить исследования дорожной инфраструктуры и дальних грузовых перевозок. Актуально и для Узбекистана, где развиваются транспортные коридоры."
    }
   },
   "fileId": "",
@@ -3157,6 +3206,10 @@
    "uz": {
     "t": "Transport infratuzilmasi innovatsiyalari yo‘l xaritasi",
     "ab": "Yevropa texnologiya platformalarining birgalikdagi yo‘l xaritasi: transport infratuzilmasidagi innovatsiyalar, qurilish va saqlash texnologiyalari hamda umumiy tadqiqot kun tartibi."
+   },
+   "ru": {
+    "t": "Дорожная карта инноваций в транспортной инфраструктуре",
+    "ab": "Совместная дорожная карта европейских технологических платформ: инновации в транспортной инфраструктуре, технологии строительства и содержания, а также общая исследовательская повестка."
    }
   },
   "fileId": "",
@@ -3199,6 +3252,10 @@
    "uz": {
     "t": "RESKILLING — bog‘langan va avtomatlashtirilgan harakat uchun kadrlarni qayta tayyorlash",
     "ab": "FEHRL ishtirokidagi Horizon Europe loyihasi (2025–2027). Bog‘langan, kooperativ va avtomatlashtirilgan harakat yo‘l sohasidagi kasblarni qanday o‘zgartirayotgani va mutaxassislarga qanday yangi malakalar kerakligi o‘rganilmoqda. Kadrlar tayyorlash dasturlarini yangilashda foydali."
+   },
+   "ru": {
+    "t": "RESKILLING — переподготовка кадров для подключённой и автоматизированной мобильности",
+    "ab": "Проект Horizon Europe (2025–2027) с участием FEHRL. Изучается, как подключённая, кооперативная и автоматизированная мобильность меняет профессии в дорожной отрасли и какие новые компетенции нужны специалистам. Полезно при обновлении программ подготовки кадров."
    }
   },
   "fileId": "",
@@ -3238,6 +3295,10 @@
    "uz": {
     "t": "Biomimetik antifriz molekulalari: tuzlar va havo tortuvchi qo‘shimchalarga yangicha yechim",
     "ab": "Baliq va o‘simliklarning tabiiy antifriz oqsillariga taqlid qiluvchi arzon, zaharsiz biopolimerlar sintez qilinib sinovdan o‘tkazilgan. Juda past konsentratsiyada ular muz qayta kristallanishini to‘xtatadi; bunday qo‘shimchali beton havo tortuvchi qo‘shimchasiz ham muzlash-erishga chidamli bo‘lib chiqqan. O‘zbekiston sharoitida qishda tuz sepishni kamaytirish va beton chidamliligini oshirish yo‘nalishidagi izlanishlar uchun qiziqarli manba."
+   },
+   "ru": {
+    "t": "Биомиметические антифризные молекулы: новое решение вместо противогололёдных солей и воздухововлекающих добавок",
+    "ab": "Синтезированы и испытаны недорогие нетоксичные биополимеры, имитирующие природные антифризные белки рыб и растений. При очень низкой концентрации они останавливают перекристаллизацию льда; бетон с такими добавками оказался морозостойким и без воздухововлекающей добавки. Интересный источник для исследований по сокращению применения солей зимой и повышению долговечности бетона в условиях Узбекистана."
    }
   },
   "fileId": "",
@@ -3278,6 +3339,10 @@
    "uz": {
     "t": "MILDGLASS: oldindan zo‘riqtirilgan beton uchun korroziyabardosh shishatolali (GFRP) kanat",
     "ab": "Po‘lat korroziyasi muammosiga qarshi shishatolali kompozit kanat ishlab chiqilib, uzilish kuchi, sudralish va ankerdagi yo‘qotishlar bo‘yicha sinalgan, Florida shtatidagi ko‘prikda amalda qo‘llangan. Tuz sepiladigan va namlik yuqori sharoitlarda ko‘prik elementlarining xizmat muddatini uzaytirish bo‘yicha bizning soha uchun ham dolzarb yo‘nalish."
+   },
+   "ru": {
+    "t": "MILDGLASS: коррозионностойкий стеклопластиковый (GFRP) канат для предварительно напряжённого бетона",
+    "ab": "Для решения проблемы коррозии стали разработан композитный стеклопластиковый канат, испытанный на разрывное усилие, ползучесть и потери в анкерах и применённый на практике на мосту в штате Флорида. Актуальное и для нашей отрасли направление по увеличению срока службы элементов мостов в условиях применения солей и высокой влажности."
    }
   },
   "fileId": "",
@@ -3317,6 +3382,10 @@
    "uz": {
     "t": "Yo‘l gruntiga bioko‘mir qo‘shib yomg‘ir oqimini kamaytirish",
     "ab": "Yo‘l yoqasidagi gruntga yog‘och bioko‘miri qo‘shilsa, suv shimilishi yaxshilanib, yomg‘ir oqimi sezilarli kamayishi 4 shtatdan olingan 12 xil gruntda sinab ko‘rilgan. Dala sinovlarida samara laboratoriyadagidan ikki baravar yuqori chiqqan. Yangi inshoot qurmasdan drenaj muammosini yumshatish — arzon va ekologik yechim sifatida e’tiborga molik."
+   },
+   "ru": {
+    "t": "Снижение ливневого стока добавлением биоугля в придорожные грунты",
+    "ab": "На 12 видах грунтов из 4 штатов проверено, что добавление древесного биоугля в придорожный грунт улучшает впитывание воды и заметно снижает ливневый сток. В полевых испытаниях эффект оказался вдвое выше, чем в лаборатории. Смягчение проблемы водоотвода без строительства новых сооружений заслуживает внимания как недорогое и экологичное решение."
    }
   },
   "fileId": "",
@@ -3357,6 +3426,10 @@
    "uz": {
     "t": "Asfalt aralashmasi charchashini sinash uchun uch nuqtali egiluvchi silindr (3PBC) tizimi",
     "ab": "An’anaviy charchash sinovlari uzoq va qimmat bo‘lgani uchun oddiy silindrik namunada ishlaydigan arzon 3PBC uskunasi yaratilgan: tayyorlash va sinash vaqti ancha qisqa. Usul keyinchalik ASTM D8458-22 standarti sifatida qabul qilingan. Institut laboratoriyasida asfaltbeton charchashini baholashni yo‘lga qo‘yish uchun qulay boshlang‘ich nuqta."
+   },
+   "ru": {
+    "t": "Система испытания асфальтобетонной смеси на усталость изгибом цилиндра в трёх точках (3PBC)",
+    "ab": "Поскольку традиционные испытания на усталость длительны и дороги, создано недорогое оборудование 3PBC, работающее с обычными цилиндрическими образцами: время подготовки и испытания значительно короче. Метод впоследствии принят как стандарт ASTM D8458-22. Удобная отправная точка для налаживания оценки усталости асфальтобетона в лаборатории института."
    }
   },
   "fileId": "",
@@ -3398,6 +3471,10 @@
    "uz": {
     "t": "Mustahkam, o‘z-o‘zini tiklaydigan va oson ko‘chiriladigan yo‘l chizig‘i materiali",
     "ab": "Vitrimer asosidagi ikki komponentli epoksid chiziq materiali mikro-yoriqlarini qizdirilganda o‘zi «davolaydi», kuchsiz kislotali eritma bilan esa qoplamani buzmasdan ko‘chiriladi — doimiy va vaqtinchalik (ta’mir zonasi) belgilar uchun bitta material. MnROAD poligonida dala sinovidan o‘tgan. Ta’mir ko‘p bo‘ladigan yo‘llarimizda vaqtinchalik chiziqlar muammosiga qiziqarli yechim."
+   },
+   "ru": {
+    "t": "Прочный, самовосстанавливающийся и легко удаляемый материал дорожной разметки",
+    "ab": "Двухкомпонентный эпоксидный материал разметки на основе витримера при нагреве сам «залечивает» микротрещины, а слабым кислотным раствором удаляется без повреждения покрытия — один материал для постоянной и временной (зона ремонта) разметки. Прошёл полевые испытания на полигоне MnROAD. Интересное решение проблемы временной разметки на наших дорогах, где много ремонтов."
    }
   },
   "fileId": "",
@@ -3437,6 +3514,10 @@
    "uz": {
     "t": "Qayta ishlangan asfalt (RAP) sifati va bir xilligini baholash uchun sodda va tezkor sinovlar",
     "ab": "RAP tarkibidagi bitumning PG markasini zaharli erituvchilarsiz (ekstraksiyasiz) baholash va uyum bir xilligini nazorat qilish uchun IDEAL-CT, HT-IDT kabi tezkor sinovlarga asoslangan usul taklif etilgan. RAP ulushi oshgani sari sifat nazorati uchun bu yondashuv laboratoriyamizga bevosita tatbiq etsa bo‘ladigan amaliy natija."
+   },
+   "ru": {
+    "t": "Простые и быстрые испытания для оценки качества и однородности асфальтового гранулята (RAP)",
+    "ab": "Предложен метод оценки марки PG битума в составе RAP без токсичных растворителей (без экстракции) и контроля однородности штабеля на основе быстрых испытаний, таких как IDEAL-CT и HT-IDT. С ростом доли RAP этот подход для контроля качества — практический результат, непосредственно применимый в нашей лаборатории."
    }
   },
   "fileId": "",
@@ -3477,6 +3558,10 @@
    "uz": {
     "t": "Asfalt moylash xossasi va tosh materiali xususiyatlarini hisobga olib kam energiyali aralashtirish va zichlash haroratini tanlash usuli",
     "ab": "Bitumning «moylash» qobiliyatini o‘lchaydigan tribologik sinov yaratilib, aralashma ishlovchanligi shu orqali tushuntirilgan; aralashtirish-zichlash haroratini faqat qovushqoqlik bo‘yicha emas, tosh materiali xususiyatlarini ham hisobga olib tanlash usuli taklif etilgan. Bu asfalt zavodlarida haroratni pasaytirib energiya va bitum qarishini tejashga yo‘l ochadi."
+   },
+   "ru": {
+    "t": "Метод выбора низкоэнергетических температур смешения и уплотнения с учётом смазывающих свойств асфальта и характеристик каменного материала",
+    "ab": "Создано трибологическое испытание, измеряющее «смазывающую» способность битума, и через него объяснена удобоукладываемость смеси; предложен метод выбора температуры смешения и уплотнения не только по вязкости, но и с учётом характеристик каменного материала. Это открывает путь к снижению температуры на асфальтовых заводах и экономии энергии, а также к уменьшению старения битума."
    }
   },
   "fileId": "",
@@ -3516,6 +3601,10 @@
    "uz": {
     "t": "Arzon mobil qurilmalar yordamida egri uchastkalar xavfsizligini tarmoq miqyosida baholash va kuzatish",
     "ab": "Oddiy smartfonning GPS va IMU sensorlari orqali gorizontal egri uchastkalarda tavsiya etiladigan tezlikni avtomatik aniqlaydigan tizim takomillashtirilib, dalada turli avtomobil va haydovchilar bilan sinalgan. Egri uchastkalar yo‘lning ~5 foizini tashkil etsa-da, halokatli YTHlarning chorak qismi shu yerda sodir bo‘ladi. Qimmat asbob-uskunasiz butun tarmoqni tekshirish imkonini beradi — respublika yo‘llari uchun juda amaliy yechim."
+   },
+   "ru": {
+    "t": "Оценка и мониторинг безопасности кривых в плане на уровне сети с помощью недорогих мобильных устройств",
+    "ab": "Усовершенствована и испытана в полевых условиях с разными автомобилями и водителями система, автоматически определяющая рекомендуемую скорость на горизонтальных кривых по датчикам GPS и IMU обычного смартфона. Хотя кривые составляют около 5% протяжённости дорог, на них происходит четверть смертельных ДТП. Позволяет обследовать всю сеть без дорогостоящего оборудования — весьма практичное решение для республиканских дорог."
    }
   },
   "fileId": "",
@@ -3557,6 +3646,10 @@
    "uz": {
     "t": "Kelajak ko‘priklari: inspektorlarni simulyatsiyaga asoslangan interaktiv hikoyalar bilan o‘qitish",
     "ab": "Tajribali ko‘prik inspektorlarining bilimi tarmoqlanuvchi stsenariylarga aylantirilib, simulyatsiya-trenajyor yaratilgan; nazorat guruhli tajribada simulyatsiyada o‘qiganlar an’anaviy darsda o‘qiganlardan yuqori natija ko‘rsatgan. Tajribali kadrlar yetishmovchiligi sharoitida yosh mutaxassislarni tezroq tayyorlash usuli sifatida institut uchun ham ibratli."
+   },
+   "ru": {
+    "t": "Мосты будущего: обучение инспекторов с помощью интерактивных сценариев на основе симуляции",
+    "ab": "Знания опытных инспекторов мостов преобразованы в ветвящиеся сценарии, на их основе создан симулятор-тренажёр; в эксперименте с контрольной группой обучавшиеся на симуляторе показали более высокие результаты, чем обучавшиеся на традиционных занятиях. Поучительно и для института как способ ускоренной подготовки молодых специалистов в условиях нехватки опытных кадров."
    }
   },
   "fileId": "",
@@ -3593,6 +3686,10 @@
    "uz": {
     "t": "Avtomobil yo‘llari uchun yangi G‘OYAlar: Highway IDEA dasturining 2024-yilgi hisoboti",
     "ab": "NCHRP IDEA dasturining 2024-yil dekabrdagi yillik hisoboti: qoplamalar, inshootlar, xavfsizlik va saqlash bo‘yicha barcha faol va yakunlangan tajriba loyihalarining qisqacha bayoni bitta jildda. Qaysi texnologiyalar hali sinov bosqichida ekanini kuzatib borish uchun qulay manba."
+   },
+   "ru": {
+    "t": "Новые ИДЕИ для автомобильных дорог: годовой отчёт программы Highway IDEA за 2024 год",
+    "ab": "Годовой отчёт программы NCHRP IDEA за декабрь 2024 года: краткое изложение всех действующих и завершённых экспериментальных проектов по покрытиям, сооружениям, безопасности и содержанию в одном томе. Удобный источник для отслеживания того, какие технологии ещё находятся на стадии испытаний."
    }
   },
   "fileId": "",
@@ -3631,6 +3728,10 @@
    "uz": {
     "t": "ODM 218.6.025-2017: YTH to‘planish joylarida avariyalarni kamaytirish bo‘yicha kam xarajatli tadbirlarni tanlash uslubiy tavsiyalari",
     "ab": "Rosavtodor tomonidan 2017-yilda tavsiya etilgan uslubiy hujjat: avariya o‘choqlarini tahlil qilish, saqlash va ta’mirlash doirasidagi arzon tadbirlarni tanlash, ularni iqtisodiy asoslash va samaradorligini “oldin/keyin” usulida baholash. O‘zbekistonda avariya o‘choqlarini bartaraf etish dasturlari uchun tayyor metodika sifatida qo‘llash mumkin."
+   },
+   "en": {
+    "t": "ODM 218.6.025-2017 \"Methodological recommendations on selecting effective low-cost measures to reduce crashes at crash concentration sites on public highways\"",
+    "ab": "An industry methodological document of Rosavtodor (Order No. 2362-r of 31.08.2017), developed by ROSDORNII. It describes the selection and prioritisation of inexpensive measures carried out during road maintenance and repair to eliminate crash concentration sites, their technical and economic justification, and effectiveness evaluation using the before/after method."
    }
   },
   "fileId": "",
@@ -3669,6 +3770,10 @@
    "uz": {
     "t": "ODM 218.2.007-2011: Yo‘l xo‘jaligi obyektlarida nogironlar uchun qulay muhitni loyihalash bo‘yicha uslubiy tavsiyalar",
     "ab": "Yangi va rekonstruksiya qilinadigan yo‘llarda piyoda yo‘laklari, ko‘priklar trotuarlari, piyodalar o‘tish joylari va servis maydonchalarini nogironlar hamda kam harakatchan guruhlar uchun qulay loyihalash tavsiyalari. O‘zbekistonda inklyuziv yo‘l infratuzilmasi talablarini ishlab chiqishda foydali namuna."
+   },
+   "en": {
+    "t": "ODM 218.2.007-2011 \"Methodological recommendations on designing measures to ensure access for persons with disabilities to road facilities\"",
+    "ab": "Recommendations on designing the furnishing elements of new and reconstructed roads taking into account the needs of persons with disabilities and people with reduced mobility: bridge sidewalks, pedestrian bridges and crossings, service areas. Applied by Rosavtodor Order No. 758-r of 05.06.2013; the document is advisory."
    }
   },
   "fileId": "",
@@ -3707,6 +3812,10 @@
    "uz": {
     "t": "ODM 218.6.029-2017: Avtomobil yo‘llari konstruktiv elementlari va harakatni tashkil etish vositalarining kafolat muddatlarini belgilash tavsiyalari",
     "ab": "Rossiyada yo‘l qoplamalari, asoslar, inshootlar va harakatni tashkil etish texnik vositalari uchun tavsiya etilgan kafolat muddatlari. O‘zbekistonda pudratchilar bilan shartnomalarda kafolat majburiyatlarini belgilashda tayanch bo‘la oladi."
+   },
+   "en": {
+    "t": "ODM 218.6.029-2017 \"Recommendations on establishing warranty periods for structural elements of highways and traffic management devices\"",
+    "ab": "An industry document recommended for use by Rosavtodor Order No. 4000-r of 15.12.2017 and sent by the Ministry of Transport to the regions by letter of 15.02.2018. It establishes recommended warranty periods for road elements (pavements, bases, structures) and traffic management devices; the text and accompanying documents are available on the page."
    }
   },
   "fileId": "",
@@ -3745,6 +3854,10 @@
    "uz": {
     "t": "Rossiya qoidalar to‘plami: Kam harakat intensivligidagi avtomobil yo‘llarini loyihalash va qurish",
     "ab": "Sutkasiga 400 tagacha avtomobil o‘tadigan IV–V toifali mahalliy va qishloq yo‘llarini soddalashtirilgan, tejamkor me’yorlar asosida loyihalash va qurish qoidalari. O‘zbekistonning keng qishloq yo‘llari tarmog‘ini arzonroq qurish va ta’mirlash uchun juda dolzarb."
+   },
+   "en": {
+    "t": "SP \"Design and construction of low-traffic-volume highways\" (final version, approved by Russian Ministry of Transport Order No. 291 of 30.09.2015)",
+    "ab": "Code of practice for regional, inter-municipal, local and private roads of categories IV–V with traffic of no more than 400 vehicles/day. For such roads it replaces certain provisions of SP 34.13330, SP 35.13330 and SP 78.13330; developed by ROSDORNII. The link leads to the final version on the Ministry of Transport website."
    }
   },
   "fileId": "",
@@ -3784,6 +3897,10 @@
    "uz": {
     "t": "SP 35.13330.2011 “Ko‘priklar va quvurlar” (SNiP 2.05.03-84* yangilangan tahriri)",
     "ab": "Avtomobil va temir yo‘llardagi ko‘priklar hamda suv o‘tkazuvchi quvurlarni loyihalashning asosiy Rossiya me’yorlari. O‘zbekistonda hanuz SNiP 2.05.03-84 an’analariga tayanilgani sababli, ko‘prik me’yorlarini yangilashda taqqoslash uchun muhim."
+   },
+   "en": {
+    "t": "SP 35.13330.2011 \"Bridges and culverts\" (updated edition of SNiP 2.05.03-84*)",
+    "ab": "The main Russian code of practice for the design of bridges and culverts on highways and railways, approved by the Russian Ministry of Regional Development on 28.12.2010, developed by TsNIIS. The link leads to a NormaCS reference card showing the document's status."
    }
   },
   "fileId": "",
@@ -3822,6 +3939,10 @@
    "uz": {
     "t": "Bojxona ittifoqi texnik reglamenti TR TS 014/2011 “Avtomobil yo‘llari xavfsizligi”",
     "ab": "Yevroosiyo iqtisodiy ittifoqi doirasida umumiy foydalanishdagi yo‘llar, yo‘l inshootlari va yo‘l qurilish materiallariga qo‘yiladigan majburiy xavfsizlik talablari. O‘zbekiston YeOIIda kuzatuvchi bo‘lgani va mintaqada GOSTlar keng qo‘llanishi sababli bu reglament amaliy ahamiyatga ega."
+   },
+   "en": {
+    "t": "Customs Union technical regulation TR TS 014/2011 \"Safety of Highways\"",
+    "ab": "The technical regulation, adopted by Customs Union Commission Decision No. 827 of 18.10.2011, establishes mandatory safety requirements for public roads and road structures in design, construction, reconstruction, major repair and operation, as well as for road construction materials. The text is posted on the website of the Russian Ministry of Transport."
    }
   },
   "fileId": "",
@@ -3859,6 +3980,10 @@
    "uz": {
     "t": "TR TS 014/2011 “Avtomobil yo‘llari xavfsizligi” texnik reglamentini qo‘llash bo‘yicha tavsiyalar",
     "ab": "Reglament talablarini loyihalash, qurilish, ta’mirlash va foydalanishda hamda yo‘l materiallari muvofiqligini tasdiqlashda qanday qo‘llashni tushuntiruvchi qo‘llanma. O‘zbekiston laboratoriyalari va sertifikatlash organlari uchun foydali amaliy manba."
+   },
+   "en": {
+    "t": "Recommendations on the application of the Customs Union technical regulation \"Safety of Highways\" (TR TS 014/2011)",
+    "ab": "Voluntary guidance (Moscow, 2014; final version) on applying TR TS 014/2011 in surveys, design, construction, repair and operation of roads and in conformity assessment of road construction materials. It is addressed to manufacturers, design and construction organisations, certification bodies, laboratories and supervisory authorities."
    }
   },
   "fileId": "",
@@ -3897,6 +4022,10 @@
    "uz": {
     "t": "STO AVTODOR 7.1-2013: “Avtodor” davlat kompaniyasining “Yashil standarti” (ekologik xavfsizlik)",
     "ab": "Avtomagistrallar va yo‘l bo‘yi servis obyektlarini loyihalash, qurish va ulardan foydalanishda ekologik talablar hamda reyting tizimi. O‘zbekistonda “yashil” yo‘l loyihalari va pullik magistrallar uchun ekologik mezonlar ishlab chiqishda namuna."
+   },
+   "en": {
+    "t": "STO AVTODOR 7.1-2013 \"Environmental safety. Green Standard of the State Company Avtodor\"",
+    "ab": "An organisation standard of the State Company Avtodor establishing environmental requirements for motorways and roadside service facilities at all life-cycle stages and the conformity assessment procedure. It provides a rating system with levels from \"green\" to \"platinum\"."
    }
   },
   "fileId": "",
@@ -3936,6 +4065,10 @@
    "uz": {
     "t": "Rossiya Federatsiyasi yo‘l xo‘jaligida standartlashtirish masalalariga tizimli yondashuv",
     "ab": "ROSDORNII mutaxassislarining maqolasi: yo‘l sohasidagi me’yoriy hujjatlar tizimini “qora quti” usulida tahlil qilib, yetishmayotgan va eskirgan talablarni aniqlash yo‘llari ko‘rsatilgan. O‘zbekiston yo‘l me’yorlarini inventarizatsiya qilish va yangilash ishlari uchun metodik yordam beradi."
+   },
+   "en": {
+    "t": "A systems approach to standardisation in the road sector of the Russian Federation",
+    "ab": "An article by ROSDORNII specialists applying systems analysis to the regulatory framework of Russia's road sector: external factors (legislation, TR TS 014/2011), objects and aspects of standardisation by life-cycle stage. The authors show how such analysis reveals gaps and outdated requirements in interstate and national standards."
    }
   },
   "fileId": "",
@@ -3973,6 +4106,10 @@
    "uz": {
     "t": "Xitoy: Avtomobil yo‘llari transport-muhandislik inshootlari standartlar tizimi (2023)",
     "ab": "Xitoyda yo‘l belgilari, to‘siqlar, yoritish, sinov uskunalari va boshqa transport-muhandislik inshootlari bo‘yicha amaldagi va rejalashtirilgan standartlarning tizimli ro‘yxati. O‘zbekistonda yo‘l jihozlari standartlarini tartibga solish uchun tuzilma namunasi bo‘ladi."
+   },
+   "ru": {
+    "t": "Китай: система стандартов на транспортно-инженерные сооружения автомобильных дорог (2023)",
+    "ab": "Систематизированный перечень действующих и планируемых в Китае стандартов на дорожные знаки, ограждения, освещение, испытательное оборудование и другие транспортно-инженерные сооружения. Служит образцом структуры для упорядочения стандартов на дорожное обустройство в Узбекистане."
    }
   },
   "fileId": "",
@@ -4011,6 +4148,10 @@
    "uz": {
     "t": "Xitoy: JTG/T 4240-2024 Yo‘l mulkiga yetkazilgan zararni joyida tekshirish texnik qoidalari",
     "ab": "Yo‘l mulki noqonuniy egallangan, buzilgan yoki ifloslantirilgan hollarda joyida tekshiruv o‘tkazish, uskunalar, usullar va hujjatlashtirish talablari. O‘zbekistonda yo‘l mulkini muhofaza qilish va zararni undirish tartibini takomillashtirishda foydali."
+   },
+   "ru": {
+    "t": "Китай: JTG/T 4240-2024 Технические правила обследования на месте ущерба, причинённого дорожному имуществу",
+    "ab": "Требования к проведению обследования на месте, оборудованию, методам и документированию в случаях незаконного занятия, повреждения или загрязнения дорожного имущества. Полезно при совершенствовании порядка охраны дорожного имущества и взыскания ущерба в Узбекистане."
    }
   },
   "fileId": "",
@@ -4048,6 +4189,10 @@
    "uz": {
     "t": "Xitoy: Amaldagi avtomobil yo‘llari muhandisligi tarmoq standartlari (normativlar) ro‘yxati (2025-yil 10-noyabr holatiga)",
     "ab": "Xitoy Transport vazirligi Avtomobil yo‘llari boshqarmasining 174 ta amaldagi JTG standart va smeta normativlari ro‘yxati. O‘zbekiston mutaxassislari uchun Xitoy yo‘l me’yorlarining eng so‘nggi to‘liq ko‘rsatkichi."
+   },
+   "ru": {
+    "t": "Китай: перечень действующих отраслевых стандартов (нормативов) в области дорожного строительства (по состоянию на 10 ноября 2025 года)",
+    "ab": "Перечень 174 действующих стандартов JTG и сметных нормативов Управления автомобильных дорог Министерства транспорта Китая. Наиболее свежий полный указатель китайских дорожных норм для специалистов Узбекистана."
    }
   },
   "fileId": "",
@@ -4085,6 +4230,10 @@
    "uz": {
     "t": "Xitoy: Transportda atrof-muhitni muhofaza qilish standartlar tizimi (2024)",
     "ab": "Transport sohasida energiya tejash, uglerod chiqindilarini kamaytirish, shovqin va ifloslanishni nazorat qilish hamda ekologik tiklash standartlari katalogi. O‘zbekiston yo‘l loyihalarida ekologik me’yorlarni shakllantirishda yo‘naltiruvchi manba."
+   },
+   "ru": {
+    "t": "Китай: система стандартов охраны окружающей среды на транспорте (2024)",
+    "ab": "Каталог стандартов в сфере транспорта по энергосбережению, сокращению выбросов углерода, контролю шума и загрязнения, а также экологическому восстановлению. Ориентирующий источник при формировании экологических норм в дорожных проектах Узбекистана."
    }
   },
   "fileId": "",
@@ -4122,6 +4271,10 @@
    "uz": {
     "t": "Xitoy: Transport tarmog‘i standartlarini boshqarish tartibi (2024)",
     "ab": "Xitoyda transport tarmoq standartlarini rejalashtirish, ishlab chiqish, ekspertiza, tasdiqlash, nashr etish va qayta ko‘rib chiqish tartibi. O‘zbekistonda yo‘l me’yorlarini ishlab chiqish jarayonini tashkil etishda tajriba sifatida qiziq."
+   },
+   "ru": {
+    "t": "Китай: порядок управления стандартами транспортной отрасли (2024)",
+    "ab": "Порядок планирования, разработки, экспертизы, утверждения, опубликования и пересмотра отраслевых стандартов транспорта в Китае. Интересен как опыт при организации процесса разработки дорожных норм в Узбекистане."
    }
   },
   "fileId": "",
@@ -4160,6 +4313,10 @@
    "uz": {
     "t": "Xitoy: Avtomobil yo‘llarini “14-besh yillik” davrida rivojlantirish rejasi",
     "ab": "2021–2025-yillarga mo‘ljallangan (2035-yilgacha istiqbol bilan) Xitoy avtomobil yo‘llari tarmog‘ini rivojlantirish, saqlash, xavfsizlik va “yashil” rivojlanish maqsadlari. O‘zbekiston yo‘l sohasini rivojlantirish strategiyasini ishlab chiqishda solishtirma manba."
+   },
+   "ru": {
+    "t": "Китай: план развития автомобильных дорог на период «14-й пятилетки»",
+    "ab": "Цели Китая по развитию, содержанию, безопасности и «зелёному» развитию сети автомобильных дорог на 2021–2025 годы (с перспективой до 2035 года). Сравнительный источник при разработке стратегии развития дорожной отрасли Узбекистана."
    }
   },
   "fileId": "",
@@ -4197,6 +4354,10 @@
    "uz": {
     "t": "Xitoy: Transport xavfsizligi va favqulodda vaziyatlarga javob berish standartlar tizimi (2022)",
     "ab": "Yo‘l qurilishi va saqlashdagi xavfsizlik, yo‘l belgilari, tunnellar va yo‘lda qutqaruv ishlari kabi yo‘nalishlarni qamrab olgan standartlar tizimi. O‘zbekistonda tog‘ yo‘llari va tunnellar xavfsizligi me’yorlarini ishlab chiqishda foydali."
+   },
+   "ru": {
+    "t": "Китай: система стандартов безопасности и реагирования на чрезвычайные ситуации на транспорте (2022)",
+    "ab": "Система стандартов, охватывающая такие направления, как безопасность при строительстве и содержании дорог, дорожные знаки, тоннели и аварийно-спасательные работы на дорогах. Полезна при разработке норм безопасности горных дорог и тоннелей в Узбекистане."
    }
   },
   "fileId": "",
@@ -4238,6 +4399,10 @@
    "uz": {
     "t": "O‘zbekiston Respublikasi transport sohasi bo‘yicha ma’lumot yig‘ish tadqiqoti: yakuniy hisobot",
     "ab": "JICA buyurtmasi bilan yapon konsalting kompaniyalari tomonidan 2025-yil oktabrda tayyorlangan O‘zbekiston transport sohasi tadqiqotining yakuniy hisoboti. Hujjat to‘g‘ridan-to‘g‘ri O‘zbekiston yo‘l va transport tarmog‘iga bag‘ishlangan bo‘lib, sohani rivojlantirish va xalqaro hamkorlik loyihalarini rejalashtirishda eng dolzarb manbalardan biridir."
+   },
+   "ru": {
+    "t": "Исследование по сбору данных о транспортном секторе Республики Узбекистан: итоговый отчёт",
+    "ab": "Итоговый отчёт исследования транспортного сектора Узбекистана, подготовленный японскими консалтинговыми компаниями по заказу JICA в октябре 2025 года. Документ непосредственно посвящён дорожной и транспортной сети Узбекистана и является одним из наиболее актуальных источников для планирования развития отрасли и проектов международного сотрудничества."
    }
   },
   "fileId": "",
@@ -4279,6 +4444,14 @@
    "uz": {
     "t": "O‘zbekiston Respublikasida transport sohasida ma’lumot yig‘ish bo‘yicha tadqiqot. Yakuniy hisobot (qisqacha mazmun)",
     "ab": "JICA transport sohasi tadqiqotining o‘zbek tilidagi (kirill yozuvida) qisqacha mazmuni, 2025-yil oktabr. O‘zbek tilida chop etilgani uchun mahalliy mutaxassislar va rahbarlar uchun bevosita foydalanishga qulay manba."
+   },
+   "ru": {
+    "t": "Исследование по сбору данных в транспортном секторе Республики Узбекистан. Итоговый отчёт (краткое содержание)",
+    "ab": "Краткое содержание на узбекском языке (кириллица), датированное октябрём 2025 года, исследования JICA по сбору данных о транспортном секторе Узбекистана. В сжатом виде излагает выводы полного итогового отчёта для узбекоязычных читателей."
+   },
+   "en": {
+    "t": "Data Collection Survey for the Transportation Sector in the Republic of Uzbekistan. Final Report (Executive Summary)",
+    "ab": "Uzbek-language (Cyrillic) executive summary, dated October 2025, of the JICA data collection survey on the transport sector of Uzbekistan. It condenses the findings of the full final report for Uzbek readers."
    }
   },
   "fileId": "",
@@ -4318,6 +4491,10 @@
    "uz": {
     "t": "Markaziy Osiyo va Kavkazda infratuzilmani rivojlantirish bo‘yicha ma’lumot yig‘ish tadqiqoti: O‘zbekiston bo‘yicha yakuniy hisobot",
     "ab": "JICA va Nomura Research Institute tomonidan 2019-yilda tayyorlangan hisobot O‘zbekistonda transport, shahar, energetika va boshqa infratuzilma ehtiyojlarini hamda DXSh huquqiy asoslarini tahlil qiladi. Yo‘l loyihalarini DXSh asosida moliyalashtirishni rejalashtirishda foydali."
+   },
+   "ru": {
+    "t": "Исследование по сбору данных о развитии инфраструктуры в Центральной Азии и на Кавказе: итоговый отчёт по Узбекистану",
+    "ab": "Отчёт, подготовленный JICA и Nomura Research Institute в 2019 году, анализирует потребности Узбекистана в транспортной, городской, энергетической и иной инфраструктуре, а также правовые основы ГЧП. Полезен при планировании финансирования дорожных проектов на основе ГЧП."
    }
   },
   "fileId": "",
@@ -4357,6 +4534,10 @@
    "uz": {
     "t": "O‘zbekistonga yo‘l qurilishi va saqlash texnikasini yetkazib berish loyihasi (II bosqich) bo‘yicha asosiy loyihalash tadqiqoti",
     "ab": "Yaponiya grant yordami doirasida Samarqand–G‘uzor–Termiz (378 km) magistral yo‘lini tiklash uchun yo‘l texnikasini yetkazib berish loyihasining 2004-yilgi asosiy loyihalash tadqiqoti. O‘zbekiston yo‘l xo‘jaligining texnika bilan ta’minlanishi tarixini o‘rganishda qimmatli hujjat."
+   },
+   "ru": {
+    "t": "Базовое проектное исследование по проекту поставки дорожно-строительной и эксплуатационной техники (II этап) в Республику Узбекистан",
+    "ab": "Базовое проектное исследование 2004 года по проекту поставки дорожной техники для восстановления магистральной дороги Самарканд–Гузар–Термез (378 км) в рамках грантовой помощи Японии. Ценный документ для изучения истории оснащения дорожного хозяйства Узбекистана техникой."
    }
   },
   "fileId": "",
@@ -4398,6 +4579,10 @@
    "uz": {
     "t": "Tojikistonda ko‘priklarni boshqarish salohiyatini rivojlantirish loyihasi: yakuniy hisobot",
     "ab": "JICA loyihasi doirasida Tojikiston Transport vazirligida ko‘priklar ro‘yxati, inspeksiya, diagnostika, ta’mirlash va o‘rta muddatli boshqaruv rejasini joriy etish tajribasi bayon qilingan. Qo‘shni davlat tajribasi O‘zbekistonda ko‘priklarni boshqarish tizimini yaratishda bevosita qo‘llanilishi mumkin."
+   },
+   "ru": {
+    "t": "Проект развития потенциала управления мостами в Таджикистане: итоговый отчёт",
+    "ab": "Изложен опыт внедрения в Министерстве транспорта Таджикистана в рамках проекта JICA реестра мостов, инспекции, диагностики, ремонта и среднесрочного плана управления. Опыт соседней страны может быть непосредственно применён при создании системы управления мостами в Узбекистане."
    }
   },
   "fileId": "",
@@ -4437,6 +4622,10 @@
    "uz": {
     "t": "Qirg‘iziston: Talas–Taraz yo‘lidagi Urmaral daryosi ko‘prigini rekonstruksiya qilish loyihasi bo‘yicha dastlabki tadqiqot hisoboti",
     "ab": "2016-yilgi toshqindan zarar ko‘rgan ko‘prikni qayta qurish, qirg‘oqni mustahkamlash va yondashuv yo‘lini yaxshilash bo‘yicha JICA tadqiqoti. O‘xshash tog‘oldi daryolaridagi ko‘priklarni toshqindan himoya qilishda O‘zbekiston uchun foydali tajriba."
+   },
+   "ru": {
+    "t": "Кыргызстан: отчёт о подготовительном обследовании по проекту реконструкции моста через реку Урмарал на дороге Талас–Тараз",
+    "ab": "Исследование JICA по восстановлению моста, пострадавшего от паводка 2016 года, укреплению берега и улучшению подходной дороги. Полезный опыт для Узбекистана в защите мостов на подобных предгорных реках от паводков."
    }
   },
   "fileId": "",
@@ -4476,6 +4665,10 @@
    "uz": {
     "t": "Qirg‘iziston: Bishkek–O‘sh yo‘lidagi Ko‘k-Art daryosi ko‘prigi rekonstruksiyasining keyingi bahosi (2018 moliya yili)",
     "ab": "Farg‘ona vodiysiga tutash hududdagi ko‘prik loyihasining natijalari va barqarorligi mustaqil baholangan, tayanchlarni muntazam tekshirish tavsiya etilgan. Vodiy yo‘llaridagi ko‘priklarni saqlash amaliyotida O‘zbekiston uchun dars bo‘ladigan manba."
+   },
+   "ru": {
+    "t": "Кыргызстан: оценка по завершении реконструкции моста через реку Кок-Арт на дороге Бишкек–Ош (2018 финансовый год)",
+    "ab": "Независимо оценены результаты и устойчивость проекта моста в районе, прилегающем к Ферганской долине; рекомендована регулярная проверка опор. Источник, полезный для Узбекистана в практике содержания мостов на дорогах долины."
    }
   },
   "fileId": "",
@@ -4514,6 +4707,10 @@
    "uz": {
     "t": "O‘zbekiston: Qoraqalpog‘iston va Xorazm mahalliy yo‘llar tarmog‘ini rekonstruksiya qilish loyihasi hujjati",
     "ab": "AIIB tomonidan 2025-yilda tasdiqlangan, 23 tumandagi 516 km gacha mahalliy yo‘llarni ikki bosqichda tiklashni nazarda tutuvchi loyiha hujjati. To‘g‘ridan-to‘g‘ri O‘zbekiston yo‘llariga oid, loyihalash, ekologik va ijtimoiy talablar bo‘yicha amaliy namuna."
+   },
+   "ru": {
+    "t": "Узбекистан: проектный документ по реконструкции сети местных дорог Каракалпакстана и Хорезма",
+    "ab": "Утверждённый AIIB в 2025 году проектный документ, предусматривающий восстановление в два этапа до 516 км местных дорог в 23 районах. Непосредственно относится к дорогам Узбекистана, практический пример по требованиям к проектированию, экологическим и социальным требованиям."
    }
   },
   "fileId": "",
@@ -4552,6 +4749,10 @@
    "uz": {
     "t": "O‘zbekiston: Mintaqaviy infratuzilma (yo‘llar) loyihasini tayyorlash — texnik yordam hisoboti",
     "ab": "Yaponiya maxsus fondi hisobidan G‘uzor–Beynov (AH-63/E-40) yo‘lini tiklash loyihasini tayyorlash uchun ADB texnik yordami, 2006-yil. O‘zbekistonning asosiy xalqaro yo‘llaridan biri bo‘yicha tarixiy-loyihaviy hujjat."
+   },
+   "ru": {
+    "t": "Узбекистан: подготовка проекта региональной инфраструктуры (дороги) — отчёт о технической помощи",
+    "ab": "Техническая помощь АБР за счёт Специального фонда Японии для подготовки проекта восстановления дороги Гузар–Бейнеу (AH-63/E-40), 2006 год. Историко-проектный документ по одной из основных международных дорог Узбекистана."
    }
   },
   "fileId": "",
@@ -4594,6 +4795,10 @@
    "uz": {
     "t": "O‘zbekiston: Davlat yo‘l korxonalarining ADB moliyalashtirgan loyihalarda ishtirok etish huquqi — yakuniy hisobot",
     "ab": "O‘zavtoyo‘l tizimidagi davlat korxonalarining xalqaro tenderlarda qatnashish talablariga mosligi tahlil qilingan va islohot choralari tavsiya etilgan. Yo‘l xo‘jaligida tashkiliy islohotlar va xaridlar tizimini o‘rganishda muhim."
+   },
+   "ru": {
+    "t": "Узбекистан: право государственных дорожных предприятий на участие в проектах, финансируемых АБР — итоговый отчёт",
+    "ab": "Проанализировано соответствие государственных предприятий системы Узавтойул требованиям участия в международных тендерах и рекомендованы меры реформирования. Важно при изучении организационных реформ и системы закупок в дорожном хозяйстве."
    }
   },
   "fileId": "",
@@ -4632,6 +4837,10 @@
    "uz": {
     "t": "O‘zbekiston yo‘l infratuzilmasi o‘zgarishlarini barqaror qilish yo‘li",
     "ab": "ADB bilim platformasidagi maqolada yo‘l tarmog‘ini rivojlantirishni moliyaviy jihatdan barqaror ushlab turish manbalari va loyihalarni ustuvorlashtirish tamoyillari ko‘rib chiqilgan. Bevosita O‘zbekiston yo‘l siyosatiga oid."
+   },
+   "ru": {
+    "t": "Путь к устойчивой трансформации дорожной инфраструктуры Узбекистана",
+    "ab": "В статье на платформе знаний АБР рассмотрены источники сохранения финансовой устойчивости развития дорожной сети и принципы приоритизации проектов. Непосредственно относится к дорожной политике Узбекистана."
    }
   },
   "fileId": "",
@@ -4670,6 +4879,10 @@
    "uz": {
     "t": "DXSh yo‘l loyihalari orqali O‘zbekistonning barqaror rivojlanishini ta’minlash",
     "ab": "Maqolada O‘zbekistonda yo‘l DXSh loyihalari (Toshkent–Andijon, Toshkent–Samarqand), pullik yo‘llarni joriy etish va moliyaviy xavflar tahlil qilingan. Pullik yo‘llar siyosatini ishlab chiqishda dolzarb."
+   },
+   "ru": {
+    "t": "Обеспечение устойчивого развития Узбекистана через дорожные проекты ГЧП",
+    "ab": "В статье проанализированы дорожные проекты ГЧП в Узбекистане (Ташкент–Андижан, Ташкент–Самарканд), внедрение платных дорог и финансовые риски. Актуально при разработке политики платных дорог."
    }
   },
   "fileId": "",
@@ -6204,6 +6417,10 @@
    "uz": {
     "t": "Ko‘priklarda yuvilishni baholash (HEC-18, 5-nashr)",
     "ab": "FHWAning 18-sonli gidravlik sirkulyari ko‘prik tayanchlari va qirg‘oq tayanchlari atrofidagi yuvilish chuqurligini hisoblash usullarini beradi. Mavjud ko‘priklarni yuvilish xavfiga ko‘ra baholash tartibi ham yoritilgan. O‘zbekiston yo‘llari uchun ahamiyati: Amudaryo, Sirdaryo va tog‘ daryolari ustidagi ko‘priklarni loyihalash va ekspertizasida bevosita qo‘llash mumkin."
+   },
+   "ru": {
+    "t": "Оценка размыва у мостов (HEC-18, 5-е издание)",
+    "ab": "Гидравлический циркуляр FHWA № 18 даёт методы расчёта глубины размыва у промежуточных и береговых опор мостов. Освещён также порядок оценки существующих мостов по опасности размыва. Значение для дорог Узбекистана: может непосредственно применяться при проектировании и экспертизе мостов через Амударью, Сырдарью и горные реки."
    }
   },
   "fileId": "",
@@ -6245,6 +6462,10 @@
    "uz": {
     "t": "Avtomobil yo‘li inshootlarida daryo o‘zani barqarorligi (HEC-20, 4-nashr)",
     "ab": "Qo‘llanma daryo o‘zanining gorizontal va vertikal siljishlarini aniqlash hamda ko‘prik va quvurlarga xavfini baholash usullarini bayon qiladi. Geomorfologik tahlil va himoya choralarini tanlash tartibi berilgan. O‘zbekiston yo‘llari uchun ahamiyati: o‘zani tez o‘zgaradigan Markaziy Osiyo daryolari ustidagi inshootlar uchun foydali."
+   },
+   "ru": {
+    "t": "Устойчивость русла реки у дорожных сооружений (HEC-20, 4-е издание)",
+    "ab": "Руководство излагает методы выявления горизонтальных и вертикальных смещений русла реки и оценки их опасности для мостов и труб. Приведён порядок геоморфологического анализа и выбора защитных мер. Значение для дорог Узбекистана: полезно для сооружений на реках Центральной Азии с быстро меняющимся руслом."
    }
   },
   "fileId": "",
@@ -6285,6 +6506,10 @@
    "uz": {
     "t": "Shahar hududida suv qochirishni loyihalash (HEC-22, 4-nashr)",
     "ab": "2024-yilgi nashr qatnov qismidan suvni qochirish, suv qabul qilgichlar, yomg‘ir kanalizatsiyasi va suvni ushlab turish inshootlarini loyihalashni qamrab oladi. Avvalgi 2009-yilgi nashr o‘rnini bosadi. O‘zbekiston yo‘llari uchun ahamiyati: shahar ko‘chalari va aylanma yo‘llarda suv to‘planishi muammosini hal qilishda qo‘llanma bo‘ladi."
+   },
+   "ru": {
+    "t": "Проектирование водоотвода в городских условиях (HEC-22, 4-е издание)",
+    "ab": "Издание 2024 года охватывает проектирование отвода воды с проезжей части, водоприёмников, ливневой канализации и водоудерживающих сооружений. Заменяет предыдущее издание 2009 года. Значение для дорог Узбекистана: служит руководством при решении проблемы скопления воды на городских улицах и кольцевых дорогах."
    }
   },
   "fileId": "",
@@ -6326,6 +6551,10 @@
    "uz": {
     "t": "Avtomobil yo‘llari gidrologiyasi (HDS-2, 3-nashr)",
     "ab": "Qo‘llanma yo‘l suv o‘tkazish inshootlari uchun hisobiy suv sarfini aniqlash usullarini — yog‘in-oqim modellari, toshqinlarni statistik tahlili va gidrograflarni — bayon qiladi. O‘zbekiston yo‘llari uchun ahamiyati: sel va toshqin xavfi yuqori tog‘oldi hududlarida quvur va ko‘priklarni to‘g‘ri o‘lchamlash uchun zarur."
+   },
+   "ru": {
+    "t": "Гидрология автомобильных дорог (HDS-2, 3-е издание)",
+    "ab": "Руководство излагает методы определения расчётных расходов воды для дорожных водопропускных сооружений — модели «осадки–сток», статистический анализ паводков и гидрографы. Значение для дорог Узбекистана: необходимо для правильного назначения размеров труб и мостов в предгорных районах с высокой селевой и паводковой опасностью."
    }
   },
   "fileId": "",
@@ -6365,6 +6594,10 @@
    "uz": {
     "t": "Yo‘l bo‘yi ariqlarini egiluvchan qoplamalar bilan loyihalash (HEC-15)",
     "ab": "Sirkulyar kyuvet va ariqlarni o‘t, tosh to‘kma, gabion va boshqa egiluvchan qoplamalar bilan eroziyadan himoyalash usulini beradi. Urinma kuchlanishga asoslangan hisob tartibi misollar bilan keltirilgan. O‘zbekiston yo‘llari uchun ahamiyati: yo‘l poyi yon ariqlarining yuvilishini kamaytirish uchun amaliy usul."
+   },
+   "ru": {
+    "t": "Проектирование придорожных канав с гибкими креплениями (HEC-15)",
+    "ab": "Циркуляр даёт метод защиты кюветов и канав от эрозии травяным покровом, каменной наброской, габионами и другими гибкими креплениями. Порядок расчёта на основе касательного напряжения приведён с примерами. Значение для дорог Узбекистана: практический метод снижения размыва боковых канав земляного полотна."
    }
   },
   "fileId": "",
@@ -6404,6 +6637,10 @@
    "uz": {
     "t": "Quvurlar va kanallar uchun energiya so‘ndirgichlarni gidravlik loyihalash (HEC-14)",
     "ab": "Qo‘llanma quvur chiqishidagi yuvilishni bashorat qilish va tosh to‘shamalar, pog‘onali inshootlar, tinchlantirish havzalarini loyihalash usullarini beradi. O‘zbekiston yo‘llari uchun ahamiyati: qiya joylardagi yo‘l quvurlari chiqishida eroziyaning oldini olishda qo‘llaniladi."
+   },
+   "ru": {
+    "t": "Гидравлическое проектирование гасителей энергии для труб и каналов (HEC-14)",
+    "ab": "Руководство даёт методы прогнозирования размыва на выходе труб и проектирования каменных рисберм, перепадов и водобойных колодцев. Значение для дорог Узбекистана: применяется для предотвращения эрозии на выходе дорожных труб на склонах."
    }
   },
   "fileId": "",
@@ -6441,6 +6678,10 @@
    "uz": {
     "t": "Avtomobil yo‘li suv o‘tkazgich quvurlarini gidravlik loyihalash (HDS-5, 3-nashr)",
     "ab": "Qo‘llanma quvurlarning kirish va chiqish nazorati rejimlari, takomillashtirilgan kirish qismlari va loyihalash tartibini batafsil yoritadi. Sahifada to‘liq PDF (taxminan 49 MB) havolasi bor. O‘zbekiston yo‘llari uchun ahamiyati: yo‘l tarmog‘idagi minglab quvurlarni hisoblash va qayta tiklashda asosiy manba."
+   },
+   "ru": {
+    "t": "Гидравлическое проектирование водопропускных труб на автомобильных дорогах (HDS-5, 3-е издание)",
+    "ab": "Руководство подробно освещает режимы работы труб с контролем на входе и выходе, усовершенствованные входные оголовки и порядок проектирования. На странице есть ссылка на полный PDF (около 49 МБ). Значение для дорог Узбекистана: основной источник при расчёте и восстановлении тысяч труб дорожной сети."
    }
   },
   "fileId": "",
@@ -6485,6 +6726,10 @@
    "uz": {
     "t": "Transport geotexnik elementlari va poydevorlarini LRFD bo‘yicha seysmik hisoblash (GEC 3)",
     "ab": "Qo‘llanma seysmik xavfni baholash, gruntning seysmik javobi, suyuqlanish, qiyaliklar, tirgak devorlar va poydevorlarni zilzilaga hisoblashni qamrab oladi. O‘zbekiston yo‘llari uchun ahamiyati: seysmik faol O‘zbekistonda ko‘priklar va yo‘l ko‘tarmalarini loyihalashda juda dolzarb."
+   },
+   "ru": {
+    "t": "Сейсмический расчёт транспортных геотехнических элементов и фундаментов по LRFD (GEC 3)",
+    "ab": "Руководство охватывает оценку сейсмической опасности, сейсмический отклик грунта, разжижение, расчёт откосов, подпорных стен и фундаментов на землетрясение. Значение для дорог Узбекистана: весьма актуально при проектировании мостов и дорожных насыпей в сейсмически активном Узбекистане."
    }
   },
   "fileId": "",
@@ -6527,6 +6772,10 @@
    "uz": {
     "t": "Mexanik mustahkamlangan grunt (armogrunt) devorlarini loyihalash va qurish (GEC 11, 2023)",
     "ab": "2023-yilgi yangilangan sirkulyar armogrunt devorlar uchun materiallar, LRFD hisobi, qurilish nazorati va tekshiruvni bayon qiladi. O‘zbekiston yo‘llari uchun ahamiyati: yo‘l o‘tkazgichlar va tog‘ yo‘llarida tirgak devorlarni arzonroq qurish imkonini beradi."
+   },
+   "ru": {
+    "t": "Проектирование и строительство стен из механически стабилизированного грунта (армогрунта) (GEC 11, 2023)",
+    "ab": "Обновлённый в 2023 году циркуляр описывает материалы, расчёт по LRFD, контроль строительства и проверку для армогрунтовых стен. Значение для дорог Узбекистана: позволяет дешевле строить подпорные стены на путепроводах и горных дорогах."
    }
   },
   "fileId": "",
@@ -6572,6 +6821,10 @@
    "uz": {
     "t": "Gruntlarni mustahkamlash usullari bo‘yicha qo‘llanma, I jild (GEC 13)",
     "ab": "Qo‘llanma zaif gruntlarni zichlash, konsolidatsiyalash, armirlash va kimyoviy barqarorlashtirish texnologiyalarini tanlash va loyihalashni yoritadi. O‘zbekiston yo‘llari uchun ahamiyati: cho‘kuvchan lyoss va sho‘rlangan gruntlarda yo‘l poyi qurishda dolzarb."
+   },
+   "ru": {
+    "t": "Справочное руководство по методам укрепления грунтов, том I (GEC 13)",
+    "ab": "Руководство освещает выбор и проектирование технологий уплотнения, консолидации, армирования и химической стабилизации слабых грунтов. Значение для дорог Узбекистана: актуально при сооружении земляного полотна на просадочных лёссовых и засолённых грунтах."
    }
   },
   "fileId": "",
@@ -6612,6 +6865,10 @@
    "uz": {
     "t": "Yo‘l to‘shamalarining geotexnik jihatlari",
     "ab": "Qo‘llanma yo‘l poyi gruntini tavsiflash, bog‘lanmagan asos materiallari, drenaj va gruntni barqarorlashtirishni qattiq va nobikr to‘shamalar loyihasi bilan bog‘laydi. O‘zbekiston yo‘llari uchun ahamiyati: to‘shamalarning muddatidan oldin buzilishi ko‘pincha grunt asosga bog‘liq bo‘lgani uchun muhim."
+   },
+   "ru": {
+    "t": "Геотехнические аспекты дорожных одежд",
+    "ab": "Руководство связывает характеристику грунта земляного полотна, несвязные материалы оснований, дренаж и стабилизацию грунта с проектированием жёстких и нежёстких дорожных одежд. Значение для дорог Узбекистана: важно, поскольку преждевременное разрушение дорожных одежд часто связано с грунтовым основанием."
    }
   },
   "fileId": "",
@@ -6654,6 +6911,10 @@
    "uz": {
     "t": "Geoxavflar, ekstremal ob-havo va iqlim o‘zgarishiga chidamlilik qo‘llanmasi",
     "ab": "Qo‘llanma ko‘chki, tosh qulashi va sel kabi geoxavflarni ekstremal ob-havo va iqlim o‘zgarishi sharoitida baholash va boshqarishni bayon qiladi. O‘zbekiston yo‘llari uchun ahamiyati: Qamchiq, Toshkent–O‘sh kabi tog‘ yo‘llarida ko‘chki va sel xavfini boshqarishga mos."
+   },
+   "ru": {
+    "t": "Руководство по геологическим опасностям, экстремальным погодным явлениям и устойчивости к изменению климата",
+    "ab": "Руководство описывает оценку и управление такими геологическими опасностями, как оползни, камнепады и сели, в условиях экстремальной погоды и изменения климата. Значение для дорог Узбекистана: подходит для управления оползневой и селевой опасностью на горных дорогах, таких как Камчик, Ташкент–Ош."
    }
   },
   "fileId": "",
@@ -6696,6 +6957,10 @@
    "uz": {
     "t": "Qayta ishlangan bog‘lovchi ulushi yuqori asfalt aralashmalarining chidamliligi (NCHRP 1130)",
     "ab": "Hisobot RAP va RAS ulushi yuqori aralashmalarni yorilish, iz hosil bo‘lishi va namlikka chidamliligini saqlagan holda loyihalash bosqichlarini taklif qiladi. O‘zbekiston yo‘llari uchun ahamiyati: eski qoplamani qayta ishlash orqali bitum va chaqiqtoshni tejash imkonini beradi."
+   },
+   "ru": {
+    "t": "Долговечность асфальтовых смесей с высокой долей переработанного вяжущего (NCHRP 1130)",
+    "ab": "В отчёте предложены этапы проектирования смесей с высокой долей RAP и RAS с сохранением стойкости к трещинообразованию, колееобразованию и воздействию влаги. Значение для дорог Узбекистана: позволяет экономить битум и щебень за счёт переработки старого покрытия."
    }
   },
   "fileId": "",
@@ -6737,6 +7002,10 @@
    "uz": {
     "t": "Qoplama holatini avtomatik baholashda sun’iy intellekt (NCHRP Synthesis 636)",
     "ab": "Sintez AQSh shtat transport departamentlarida qoplama nuqsonlarini avtomatik aniqlash va mashinaviy o‘qitishni qo‘llash tajribasini umumlashtiradi. Ma’lumotlarni integratsiyalash va etalon ma’lumotlar muammolari qayd etilgan. O‘zbekiston yo‘llari uchun ahamiyati: yo‘l holatini raqamli monitoring qilish tizimini yaratishda tayyor tajriba."
+   },
+   "ru": {
+    "t": "Искусственный интеллект в автоматической оценке состояния покрытия (NCHRP Synthesis 636)",
+    "ab": "Обзор обобщает опыт департаментов транспорта штатов США по автоматическому выявлению дефектов покрытия и применению машинного обучения. Отмечены проблемы интеграции данных и эталонных данных. Значение для дорог Узбекистана: готовый опыт при создании системы цифрового мониторинга состояния дорог."
    }
   },
   "fileId": "",
@@ -6779,6 +7048,10 @@
    "uz": {
     "t": "LTPP ma’lumotlari tahlili: FWD va bo‘ylama profil o‘lchovlaridan foydalanishni takomillashtirish",
     "ab": "Tadqiqot iqlimning qoplama javobiga ta’sirini o‘rganib, FWD egilishlarini harorat va mavsumga moslash hamda beton plitalarning qiyshayishini baholash usullarini beradi. O‘zbekiston yo‘llari uchun ahamiyati: keskin kontinental iqlimda FWD sinovlarini to‘g‘ri talqin qilish uchun kerak."
+   },
+   "ru": {
+    "t": "Анализ данных LTPP: совершенствование использования измерений FWD и продольного профиля",
+    "ab": "Исследование изучает влияние климата на отклик покрытия и даёт методы приведения прогибов FWD к температуре и сезону, а также оценки коробления бетонных плит. Значение для дорог Узбекистана: необходимо для правильной интерпретации испытаний FWD в резко континентальном климате."
    }
   },
   "fileId": "",
@@ -6816,6 +7089,10 @@
    "uz": {
     "t": "Bog‘langan va bog‘lanmagan arqonli oldindan zo‘riqtirilgan beton ko‘prik elementlarini loyihalash va qurish (NCHRP 1139)",
     "ab": "Hisobot bog‘lanmagan yoki aralash arqonli zo‘riqtirilgan beton elementlarni qo‘llash, ularning afzalliklari va loyihalash tavsiyalarini ko‘rib chiqadi. Ilovalar NCHRP Web-Only 417 hujjatida. O‘zbekiston yo‘llari uchun ahamiyati: zamonaviy uzun oraliqli beton ko‘priklarning chidamliligini oshirishda foydali."
+   },
+   "ru": {
+    "t": "Проектирование и строительство элементов мостов из предварительно напряжённого бетона со сцепленными и несцепленными канатами (NCHRP 1139)",
+    "ab": "В отчёте рассмотрено применение напряжённых бетонных элементов с несцепленными или смешанными канатами, их преимущества и рекомендации по проектированию. Приложения — в документе NCHRP Web-Only 417. Значение для дорог Узбекистана: полезно для повышения долговечности современных большепролётных бетонных мостов."
    }
   },
   "fileId": "",
@@ -6853,6 +7130,10 @@
    "uz": {
     "t": "Avtomobil yo‘llarini loyihalash qo‘llanmasi (Caltrans HDM, 7-nashr)",
     "ab": "Kaliforniya transport departamentining qo‘llanmasi geometrik loyiha, suv qochirish, yo‘l to‘shamalari, velosiped yo‘laklari va boshqa elementlar bo‘yicha standartlarni belgilaydi. Sahifada boblar va 2025-yil avgustdagi yig‘ma PDF mavjud. O‘zbekiston yo‘llari uchun ahamiyati: seysmik va issiq-quruq iqlimli shtat tajribasi O‘zbekiston normalarini yangilashda taqqoslash uchun qulay."
+   },
+   "ru": {
+    "t": "Руководство по проектированию автомобильных дорог (Caltrans HDM, 7-е издание)",
+    "ab": "Руководство Департамента транспорта Калифорнии устанавливает стандарты по геометрическому проектированию, водоотводу, дорожным одеждам, велодорожкам и другим элементам. На странице доступны главы и сводный PDF от августа 2025 года. Значение для дорог Узбекистана: опыт штата с сейсмичностью и жарким сухим климатом удобен для сравнения при обновлении норм Узбекистана."
    }
   },
   "fileId": "",
@@ -38842,7 +39123,16 @@
   "abs": "Texnika fanlari doktori (DSc) dissertatsiyasi, ixtisoslik 05.09.05 – Qurilish materiallari va buyumlari. Himoya TDTrU huzuridagi DSc.10/2025.27.12.T.01.01 raqamli ilmiy kengashda 2026-yil 9-dekabr kuni soat 15:00 da (bosh bino, 264-xona) e’lon qilingan. Havola UzA dagi himoya to‘g‘risidagi e’longa olib boradi; ish avtomobil yo‘llari ekspluatatsiya sharoitlarini hisobga olib og‘ir yo‘l betonini qo‘llashning nazariy va metodologik asoslariga bag‘ishlangan.",
   "link": "https://uza.uz/uz/posts/amirov-tursoat-jummaevichning-texnika-fanlari-doktori-dsc-dissertaciya-ishi-himoyasi-togrisida_947138",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Теоретические и методологические основы применения тяжёлого дорожного бетона с учётом условий эксплуатации автомобильных дорог",
+    "ab": "Диссертация доктора технических наук (DSc), специальность 05.09.05 – Строительные материалы и изделия. Защита объявлена в научном совете DSc.10/2025.27.12.T.01.01 при ТГТУ 9 декабря 2026 года в 15:00 (главное здание, ауд. 264). Ссылка ведёт на объявление о защите на UzA; работа посвящена теоретическим и методологическим основам применения тяжёлого дорожного бетона с учётом условий эксплуатации автомобильных дорог."
+   },
+   "en": {
+    "t": "Theoretical and methodological foundations for the use of heavy road concrete taking into account highway operating conditions",
+    "ab": "Doctor of Technical Sciences (DSc) dissertation, specialty 05.09.05 – Building materials and products. The defence has been announced at scientific council DSc.10/2025.27.12.T.01.01 at TSTU on 9 December 2026 at 15:00 (main building, room 264). The link leads to the defence announcement on UzA; the work is devoted to the theoretical and methodological foundations for using heavy road concrete taking into account highway operating conditions."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -38874,7 +39164,16 @@
   "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi avtoreferati, ixtisoslik 05.08.06 – G‘ildirakli va gusenitsali mashinalar va ularni ishlatish; ilmiy kengash DSc.15/31.08.2022.T.73.03 (TDTrU), 2025-yil. Yuk terminallarida transport turlari faoliyatini markazlashgan muvofiqlashtirish xizmati, ombor parametrlari, avtomobillar kelishining diskret-hodisali modeli va zaxira modeli ishlab chiqilgan; natijalar «Temiryo‘linfratuzilma» AJda joriy etilgan. Himoya sanasi avtoreferatda ko‘rsatilmagan.",
   "link": "https://api.ziyonet.uz/api/uzc/library/download?book_id=138206",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Совершенствование методики координации логистической деятельности видов транспорта на грузовых терминалах (автореферат)",
+    "ab": "Автореферат диссертации доктора философии (PhD) по техническим наукам, специальность 05.08.06 – Колёсные и гусеничные машины и их эксплуатация; научный совет DSc.15/31.08.2022.T.73.03 (ТГТУ), 2025 год. Разработаны служба централизованной координации деятельности видов транспорта на грузовых терминалах, параметры склада, дискретно-событийная модель прибытия автомобилей и модель запасов; результаты внедрены в АО «Temiryo‘linfratuzilma». Дата защиты в автореферате не указана."
+   },
+   "en": {
+    "t": "Improving the methodology for coordinating the logistics activities of transport modes at freight terminals (dissertation abstract)",
+    "ab": "Abstract of a Doctor of Philosophy (PhD) dissertation in technical sciences, specialty 05.08.06 – Wheeled and tracked vehicles and their operation; scientific council DSc.15/31.08.2022.T.73.03 (TSTU), 2025. A centralised coordination service for transport modes at freight terminals, warehouse parameters, a discrete-event model of vehicle arrivals and an inventory model were developed; the results were implemented at JSC \"Temiryo‘linfratuzilma\". The defence date is not given in the abstract."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -38908,7 +39207,16 @@
   "abs": "Shahar ko‘chalaridagi asfaltbeton qoplamalarni namlikdan himoyalash choralari ko‘rib chiqilgan: suyuq bitum bilan sirtga ishlov berish (silkoating) hamda qoplama ostiga geotekstil, georeshetka va geoto‘rlar yotqizish. Maqola sharhlovchi xarakterga ega, amaliy tavsiyalar beradi. «Тенденции и перспективы развития городов» jurnali, 1(1), 2023, 84–90-betlar; ochiq PDF (CC BY 4.0).",
   "link": "https://inlibrary.uz/index.php/prospects-urban-development/article/view/27245",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Разработка предложений по защите дорожных покрытий городских улиц и дорог от влаги",
+    "ab": "Рассмотрены меры защиты асфальтобетонных покрытий городских улиц от влаги: поверхностная обработка жидким битумом (силкоутинг), а также укладка под покрытие геотекстиля, георешёток и геосеток. Статья носит обзорный характер, даёт практические рекомендации. Журнал «Тенденции и перспективы развития городов», 1(1), 2023, с. 84–90; открытый PDF (CC BY 4.0)."
+   },
+   "en": {
+    "t": "Developing proposals for protecting urban street and road pavements from moisture",
+    "ab": "Measures to protect asphalt concrete pavements of urban streets from moisture are considered: surface treatment with liquid bitumen (seal coating) and placing geotextiles, geogrids and geonets beneath the pavement. The article is a review and gives practical recommendations. Journal \"Trends and Prospects of Urban Development\", 1(1), 2023, pp. 84–90; open PDF (CC BY 4.0)."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -38945,6 +39253,10 @@
    "uz": {
     "t": "Asfaltbeton qoplamaning mustahkamligini oshirish",
     "ab": "Bitum va asfaltbetonga sirt faol qo‘shimchalar (Topcel, Viatop 66, EkoTop, aramid tola, monoetanolamin, rezina kukuni va boshqalar) qo‘shib GOST bo‘yicha tayyorlangan namunalar sinalgan. Bir qator qo‘shimchalar 50 °C dagi siqilishdagi mustahkamlikni oshirgan (rezina kukuni bilan taxminan 1,2 dan 2,2 MPa gacha); mualliflar xizmat muddati 25–35% uzayishini baholaydi. Issiq iqlimli O‘zbekiston yo‘llarida iz hosil bo‘lishiga qarshi mahalliy yechimlarni tanlashda foydali."
+   },
+   "ru": {
+    "t": "Повышение прочности асфальтобетонного покрытия",
+    "ab": "Испытаны образцы, приготовленные по ГОСТ с добавлением в битум и асфальтобетон поверхностно-активных добавок (Topcel, Viatop 66, EkoTop, арамидное волокно, моноэтаноламин, резиновая крошка и др.). Ряд добавок повысил прочность при сжатии при 50 °C (с резиновой крошкой — примерно с 1,2 до 2,2 МПа); авторы оценивают увеличение срока службы на 25–35%. Полезно при выборе местных решений против колееобразования на дорогах Узбекистана с жарким климатом."
    }
   },
   "fileId": "",
@@ -38979,7 +39291,16 @@
   "abs": "Yo‘l qoplamasi sirti notekisligining avtomobil harakat ravonligi, xavfsizligi va ekspluatatsion ko‘rsatkichlariga — tebranish, boshqaruvchanlik, turg‘unlik va yoqilg‘i sarfiga ta’siri tahlil qilingan. «Ilmiy tadqiqotlar va jamiyat muammolari» konferensiyasi materiali (3.06.2026), Zenodo’da ochiq PDF.",
   "link": "https://zenodo.org/records/20520344",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Исследование влияния неровности поверхности на параметры",
+    "ab": "Проанализировано влияние неровности поверхности дорожного покрытия на плавность движения автомобиля, безопасность и эксплуатационные показатели — вибрацию, управляемость, устойчивость и расход топлива. Материал конференции «Научные исследования и проблемы общества» (3.06.2026), открытый PDF на Zenodo."
+   },
+   "en": {
+    "t": "Study of the effect of surface unevenness on parameters",
+    "ab": "The effect of road pavement surface unevenness on vehicle ride smoothness, safety and operating performance — vibration, handling, stability and fuel consumption — is analysed. Proceedings of the conference \"Scientific Research and Problems of Society\" (3.06.2026), open PDF on Zenodo."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -39019,6 +39340,10 @@
    "uz": {
     "t": "Yo‘l to‘shamalarida mustahkamlangan lyoss gruntlarning mexanik xossalari",
     "ab": "TDTrU «Avtomobil yo‘llarini izlanish va loyihalash» kafedrasi olimlari modifikator bilan mustahkamlangan lyoss gruntlarning mexanik xossalarini laboratoriyada o‘rgangan. Mustahkamlangan yo‘l poyi yer ishlari hajmi va qum-shag‘al sarfini kamaytirishi, yo‘l xizmat muddatini uzaytirishi ko‘rsatilgan. Lyoss gruntlar keng tarqalgan O‘zbekiston hududlarida yo‘l qurilishini arzonlashtirish uchun bevosita ahamiyatli."
+   },
+   "ru": {
+    "t": "Механические свойства армированных лёссовых грунтов в дорожных одеждах",
+    "ab": "Учёные кафедры «Изыскание и проектирование автомобильных дорог» ТГТУ в лаборатории изучили механические свойства лёссовых грунтов, укреплённых модификатором. Показано, что укреплённое земляное полотно сокращает объём земляных работ и расход песчано-гравийной смеси, увеличивает срок службы дороги. Непосредственно значимо для удешевления дорожного строительства в районах Узбекистана с широким распространением лёссовых грунтов."
    }
   },
   "fileId": "",
@@ -39057,6 +39382,10 @@
    "uz": {
     "t": "O‘zbekiston Respublikasi avtomobil-yo‘l majmuasini takomillashtirishning o‘ziga xos xususiyatlari",
     "ab": "Maqolada avtomobillar va yo‘llar yagona «avtomobil-yo‘l majmuasi» tizimi sifatida qaralib, O‘zbekiston yo‘l xo‘jaligi samaradorligini oshirish yo‘nalishlari muhokama qilingan. Yo‘l sohasini boshqarish va moliyalashtirish islohotlari bilan shug‘ullanuvchi mutaxassislar uchun foydali."
+   },
+   "ru": {
+    "t": "Особенности совершенствования автомобильно-дорожного комплекса Республики Узбекистан",
+    "ab": "В статье автомобили и дороги рассматриваются как единая система «автомобильно-дорожного комплекса» и обсуждаются направления повышения эффективности дорожного хозяйства Узбекистана. Полезно для специалистов, занимающихся реформами управления и финансирования дорожной отрасли."
    }
   },
   "fileId": "",
@@ -39094,6 +39423,10 @@
    "uz": {
     "t": "Harorat omilining yo‘l to‘shamalari sifatiga ta’siri",
     "ab": "Avtomobil yo‘llari ilmiy-tadqiqot instituti «Diagnostika» bo‘limi rahbari maqolasida qisqa va uzoq muddatli harorat tsikllarining asfaltbeton qoplamalarga ta’siri Jizzax viloyati misolida o‘rganilgan; 1882–2021-yillar meteoma’lumotlari o‘rtacha yillik haroratning ~0,95 °C ga oshganini ko‘rsatadi. Loyihalash va saqlashda harorat omilini hisobga olish tavsiya etiladi — iqlim isishi sharoitida O‘zbekiston yo‘llari uchun dolzarb."
+   },
+   "ru": {
+    "t": "Влияние температурного фактора на качество дорожных одежд",
+    "ab": "В статье руководителя отдела «Диагностика» Научно-исследовательского института автомобильных дорог на примере Джизакской области изучено влияние кратко- и долгосрочных температурных циклов на асфальтобетонные покрытия; метеоданные за 1882–2021 годы показывают рост среднегодовой температуры примерно на 0,95 °C. Рекомендуется учитывать температурный фактор при проектировании и содержании — актуально для дорог Узбекистана в условиях потепления климата."
    }
   },
   "fileId": "",
@@ -39134,6 +39467,10 @@
    "uz": {
     "t": "Asfaltbeton aralashmalarida modifikatsiyalangan kul asosidagi mineral kukunlardan foydalanish",
     "ab": "Qozog‘iston yo‘l ilmiy-tadqiqot instituti va L.N. Gumilyov nomidagi YeMU olimlari tabiiy karbonat kukuni o‘rniga organo-mineral modifikator bilan faollashtirilgan quruq va gidrokulni sinagan. Gidrokulli aralashma siqilishda 10,7 MPa gacha mustahkamlik va 0,95 suvga chidamlilik, quruq kulli aralashma esa eng yaxshi izga va yoriqqa chidamlilik (4,8 MPa) ko‘rsatgan. IES kullari ko‘p bo‘lgan O‘zbekistonda mineral kukun tanqisligini kamaytirish uchun qo‘shni davlat tajribasi sifatida muhim."
+   },
+   "ru": {
+    "t": "Использование модифицированных минеральных порошков на основе золы в асфальтобетонных смесях",
+    "ab": "Учёные Казахстанского дорожного научно-исследовательского института и ЕНУ им. Л.Н. Гумилёва испытали вместо природного карбонатного порошка сухую золу и гидрозолу, активированные органоминеральным модификатором. Смесь с гидрозолой показала прочность при сжатии до 10,7 МПа и водостойкость 0,95, а смесь с сухой золой — наилучшую стойкость к колееобразованию и трещинам (4,8 МПа). Важно как опыт соседней страны для снижения дефицита минерального порошка в Узбекистане, где много золы ТЭС."
    }
   },
   "fileId": "",
@@ -39167,7 +39504,16 @@
   "abs": "Yillik statistik ko‘rsatkich (ID 1.06.01.0013): avtomobil transportida tashilgan yo‘lovchilar soni, mln kishi, 2000–2025-yillar (2000-yil 3284,7; 2025-yil 7586,0). SIAT/SDMX metama’lumot va jadval PDF shaklida, oxirgi yangilanish 2026-yil 14-iyul.",
   "link": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_599.pdf",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Количество пассажиров, перевезённых автомобильным транспортом (годовой) — метаданные статистического показателя",
+    "ab": "Годовой статистический показатель (ID 1.06.01.0013): количество пассажиров, перевезённых автомобильным транспортом, млн человек, 2000–2025 годы (2000 год — 3284,7; 2025 год — 7586,0). Метаданные SIAT/SDMX и таблица в формате PDF, последнее обновление — 14 июля 2026 года."
+   },
+   "en": {
+    "t": "Number of passengers carried by road transport (annual) — statistical indicator metadata",
+    "ab": "Annual statistical indicator (ID 1.06.01.0013): number of passengers carried by road transport, million people, 2000–2025 (2000: 3284.7; 2025: 7586.0). SIAT/SDMX metadata and table in PDF format, last updated 14 July 2026."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -39200,7 +39546,12 @@
   "abs": "Avtomobil yo‘llari qo‘mitasining loyiha holati sahifasi (2026-yil 8-aprel yangilangan): OTBning 240 mln AQSh dollarlik qarzi (PQ-157, 15.04.2024) hisobidan 841 km mahalliy yo‘llarni sement-beton qoplama bilan qurish — 2-bosqich 150 km, 3-bosqich 691 km. Sirdaryo va Jizzax viloyatlarida texnik nazorat ostida qurilish, boshqa hududlarda tenderlar jarayoni haqida ma’lumot beriladi.",
   "link": "https://gov.uz/en/uzavtoyul/sections/view/151416",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Информация о реализации проекта «Секторальный проект повышения устойчивости сельских дорог» при участии Азиатского банка развития",
+    "ab": "Страница о ходе проекта Комитета автомобильных дорог (обновлена 8 апреля 2026 года): строительство 841 км местных дорог с цементобетонным покрытием за счёт займа АБР в 240 млн долларов США (ПП-157, 15.04.2024) — 2-й этап 150 км, 3-й этап 691 км. Приводятся сведения о строительстве под техническим надзором в Сырдарьинской и Джизакской областях и о тендерных процедурах в других регионах."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -39232,7 +39583,12 @@
   "abs": "Avtomobil yo‘llari qo‘mitasining loyiha sahifasi (2026-yil 24-mart yangilangan): Qashqadaryo viloyatida M-39 yo‘lining 60 km qismini to‘rt qatorli qilib rekonstruksiya qilish, umumiy qiymati 195,5 mln dollar (IsDB 106,7 mln, OPEK jamg‘armasi 47,25 mln), 2024–2029-yillar. Bir tomonda 11,9 km, ikkinchi tomonda 1,8 km sement-beton qoplama yotqizilgani qayd etilgan.",
   "link": "https://gov.uz/en/uzavtoyul/sections/view/145408",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Информация о проекте: реконструкция участка км 1255–1315 (60 км) автодороги М-39 «Алматы – Бишкек – Ташкент – Шахрисабз – Термез»",
+    "ab": "Страница проекта Комитета автомобильных дорог (обновлена 24 марта 2026 года): реконструкция 60-километрового участка дороги М-39 в Кашкадарьинской области с доведением до четырёх полос, общая стоимость 195,5 млн долларов (ИсБР 106,7 млн, Фонд ОПЕК 47,25 млн), 2024–2029 годы. Отмечено, что с одной стороны уложено 11,9 км, с другой — 1,8 км цементобетонного покрытия."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
