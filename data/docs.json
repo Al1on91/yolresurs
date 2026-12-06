@@ -40457,5 +40457,43 @@
   "fileSize": 0,
   "createdAt": 1796590807217,
   "updatedAt": 1796590807217
+ },
+ {
+  "id": "a20261207-22",
+  "ident": "YR-20261207-22",
+  "title": "Engineering Fronts 2025 (Clarivate, Chinese Academy of Engineering, Higher Education Press)",
+  "authors": [
+   "Clarivate",
+   "Chinese Academy of Engineering"
+  ],
+  "org": "Clarivate / CAE (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "muhandislik frontlari",
+   "ilmiy tendensiyalar",
+   "raqamli egizak",
+   "iqlimga chidamli infratuzilma",
+   "инженерные фронты",
+   "engineering research fronts"
+  ],
+  "abs": "Annual report released on 25 March 2026 (ninth edition) identifying 189 global engineering fronts — 94 research fronts and 95 development fronts — across nine engineering fields, using Web of Science highly cited papers 2019–2024 (12,840 journals, 65,558 conferences), Derwent patent data and about 1,000 experts. Its Infrastructure & Urban Systems theme highlights digital twins, AI-based performance prediction and climate-resilient infrastructure. Free download after completing a form on Clarivate's page.",
+  "link": "https://discover.clarivate.com/EngineeringFronts2025_EN",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Muhandislik frontlari 2025 (Clarivate va Xitoy muhandislik akademiyasi)",
+    "ab": "Clarivate va Xitoy muhandislik akademiyasining 2026-yil 25-martda chiqqan yillik hisoboti: Web of Science’dagi 2019–2024-yillar eng ko‘p iqtibos olgan maqolalar, Derwent patentlari va ~1000 ekspert fikri asosida to‘qqiz muhandislik sohasida 189 ta jahon «muhandislik fronti» (94 ilmiy va 95 texnologik yo‘nalish) aniqlangan. Infratuzilma va shahar tizimlari bo‘yicha asosiy yo‘nalishlar — raqamli egizaklar, sun’iy intellekt yordamida konstruksiya ishlashini prognozlash va iqlimga chidamli infratuzilma. Hisobot rasmiy sahifada shakl to‘ldirilgach bepul yuklanadi. O‘zbekiston yo‘l sohasi olimlari dissertatsiya va loyiha mavzularini jahon tendensiyalariga moslab tanlashida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796592181451,
+  "updatedAt": 1796592181451
  }
 ]
