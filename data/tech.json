@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "items": [
   {
    "id": "cement-concrete",
@@ -73,7 +73,9 @@
    "title": "Polimer-asfaltbeton qoplamalar",
    "what": "Bitumga polimer qo‘shib tayyorlangan asfaltbeton: issiqda yumshashga va sovuqda yorilishga chidamliroq. Yangi laboratoriya sinovlari nizomida issiq asfaltbeton bilan birga alohida nazorat qilinadi.",
    "where": [
-    "Nazorat ko‘rsatkichlari: zichlik, qalinlik, siqilishdagi mustahkamlik, suv shimuvchanlik, bitum miqdori, qoldiq g‘ovaklik, zichlash koeffitsiyenti (A va B turlari uchun 0,98–0,99)."
+    "Nazorat ko‘rsatkichlari: zichlik, qalinlik, siqilishdagi mustahkamlik, suv shimuvchanlik, bitum miqdori, qoldiq g‘ovaklik, zichlash koeffitsiyenti (A va B turlari uchun 0,98–0,99).",
+    "27.11.2026: Prezident polimer bitumli materiallarni yo‘l qurilishi standartlariga kiritishni topshirdi; 2027-yildan xalqaro ahamiyatdagi yo‘llarda majburiy, keyinroq davlat va mahalliy yo‘llarda ham qo‘llanadi.",
+    "Farg‘ona neftni qayta ishlash zavodida 2027-yil martidan 50 ming tonna polimer bitum ishlab chiqarish, 2027-yil oxirigacha quvvatni kamida 100 ming tonnaga yetkazish rejalashtirilgan."
    ],
    "norms": [
     "GOST 9128-2013",
@@ -83,6 +85,18 @@
     {
      "t": "Lex.uz — Laboratoriya sinovlari nizomi (Transport vazirligi buyrug‘i, ro‘yxat № 3904)",
      "u": "https://www.lex.uz/uz/docs/-8340873"
+    },
+    {
+     "t": "President.uz — transport-logistika sohasi bo‘yicha uchrashuv, 27.11.2026",
+     "u": "https://president.uz/en/lists/view/9903"
+    },
+    {
+     "t": "Tafs.uz — polimer bitum Farg‘ona NQIZda ishlab chiqariladi (UzA), 27.11.2026",
+     "u": "https://tafs.uz/en/2026/11/27/president-on-roads-quality-asphalt-is-needed-not-cheap-repairs-polymer-bitumen-will-be-produced-at-the-fergana-refinery"
+    },
+    {
+     "t": "Tafs.uz — Prezident yo‘l qurilishi standartlarini o‘zgartirishni topshirdi (Prezident matbuot xizmati), 01.12.2026",
+     "u": "https://tafs.uz/en/2026/12/01/president-orders-changes-to-road-construction-standards-in-uzbekistan"
     }
    ]
   },
@@ -117,13 +131,23 @@
    "title": "Geotekstil va geosintetik materiallar",
    "what": "Grunt va asos qatlamlarini ajratish, mustahkamlash va suvni chiqarish uchun sintetik to‘qima yotqiziladi.",
    "where": [
-    "OTB qishloq yo‘llari loyihasi doirasida 450 g/m² zichlikdagi geotekstil — 14 400 m² yotqizilgan."
+    "OTB qishloq yo‘llari loyihasi doirasida 450 g/m² zichlikdagi geotekstil — 14 400 m² yotqizilgan.",
+    "Urganch–Xiva pullik yo‘lida geotekstil O‘zbekistonda ilk bor asfaltbeton qoplamada qo‘llangan (Prezident matbuot xizmati ma’lumoti).",
+    "27.11.2026: Prezident geotekstil texnologiyalarini yo‘l qurilishi standartlariga kiritishni topshirdi; 2027-yildan xalqaro ahamiyatdagi yo‘llarda majburiy."
    ],
    "norms": [],
    "src": [
     {
      "t": "Avtomobil yo‘llari qo‘mitasi — OTB qishloq yo‘llari loyihasi borishi",
      "u": "https://gov.uz/en/uzavtoyul/sections/view/91525"
+    },
+    {
+     "t": "President.uz — transport-logistika sohasi bo‘yicha uchrashuv, 27.11.2026",
+     "u": "https://president.uz/en/lists/view/9903"
+    },
+    {
+     "t": "Tafs.uz — Prezident yo‘l qurilishi standartlarini o‘zgartirishni topshirdi (Prezident matbuot xizmati), 01.12.2026",
+     "u": "https://tafs.uz/en/2026/12/01/president-orders-changes-to-road-construction-standards-in-uzbekistan"
     }
    ]
   },
@@ -198,7 +222,8 @@
    "what": "Hozir qayta ishlanmayotgan plastik turlari qayta ishlanib, bitum tarkibiga to‘ldiruvchi sifatida qo‘shiladi. Startap mualliflari ma’lumotiga ko‘ra, mustahkamlik oddiy asfaltdan 2–3 baravar yuqori, suv shimuvchanlik taxminan 0,25 % (oddiy asfaltda 1–4 %). Bu ko‘rsatkichlar mustaqil tekshirilmagan.",
    "where": [
     "Muallif — ekofaol Muqaddam Bekmurodova. Loyiha davlat rahbariga taqdim etilgan.",
-    "Chiqindilarni boshqarish va sirkulyar iqtisodiyotni rivojlantirish agentligi plastik morfologiyasini o‘rganish va xalqaro standartlar bo‘yicha laboratoriya sinovlarida yordam beradi."
+    "Chiqindilarni boshqarish va sirkulyar iqtisodiyotni rivojlantirish agentligi plastik morfologiyasini o‘rganish va xalqaro standartlar bo‘yicha laboratoriya sinovlarida yordam beradi.",
+    "27.11.2026: Avtomobil yo‘llari qo‘mitasining ilmiy-amaliyot markazida qayta ishlangan plastik chiqindilar bilan modifikatsiyalangan bitum namoyish etildi; yumshash harorati 50 °C dan 62,4 °C gacha oshgani aytilgan."
    ],
    "norms": [],
    "src": [
@@ -209,6 +234,10 @@
     {
      "t": "Podrobno.uz — «Eko-asfalt» startapi",
      "u": "https://podrobno.uz/cat/obchestvo/plastikovye-otkhody-mogut-stat-osnovoy-dlya-dorog-v-uzbekistane/"
+    },
+    {
+     "t": "Tafs.uz — Prezident yo‘l qurilishi standartlarini o‘zgartirishni topshirdi (Prezident matbuot xizmati), 01.12.2026",
+     "u": "https://tafs.uz/en/2026/12/01/president-orders-changes-to-road-construction-standards-in-uzbekistan"
     }
    ]
   },
