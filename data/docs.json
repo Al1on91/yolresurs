@@ -38817,5 +38817,427 @@
   "fileSize": 0,
   "createdAt": 1796438366851,
   "updatedAt": 1796438366851
+ },
+ {
+  "id": "a20261206-01",
+  "ident": "YR-20261206-01",
+  "title": "Avtomobil yo‘llari ekspluatatsiyasi sharoitlarini hisobga olgan holda og‘ir yo‘l betonini qo‘llashning nazariy va metodologik asoslari",
+  "authors": [
+   "Amirov Tursoat Jummayevich"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "og‘ir yo‘l betoni",
+   "sement-beton qoplama",
+   "avtomobil yo‘llari",
+   "DSc",
+   "тяжёлый дорожный бетон",
+   "road concrete"
+  ],
+  "abs": "Texnika fanlari doktori (DSc) dissertatsiyasi, ixtisoslik 05.09.05 – Qurilish materiallari va buyumlari. Himoya TDTrU huzuridagi DSc.10/2025.27.12.T.01.01 raqamli ilmiy kengashda 2026-yil 9-dekabr kuni soat 15:00 da (bosh bino, 264-xona) e’lon qilingan. Havola UzA dagi himoya to‘g‘risidagi e’longa olib boradi; ish avtomobil yo‘llari ekspluatatsiya sharoitlarini hisobga olib og‘ir yo‘l betonini qo‘llashning nazariy va metodologik asoslariga bag‘ishlangan.",
+  "link": "https://uza.uz/uz/posts/amirov-tursoat-jummaevichning-texnika-fanlari-doktori-dsc-dissertaciya-ishi-himoyasi-togrisida_947138",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454656,
+  "updatedAt": 1796524454656
+ },
+ {
+  "id": "a20261206-02",
+  "ident": "YR-20261206-02",
+  "title": "Yuk terminallarida transport turlarining logistik faoliyatini muvofiqlashtirish uslubiyatini takomillashtirish (avtoreferat)",
+  "authors": [
+   "Mustanov Odilbek G‘anisherovich"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yuk terminallari",
+   "logistika",
+   "avtomobil transporti",
+   "multimodal tashuv",
+   "грузовые терминалы",
+   "freight terminal logistics"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi avtoreferati, ixtisoslik 05.08.06 – G‘ildirakli va gusenitsali mashinalar va ularni ishlatish; ilmiy kengash DSc.15/31.08.2022.T.73.03 (TDTrU), 2025-yil. Yuk terminallarida transport turlari faoliyatini markazlashgan muvofiqlashtirish xizmati, ombor parametrlari, avtomobillar kelishining diskret-hodisali modeli va zaxira modeli ishlab chiqilgan; natijalar «Temiryo‘linfratuzilma» AJda joriy etilgan. Himoya sanasi avtoreferatda ko‘rsatilmagan.",
+  "link": "https://api.ziyonet.uz/api/uzc/library/download?book_id=138206",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454657,
+  "updatedAt": 1796524454657
+ },
+ {
+  "id": "a20261206-03",
+  "ident": "YR-20261206-03",
+  "title": "Shahar ko‘cha-yo‘llarining yo‘l qoplamalarini namlikdan himoyalash bo‘yicha takliflar ishlab chiqish",
+  "authors": [
+   "Abdixalilov F.A.",
+   "Qosimov Z.X.",
+   "Orazbayeva N.M."
+  ],
+  "org": "Toshkent arxitektura-qurilish universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shahar ko‘chalari",
+   "asfaltbeton qoplama",
+   "namlikdan himoya",
+   "geosintetika",
+   "защита покрытий от влаги",
+   "geosynthetics"
+  ],
+  "abs": "Shahar ko‘chalaridagi asfaltbeton qoplamalarni namlikdan himoyalash choralari ko‘rib chiqilgan: suyuq bitum bilan sirtga ishlov berish (silkoating) hamda qoplama ostiga geotekstil, georeshetka va geoto‘rlar yotqizish. Maqola sharhlovchi xarakterga ega, amaliy tavsiyalar beradi. «Тенденции и перспективы развития городов» jurnali, 1(1), 2023, 84–90-betlar; ochiq PDF (CC BY 4.0).",
+  "link": "https://inlibrary.uz/index.php/prospects-urban-development/article/view/27245",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454658,
+  "updatedAt": 1796524454658
+ },
+ {
+  "id": "a20261206-04",
+  "ident": "YR-20261206-04",
+  "title": "Improving the strength of asphalt-concrete pavement",
+  "authors": [
+   "Abdunaim Ablakulov",
+   "Saidkamolhon Jamolov"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton mustahkamligi",
+   "sirt faol qo‘shimchalar",
+   "rezina kukuni",
+   "bitum modifikatsiyasi",
+   "прочность асфальтобетона",
+   "asphalt additives"
+  ],
+  "abs": "Laboratory study of surface-active additives (Topcel, Viatop 66, EkoTop, aramid fibre, monoethanolamine, rubber powder and others) in bitumen and asphalt concrete prepared to GOST procedures. Several additives raised compressive strength at 50 °C (roughly from 1.2 to about 2.2 MPa with rubber powder); the authors estimate a 25–35% longer service life. Trends and Prospects of Urban Development, 1(1), 2023, pp. 463–468.",
+  "link": "https://inlibrary.uz/index.php/prospects-urban-development/article/view/27479",
+  "intl": false,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton qoplamaning mustahkamligini oshirish",
+    "ab": "Bitum va asfaltbetonga sirt faol qo‘shimchalar (Topcel, Viatop 66, EkoTop, aramid tola, monoetanolamin, rezina kukuni va boshqalar) qo‘shib GOST bo‘yicha tayyorlangan namunalar sinalgan. Bir qator qo‘shimchalar 50 °C dagi siqilishdagi mustahkamlikni oshirgan (rezina kukuni bilan taxminan 1,2 dan 2,2 MPa gacha); mualliflar xizmat muddati 25–35% uzayishini baholaydi. Issiq iqlimli O‘zbekiston yo‘llarida iz hosil bo‘lishiga qarshi mahalliy yechimlarni tanlashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454659,
+  "updatedAt": 1796524454659
+ },
+ {
+  "id": "a20261206-05",
+  "ident": "YR-20261206-05",
+  "title": "Sirt notekisligi parametrlariga ta’sirini tadqiqodlash",
+  "authors": [
+   "Abdurasulov Saydullo",
+   "Almatayev Tojiboy"
+  ],
+  "org": "Ilmiy tadqiqotlar va jamiyat muammolari konferensiyasi (O‘zbekiston)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l sirti notekisligi",
+   "ravonlik",
+   "tebranish",
+   "yoqilg‘i sarfi",
+   "ровность покрытия",
+   "road roughness"
+  ],
+  "abs": "Yo‘l qoplamasi sirti notekisligining avtomobil harakat ravonligi, xavfsizligi va ekspluatatsion ko‘rsatkichlariga — tebranish, boshqaruvchanlik, turg‘unlik va yoqilg‘i sarfiga ta’siri tahlil qilingan. «Ilmiy tadqiqotlar va jamiyat muammolari» konferensiyasi materiali (3.06.2026), Zenodo’da ochiq PDF.",
+  "link": "https://zenodo.org/records/20520344",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454660,
+  "updatedAt": 1796524454660
+ },
+ {
+  "id": "a20261206-06",
+  "ident": "YR-20261206-06",
+  "title": "Mechanical properties of reinforced loess soils in road pavements",
+  "authors": [
+   "Rashidbek Hudaykulov",
+   "Dilfuza Makhmudova",
+   "Feruza Ikramova",
+   "Jamshid Rakhmonov",
+   "Dilshod Aralov"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "lyoss gruntlar",
+   "grunt mustahkamlash",
+   "yo‘l poyi",
+   "modifikator",
+   "лёссовые грунты",
+   "loess soil stabilisation"
+  ],
+  "abs": "Laboratory study of loess soils strengthened with a modifier for use in road beds in Uzbekistan. The authors conclude that a reinforced roadbed reduces earthwork and sand-gravel consumption and extends road service life. E3S Web of Conferences 525, 01006 (GEOTECH-2024), open access.",
+  "link": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/55/e3sconf_geotech2024_01006.pdf",
+  "intl": false,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l to‘shamalarida mustahkamlangan lyoss gruntlarning mexanik xossalari",
+    "ab": "TDTrU «Avtomobil yo‘llarini izlanish va loyihalash» kafedrasi olimlari modifikator bilan mustahkamlangan lyoss gruntlarning mexanik xossalarini laboratoriyada o‘rgangan. Mustahkamlangan yo‘l poyi yer ishlari hajmi va qum-shag‘al sarfini kamaytirishi, yo‘l xizmat muddatini uzaytirishi ko‘rsatilgan. Lyoss gruntlar keng tarqalgan O‘zbekiston hududlarida yo‘l qurilishini arzonlashtirish uchun bevosita ahamiyatli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454661,
+  "updatedAt": 1796524454661
+ },
+ {
+  "id": "a20261206-07",
+  "ident": "YR-20261206-07",
+  "title": "Specific features of improving automobile road complex of the Republic of Uzbekistan",
+  "authors": [
+   "Aziz Khalmukhamedov",
+   "Akhmadjon Anvarjonov"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtomobil-yo‘l majmuasi",
+   "yo‘l xo‘jaligi",
+   "samaradorlik",
+   "boshqaruv",
+   "дорожное хозяйство",
+   "road sector efficiency"
+  ],
+  "abs": "Treats vehicles and roads as one automobile-road system and discusses ways to raise the efficiency of Uzbekistan's road and motorway economy. E3S Web of Conferences 515, 01016 (TT21C-2024), published 12 April 2024, open access.",
+  "link": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2024/45/e3sconf_tt21c-2024_01016.pdf",
+  "intl": false,
+  "tr": {
+   "uz": {
+    "t": "O‘zbekiston Respublikasi avtomobil-yo‘l majmuasini takomillashtirishning o‘ziga xos xususiyatlari",
+    "ab": "Maqolada avtomobillar va yo‘llar yagona «avtomobil-yo‘l majmuasi» tizimi sifatida qaralib, O‘zbekiston yo‘l xo‘jaligi samaradorligini oshirish yo‘nalishlari muhokama qilingan. Yo‘l sohasini boshqarish va moliyalashtirish islohotlari bilan shug‘ullanuvchi mutaxassislar uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454662,
+  "updatedAt": 1796524454662
+ },
+ {
+  "id": "a20261206-08",
+  "ident": "YR-20261206-08",
+  "title": "Impact of the temperature factor on the quality of road clothes",
+  "authors": [
+   "R. Khalilov"
+  ],
+  "org": "Avtomobil yo‘llari ilmiy-tadqiqot instituti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harorat omili",
+   "asfaltbeton qoplama",
+   "Jizzax viloyati",
+   "iqlim o‘zgarishi",
+   "температурный фактор",
+   "pavement temperature"
+  ],
+  "abs": "Examines how short- and long-term temperature cycles damage asphalt concrete pavements, using Jizzakh region as the case and the local weather station series from 1882 to 2021, which shows a rise in mean annual air temperature of about 0.95 °C. Recommends temperature-aware design and maintenance. E3S Web of Conferences 402, 12021 (TransSiberia 2023), open access.",
+  "link": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2023/39/e3sconf_transsiberia2023_12021.pdf",
+  "intl": false,
+  "tr": {
+   "uz": {
+    "t": "Harorat omilining yo‘l to‘shamalari sifatiga ta’siri",
+    "ab": "Avtomobil yo‘llari ilmiy-tadqiqot instituti «Diagnostika» bo‘limi rahbari maqolasida qisqa va uzoq muddatli harorat tsikllarining asfaltbeton qoplamalarga ta’siri Jizzax viloyati misolida o‘rganilgan; 1882–2021-yillar meteoma’lumotlari o‘rtacha yillik haroratning ~0,95 °C ga oshganini ko‘rsatadi. Loyihalash va saqlashda harorat omilini hisobga olish tavsiya etiladi — iqlim isishi sharoitida O‘zbekiston yo‘llari uchun dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454663,
+  "updatedAt": 1796524454663
+ },
+ {
+  "id": "a20261206-09",
+  "ident": "YR-20261206-09",
+  "title": "Utilization of modified ash-based mineral powders in asphalt concrete mixtures for enhanced performance and sustainability",
+  "authors": [
+   "Kairat Mukhambetkaliev",
+   "Zhanbolat Shakhmov",
+   "Dimash Alizhanov",
+   "Yelbek Utepov"
+  ],
+  "org": "KazdorNII / ENU (Qozog‘iston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "kul asosidagi mineral kukun",
+   "asfaltbeton",
+   "qayta foydalanish",
+   "iz hosil bo‘lishi",
+   "зольный минеральный порошок",
+   "ash filler asphalt"
+  ],
+  "abs": "Compares a reference asphalt mix with natural carbonate filler against mixes with dry-ash and hydro-ash fillers activated by an organo-mineral modifier. The hydro-ash mix reached the highest compressive strength (up to 10.7 MPa) and water resistance of 0.95, while the dry-ash mix had the best rutting and crack resistance (4.8 MPa); all met friction and adhesion requirements. E3S Web of Conferences 648, 01017 (ICCEAS 2025), open access.",
+  "link": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2025/48/e3sconf_icceas2025_01017.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton aralashmalarida modifikatsiyalangan kul asosidagi mineral kukunlardan foydalanish",
+    "ab": "Qozog‘iston yo‘l ilmiy-tadqiqot instituti va L.N. Gumilyov nomidagi YeMU olimlari tabiiy karbonat kukuni o‘rniga organo-mineral modifikator bilan faollashtirilgan quruq va gidrokulni sinagan. Gidrokulli aralashma siqilishda 10,7 MPa gacha mustahkamlik va 0,95 suvga chidamlilik, quruq kulli aralashma esa eng yaxshi izga va yoriqqa chidamlilik (4,8 MPa) ko‘rsatgan. IES kullari ko‘p bo‘lgan O‘zbekistonda mineral kukun tanqisligini kamaytirish uchun qo‘shni davlat tajribasi sifatida muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454664,
+  "updatedAt": 1796524454664
+ },
+ {
+  "id": "a20261206-10",
+  "ident": "YR-20261206-10",
+  "title": "Avtomobil transportida tashilgan yo‘lovchilar soni (yillik) — statistik ko‘rsatkich metama’lumotlari",
+  "authors": [
+   "O‘zbekiston Respublikasi Milliy statistika qo‘mitasi"
+  ],
+  "org": "Milliy statistika qo‘mitasi (O‘zbekiston)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘lovchi tashish",
+   "avtomobil transporti",
+   "statistika",
+   "ochiq ma’lumot",
+   "перевозка пассажиров",
+   "road passenger transport"
+  ],
+  "abs": "Yillik statistik ko‘rsatkich (ID 1.06.01.0013): avtomobil transportida tashilgan yo‘lovchilar soni, mln kishi, 2000–2025-yillar (2000-yil 3284,7; 2025-yil 7586,0). SIAT/SDMX metama’lumot va jadval PDF shaklida, oxirgi yangilanish 2026-yil 14-iyul.",
+  "link": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_599.pdf",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454665,
+  "updatedAt": 1796524454665
+ },
+ {
+  "id": "a20261206-11",
+  "ident": "YR-20261206-11",
+  "title": "Information on the Implementation of the Project “Rural Roads Resilience Sector Project” with the participation of the Asian Development Bank",
+  "authors": [
+   "Avtomobil yo‘llari qo‘mitasi",
+   "Avtoyo‘linvest agentligi"
+  ],
+  "org": "Avtomobil yo‘llari qo‘mitasi (O‘zbekiston)",
+  "cat": "project",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "sement-beton qoplama",
+   "OTB",
+   "loyiha monitoringi",
+   "сельские дороги",
+   "ADB rural roads"
+  ],
+  "abs": "Avtomobil yo‘llari qo‘mitasining loyiha holati sahifasi (2026-yil 8-aprel yangilangan): OTBning 240 mln AQSh dollarlik qarzi (PQ-157, 15.04.2024) hisobidan 841 km mahalliy yo‘llarni sement-beton qoplama bilan qurish — 2-bosqich 150 km, 3-bosqich 691 km. Sirdaryo va Jizzax viloyatlarida texnik nazorat ostida qurilish, boshqa hududlarda tenderlar jarayoni haqida ma’lumot beriladi.",
+  "link": "https://gov.uz/en/uzavtoyul/sections/view/151416",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454666,
+  "updatedAt": 1796524454666
+ },
+ {
+  "id": "a20261206-12",
+  "ident": "YR-20261206-12",
+  "title": "Information on the Project: The reconstruction of 1255–1315 km (60 km) section of the M-39 “Almaty – Bishkek – Tashkent – Shakhrisabz – Termez” highway",
+  "authors": [
+   "Avtomobil yo‘llari qo‘mitasi"
+  ],
+  "org": "Avtomobil yo‘llari qo‘mitasi (O‘zbekiston)",
+  "cat": "project",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "M-39 yo‘li",
+   "rekonstruksiya",
+   "IsDB",
+   "OPEK jamg‘armasi",
+   "Qashqadaryo",
+   "реконструкция М-39"
+  ],
+  "abs": "Avtomobil yo‘llari qo‘mitasining loyiha sahifasi (2026-yil 24-mart yangilangan): Qashqadaryo viloyatida M-39 yo‘lining 60 km qismini to‘rt qatorli qilib rekonstruksiya qilish, umumiy qiymati 195,5 mln dollar (IsDB 106,7 mln, OPEK jamg‘armasi 47,25 mln), 2024–2029-yillar. Bir tomonda 11,9 km, ikkinchi tomonda 1,8 km sement-beton qoplama yotqizilgani qayd etilgan.",
+  "link": "https://gov.uz/en/uzavtoyul/sections/view/145408",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796524454667,
+  "updatedAt": 1796524454667
  }
 ]
