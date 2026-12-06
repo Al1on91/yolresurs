@@ -40024,5 +40024,408 @@
   "fileSize": 0,
   "createdAt": 1796590605395,
   "updatedAt": 1796590605395
+ },
+ {
+  "id": "a20261207-12",
+  "ident": "YR-20261207-12",
+  "title": "Receiver, Vehicle, and Roadway Systems for a Dynamic Wireless Power Transfer Roadway Testbed (FHWA/IN/JTRP-2026/18)",
+  "authors": [
+   "O.A. Moncada",
+   "S. Pekarek",
+   "J.E. Haddock",
+   "D. Aliprantis",
+   "A. Brovont",
+   "K. Gkritza",
+   "va boshq."
+  ],
+  "org": "Purdue JTRP / INDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "elektrlashtirilgan yo‘l",
+   "simsiz quvvat uzatish",
+   "elektr yuk avtomobili",
+   "sement-beton qoplama",
+   "беспроводная зарядка на ходу",
+   "dynamic wireless charging road"
+  ],
+  "abs": "Final report FHWA/IN/JTRP-2026/18 (May 2026, DOI 10.5703/1288284318633, free PDF). A three-phase dynamic wireless power transfer system with 85 coils embedded 2.4 in below an existing rigid pavement on US 52/US 231 in Indiana charged a retrofitted Class 8 electric truck with 50–190 kW at up to 65 mph, with efficiency approaching 85%. All coils met electromagnetic balance targets, misalignment tolerance was strong, and a Utah State testbed confirmed magnetic fields well below human exposure limits.",
+  "link": "https://docs.lib.purdue.edu/jtrp/1937",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Harakatdagi transportni simsiz zaryadlovchi yo‘l sinov uchastkasi: qabul qilgich, avtomobil va yo‘l tizimlari",
+    "ab": "Purdue universiteti va Indiana shtati yo‘l departamentining yakuniy hisoboti (2026): AQShda birinchi marta avtomagistral (US 52/US 231) qoplamasi ostiga 6 sm chuqurlikda 85 ta g‘altak joylashtirilib, harakatlanayotgan og‘ir elektr yuk avtomobili 105 km/soat tezlikda 50–190 kVt quvvat bilan simsiz zaryadlangan, FIK ~85%. Magnit maydon inson uchun xavfsiz chegaradan ancha past, g‘ildirakning yo‘ldan chetga siljishiga chidamlilik yuqori. «Elektr yo‘l» texnologiyasi — kelajakda yuk tashish yo‘laklari (masalan, xalqaro tranzit yo‘llari) uchun yangi yo‘nalish, uni bilish O‘zbekiston yo‘l mutaxassislari uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807208,
+  "updatedAt": 1796590807208
+ },
+ {
+  "id": "a20261207-13",
+  "ident": "YR-20261207-13",
+  "title": "Thermally Conductive Pre-Cast Concrete Pavement for Urban Heat Island Mitigation (UT-23-RP-01)",
+  "authors": [
+   "Islam Radwan",
+   "Samer Dessouky",
+   "Hatim Sharif"
+  ],
+  "org": "UTSA / TRANS-IPIC (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "fazaviy o‘tish materiali",
+   "shahar issiqlik oroli",
+   "yig‘ma beton qoplama",
+   "sovuq qoplama",
+   "материал с фазовым переходом",
+   "phase change material pavement"
+  ],
+  "abs": "Final report (December 2025, free PDF on ROSA P) testing precast concrete with microencapsulated phase change material (PCM) to cut pavement surface temperatures. Strength fell with PCM dosage but moderate dosages stayed adequate for sidewalks; a calibrated 3D finite-element model showed PCM consistently lowered peak surface temperature. A three-month pilot sidewalk found about 2.5% PCM combined with reflective or high-albedo finishes gave the most persistent cooling.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/89213",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shahar issiqlik orolini kamaytirish uchun issiqlik o‘tkazuvchan yig‘ma beton qoplama",
+    "ab": "Texas universiteti (San-Antonio) hisoboti (2025-yil dekabr): betonga mikrokapsulalangan fazaviy o‘tish materiali (PCM) qo‘shib, kunduzi issiqlikni yutib, qoplama sirtining eng yuqori haroratini pasaytirish sinalgan. PCM ko‘paygan sari mustahkamlik kamaygan, lekin o‘rtacha miqdorda piyodalar yo‘lagi uchun yetarli; tajriba uchastkasida ~2,5% PCM va oqish (yuqori albedoli) sirt eng barqaror sovutishni bergan. Yozda +45 °C gacha qiziydigan O‘zbekiston shaharlari uchun yangi va dolzarb yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807209,
+  "updatedAt": 1796590807209
+ },
+ {
+  "id": "a20261207-14",
+  "ident": "YR-20261207-14",
+  "title": "Continued Evaluation of Cool Pavement as an Urban Heat Mitigation Measure",
+  "authors": [
+   "Neil Debbage",
+   "Wei Zhai",
+   "Esteban Lopez Ochoa",
+   "va boshq. (UTSA)"
+  ],
+  "org": "San Antonio shahri / UTSA (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sovuq qoplama",
+   "issiqlik oroli",
+   "albedo",
+   "asfalt sirt qoplamasi",
+   "холодное покрытие",
+   "cool pavement field test"
+  ],
+  "abs": "Final report (May 2025) to the City of San Antonio on a 2024 field campaign (17 June–13 September) testing three cool pavement coatings at five sites against untreated asphalt. SolarPave gave the most consistent surface cooling, averaging 9.4 °F lower in the afternoon (albedo 0.29), and CoolSeal exceeded 10 °F against fresh asphalt. Air temperature differences were small (average −0.14 °F), showing that cool coatings mainly reduce surface rather than air temperature.",
+  "link": "https://www.sa.gov/files/assets/main/v/1/sustainability/documents/shared/cool-pavement-temperature-test-final-report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sovuq qoplamani shahar issiqligini kamaytirish chorasi sifatida baholashning davomi",
+    "ab": "San-Antonio shahri uchun tayyorlangan hisobot (2025-yil may): 2024-yil yozida beshta ko‘chada uchta oqish (sovuq) asfalt qoplamasi oddiy asfalt bilan solishtirilgan. SolarPave tushdan keyin sirtni o‘rtacha ~5 °C ga sovitgan (albedo 0,29), CoolSeal yangi asfaltga nisbatan 5,5 °C dan ortiq farq bergan; ammo havo harorati deyarli o‘zgarmagan. Toshkent va boshqa shaharlarda bunday qoplamalarni joriy etishdan oldin real samarasini to‘g‘ri baholash uchun muhim dala tajribasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807210,
+  "updatedAt": 1796590807210
+ },
+ {
+  "id": "a20261207-15",
+  "ident": "YR-20261207-15",
+  "title": "Urban Sustainability Through Pavement Technologies: Reducing Urban Heat Islands with Cool Pavements",
+  "authors": [
+   "Mohammad Javad Amani",
+   "Rashid Tanzadeh",
+   "Fereidoon Moghadas Nejad",
+   "M.M. Kabiri Nasrabad",
+   "Jafar Chalabii",
+   "Majid Movahedi Rad"
+  ],
+  "org": "Amirkabir texnologiya universiteti (Eron)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sovuq qoplamalar",
+   "aks ettiruvchi qoplama",
+   "bug‘lanuvchi qoplama",
+   "shahar issiqlik oroli",
+   "холодные покрытия",
+   "cool pavements review"
+  ],
+  "abs": "Review in Buildings 15(3):504 (6 Feb 2025, DOI 10.3390/buildings15030504, open access) of over 400 articles on cool pavements, classified as reflective, evaporative (permeable/water-retaining) and energy-storing. Reported surface temperature reductions are 5–20 °C for reflective, 5–35 °C for evaporative and 3–5 °C for energy-storing pavements.",
+  "link": "https://www.mdpi.com/2075-5309/15/3/504",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplama texnologiyalari orqali shahar barqarorligi: sovuq qoplamalar yordamida shahar issiqlik orollarini kamaytirish",
+    "ab": "Eron va Vengriya olimlarining 400 dan ortiq maqolaga asoslangan sharhi (Buildings, 2025, ochiq kirish): sovuq qoplamalar uch turga ajratilgan — nur qaytaruvchi, suv bug‘latuvchi (o‘tkazuvchan, nam saqlovchi) va issiqlik to‘plovchi. Sirt haroratini pasaytirish mos ravishda 5–20 °C, 5–35 °C va 3–5 °C ni tashkil etadi. Issiq quruq iqlimli O‘zbekiston shaharlarida ko‘cha qoplamalarini tanlashda foydali qiyosiy ma’lumot."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807211,
+  "updatedAt": 1796590807211
+ },
+ {
+  "id": "a20261207-16",
+  "ident": "YR-20261207-16",
+  "title": "Ultra-High-Performance Concrete (UHPC) for Bridge Deck Overlay and Structural Deck Repair (SPR-FY24(034))",
+  "authors": [
+   "Jiong Hu",
+   "George Morcous",
+   "Akbota Aitbayeva",
+   "Mina Gerges"
+  ],
+  "org": "Nebraska Transportation Center / NDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘ta yuqori mustahkam beton",
+   "UHPC",
+   "ko‘prik plitasi",
+   "ta’mirlash qatlami",
+   "сверхвысокопрочный бетон",
+   "UHPC bridge overlay"
+  ],
+  "abs": "Final report (April 2026, free PDF on ROSA P) developing a thixotropic, non-proprietary UHPC from local materials for sloped bridge deck overlays, varying binder content, water–binder ratio, fibre content and admixtures. Six full-scale sloped slabs with three surface preparations were tested in positive and negative bending; all preparations gave adequate bond and the UHPC layer significantly increased negative-moment capacity. Mixes with 2% and 3% steel fibres can be placed with conventional equipment.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/91138",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik plitalarini qoplash va konstruktiv ta’mirlash uchun o‘ta yuqori mustahkam beton (UHPC)",
+    "ab": "Nebraska universiteti va shtat yo‘l departamentining yakuniy hisoboti (2026): mahalliy materiallardan patentsiz, qiyalikda oqib ketmaydigan (tiksotrop) UHPC tarkibi ishlab chiqilgan. Oltita to‘liq o‘lchamli plita sinovida uchala sirt tayyorlash usuli yetarli yopishishni bergan, UHPC qatlam manfiy moment bo‘yicha yuk ko‘tarish qobiliyatini sezilarli oshirgan; 2% va 3% po‘lat tolali tarkiblar oddiy texnika bilan yotqiziladi. O‘zbekistondagi eskirgan ko‘prik plitalarini yupqa va uzoq xizmat qiluvchi qatlam bilan ta’mirlash uchun istiqbolli texnologiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807212,
+  "updatedAt": 1796590807212
+ },
+ {
+  "id": "a20261207-17",
+  "ident": "YR-20261207-17",
+  "title": "Experiences from Early Implementations of UHPC Overlays (TechNote FHWA-RC-24-0008)",
+  "authors": [
+   "David Garber",
+   "Rafic Helou",
+   "Benjamin Graybeal",
+   "Justin Ocel"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "UHPC qoplama",
+   "ko‘prik ta’miri",
+   "amaliy tavsiyalar",
+   "sirt tayyorlash",
+   "опыт применения UHPC",
+   "UHPC overlay practice"
+  ],
+  "abs": "FHWA TechNote (December 2024) summarising lessons from early UHPC bridge deck overlays (over 30 US bridges by 2023, over 150 worldwide by 2020), supplementing FHWA-HRT-22-065. Recommends a full-width mock-up or pilot, finished thickness over 1.0 in (or 1.5× fibre length) with at least 0.625 in clear cover and a substrate profile of at least 0.25 in; notes 2% fibre by volume is now used successfully. Covers grinding and grooving, hydrodemolition and curing practice.",
+  "link": "https://www.fhwa.dot.gov/resourcecenter/teams/structures-geotechnical-hydraulics/UHPC_Overlays_TechNote.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "UHPC qoplamalarni dastlabki joriy etish tajribasi (FHWA texnik eslatmasi)",
+    "ab": "AQSh Federal avtomobil yo‘llari ma’muriyatining amaliy qo‘llanmasi (2024-yil dekabr): AQShdagi 30 dan ortiq ko‘prikda UHPC qoplama qo‘llash tajribasi umumlashtirilgan. Tavsiyalar: avval to‘liq kenglikda sinov uchastkasi, qatlam qalinligi 25 mm dan ortiq (yoki tola uzunligining 1,5 baravari), armaturagacha kamida 16 mm, sirt notekisligi kamida 6 mm; 2% tola hajmi muvaffaqiyatli ishlatilmoqda. O‘zbekistonda ko‘prik ta’mirida UHPC ni sinab ko‘rmoqchi bo‘lgan loyihachi va pudratchilar uchun tayyor amaliy yo‘riqnoma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807213,
+  "updatedAt": 1796590807213
+ },
+ {
+  "id": "a20261207-18",
+  "ident": "YR-20261207-18",
+  "title": "A Review on Automated Detection and Identification Algorithms for Highway Pavement Distress",
+  "authors": [
+   "Zhenglong Lv",
+   "Zhexin Hao",
+   "Yuhan Zhu",
+   "Cong Lu"
+  ],
+  "org": "Janubi-Sharqiy universitet (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "chuqur o‘rganish",
+   "qoplama nuqsonlarini aniqlash",
+   "avtomatik diagnostika",
+   "автоматическое обнаружение дефектов",
+   "pavement distress detection"
+  ],
+  "abs": "Review in Applied Sciences 15(11):6112 (29 May 2025, DOI 10.3390/app15116112, open access) tracing pavement distress detection from manual inspection to semi-automated imaging and deep-learning-based non-destructive methods. Notes that manual inspection of 1 km of four-lane highway takes 3–4 hours; compares detectors such as YOLOv5s (mAP 0.683, fast) and Faster R-CNN (mAP 0.795, slower). Proposes multi-sensor datasets, self-supervised learning, lightweight edge models and integration with predictive maintenance.",
+  "link": "https://www.mdpi.com/2076-3417/15/11/6112",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomagistral qoplamasi nuqsonlarini avtomatik aniqlash va tanib olish algoritmlari sharhi",
+    "ab": "Xitoy olimlarining sharhi (Applied Sciences, 2025, ochiq kirish): yo‘l qoplamasi nuqsonlarini aniqlash qo‘lda ko‘rikdan sun’iy intellekt (chuqur o‘rganish) asosidagi avtomatik tizimlargacha qanday rivojlangani tahlil qilingan. To‘rt qatorli yo‘lning 1 km ini qo‘lda tekshirish 3–4 soat oladi; YOLOv5s tez, Faster R-CNN aniqroq ekani solishtirilgan. Kelajak yo‘nalishlari: ko‘p sensorli ma’lumotlar, o‘z-o‘zini o‘rgatish, kamera yonida ishlovchi yengil modellar. O‘zbekistonda yo‘l diagnostikasini raqamlashtirish uchun asosiy manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807214,
+  "updatedAt": 1796590807214
+ },
+ {
+  "id": "a20261207-19",
+  "ident": "YR-20261207-19",
+  "title": "Plastic-Waste-Modified Asphalt for Sustainable Road Infrastructure: A Comprehensive Review",
+  "authors": [
+   "Syed Khaliq Shah",
+   "Ying Gao",
+   "Akmal Abdelfatah"
+  ],
+  "org": "Janubi-Sharqiy universitet (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "plastik chiqindilar",
+   "modifikatsiyalangan asfalt",
+   "polietilen",
+   "hayot tsikli",
+   "пластик в асфальте",
+   "plastic-modified asphalt"
+  ],
+  "abs": "PRISMA 2020 review in Sustainability 17(21):9832 (4 Nov 2025, DOI 10.3390/su17219832, open access) of 42 experimental studies (2000–2024) on six plastic types in wet and dry processes; polyethylene and polypropylene were the most studied. Life-cycle data show 20–35% lower carbon emissions and 10–12% life-cycle cost savings versus conventional and SBS-modified asphalt; a meta-analysis found LDPE and PP improved rutting resistance by 25–35% and fatigue life by 20–30%. Flags microplastic emissions and variability as open issues.",
+  "link": "https://www.mdpi.com/2071-1050/17/21/9832",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror yo‘l infratuzilmasi uchun plastik chiqindilar bilan modifikatsiyalangan asfalt: keng qamrovli sharh",
+    "ab": "Xitoy va BAA olimlarining sharhi (Sustainability, 2025, ochiq kirish): 42 ta tajriba tadqiqoti asosida plastik chiqindilarni asfaltga «ho‘l» va «quruq» usulda qo‘shish tahlil qilingan. Hayot tsikli bo‘yicha uglerod chiqindisi 20–35% kam, xarajat 10–12% tejaladi; LDPE va PP izga chidamlilikni 25–35%, charchashga chidamlilikni 20–30% oshiradi. Mikroplastik ajralishi va sifat barqarorligi hal qilinmagan muammo sifatida ko‘rsatilgan. O‘zbekistonda maishiy plastik chiqindilarni yo‘l qurilishida ishlatish g‘oyasini baholash uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807215,
+  "updatedAt": 1796590807215
+ },
+ {
+  "id": "a20261207-20",
+  "ident": "YR-20261207-20",
+  "title": "Recycled Plastics in Asphalt Mixtures: A Systematic Review of Mechanical Performance, Environmental Impact and Practical Implementation",
+  "authors": [
+   "Julio Calderón-Ramírez",
+   "David Sepúlveda-Valdez",
+   "Leonel García",
+   "Marcelo A. Lomeli-Banda",
+   "Carlos Salazar-Briones",
+   "Marco Montoya-Alcaraz"
+  ],
+  "org": "Quyi Kaliforniya avtonom universiteti (Meksika)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qayta ishlangan plastik",
+   "PET",
+   "issiq va iliq asfalt",
+   "quruq usul",
+   "переработанный пластик в асфальте",
+   "recycled plastic asphalt"
+  ],
+  "abs": "Systematic review in Applied Sciences 15(18):9901 (10 Sep 2025, DOI 10.3390/app15189901, open access) of 39 studies (2012–2023) comparing plastic types and dry, wet and pyrolysis methods in hot- and warm-mix asphalt. PET, LDPE and PP can improve stiffness, rutting resistance and fatigue life, and warm-mix production lowers energy use and emissions; the body text gives about 0.5% PET as optimal in the dry method and warns that PET above 2% may reduce resilient modulus.",
+  "link": "https://www.mdpi.com/2076-3417/15/18/9901",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarida qayta ishlangan plastiklar: mexanik xossalar, ekologik ta’sir va amaliy qo‘llashning tizimli sharhi",
+    "ab": "Meksika olimlarining tizimli sharhi (Applied Sciences, 2025, ochiq kirish): 39 ta tadqiqot asosida PET, LDPE, PP plastiklarini issiq va iliq asfaltga quruq, ho‘l va piroliz usullarida qo‘shish solishtirilgan. Ular qattiqlik, izga va charchashga chidamlilikni oshirishi mumkin; quruq usulda PET uchun maqbul miqdor ~0,5%, 2% dan oshsa elastiklik moduli pasayishi mumkin. Plastikli asfaltga oid tajriba uchastkalari rejalashtirishda aniq dozalash bo‘yicha qo‘llanma vazifasini o‘taydi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807216,
+  "updatedAt": 1796590807216
+ },
+ {
+  "id": "a20261207-21",
+  "ident": "YR-20261207-21",
+  "title": "Testing Recycled Plastics in Asphalt and Concrete Pavement Mixes (Research Summary 2025-28RS)",
+  "authors": [
+   "Halil Ceylan",
+   "Jim Johnson"
+  ],
+  "org": "MnDOT / LRRB (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "plastik chiqindilar",
+   "asfalt",
+   "sement-beton",
+   "dala sinovi",
+   "пластик в бетоне и асфальте",
+   "plastics in pavement Minnesota"
+  ],
+  "abs": "Minnesota DOT / Local Road Research Board research summary (June 2025) of a project that surveyed over 30 recovery facilities and tested pelletised recycled plastic in binder, asphalt and concrete mixes. At 1.5% by weight of binder, plastic reduced asphalt cracking resistance and separated from the binder, so binders must be used immediately; in concrete, replacing 20% of aggregate with plastic cut workability by about 50%, while plastic fibres raised compressive and flexural strength. Concludes plastic concrete is promising but field testing is still needed.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/88378/dot_88378_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt va sement-beton qoplama aralashmalarida qayta ishlangan plastiklarni sinash (tadqiqot xulosasi)",
+    "ab": "Minnesota shtati yo‘l departamentining tadqiqot xulosasi (2025-yil iyun): granulalangan plastik chiqindi bitum, asfalt va betonda sinalgan. Bitum massasining 1,5% miqdorida plastik asfaltning yoriqqa chidamliligini pasaytirgan va bitumdan ajralib chiqqan; betonda to‘ldiruvchining 20% ini almashtirish qorishma harakatchanligini ~50% kamaytirgan, plastik tolalar esa mustahkamlikni oshirgan. Plastikli yo‘llar g‘oyasining salbiy tomonlarini ham ochiq ko‘rsatgani uchun O‘zbekistonda shoshilinch qarorlardan saqlanishda muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590807217,
+  "updatedAt": 1796590807217
  }
 ]
