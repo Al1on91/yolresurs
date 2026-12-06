@@ -27,7 +27,10 @@
   "fileSize": 0,
   "createdAt": 1793460029000,
   "updatedAt": 1793460000000,
-  "id": "r01"
+  "id": "r01",
+  "rec": true,
+  "recWhy": "Sohaning asosiy qonuni (2026-yil yangi tahriri): yo‘llar tasnifi, vakolatli organ va pulli yo‘llar tartibi.",
+  "recAt": 1796589940000
  },
  {
   "ident": "YR-2026-0002",
@@ -57,7 +60,10 @@
   "fileSize": 0,
   "createdAt": 1793460028000,
   "updatedAt": 1793460000000,
-  "id": "r02"
+  "id": "r02",
+  "rec": true,
+  "recWhy": "Avtomobil yo‘llarini loyihalashning amaldagi asosiy normasi — har bir loyihachi uchun tayanch hujjat.",
+  "recAt": 1796590000000
  },
  {
   "ident": "YR-2026-0003",
@@ -1510,7 +1516,10 @@
   "title": "Norms according to international roughness index of road pavements in Republic of Uzbekistan",
   "tr": {},
   "updatedAt": 1793500048926,
-  "year": 2023
+  "year": 2023,
+  "rec": true,
+  "recWhy": "Ko‘p yillik dala o‘lchovlari asosida O‘zbekiston yo‘llari uchun IRI notekislik me’yorlari taklif qilingan.",
+  "recAt": 1796589520000
  },
  {
   "id": "a20261101-05",
@@ -1674,7 +1683,10 @@
   "title": "Применение щебеночно-мастичного асфальтобетона в условиях дорожно-климатических зон Узбекистана",
   "tr": {},
   "updatedAt": 1793500048931,
-  "year": 2024
+  "year": 2024,
+  "rec": true,
+  "recWhy": "O‘zbekiston yo‘l-iqlim zonalarida shcheben-mastikali asfaltbetonni qo‘llash — sinov uchastkalari natijalari bilan.",
+  "recAt": 1796589820000
  },
  {
   "id": "a20261101-10",
@@ -2844,7 +2856,10 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1794343816559,
-  "updatedAt": 1794343816559
+  "updatedAt": 1794343816559,
+  "rec": true,
+  "recWhy": "O‘zbekiston uchun xavfsiz yo‘l loyihalash qo‘llanmasi — ruscha, loyihachilar ishlatishiga qulay.",
+  "recAt": 1796589640000
  },
  {
   "id": "a20261111-04",
@@ -7886,7 +7901,10 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1794709748500,
-  "updatedAt": 1794709748500
+  "updatedAt": 1794709748500,
+  "rec": true,
+  "recWhy": "Eskirgan ko‘priklarni kuchaytirish usullari taqqoslangan, 12 m to‘sin misolida hisob bilan.",
+  "recAt": 1796589700000
  },
  {
   "id": "a20261115-18",
@@ -9539,7 +9557,10 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1794816000005,
-  "updatedAt": 1794816000005
+  "updatedAt": 1794816000005,
+  "rec": true,
+  "recWhy": "Sho‘rlangan gruntlarda yo‘l poyini hisoblash — respublikaning katta qismi uchun dolzarb muammo.",
+  "recAt": 1796589460000
  },
  {
   "id": "a20261116-26",
@@ -14532,7 +14553,10 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1795314625507,
-  "updatedAt": 1795314625507
+  "updatedAt": 1795314625507,
+  "rec": true,
+  "recWhy": "O‘zbekiston bitumlarining qishki yoriqlarga chidamliligi sinovi — bitum markasini tanlashga amaliy asos.",
+  "recAt": 1796589760000
  },
  {
   "id": "a20261122-09",
@@ -23416,7 +23440,10 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1795973377407,
-  "updatedAt": 1795973377407
+  "updatedAt": 1795973377407,
+  "rec": true,
+  "recWhy": "Eski shinalar rezinasi qo‘shilgan asfaltbeton bo‘yicha to‘liq amaliy qo‘llanma: loyihalashdan sifat nazoratigacha.",
+  "recAt": 1796589580000
  },
  {
   "id": "a20261129-47",
@@ -23458,7 +23485,10 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1795919282272,
-  "updatedAt": 1795919282272
+  "updatedAt": 1795919282272,
+  "rec": true,
+  "recWhy": "Koleya muammosi: og‘ir yuk mashinalari va yozgi jazirama asfaltbetonga qanday ta’sir qilishi O‘zbekiston yo‘llari misolida.",
+  "recAt": 1796589880000
  },
  {
   "id": "a20261129-48",
