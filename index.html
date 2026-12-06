@@ -196,6 +196,18 @@ main.wrap{padding-top:32px;padding-bottom:80px}
 .tag{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:4px;background:var(--surface2);color:var(--ink);border:1px solid var(--line)}
 .tag.sample{background:var(--warn-bg);color:var(--warn);border-color:transparent}
 .tag.link{color:var(--link)}
+.tag.rec{background:#fff1c2;color:#7a4b00;border-color:#f0c44c}:root[data-mode="dark"] .tag.rec{background:#4a3a0c;color:#ffd978;border-color:#7a5f17}
+.rec-why{display:block;margin:4px 0 2px;font-size:13.5px;color:#7a4b00;font-weight:600}:root[data-mode="dark"] .rec-why{color:#ffd978}
+.rec-box{display:flex;flex-direction:column;gap:4px;background:#fff8e1;border:1px solid #f0c44c;border-left:4px solid #e0a800;border-radius:8px;padding:12px 16px;margin:6px 0 18px;font-size:15px}.rec-box b{color:#7a4b00}
+:root[data-mode="dark"] .rec-box{background:#2f270e;border-color:#7a5f17}:root[data-mode="dark"] .rec-box b{color:#ffd978}
+.rec-lead{color:var(--muted);margin:-6px 0 12px;font-size:14.5px}
+.rec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin-bottom:8px}
+.rec-card{display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-top:3px solid #e0a800;border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.rec-card:hover{border-color:#e0a800;box-shadow:0 6px 18px rgba(15,28,45,.08)}
+.rec-card b{font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rec-k{font-size:12px;font-weight:700;color:#7a4b00;text-transform:uppercase;letter-spacing:.03em}:root[data-mode="dark"] .rec-k{color:#ffd978}
+.rec-w{font-size:13.5px;color:var(--muted);line-height:1.4}
+.rec-f{margin-bottom:14px;background:#fff8e1;border:1px solid #f0c44c;border-radius:8px;padding:8px 10px}:root[data-mode="dark"] .rec-f{background:#2f270e;border-color:#7a5f17}
 .nums{text-align:right;color:var(--muted);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.5}
 .nums b{color:var(--ink);font-size:14.5px}
 mark{background:#ffe49a;color:#111;border-radius:2px;padding:0 1px}
@@ -760,6 +772,9 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
   <div class="sec-h"><h2 data-i="news_home"></h2><a href="#news" data-i="news_all"></a></div>
   <div class="news-grid three" id="homeNews"></div>
 
+  <div id="homeRecW" hidden><div class="sec-h"><h2>★ <span data-i="rec_home_h"></span></h2><a href="#catalog" id="recAll" data-i="see_all"></a></div>
+  <p class="rec-lead" data-i="rec_home_p"></p><div class="rec-grid" id="homeRec"></div></div>
+
   <div class="home-grid">
     <div>
       <div class="sec-h"><h2 data-i="cats_h"></h2></div>
@@ -792,6 +807,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
     <aside class="rail">
       <div class="fbox">
         <h3 data-i="filters"></h3>
+        <label class="switch rec-f"><input type="checkbox" id="fRec"><span><b>★ <span data-i="f_rec"></span></b> <small id="fRecN"></small></span></label>
         <div class="field"><span class="lab" data-i="f_cat"></span><div class="checks" id="fCats"></div></div>
         <div class="field"><span class="lab" data-i="f_type"></span><div class="checks" id="fTypes"></div></div>
         <div class="field"><span class="lab" data-i="f_year"></span><div class="row2"><input id="y1" type="number" min="1900" max="2100" placeholder="1940" aria-label="from"><input id="y2" type="number" min="1900" max="2100" placeholder="2026" aria-label="to"></div></div>
@@ -1326,7 +1342,7 @@ const newId=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 document.documentElement.setAttribute("data-mode",mode);
 
 function allDocs(){
-  const own=ownDocs.map(o=>({id:o.ident,_id:o._id,t:o.title,a:o.authors,org:o.org||"—",cat:o.cat,y:o.year,f:o.ftype||"PDF",l:o.lang,p:o.pages||0,v:0,d:0,kw:o.kw,ab:o.abs||"",added:o.createdAt||0,src:"own",link:o.link,fileUrl:o.fileUrl,fileName:o.fileName,intl:o.intl,tr:o.tr}));
+  const own=ownDocs.map(o=>({id:o.ident,_id:o._id,t:o.title,a:o.authors,org:o.org||"—",cat:o.cat,y:o.year,f:o.ftype||"PDF",l:o.lang,p:o.pages||0,v:0,d:0,kw:o.kw,ab:o.abs||"",added:o.createdAt||0,src:"own",link:o.link,fileUrl:o.fileUrl,fileName:o.fileName,intl:o.intl,tr:o.tr,rec:!!o.rec,recWhy:o.recWhy||"",recAt:o.recAt||0}));
   const base=settings.showSamples===false?[]:D.map((d,i)=>Object.assign({},d,{added:i,src:"sample"}));
   own.forEach(o=>{const m=/^TRB-IDEA-(\d+)$/.exec(o.id);if(m)o.idea=m[1]});
   const ownIds=new Set(own.map(o=>o.id));
@@ -1390,11 +1406,20 @@ function row(d,q){
     <span><h3>${isNew?`<span class="new-b">${t("new_b")}</span>`:""}${hl(d.t,q)}</h3>${trTitle(d)?`<div class="sub-t">${esc(trTitle(d))}</div>`:""}${trAb(d)?`<span class="uzab"><span class="uz-l">${t("uz_sum")}</span><span class="uz-p">${esc(trAb(d))}</span><span class="ab-more" data-abt="1">${t("uz_more")}</span></span>`:""}
       ${d.a.length?`<span class="meta au">${ICO.au}<span>${hl(d.a.join(", "),q)}</span></span>`:""}
       <span class="meta chips"><span>${ICO.org}${esc(d.org)}</span>${d.y?`<span>${ICO.yr}${d.y}</span>`:""}${d.idea?`<span>IDEA ${esc(d.idea)}</span>`:""}${LANGN[d.l]?`<span>${ICO.lg}${LANGN[d.l]}</span>`:""}</span>
-      <span class="tags"><span class="tag cat">${esc(catName(d.cat))}</span>${d.intl?`<span class="tag intl">${t("intl_tag")}</span>`:""}${d.src==="sample"?`<span class="tag sample">${t("sample")}</span>`:""}${d.fileUrl?`<span class="tag link">${t("has_file")}</span>`:""}${d.link?`<span class="tag link">${t("has_link")}</span>`:""}</span>
+      ${d.rec&&d.recWhy?`<span class="rec-why">${esc(d.recWhy)}</span>`:""}
+      <span class="tags">${d.rec?`<span class="tag rec">★ ${t("rec_b")}</span>`:""}<span class="tag cat">${esc(catName(d.cat))}</span>${d.intl?`<span class="tag intl">${t("intl_tag")}</span>`:""}${d.src==="sample"?`<span class="tag sample">${t("sample")}</span>`:""}${d.fileUrl?`<span class="tag link">${t("has_file")}</span>`:""}${d.link?`<span class="tag link">${t("has_link")}</span>`:""}</span>
     </span>
     <span class="nums"><span title="${esc(t("t_views"))}">${ICO.eye}<b>${fmt(d.V)}</b></span><span title="${esc(t("t_dl"))}">${ICO.dl}<b>${fmt(d.DL)}</b></span></span>
   </button>`;
 }
+function renderRecHome(all){
+  const docs=all.filter(d=>d.rec).map(d=>({k:catName(d.cat),t:trTitle(d)||d.t,w:d.recWhy,h:"#doc-"+d.id,at:d.recAt||d.added||0}));
+  const tech=(window.__recTech||[]).map(x=>({k:t("rec_tech"),t:x.title,w:x.recWhy||"",h:"#tech",at:x.recAt?Date.parse(x.recAt)||0:0}));
+  const L=docs.concat(tech).sort((a,b)=>b.at-a.at).slice(0,6);
+  $("homeRecW").hidden=!L.length; $("recAll").hidden=!docs.length;
+  $("homeRec").innerHTML=L.map(x=>`<a class="rec-card" href="${esc(x.h)}"><span class="rec-k">★ ${esc(x.k)}</span><b>${esc(x.t)}</b>${x.w?`<span class="rec-w">${esc(x.w)}</span>`:""}</a>`).join("");
+}
+if(!window.__recTechP)window.__recTechP=fetch("data/tech.json?v="+Math.floor(Date.now()/300000)).then(r=>r.json()).then(j=>{window.__recTech=(j.items||[]).filter(x=>x.rec);try{if(document.querySelector("#v-home.on,#v-home.active")||!location.hash||location.hash==="#home")renderRecHome(allDocs())}catch(e){}}).catch(()=>{});
 function renderHome(){
   const hn=newsSorted().slice(0,3); $("homeNews").innerHTML=hn.length?hn.map(newsCard).join(""):`<div class="empty" style="grid-column:1/-1">${t("no_news")}</div>`;
   const all=allDocs(), authors=new Set(all.flatMap(d=>d.a)), tv=all.reduce((s,d)=>s+d.V,0), td=all.reduce((s,d)=>s+d.DL,0);
@@ -1402,6 +1427,7 @@ function renderHome(){
   const kpiHtml=kpiRows.map(([n,k])=>`<button type="button" class="kpi" data-kpi="${k}" title="${esc(t("kpi_go"))}"><b data-n="${n}">${fmt(n)}</b><span>${t(k)}</span></button>`).join("");
   if($("kpis").__h!==kpiHtml){$("kpis").innerHTML=kpiHtml;$("kpis").__h=kpiHtml;animNum($("kpis"))}
   $("homeCats").innerHTML=Object.keys(CATS).map(c=>`<button class="cat cc-${c}" data-cat="${c}"><span class="ci">${CICON[c]}</span><span class="ct"><b>${esc(catName(c))}</b><em class="cnt">${fmt(all.filter(d=>d.cat===c).length)} ${t("t_docs")}</em></span><span class="go" aria-hidden="true">→</span></button>`).join("");
+  renderRecHome(all);
   const rec=[...all].filter(d=>d.src!=="coll").sort((a,b)=>(b.src==="own")-(a.src==="own")||b.added-a.added).slice(0,5);
   $("homeRecent").innerHTML=rec.length?rec.map(d=>row(d,"")).join(""):`<div class="empty">${t("none")}</div>`;
   const anyViews=all.some(d=>d.V>1);
@@ -1417,9 +1443,10 @@ function buildFilterChecks(){
 }
 function renderCatalog(){
   const q=$("q").value.trim(), cs=[...document.querySelectorAll("#fCats input:checked")].map(i=>i.value), fs=[...document.querySelectorAll("#fTypes input:checked")].map(i=>i.value);
-  const y1=+$("y1").value||0, y2=+$("y2").value||9999, lg=$("fLang").value, au=norm($("fAuthor").value.trim()), sr=$("fSrc").value, og=$("fOrg").value;
+  const y1=+$("y1").value||0, y2=+$("y2").value||9999, lg=$("fLang").value, au=norm($("fAuthor").value.trim()), sr=$("fSrc").value, og=$("fOrg").value, rq=$("fRec").checked;
+  $("fRecN").textContent=allDocs().filter(d=>d.rec).length;
   {const A=allDocs(),oc={};A.forEach(d=>{if(d.org)oc[d.org]=(oc[d.org]||0)+1});const ok=Object.keys(oc).sort((a,b)=>oc[b]-oc[a]||a.localeCompare(b));const sig=ok.join("|")+lang;if($("fOrg").dataset.sig!==sig){$("fOrg").innerHTML=`<option value="">${esc(t("org_all"))}</option>`+ok.map(o=>`<option value="${esc(o)}">${esc(o)} (${oc[o]})</option>`).join("");$("fOrg").value=ok.includes(og)?og:"";$("fOrg").dataset.sig=sig;$("authorList").innerHTML=[...new Set(A.flatMap(d=>d.a))].filter(Boolean).sort((a,b)=>a.localeCompare(b)).map(a=>`<option value="${esc(a)}">`).join("")}}
-  let r=allDocs().filter(d=>!sr||(sr==="intl"?d.intl:!d.intl)).map(d=>({d,s:score(d,q)})).filter(x=>x.s>0).filter(({d})=>(!cs.length||cs.includes(d.cat))&&(!fs.length||fs.includes(d.f))&&((!$("y1").value&&!$("y2").value)||(d.y>=y1&&d.y<=y2))&&(!lg||d.l===lg)&&(!au||norm(d.a.join(" ")).includes(au))&&(!og||d.org===og));
+  let r=allDocs().filter(d=>!sr||(sr==="intl"?d.intl:!d.intl)).map(d=>({d,s:score(d,q)})).filter(x=>x.s>0).filter(({d})=>(!rq||d.rec)&&(!cs.length||cs.includes(d.cat))&&(!fs.length||fs.includes(d.f))&&((!$("y1").value&&!$("y2").value)||(d.y>=y1&&d.y<=y2))&&(!lg||d.l===lg)&&(!au||norm(d.a.join(" ")).includes(au))&&(!og||d.org===og));
   const s=$("sort").value;
   const ad=(a,b)=>(+b.d.added||0)-(+a.d.added||0);
   r.sort((a,b)=>s==="new"?(b.d.y-a.d.y)||ad(a,b):s==="views"?b.d.V-a.d.V:s==="dl"?b.d.DL-a.d.DL:(b.s-a.s)||ad(a,b)||(b.d.V-a.d.V));
@@ -1607,8 +1634,8 @@ function renderDoc(id){
   if(d.intl)rows.splice(5,1,["orig",LANGN[d.l]||""]);
   rows.push(["t_views",`<span id="fV">${fmt(d.V)}</span> · ${t("t_dl")}: <span id="fD">${fmt(d.DL)}</span>`]);
   $("docMain").innerHTML=`<div class="crumbs"><a href="#home">${t("nav_home")}</a> / <a href="#catalog">${t("nav_catalog")}</a> / ${esc(catName(d.cat))}</div>
-    <div class="tags"><span class="tag">${esc(catName(d.cat))}</span>${d.src==="sample"?`<span class="tag sample">${t("sample")}</span>`:""}</div>
-    <h1>${esc(d.t)}</h1>
+    <div class="tags">${d.rec?`<span class="tag rec">★ ${t("rec_b")}</span>`:""}<span class="tag">${esc(catName(d.cat))}</span>${d.src==="sample"?`<span class="tag sample">${t("sample")}</span>`:""}</div>
+    <h1>${esc(d.t)}</h1>${d.rec&&d.recWhy?`<div class="rec-box"><b>★ ${t("rec_why_h")}</b><span>${esc(d.recWhy)}</span></div>`:""}
     <table class="props"><tbody>${rows.map(([k,v])=>`<tr><th scope="row">${t(k)}</th><td>${v}</td></tr>`).join("")}</tbody></table>
     <h2>${t("abs")}</h2><p class="abs" lang="${esc(d.l)}">${esc(d.ab||"—")}</p>
     <div id="trZone"></div>
@@ -1682,7 +1709,7 @@ function renderAdmin(){
     P.innerHTML=`${editing?docEditor():""}<div class="panel">${warn}<div class="panel-h"><h2>${t("a_docs")}</h2>${editing?"":`<button class="btn" data-act="newdoc">${t("a_new")}</button>`}</div>
       <div class="searchrow"><label for="admQ" class="sr">${t("search_adm")}</label><input id="admQ" type="search" placeholder="${esc(t("search_adm"))}" value="${esc(admQuery)}"></div>
       <div class="tbl-wrap"><table class="tbl"><thead><tr><th>${t("col_title")}</th><th>${t("col_cat")}</th><th>${t("col_year")}</th><th>${t("col_src")}</th><th style="text-align:right">${t("col_act")}</th></tr></thead><tbody>
-      ${list.map(d=>`<tr><td class="t"><a href="#doc-${esc(d.id)}">${esc(d.t)}</a><div class="note">${esc(d.a.join(", "))} · ${esc(d.id)}</div></td><td>${esc(catName(d.cat))}</td><td>${d.y||"—"}</td>
+      ${list.map(d=>`<tr><td class="t">${d.rec?`<span class="tag rec" style="margin-right:6px">★</span>`:""}<a href="#doc-${esc(d.id)}">${esc(d.t)}</a><div class="note">${esc(d.a.join(", "))} · ${esc(d.id)}</div></td><td>${esc(catName(d.cat))}</td><td>${d.y||"—"}</td>
         <td>${d.fileUrl?`<span class="tag link">${esc(d.f)}</span> `:""}${d.link?`<span class="tag link">URL</span>`:""}${!d.fileUrl&&!d.link?"—":""}</td>
         <td class="act">${d.src==="coll"?`<span class="tag intl">${t("coll_lock")}</span>`:d.src==="sample"?`<span class="tag sample">${t("sample_lock")}</span>`:`<button class="btn sec sm" data-edit="${esc(d._id)}">${t("edit")}</button><button class="btn danger sm ${armDel===d._id?"arm":""}" data-deldoc="${esc(d._id)}">${armDel===d._id?t("del_sure"):t("del")}</button>`}</td></tr>`).join("")}
       </tbody></table></div></div>`;
@@ -1797,6 +1824,8 @@ function docEditor(){
       :(ASSETS?`<div class="drop" id="eDrop" tabindex="0" role="button"><b>${t("u_drop")}</b><div class="note">${t("f_upload_h")}</div></div><input type="file" id="eFile" accept=".pdf,.jpg,.jpeg,.png" hidden>`:`<p class="note">${t("assets_na")}</p>`)}
       <span class="note" id="eUp"></span></div>
     <label class="full switch"><input type="checkbox" id="eIntl" ${e.intl?"checked":""}><span><b>${t("f_intl")}</b><br><span class="note">${t("f_intl_h")}</span></span></label>
+    <label class="full switch"><input type="checkbox" id="eRec" ${e.rec?"checked":""}><span><b>★ ${t("rec_b")}</b><br><span class="note">${t("f_rec_h")}</span></span></label>
+    <div class="field full"><label for="eRecWhy">${t("f_rec_why")}</label><input id="eRecWhy" maxlength="200" value="${esc(e.recWhy||"")}"><span class="hint">${t("f_rec_why_h")}</span></div>
     <div class="field full"><label for="eTrT">${t("f_tr_t")}</label><input id="eTrT" value="${esc((e.tr&&e.tr.uz&&e.tr.uz.t)||"")}"></div>
     <div class="field full"><label for="eTrAb">${t("f_tr_ab")}</label><textarea id="eTrAb" rows="3">${esc((e.tr&&e.tr.uz&&e.tr.uz.ab)||"")}</textarea></div>
     <div class="field full"><label for="eLink">${t("f_extlink")}</label><input id="eLink" type="url" placeholder="https://" value="${esc(e.link||"")}"><span class="hint">${t("f_extlink_h")}</span></div>
@@ -1804,7 +1833,7 @@ function docEditor(){
   </form></div>`;
 }
 function collectEditor(){
-  const v=id=>$(id).value; editing=Object.assign(editing,{title:v("eTitle").trim(),authors:v("eAuthors").split(",").map(s=>s.trim()).filter(Boolean),org:v("eOrg").trim(),cat:v("eCat"),year:+v("eYear")||2026,lang:v("eLang"),ftype:v("eType"),pages:+v("ePages")||0,kw:v("eKw").split(",").map(s=>s.trim()).filter(Boolean),abs:v("eAbs").trim(),link:v("eLink").trim(),intl:$("eIntl").checked});
+  const v=id=>$(id).value; editing=Object.assign(editing,{title:v("eTitle").trim(),authors:v("eAuthors").split(",").map(s=>s.trim()).filter(Boolean),org:v("eOrg").trim(),cat:v("eCat"),year:+v("eYear")||2026,lang:v("eLang"),ftype:v("eType"),pages:+v("ePages")||0,kw:v("eKw").split(",").map(s=>s.trim()).filter(Boolean),abs:v("eAbs").trim(),link:v("eLink").trim(),intl:$("eIntl").checked,rec:$("eRec").checked,recWhy:v("eRecWhy").trim()});
   const tt=v("eTrT").trim(),ta=v("eTrAb").trim(); editing.tr=Object.assign({},editing.tr||{}); if(tt||ta)editing.tr.uz={t:tt,ab:ta}; else delete editing.tr.uz;
 }
 function wireEditor(){
@@ -1832,7 +1861,7 @@ async function saveDoc(e){
   if(editing.link&&!okUrl(editing.link)){er.textContent=t("bad_url");return}
   if(!DB){er.textContent=t("db_off");return}
   const id=editing._id||newId("d"), now=Date.now();
-  const rec={title:editing.title,authors:editing.authors,org:editing.org,cat:editing.cat,year:editing.year,lang:editing.lang,ftype:editing.ftype,pages:editing.pages,kw:editing.kw,abs:editing.abs,link:editing.link||"",intl:!!editing.intl,tr:editing.tr||{},
+  const rec={title:editing.title,authors:editing.authors,org:editing.org,cat:editing.cat,year:editing.year,lang:editing.lang,ftype:editing.ftype,pages:editing.pages,kw:editing.kw,abs:editing.abs,link:editing.link||"",intl:!!editing.intl,tr:editing.tr||{},rec:!!editing.rec,recWhy:editing.rec?(editing.recWhy||""):"",recAt:editing.rec?(editing.recAt||Date.now()):0,
     fileId:editing.fileId||"",fileUrl:editing.fileUrl||"",fileName:editing.fileName||"",fileSize:editing.fileSize||0,
     ident:editing.ident||("YR-"+String(now).slice(-6)),createdAt:editing.createdAt||now,updatedAt:now};
   $("eSave").disabled=true;
@@ -2399,7 +2428,7 @@ function route(){
   $("askFab").hidden=(v==="qa"||v==="admin");
 }
 function go(h){if(location.hash==="#"+h)route();else location.hash=h;window.scrollTo(0,0)}
-function resetFilters(){["q","y1","y2","fAuthor"].forEach(id=>$(id).value="");$("fOrg").value="";$("fLang").value="";$("fSrc").value="";$("sort").value="rel";document.querySelectorAll("#fCats input,#fTypes input").forEach(i=>i.checked=false)}
+function resetFilters(){["q","y1","y2","fAuthor"].forEach(id=>$(id).value="");$("fOrg").value="";$("fLang").value="";$("fSrc").value="";$("sort").value="rel";$("fRec").checked=false;document.querySelectorAll("#fCats input,#fTypes input").forEach(i=>i.checked=false)}
 document.addEventListener("click",e=>{
   const g=s=>e.target.closest(s);
   let el;
@@ -2454,8 +2483,9 @@ document.addEventListener("click",e=>{
 $("homeAsk").addEventListener("submit",e=>{e.preventDefault();const q=$("haq").value.trim();if(!q){$("haq").focus();return}$("qaQ").value=q;go("qa");setTimeout(()=>qaRun(q),60)});
 $("homeSearch").addEventListener("submit",e=>{e.preventDefault();resetFilters();$("q").value=$("hq").value;go("catalog")});
 ["q","y1","y2","fLang","fAuthor","sort","fSrc","fOrg"].forEach(id=>$(id).addEventListener("input",renderCatalog));
-$("fCats").addEventListener("change",renderCatalog); $("iq").addEventListener("input",renderIntl); $("iOrgs").addEventListener("change",renderIntl); $("iCats").addEventListener("change",renderIntl); $("iTags").addEventListener("change",renderIntl); $("fTypes").addEventListener("change",renderCatalog);
+$("fCats").addEventListener("change",renderCatalog); $("fRec").addEventListener("change",renderCatalog); $("iq").addEventListener("input",renderIntl); $("iOrgs").addEventListener("change",renderIntl); $("iCats").addEventListener("change",renderIntl); $("iTags").addEventListener("change",renderIntl); $("fTypes").addEventListener("change",renderCatalog);
 $("resetF").onclick=()=>{resetFilters();renderCatalog()};
+$("recAll").addEventListener("click",()=>{resetFilters();$("fRec").checked=true});
 $("srcChips").addEventListener("click",e=>{const b=e.target.closest("[data-src]");if(!b)return;$("fSrc").value=b.dataset.src;renderCatalog()});
 Object.assign(T.uz,{sc_all:"Barchasi",sc_nat:"Mahalliy",sc_intl:"Xorijiy"});Object.assign(T.ru,{sc_all:"Все",sc_nat:"Отечественные",sc_intl:"Зарубежные"});Object.assign(T.en,{sc_all:"All",sc_nat:"Local",sc_intl:"Foreign"});
 window.addEventListener("hashchange",route);
@@ -2494,6 +2524,7 @@ $("logoutBtn").onclick=async()=>{await YR_AUTH.signOut();location.hash="home";lo
 
 /* ================= boot ================= */
 T.uz.test_mode="Platforma test rejimida ishlamoqda";T.ru.test_mode="Платформа работает в тестовом режиме";T.en.test_mode="The platform is running in test mode";
+Object.assign(T.uz,{"rec_b": "Tavsiya etiladi", "rec_why_h": "Nega foydali", "f_rec_h": "Belgilansa, hujjat bosh sahifadagi «Tavsiya etamiz» blokida va katalogdagi «Faqat tavsiya etilganlar» filtrida chiqadi. Kam belgilang — har bo‘limda 5–10 tadan.", "f_rec_why": "Nega foydali (bir gap)", "f_rec_why_h": "Masalan: «O‘zbekiston iqlimi uchun asfalt tanlashning amaliy usuli». Kartochkada belgi bilan birga chiqadi.", "f_rec": "Faqat tavsiya etilganlar", "rec_home_h": "Tavsiya etamiz", "rec_home_p": "Institut mutaxassislari ajratib ko‘rsatgan eng foydali hujjatlar, tadqiqotlar va texnologiyalar.", "rec_tech": "Texnologiya"});Object.assign(T.ru,{"rec_b": "Рекомендуется", "rec_why_h": "Чем полезно", "f_rec_h": "Если отмечено, документ попадает в блок «Рекомендуем» на главной и в фильтр «Только рекомендуемые» в каталоге. Отмечайте немного — по 5–10 в разделе.", "f_rec_why": "Чем полезно (одно предложение)", "f_rec_why_h": "Например: «Практический метод выбора асфальта для климата Узбекистана». Показывается на карточке вместе с отметкой.", "f_rec": "Только рекомендуемые", "rec_home_h": "Рекомендуем", "rec_home_p": "Наиболее полезные документы, исследования и технологии, отобранные специалистами института.", "rec_tech": "Технология"});Object.assign(T.en,{"rec_b": "Recommended", "rec_why_h": "Why it is useful", "f_rec_h": "If ticked, the document appears in the “We recommend” block on the home page and under the “Recommended only” catalog filter. Use sparingly — 5–10 per section.", "f_rec_why": "Why it is useful (one sentence)", "f_rec_why_h": "E.g. “A practical method for choosing asphalt for Uzbekistan’s climate”. Shown on the card with the badge.", "f_rec": "Recommended only", "rec_home_h": "We recommend", "rec_home_p": "The most useful documents, studies and technologies selected by the institute’s specialists.", "rec_tech": "Technology"});
 T.uz.assets_na="Fayl yuklash hozir mavjud emas. Tashqi havola kiriting.";T.ru.assets_na="Загрузка файлов сейчас недоступна. Укажите внешнюю ссылку.";T.en.assets_na="File upload isn't available right now. Enter an external link.";
 applyI18n(); paintAdminChrome(); route();
 fetch("catalog/trb-idea.json").then(r=>r.ok?r.json():null).then(x=>{if(!x||!Array.isArray(x.items))return;staticColls=[{name:String(x.name||""),org:String(x.org||""),cat:CATS[x.cat]?x.cat:"report",lang:LANGN[x.lang]?x.lang:"en",listUrl:okUrl(x.listUrl)?String(x.listUrl):"",items:x.items.filter(it=>Array.isArray(it)&&it.length>=3).map(it=>[String(it[0]),String(it[1]),String(it[2]),okUrl(it[3])?String(it[3]):""])}];rerender()}).catch(()=>{});
@@ -2537,7 +2568,7 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="counter.js?v=20261129i"></script>
 <script src="stage2.js?v=20261129j"></script>
 <script src="stage3.js?v=20261129k"></script>
-<script src="stage3b.js?v=20261129l"></script>
+<script src="stage3b.js?v=20261207a"></script>
 <script src="stage4.js?v=20261129m"></script>
 <script src="journal.js?v=20261129n"></script>
 <script src="harmon.js?v=20261130a"></script>

@@ -67,11 +67,11 @@ let tSt="",tQ="";
 window.renderTech=function(){load("tech").then(j=>{
   const items=j.items||[],q=tQ.trim().toLowerCase(),order=["applied","normed","pilot","research","proposal"];
   const r=items.filter(x=>(!tSt||x.st===tSt)&&(!q||[x.title,x.what,(x.where||[]).join(" "),(x.norms||[]).join(" ")].join(" ").toLowerCase().includes(q)))
-    .sort((a,b)=>order.indexOf(a.st)-order.indexOf(b.st));
+    .sort((a,b)=>(!!b.rec-!!a.rec)||order.indexOf(a.st)-order.indexOf(b.st));
   const chips=[["",tt("tech_all")+` (${items.length})`],...order.filter(s=>items.some(x=>x.st===s)).map(s=>[s,tt("st_"+s)+` (${items.filter(x=>x.st===s).length})`])];
   vT.innerHTML=hdr("tech_h","tech_p")+`<div class="tc-bar">${chips.map(([k,l])=>`<button type="button" class="chip${tSt===k?" on":""}" data-tst="${k}">${E(l)}</button>`).join("")}</div>
   <div class="tc-bar"><input id="techQ" type="search" placeholder="${E(tt("tech_q"))}" value="${E(tQ)}"></div>
-  ${r.length?`<div class="tc-list">${r.map(x=>`<article class="tc" id="tech-${E(x.id)}"><div class="tc-top"><span class="tc-st s-${E(x.st)}">${E(tt("st_"+x.st))}</span><span class="tc-cat">${E(tt("tc_"+x.cat))}</span><span class="tc-yr">· ${E(x.year)}</span></div>
+  ${r.length?`<div class="tc-list">${r.map(x=>`<article class="tc" id="tech-${E(x.id)}"><div class="tc-top">${x.rec?`<span class="tag rec">★ ${E(tt("rec_b"))}</span>`:""}<span class="tc-st s-${E(x.st)}">${E(tt("st_"+x.st))}</span><span class="tc-cat">${E(tt("tc_"+x.cat))}</span><span class="tc-yr">· ${E(x.year)}</span></div>${x.rec&&x.recWhy?`<span class="rec-why">${E(x.recWhy)}</span>`:""}
     <h3>${E(x.title)}</h3><p>${E(x.what)}</p>
     ${x.where&&x.where.length?`<h4>${E(tt("tech_where"))}</h4><ul>${x.where.map(w=>`<li>${E(w)}</li>`).join("")}</ul>`:""}
     ${x.norms&&x.norms.length?`<h4>${E(tt("tech_norms"))}</h4>${normChips(x.norms)}`:""}
