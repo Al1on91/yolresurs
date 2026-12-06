@@ -39595,5 +39595,116 @@
   "fileSize": 0,
   "createdAt": 1796524454667,
   "updatedAt": 1796524454667
+ },
+ {
+  "id": "a20261207-01",
+  "ident": "YR-20261207-01",
+  "title": "Scopus Content Coverage Guide (updated March 2026)",
+  "authors": [
+   "Elsevier"
+  ],
+  "org": "Elsevier / Scopus (Niderlandiya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "Scopus",
+   "ilmiy jurnallar",
+   "indekslash",
+   "nashr qilish",
+   "наукометрия",
+   "journal indexing"
+  ],
+  "abs": "Official Scopus guide describing what the database covers and how titles are selected, re-evaluated and discontinued. Headline figures: 31,570 active sources, 29,905 active journals (8,905 Gold OA), 13.2 million conference papers from 171,000 events, 3.1 million preprints and 105 million records; coverage of a newly accepted title starts four years before its selection year. The 2026 edition adds a section on Scopus AI and an expanded journal re-evaluation and change policy. Free PDF on Elsevier's site.",
+  "link": "https://assets.ctfassets.net/o78em1y1w4i4/EX1iy8VxBeQKf8aN2XzOp/a13b1bf2789b73e04ae3436035a0682d/Scopus_Content_coverage_Guide_Jun26.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Scopus ma’lumotlar bazasi qamrovi bo‘yicha qo‘llanma (2026-yil mart tahriri)",
+    "ab": "Elsevier’ning rasmiy qo‘llanmasi: Scopus nimani qamrab olishi, jurnallar qanday tanlanishi, qayta baholanishi va bazadan chiqarilishi tushuntiriladi. Asosiy raqamlar: 31 570 faol manba, 29 905 faol jurnal (8 905 tasi ochiq kirishli), 13,2 mln konferensiya maqolasi, 3,1 mln preprint, 105 mln yozuv; yangi qabul qilingan jurnal tanlangan yilidan 4 yil oldingi sonlaridan indekslanadi. 2026-yilgi tahrirda Scopus AI bo‘limi va jurnallarni qayta baholash siyosati kengaytirilgan. OAK talablariga ko‘ra Scopus’dagi jurnallarda chop etishga intilayotgan yo‘l sohasi tadqiqotchilari uchun jurnal tanlashda va «yirtqich» jurnallardan saqlanishda zarur manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590288978,
+  "updatedAt": 1796590288978
+ },
+ {
+  "id": "a20261207-02",
+  "ident": "YR-20261207-02",
+  "title": "Scopus Source Title List (October 2026) — ro‘yxat va bazadan chiqarilgan jurnallar",
+  "authors": [
+   "Elsevier"
+  ],
+  "org": "Elsevier / Scopus (Niderlandiya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Scopus jurnallar ro‘yxati",
+   "chiqarilgan jurnallar",
+   "ASJC",
+   "jurnal tanlash",
+   "перечень журналов Scopus",
+   "Scopus source list"
+  ],
+  "abs": "Elsevier's free Excel list of all sources indexed in Scopus (October 2026 file, ext_list_Oct_2026.xlsx), including the list of discontinued titles, with ISSN, publisher, coverage years and ASJC subject codes, plus a separate book title list. The link leads to the official Scopus content page where the files are downloaded; the list is updated regularly and discontinued titles monthly.",
+  "link": "https://www.elsevier.com/products/scopus/content",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Scopus manbalar ro‘yxati (2026-yil oktyabr) — indekslanayotgan va chiqarilgan jurnallar",
+    "ab": "Elsevier’ning bepul Excel ro‘yxati: Scopus’da indekslanadigan barcha jurnallar, ISSN, nashriyot, qamrov yillari va ASJC fan kodlari, shuningdek bazadan chiqarilgan (discontinued) jurnallar ro‘yxati. Havola rasmiy sahifaga olib boradi, fayl u yerdan yuklanadi. Maqola yuborishdan oldin jurnal haqiqatan Scopus’da ekanini va chiqarilmaganini tekshirish uchun ishlatiladi; «Civil and Structural Engineering» (2205), «Transportation» (3313) kabi kodlar bo‘yicha yo‘l sohasi jurnallarini saralash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590288979,
+  "updatedAt": 1796590288979
+ },
+ {
+  "id": "a20261207-03",
+  "ident": "YR-20261207-03",
+  "title": "Clarivate Releases Journal Citation Reports 2026",
+  "authors": [
+   "Clarivate Plc"
+  ],
+  "org": "Clarivate (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Journal Citation Reports",
+   "impakt-faktor",
+   "Web of Science",
+   "jurnal reytingi",
+   "импакт-фактор",
+   "JCR 2026"
+  ],
+  "abs": "Press release of 17 June 2026 announcing the 2026 Journal Citation Reports (2025 data): metrics for 22,643 journals in 254 categories, with 521 journals receiving their first Journal Impact Factor (58% from outside the US and Western Europe). Gold OA journals rose to 6,703; a new 'Forthcoming' label shows journals whose current metrics are pending. Full JCR access requires a subscription.",
+  "link": "https://ir.clarivate.com/news-events/press-releases/news-details/2026/Clarivate-Releases-Journal-Citation-Reports-2026/default.aspx",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Clarivate Journal Citation Reports 2026 ni e’lon qildi",
+    "ab": "2026-yil 17-iyundagi rasmiy xabar: JCR 2026 (2025-yil ma’lumotlari) 254 fan toifasidagi 22 643 jurnal uchun ko‘rsatkichlarni beradi; 521 ta jurnal ilk bor impakt-faktor oldi, ularning 58% AQSh va G‘arbiy Yevropadan tashqarida. Ochiq kirishli jurnallar soni 6 703 taga yetdi; joriy ko‘rsatkichi hali hisoblanmagan jurnallar uchun «Forthcoming» belgisi joriy etildi. To‘liq JCR bazasi pullik — havola rasmiy sahifaga olib boradi. Web of Science’dagi yo‘l va transport jurnallarining nufuzini baholashda tadqiqotchilar uchun asosiy mezon."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590288980,
+  "updatedAt": 1796590288980
  }
 ]
