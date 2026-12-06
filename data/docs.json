@@ -39706,5 +39706,323 @@
   "fileSize": 0,
   "createdAt": 1796590288980,
   "updatedAt": 1796590288980
+ },
+ {
+  "id": "a20261207-04",
+  "ident": "YR-20261207-04",
+  "title": "Environmentally Sustainable and Climate-Adapted Bitumen–Composite Materials for Road Construction in Central Asia",
+  "authors": [
+   "Gulbarshin K. Shambilova",
+   "Rinat M. Iskakov",
+   "Nurgul K. Shazhdekeyeva",
+   "Bayan U. Kuanbayeva",
+   "Mikhail S. Kuzin",
+   "Ivan Yu. Skvortsov",
+   "Igor S. Makarov"
+  ],
+  "org": "Atyrau universiteti / Satbayev universiteti (Qozog‘iston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Markaziy Osiyo iqlimi",
+   "bitum modifikatsiyasi",
+   "asfalt qarishi",
+   "polimer bitum",
+   "битум Центральная Азия",
+   "climate-adapted bitumen"
+  ],
+  "abs": "Review in Infrastructures 10(12):345 (published 12 Dec 2025, open access, CC BY) on adapting bitumen and asphalt to Central Asian climates with thermal fatigue, photo-oxidative ageing, freeze–thaw and wind abrasion. Assesses binder tests (DSR, MSCR, BBR, LAS; FTIR, SEM, AFM) and polymer, nano and biopolymer modifiers. Recommends region-specific design, combined accelerated ageing protocols (RTFOT, PAV, UV, freeze–thaw) and a 'climatic rheological profile' based on G*, Jnr and the BBR m-value.",
+  "link": "https://www.mdpi.com/2412-3811/10/12/345",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Markaziy Osiyoda yo‘l qurilishi uchun ekologik barqaror va iqlimga moslashtirilgan bitum-kompozit materiallar",
+    "ab": "Qozog‘iston va Rossiya olimlarining sharh maqolasi (Infrastructures, 2025, ochiq kirish): Markaziy Osiyoning keskin kontinental iqlimi — issiqlik charchashi, quyosh nuridan oksidlanish, muzlash-erish va shamol eroziyasi bitum va asfaltga qanday ta’sir qilishi tahlil qilingan. DSR, MSCR, BBR, LAS sinovlari hamda polimer, nano va biopolimer modifikatorlar baholangan; mintaqaga xos material loyihalash, birlashtirilgan tezlashtirilgan qarish sinovlari (RTFOT, PAV, UV, muzlash-erish) va G*, Jnr, BBR m-qiymatiga asoslangan «iqlimiy reologik profil» tavsiya etiladi. O‘zbekiston iqlimi uchun bitum markasini tanlash va modifikator qo‘llashda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605388,
+  "updatedAt": 1796590605388
+ },
+ {
+  "id": "a20261207-05",
+  "ident": "YR-20261207-05",
+  "title": "Advancing Efficiency and Sustainability in Road Construction: A Bibliometric Review of Recent Innovations and Challenges",
+  "authors": [
+   "Kornel Nagy",
+   "Bernadett Bringye",
+   "Zoltan Karoly Lakner"
+  ],
+  "org": "MATE (Vengriya) / Toshkent davlat agrar universiteti (xalqaro)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qurilishi samaradorligi",
+   "bibliometrik tahlil",
+   "raqamlashtirish",
+   "aylanma iqtisodiyot",
+   "эффективность дорожного строительства",
+   "road construction innovation"
+  ],
+  "abs": "PRISMA-based bibliometric review in Applied Sciences 16(3):1205 (published 24 Jan 2026, open access) mapping research on efficiency, automation and sustainability in road construction, using Web of Science and Scopus records: 2,097 hits narrowed to 519 documents, analysed with Bibliometrix and VOSviewer. Recommends standardised testing of new materials, affordable digital tools for SMEs and developing countries, and life-cycle and circular-economy assessment.",
+  "link": "https://www.mdpi.com/2076-3417/16/3/1205",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilishida samaradorlik va barqarorlikni oshirish: so‘nggi innovatsiyalar va muammolarning bibliometrik sharhi",
+    "ab": "Vengriya va Toshkent davlat agrar universiteti olimlarining sharhi (Applied Sciences, 2026, ochiq kirish): Web of Science va Scopus bazalaridan 2 097 ta yozuv saralanib, 519 ta hujjat asosida yo‘l qurilishida avtomatlashtirish, raqamlashtirish va barqaror materiallar bo‘yicha jahon tadqiqot yo‘nalishlari xaritasi tuzilgan. Yangi materiallarni standart sinash, kichik pudratchilar va rivojlanayotgan mamlakatlar uchun arzon raqamli vositalar, hayot tsikli va aylanma iqtisodiyot baholashi tavsiya etiladi. Scopus/WoS’dagi yo‘l sohasi adabiyotiga umumiy kirish sifatida O‘zbekiston tadqiqotchilari uchun qulay."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605389,
+  "updatedAt": 1796590605389
+ },
+ {
+  "id": "a20261207-06",
+  "ident": "YR-20261207-06",
+  "title": "Towards Sustainable Road Pavement Construction: A Material Passport Framework",
+  "authors": [
+   "H.N.Y. Senarathne",
+   "N.P. Weerasinghe",
+   "Jey Parthiban",
+   "Brook Hall",
+   "Jaimi Harrison",
+   "Dilan Robert",
+   "Guomin Zhang",
+   "Sujeeva Setunge"
+  ],
+  "org": "RMIT / NTRO (Avstraliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "material pasporti",
+   "aylanma iqtisodiyot",
+   "yo‘l to‘shamasi",
+   "qayta ishlash",
+   "паспорт материалов",
+   "material passport pavement"
+  ],
+  "abs": "Review in Buildings 15(16):2821 (published 8 Aug 2025, open access) proposing a material passport framework for road pavements to support circular-economy practice. A desk review of 91 sources (44 peer-reviewed) identified attributes grouped into six domains across product, layer and material levels. Developed with Australia's National Transport Research Organisation.",
+  "link": "https://www.mdpi.com/2075-5309/15/16/2821",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror yo‘l to‘shamasi qurilishi sari: material pasporti tizimi",
+    "ab": "RMIT universiteti va Avstraliya Milliy transport tadqiqot tashkiloti (NTRO) maqolasi (Buildings, 2025, ochiq kirish): yo‘l to‘shamasidagi har bir material haqidagi ma’lumotni — tarkibi, qatlami, holati — saqlovchi «material pasporti» tizimi taklif qilingan; 91 manba asosida atributlar mahsulot, qatlam va material darajasidagi oltita sohaga ajratilgan. Bu yondashuv eski asfalt va materiallarni qayta ishlatishni rejalashtirishga yordam beradi — O‘zbekistonda raqamli yo‘l pasporti va aktivlarni boshqarish tizimlarini rivojlantirishda namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605390,
+  "updatedAt": 1796590605390
+ },
+ {
+  "id": "a20261207-07",
+  "ident": "YR-20261207-07",
+  "title": "Self-healing of asphalt materials – part 1: Mechanisms, influencing factors, and evaluation methods",
+  "authors": [
+   "Carlos D.A. Loureiro",
+   "Hugo M.R.D. Silva",
+   "Joel R.M. Oliveira"
+  ],
+  "org": "Journal of Road Engineering (Xitoy)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltning o‘z-o‘zini tiklashi",
+   "bitum",
+   "charchash",
+   "sinov usullari",
+   "самовосстановление асфальта",
+   "asphalt self-healing"
+  ],
+  "abs": "Review in Journal of Road Engineering 6(2):201–231 (2026), DOI 10.1016/j.jreng.2026.01.002. Consolidates self-healing mechanisms in asphalt (capillary flow, molecular diffusion, viscoelastic effects such as thixotropic recovery and steric hardening), internal factors (binder chemistry, oxidative ageing, air voids) and external factors (temperature, rest periods, traffic). Reviews multiscale evaluation methods including rheology, fatigue, fracture, CT and acoustic emission.",
+  "link": "https://jre.chd.edu.cn/article/doi/10.1016/j.jreng.2026.01.002",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt materiallarining o‘z-o‘zini tiklashi – 1-qism: mexanizmlar, ta’sir etuvchi omillar va baholash usullari",
+    "ab": "Portugaliya (Minho universiteti) olimlarining sharhi, Journal of Road Engineering (2026): asfaltdagi mikro-yoriqlar dam olish davrlarida kapillyar oqim, molekulyar diffuziya va qovushqoq-elastik tiklanish orqali qanday «bitishi», bunga bitum kimyosi, qarish, havo bo‘shliqlari, harorat va transport yuklamasi qanday ta’sir qilishi tahlil qilingan. Reologik, charchash, sinish, KT va akustik emissiya sinovlari ko‘rib chiqilgan. Issiq iqlimda asfaltning xizmat muddatini uzaytirish strategiyalarini tushunish uchun nazariy asos."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605391,
+  "updatedAt": 1796590605391
+ },
+ {
+  "id": "a20261207-08",
+  "ident": "YR-20261207-08",
+  "title": "Self-Healing of Asphalt Materials – Part 2: Enhancement Strategies, Field Applications and Sustainability Assessment",
+  "authors": [
+   "Carlos D.A. Loureiro",
+   "Hugo M.R.D. Silva",
+   "Joel R.M. Oliveira"
+  ],
+  "org": "Journal of Road Engineering (Xitoy)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "induksion qizdirish",
+   "kapsulalangan rejuvenator",
+   "asfalt",
+   "LCA",
+   "индукционный нагрев асфальта",
+   "self-healing enhancement"
+  ],
+  "abs": "Second part of the review in Journal of Road Engineering (2026) on strategies to enhance asphalt self-healing: electromagnetic and microwave induction heating, encapsulated rejuvenators and hybrid approaches, with polymers, rejuvenators and conductive additives. Summarises laboratory, pilot and field studies and life-cycle (LCA/LCCA) assessments, noting the lack of harmonised assessment frameworks.",
+  "link": "https://jre.chd.edu.cn/article/id/577734e2-ab06-4b90-972e-d49b0816e56a",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt materiallarining o‘z-o‘zini tiklashi – 2-qism: kuchaytirish strategiyalari, dala tajribalari va barqarorlik bahosi",
+    "ab": "Sharhning ikkinchi qismi (Journal of Road Engineering, 2026): asfaltni o‘z-o‘zini tiklashini kuchaytiruvchi usullar — elektromagnit va mikroto‘lqinli induksion qizdirish, kapsulalangan rejuvenatorlar, o‘tkazuvchan qo‘shimchalar — laboratoriya, tajriba uchastkalari va dala sinovlari natijalari bilan ko‘rib chiqilgan. Hayot tsikli (LCA/LCCA) baholari tahlil qilinib, yagona baholash tizimi yo‘qligi qayd etilgan. Ta’mirlararo muddatni uzaytiruvchi innovatsion texnologiyalarni O‘zbekistonda sinash uchun yo‘l-yo‘riq."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605392,
+  "updatedAt": 1796590605392
+ },
+ {
+  "id": "a20261207-09",
+  "ident": "YR-20261207-09",
+  "title": "Prediction of Road Maintenance and Repair Costs in Turkey Using a Hybrid Modelling Approach",
+  "authors": [
+   "Haydar Gundogdu",
+   "Omer Faruk Cansiz",
+   "Mehmet Fatih Can"
+  ],
+  "org": "Iskenderun texnika universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l ta’miri xarajatlari",
+   "prognozlash",
+   "sun’iy neyron tarmoq",
+   "byudjet rejalashtirish",
+   "прогноз затрат на ремонт дорог",
+   "maintenance cost prediction"
+  ],
+  "abs": "Baltic Journal of Road and Bridge Engineering 21(1):56–108 (26 Mar 2026), DOI 10.7250/bjrbe.2026-21.673, open access CC BY 4.0. Uses 19 years of Turkish data (2004–2022) and 21 candidate variables, combining 10 variable-selection methods with 5 models into 50 hybrid configurations. The best model, ridge regression selection with an ANN (freight km, bitumen and salt consumption, minimum wage), reached R² 0.985 and MAPE 1.36%.",
+  "link": "https://bjrbe-journals.rtu.lv/bjrbe/article/view/bjrbe.2026-21.673",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turkiyada yo‘llarni saqlash va ta’mirlash xarajatlarini gibrid modellash yordamida prognozlash",
+    "ab": "Baltic Journal of Road and Bridge Engineering (2026, ochiq kirish) maqolasi: Turkiyaning 2004–2022-yillardagi 21 ta ko‘rsatkichi asosida 10 ta o‘zgaruvchi tanlash usuli va 5 ta model birlashtirilib, 50 ta gibrid variant sinalgan. Eng yaxshi natijani ridge-regressiya + sun’iy neyron tarmoq modeli bergan (yuk tashish hajmi, bitum va tuz sarfi, eng kam ish haqi; R² 0,985, MAPE 1,36%). O‘zbekistonda yo‘l ta’miri byudjetini ilmiy asosda rejalashtirish uchun tayyor metodika namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605393,
+  "updatedAt": 1796590605393
+ },
+ {
+  "id": "a20261207-10",
+  "ident": "YR-20261207-10",
+  "title": "Building Greener, Resilient Transport Infrastructure: Innovating with Artificial Intelligence and Digital Twins in Road Design in Uzbekistan",
+  "authors": [
+   "Asian Development Bank",
+   "ORIS"
+  ],
+  "org": "ADB (xalqaro)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "raqamli egizak",
+   "A380 avtomagistrali",
+   "qayta ishlangan materiallar",
+   "цифровой двойник дороги",
+   "AI road design Uzbekistan"
+  ],
+  "abs": "ADB case study (September 2023, DOI 10.22617/TIM230342, CC BY 3.0 IGO) applying AI-based design and a digital twin (ORIS platform) to upgrading a 25 km section (km 673–698) of the A380 highway in Uzbekistan, part of the CAREC corridor. The baseline rigid pavement needs about 909,000 t of materials, 39,800 tCO2e, 86.2 million litres of water and USD 30.06 million; a recycled-material alternative saves about USD 3.2 million and reuses 165 kt of materials.",
+  "link": "https://www.adb.org/sites/default/files/publication/914461/greener-resilient-transport-infrastructure-uzbekistan.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yashilroq va chidamli transport infratuzilmasi: O‘zbekistonda yo‘l loyihalashda sun’iy intellekt va raqamli egizaklar",
+    "ab": "Osiyo taraqqiyot bankining 2023-yil sentyabrdagi amaliy tadqiqoti: A380 avtomagistralining 25 km qismini (673–698 km) rekonstruksiya qilishda sun’iy intellekt asosidagi loyihalash va raqamli egizak (ORIS platformasi) qo‘llangan. Bazaviy qattiq qoplama varianti ~909 ming t material, 39,8 ming t CO2 ekvivalenti, 86,2 mln litr suv va 30,06 mln dollar talab qiladi; qayta ishlangan materiallar varianti ~3,2 mln dollar tejaydi va 165 ming t materialni qayta ishlatadi. O‘zbekiston yo‘llarida «yashil» va raqamli loyihalashning bevosita mahalliy namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605394,
+  "updatedAt": 1796590605394
+ },
+ {
+  "id": "a20261207-11",
+  "ident": "YR-20261207-11",
+  "title": "A Sustainable Asset Valuation (SAVi) of the Uchkuduk–Kazakhstan Border Highway, Uzbekistan",
+  "authors": [
+   "Michail Kapetanakis"
+  ],
+  "org": "IISD (xalqaro)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "SAVi",
+   "barqaror aktiv bahosi",
+   "Uchquduq yo‘li",
+   "xarajat-foyda tahlili",
+   "оценка устойчивых активов",
+   "sustainable asset valuation"
+  ],
+  "abs": "IISD Sustainable Asset Valuation (November 2023) prepared with Uzbekistan's Ministry of Transport for the highway from Uchkuduk through Navoi region and Karakalpakstan to the Kazakhstan border. Total investment UZS 6,278 billion (USD 599 million); including externalities, discounted net benefits are USD 230–567 million and the sustainable benefit–cost ratio 1.38–1.95, versus a traditional BCR of 0.18. Free summary and methodological note PDFs on the page.",
+  "link": "https://www.iisd.org/publications/report/savi-uchkuduk-kazakhstan-border-highway-uzbekistan",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Uchquduq – Qozog‘iston chegarasi avtomagistralining barqaror aktiv bahosi (SAVi), O‘zbekiston",
+    "ab": "Xalqaro barqaror rivojlanish instituti (IISD) Transport vazirligi bilan birga tayyorlagan baho (2023-yil noyabr): Navoiy viloyati va Qoraqalpog‘iston orqali Qozog‘iston chegarasigacha bo‘lgan yo‘lga 6 278 mlrd so‘m (599 mln dollar) investitsiya baholangan. An’anaviy xarajat-foyda nisbati atigi 0,18 bo‘lsa-da, yo‘l-transport hodisalari, vaqt tejash, emissiya kabi tashqi samaralar hisobga olinganda sof foyda 230–567 mln dollar, barqaror foyda/xarajat nisbati 1,38–1,95 ni tashkil etadi. O‘zbekiston yo‘l loyihalarini iqtisodiy asoslashda zamonaviy metodika namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796590605395,
+  "updatedAt": 1796590605395
  }
 ]
