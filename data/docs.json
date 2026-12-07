@@ -40884,5 +40884,205 @@
   "fileSize": 0,
   "createdAt": 1796630405223,
   "updatedAt": 1796630405223
+ },
+ {
+  "id": "a20261207-33",
+  "ident": "YR-20261207-33",
+  "title": "Towards the Structural Health Monitoring of Bridges Using Wireless Sensor Networks: A Systematic Study",
+  "authors": [
+   "Omar S. Sonbul",
+   "Muhammad Rashid"
+  ],
+  "org": "Umm al-Qura universiteti (Saudiya Arabistoni)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik monitoringi",
+   "simsiz sensor tarmoqlari",
+   "energiya yig‘ish",
+   "akselerometr",
+   "мониторинг мостов",
+   "bridge SHM",
+   "wireless sensor networks"
+  ],
+  "abs": "Systematic literature review of 46 studies (2007–2023) on wireless sensor network (WSN) platforms and energy harvesting for bridge structural health monitoring, grouped into WSN platforms (28), energy-harvesting techniques (9) and combined work (9). Studies are compared by sensor type, inspection scale and response type; 17 sensor types were identified, with accelerometers (27 studies), temperature (14) and strain gauges (11) most common, and vibration-based (11) and solar (6) harvesting leading. Sensors 23(20) 8468, 2023, DOI 10.3390/s23208468, open access.",
+  "link": "https://www.mdpi.com/1424-8220/23/20/8468",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Simsiz sensor tarmoqlari yordamida ko‘priklar texnik holatini monitoring qilish: tizimli tadqiqot",
+    "ab": "Saudiya Arabistonidagi Umm al-Qura universiteti mualliflari 2007–2023 yillardagi 46 ta ishni tahlil qilib, ko‘priklarni simsiz sensorlar bilan kuzatish platformalari (28 ta), sensorlarni quyosh yoki tebranishdan quvvatlantirish usullari (9 ta) va ularni birlashtirgan ishlarni (9 ta) taqqoslagan. Jami 17 xil sensor aniqlangan; eng ko‘p qo‘llanadiganlari akselerometr (27 ishda), harorat (14) va deformatsiya datchiklari (11), quvvat manbalaridan esa tebranish energiyasi (11) va quyosh (6). O‘zbekistonda eskirgan ko‘priklar ko‘p va har birini muntazam ko‘zdan kechirish qimmat, shuning uchun simli tarmoq va tashqi elektr talab qilmaydigan bunday tizimlar asosiy ko‘priklarda uzluksiz kuzatuvni arzonroq yo‘lga qo‘yishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796631197823,
+  "updatedAt": 1796631197823
+ },
+ {
+  "id": "a20261207-34",
+  "ident": "YR-20261207-34",
+  "title": "Sustainable Use of Recycled Asphalt Pavement in Soil Stabilization",
+  "authors": [
+   "Danilo Lima",
+   "Jair Arrieta-Baldovino",
+   "Ronaldo L. S. Izzo"
+  ],
+  "org": "Parana federal texnologiya universiteti (Braziliya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qayta ishlangan asfalt (RAP)",
+   "grunt stabilizatsiyasi",
+   "sement",
+   "CBR",
+   "ostki asos",
+   "стабилизация грунта",
+   "soil stabilization"
+  ],
+  "abs": "Recycled asphalt pavement (0–80% by mass) was mixed into a sedimentary soil from Curitiba, with and without Portland cement, and tested for compaction, unconfined compressive and splitting tensile strength, CBR and swell over up to 28 days of curing. Up to 60% RAP raised compressive strength by 260 kPa and tensile strength by 340 kPa over the pure soil; 80% RAP gave CBR 18.62% and cut swell from 1.19% to 0.88%. A mix of 3% cement and 40% RAP met sub-base criteria (swell <1%, CBR >20%). Civil Engineering Journal 9(9), 2023, DOI 10.28991/CEJ-2023-09-09-016, CC BY 4.0.",
+  "link": "https://civilejournal.org/index.php/cej/article/view/4341",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan asfalt qoplamasidan (RAP) gruntni stabillashda barqaror foydalanish",
+    "ab": "Braziliya va Kolumbiya mualliflari frezalangan asfaltni (RAP) mahalliy cho‘kindi gruntga 0–80% gacha qo‘shib, sement bilan va sementsiz aralashmalarning mustahkamligi, CBR va bo‘kishini 28 kungacha sinagan. 60% RAP siqilishdagi mustahkamlikni 260 kPa, cho‘zilishdagi mustahkamlikni 340 kPa ga oshirgan; 80% RAP bilan CBR 18,62% ga yetgan va bo‘kish 1,19% dan 0,88% gacha kamaygan. 3% sement + 40% RAP aralashmasi ostki asos talablariga (bo‘kish 1% dan kam, CBR 20% dan yuqori) javob bergan. O‘zbekistonda yo‘l ta’mirida chiqadigan frezalangan asfaltni chiqindiga tashlash o‘rniga zaif gruntlarni mustahkamlashda ishlatish tosh material va sement sarfini qisqartirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796631197824,
+  "updatedAt": 1796631197824
+ },
+ {
+  "id": "a20261207-35",
+  "ident": "YR-20261207-35",
+  "title": "The Performance of Geosynthetic Reinforcement Road Pavement Over Expansive Soil Subgrade",
+  "authors": [
+   "Hairulla",
+   "Tri Harianto",
+   "Abdul Rahman Djamaluddin",
+   "Ardy Arsyad"
+  ],
+  "org": "Civil Engineering Journal (Eron)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bo‘kuvchi gruntlar",
+   "geosintetika",
+   "geopanjara",
+   "geomembrana",
+   "yo‘l poyi",
+   "набухающие грунты",
+   "expansive soil"
+  ],
+  "abs": "Laboratory study of an expansive soil subgrade under repeated wetting, comparing an unreinforced control, a geogrid + geotextile + geomembrane combination and an H2Rx reinforcement layer, monitored for 57 days with displacement and pressure sensors logging every 5 seconds. Reinforcement reduced swelling potential and swelling pressure; the authors present the combination of a reinforcement layer with a drainage layer in the subgrade as the novelty, motivated by damage on Indonesian national roads. Civil Engineering Journal, 2024, DOI 10.28991/CEJ-2024-010-12-020, CC BY 4.0; no numeric swell values in the abstract.",
+  "link": "https://civilejournal.org/index.php/cej/article/view/5252",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bo‘kuvchi grunt ustidagi yo‘l to‘shamasini geosintetika bilan armaturalash samaradorligi",
+    "ab": "Indoneziyalik mualliflar bo‘kuvchi gruntni takroriy namlash sharoitida uch xil variantda sinagan: armaturasiz, geopanjara + geotekstil + geomembrana kombinatsiyasi va H2Rx armaturalovchi qatlam; datchiklar 57 kun davomida har 5 soniyada siljish va bosimni yozib borgan. Armaturalash gruntning bo‘kish salohiyati va bo‘kish bosimini kamaytirgan; yangilik sifatida armatura qatlamini drenaj qatlami bilan birga qo‘llash taklif etilgan (annotatsiyada aniq raqamlar keltirilmagan). O‘zbekistonning ayrim hududlarida (masalan, sho‘rlangan va gilli gruntlarda) yo‘l poyining namlanishdan deformatsiyalanishi muammo bo‘lgani uchun bu yondashuv qoplama yoriqlarini kamaytirishda foydali bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796631197825,
+  "updatedAt": 1796631197825
+ },
+ {
+  "id": "a20261207-36",
+  "ident": "YR-20261207-36",
+  "title": "Natural Asphalt: A Novel Bitumen Modifier and Asphalt Filler",
+  "authors": [
+   "Mohammad Soleiman-Beigi",
+   "Homa Kohzadi",
+   "Saeed Toolabi"
+  ],
+  "org": "Ilam universiteti (Eron)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tabiiy asfalt",
+   "gilsonit",
+   "bitum modifikatori",
+   "mineral to‘ldiruvchi",
+   "koleyaga chidamlilik",
+   "природный асфальт",
+   "natural asphalt"
+  ],
+  "abs": "Open-access book chapter (IntechOpen, published 7 March 2024, in 'Asphalt Materials – Recent Developments and New Perspective', DOI 10.5772/intechopen.1004297) on Iranian natural asphalt. It characterises the material by FT-IR, elemental analysis, XRF, TGA and SEM and reviews its use as a filler and as a bitumen modifier. The authors report improved stability, durability, rutting resistance and water resistance of mixtures; the abstract gives no numeric results.",
+  "link": "https://www.intechopen.com/chapters/1165464",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tabiiy asfalt: yangi bitum modifikatori va asfalt to‘ldiruvchisi",
+    "ab": "Eronning Ilam universiteti mualliflari Eron tabiiy asfaltini (gilsonit turidagi material) FT-IR, element tahlili, XRF, TGA va SEM usullari bilan tavsiflab, uni asfaltbetonda mineral to‘ldiruvchi va bitum modifikatori sifatida qo‘llashni ko‘rib chiqqan. Mualliflar aralashmaning barqarorligi, uzoq xizmat qilishi, iz hosil bo‘lishiga (koleya) va suvga chidamliligi oshishini qayd etadi; annotatsiyada aniq raqamlar keltirilmagan. Yozda qoplama harorati juda yuqori bo‘ladigan O‘zbekistonda koleya asosiy muammo, mintaqada tabiiy asfalt zahiralari ham bor, shuning uchun bu arzon modifikator mahalliy bitum sifatini yaxshilash variantlaridan biri sifatida o‘rganishga arziydi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796631197826,
+  "updatedAt": 1796631197826
+ },
+ {
+  "id": "a20261207-37",
+  "ident": "YR-20261207-37",
+  "title": "Cement Stabilization of soft soil subgrade and Cost Analysis",
+  "authors": [
+   "Harish Paneru",
+   "Mohan Prasad Acharya",
+   "Indra Prasad Acharya"
+  ],
+  "org": "Tribhuvan universiteti (Nepal)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sement bilan stabillash",
+   "bo‘sh grunt",
+   "yo‘l poyi",
+   "CBR",
+   "xarajat tahlili",
+   "цементогрунт",
+   "cement stabilization"
+  ],
+  "abs": "Soft subgrade soil was stabilised with 4%, 6% and 8% cement by dry weight to find the optimum content, with CBR tested after 7 days and unconfined compressive strength after 3, 7, 14 and 28 days of curing. Pavement sections for 30 and 50 million standard axles were modelled in KENPAVE and costs compared. The authors conclude that cement-stabilised soil at the optimum content is cheaper than soil replacement; the abstract gives no numeric strength values. Kathford Journal of Engineering and Management 2(1), pp. 1–16, published 31 Dec 2023, DOI 10.3126/kjem.v2i01.61765.",
+  "link": "https://www.nepjol.info/index.php/kjem/article/view/61765",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bo‘sh grunt asosini sement bilan stabillash va xarajat tahlili",
+    "ab": "Nepal mualliflari yumshoq gruntli yo‘l poyini quruq massaga nisbatan 4%, 6% va 8% sement bilan mustahkamlab, maqbul miqdorni aniqlash uchun CBR (7 kunlik) va siqilishdagi mustahkamlikni (3, 7, 14 va 28 kunlik) sinagan. KENPAVE dasturida 30 va 50 million standart o‘q yuklamasiga mo‘ljallangan to‘shamalar modellashtirilib, narxlar taqqoslangan; xulosa: maqbul miqdorda sement bilan stabillash gruntni almashtirishdan arzonroq (annotatsiyada aniq raqamlar yo‘q). O‘zbekistonda lyossli va bo‘sh gruntlarda gruntni olib tashlab almashtirish qimmatga tushadi, shuning uchun bu tadqiqotdagi usul va xarajat taqqoslash yondashuvi loyihachilar uchun foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796631197827,
+  "updatedAt": 1796631197827
  }
 ]
