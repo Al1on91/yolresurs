@@ -2420,10 +2420,10 @@ document.addEventListener("click",e=>{const g=s=>e.target.closest(s);let el;
 /* ================= routing & events ================= */
 const VIEWS=["home","news","catalog","norms","glossary","quiz","intl","experts","qa","upload","stats","admin","doc","lectures","changes","ency","opendata","tech","labs","projects","tenders","journal","harmon"];
 function route(){
-  const h=(location.hash||"#home").slice(1); const v=h.startsWith("doc-")?"doc":h.startsWith("lec-")?"lectures":h.startsWith("harmon-")?"harmon":h.startsWith("journal-")?"journal":h.startsWith("ency-")?"ency":(VIEWS.includes(h)?h:"home");
+  const h=(location.hash||"#home").slice(1); const v=h.startsWith("doc-")?"doc":h.startsWith("lec-")?"lectures":h.startsWith("harmon-")?"harmon":h.startsWith("journal-")?"journal":h.startsWith("ency-")?"ency":h.startsWith("experts-")?"experts":(VIEWS.includes(h)?h:"home");
   VIEWS.forEach(x=>$("v-"+x)?.classList.toggle("on",x===v));
   document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("on",a.dataset.nav===v||(v==="doc"&&a.dataset.nav==="catalog")||(v==="glossary"&&a.dataset.nav==="norms")));
-  ({home:renderHome,news:renderNews,catalog:renderCatalog,norms:renderNorms,glossary:renderGlossary,quiz:renderQuiz,intl:renderIntl,experts:renderExperts,qa:renderQA,upload:renderUpload,stats:renderStats,admin:renderAdmin,lectures:()=>window.renderLectures&&window.renderLectures(h),changes:()=>window.renderChanges&&window.renderChanges(),ency:()=>window.renderEncy&&window.renderEncy(h),opendata:()=>window.renderOpendata&&window.renderOpendata(),tech:()=>window.renderTech&&window.renderTech(),labs:()=>window.renderLabs&&window.renderLabs(),projects:()=>window.renderProjects&&window.renderProjects(),tenders:()=>window.renderTenders&&window.renderTenders(),journal:()=>window.renderJournal&&window.renderJournal(h),harmon:()=>window.renderHarmon&&window.renderHarmon(h)})[v]?.();
+  ({home:renderHome,news:renderNews,catalog:renderCatalog,norms:renderNorms,glossary:renderGlossary,quiz:renderQuiz,intl:renderIntl,experts:()=>{renderExperts();window.renderDefenses&&window.renderDefenses(h)},qa:renderQA,upload:renderUpload,stats:renderStats,admin:renderAdmin,lectures:()=>window.renderLectures&&window.renderLectures(h),changes:()=>window.renderChanges&&window.renderChanges(),ency:()=>window.renderEncy&&window.renderEncy(h),opendata:()=>window.renderOpendata&&window.renderOpendata(),tech:()=>window.renderTech&&window.renderTech(),labs:()=>window.renderLabs&&window.renderLabs(),projects:()=>window.renderProjects&&window.renderProjects(),tenders:()=>window.renderTenders&&window.renderTenders(),journal:()=>window.renderJournal&&window.renderJournal(h),harmon:()=>window.renderHarmon&&window.renderHarmon(h)})[v]?.();
   if(v==="doc")renderDoc(h.slice(4));
   $("askFab").hidden=(v==="qa"||v==="admin");
 }
@@ -2571,6 +2571,7 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="stage3b.js?v=20261207a"></script>
 <script src="stage4.js?v=20261129m"></script>
 <script src="journal.js?v=20261129n"></script>
+<script src="defenses.js?v=20261207c"></script>
 <script src="harmon.js?v=20261130a"></script>
 <script src="navgroups.js?v=20261203b"></script>
 <script>
