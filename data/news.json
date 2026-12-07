@@ -6081,7 +6081,17 @@
   "summary": "O‘zgidrometning 6-dekabr prognoziga ko‘ra, Toshkent va tog‘li hududlarda yo‘llarda muzlama, ertalab tuman kutilgan, bu haydovchilar uchun ko‘rinishni pasaytiradi. Tog‘larda qor va 0…−5 °C harorat bashorat qilingan, u yerda harakat sharoiti eng noqulay deb baholangan.",
   "source": "TAFS.uz",
   "url": "https://tafs.uz/en/2026/12/06/december-6-in-uzbekistan-no-precipitation-fog-and-icy-patches-in-places-up-to-7-degrees-above-zero",
-  "createdAt": 1796562308156
+  "createdAt": 1796562308156,
+  "tr": {
+   "ru": {
+    "t": "6 декабря: на дорогах местами ожидаются гололедица и туман",
+    "s": "Согласно прогнозу Узгидромета на 6 декабря, в Ташкенте и горных районах на дорогах ожидалась гололедица, утром — туман, что снижает видимость для водителей. В горах прогнозировались снег и температура 0…−5 °C, условия движения там оценены как наиболее неблагоприятные."
+   },
+   "en": {
+    "t": "December 6: icy patches and fog expected on roads in places",
+    "s": "According to Uzhydromet's forecast for December 6, icy conditions were expected on roads in Tashkent and mountainous areas, with fog in the morning, reducing visibility for drivers. Snow and temperatures of 0…−5 °C were forecast in the mountains, where driving conditions were assessed as the most unfavorable."
+   }
+  }
  },
  {
   "id": "d20261206-02",
@@ -6093,7 +6103,17 @@
   "summary": "5-dekabr soat 10:00 da Chaoma tezyurar temiryo‘lining Yanszi daryosi ustidagi kombinatsiyalangan ko‘prigining avtomobil qavatida sinov harakati boshlandi. Uchastka olti qatorli shahar ekspress yo‘li bo‘lib, hisobiy tezlik 80 km/soat; sinov davrida yo‘l haqi olinmaydi. Ko‘prikni China Railway Major Bridge Engineering Group qurgan, pastki qavatdan tezyurar poyezdlar o‘tadi.",
   "source": "Sina (Anhui Daily)",
   "url": "https://www.sina.cn/weibo/detail/5373179481817876.html",
-  "createdAt": 1796562308157
+  "createdAt": 1796562308157,
+  "tr": {
+   "ru": {
+    "t": "Автомобильный ярус совмещённого моста Чаоху–Мааньшань через Янцзы открыт в пробном режиме",
+    "s": "5 декабря в 10:00 на автомобильном ярусе совмещённого моста высокоскоростной железной дороги Чаома через реку Янцзы началось пробное движение. Участок представляет собой шестиполосную городскую скоростную дорогу с расчётной скоростью 80 км/ч; в период испытаний плата за проезд не взимается. Мост построила China Railway Major Bridge Engineering Group, по нижнему ярусу проходят высокоскоростные поезда."
+   },
+   "en": {
+    "t": "Road deck of the Chaohu–Ma'anshan rail-road bridge over the Yangtze opens on a trial basis",
+    "s": "At 10:00 on December 5, trial traffic began on the road deck of the combined Yangtze River bridge of the Chaoma high-speed railway. The section is a six-lane urban expressway with a design speed of 80 km/h; no tolls are charged during the trial period. The bridge was built by China Railway Major Bridge Engineering Group, and high-speed trains run on the lower deck."
+   }
+  }
  },
  {
   "id": "d20261206-03",
@@ -6105,7 +6125,17 @@
   "summary": "Xenan Kommunikatsiya investitsiya guruhi ma’lumotiga ko‘ra, Jiaozuo–Xingyang uchastkasida asosiy konstruksiya va harakat xavfsizligi ishlari yakuniy qabul bosqichiga kirdi. Uchastkadagi 10,131 km uzunlikdagi Sariq daryo ko‘prigi yuk sinovini yakunladi. Uchastkani 2026-yil oxirigacha harakatga ochish rejalashtirilgan.",
   "source": "Sina (People's Daily Henan)",
   "url": "https://www.sina.cn/weibo/detail/5373042235803254.html",
-  "createdAt": 1796562308158
+  "createdAt": 1796562308158,
+  "tr": {
+   "ru": {
+    "t": "10,1-километровый мост через Хуанхэ на скоростной дороге Цзяоцзо–Пиндиншань прошёл испытание нагрузкой",
+    "s": "По данным Хэнаньской коммуникационной инвестиционной группы, на участке Цзяоцзо–Синъян основные конструкции и работы по безопасности дорожного движения вступили в стадию окончательной приёмки. Мост через Хуанхэ протяжённостью 10,131 км на этом участке завершил испытание нагрузкой. Участок планируется открыть для движения до конца 2026 года."
+   },
+   "en": {
+    "t": "10.1 km Yellow River bridge on the Jiaozuo–Pingdingshan Expressway passes load test",
+    "s": "According to Henan Communications Investment Group, the main structures and traffic safety works on the Jiaozuo–Xingyang section have entered the final acceptance stage. The 10.131 km Yellow River bridge on the section has completed its load test. The section is planned to open to traffic by the end of 2026."
+   }
+  }
  },
  {
   "id": "d20261206-04",
@@ -6117,7 +6147,17 @@
   "summary": "4-dekabr kuni Jinan–Guanchjou tezyurar yo‘li ustidan o‘tuvchi uzluksiz to‘sinning yakuniy beton quyish ishlari bajarildi. China Construction Eighth Engineering Division ikki qavatli inshootni 34 ta oldindan zo‘riqtirilgan temirbeton segmentdan konsol usulida qurdi. Janubiy davom uzunligi 25,4 km, estakada qismlarida hisobiy tezlik 80 km/soat.",
   "source": "Sina (Qilu.com)",
   "url": "https://k.sina.cn/article_1893761531_70e081fb02003c6d8.html",
-  "createdAt": 1796562308159
+  "createdAt": 1796562308159,
+  "tr": {
+   "ru": {
+    "t": "В Цзинани сомкнут пролёт южного продолжения моста Феникс через Хуанхэ над скоростной дорогой",
+    "s": "4 декабря выполнено замыкающее бетонирование неразрезной балки, проходящей над скоростной дорогой Цзинань–Гуанчжоу. China Construction Eighth Engineering Division построила двухъярусное сооружение из 34 предварительно напряжённых железобетонных сегментов методом навесного бетонирования. Протяжённость южного продолжения — 25,4 км, расчётная скорость на эстакадных участках — 80 км/ч."
+   },
+   "en": {
+    "t": "Span of the southern extension of Jinan's Phoenix Yellow River Bridge over the expressway closed",
+    "s": "On December 4, the closure concreting of the continuous girder crossing the Jinan–Guangzhou Expressway was completed. China Construction Eighth Engineering Division built the double-deck structure from 34 prestressed reinforced concrete segments using the balanced cantilever method. The southern extension is 25.4 km long, with a design speed of 80 km/h on the elevated sections."
+   }
+  }
  },
  {
   "id": "d20261206-05",
@@ -6129,7 +6169,17 @@
   "summary": "Transport vaziri A. Uraloglu ma’lumotiga ko‘ra, avtomagistrallar uzunligi 2002-yildagi 1 714 km dan 2026-yilda 3 848 km ga oshdi, yana 449 km qurilmoqda. Ikki tomonlama ajratilgan yo‘llar 30 292 km ga, issiq asfalt qoplamali tarmoq 33 517 km ga yetgan. Ko‘prik va viaduklar uzunligi 838 km, tunnellar uzunligi 898 km ni tashkil etadi.",
   "source": "Gölcük Postası (AA)",
   "url": "https://golcukpostasi.com/haber/ekonomi/otoyol-agi-2028de-4-bin-kilometreyi-asacak/138393.html",
-  "createdAt": 1796562308160
+  "createdAt": 1796562308160,
+  "tr": {
+   "ru": {
+    "t": "Сеть автомагистралей Турции достигла 3 848 км, на 2028 год запланировано 4 297 км",
+    "s": "По данным министра транспорта А. Уралоглу, протяжённость автомагистралей выросла с 1 714 км в 2002 году до 3 848 км в 2026 году, ещё 449 км строится. Протяжённость дорог с разделёнными направлениями достигла 30 292 км, сети с горячим асфальтовым покрытием — 33 517 км. Протяжённость мостов и виадуков составляет 838 км, тоннелей — 898 км."
+   },
+   "en": {
+    "t": "Turkey's motorway network reaches 3,848 km, with 4,297 km planned for 2028",
+    "s": "According to Transport Minister A. Uraloğlu, motorway length grew from 1,714 km in 2002 to 3,848 km in 2026, with another 449 km under construction. Divided roads have reached 30,292 km and the hot-mix asphalt surfaced network 33,517 km. Bridges and viaducts total 838 km, and tunnels 898 km."
+   }
+  }
  },
  {
   "id": "d20261206-06",
@@ -6141,7 +6191,17 @@
   "summary": "Ko‘prikning yuqori oldindan zo‘riqtirilgan to‘sinlari 20 va 30-noyabr kechalari olib tashlangan; yakuniy bosqich 8-dekabr 22:00 dan 9-dekabr 05:00 gacha o‘tkaziladi. Ishlar Inchxon-de-ro umumiy yo‘l loyihasining 1-2 bosqichi doirasida bajarilmoqda, shu vaqtda ko‘prik ostidagi Juxva-ro ko‘chasi har yo‘nalishda ikki qatorga qisqaradi. Juan–Sokjong tutashtiruvchi yo‘lini 2027-yil martida ochish rejalashtirilgan.",
   "source": "Joongdo Ilbo",
   "url": "https://www.joongdo.co.kr/web/view.php?key=20261206010001926",
-  "createdAt": 1796562308161
+  "createdAt": 1796562308161,
+  "tr": {
+   "ru": {
+    "t": "В Инчхоне частичный снос моста Тохва на бывшей автомагистрали Кёин завершится в ночь на 8–9 декабря",
+    "s": "Верхние предварительно напряжённые балки моста были демонтированы в ночи на 20 и 30 ноября; заключительный этап пройдёт с 22:00 8 декабря до 05:00 9 декабря. Работы ведутся в рамках этапа 1-2 проекта дороги общего пользования Инчхон-дэ-ро, в это время улица Чухва-ро под мостом будет сужена до двух полос в каждом направлении. Соединительную дорогу Чуан–Сокчон планируется открыть в марте 2027 года."
+   },
+   "en": {
+    "t": "Partial demolition of Dohwa Bridge on the former Gyeongin Expressway in Incheon to finish overnight December 8–9",
+    "s": "The bridge's upper prestressed girders were removed on the nights of November 20 and 30; the final stage will take place from 22:00 on December 8 to 05:00 on December 9. The work is part of Phase 1-2 of the Incheon-daero general road project, during which Juhwa-ro street under the bridge will be reduced to two lanes in each direction. The Juan–Seokjeong connector road is planned to open in March 2027."
+   }
+  }
  },
  {
   "id": "d20261206-07",
@@ -6153,7 +6213,17 @@
   "summary": "5-dekabr ertalab Boguchar va Rossosh tumanlaridagi Galiyovka, Olxovatka va Staraya Kalitva yo‘nalishidagi pontonli kechuvlar demontaj qilindi. Qayta o‘rnatish muddati muz holatiga bog‘liq, haydovchilarga aylanma yo‘llarni rejalashtirish tavsiya etilgan.",
   "source": "Rambler/News",
   "url": "https://news.rambler.ru/community/57546113-naplavnye-mosty-ubrali-u-galievki-olhovatki-i-staroy-kalitvy-iz-za-dvizheniya-lda-na-donu-v-voronezhskoy-oblasti/",
-  "createdAt": 1796562308162
+  "createdAt": 1796562308162,
+  "tr": {
+   "ru": {
+    "t": "В Воронежской области из-за ледохода временно разведены три понтонных моста через Дон",
+    "s": "Утром 5 декабря в Богучарском и Россошанском районах демонтированы понтонные переправы в направлениях Галиёвка, Ольховатка и Старая Калитва. Сроки повторной установки зависят от ледовой обстановки, водителям рекомендовано планировать объездные маршруты."
+   },
+   "en": {
+    "t": "Three pontoon bridges over the Don temporarily removed in Voronezh Oblast due to ice drift",
+    "s": "On the morning of December 5, pontoon crossings toward Galiyovka, Olkhovatka and Staraya Kalitva in Boguchar and Rossosh districts were dismantled. The timing of reinstallation depends on ice conditions, and drivers have been advised to plan detours."
+   }
+  }
  },
  {
   "id": "d20261206-08",
@@ -6165,7 +6235,17 @@
   "summary": "6-dekabr kuni Häggvik–Hjulsta oralig‘idagi, qariyb 2 km i tunneldan iborat birinchi uchastka harakatga ochildi. To‘liq yo‘l 21 km bo‘lib, uning 18 km dan ortig‘i tunnelda; taxminiy qiymati 51,5 mlrd kron, 80 foizi Stokholm tirbandlik solig‘idan moliyalashtiriladi. Qolgan Hjulsta–Kungens kurva qismi 2030-yilda ochilishi kutilmoqda.",
   "source": "Carup.se",
   "url": "https://carup.se/oppnar-i-dag-sveriges-nya-supervag-25-milj-per-meter/",
-  "createdAt": 1796562308163
+  "createdAt": 1796562308163,
+  "tr": {
+   "ru": {
+    "t": "Открыт первый 3,5-километровый участок обхода Стокгольма E4 Förbifart Stockholm",
+    "s": "6 декабря открыто движение на первом участке Хеггвик–Юльста, около 2 км которого проходят в тоннеле. Полная протяжённость дороги — 21 км, из них более 18 км в тоннеле; ориентировочная стоимость — 51,5 млрд крон, 80 процентов финансируется за счёт стокгольмского налога на заторы. Оставшийся участок Юльста–Кунгенс-курва планируется открыть в 2030 году."
+   },
+   "en": {
+    "t": "First 3.5 km section of the Stockholm bypass E4 Förbifart Stockholm opens",
+    "s": "On December 6, the first section between Häggvik and Hjulsta, about 2 km of which is in a tunnel, opened to traffic. The full road is 21 km long, more than 18 km of it in tunnels; its estimated cost is 51.5 billion kronor, 80 percent financed from the Stockholm congestion tax. The remaining Hjulsta–Kungens kurva section is expected to open in 2030."
+   }
+  }
  },
  {
   "id": "d20261206-09",
@@ -6177,7 +6257,17 @@
   "summary": "Kritning Shimoliy yo‘l o‘qida o‘rta ajratuvchi ustunlar taxminan yarim uzunlikda o‘rnatilgan, Retimno–Iraklion oralig‘ida ishlar davom etmoqda, Iraklion–Kissamos qismi esa e’tirozlar sabab to‘xtab turibdi. 2026-yilning yanvar–oktabr oylarida orolda 130 ta YTH qayd etilgan, ulardan 16 tasi BOAKda sodir bo‘lgan. Politsiya shu davrda 528 mingdan ortiq tekshiruv o‘tkazgan.",
   "source": "Crete Tip",
   "url": "https://www.cretetip.com/crete-crash-figures-highlight-unfinished-safety-work-on-the-boak/",
-  "createdAt": 1796562308164
+  "createdAt": 1796562308164,
+  "tr": {
+   "ru": {
+    "t": "На 157-километровом участке магистрали BOAK на Крите работы по безопасности ещё не завершены",
+    "s": "На Северной дорожной оси Крита разделительные ограждения по оси дороги установлены примерно на половине протяжённости, на участке Ретимно–Ираклион работы продолжаются, а участок Ираклион–Киссамос приостановлен из-за возражений. В январе–октябре 2026 года на острове зарегистрировано 130 ДТП, из них 16 произошли на BOAK. Полиция за этот период провела более 528 тысяч проверок."
+   },
+   "en": {
+    "t": "Safety works on a 157 km section of Crete's BOAK highway still unfinished",
+    "s": "On Crete's Northern Road Axis, median barriers have been installed along roughly half the length; work is continuing on the Rethymno–Heraklion section, while the Heraklion–Kissamos section is on hold due to objections. In January–October 2026, 130 road traffic accidents were recorded on the island, 16 of them on the BOAK. Police carried out more than 528,000 checks during this period."
+   }
+  }
  },
  {
   "id": "d20261206-10",
@@ -6189,7 +6279,17 @@
   "summary": "3-dekabrdagi PQ-411 qaroriga ko‘ra, 2027-yil 1-avgustgacha loyihalarni sun’iy intellekt yordamida ekspertizadan o‘tkazuvchi tizim ishga tushiriladi, yirik tenderlarning texnik topshiriqlari esa 15-dekabrdan davlat markazida ko‘rib chiqiladi. 2027-yil 1-apreldan loyiha hujjati turi qiymatga bog‘lanadi: 5 mln dollargacha — ishchi loyiha, 5–15 mln — loyiha baholash hujjati, 15 mln dan — TIA. O‘rta va yirik loyihalarda “eng past narx” o‘rniga “sifat, tajriba va narx” mezoni qo‘llanadi.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/12/05/ekspertiza/",
-  "createdAt": 1796562308165
+  "createdAt": 1796562308165,
+  "tr": {
+   "ru": {
+    "t": "Экспертиза инфраструктурных проектов будет реформирована: внедряется система «AI-Ekspertiza»",
+    "s": "Согласно постановлению ПП-411 от 3 декабря, до 1 августа 2027 года будет запущена система экспертизы проектов с помощью искусственного интеллекта, а технические задания крупных тендеров с 15 декабря будут рассматриваться в государственном центре. С 1 апреля 2027 года вид проектной документации будет привязан к стоимости: до 5 млн долларов — рабочий проект, 5–15 млн — проектно-оценочная документация, от 15 млн — ТЭО. В средних и крупных проектах вместо критерия «наименьшая цена» будет применяться критерий «качество, опыт и цена»."
+   },
+   "en": {
+    "t": "Expert review of infrastructure projects to be reformed: \"AI-Ekspertiza\" system to be introduced",
+    "s": "Under Resolution PQ-411 of December 3, a system for expert review of projects using artificial intelligence will be launched by August 1, 2027, and terms of reference for large tenders will be reviewed at a state centre from December 15. From April 1, 2027, the type of design documentation will be tied to cost: up to $5 million — working design, $5–15 million — design and estimate documentation, from $15 million — feasibility study. In medium and large projects, the \"quality, experience and price\" criterion will be applied instead of \"lowest price\"."
+   }
+  }
  },
  {
   "id": "d20261206-11",
@@ -6201,7 +6301,17 @@
   "summary": "5-dekabr ertalab A373 yo‘lining Qamchiq dovoni qismida yengil qor yog‘ib, ayrim joylarda quyuq tuman ko‘rinishni cheklagan. YHXX haydovchilarni tezlik rejimiga rioya qilish va xavfsiz masofa saqlashga chaqirdi. Harakatga cheklov joriy etilmagan.",
   "source": "Kun.uz",
   "url": "https://kun.uz/news/2026/12/05/qamchiq-dovonida-qor-va-tuman-harakatni-qiyinlashtirmoqda-63613",
-  "createdAt": 1796562308166
+  "createdAt": 1796562308166,
+  "tr": {
+   "ru": {
+    "t": "На перевале Камчик снег и густой туман снизили видимость",
+    "s": "Утром 5 декабря на участке перевала Камчик дороги A373 шёл небольшой снег, местами густой туман ограничивал видимость. СБДД призвала водителей соблюдать скоростной режим и безопасную дистанцию. Ограничения движения не вводились."
+   },
+   "en": {
+    "t": "Snow and dense fog reduce visibility on the Kamchik Pass",
+    "s": "On the morning of December 5, light snow fell on the Kamchik Pass section of the A373 road, and dense fog limited visibility in places. The Road Traffic Safety Service urged drivers to observe speed limits and keep a safe distance. No traffic restrictions were introduced."
+   }
+  }
  },
  {
   "id": "d20261206-12",
@@ -6213,7 +6323,17 @@
   "summary": "Akchali qishlog‘i yaqinida 13-apreldagi ko‘chki tufayli yaroqsiz bo‘lgan Hakkari–Van yo‘lida issiq asfalt qoplamali 184 m lik viaduk harakatga ochildi. Maydan beri transport Zap daryosi ustidagi ikki panelli ko‘prikka ega 2,5 km lik vaqtinchalik aylanma yo‘ldan yurgan. Tatli yaqinidagi 147 m lik ikkinchi viaduk ham tayyor, unda to‘siqlar o‘rnatilmoqda; har ikkisining kengligi 16,5 m.",
   "source": "Anadolu Agency (Star.com.tr)",
   "url": "https://www.star.com.tr/ekonomi/heyelan-yolu-yutmustu-dev-viyaduklerle-cozum-bulundu-184-metrelik-kopru-trafige-acildi-haber-2057832/",
-  "createdAt": 1796562308167
+  "createdAt": 1796562308167,
+  "tr": {
+   "ru": {
+    "t": "На дороге Хаккари–Ван вместо разрушенного оползнем участка открыт 184-метровый виадук",
+    "s": "Близ деревни Акчалы на дороге Хаккари–Ван, ставшей непригодной из-за оползня 13 апреля, открыто движение по 184-метровому виадуку с горячим асфальтовым покрытием. С мая транспорт двигался по временному 2,5-километровому объезду с двухпанельным мостом через реку Зап. Второй 147-метровый виадук близ Татлы также готов, на нём устанавливаются ограждения; ширина обоих — 16,5 м."
+   },
+   "en": {
+    "t": "184-metre viaduct opens on the Hakkari–Van road in place of a landslide-damaged section",
+    "s": "Near the village of Akçalı on the Hakkari–Van road, which became unusable due to the April 13 landslide, a 184 m viaduct with hot-mix asphalt surfacing opened to traffic. Since May, traffic had used a 2.5 km temporary detour with a two-panel bridge over the Zap River. A second 147 m viaduct near Tatlı is also ready, with barriers now being installed; both are 16.5 m wide."
+   }
+  }
  },
  {
   "id": "d20261206-13",
@@ -6225,7 +6345,17 @@
   "summary": "Kortkeros tumanidagi 1980-yillarda qurilgan ko‘prik avariya holatiga yaqinlashgan edi. Dastlabki pudratchi ishni tashlab ketgach, “SeverRegionStroy” 309 mln rubllik shartnoma asosida tayanch qismlar, oraliq qurilmalar va qoplamani ta’mirladi, yangi panjara va yoritish o‘rnatdi. Ishlarga sakkiz yillik kafolat berilgan.",
   "source": "BNK",
   "url": "https://www.bnkomi.ru/data/news/206591/",
-  "createdAt": 1796562308168
+  "createdAt": 1796562308168,
+  "tr": {
+   "ru": {
+    "t": "В Коми после ремонта открыт 500-метровый мост через реку Вычегду",
+    "s": "Мост в Корткеросском районе, построенный в 1980-х годах, приближался к аварийному состоянию. После того как первоначальный подрядчик бросил работы, «СеверРегионСтрой» по контракту на 309 млн рублей отремонтировал опорные части, пролётные строения и покрытие, установил новые перила и освещение. На работы предоставлена восьмилетняя гарантия."
+   },
+   "en": {
+    "t": "500-metre bridge over the Vychegda River reopens in Komi after repair",
+    "s": "The bridge in Kortkeros District, built in the 1980s, was approaching an emergency condition. After the original contractor abandoned the work, SeverRegionStroy, under a 309 million ruble contract, repaired the bearings, superstructure spans and deck surfacing, and installed new railings and lighting. The work carries an eight-year warranty."
+   }
+  }
  },
  {
   "id": "d20261206-14",
@@ -6237,7 +6367,17 @@
   "summary": "Krasnokamsk–Ocher yo‘lidagi temirbeton ko‘prikni ta’mirlash bo‘yicha arizalar 21-dekabrgacha qabul qilinadi, ishlar 2027-yil 31-dekabrgacha yakunlanishi kerak. Loyiha hujjatlarini “Zapaduralinjiniring” tayyorlagan va ular davlat ekspertizasidan o‘tgan. Buyurtmachi — tuman kapital qurilish boshqarmasi.",
   "source": "Business Class",
   "url": "https://www.business-class.su/news/2026/12/05/v-krasnokamske-napravyat-bolee-106-mln-rublei-na-remont-mosta-cherez-paltu",
-  "createdAt": 1796562308169
+  "createdAt": 1796562308169,
+  "tr": {
+   "ru": {
+    "t": "В Пермском крае объявлен тендер на 106 млн рублей на капитальный ремонт моста через реку Пальту",
+    "s": "Заявки на ремонт железобетонного моста на дороге Краснокамск–Очёр принимаются до 21 декабря, работы должны быть завершены до 31 декабря 2027 года. Проектную документацию подготовило «Западуралинжиниринг», она прошла государственную экспертизу. Заказчик — районное управление капитального строительства."
+   },
+   "en": {
+    "t": "Perm Krai announces 106 million ruble tender for major repair of bridge over the Palta River",
+    "s": "Bids for the repair of the reinforced concrete bridge on the Krasnokamsk–Ocher road are accepted until December 21, and the work must be completed by December 31, 2027. The design documentation was prepared by Zapaduralinzhiniring and has passed state expert review. The client is the district capital construction department."
+   }
+  }
  },
  {
   "id": "d20261206-15",
@@ -6249,7 +6389,17 @@
   "summary": "Pensilvaniya Turnpike komissiyasi yil davomida 421 mln dollardan ortiq qurilish va modernizatsiya ishlarini yakunladi. Karbon okrugidagi 88 mln dollarlik yangi Hawk Falls ko‘prigi harakatga ochildi, 40 milya yo‘l qayta qoplandi va Shimoliy-sharqiy tarmoqda 11 ta eski to‘lov punkti buzildi. Yangi Beaver River ko‘prigi 2027-yilda asosan tugallanishi kutilmoqda.",
   "source": "FOX56",
   "url": "https://fox56.com/news/local/turnpike-completes-421-million-in-2026-projects-with-northeast-extension-work-continuing",
-  "createdAt": 1796562308170
+  "createdAt": 1796562308170,
+  "tr": {
+   "ru": {
+    "t": "Pennsylvania Turnpike выполнила в 2026 году работы на 421 млн долларов, открыт мост Hawk Falls",
+    "s": "Комиссия Pennsylvania Turnpike за год завершила строительные и модернизационные работы более чем на 421 млн долларов. Открыто движение по новому мосту Hawk Falls в округе Карбон стоимостью 88 млн долларов, обновлено покрытие на 40 милях дороги, на Северо-восточном ответвлении снесено 11 старых пунктов взимания платы. Новый мост Beaver River предполагается в основном завершить в 2027 году."
+   },
+   "en": {
+    "t": "Pennsylvania Turnpike completed $421 million of work in 2026; Hawk Falls Bridge opened",
+    "s": "The Pennsylvania Turnpike Commission completed more than $421 million in construction and modernization work during the year. The new $88 million Hawk Falls Bridge in Carbon County opened to traffic, 40 miles of road were resurfaced, and 11 old toll plazas were demolished on the Northeast Extension. The new Beaver River Bridge is expected to be substantially completed in 2027."
+   }
+  }
  },
  {
   "id": "d20261206-16",
@@ -6261,7 +6411,17 @@
   "summary": "18-noyabr savdosi natijalariga ko‘ra takliflar US-283 dagi qoplamani yamash uchun 326 ming dollardan Trego okrugidagi I-70 qoplamasini yangilash uchun 13,44 mln dollargacha. Ko‘priklarni almashtirish bo‘yicha Linkoln okrugida 7,83 mln, Ness okrugida 4,86 mln dollarlik takliflar qabul qilindi.",
   "source": "Wisevoter (Hays Post)",
   "url": "https://wisevoter.com/world/us/ks/2026/12/05/kansas-approves-highway-bridge-construction-bids",
-  "createdAt": 1796562308171
+  "createdAt": 1796562308171,
+  "tr": {
+   "ru": {
+    "t": "Департамент транспорта Канзаса утвердил предложения по проектам дорог и мостов в шести округах",
+    "s": "По итогам торгов 18 ноября предложения составили от 326 тыс. долларов на ямочный ремонт покрытия на US-283 до 13,44 млн долларов на обновление покрытия I-70 в округе Трего. По замене мостов приняты предложения на 7,83 млн долларов в округе Линкольн и 4,86 млн долларов в округе Несс."
+   },
+   "en": {
+    "t": "Kansas Department of Transportation approves bids for road and bridge projects in six counties",
+    "s": "Following the November 18 letting, bids ranged from $326,000 for pavement patching on US-283 to $13.44 million for I-70 pavement rehabilitation in Trego County. For bridge replacements, bids of $7.83 million in Lincoln County and $4.86 million in Ness County were accepted."
+   }
+  }
  },
  {
   "id": "d20261206-17",
@@ -6273,7 +6433,17 @@
   "summary": "NJDOT Hauell va Old Brij oralig‘idagi taxminan 16 milya uzunlikdagi Route 9 da 10 ta chorrahani modernizatsiya qilish loyihasini ilgari surdi. Barcha chorrahalarda NJ TRANSIT avtobuslariga yashil signalni uzaytiruvchi yoki oldinroq yoquvchi tizim o‘rnatiladi, shuningdek avtobus uchun maxsus chiqish qatorlari va piyoda o‘tish joylari yangilanadi.",
   "source": "Wisevoter (The Lakewood Scoop)",
   "url": "https://wisevoter.com/world/us/nj/2026/12/06/nj-route-9-intersection-upgrades-transit-signal-priority",
-  "createdAt": 1796562308172
+  "createdAt": 1796562308172,
+  "tr": {
+   "ru": {
+    "t": "В Нью-Джерси на 10 перекрёстках Route 9 внедрят приоритет светофоров для автобусов",
+    "s": "NJDOT представил проект модернизации 10 перекрёстков на участке Route 9 протяжённостью около 16 миль между Хауэллом и Олд-Бриджем. На всех перекрёстках будет установлена система, продлевающая или включающая раньше зелёный сигнал для автобусов NJ TRANSIT; также будут обустроены специальные полосы выезда для автобусов и обновлены пешеходные переходы."
+   },
+   "en": {
+    "t": "New Jersey to introduce bus signal priority at 10 intersections on Route 9",
+    "s": "NJDOT advanced a project to upgrade 10 intersections along an approximately 16-mile stretch of Route 9 between Howell and Old Bridge. A system that extends or advances the green signal for NJ TRANSIT buses will be installed at all intersections, and dedicated bus exit lanes and pedestrian crossings will also be upgraded."
+   }
+  }
  },
  {
   "id": "d20261206-18",
@@ -6285,6 +6455,16 @@
   "summary": "UDOT SR-9 dagi Zion–Mount Karmel tunnelini 8–10-dekabr kunlari soat 21:00 dan 06:00 gacha yopadi. Yopilish SR-9, US-89 va SR-20 bo‘ylab 130 milyadan ortiq optik tolali kabel yotqizish bilan bog‘liq. Loyihaning birinchi bosqichi 2027-yil bahorida, ikkinchisi 2026-yil dekabrida yakunlanadi.",
   "source": "Wisevoter (Cedar City News)",
   "url": "https://wisevoter.com/world/us/ut/2026/12/06/zion-tunnel-nightly-closures-fiber-optic-cable",
-  "createdAt": 1796562308173
+  "createdAt": 1796562308173,
+  "tr": {
+   "ru": {
+    "t": "В Юте туннель Зайон закроют по ночам 8–10 декабря для прокладки оптоволоконного кабеля",
+    "s": "UDOT закроет туннель Зайон–Маунт-Кармел на SR-9 8–10 декабря с 21:00 до 06:00. Закрытие связано с прокладкой более 130 миль оптоволоконного кабеля вдоль SR-9, US-89 и SR-20. Первый этап проекта завершится весной 2027 года, второй — в декабре 2026 года."
+   },
+   "en": {
+    "t": "Utah's Zion tunnel to close overnight December 8–10 for fiber-optic cable installation",
+    "s": "UDOT will close the Zion–Mount Carmel Tunnel on SR-9 on December 8–10 from 21:00 to 06:00. The closure is related to the installation of more than 130 miles of fiber-optic cable along SR-9, US-89 and SR-20. The first phase of the project will be completed in spring 2027 and the second in December 2026."
+   }
+  }
  }
 ]

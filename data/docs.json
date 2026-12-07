@@ -1974,6 +1974,10 @@
    "uz": {
     "ab": "Ko‘priklar, tirgak devorlar va suv o‘tkazuvchi quvurlarni loyihalash va saqlash bo‘yicha qo‘llanma (rus tilida). ADB 54105-001 texnik yordam loyihasi doirasida 2021-yilda tayyorlangan.",
     "t": "Ko‘priklar, tirgak devorlar va quvurlar bo‘yicha qo‘llanma"
+   },
+   "en": {
+    "t": "Handbook for Bridges, Retaining Walls and Culverts (Russian edition)",
+    "ab": "Handbook on the design and maintenance of bridges, retaining walls and culverts (in Russian). Prepared in 2021 under ADB technical assistance project 54105-001."
    }
   },
   "updatedAt": 1793500048939,
@@ -2010,6 +2014,10 @@
    "uz": {
     "ab": "Rivojlanayotgan mamlakatlar uchun beton qoplamalar texnologiyasi bo‘yicha ADB amaliy qo‘llanmasining ruscha tarjimasi. O‘zbekiston yo‘l sohasi uchun 54105-001 loyihasi doirasida 2021-yil iyulda e’lon qilingan.",
     "t": "Rivojlanayotgan mamlakatlar uchun beton qoplama texnologiyasi bo‘yicha amaliy qo‘llanma"
+   },
+   "en": {
+    "t": "A Practical Guide to Concrete Pavement Technology for Developing Countries (Russian edition)",
+    "ab": "Russian translation of the ADB practical guide to concrete pavement technology for developing countries. Published in July 2021 for Uzbekistan's road sector under project 54105-001."
    }
   },
   "updatedAt": 1793500048940,
@@ -2047,6 +2055,10 @@
    "uz": {
     "ab": "Avtomobil yo‘llari qo‘mitasi tomonidan ADB ko‘magida tayyorlangan 2035-yilgacha qishloq yo‘llari strategiyasi: qishloq aholisining sog‘liqni saqlash, ta’lim, ish va bozorlarga yil davomida yo‘l orqali chiqishini ta’minlash choralari.",
     "t": "Qishloq yo‘llari strategiyasi — 2035"
+   },
+   "ru": {
+    "t": "Стратегия развития сельских дорог до 2035 года",
+    "ab": "Стратегия сельских дорог до 2035 года, подготовленная Комитетом автомобильных дорог при поддержке АБР: меры по обеспечению круглогодичного доступа сельского населения по дорогам к здравоохранению, образованию, работе и рынкам."
    }
   },
   "updatedAt": 1793500048941,
@@ -2084,6 +2096,10 @@
    "uz": {
     "ab": "Avtomobil yo‘llari qo‘mitasi va uning davlat korxonalari uchun yo‘l boshqaruvida salohiyatni oshirish va institutsional mustahkamlash dasturi bo‘yicha ADB konsultantlar hisoboti (2022).",
     "t": "Yo‘l boshqaruvidagi davlat korxonalarining salohiyatini oshirish va institutsional mustahkamlash dasturi"
+   },
+   "ru": {
+    "t": "Программа повышения потенциала и институционального укрепления государственных предприятий в управлении дорогами",
+    "ab": "Отчёт консультантов АБР (2022) по программе повышения потенциала и институционального укрепления в управлении дорогами для Комитета автомобильных дорог и его государственных предприятий."
    }
   },
   "updatedAt": 1793500048942,
@@ -2121,6 +2137,10 @@
    "uz": {
     "ab": "Markaziy Osiyoda transport infratuzilmasiga ta’sir qiluvchi iqlim omillari va moslashish choralari ko‘rib chiqilgan, O‘zbekistonga alohida bo‘lim bag‘ishlangan. Muhandislar va siyosatchilar uchun bardoshli loyihalash bo‘yicha ADB qo‘llanmasi (2023).",
     "t": "Markaziy Osiyo transport infratuzilmasi uchun iqlim o‘zgarishiga moslashish choralari qo‘llanmasi (O‘zbekiston misolida)"
+   },
+   "ru": {
+    "t": "Руководство по мерам адаптации транспортной инфраструктуры Центральной Азии к изменению климата (с акцентом на Узбекистан)",
+    "ab": "Рассмотрены климатические факторы, влияющие на транспортную инфраструктуру Центральной Азии, и меры адаптации; Узбекистану посвящён отдельный раздел. Руководство АБР по устойчивому проектированию для инженеров и политиков (2023)."
    }
   },
   "updatedAt": 1793500048943,
@@ -2160,6 +2180,10 @@
    "uz": {
     "ab": "Loyihada aylanuvchi baraban, neylon tasma va lentali tormozlar orqali zarba energiyasini yutadigan, so‘ng lebyodka va boshqaruv tizimi yordamida o‘zini avtomatik tiklaydigan yo‘l chetidagi to‘siq yostig‘i yaratildi. 10–30 mil/soat tezlikdagi sinovlar g‘oyani tasdiqladi, ammo to‘liq MASH sinovlari hali o‘tkazilishi kerak. O‘zbekistonda avariya ko‘p bo‘ladigan joylarda ta'mirlash brigadalarining harakat oqimida qolish xavfini kamaytirish uchun qiziqarli yechim.",
     "t": "Xavfsizroq zarba yutuvchi yostiqlar (o‘zini tiklaydigan to‘siq yostig‘i)"
+   },
+   "ru": {
+    "t": "Более безопасные амортизирующие подушки (самовосстанавливающаяся подушка ограждения)",
+    "ab": "В проекте создана придорожная амортизирующая подушка ограждения, поглощающая энергию удара за счёт вращающегося барабана, нейлоновой ленты и ленточных тормозов, а затем автоматически восстанавливающаяся с помощью лебёдки и системы управления. Испытания на скоростях 10–30 миль/ч подтвердили идею, однако полные испытания по MASH ещё предстоит провести. Интересное решение для Узбекистана, позволяющее снизить риск нахождения ремонтных бригад в транспортном потоке в местах с частыми авариями."
    }
   },
   "updatedAt": 1793504565772,
@@ -2198,6 +2222,10 @@
    "uz": {
     "ab": "Loyiha havodan yo‘naltirilgan georadar (namlik ko‘rsatkichlari) va yuqori tezlikda suratga olish bilan sun'iy intellekt asosida yoriqlarni xaritalashni birlashtirib, ko‘prik qoplamasining zaiflik indeksini va rangli xavf xaritalarini yaratdi. 23 ta ko‘prikda ma'lumot yig‘ildi, olti ko‘prik natijalari yoriqlar zich joylar namlik yuqori bo‘lgan joylarga to‘g‘ri kelishini ko‘rsatdi. O‘zbekiston yo‘llarida ko‘priklarni harakatni to‘xtatmasdan tezkor tekshirish va muhofaza ishlarini o‘z vaqtida rejalashtirish uchun foydali yondashuv.",
     "t": "Yangi ko‘prik qoplamalarini erta muhofaza qilish strategiyalari uchun buzilmaydigan nazorat (NDE) protokollarini ishlab chiqish"
+   },
+   "ru": {
+    "t": "Разработка протоколов неразрушающего контроля (NDE) для стратегий ранней защиты плит проезжей части новых мостов",
+    "ab": "Проект объединил георадар воздушного запуска (показатели влажности) и высокоскоростную съёмку с картированием трещин на основе искусственного интеллекта и создал индекс уязвимости плиты проезжей части моста и цветные карты риска. Данные собраны на 23 мостах; результаты по шести мостам показали, что участки с густыми трещинами совпадают с участками повышенной влажности. Полезный подход для оперативного обследования мостов на дорогах Узбекистана без остановки движения и своевременного планирования защитных работ."
    }
   },
   "updatedAt": 1793504565772,
@@ -2233,6 +2261,10 @@
    "uz": {
     "t": "Yorilish va iz hosil bo‘lishini sinash uchun avtomatik tezkor tayyorlash va sinash qurilmasi",
     "ab": "Loyihada asfalt namunalarining g‘ovakligini o‘lchash, haroratda tayyorlash va IDEAL yoriq/iz sinovlarini robot yordamida avtomatik bajaruvchi AMAZE tizimi yaratildi. Natijalar laborant bajargan sinovlarga juda yaqin chiqdi. O‘zbekiston yo‘l laboratoriyalarida sifat nazorati sinovlarini tezlashtirish va inson xatosini kamaytirish uchun foydali."
+   },
+   "ru": {
+    "t": "Автоматическое устройство для быстрой подготовки и испытания на трещинообразование и колееобразование",
+    "ab": "В проекте создана система AMAZE, которая с помощью робота автоматически измеряет пористость асфальтобетонных образцов, термостатирует их и выполняет испытания IDEAL на трещиностойкость и колееобразование. Результаты оказались очень близки к испытаниям, выполненным лаборантом. Полезно для ускорения испытаний контроля качества и снижения человеческих ошибок в дорожных лабораториях Узбекистана."
    }
   },
   "fileId": "",
@@ -2272,6 +2304,10 @@
    "uz": {
     "t": "Chorrahalar yo‘l chiziqlari ma’lumotlarini keng miqyosda avtomatik yig‘ish va baholash tizimi",
     "ab": "Veb-tizim GIS ma’lumotlari asosida chorrahalarni topib, aerofotosuratlardan chuqur o‘qitish yordamida yo‘nalish strelkalari va piyoda o‘tish joylarini aniqlaydi va ularning holatini baholaydi. Aniqlash aniqligi taxminan 85–89% bo‘ldi. O‘zbekistonda shahar yo‘l chiziqlarini joyga chiqmasdan inventarizatsiya qilish va ta’mirni rejalashtirishga yordam beradi."
+   },
+   "ru": {
+    "t": "Автоматическая система крупномасштабного сбора данных и оценки состояния разметки перекрёстков",
+    "ab": "Веб-система на основе данных ГИС находит перекрёстки и по аэрофотоснимкам с помощью глубокого обучения распознаёт стрелки направлений и пешеходные переходы, оценивая их состояние. Точность распознавания составила примерно 85–89%. Помогает в Узбекистане проводить инвентаризацию городской дорожной разметки без выезда на место и планировать её ремонт."
    }
   },
   "fileId": "",
@@ -2309,6 +2345,10 @@
    "uz": {
     "t": "Yo‘l ish zonalari xavfsizligi uchun aqlli IoT yaqinlashish ogohlantirish tizimi",
     "ab": "Yo‘l ishchilari uchun kiyiladigan Bluetooth yaqinlashish signal qurilmasi va texnikaga o‘rnatiladigan mayoqchalar ishlab chiqilib, dalada sinaldi. Tizim taxminan 2,2 soniya reaksiya vaqti berdi, ammo ishchi tanasi signalni to‘sib qo‘yishi mumkinligi aniqlandi. O‘zbekistonda yo‘l ta’mirlash joylarida ishchilarni texnika va transportdan himoya qilish uchun dolzarb."
+   },
+   "ru": {
+    "t": "Умная IoT-система предупреждения о сближении для безопасности рабочих зон на автомагистралях",
+    "ab": "Разработаны и испытаны в натурных условиях носимое Bluetooth-устройство сигнализации о сближении для дорожных рабочих и маячки, устанавливаемые на технику. Система обеспечила время реакции около 2,2 секунды, однако выяснилось, что тело рабочего может экранировать сигнал. Актуально для защиты рабочих от техники и транспорта в местах ремонта дорог в Узбекистане."
    }
   },
   "fileId": "",
@@ -2346,6 +2386,10 @@
    "uz": {
     "t": "Mavjud texnologiyadan 1000 marta yorqinroq nur qaytaruvchi yo‘l chizig‘i lentasi",
     "ab": "Prizmatik plyonka va burchak-kubli qatlamdan iborat yangi yo‘l chizig‘i lentasi prototiplari tayyorlanib, AQShning ikki shtatida sinov uchastkalariga yotqizildi. Eng yaxshi namuna oddiy tijorat lentasidan o‘nlab marta yuqori nur qaytaruvchanlik ko‘rsatdi. O‘zbekiston yo‘llarida tungi ko‘rinishni yaxshilash va YTHni kamaytirish uchun qiziqarli yechim."
+   },
+   "ru": {
+    "t": "Световозвращающая лента дорожной разметки, в 1000 раз ярче существующей технологии",
+    "ab": "Изготовлены прототипы новой ленты дорожной разметки из призматической плёнки и слоя с уголковыми отражателями, уложенные на опытных участках в двух штатах США. Лучший образец показал световозвращение в десятки раз выше обычной коммерческой ленты. Интересное решение для улучшения ночной видимости и снижения ДТП на дорогах Узбекистана."
    }
   },
   "fileId": "",
@@ -2384,6 +2428,10 @@
    "uz": {
     "t": "Asfalt aralashmasining hajmiy zichligini aniqlash uchun laboratoriya dielektrik o‘lchov tizimi",
     "ab": "Zichlangan asfalt namunalarining hajmiy zichligini dielektrik (georadar turidagi) o‘lchovlar orqali aniqlash bo‘yicha laboratoriya usuli ishlab chiqildi. 120 gradusli uch o‘lchov takrorlanuvchan natija berdi va sinov standarti loyihasi tayyorlandi. O‘zbekistonda asfalt qatlamlarini zichlash sifatini buzmasdan tez nazorat qilishga xizmat qiladi."
+   },
+   "ru": {
+    "t": "Лабораторная система диэлектрических измерений для определения объёмной плотности асфальтобетонной смеси",
+    "ab": "Разработан лабораторный метод определения объёмной плотности уплотнённых асфальтобетонных образцов с помощью диэлектрических измерений (георадарного типа). Три измерения через 120 градусов дали воспроизводимые результаты, подготовлен проект стандарта испытаний. Служит для быстрого неразрушающего контроля качества уплотнения асфальтобетонных слоёв в Узбекистане."
    }
   },
   "fileId": "",
@@ -2421,6 +2469,10 @@
    "uz": {
     "t": "Ko‘prik chizmalaridan ma’lumot va belgilarni avtomatik ajratib olish",
     "ab": "Chuqur o‘qitishga asoslangan platforma ko‘prik chizmalaridan o‘lchamlar, jadvallar va matnlarni avtomatik ravishda jadvalga ko‘chiradi; u Ayova va Kaliforniya chizmalarida sinaldi. Tekshiruvda so‘rovlarning aksariyati to‘g‘ri ajratib olindi. O‘zbekistonda eski ko‘prik hujjatlarini raqamlashtirish va ko‘priklar bazasini yuritish uchun foydali."
+   },
+   "ru": {
+    "t": "Автоматическое извлечение данных и элементов из чертежей мостов",
+    "ab": "Платформа на основе глубокого обучения автоматически переносит в таблицы размеры, таблицы и тексты из чертежей мостов; она испытана на чертежах штатов Айова и Калифорния. При проверке большинство запросов было извлечено правильно. Полезно для оцифровки старой документации по мостам и ведения базы данных мостов в Узбекистане."
    }
   },
   "fileId": "",
@@ -2458,6 +2510,10 @@
    "uz": {
     "t": "YTH qonuniyatlarini ochib beruvchi AI analizator",
     "ab": "Ochiq kodli vosita YTH bayonnomalaridagi matnlarni sun'iy intellekt yordamida tahlil qilib, og‘ir oqibatli hodisalar bilan bog‘liq iboralar guruhlarini aniqlaydi. U Massachusets ma’lumotlarida sinaldi, natijalar izlanish xarakterida ekani qayd etilgan. O‘zbekistonda YTH ma’lumotlaridan xavfli omillarni tezroq aniqlashga yordam berishi mumkin."
+   },
+   "ru": {
+    "t": "ИИ-анализатор для выявления закономерностей дорожно-транспортных происшествий",
+    "ab": "Инструмент с открытым кодом с помощью искусственного интеллекта анализирует тексты протоколов ДТП и выявляет группы выражений, связанных с происшествиями с тяжёлыми последствиями. Он испытан на данных штата Массачусетс; отмечено, что результаты носят поисковый характер. Может помочь в Узбекистане быстрее выявлять факторы опасности по данным о ДТП."
    }
   },
   "fileId": "",
@@ -2495,6 +2551,10 @@
    "uz": {
     "t": "CHIP yordamida beton o‘tkazuvchanligini o‘lchash",
     "ab": "Rentgen asosidagi CHIP qurilmasi takomillashtirilib, betonga suyuqlik singishini o‘lchash uchun uch amaliy holatda qo‘llandi va tezlashtirilgan sinov ishlab chiqildi. Silan qoplama ta’siri aniq o‘lchandi, sinov muddati 28 kundan taxminan 6 soatga qisqardi. O‘zbekistonda ko‘prik betonining chidamliligini tez baholash uchun ahamiyatli."
+   },
+   "ru": {
+    "t": "Измерение проницаемости бетона с помощью CHIP",
+    "ab": "Рентгеновское устройство CHIP было усовершенствовано и применено в трёх практических случаях для измерения проникания жидкости в бетон, разработано ускоренное испытание. Эффект силанового покрытия измерен точно, продолжительность испытания сокращена с 28 суток примерно до 6 часов. Важно для быстрой оценки долговечности бетона мостов в Узбекистане."
    }
   },
   "fileId": "",
@@ -2532,6 +2592,10 @@
    "uz": {
     "t": "Biologik vositali o‘zini tiklovchi beton texnologiyasi",
     "ab": "Zamburug‘ saqlovchi mikrokapsulalar qorishmaga o‘zini tiklovchi vosita sifatida qo‘shilib, dastlabki sinovdan o‘tkazildi. Namunalarda 1 mm dan keng yoriqlar bitdi va yuzasi suv o‘tkazmaydigan bo‘ldi. O‘zbekistonda beton inshootlarning xizmat muddatini uzaytirish va ta’mir xarajatini kamaytirish nuqtai nazaridan istiqbolli."
+   },
+   "ru": {
+    "t": "Технология самовосстанавливающегося бетона с биологическим механизмом",
+    "ab": "Микрокапсулы, содержащие грибы, добавлены в смесь в качестве самовосстанавливающего агента и прошли предварительные испытания. В образцах затянулись трещины шириной более 1 мм, а поверхность стала водонепроницаемой. Перспективно для Узбекистана с точки зрения продления срока службы бетонных сооружений и снижения затрат на ремонт."
    }
   },
   "fileId": "",
@@ -2568,6 +2632,10 @@
    "uz": {
     "t": "Quyosh panelli qordan himoya to‘sig‘ini dalada sinash va baholash",
     "ab": "Quyoshni kuzatuvchi va kuchli shamolda qor to‘sig‘i holatiga o‘tuvchi 7,6 metrli quyosh panelli to‘siq Vayomingdagi I-80 yo‘li yonida 15 oy sinaldi. U kuniga 7,5–15 kVt·soat energiya berdi va qorni yog‘och to‘siq kabi samarali ushlab qoldi. O‘zbekistonning tog‘li dovonlarida qor uyumlariga qarshi kurash va energiya olishni birlashtirish uchun qiziqarli."
+   },
+   "ru": {
+    "t": "Натурные испытания и оценка снегозащитного ограждения с солнечными панелями",
+    "ab": "Ограждение длиной 7,6 м с солнечными панелями, отслеживающими солнце и переходящими при сильном ветре в положение снегозадерживающего щита, испытывалось 15 месяцев рядом с дорогой I-80 в штате Вайоминг. Оно давало 7,5–15 кВт·ч энергии в сутки и задерживало снег так же эффективно, как деревянное ограждение. Интересно для горных перевалов Узбекистана как сочетание борьбы со снежными заносами и получения энергии."
    }
   },
   "fileId": "",
@@ -2604,6 +2672,10 @@
    "uz": {
     "t": "O‘ta yuqori mustahkam beton (UHPC) uchun yuqori yopishqoqlikli po‘lat tolalar",
     "ab": "UHPC uchun yuzasi qirrali po‘lat tola ishlab chiqilib, oddiy beton mikserida tayyorlangan ochiq retseptli UHPC bilan ko‘prik qoplamasida sinaldi. Tola sug‘urib olishga qarshilikni silliq tolaga nisbatan taxminan 130% oshirdi va kamroq miqdorda ham shunday samara berdi. O‘zbekistonda UHPC ni arzonroq qo‘llash imkonini beradi."
+   },
+   "ru": {
+    "t": "Стальная фибра с высоким сцеплением для сверхвысокопрочного бетона (UHPC)",
+    "ab": "Для UHPC разработана стальная фибра с рифлёной поверхностью, испытанная в покрытии моста с UHPC открытой рецептуры, приготовленным в обычном бетоносмесителе. Фибра повысила сопротивление выдёргиванию примерно на 130% по сравнению с гладкой фиброй и давала такой же эффект при меньшем расходе. Позволяет применять UHPC в Узбекистане дешевле."
    }
   },
   "fileId": "",
@@ -2642,6 +2714,10 @@
    "uz": {
     "t": "Qayta ishlangan asfalt (RAP) bog‘lovchisining faol ulushini aniqlashning amaliy usuli",
     "ab": "RAP tarkibidagi eski bitumning qancha qismi yangi aralashmada faol ishlashini aniqlash uchun yuvib elash usuli ishlab chiqildi va to‘rt shtatdagi to‘qqiz RAP manbasida sinaldi. Ko‘p manbalarda faol ulush taxminan 60% bo‘ldi, buni hisobga olgan loyiha yoriqbardoshlikni yaxshiladi. O‘zbekistonda eski asfaltni qayta ishlatishni ko‘paytirish va bitum tejash uchun bevosita foydali."
+   },
+   "ru": {
+    "t": "Практический метод определения активной доли вяжущего в переработанном асфальтобетоне (RAP)",
+    "ab": "Для определения того, какая часть старого битума в RAP активно работает в новой смеси, разработан метод отмывки с рассевом, испытанный на девяти источниках RAP в четырёх штатах. Во многих источниках активная доля составила около 60%; проект с учётом этого улучшил трещиностойкость. Непосредственно полезно в Узбекистане для расширения повторного использования старого асфальта и экономии битума."
    }
   },
   "fileId": "",
@@ -2679,6 +2755,10 @@
    "uz": {
     "t": "Xloridga chidamli beton yo‘l va ko‘priklar uchun zanglamaydigan po‘lat qoplamali armatura",
     "ab": "Zanglamaydigan po‘lat bilan qoplangan armatura avval sovuq purkash, so‘ngra issiq prokatdan oldin zagotovkani qoplash usulida ishlab chiqildi va tajriba partiyasi tayyorlandi. Hisobotga ko‘ra korroziyaga chidamliligi oddiy armaturadan taxminan to‘rt barobar yuqori. O‘zbekistonda tuz va sho‘r tuproq ta’siridagi ko‘priklar uchun dolzarb."
+   },
+   "ru": {
+    "t": "Арматура с покрытием из нержавеющей стали для хлоридостойких бетонных дорог и мостов",
+    "ab": "Арматура, покрытая нержавеющей сталью, разработана сначала методом холодного напыления, а затем методом нанесения покрытия на заготовку перед горячей прокаткой; изготовлена опытная партия. Согласно отчёту, её коррозионная стойкость примерно в четыре раза выше, чем у обычной арматуры. Актуально для мостов Узбекистана, подверженных воздействию солей и засолённых грунтов."
    }
   },
   "fileId": "",
@@ -2716,6 +2796,10 @@
    "uz": {
     "t": "Kichik diametrli pressiometr yordamida grunt zichlash sifatini nazorat qilish standartini ishlab chiqish",
     "ab": "Kichik diametrli SSMini pressiometr uchun to‘liq avtomatik boshqaruv bloki va elastiklik moduli hamda chegaraviy bosimga asoslangan zichlash sifati standarti loyihasi ishlab chiqildi; 230 dan ortiq sinov qum va loy gruntlarda o‘tkazildi. Namlik, zichlik va modulni birlashtirgan qabul diagrammasi taklif qilindi. O‘zbekistonda yo‘l to‘shamasi gruntini zichlashni tezkor nazorat qilish uchun amaliy ahamiyatga ega."
+   },
+   "ru": {
+    "t": "Разработка стандарта контроля качества уплотнения грунта с помощью прессиометра малого диаметра",
+    "ab": "Для прессиометра малого диаметра SSMini разработаны полностью автоматический блок управления и проект стандарта качества уплотнения на основе модуля упругости и предельного давления; проведено более 230 испытаний на песчаных и глинистых грунтах. Предложена приёмочная диаграмма, объединяющая влажность, плотность и модуль. Имеет практическое значение для оперативного контроля уплотнения грунта земляного полотна в Узбекистане."
    }
   },
   "fileId": "",
@@ -5533,6 +5617,10 @@
    "uz": {
     "t": "Turkiya: beton aralashmasi tarkibini aniqlash qo‘llanmasi (2025)",
     "ab": "KGM tomonidan yo‘l va sun’iy inshootlar uchun beton tarkibini tanlash bo‘yicha qo‘llanma. Ta’sir sinflari, sement va to‘ldiruvchi tanlash, suv-sement nisbati, havo miqdori va 1 m³ ga material sarfini hisoblash yoritilgan. Asl matni turk tilida."
+   },
+   "ru": {
+    "t": "Руководство по определению состава бетонных смесей (Турция)",
+    "ab": "Руководство KGM по подбору состава бетона для дорог и искусственных сооружений. Освещены классы воздействия, выбор цемента и заполнителей, водоцементное отношение, содержание воздуха и расчёт расхода материалов на 1 м³. Оригинальный текст на турецком языке."
    }
   },
   "fileId": "",
@@ -5570,6 +5658,10 @@
    "uz": {
     "t": "Turkiya: bitumli qoplamalarni profilaktik saqlash va ta’mirlash qo‘llanmasi (2024)",
     "ab": "Asfalt qoplamalarning holatini baholash, asosiy nuqsonlar (yoriq, iz, to‘kilish) va ularning sabablari hamda yoriqlarni berkitish, sirtqi ishlov, mikroqoplama va yamoq kabi ta’mirlash usullari bayon etilgan. KGM nashri, turk tilida."
+   },
+   "ru": {
+    "t": "Руководство по профилактическому содержанию и ремонту битумных покрытий (Турция)",
+    "ab": "Изложены оценка состояния асфальтовых покрытий, основные дефекты (трещины, колея, выкрашивание) и их причины, а также методы ремонта: герметизация трещин, поверхностная обработка, микроповерхностная обработка и ямочный ремонт. Издание KGM, на турецком языке."
    }
   },
   "fileId": "",
@@ -5607,6 +5699,10 @@
    "uz": {
     "t": "Turkiya: yo‘l to‘shamalarini boshqarish tizimi (ÜYS) qo‘llanmasi (2024)",
     "ab": "Turkiyaning milliy yo‘l to‘shamalarini boshqarish tizimi: inventarizatsiya, holat o‘lchovlari (IRI, iz, ilashish, FWD), HDM-4 orqali yemirilishni prognozlash va hayotiy tsikl xarajatlari tahlili. Ta’mirlash navbatini belgilash usuli ham ko‘rsatilgan."
+   },
+   "ru": {
+    "t": "Руководство по системе управления дорожными одеждами (ÜYS), Турция",
+    "ab": "Национальная система управления дорожными одеждами Турции: инвентаризация, измерения состояния (IRI, колея, сцепление, FWD), прогнозирование разрушения с помощью HDM-4 и анализ затрат жизненного цикла. Показан также метод определения очерёдности ремонтов."
    }
   },
   "fileId": "",
@@ -5644,6 +5740,10 @@
    "uz": {
     "t": "Turkiya: egiluvchan yo‘l to‘shamalarini reabilitatsiya qilishni loyihalash qo‘llanmasi (2023)",
     "ab": "Nuqsonlarni o‘rganish, kern olish, sabablarni tahlil qilish, strategiya tanlash, frezalash va qoplama qalinligini hisoblash bo‘yicha yo‘riqnoma. Saqlash, ta’mirlash va qayta qurish o‘rtasidagi farqlar aniq belgilangan."
+   },
+   "ru": {
+    "t": "Руководство по проектированию восстановления нежёстких дорожных одежд автомобильных дорог (Турция)",
+    "ab": "Руководство по изучению дефектов, отбору кернов, анализу причин, выбору стратегии, фрезерованию и расчёту толщины покрытия. Чётко определены различия между содержанием, ремонтом и реконструкцией."
    }
   },
   "fileId": "",
@@ -5681,6 +5781,10 @@
    "uz": {
     "t": "Turkiya: asfaltni qayta ishlash usullari va qo‘llash qo‘llanmasi (2023)",
     "ab": "Sovuq frezalash, issiq va joyida issiq regeneratsiya, sovuq regeneratsiya hamda to‘liq chuqurlikda tiklash usullari tavsiflangan. Nuqson turiga qarab usul tanlash va RAP qo‘shilgan aralashmalarni loyihalash bo‘yicha tavsiyalar berilgan."
+   },
+   "ru": {
+    "t": "Руководство по методам и применению переработки асфальтобетона (Турция)",
+    "ab": "Описаны методы холодного фрезерования, горячей регенерации и горячей регенерации на месте, холодной регенерации и восстановления на полную глубину. Даны рекомендации по выбору метода в зависимости от типа дефекта и по проектированию смесей с добавлением RAP."
    }
   },
   "fileId": "",
@@ -5718,6 +5822,10 @@
    "uz": {
     "t": "Turkiya: issiq asfaltbeton qoplamalardagi yoriqlarni berkitish qo‘llanmasi (2021)",
     "ab": "Yoriq turlari, germetik materiallarni laboratoriyada sinash, uskunalar va bajarish tartibi bayon etilgan. O‘z vaqtida berkitish suvning kirishini to‘xtatib, qoplama xizmat muddatini arzon yo‘l bilan uzaytirishi ta’kidlanadi."
+   },
+   "ru": {
+    "t": "Руководство по герметизации трещин в покрытиях из горячих асфальтобетонных смесей (Турция)",
+    "ab": "Изложены типы трещин, лабораторные испытания герметизирующих материалов, оборудование и порядок выполнения работ. Подчёркивается, что своевременная герметизация останавливает проникание воды и недорогим способом продлевает срок службы покрытия."
    }
   },
   "fileId": "",
@@ -5756,6 +5864,10 @@
    "uz": {
     "t": "Turkiya: grunt va stabilizatsiya laboratoriyasi qo‘llanmasi (2021)",
     "ab": "Yo‘l gruntlarini tasniflash, xossalari, zichlash, asos va qatlam materiallari, namuna olish va sinov usullari bo‘yicha laboratoriya qo‘llanmasi. Milliy va xalqaro standartlar bir joyga jamlangan."
+   },
+   "ru": {
+    "t": "Лабораторное руководство по грунтам и стабилизации (Турция)",
+    "ab": "Лабораторное руководство по классификации, свойствам и уплотнению дорожных грунтов, материалам оснований и слоёв, отбору проб и методам испытаний. Национальные и международные стандарты собраны в одном месте."
    }
   },
   "fileId": "",
@@ -5794,6 +5906,10 @@
    "uz": {
     "t": "Turkiya: bitumli bog‘lovchilar laboratoriyasi qo‘llanmasi (2021)",
     "ab": "Bitum turlari, emulsiyalar va modifikatsiyalangan bog‘lovchilarning xossalari hamda ularni sinash usullari bayon etilgan. Superpave bo‘yicha bitum markasini tanlash tavsiyalari ham bor."
+   },
+   "ru": {
+    "t": "Лабораторное руководство по битумным вяжущим (Турция)",
+    "ab": "Изложены свойства типов битума, эмульсий и модифицированных вяжущих, а также методы их испытаний. Имеются также рекомендации по выбору марки битума по Superpave."
    }
   },
   "fileId": "",
@@ -5832,6 +5948,10 @@
    "uz": {
     "t": "Turkiya: bitumli aralashmalar laboratoriyasi qo‘llanmasi (2021)",
     "ab": "Asfalt aralashmalarining tasnifi, materiallari, Superpave, Hveem va Marshall usulida loyihalash hamda TS EN, ASTM, AASHTO standartlari asosidagi sinov usullari keltirilgan."
+   },
+   "ru": {
+    "t": "Лабораторное руководство по битумным смесям (Турция)",
+    "ab": "Приведены классификация асфальтобетонных смесей, материалы, проектирование по методам Superpave, Hveem и Marshall, а также методы испытаний на основе стандартов TS EN, ASTM, AASHTO."
    }
   },
   "fileId": "",
@@ -5869,6 +5989,10 @@
    "uz": {
     "t": "Turkiya: KGM ilmiy-tadqiqot loyihalari katalogi (2021)",
     "ab": "KGMning 2021-yil yanvar holatidagi 55 ta ilmiy-tadqiqot loyihasi (48 tasi yakunlangan) maqsad va natijalari bilan keltirilgan. Yangi materiallar, to‘shamalarni boshqarish vositalari va texnik shartlar bo‘yicha ishlar qamrab olingan."
+   },
+   "ru": {
+    "t": "Научно-исследовательские проекты (KGM-ARGE-K-21-01), Турция",
+    "ab": "Приведены 55 научно-исследовательских проектов KGM по состоянию на январь 2021 года (48 из них завершены) с их целями и результатами. Охвачены работы по новым материалам, средствам управления дорожными одеждами и техническим условиям."
    }
   },
   "fileId": "",
@@ -5906,6 +6030,10 @@
    "uz": {
     "t": "Turkiya: sirtqi ishlov (yuza qoplama) loyihalash qo‘llanmasi (2020)",
     "ab": "Bir va ikki qatlamli sirtqi ishlov uchun bitum va mayda tosh sarfini hisoblash usuli. Tosh o‘lchami, yassilik indeksi, harakat jadalligi va iqlim tuzatmalari hisobga olinadi, misollar keltirilgan."
+   },
+   "ru": {
+    "t": "Руководство по проектированию поверхностной обработки (Турция)",
+    "ab": "Метод расчёта расхода битума и мелкого щебня для одно- и двухслойной поверхностной обработки. Учитываются размер щебня, индекс лещадности, интенсивность движения и климатические поправки, приведены примеры."
    }
   },
   "fileId": "",
@@ -5943,6 +6071,10 @@
    "uz": {
     "t": "Turkiya: beton yo‘l to‘shamalarini loyihalash qo‘llanmasi (2019)",
     "ab": "AASHTO 93 usuli asosida mahalliy sharoitga moslangan beton to‘shamalarni loyihalash mezonlari. Harakat yuklamasi, grunt, drenaj, yuk uzatish, armatura va plita qalinligi jadvallari berilgan."
+   },
+   "ru": {
+    "t": "Руководство по проектированию бетонных дорожных одежд автомобильных дорог (Турция)",
+    "ab": "Критерии проектирования бетонных дорожных одежд, адаптированные к местным условиям на основе метода AASHTO 93. Приведены таблицы транспортной нагрузки, грунтов, дренажа, передачи нагрузки, армирования и толщины плит."
    }
   },
   "fileId": "",
@@ -5980,6 +6112,10 @@
    "uz": {
     "t": "Turkiya: beton yo‘l qoplamalari texnik shartnomasi (2016)",
     "ab": "Bikr beton qoplamalar uchun materiallar, tarkib, chidamlilik, shtir va ankerlar, qurilish, parvarish va sifat nazorati talablari. Talabga javob bermagan ishlar uchun jarimalar ham belgilangan."
+   },
+   "ru": {
+    "t": "Технические условия на бетонные дорожные покрытия (KGM-ARGE-17-02), Турция",
+    "ab": "Требования к материалам, составу, долговечности, штырям и анкерам, строительству, уходу и контролю качества для жёстких бетонных покрытий. Также установлены штрафы за работы, не соответствующие требованиям."
    }
   },
   "fileId": "",
@@ -6018,6 +6154,10 @@
    "uz": {
     "t": "Turkiya: yo‘llardagi surilmalarni aniqlash va ma’lumot yaratish yo‘riqnomasi (2015)",
     "ab": "Avtomobil yo‘llari bo‘ylab surilmalarni Varnes tasnifi asosida aniqlash, o‘lchash va qayd etish tartibi. Dala tekshiruvi dasturi, ma’lumot shakllari va hisobot namunalari berilgan."
+   },
+   "ru": {
+    "t": "Руководство по идентификации оползней и созданию данных (Турция)",
+    "ab": "Порядок выявления, измерения и регистрации оползней вдоль автомобильных дорог на основе классификации Варнса. Приведены программа полевого обследования, формы данных и образцы отчётов."
    }
   },
   "fileId": "",
@@ -6056,6 +6196,10 @@
    "uz": {
     "t": "Turkiya: avtomobil yo‘li bo‘yidagi muhandislik inshootlari uchun tabiiy ofat reglamenti (2006)",
     "ab": "Ko‘priklar, tunnellar, tirgak devorlar va qiyaliklarni toshqin, zilzila, surilma, yong‘in va qor ko‘chkisiga bardoshli loyihalash hamda mavjudlarini kuchaytirish qoidalari. 2006-yil 7-dekabrdagi Rasmiy gazetada e’lon qilingan."
+   },
+   "ru": {
+    "t": "Регламент по стихийным бедствиям для инженерных сооружений вдоль автомобильных дорог (Турция)",
+    "ab": "Правила проектирования мостов, тоннелей, подпорных стен и откосов с учётом устойчивости к наводнениям, землетрясениям, оползням, пожарам и снежным лавинам, а также усиления существующих сооружений. Опубликован в Официальной газете 7 декабря 2006 года."
    }
   },
   "fileId": "",
@@ -6093,6 +6237,10 @@
    "uz": {
     "t": "Qozog‘iston: SN RK 3.03-01-2013 “Avtomobil yo‘llari”",
     "ab": "Qozog‘istonning umumiy foydalanishdagi avtomobil yo‘llarini loyihalashga oid majburiy qurilish normalari: yo‘l tasnifi, elementlar, to‘shama, yo‘l bo‘yi jihozlari, inshootlar va atrof-muhit talablari. 2015-yil 1-iyuldan amalda, keyingi o‘zgarishlar bilan. Havola «Paragraf» huquqiy tizimidagi yozuvga olib boradi; to‘liq matn ro‘yxatdan o‘tishni talab qiladi."
+   },
+   "en": {
+    "t": "SN RK 3.03-01-2013 \"Highways\"",
+    "ab": "Mandatory building norms for designing public highways in Kazakhstan: road classification, elements, pavement, roadside furniture, structures and environmental requirements. In force since 1 July 2015, with subsequent amendments. The link leads to the entry in the Paragraph legal system; the full text requires registration."
    }
   },
   "fileId": "",
@@ -6131,6 +6279,10 @@
    "uz": {
     "t": "Qozog‘iston: SP RK 3.03-112-2013 “Ko‘priklar va quvurlar”",
     "ab": "Ko‘priklar va suv o‘tkazuvchi quvurlarni loyihalash bo‘yicha qoidalar to‘plami: umumiy talablar, yuklamalar va ta’sirlar, temirbeton va po‘lat konstruksiyalarni hisoblash. 2015-yil 1-iyuldan amalda. «Paragraf» tizimidagi yozuv; to‘liq matn ro‘yxatdan o‘tishni talab qiladi."
+   },
+   "en": {
+    "t": "SP RK 3.03-112-2013 \"Bridges and culverts\"",
+    "ab": "Code of practice for designing bridges and culverts: general requirements, loads and actions, calculation of reinforced concrete and steel structures. In force since 1 July 2015. Entry in the Paragraph system; the full text requires registration."
    }
   },
   "fileId": "",
@@ -6168,6 +6320,10 @@
    "uz": {
     "t": "Qozog‘iston: SN RK 3.03-12-2013 “Ko‘priklar va quvurlar”",
     "ab": "Avtomobil, temir yo‘l, metro va tramvay yo‘llaridagi yangi, rekonstruksiya qilinadigan va ta’mirlanadigan ko‘priklar hamda quvurlarni loyihalash bo‘yicha majburiy normalar; piyodalar ko‘priklari va tunnellarini ham qamraydi. 2015-yil 1-iyuldan amalda. «Paragraf» tizimidagi yozuv."
+   },
+   "en": {
+    "t": "SN RK 3.03-12-2013 \"Bridges and culverts\"",
+    "ab": "Mandatory norms for designing new, reconstructed and repaired bridges and culverts on roads, railways, metro and tram lines; also covers pedestrian bridges and tunnels. In force since 1 July 2015. Entry in the Paragraph system."
    }
   },
   "fileId": "",
@@ -6205,6 +6361,10 @@
    "uz": {
     "t": "Qozog‘iston: SP RK 3.03-113-2014 “Ko‘priklar va quvurlar. Tekshirish va sinash qoidalari”",
     "ab": "Ko‘priklar va quvurlarni tekshirish hamda statik, dinamik sinovdan o‘tkazish qoidalari; qurilish yoki kapital ta’mirdan keyin foydalanishga topshiriladigan inshootlarga taalluqli. 2015-yil 1-iyuldan amalda. «Paragraf» tizimidagi yozuv."
+   },
+   "en": {
+    "t": "SP RK 3.03-113-2014 \"Bridges and culverts. Rules for inspection and testing\"",
+    "ab": "Rules for inspecting bridges and culverts and for static and dynamic testing; applies to structures being put into service after construction or major repair. In force since 1 July 2015. Entry in the Paragraph system."
    }
   },
   "fileId": "",
@@ -6242,6 +6402,10 @@
    "uz": {
     "t": "Qozog‘iston: SP RK 3.03-103-2014 “Bikr yo‘l to‘shamalarini loyihalash”",
     "ab": "Sement-beton (bikr) yo‘l to‘shamalarini loyihalash bo‘yicha tavsiyaviy qoidalar to‘plami: konstruksiya, yuklama hisoblari, choklar, sovuqqa chidamlilik va drenajni tekshirish. 2019-yil 14-iyundagi o‘zgarishlar bilan. «Paragraf» tizimidagi yozuv."
+   },
+   "en": {
+    "t": "SP RK 3.03-103-2014 \"Design of rigid pavements\" (as amended on 14.06.2019)",
+    "ab": "Recommended code of practice for designing cement concrete (rigid) pavements: structure, load calculations, joints, frost resistance and drainage checks. With the amendments of 14 June 2019. Entry in the Paragraph system."
    }
   },
   "fileId": "",
@@ -6279,6 +6443,10 @@
    "uz": {
     "t": "Qozog‘iston: SP RK 3.03-104-2014 “Egiluvchan yo‘l to‘shamalarini loyihalash”",
     "ab": "Yangi, rekonstruksiya qilinadigan va kapital ta’mirlanadigan yo‘llar uchun egiluvchan to‘shamalarni loyihalash qoidalari: mustahkamlik hisobi, hisobiy yuklamalar, sovuqqa chidamlilik va armaturalash; hisob misoli ilova qilingan. 2024-yil 13-fevral holatidagi tahrir. «Paragraf» tizimidagi yozuv."
+   },
+   "en": {
+    "t": "SP RK 3.03-104-2014 \"Design of flexible pavements\"",
+    "ab": "Rules for designing flexible pavements for new, reconstructed and major-repair roads: strength calculation, design loads, frost resistance and reinforcement; a calculation example is appended. Version as of 13 February 2024. Entry in the Paragraph system."
    }
   },
   "fileId": "",
@@ -6316,6 +6484,10 @@
    "uz": {
     "t": "Qozog‘iston: ST RK 2373-2019 shag‘al-mastikali polimer-asfaltbeton aralashmalari",
     "ab": "Yo‘l, aerodrom va shahar ko‘chalari qoplamalarining yuqori va pastki qatlamlari uchun issiq shag‘al-mastikali polimer-asfaltbeton aralashmalariga texnik talablar va sinov usullari (1-o‘zgartirish bilan). «Paragraf» tizimidagi yozuv; to‘liq matn ro‘yxatdan o‘tishni talab qiladi."
+   },
+   "en": {
+    "t": "ST RK 2373-2019 \"Stone mastic polymer asphalt concrete mixtures for roads and airfields and stone mastic polymer asphalt concrete. Specifications\"",
+    "ab": "Technical requirements and test methods for hot stone mastic polymer asphalt concrete mixtures for the upper and lower layers of pavements of roads, airfields and city streets (with Amendment 1). Entry in the Paragraph system; the full text requires registration."
    }
   },
   "fileId": "",
@@ -6353,6 +6525,10 @@
    "uz": {
     "t": "Qozog‘iston: ST RK 2516-2014 MAK-bitumdagi shag‘al-mastikali asfaltbeton",
     "ab": "III–V yo‘l-iqlim zonalarida yo‘l, aerodrom va shahar ko‘chalari qoplamalari uchun MAK-bitumdagi issiq shag‘al-mastikali asfaltbeton aralashmalariga texnik shartlar. «Paragraf» tizimidagi yozuv; to‘liq matn ro‘yxatdan o‘tishni talab qiladi."
+   },
+   "en": {
+    "t": "ST RK 2516-2014 \"Stone mastic asphalt concrete mixtures and stone mastic asphalt concrete on MAK-bitumen. Specifications\"",
+    "ab": "Specifications for hot stone mastic asphalt concrete mixtures on MAK-bitumen for pavements of roads, airfields and city streets in road-climatic zones III–V. Entry in the Paragraph system; the full text requires registration."
    }
   },
   "fileId": "",
@@ -6391,6 +6567,10 @@
    "uz": {
     "t": "Qozog‘iston: “Avtomobil yo‘llari to‘g‘risida”gi qonun (2001, № 245)",
     "ab": "Qozog‘istonda avtomobil yo‘llarini boshqarish, qurish, saqlash va rivojlantirishning huquqiy, tashkiliy va iqtisodiy asoslarini belgilovchi qonun (amaldagi tahriri o‘zgartirishlar bilan): yo‘llar tasnifi, yo‘l bo‘yi yerlari, pullik yo‘llar va yo‘l organlari vakolatlari. Havola rasmiy Adilet bazasidagi matnning nusxasini beruvchi zakon.uchet.kz sahifasiga olib boradi."
+   },
+   "en": {
+    "t": "Law of the Republic of Kazakhstan No. 245 of 17 July 2001 \"On Highways\"",
+    "ab": "Law establishing the legal, organisational and economic foundations for the management, construction, maintenance and development of highways in Kazakhstan (current version with amendments): road classification, roadside lands, toll roads and the powers of road authorities. The link leads to a zakon.uchet.kz page providing a copy of the text from the official Adilet database."
    }
   },
   "fileId": "",
@@ -39677,6 +39857,10 @@
    "uz": {
     "t": "Scopus ma’lumotlar bazasi qamrovi bo‘yicha qo‘llanma (2026-yil mart tahriri)",
     "ab": "Elsevier’ning rasmiy qo‘llanmasi: Scopus nimani qamrab olishi, jurnallar qanday tanlanishi, qayta baholanishi va bazadan chiqarilishi tushuntiriladi. Asosiy raqamlar: 31 570 faol manba, 29 905 faol jurnal (8 905 tasi ochiq kirishli), 13,2 mln konferensiya maqolasi, 3,1 mln preprint, 105 mln yozuv; yangi qabul qilingan jurnal tanlangan yilidan 4 yil oldingi sonlaridan indekslanadi. 2026-yilgi tahrirda Scopus AI bo‘limi va jurnallarni qayta baholash siyosati kengaytirilgan. OAK talablariga ko‘ra Scopus’dagi jurnallarda chop etishga intilayotgan yo‘l sohasi tadqiqotchilari uchun jurnal tanlashda va «yirtqich» jurnallardan saqlanishda zarur manba."
+   },
+   "ru": {
+    "t": "Руководство по охвату содержания базы данных Scopus (редакция марта 2026 года)",
+    "ab": "Официальное руководство Elsevier: объясняется, что охватывает Scopus, как отбираются, переоцениваются и исключаются из базы журналы. Основные цифры: 31 570 активных источников, 29 905 активных журналов (8 905 из них открытого доступа), 13,2 млн материалов конференций, 3,1 млн препринтов, 105 млн записей; вновь принятый журнал индексируется с выпусков за 4 года до года отбора. В редакции 2026 года расширены раздел Scopus AI и политика переоценки журналов. Необходимый источник для исследователей дорожной отрасли, стремящихся в соответствии с требованиями ВАК публиковаться в журналах Scopus, при выборе журнала и для избежания «хищнических» журналов."
    }
   },
   "fileId": "",
@@ -39714,6 +39898,10 @@
    "uz": {
     "t": "Scopus manbalar ro‘yxati (2026-yil oktyabr) — indekslanayotgan va chiqarilgan jurnallar",
     "ab": "Elsevier’ning bepul Excel ro‘yxati: Scopus’da indekslanadigan barcha jurnallar, ISSN, nashriyot, qamrov yillari va ASJC fan kodlari, shuningdek bazadan chiqarilgan (discontinued) jurnallar ro‘yxati. Havola rasmiy sahifaga olib boradi, fayl u yerdan yuklanadi. Maqola yuborishdan oldin jurnal haqiqatan Scopus’da ekanini va chiqarilmaganini tekshirish uchun ishlatiladi; «Civil and Structural Engineering» (2205), «Transportation» (3313) kabi kodlar bo‘yicha yo‘l sohasi jurnallarini saralash mumkin."
+   },
+   "ru": {
+    "t": "Список источников Scopus (октябрь 2026 года) — индексируемые и исключённые журналы",
+    "ab": "Бесплатный список Elsevier в формате Excel: все журналы, индексируемые в Scopus, ISSN, издатель, годы охвата и коды предметных областей ASJC, а также список журналов, исключённых из базы (discontinued). Ссылка ведёт на официальную страницу, файл загружается оттуда. Используется перед подачей статьи, чтобы проверить, что журнал действительно входит в Scopus и не исключён; журналы дорожной отрасли можно отбирать по кодам, например «Civil and Structural Engineering» (2205), «Transportation» (3313)."
    }
   },
   "fileId": "",
@@ -39751,6 +39939,10 @@
    "uz": {
     "t": "Clarivate Journal Citation Reports 2026 ni e’lon qildi",
     "ab": "2026-yil 17-iyundagi rasmiy xabar: JCR 2026 (2025-yil ma’lumotlari) 254 fan toifasidagi 22 643 jurnal uchun ko‘rsatkichlarni beradi; 521 ta jurnal ilk bor impakt-faktor oldi, ularning 58% AQSh va G‘arbiy Yevropadan tashqarida. Ochiq kirishli jurnallar soni 6 703 taga yetdi; joriy ko‘rsatkichi hali hisoblanmagan jurnallar uchun «Forthcoming» belgisi joriy etildi. To‘liq JCR bazasi pullik — havola rasmiy sahifaga olib boradi. Web of Science’dagi yo‘l va transport jurnallarining nufuzini baholashda tadqiqotchilar uchun asosiy mezon."
+   },
+   "ru": {
+    "t": "Clarivate опубликовала Journal Citation Reports 2026",
+    "ab": "Официальное сообщение от 17 июня 2026 года: JCR 2026 (данные 2025 года) приводит показатели для 22 643 журналов в 254 предметных категориях; 521 журнал впервые получил импакт-фактор, 58% из них — за пределами США и Западной Европы. Число журналов открытого доступа достигло 6 703; для журналов, текущий показатель которых ещё не рассчитан, введена отметка «Forthcoming». Полная база JCR платная — ссылка ведёт на официальную страницу. Основной критерий для исследователей при оценке престижа дорожных и транспортных журналов в Web of Science."
    }
   },
   "fileId": "",
@@ -39794,6 +39986,10 @@
    "uz": {
     "t": "Markaziy Osiyoda yo‘l qurilishi uchun ekologik barqaror va iqlimga moslashtirilgan bitum-kompozit materiallar",
     "ab": "Qozog‘iston va Rossiya olimlarining sharh maqolasi (Infrastructures, 2025, ochiq kirish): Markaziy Osiyoning keskin kontinental iqlimi — issiqlik charchashi, quyosh nuridan oksidlanish, muzlash-erish va shamol eroziyasi bitum va asfaltga qanday ta’sir qilishi tahlil qilingan. DSR, MSCR, BBR, LAS sinovlari hamda polimer, nano va biopolimer modifikatorlar baholangan; mintaqaga xos material loyihalash, birlashtirilgan tezlashtirilgan qarish sinovlari (RTFOT, PAV, UV, muzlash-erish) va G*, Jnr, BBR m-qiymatiga asoslangan «iqlimiy reologik profil» tavsiya etiladi. O‘zbekiston iqlimi uchun bitum markasini tanlash va modifikator qo‘llashda bevosita foydali."
+   },
+   "ru": {
+    "t": "Экологически устойчивые и адаптированные к климату битумно-композитные материалы для дорожного строительства в Центральной Азии",
+    "ab": "Обзорная статья учёных из Казахстана и России (Infrastructures, 2025, открытый доступ): проанализировано, как резко континентальный климат Центральной Азии — тепловая усталость, окисление солнечным излучением, замораживание-оттаивание и ветровая эрозия — влияет на битум и асфальтобетон. Оценены испытания DSR, MSCR, BBR, LAS, а также полимерные, нано- и биополимерные модификаторы; рекомендуются проектирование материалов с учётом региона, комбинированные ускоренные испытания на старение (RTFOT, PAV, UV, замораживание-оттаивание) и «климатический реологический профиль» на основе G*, Jnr и m-значения BBR. Непосредственно полезно для выбора марки битума и применения модификаторов в климате Узбекистана."
    }
   },
   "fileId": "",
@@ -39833,6 +40029,10 @@
    "uz": {
     "t": "Yo‘l qurilishida samaradorlik va barqarorlikni oshirish: so‘nggi innovatsiyalar va muammolarning bibliometrik sharhi",
     "ab": "Vengriya va Toshkent davlat agrar universiteti olimlarining sharhi (Applied Sciences, 2026, ochiq kirish): Web of Science va Scopus bazalaridan 2 097 ta yozuv saralanib, 519 ta hujjat asosida yo‘l qurilishida avtomatlashtirish, raqamlashtirish va barqaror materiallar bo‘yicha jahon tadqiqot yo‘nalishlari xaritasi tuzilgan. Yangi materiallarni standart sinash, kichik pudratchilar va rivojlanayotgan mamlakatlar uchun arzon raqamli vositalar, hayot tsikli va aylanma iqtisodiyot baholashi tavsiya etiladi. Scopus/WoS’dagi yo‘l sohasi adabiyotiga umumiy kirish sifatida O‘zbekiston tadqiqotchilari uchun qulay."
+   },
+   "ru": {
+    "t": "Повышение эффективности и устойчивости в дорожном строительстве: библиометрический обзор последних инноваций и проблем",
+    "ab": "Обзор учёных из Венгрии и Ташкентского государственного аграрного университета (Applied Sciences, 2026, открытый доступ): из баз Web of Science и Scopus отобрано 2 097 записей, и на основе 519 документов составлена карта мировых направлений исследований по автоматизации, цифровизации и устойчивым материалам в дорожном строительстве. Рекомендуются стандартные испытания новых материалов, недорогие цифровые инструменты для небольших подрядчиков и развивающихся стран, оценка жизненного цикла и циркулярной экономики. Удобен для исследователей Узбекистана как общее введение в литературу дорожной отрасли в Scopus/WoS."
    }
   },
   "fileId": "",
@@ -39877,6 +40077,10 @@
    "uz": {
     "t": "Barqaror yo‘l to‘shamasi qurilishi sari: material pasporti tizimi",
     "ab": "RMIT universiteti va Avstraliya Milliy transport tadqiqot tashkiloti (NTRO) maqolasi (Buildings, 2025, ochiq kirish): yo‘l to‘shamasidagi har bir material haqidagi ma’lumotni — tarkibi, qatlami, holati — saqlovchi «material pasporti» tizimi taklif qilingan; 91 manba asosida atributlar mahsulot, qatlam va material darajasidagi oltita sohaga ajratilgan. Bu yondashuv eski asfalt va materiallarni qayta ishlatishni rejalashtirishga yordam beradi — O‘zbekistonda raqamli yo‘l pasporti va aktivlarni boshqarish tizimlarini rivojlantirishda namuna bo‘ladi."
+   },
+   "ru": {
+    "t": "К устойчивому строительству дорожных одежд: система паспорта материалов",
+    "ab": "Статья Университета RMIT и Национальной организации транспортных исследований Австралии (NTRO) (Buildings, 2025, открытый доступ): предложена система «паспорта материалов», хранящая сведения о каждом материале дорожной одежды — составе, слое, состоянии; на основе 91 источника атрибуты разделены на шесть областей уровня изделия, слоя и материала. Этот подход помогает планировать повторное использование старого асфальта и материалов — пример для развития цифрового паспорта дорог и систем управления активами в Узбекистане."
    }
   },
   "fileId": "",
@@ -39916,6 +40120,10 @@
    "uz": {
     "t": "Asfalt materiallarining o‘z-o‘zini tiklashi – 1-qism: mexanizmlar, ta’sir etuvchi omillar va baholash usullari",
     "ab": "Portugaliya (Minho universiteti) olimlarining sharhi, Journal of Road Engineering (2026): asfaltdagi mikro-yoriqlar dam olish davrlarida kapillyar oqim, molekulyar diffuziya va qovushqoq-elastik tiklanish orqali qanday «bitishi», bunga bitum kimyosi, qarish, havo bo‘shliqlari, harorat va transport yuklamasi qanday ta’sir qilishi tahlil qilingan. Reologik, charchash, sinish, KT va akustik emissiya sinovlari ko‘rib chiqilgan. Issiq iqlimda asfaltning xizmat muddatini uzaytirish strategiyalarini tushunish uchun nazariy asos."
+   },
+   "ru": {
+    "t": "Самовосстановление асфальтовых материалов – часть 1: механизмы, влияющие факторы и методы оценки",
+    "ab": "Обзор учёных из Португалии (Университет Минью), Journal of Road Engineering (2026): проанализировано, как микротрещины в асфальте «залечиваются» в периоды отдыха за счёт капиллярного течения, молекулярной диффузии и вязкоупругого восстановления, и как на это влияют химия битума, старение, воздушные пустоты, температура и транспортная нагрузка. Рассмотрены реологические испытания, испытания на усталость, разрушение, КТ и акустическую эмиссию. Теоретическая основа для понимания стратегий продления срока службы асфальта в жарком климате."
    }
   },
   "fileId": "",
@@ -39955,6 +40163,10 @@
    "uz": {
     "t": "Asfalt materiallarining o‘z-o‘zini tiklashi – 2-qism: kuchaytirish strategiyalari, dala tajribalari va barqarorlik bahosi",
     "ab": "Sharhning ikkinchi qismi (Journal of Road Engineering, 2026): asfaltni o‘z-o‘zini tiklashini kuchaytiruvchi usullar — elektromagnit va mikroto‘lqinli induksion qizdirish, kapsulalangan rejuvenatorlar, o‘tkazuvchan qo‘shimchalar — laboratoriya, tajriba uchastkalari va dala sinovlari natijalari bilan ko‘rib chiqilgan. Hayot tsikli (LCA/LCCA) baholari tahlil qilinib, yagona baholash tizimi yo‘qligi qayd etilgan. Ta’mirlararo muddatni uzaytiruvchi innovatsion texnologiyalarni O‘zbekistonda sinash uchun yo‘l-yo‘riq."
+   },
+   "ru": {
+    "t": "Самовосстановление асфальтовых материалов – часть 2: стратегии усиления, натурные применения и оценка устойчивости",
+    "ab": "Вторая часть обзора (Journal of Road Engineering, 2026): методы усиления самовосстановления асфальта — электромагнитный и микроволновый индукционный нагрев, капсулированные омолаживающие добавки, проводящие добавки — рассмотрены по результатам лабораторных исследований, опытных участков и натурных испытаний. Проанализированы оценки жизненного цикла (LCA/LCCA) и отмечено отсутствие единой системы оценки. Руководство для испытания в Узбекистане инновационных технологий, продлевающих межремонтный срок."
    }
   },
   "fileId": "",
@@ -39994,6 +40206,10 @@
    "uz": {
     "t": "Turkiyada yo‘llarni saqlash va ta’mirlash xarajatlarini gibrid modellash yordamida prognozlash",
     "ab": "Baltic Journal of Road and Bridge Engineering (2026, ochiq kirish) maqolasi: Turkiyaning 2004–2022-yillardagi 21 ta ko‘rsatkichi asosida 10 ta o‘zgaruvchi tanlash usuli va 5 ta model birlashtirilib, 50 ta gibrid variant sinalgan. Eng yaxshi natijani ridge-regressiya + sun’iy neyron tarmoq modeli bergan (yuk tashish hajmi, bitum va tuz sarfi, eng kam ish haqi; R² 0,985, MAPE 1,36%). O‘zbekistonda yo‘l ta’miri byudjetini ilmiy asosda rejalashtirish uchun tayyor metodika namunasi."
+   },
+   "ru": {
+    "t": "Прогнозирование затрат на содержание и ремонт дорог в Турции с помощью гибридного моделирования",
+    "ab": "Статья в Baltic Journal of Road and Bridge Engineering (2026, открытый доступ): на основе 21 показателя Турции за 2004–2022 годы, объединив 10 методов отбора переменных и 5 моделей, испытано 50 гибридных вариантов. Наилучший результат дала модель гребневой регрессии + искусственной нейронной сети (объём грузоперевозок, расход битума и соли, минимальная заработная плата; R² 0,985, MAPE 1,36%). Готовый пример методики научно обоснованного планирования бюджета ремонта дорог в Узбекистане."
    }
   },
   "fileId": "",
@@ -40032,6 +40248,10 @@
    "uz": {
     "t": "Yashilroq va chidamli transport infratuzilmasi: O‘zbekistonda yo‘l loyihalashda sun’iy intellekt va raqamli egizaklar",
     "ab": "Osiyo taraqqiyot bankining 2023-yil sentyabrdagi amaliy tadqiqoti: A380 avtomagistralining 25 km qismini (673–698 km) rekonstruksiya qilishda sun’iy intellekt asosidagi loyihalash va raqamli egizak (ORIS platformasi) qo‘llangan. Bazaviy qattiq qoplama varianti ~909 ming t material, 39,8 ming t CO2 ekvivalenti, 86,2 mln litr suv va 30,06 mln dollar talab qiladi; qayta ishlangan materiallar varianti ~3,2 mln dollar tejaydi va 165 ming t materialni qayta ishlatadi. O‘zbekiston yo‘llarida «yashil» va raqamli loyihalashning bevosita mahalliy namunasi."
+   },
+   "ru": {
+    "t": "Более экологичная и устойчивая транспортная инфраструктура: искусственный интеллект и цифровые двойники в проектировании дорог в Узбекистане",
+    "ab": "Прикладное исследование Азиатского банка развития (сентябрь 2023 года): при реконструкции 25-километрового участка автомагистрали A380 (673–698 км) применены проектирование на основе искусственного интеллекта и цифровой двойник (платформа ORIS). Базовый вариант с жёстким покрытием требует ~909 тыс. т материалов, 39,8 тыс. т CO2-эквивалента, 86,2 млн литров воды и 30,06 млн долларов; вариант с переработанными материалами экономит ~3,2 млн долларов и повторно использует 165 тыс. т материалов. Непосредственный местный пример «зелёного» и цифрового проектирования на дорогах Узбекистана."
    }
   },
   "fileId": "",
@@ -40069,6 +40289,10 @@
    "uz": {
     "t": "Uchquduq – Qozog‘iston chegarasi avtomagistralining barqaror aktiv bahosi (SAVi), O‘zbekiston",
     "ab": "Xalqaro barqaror rivojlanish instituti (IISD) Transport vazirligi bilan birga tayyorlagan baho (2023-yil noyabr): Navoiy viloyati va Qoraqalpog‘iston orqali Qozog‘iston chegarasigacha bo‘lgan yo‘lga 6 278 mlrd so‘m (599 mln dollar) investitsiya baholangan. An’anaviy xarajat-foyda nisbati atigi 0,18 bo‘lsa-da, yo‘l-transport hodisalari, vaqt tejash, emissiya kabi tashqi samaralar hisobga olinganda sof foyda 230–567 mln dollar, barqaror foyda/xarajat nisbati 1,38–1,95 ni tashkil etadi. O‘zbekiston yo‘l loyihalarini iqtisodiy asoslashda zamonaviy metodika namunasi."
+   },
+   "ru": {
+    "t": "Оценка устойчивой стоимости актива (SAVi) автомагистрали Учкудук — граница Казахстана, Узбекистан",
+    "ab": "Оценка, подготовленная Международным институтом устойчивого развития (IISD) совместно с Министерством транспорта (ноябрь 2023 года): оценены инвестиции в размере 6 278 млрд сумов (599 млн долларов) в дорогу через Навоийскую область и Каракалпакстан до границы Казахстана. Хотя традиционное соотношение затрат и выгод составляет всего 0,18, с учётом внешних эффектов — дорожно-транспортных происшествий, экономии времени, выбросов — чистая выгода составляет 230–567 млн долларов, а устойчивое соотношение выгод/затрат — 1,38–1,95. Пример современной методики экономического обоснования дорожных проектов Узбекистана."
    }
   },
   "fileId": "",
@@ -40112,6 +40336,10 @@
    "uz": {
     "t": "Harakatdagi transportni simsiz zaryadlovchi yo‘l sinov uchastkasi: qabul qilgich, avtomobil va yo‘l tizimlari",
     "ab": "Purdue universiteti va Indiana shtati yo‘l departamentining yakuniy hisoboti (2026): AQShda birinchi marta avtomagistral (US 52/US 231) qoplamasi ostiga 6 sm chuqurlikda 85 ta g‘altak joylashtirilib, harakatlanayotgan og‘ir elektr yuk avtomobili 105 km/soat tezlikda 50–190 kVt quvvat bilan simsiz zaryadlangan, FIK ~85%. Magnit maydon inson uchun xavfsiz chegaradan ancha past, g‘ildirakning yo‘ldan chetga siljishiga chidamlilik yuqori. «Elektr yo‘l» texnologiyasi — kelajakda yuk tashish yo‘laklari (masalan, xalqaro tranzit yo‘llari) uchun yangi yo‘nalish, uni bilish O‘zbekiston yo‘l mutaxassislari uchun foydali."
+   },
+   "ru": {
+    "t": "Опытный участок дороги для беспроводной зарядки транспорта в движении: системы приёмника, автомобиля и дороги",
+    "ab": "Итоговый отчёт Университета Пердью и Департамента транспорта штата Индиана (2026): впервые в США под покрытием автомагистрали (US 52/US 231) на глубине 6 см размещены 85 катушек, и движущийся тяжёлый электрический грузовик на скорости 105 км/ч заряжался беспроводным способом мощностью 50–190 кВт, КПД ~85%. Магнитное поле значительно ниже безопасного для человека предела, устойчивость к боковому смещению колеса от оси высокая. Технология «электрической дороги» — новое направление для будущих грузовых коридоров (например, международных транзитных дорог), знание о ней полезно специалистам дорожной отрасли Узбекистана."
    }
   },
   "fileId": "",
@@ -40151,6 +40379,10 @@
    "uz": {
     "t": "Shahar issiqlik orolini kamaytirish uchun issiqlik o‘tkazuvchan yig‘ma beton qoplama",
     "ab": "Texas universiteti (San-Antonio) hisoboti (2025-yil dekabr): betonga mikrokapsulalangan fazaviy o‘tish materiali (PCM) qo‘shib, kunduzi issiqlikni yutib, qoplama sirtining eng yuqori haroratini pasaytirish sinalgan. PCM ko‘paygan sari mustahkamlik kamaygan, lekin o‘rtacha miqdorda piyodalar yo‘lagi uchun yetarli; tajriba uchastkasida ~2,5% PCM va oqish (yuqori albedoli) sirt eng barqaror sovutishni bergan. Yozda +45 °C gacha qiziydigan O‘zbekiston shaharlari uchun yangi va dolzarb yo‘nalish."
+   },
+   "ru": {
+    "t": "Теплопроводное сборное бетонное покрытие для снижения городского острова тепла",
+    "ab": "Отчёт Техасского университета (Сан-Антонио) (декабрь 2025 года): испытано добавление в бетон микрокапсулированного материала с фазовым переходом (PCM), поглощающего тепло днём и снижающего максимальную температуру поверхности покрытия. С увеличением содержания PCM прочность снижалась, но при среднем количестве достаточна для пешеходных дорожек; на опытном участке наиболее стабильное охлаждение дали ~2,5% PCM и светлая поверхность (с высоким альбедо). Новое и актуальное направление для городов Узбекистана, нагревающихся летом до +45 °C."
    }
   },
   "fileId": "",
@@ -40191,6 +40423,10 @@
    "uz": {
     "t": "Sovuq qoplamani shahar issiqligini kamaytirish chorasi sifatida baholashning davomi",
     "ab": "San-Antonio shahri uchun tayyorlangan hisobot (2025-yil may): 2024-yil yozida beshta ko‘chada uchta oqish (sovuq) asfalt qoplamasi oddiy asfalt bilan solishtirilgan. SolarPave tushdan keyin sirtni o‘rtacha ~5 °C ga sovitgan (albedo 0,29), CoolSeal yangi asfaltga nisbatan 5,5 °C dan ortiq farq bergan; ammo havo harorati deyarli o‘zgarmagan. Toshkent va boshqa shaharlarda bunday qoplamalarni joriy etishdan oldin real samarasini to‘g‘ri baholash uchun muhim dala tajribasi."
+   },
+   "ru": {
+    "t": "Продолжение оценки «холодного» покрытия как меры снижения городской жары",
+    "ab": "Отчёт, подготовленный для города Сан-Антонио (май 2025 года): летом 2024 года на пяти улицах три светлых («холодных») асфальтовых покрытия сравнивались с обычным асфальтом. SolarPave после полудня охлаждал поверхность в среднем на ~5 °C (альбедо 0,29), CoolSeal дал разницу более 5,5 °C по сравнению с новым асфальтом; однако температура воздуха почти не изменилась. Важный натурный опыт для правильной оценки реального эффекта до внедрения таких покрытий в Ташкенте и других городах."
    }
   },
   "fileId": "",
@@ -40233,6 +40469,10 @@
    "uz": {
     "t": "Qoplama texnologiyalari orqali shahar barqarorligi: sovuq qoplamalar yordamida shahar issiqlik orollarini kamaytirish",
     "ab": "Eron va Vengriya olimlarining 400 dan ortiq maqolaga asoslangan sharhi (Buildings, 2025, ochiq kirish): sovuq qoplamalar uch turga ajratilgan — nur qaytaruvchi, suv bug‘latuvchi (o‘tkazuvchan, nam saqlovchi) va issiqlik to‘plovchi. Sirt haroratini pasaytirish mos ravishda 5–20 °C, 5–35 °C va 3–5 °C ni tashkil etadi. Issiq quruq iqlimli O‘zbekiston shaharlarida ko‘cha qoplamalarini tanlashda foydali qiyosiy ma’lumot."
+   },
+   "ru": {
+    "t": "Устойчивость городов за счёт технологий дорожных покрытий: снижение городских островов тепла с помощью «холодных» покрытий",
+    "ab": "Обзор учёных из Ирана и Венгрии на основе более чем 400 статей (Buildings, 2025, открытый доступ): «холодные» покрытия разделены на три типа — отражающие, испаряющие воду (проницаемые, влагоудерживающие) и теплоаккумулирующие. Снижение температуры поверхности составляет соответственно 5–20 °C, 5–35 °C и 3–5 °C. Полезные сравнительные данные для выбора покрытий улиц в городах Узбекистана с жарким сухим климатом."
    }
   },
   "fileId": "",
@@ -40273,6 +40513,10 @@
    "uz": {
     "t": "Ko‘prik plitalarini qoplash va konstruktiv ta’mirlash uchun o‘ta yuqori mustahkam beton (UHPC)",
     "ab": "Nebraska universiteti va shtat yo‘l departamentining yakuniy hisoboti (2026): mahalliy materiallardan patentsiz, qiyalikda oqib ketmaydigan (tiksotrop) UHPC tarkibi ishlab chiqilgan. Oltita to‘liq o‘lchamli plita sinovida uchala sirt tayyorlash usuli yetarli yopishishni bergan, UHPC qatlam manfiy moment bo‘yicha yuk ko‘tarish qobiliyatini sezilarli oshirgan; 2% va 3% po‘lat tolali tarkiblar oddiy texnika bilan yotqiziladi. O‘zbekistondagi eskirgan ko‘prik plitalarini yupqa va uzoq xizmat qiluvchi qatlam bilan ta’mirlash uchun istiqbolli texnologiya."
+   },
+   "ru": {
+    "t": "Сверхвысокопрочный бетон (UHPC) для покрытия плит проезжей части мостов и конструктивного ремонта плит",
+    "ab": "Итоговый отчёт Университета Небраски и департамента дорог штата (2026): разработан непатентованный, не стекающий на уклонах (тиксотропный) состав UHPC из местных материалов. В испытаниях шести полноразмерных плит все три способа подготовки поверхности обеспечили достаточное сцепление, слой UHPC значительно повысил несущую способность по отрицательному моменту; составы с 2% и 3% стальной фибры укладываются обычной техникой. Перспективная технология ремонта изношенных плит проезжей части мостов в Узбекистане тонким и долговечным слоем."
    }
   },
   "fileId": "",
@@ -40313,6 +40557,10 @@
    "uz": {
     "t": "UHPC qoplamalarni dastlabki joriy etish tajribasi (FHWA texnik eslatmasi)",
     "ab": "AQSh Federal avtomobil yo‘llari ma’muriyatining amaliy qo‘llanmasi (2024-yil dekabr): AQShdagi 30 dan ortiq ko‘prikda UHPC qoplama qo‘llash tajribasi umumlashtirilgan. Tavsiyalar: avval to‘liq kenglikda sinov uchastkasi, qatlam qalinligi 25 mm dan ortiq (yoki tola uzunligining 1,5 baravari), armaturagacha kamida 16 mm, sirt notekisligi kamida 6 mm; 2% tola hajmi muvaffaqiyatli ishlatilmoqda. O‘zbekistonda ko‘prik ta’mirida UHPC ni sinab ko‘rmoqchi bo‘lgan loyihachi va pudratchilar uchun tayyor amaliy yo‘riqnoma."
+   },
+   "ru": {
+    "t": "Опыт первых внедрений покрытий из UHPC (техническая записка FHWA)",
+    "ab": "Практическое руководство Федеральной администрации автомобильных дорог США (декабрь 2024 года): обобщён опыт применения покрытий из UHPC на более чем 30 мостах в США. Рекомендации: сначала опытный участок на всю ширину, толщина слоя более 25 мм (или 1,5 длины фибры), до арматуры не менее 16 мм, шероховатость поверхности не менее 6 мм; успешно используется 2% объёма фибры. Готовое практическое руководство для проектировщиков и подрядчиков, желающих опробовать UHPC при ремонте мостов в Узбекистане."
    }
   },
   "fileId": "",
@@ -40353,6 +40601,10 @@
    "uz": {
     "t": "Avtomagistral qoplamasi nuqsonlarini avtomatik aniqlash va tanib olish algoritmlari sharhi",
     "ab": "Xitoy olimlarining sharhi (Applied Sciences, 2025, ochiq kirish): yo‘l qoplamasi nuqsonlarini aniqlash qo‘lda ko‘rikdan sun’iy intellekt (chuqur o‘rganish) asosidagi avtomatik tizimlargacha qanday rivojlangani tahlil qilingan. To‘rt qatorli yo‘lning 1 km ini qo‘lda tekshirish 3–4 soat oladi; YOLOv5s tez, Faster R-CNN aniqroq ekani solishtirilgan. Kelajak yo‘nalishlari: ko‘p sensorli ma’lumotlar, o‘z-o‘zini o‘rgatish, kamera yonida ishlovchi yengil modellar. O‘zbekistonda yo‘l diagnostikasini raqamlashtirish uchun asosiy manba."
+   },
+   "ru": {
+    "t": "Обзор алгоритмов автоматического обнаружения и распознавания дефектов покрытия автомагистралей",
+    "ab": "Обзор китайских учёных (Applied Sciences, 2025, открытый доступ): проанализировано, как обнаружение дефектов дорожного покрытия развивалось от визуального осмотра до автоматических систем на основе искусственного интеллекта (глубокого обучения). Ручное обследование 1 км четырёхполосной дороги занимает 3–4 часа; сопоставлено, что YOLOv5s работает быстро, а Faster R-CNN — точнее. Направления на будущее: многосенсорные данные, самообучение, лёгкие модели, работающие рядом с камерой. Основной источник для цифровизации диагностики дорог в Узбекистане."
    }
   },
   "fileId": "",
@@ -40392,6 +40644,10 @@
    "uz": {
     "t": "Barqaror yo‘l infratuzilmasi uchun plastik chiqindilar bilan modifikatsiyalangan asfalt: keng qamrovli sharh",
     "ab": "Xitoy va BAA olimlarining sharhi (Sustainability, 2025, ochiq kirish): 42 ta tajriba tadqiqoti asosida plastik chiqindilarni asfaltga «ho‘l» va «quruq» usulda qo‘shish tahlil qilingan. Hayot tsikli bo‘yicha uglerod chiqindisi 20–35% kam, xarajat 10–12% tejaladi; LDPE va PP izga chidamlilikni 25–35%, charchashga chidamlilikni 20–30% oshiradi. Mikroplastik ajralishi va sifat barqarorligi hal qilinmagan muammo sifatida ko‘rsatilgan. O‘zbekistonda maishiy plastik chiqindilarni yo‘l qurilishida ishlatish g‘oyasini baholash uchun muhim."
+   },
+   "ru": {
+    "t": "Асфальтобетон, модифицированный пластиковыми отходами, для устойчивой дорожной инфраструктуры: обширный обзор",
+    "ab": "Обзор учёных из Китая и ОАЭ (Sustainability, 2025, открытый доступ): на основе 42 экспериментальных исследований проанализировано введение пластиковых отходов в асфальтобетон «мокрым» и «сухим» способами. Выбросы углерода за жизненный цикл ниже на 20–35%, экономия затрат — 10–12%; LDPE и PP повышают сопротивление колееобразованию на 25–35%, сопротивление усталости — на 20–30%. Выделение микропластика и стабильность качества указаны как нерешённые проблемы. Важно для оценки идеи использования бытовых пластиковых отходов в дорожном строительстве в Узбекистане."
    }
   },
   "fileId": "",
@@ -40434,6 +40690,10 @@
    "uz": {
     "t": "Asfalt aralashmalarida qayta ishlangan plastiklar: mexanik xossalar, ekologik ta’sir va amaliy qo‘llashning tizimli sharhi",
     "ab": "Meksika olimlarining tizimli sharhi (Applied Sciences, 2025, ochiq kirish): 39 ta tadqiqot asosida PET, LDPE, PP plastiklarini issiq va iliq asfaltga quruq, ho‘l va piroliz usullarida qo‘shish solishtirilgan. Ular qattiqlik, izga va charchashga chidamlilikni oshirishi mumkin; quruq usulda PET uchun maqbul miqdor ~0,5%, 2% dan oshsa elastiklik moduli pasayishi mumkin. Plastikli asfaltga oid tajriba uchastkalari rejalashtirishda aniq dozalash bo‘yicha qo‘llanma vazifasini o‘taydi."
+   },
+   "ru": {
+    "t": "Переработанные пластики в асфальтобетонных смесях: систематический обзор механических свойств, воздействия на окружающую среду и практического применения",
+    "ab": "Систематический обзор мексиканских учёных (Applied Sciences, 2025, открытый доступ): на основе 39 исследований сопоставлено введение пластиков PET, LDPE, PP в горячие и тёплые асфальтобетонные смеси сухим, мокрым и пиролизным способами. Они могут повышать жёсткость, сопротивление колееобразованию и усталости; при сухом способе оптимальная дозировка PET составляет ~0,5%, при превышении 2% модуль упругости может снижаться. Служит руководством по точному дозированию при планировании опытных участков с асфальтобетоном с добавкой пластика."
    }
   },
   "fileId": "",
@@ -40472,6 +40732,10 @@
    "uz": {
     "t": "Asfalt va sement-beton qoplama aralashmalarida qayta ishlangan plastiklarni sinash (tadqiqot xulosasi)",
     "ab": "Minnesota shtati yo‘l departamentining tadqiqot xulosasi (2025-yil iyun): granulalangan plastik chiqindi bitum, asfalt va betonda sinalgan. Bitum massasining 1,5% miqdorida plastik asfaltning yoriqqa chidamliligini pasaytirgan va bitumdan ajralib chiqqan; betonda to‘ldiruvchining 20% ini almashtirish qorishma harakatchanligini ~50% kamaytirgan, plastik tolalar esa mustahkamlikni oshirgan. Plastikli yo‘llar g‘oyasining salbiy tomonlarini ham ochiq ko‘rsatgani uchun O‘zbekistonda shoshilinch qarorlardan saqlanishda muhim."
+   },
+   "ru": {
+    "t": "Испытание переработанных пластиков в смесях для асфальтобетонных и цементобетонных покрытий (резюме исследования)",
+    "ab": "Резюме исследования Департамента транспорта штата Миннесота (июнь 2025 года): гранулированные пластиковые отходы испытаны в битуме, асфальтобетоне и бетоне. Пластик в количестве 1,5% от массы битума снизил трещиностойкость асфальтобетона и отделялся от битума; в бетоне замена 20% заполнителя уменьшила подвижность смеси на ~50%, а пластиковые волокна повысили прочность. Поскольку исследование открыто показывает и отрицательные стороны идеи «пластиковых дорог», оно важно для того, чтобы избегать поспешных решений в Узбекистане."
    }
   },
   "fileId": "",
@@ -40510,6 +40774,10 @@
    "uz": {
     "t": "Muhandislik frontlari 2025 (Clarivate va Xitoy muhandislik akademiyasi)",
     "ab": "Clarivate va Xitoy muhandislik akademiyasining 2026-yil 25-martda chiqqan yillik hisoboti: Web of Science’dagi 2019–2024-yillar eng ko‘p iqtibos olgan maqolalar, Derwent patentlari va ~1000 ekspert fikri asosida to‘qqiz muhandislik sohasida 189 ta jahon «muhandislik fronti» (94 ilmiy va 95 texnologik yo‘nalish) aniqlangan. Infratuzilma va shahar tizimlari bo‘yicha asosiy yo‘nalishlar — raqamli egizaklar, sun’iy intellekt yordamida konstruksiya ishlashini prognozlash va iqlimga chidamli infratuzilma. Hisobot rasmiy sahifada shakl to‘ldirilgach bepul yuklanadi. O‘zbekiston yo‘l sohasi olimlari dissertatsiya va loyiha mavzularini jahon tendensiyalariga moslab tanlashida foydali."
+   },
+   "ru": {
+    "t": "Инженерные фронты 2025 (Clarivate и Китайская инженерная академия)",
+    "ab": "Ежегодный доклад Clarivate и Китайской инженерной академии, вышедший 25 марта 2026 года: на основе наиболее цитируемых статей 2019–2024 годов в Web of Science, патентов Derwent и мнений ~1000 экспертов выявлено 189 мировых «инженерных фронтов» (94 научных и 95 технологических направлений) в девяти инженерных областях. Основные направления в области инфраструктуры и городских систем — цифровые двойники, прогнозирование работы конструкций с помощью искусственного интеллекта и климатически устойчивая инфраструктура. Доклад бесплатно загружается на официальной странице после заполнения формы. Полезен учёным дорожной отрасли Узбекистана при выборе тем диссертаций и проектов с учётом мировых тенденций."
    }
   },
   "fileId": "",
@@ -40544,7 +40812,16 @@
   "abs": "Vazirlikning 2024-yil 20-maydagi 01/2-20-son buyrug‘i bilan tasdiqlangan SHNQ 2.07.01-23 aholi punktlari hududini funksional zonalash, turar-joy, sanoat va ijtimoiy zonalarni rejalashtirish, aholi zichligi va istiqbolli hisob-kitoblarga oid talablarni belgilaydi. 8-bob transport va ko‘cha-yo‘l tarmog‘iga (magistral yo‘llar va shahar magistral ko‘chalari) bag‘ishlangan bo‘lib, SHNQ 2.05.02-23 va SHNQ 2.07.06-24 ga havola qiladi. Adliya vazirligida 24.06.2024 da 261-son bilan ro‘yxatga olingan, lex.uz da amaldagi hujjat sifatida (2025–2026 yillardagi o‘zgartirishlar bilan) ko‘rsatilgan.",
   "link": "https://lex.uz/docs/-7024185",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Об утверждении градостроительных норм и правил ШНК 2.07.01-23 «Градостроительство. Планировка и застройка территорий населённых пунктов» (Приказ министра строительства и жилищно-коммунального хозяйства № 01/2-20 от 20.05.2024)",
+    "ab": "ШНК 2.07.01-23, утверждённые приказом министерства № 01/2-20 от 20 мая 2024 года, устанавливают требования к функциональному зонированию территории населённых пунктов, планировке жилых, промышленных и общественных зон, плотности населения и перспективным расчётам. Глава 8 посвящена транспорту и улично-дорожной сети (магистральные дороги и магистральные улицы городов) и ссылается на ШНК 2.05.02-23 и ШНК 2.07.06-24. Зарегистрированы в Министерстве юстиции 24.06.2024 за № 261, на lex.uz указаны как действующий документ (с изменениями 2025–2026 годов)."
+   },
+   "en": {
+    "t": "On approval of urban planning norms and rules ShNQ 2.07.01-23 \"Urban planning: planning and development of settlement territories\" (Order of the Minister of Construction and Housing and Communal Services No. 01/2-20 of 20.05.2024)",
+    "ab": "ShNQ 2.07.01-23, approved by Ministry Order No. 01/2-20 of 20 May 2024, sets requirements for functional zoning of settlement territories, planning of residential, industrial and social zones, population density and long-term projections. Chapter 8 covers transport and the street and road network (arterial roads and urban arterial streets) and refers to ShNQ 2.05.02-23 and ShNQ 2.07.06-24. Registered with the Ministry of Justice on 24.06.2024 under No. 261; shown on lex.uz as a document in force (with 2025–2026 amendments)."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -40576,7 +40853,16 @@
   "abs": "Qaror avtotransport vositalarini jarima maydonchasidan olib chiqish uchun Davlat yo‘l harakati xavfsizligi xizmatiga Yagona interaktiv davlat xizmatlari portali, mobil ilova yoki davlat xizmatlari markazlari orqali elektron murojaat qilish tartibini belgilaydi. Murojaatni ko‘rib chiqish bosqichlari va muddatlari reglamentlashtirilgan; elektron kanal 2026-yil 1-iyundan ishga tushadi. Hujjat 29.04.2026 dan kuchga kirgan va amalda.",
   "link": "https://lex.uz/docs/-8164743",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Об утверждении административного регламента электронного обращения в Службу безопасности дорожного движения по вывозу автомототранспортных средств со штрафной стоянки (Постановление Кабинета Министров № 208 от 28.04.2026)",
+    "ab": "Постановление устанавливает порядок электронного обращения в Государственную службу безопасности дорожного движения для вывоза автотранспортных средств со штрафной стоянки через Единый портал интерактивных государственных услуг, мобильное приложение или центры государственных услуг. Регламентированы этапы и сроки рассмотрения обращения; электронный канал начинает работать с 1 июня 2026 года. Документ вступил в силу с 29.04.2026 и действует."
+   },
+   "en": {
+    "t": "On approval of the administrative regulation for electronic applications to the Road Traffic Safety Service for the release of motor vehicles from impound lots (Cabinet of Ministers Resolution No. 208 of 28.04.2026)",
+    "ab": "The resolution sets out the procedure for applying electronically to the State Road Traffic Safety Service for the release of motor vehicles from an impound lot via the Single Portal of Interactive State Services, a mobile app or public service centres. The stages and time limits for considering applications are regulated; the electronic channel launches on 1 June 2026. The document entered into force on 29.04.2026 and is in effect."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -40608,7 +40894,16 @@
   "abs": "Qaror shahar avtobus transportini rivojlantirishga qaratilgan: yangi katta avtobuslar va elektrobuslar importi uchun 2027-yil oxirigacha utilizatsiya yig‘imi nol qilib belgilangan, 2026-yil 1-sentabrdan yo‘l haqini karta, kontaktsiz usul yoki validator orqali to‘lash majburiyati joriy etilgan. Shuningdek avtomobil transportida yo‘lovchi tashish qoidalariga (shahar chegarasidan 12 km gacha bo‘lgan shaharlararo yo‘nalishlar, haydovchilarning ish vaqti) o‘zgartirishlar kiritilgan. 04.06.2026 dan kuchga kirgan.",
   "link": "https://www.lex.uz/uz/docs/-8244019",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "О дополнительных мерах по дальнейшему совершенствованию системы городского пассажирского транспорта (Постановление Кабинета Министров № 276 от 03.06.2026)",
+    "ab": "Постановление направлено на развитие городского автобусного транспорта: для импорта новых больших автобусов и электробусов до конца 2027 года утилизационный сбор установлен в размере нуля, с 1 сентября 2026 года введена обязательная оплата проезда картой, бесконтактным способом или через валидатор. Также внесены изменения в правила перевозки пассажиров автомобильным транспортом (междугородные маршруты до 12 км от границы города, рабочее время водителей). Вступило в силу с 04.06.2026."
+   },
+   "en": {
+    "t": "On additional measures to further improve the urban passenger transport system (Cabinet of Ministers Resolution No. 276 of 03.06.2026)",
+    "ab": "The resolution is aimed at developing urban bus transport: the recycling fee for imports of new large buses and electric buses is set at zero until the end of 2027, and from 1 September 2026 mandatory fare payment by card, contactless means or validator is introduced. Amendments are also made to the rules for carrying passengers by road transport (intercity routes up to 12 km from the city boundary, drivers' working hours). In force since 04.06.2026."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -40641,7 +40936,16 @@
   "abs": "Avtomobil yo‘llari qo‘mitasining gov.uz sahifasidagi ma’lumotnoma (oxirgi yangilanish 07.10.2025): OTB bilan 29.12.2023 da imzolangan 240 mln AQSh dollari miqdoridagi qarz (25 yil, 5 yil imtiyozli davr, yillik 2%) hisobiga 841 km ichki yo‘llarni sement-beton qoplama bilan qurish loyihasi 2024–2032 yillarda amalga oshiriladi. 2025-yil uchun 55,0 mln dollar o‘zlashtirish rejalashtirilgan, yanvar–sentabrda 42,0 mln dollar o‘zlashtirilgan; Sirdaryo va Jizzax lotlari bo‘yicha pudrat, texnik nazorat va konsalting shartnomalari keltirilgan.",
   "link": "https://gov.uz/oz/uzavtoyul/sections/view/91525",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Информация о реализации проекта «Строительство внутренних дорог с цементобетонным покрытием» при участии Азиатского банка развития",
+    "ab": "Справка на странице Комитета автомобильных дорог на gov.uz (последнее обновление 07.10.2025): за счёт займа АБР в размере 240 млн долларов США, подписанного 29.12.2023 (25 лет, льготный период 5 лет, 2% годовых), в 2024–2032 годах реализуется проект строительства 841 км внутренних дорог с цементобетонным покрытием. На 2025 год запланировано освоение 55,0 млн долларов, в январе–сентябре освоено 42,0 млн долларов; приведены договоры подряда, технического надзора и консалтинга по лотам Сырдарьинской и Джизакской областей."
+   },
+   "en": {
+    "t": "Information on the implementation of the \"Construction of Internal Roads with Cement Concrete Pavement\" project with the participation of the Asian Development Bank",
+    "ab": "Information note on the Committee for Roads page at gov.uz (last updated 07.10.2025): financed by a USD 240 million ADB loan signed on 29.12.2023 (25 years, 5-year grace period, 2% per annum), a project to build 841 km of internal roads with cement concrete pavement is being implemented in 2024–2032. Disbursement of USD 55.0 million is planned for 2025, and USD 42.0 million was disbursed in January–September; contracts for works, technical supervision and consulting for the Syrdarya and Jizzakh lots are listed."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -40674,7 +40978,16 @@
   "abs": "Maqolada SBS, EVA, rezina kukuni va polietilen modifikatorlarining yo‘l bitumining penetratsiyasi, yumshash harorati, elastikligi, qovushqoqligi va eskirishga chidamliligiga ta’siri tahlil qilingan. Mualliflar modifikatsiyalangan bitum issiqqa chidamlilik va charchoq-deformatsiyaga qarshilikni oshirib, iz (koleya) va termik yoriqlarni kamaytirishini ta’kidlaydi. IQRO jurnali, 23(01), 2026; Zenodo’da CC BY 4.0 litsenziyasi bilan ochiq PDF.",
   "link": "https://zenodo.org/records/22171084",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Влияние полимерных модификаторов на улучшение показателей качества дорожных битумов",
+    "ab": "В статье проанализировано влияние модификаторов SBS, EVA, резиновой крошки и полиэтилена на пенетрацию, температуру размягчения, эластичность, вязкость и стойкость к старению дорожного битума. Авторы подчёркивают, что модифицированный битум повышает теплостойкость и сопротивление усталостным деформациям, уменьшая колееобразование и температурные трещины. Журнал IQRO, 23(01), 2026; открытый PDF на Zenodo под лицензией CC BY 4.0."
+   },
+   "en": {
+    "t": "Effect of polymer modifiers on improving the quality indicators of road bitumens",
+    "ab": "The article analyses the effect of SBS, EVA, crumb rubber and polyethylene modifiers on the penetration, softening point, elasticity, viscosity and ageing resistance of road bitumen. The authors emphasise that modified bitumen increases heat resistance and resistance to fatigue deformation, reducing rutting and thermal cracking. IQRO journal, 23(01), 2026; open PDF on Zenodo under a CC BY 4.0 licence."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -40707,7 +41020,12 @@
   "abs": "TDTrU mualliflari asfaltbeton mustahkamligini oshirish uchun Topcel, Viatop 66, aramid tolasi, EkoTop kabi qo‘shimchalarni (aralashma massasining 0,3–0,5%) va bitum massasiga nisbatan 12,5% rezina kukunini laboratoriyada sinab ko‘rgan. Mualliflar xizmat muddati kamida 25–35% oshishini da’vo qiladi, biroq jadval ma’lumotlari bu xulosani to‘liq asoslamaydi. «Экономика и социум» jurnali, 11(114)-2, 2023, 34–37-betlar; CyberLeninka’da CC BY bilan ochiq.",
   "link": "https://cyberleninka.ru/article/n/modern-methods-of-increasing-the-strength-of-asphalt-concrete",
   "intl": false,
-  "tr": {},
+  "tr": {
+   "ru": {
+    "t": "Современные методы повышения прочности асфальтобетона",
+    "ab": "Авторы из ТГТрУ испытали в лаборатории для повышения прочности асфальтобетона добавки Topcel, Viatop 66, арамидное волокно, EkoTop (0,3–0,5% от массы смеси) и резиновую крошку в количестве 12,5% от массы битума. Авторы заявляют об увеличении срока службы не менее чем на 25–35%, однако табличные данные не в полной мере обосновывают этот вывод. Журнал «Экономика и социум», 11(114)-2, 2023, с. 34–37; в открытом доступе на CyberLeninka под лицензией CC BY."
+   }
+  },
   "fileId": "",
   "fileUrl": "",
   "fileName": "",
@@ -40834,6 +41152,10 @@
    "uz": {
     "t": "Qayta ishlangan asfalt qoplamasidan (RAP) yaroqli granulyar yo‘l asosi",
     "ab": "Granada universiteti (Ispaniya) va Costa universiteti (Kolumbiya) mualliflari frezalangan eski asfaltni (RAP) bog‘lovchisiz granulyar asos qatlami sifatida ishlatish mumkinligini laboratoriya sinovlari va to‘liq o‘lchamli sinov qutisida statik va dinamik yuklar ostida tekshirgan. Granulometriyasi uzlukli bo‘lishiga qaramay, RAP oddiy chaqiq toshga nisbatan yuqoriroq yuk ko‘tarish qobiliyatini ko‘rsatgan: elastiklik moduli 30% gacha oshgan, qoldiq deformatsiya taxminan 20% kamaygan; buni mualliflar materialdagi qoldiq bitum bilan izohlaydi. O‘zbekistonda ta’mirlashda frezalanadigan asfalt hajmi katta, chaqiq tosh esa qimmatlashmoqda, shuning uchun RAPni asos qatlamida qo‘llash xarajatni va chiqindini kamaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Пригодное зернистое дорожное основание из переработанного асфальтобетона (RAP)",
+    "ab": "Авторы из Университета Гранады (Испания) и Университета Коста (Колумбия) проверили возможность использования фрезерованного старого асфальтобетона (RAP) в качестве несвязного зернистого слоя основания с помощью лабораторных испытаний и испытаний в полноразмерном лотке при статических и динамических нагрузках. Несмотря на прерывистый зерновой состав, RAP показал более высокую несущую способность по сравнению с обычным щебнем: модуль упругости вырос до 30%, остаточная деформация снизилась примерно на 20%; авторы объясняют это остаточным битумом в материале. В Узбекистане объём фрезеруемого при ремонте асфальтобетона велик, а щебень дорожает, поэтому применение RAP в слое основания может снизить затраты и количество отходов."
    }
   },
   "fileId": "",
@@ -40876,6 +41198,10 @@
    "uz": {
     "t": "Sun’iy intellekt asosida yo‘l qoplamasidagi yoriqlarni real vaqtda aniqlash",
     "ab": "Malayziyaning MARA texnologiya universiteti mualliflari smartfon bilan olingan suratlarda yoriqlarni topish uchun YOLOv5 neyron tarmog‘ini maxsus belgilangan qoplama suratlari to‘plamida o‘qitgan, so‘ng tasvirga ishlov berish (kontrastni oshirish, shovqinni olib tashlash, Otsu chegaralash) orqali yoriq maydonini o‘lchagan. Bo‘ylama yoriqlar uchun 1,1682 m², ko‘ndalang yoriqlar uchun 1,9627 m² maydon aniqlangan; aniqlik foizi keltirilmagan, shuning uchun natijani ehtiyotkorlik bilan baholash kerak. Usul arzon smartfon va ochiq dasturlarga tayanadi, shu sabab O‘zbekistondagi mahalliy yo‘llarni ko‘rikdan o‘tkazishni tezlashtirish va qoplama holati bazasini yig‘ish uchun foydali namuna bo‘la oladi."
+   },
+   "ru": {
+    "t": "Обнаружение трещин в дорожном покрытии в реальном времени на основе искусственного интеллекта",
+    "ab": "Авторы из Технологического университета MARA (Малайзия) обучили нейронную сеть YOLOv5 на специально размеченном наборе снимков покрытия для поиска трещин на фотографиях, сделанных смартфоном, а затем измерили площадь трещин с помощью обработки изображений (повышение контраста, удаление шума, пороговая обработка Оцу). Для продольных трещин определена площадь 1,1682 м², для поперечных — 1,9627 м²; процент точности не приводится, поэтому результат следует оценивать с осторожностью. Метод опирается на недорогой смартфон и открытое программное обеспечение, поэтому может служить полезным примером для ускорения обследования местных дорог Узбекистана и формирования базы данных о состоянии покрытий."
    }
   },
   "fileId": "",
@@ -40915,6 +41241,10 @@
    "uz": {
     "t": "Simsiz sensor tarmoqlari yordamida ko‘priklar texnik holatini monitoring qilish: tizimli tadqiqot",
     "ab": "Saudiya Arabistonidagi Umm al-Qura universiteti mualliflari 2007–2023 yillardagi 46 ta ishni tahlil qilib, ko‘priklarni simsiz sensorlar bilan kuzatish platformalari (28 ta), sensorlarni quyosh yoki tebranishdan quvvatlantirish usullari (9 ta) va ularni birlashtirgan ishlarni (9 ta) taqqoslagan. Jami 17 xil sensor aniqlangan; eng ko‘p qo‘llanadiganlari akselerometr (27 ishda), harorat (14) va deformatsiya datchiklari (11), quvvat manbalaridan esa tebranish energiyasi (11) va quyosh (6). O‘zbekistonda eskirgan ko‘priklar ko‘p va har birini muntazam ko‘zdan kechirish qimmat, shuning uchun simli tarmoq va tashqi elektr talab qilmaydigan bunday tizimlar asosiy ko‘priklarda uzluksiz kuzatuvni arzonroq yo‘lga qo‘yishga yordam beradi."
+   },
+   "ru": {
+    "t": "Мониторинг технического состояния мостов с помощью беспроводных сенсорных сетей: систематическое исследование",
+    "ab": "Авторы из Университета Умм аль-Кура (Саудовская Аравия) проанализировали 46 работ 2007–2023 годов и сравнили платформы мониторинга мостов беспроводными датчиками (28), способы питания датчиков от солнечной энергии или вибраций (9) и работы, объединяющие оба направления (9). Всего выявлено 17 видов датчиков; наиболее часто применяются акселерометры (в 27 работах), датчики температуры (14) и деформаций (11), а из источников питания — энергия вибраций (11) и солнечная энергия (6). В Узбекистане много устаревших мостов, а регулярный осмотр каждого из них дорог, поэтому такие системы, не требующие проводной сети и внешнего электропитания, помогут дешевле организовать непрерывный мониторинг основных мостов."
    }
   },
   "fileId": "",
@@ -40955,6 +41285,10 @@
    "uz": {
     "t": "Qayta ishlangan asfalt qoplamasidan (RAP) gruntni stabillashda barqaror foydalanish",
     "ab": "Braziliya va Kolumbiya mualliflari frezalangan asfaltni (RAP) mahalliy cho‘kindi gruntga 0–80% gacha qo‘shib, sement bilan va sementsiz aralashmalarning mustahkamligi, CBR va bo‘kishini 28 kungacha sinagan. 60% RAP siqilishdagi mustahkamlikni 260 kPa, cho‘zilishdagi mustahkamlikni 340 kPa ga oshirgan; 80% RAP bilan CBR 18,62% ga yetgan va bo‘kish 1,19% dan 0,88% gacha kamaygan. 3% sement + 40% RAP aralashmasi ostki asos talablariga (bo‘kish 1% dan kam, CBR 20% dan yuqori) javob bergan. O‘zbekistonda yo‘l ta’mirida chiqadigan frezalangan asfaltni chiqindiga tashlash o‘rniga zaif gruntlarni mustahkamlashda ishlatish tosh material va sement sarfini qisqartirishi mumkin."
+   },
+   "ru": {
+    "t": "Устойчивое использование переработанного асфальтобетона (RAP) для стабилизации грунтов",
+    "ab": "Авторы из Бразилии и Колумбии добавляли фрезерованный асфальтобетон (RAP) в местный осадочный грунт в количестве от 0 до 80% и испытывали прочность, CBR и набухание смесей с цементом и без цемента в возрасте до 28 суток. 60% RAP повысили прочность при сжатии до 260 кПа, прочность при растяжении — до 340 кПа; при 80% RAP CBR достиг 18,62%, а набухание снизилось с 1,19% до 0,88%. Смесь 3% цемента + 40% RAP удовлетворила требованиям к подстилающему слою основания (набухание менее 1%, CBR выше 20%). В Узбекистане использование фрезерованного асфальтобетона, образующегося при ремонте дорог, для укрепления слабых грунтов вместо вывоза в отходы может сократить расход каменных материалов и цемента."
    }
   },
   "fileId": "",
@@ -40996,6 +41330,10 @@
    "uz": {
     "t": "Bo‘kuvchi grunt ustidagi yo‘l to‘shamasini geosintetika bilan armaturalash samaradorligi",
     "ab": "Indoneziyalik mualliflar bo‘kuvchi gruntni takroriy namlash sharoitida uch xil variantda sinagan: armaturasiz, geopanjara + geotekstil + geomembrana kombinatsiyasi va H2Rx armaturalovchi qatlam; datchiklar 57 kun davomida har 5 soniyada siljish va bosimni yozib borgan. Armaturalash gruntning bo‘kish salohiyati va bo‘kish bosimini kamaytirgan; yangilik sifatida armatura qatlamini drenaj qatlami bilan birga qo‘llash taklif etilgan (annotatsiyada aniq raqamlar keltirilmagan). O‘zbekistonning ayrim hududlarida (masalan, sho‘rlangan va gilli gruntlarda) yo‘l poyining namlanishdan deformatsiyalanishi muammo bo‘lgani uchun bu yondashuv qoplama yoriqlarini kamaytirishda foydali bo‘lishi mumkin."
+   },
+   "ru": {
+    "t": "Эффективность армирования дорожной одежды геосинтетиками на земляном полотне из набухающих грунтов",
+    "ab": "Индонезийские авторы испытали набухающий грунт в условиях циклического увлажнения в трёх вариантах: без армирования, с комбинацией георешётка + геотекстиль + геомембрана и с армирующим слоем H2Rx; датчики в течение 57 суток каждые 5 секунд регистрировали перемещения и давление. Армирование снизило потенциал набухания и давление набухания грунта; в качестве новизны предложено применять армирующий слой совместно с дренирующим слоем (точные цифры в аннотации не приводятся). Поскольку в ряде регионов Узбекистана (например, на засолённых и глинистых грунтах) деформации земляного полотна от увлажнения являются проблемой, этот подход может быть полезен для уменьшения трещинообразования покрытия."
    }
   },
   "fileId": "",
@@ -41036,6 +41374,10 @@
    "uz": {
     "t": "Tabiiy asfalt: yangi bitum modifikatori va asfalt to‘ldiruvchisi",
     "ab": "Eronning Ilam universiteti mualliflari Eron tabiiy asfaltini (gilsonit turidagi material) FT-IR, element tahlili, XRF, TGA va SEM usullari bilan tavsiflab, uni asfaltbetonda mineral to‘ldiruvchi va bitum modifikatori sifatida qo‘llashni ko‘rib chiqqan. Mualliflar aralashmaning barqarorligi, uzoq xizmat qilishi, iz hosil bo‘lishiga (koleya) va suvga chidamliligi oshishini qayd etadi; annotatsiyada aniq raqamlar keltirilmagan. Yozda qoplama harorati juda yuqori bo‘ladigan O‘zbekistonda koleya asosiy muammo, mintaqada tabiiy asfalt zahiralari ham bor, shuning uchun bu arzon modifikator mahalliy bitum sifatini yaxshilash variantlaridan biri sifatida o‘rganishga arziydi."
+   },
+   "ru": {
+    "t": "Природный асфальт: новый модификатор битума и наполнитель асфальтобетона",
+    "ab": "Авторы из Иламского университета (Иран) охарактеризовали иранский природный асфальт (материал типа гильсонита) методами FT-IR, элементного анализа, XRF, TGA и SEM и рассмотрели его применение в асфальтобетоне в качестве минерального наполнителя и модификатора битума. Авторы отмечают повышение стабильности смеси, долговечности, сопротивления колееобразованию и водостойкости; точные цифры в аннотации не приводятся. В Узбекистане, где летом температура покрытия очень высока, колееобразование — основная проблема, а в регионе есть и запасы природного асфальта, поэтому этот недорогой модификатор стоит изучить как один из вариантов улучшения качества местного битума."
    }
   },
   "fileId": "",
@@ -41076,6 +41418,10 @@
    "uz": {
     "t": "Bo‘sh grunt asosini sement bilan stabillash va xarajat tahlili",
     "ab": "Nepal mualliflari yumshoq gruntli yo‘l poyini quruq massaga nisbatan 4%, 6% va 8% sement bilan mustahkamlab, maqbul miqdorni aniqlash uchun CBR (7 kunlik) va siqilishdagi mustahkamlikni (3, 7, 14 va 28 kunlik) sinagan. KENPAVE dasturida 30 va 50 million standart o‘q yuklamasiga mo‘ljallangan to‘shamalar modellashtirilib, narxlar taqqoslangan; xulosa: maqbul miqdorda sement bilan stabillash gruntni almashtirishdan arzonroq (annotatsiyada aniq raqamlar yo‘q). O‘zbekistonda lyossli va bo‘sh gruntlarda gruntni olib tashlab almashtirish qimmatga tushadi, shuning uchun bu tadqiqotdagi usul va xarajat taqqoslash yondashuvi loyihachilar uchun foydali namuna."
+   },
+   "ru": {
+    "t": "Стабилизация земляного полотна из слабых грунтов цементом и анализ затрат",
+    "ab": "Авторы из Непала укрепили земляное полотно из слабого грунта цементом в количестве 4%, 6% и 8% от сухой массы и для определения оптимальной дозировки провели испытания CBR (7 суток) и прочности при сжатии (3, 7, 14 и 28 суток). В программе KENPAVE смоделированы дорожные одежды, рассчитанные на 30 и 50 млн приложений стандартной осевой нагрузки, и сопоставлены их стоимости; вывод: стабилизация цементом в оптимальной дозировке дешевле замены грунта (точных цифр в аннотации нет). В Узбекистане на лёссовых и слабых грунтах выемка и замена грунта обходится дорого, поэтому метод и подход к сравнению затрат из этого исследования — полезный пример для проектировщиков."
    }
   },
   "fileId": "",
