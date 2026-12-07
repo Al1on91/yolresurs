@@ -40800,5 +40800,89 @@
     "ab": "Асфальтобетоны для оснований с переработанным асфальтобетоном (RAP) и сталеплавильными шлаками (до 70 % заполнителя) вместо известняка: проектирование на гираторе, испытания на непрямое растяжение до и после старения. По сравнению с контрольной смесью влагостойкость выше, а стойкость к низкотемпературным трещинам ниже."
    }
   }
+ },
+ {
+  "id": "a20261207-31",
+  "ident": "YR-20261207-31",
+  "title": "Suitable Granular Road Base from Reclaimed Asphalt Pavement",
+  "authors": [
+   "Oswaldo Guerrero-Bustamante",
+   "Amparo Guillen",
+   "Fernando Moreno-Navarro",
+   "M. C. Rubio-Gámez",
+   "Miguel Sol-Sánchez"
+  ],
+  "org": "Granada universiteti (Ispaniya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qayta ishlangan asfalt (RAP)",
+   "granulyar asos",
+   "asos qatlami",
+   "qoldiq deformatsiya",
+   "РАП / асфальтогранулят",
+   "reclaimed asphalt pavement",
+   "unbound base"
+  ],
+  "abs": "Feasibility study of reclaimed asphalt pavement (RAP) as an unbound granular base layer, combining laboratory tests that simulate service conditions with a full-scale test box under static and dynamic loading for several gradations and binder contents. Despite a discontinuous gradation, RAP showed higher bearing capacity and better resistance to permanent deformation than the reference crushed stone (elastic modulus up to +30%, permanent deformation about −20%), attributed to the residual binder. Published in Materials 18 (2025) 854, DOI 10.3390/ma18040854, open access (CC BY 4.0).",
+  "link": "https://www.academia.edu/128058282/Suitable_Granular_Road_Base_from_Reclaimed_Asphalt_Pavement",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan asfalt qoplamasidan (RAP) yaroqli granulyar yo‘l asosi",
+    "ab": "Granada universiteti (Ispaniya) va Costa universiteti (Kolumbiya) mualliflari frezalangan eski asfaltni (RAP) bog‘lovchisiz granulyar asos qatlami sifatida ishlatish mumkinligini laboratoriya sinovlari va to‘liq o‘lchamli sinov qutisida statik va dinamik yuklar ostida tekshirgan. Granulometriyasi uzlukli bo‘lishiga qaramay, RAP oddiy chaqiq toshga nisbatan yuqoriroq yuk ko‘tarish qobiliyatini ko‘rsatgan: elastiklik moduli 30% gacha oshgan, qoldiq deformatsiya taxminan 20% kamaygan; buni mualliflar materialdagi qoldiq bitum bilan izohlaydi. O‘zbekistonda ta’mirlashda frezalanadigan asfalt hajmi katta, chaqiq tosh esa qimmatlashmoqda, shuning uchun RAPni asos qatlamida qo‘llash xarajatni va chiqindini kamaytirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796630405222,
+  "updatedAt": 1796630405222
+ },
+ {
+  "id": "a20261207-32",
+  "ident": "YR-20261207-32",
+  "title": "Real-Time Pavement Crack Detection Based on Artificial Intelligence",
+  "authors": [
+   "Norsuzila Ya'acob",
+   "Mohamad Danial Ikmal Zuraimi",
+   "Amirul Asraf Abdul Rahman",
+   "Azita Laily Yusof",
+   "Darmawaty Mohd Ali"
+  ],
+  "org": "Universiti Teknologi MARA (Malayziya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yoriqlarni aniqlash",
+   "sun’iy intellekt",
+   "YOLOv5",
+   "qoplama diagnostikasi",
+   "обнаружение трещин",
+   "pavement crack detection",
+   "computer vision"
+  ],
+  "abs": "The authors train YOLOv5 on a custom annotated pavement image set to detect cracks in smartphone photos, then use image processing (enhancement, denoising, Otsu thresholding) to measure crack area. Reported measured areas were 1.1682 m² for longitudinal and 1.9627 m² for transverse cracks; the abstract claims better recognition than manual inspection but gives no accuracy figure. Journal of Advanced Research in Applied Sciences and Engineering Technology 38(2), 2024, 71–82, DOI 10.37934/ARASET.38.2.7182.",
+  "link": "https://www.academia.edu/124487158/Real_Time_Pavement_Crack_Detection_Based_on_Artificial_Intelligence",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sun’iy intellekt asosida yo‘l qoplamasidagi yoriqlarni real vaqtda aniqlash",
+    "ab": "Malayziyaning MARA texnologiya universiteti mualliflari smartfon bilan olingan suratlarda yoriqlarni topish uchun YOLOv5 neyron tarmog‘ini maxsus belgilangan qoplama suratlari to‘plamida o‘qitgan, so‘ng tasvirga ishlov berish (kontrastni oshirish, shovqinni olib tashlash, Otsu chegaralash) orqali yoriq maydonini o‘lchagan. Bo‘ylama yoriqlar uchun 1,1682 m², ko‘ndalang yoriqlar uchun 1,9627 m² maydon aniqlangan; aniqlik foizi keltirilmagan, shuning uchun natijani ehtiyotkorlik bilan baholash kerak. Usul arzon smartfon va ochiq dasturlarga tayanadi, shu sabab O‘zbekistondagi mahalliy yo‘llarni ko‘rikdan o‘tkazishni tezlashtirish va qoplama holati bazasini yig‘ish uchun foydali namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796630405223,
+  "updatedAt": 1796630405223
  }
 ]
