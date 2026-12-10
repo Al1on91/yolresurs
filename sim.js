@@ -55,7 +55,8 @@ const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;","
 const SIM="sim/simulator.html",LAY="sim/qatlamlar.html";
 const arrow='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
 let started=false;
-function loadThree(){return window.THREE?Promise.resolve():new Promise((res,rej)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+function loadJs(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+function loadThree(){return (window.THREE?Promise.resolve():loadJs("https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js")).then(()=>window.Kit3D?0:loadJs("sim/kit3d.js?v=20261210c"))}
 window.renderSim=function(){
  v.innerHTML=`<div class="page-h"><div class="crumbs"><a href="#home">${E(tt("nav_home"))}</a> / <span>${E(tt("sim_h"))}</span></div><h1>${E(tt("sim_h"))}</h1></div>
  <div class="sim-band"><div class="sim-g"><div><span class="sim-eb">${E(tt("sim_eb"))}</span><h2>${E(tt("sim_t"))}</h2><p class="sub">${E(tt("sim_p"))}</p>
@@ -96,12 +97,10 @@ function preview3D(){
   shoulder:CT(256,256,(g,w,h)=>stones(g,w,h,'#9c8a6c',['#b5a283','#8a7a5f','#c2b394'],1200,1,4),1),
  };
  const skyT=CT(4,256,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#4f93d6');gr.addColorStop(.55,'#a9d3f2');gr.addColorStop(1,'#e8f3fa');g.fillStyle=gr;g.fillRect(0,0,w,h)});
- scene.background=skyT;scene.fog=new T.Fog('#d4e8f5',360,1100);
- /* env map for metal */
- const pm=new T.PMREMGenerator(renderer);const envS=new T.Scene();const envM=new T.Mesh(new T.SphereGeometry(50,32,16),new T.MeshBasicMaterial({map:skyT,side:T.BackSide}));envS.add(envM);const gnd=new T.Mesh(new T.PlaneGeometry(200,200),new T.MeshBasicMaterial({color:'#6b7d55'}));gnd.rotation.x=-Math.PI/2;gnd.position.y=-5;envS.add(gnd);
- scene.environment=pm.fromScene(envS,.04).texture;
+ scene.fog=new T.Fog('#c9deee',260,1300);
+ const K=Kit3D(T,scene,renderer,{seed:4242,domeR:1200});
 
- const hemi=new T.HemisphereLight('#dcecff','#55663f',0.45);scene.add(hemi);
+ const hemi=new T.HemisphereLight('#dcecff','#55663f',0.55);scene.add(hemi);
  const sun=new T.DirectionalLight('#fff1d6',2.3);sun.position.set(-40,70,50);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-0.0004;Object.assign(sun.shadow.camera,{left:-50,right:50,top:40,bottom:-40,far:200});scene.add(sun);
  /* ---------- helpers ---------- */
  const MC={};const M=(c,o)=>{const k=c+JSON.stringify(o||{});if(MC[k])return MC[k];const m=new T.MeshStandardMaterial(Object.assign({color:c,roughness:.7,metalness:.1},o||{}));m.color.convertSRGBToLinear();if(m.emissive)m.emissive.convertSRGBToLinear();return MC[k]=m};
@@ -125,9 +124,11 @@ function preview3D(){
  const trunkM=M('#6b4f36',{roughness:1}),leafM=UM('#3f7d3a',{roughness:.9}),leafM2=UM('#4f8f45',{roughness:.9});
  const tree=(x,z,s)=>{const g=G(null,x,0,z);cyl(.3*s,.45*s,2.6*s,trunkM,g,0,1.3*s,0,8);const lm=R()>.5?leafM:leafM2;for(let i=0;i<3;i++)add(new T.Mesh(new T.ConeGeometry((2.6-i*.6)*s,(3.4-i*.4)*s,9),lm),g,0,(3.2+i*1.6)*s,0)};
 
- TX.grass.repeat.set(80,50);const gm=new T.MeshStandardMaterial({map:TX.grass,roughness:.95});gm.color.setRGB(.62,.7,.55);const ground=new T.Mesh(new T.PlaneGeometry(600,400),gm);ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
- const hillM=M('#6c9a58',{roughness:1});for(let i=0;i<10;i++){const h=new T.Mesh(new T.SphereGeometry(1,28,14),hillM);h.scale.set(50+R()*50,16+R()*22,34);h.position.set(-180+i*45,-5,-120-R()*40);scene.add(h)}
- for(let i=0;i<40;i++){const x=-90+i*5+R()*4;tree(x,-22-R()*26,.8+R()*.6)}for(let i=0;i<18;i++)tree(-70+i*9+R()*4,26+R()*18,.8+R()*.6);
+ TX.grass=K.grassTex;TX.grass.repeat.set(90,60);const gm=K.grassMat;gm.color.setRGB(.86,.9,.8);const ground=new T.Mesh(K.groundGeo(600,400,90,60),gm);ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
+ K.hills(0,0,420,40,90,'#ffffff',10);K.hills(0,0,620,70,140,'#cfe0e6',8);
+ const busy=(x,z)=>Math.abs(z)<9&&x>-75&&x<85;
+ K.scatterTrees(70,[-120,140,-60,-16],busy,.7,1.3,true);K.scatterTrees(220,[-300,300,-300,-60],null,.8,1.4,false);K.scatterTrees(30,[-120,140,22,60],busy,.7,1.3,true);
+ K.props([-140,160,-80,70],(x,z)=>Math.abs(z)<8&&x>-75&&x<85,.5);
  const W=7.5,L0=-60,L1=70;
  const mk=(tex,h,y,w,rep)=>{const g=new T.BoxGeometry(1,h,1);g.translate(.5,y+h/2,0);const m=new T.Mesh(g,new T.MeshStandardMaterial({map:tex.clone(),roughness:.9}));m.material.map.needsUpdate=true;m.receiveShadow=true;scene.add(m);m.scale.z=w;return m};
  const base=mk(TX.gravel,.5,0,W,1);base.position.x=L0;base.scale.x=L1-L0;base.material.map.repeat.set((L1-L0)/6,W/6);
@@ -135,40 +136,8 @@ function preview3D(){
  const asph=mk(TX.asph,.22,.5,W);asph.position.x=L0;
  const hot=new T.Mesh(new T.BoxGeometry(1,.23,1),new T.MeshBasicMaterial({color:'#ff7a2a',transparent:true,opacity:.18,toneMapped:false,depthWrite:false}));hot.geometry.translate(.5,.62,0);hot.scale.z=W;scene.add(hot);
  /* ---------- VEHICLES ---------- */
- function truck(col){const g=G();const ch=box(8.4,.45,1.2,DRK,g,0,1.05,0);
-  const cab=G(g,3.1,0,0);extr([[0,0],[2.2,0],[2.3,1.6],[2.1,2.5],[0,2.6]],2.4,M(col,{metalness:.3,roughness:.35}),cab).position.set(-1.1,1.2,0);box(.08,1,2.1,GLS,cab,1.17,3.05,0);box(1.5,.9,.06,GLS,cab,.2,3.1,1.24);box(1.5,.9,.06,GLS,cab,.2,3.1,-1.24);box(.15,.8,1.8,DRK,cab,1.24,1.9,0);box(.1,.25,2.42,M('#1d4fae'),cab,.4,2,0);
-  const bed=G(g,-4.2,1.3,0);box(5.8,.15,2.5,GRY,bed,2.9,.1,0);box(5.8,1.4,.12,GRY,bed,2.9,.8,1.2);box(5.8,1.4,.12,GRY,bed,2.9,.8,-1.2);box(.12,1.6,2.5,GRY,bed,5.75,.9,0);for(let i=0;i<5;i++){box(.12,1.4,.08,DRK,bed,.6+i*1.1,.8,1.27);box(.12,1.4,.08,DRK,bed,.6+i*1.1,.8,-1.27)}
-  const load=box(5.4,.9,2.2,UM('#1c1c22',{roughness:.6}),bed,2.9,1.4,0);const tarp=box(5.9,.12,2.6,M('#2f6b3a',{roughness:.9}),bed,2.9,1.95,0);
-  for(const x of[3,-1.8,-3.2])for(const z of[1.05,-1.05])tire(g,x,.55,z,.55,.45,GRY);g.userData={bed,load,tarp};return g}
- const trucks=[...Array(10)].map(()=>truck('#f2f4f7'));
- const tLbl=[label(),label(),label()];
- // paver (green body, yellow canopy, tracks, screed)
- function paverM(){const g=G();const GR=M('#1f9a68',{metalness:.35,roughness:.35});
-  for(const z of[-1.15,1.15]){stadium(3.6,.9,.55,RUB,g).position.set(.2,.5,z);for(const x of[-1,0,1]){const w=cyl(.3,.3,.6,GRY,g,.2+x,.5,z,12);w.rotation.x=Math.PI/2}}
-  box(4.6,.5,2.4,GRY,g,0,1.2,0);
-  // hopper
-  box(1.8,.2,2.6,GRY,g,2.6,1.1,0);for(const s of[-1,1]){const w=box(1.8,1,.12,GR,g,2.6,1.75,s*1.35);w.rotation.x=-s*.35}box(.15,.9,2.6,GR,g,3.5,1.5,0);for(const s of[-1,1]){const r=cyl(.18,.18,.5,DRK,g,3.6,.7,s*.8,12);r.rotation.x=Math.PI/2}
-  // hood
-  extr([[0,0],[2.6,0],[2.6,.8],[2.2,1.25],[.2,1.3],[0,1]],2.4,GR,g).position.set(-.5,1.45,0);for(let i=0;i<5;i++)box(.05,.6,.02,DRK,g,.9+i*.2,2.2,1.23);
-  // operator platform
-  box(2,.12,2.8,GRT,g,-1.6,2.1,0);for(const z of[-.6,.6]){box(.6,.7,.55,DRK,g,-1.7,2.55,z);box(.15,.8,.55,DRK,g,-2,2.95,z)}box(.5,.9,.6,GRY,g,-.8,2.6,0);
-  for(const x of[-2.5,-.4])for(const z of[-1.3,1.3])beam([x,2.1,z],[x,4.2,z],.05,DRK,g);extr([[-2.9,0],[0,0],[0,.12],[-2.9,.12]],2.9,M('#f4c21d',{metalness:.2,roughness:.4}),g,.06).position.set(.1,4.2,0);
-  railing([[-2.6,2.1,1.4],[-2.6,2.1,-1.4]],1,g,GRY);
-  // screed
-  const scr=G(g,-2.9,0,0);box(.9,.6,1,GRY,scr,0,.75,0);box(.5,.9,.1,GRY,scr,-.2,.9,.5);box(.6,.5,1,DRK,scr,.45,.45,0);g.userData={scr};return g}
- const paver=paverM(),paver2=paverM();
- // rollers
- function roller(type){const g=G();
-  if(type==='stc'){// single drum (image style): yellow frame + black drum + big tyres + cab
-   const fr=G(g,1.9,0,0);const drm=cyl(.85,.85,2.1,M('#2b2b2e',{metalness:.5,roughness:.4}),fr,0,.85,0,28);drm.rotation.x=Math.PI/2;for(const s of[-1,1])extr([[-1.1,0],[1.1,0],[1.1,1.3],[.6,1.9],[-1.1,1.9]],.18,YEL,fr).position.set(0,.4,s*1.15);box(2.4,.45,2.5,YEL,fr,0,2.2,0);
-   box(.5,.6,.8,DRK,g,.6,1.4,0);extr([[0,0],[2.6,0],[2.6,1.1],[2.2,1.5],[0,1.5]],2,YEL,g).position.set(-2.8,1.05,0);for(const z of[-1.05,1.05])tire(g,-1.6,.85,z,.85,.7);
-   for(const x of[-1.7,-.1])for(const z of[-.85,.85])beam([x,2.5,z],[x,4.3,z],.05,DRK,g);box(1.7,1.6,1.6,GLS,g,-.9,3.35,0);box(2.1,.15,1.9,DRK,g,-.9,4.35,0);return g}
-  if(type==='tan'){for(const x of[-1.6,1.6]){const d=cyl(.65,.65,1.7,M('#5d636e',{metalness:.6,roughness:.3}),g,x,.65,0,24);d.rotation.x=Math.PI/2;box(1.6,.5,1.9,YEL,g,x,1.55,0)}
-   extr([[-1,0],[1,0],[.9,.9],[-.9,.9]],1.6,YEL,g).position.set(0,1.1,0);box(.8,.6,.8,DRK,g,0,2.3,0);for(const x of[-.7,.7])for(const z of[-.7,.7])beam([x,2,z],[x,3.6,z],.04,DRK,g);box(1.8,.12,1.8,YEL,g,0,3.6,0);return g}
-  // pneumatic
-  for(const x of[-1.5,1.5])for(const z of[-.75,-.25,.25,.75])tire(g,x,.55,z,.55,.32,GRY);extr([[-2.1,0],[2.1,0],[2,1],[-2,1]],1.9,M('#2f7fe0',{metalness:.3,roughness:.4}),g).position.set(0,1,0);
-  for(const x of[-.6,.6])for(const z of[-.7,.7])beam([x,2,z],[x,3.4,z],.04,DRK,g);box(1.6,.12,1.8,M('#f4b400'),g,0,3.4,0);box(.7,.6,.7,DRK,g,0,2.3,0);return g}
- const rollers={tan:[0,1,2].map(()=>roller('tan')),pn:[0,1].map(()=>roller('pn')),stc:[0,1].map(()=>roller('stc'))};
+ const trucks=[K.v.truck('#f2b705')];const paver=K.v.paver(),paver2=K.v.paver();
+ const rollers={tan:[0,1,2].map(()=>K.v.roller('tan')),pn:[0,1].map(()=>K.v.roller('pn')),stc:[0,1].map(()=>K.v.roller('stc'))};
 
  const tr=trucks[0];trucks.slice(1).forEach(t=>t.visible=false);
  const pv=paver;paver2.visible=false;pv.userData.scr.scale.z=W;
@@ -187,7 +156,7 @@ function preview3D(){
   steam.forEach((m,i)=>{const q=((sec/2.5)+i/12)%1;m.position.set(head-3-(i%4)*4+q*1.5,.9+q*3,((i*7)%5-2)*1.2);const r=.4+q*1.2;m.scale.set(r,r,r);m.material.opacity=.18*(1-q)});
   const a=(RMq?0:sec*.05)+.5;camera.position.set(head-2+Math.cos(a)*21,9.5,Math.sin(a)*21+5);camera.lookAt(head-1,1.4,0);
   sun.position.set(head-40,70,50);sun.target.position.set(head,0,0);sun.target.updateMatrixWorld();
-  renderer.render(scene,camera)}
+  K.update(camera);renderer.render(scene,camera)}
  const lp=t=>{if(vis)frame(t);requestAnimationFrame(lp)};requestAnimationFrame(lp);
 }
 })();
