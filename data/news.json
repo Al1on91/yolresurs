@@ -6477,7 +6477,17 @@
   "summary": "Romitan tumanida A380 yo‘lining 325–439-km, Buxoro tumanida M37 yo‘lining 212–240-km va Vobkent tumanida 241–250-km oralig‘ida muz tozalanmoqda. G‘ijduvon tumanida D076 yo‘liga qum-tuz aralashmasi sepilib, sirpanchiqning oldi olinmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90421",
-  "createdAt": 1796648218708
+  "createdAt": 1796648218708,
+  "tr": {
+   "ru": {
+    "t": "В Бухарской области на дорогах A380, M37 и D076 ведутся противогололёдные работы",
+    "s": "В Ромитанском районе лёд убирается на участке 325–439 км дороги A380, в Бухарском районе — на участке 212–240 км дороги M37, в Вабкентском районе — на участке 241–250 км. В Гиждуванском районе дорогу D076 посыпают песчано-соляной смесью для предотвращения скользкости."
+   },
+   "en": {
+    "t": "Anti-icing work under way on the A380, M37 and D076 roads in Bukhara region",
+    "s": "Ice is being cleared on km 325–439 of the A380 road in Romitan district, on km 212–240 of the M37 road in Bukhara district and on km 241–250 in Vobkent district. In Gijduvan district, a sand-salt mixture is being spread on the D076 road to prevent slipperiness."
+   }
+  }
  },
  {
   "id": "d20261207-02",
@@ -6489,7 +6499,17 @@
   "summary": "“O‘zyo‘lko‘prik” klasterining Jizzax filiali M39 Olmaota–Bishkek–Toshkent–Shahrisabz–Termiz yo‘lining viloyat hududidagi 939–1013-km qismida qatnov qismini qordan tozalamoqda. Muzlamaning oldini olish uchun yo‘lga qum-tuz aralashmasi sepilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90432",
-  "createdAt": 1796648218709
+  "createdAt": 1796648218709,
+  "tr": {
+   "ru": {
+    "t": "В Джизаке на участке 939–1013 км дороги M39 ведутся работы по зимнему содержанию",
+    "s": "Джизакский филиал кластера «Узйулкуприк» очищает от снега проезжую часть на участке 939–1013 км дороги M39 Алматы–Бишкек–Ташкент–Шахрисабз–Термез в пределах области. Для предотвращения гололёда дорога посыпается песчано-соляной смесью."
+   },
+   "en": {
+    "t": "Winter maintenance under way on km 939–1013 of the M39 road in Jizzakh",
+    "s": "The Jizzakh branch of the \"O‘zyo‘lko‘prik\" cluster is clearing snow from the carriageway on km 939–1013 of the M39 Almaty–Bishkek–Tashkent–Shakhrisabz–Termez road within the region. A sand-salt mixture is being spread on the road to prevent ice."
+   }
+  }
  },
  {
   "id": "d20261207-03",
@@ -6501,7 +6521,17 @@
   "summary": "Urganch va Xonqa tumanlari yo‘l xodimlari D214 yo‘lining 5 km qismida hamda “Urganch–Xiva” pullik yo‘lining 5–10-km oralig‘ida maxsus texnika bilan qor tozalashdi. Ishlar davom ettirilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90417",
-  "createdAt": 1796648218710
+  "createdAt": 1796648218710,
+  "tr": {
+   "ru": {
+    "t": "В Хорезме от снега очищены дорога D214 и участок 5–10 км платной дороги Ургенч–Хива",
+    "s": "Дорожники Ургенчского и Ханкинского районов специальной техникой очистили от снега участок дороги D214 протяжённостью 5 км и участок 5–10 км платной дороги «Ургенч–Хива». Работы продолжаются."
+   },
+   "en": {
+    "t": "D214 road and km 5–10 of the Urgench–Khiva toll road cleared of snow in Khorezm",
+    "s": "Road workers of Urgench and Khanka districts used special equipment to clear snow from a 5 km section of the D214 road and from km 5–10 of the \"Urgench–Khiva\" toll road. The work is continuing."
+   }
+  }
  },
  {
   "id": "d20261207-04",
@@ -6513,7 +6543,17 @@
   "summary": "Sayxunobod tumani yo‘l xizmati xodimlari davlat ahamiyatidagi D035 yo‘lida qor tozalash ishlarini olib bormoqda. Maqsad — qor uyumlari va muzlama hosil bo‘lishining oldini olib, harakat uzluksizligini ta’minlash.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90414",
-  "createdAt": 1796648218711
+  "createdAt": 1796648218711,
+  "tr": {
+   "ru": {
+    "t": "В Сайхунабадском районе Сырдарьинской области дорогу D035 очищают от снега специальной техникой",
+    "s": "Сотрудники дорожной службы Сайхунабадского района ведут снегоочистку на дороге государственного значения D035. Цель — предотвратить образование снежных заносов и гололёда и обеспечить бесперебойность движения."
+   },
+   "en": {
+    "t": "D035 road in Sayxunobod district, Syrdarya, cleared of snow with special equipment",
+    "s": "Road service staff of Sayxunobod district are clearing snow on the state road D035. The aim is to prevent snowdrifts and ice from forming and to ensure uninterrupted traffic."
+   }
+  }
  },
  {
   "id": "d20261207-05",
@@ -6525,7 +6565,17 @@
   "summary": "Navoiy viloyat yo‘l boshqarmasining ishchi guruhlari umumiy foydalanishdagi avtomobil yo‘llarini qor va muzdan tozalamoqda. Ishlarga maxsus texnika va ishchi xodimlar jalb qilingan, yo‘llarga qum-tuz aralashmasi sepilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90426",
-  "createdAt": 1796648218712
+  "createdAt": 1796648218712,
+  "tr": {
+   "ru": {
+    "t": "В Навоийской области дороги общего пользования посыпают песчано-соляной смесью",
+    "s": "Рабочие группы Навоийского областного дорожного управления очищают автомобильные дороги общего пользования от снега и льда. К работам привлечены специальная техника и рабочий персонал, дороги посыпаются песчано-соляной смесью."
+   },
+   "en": {
+    "t": "Public roads in Navoi region being treated with sand-salt mixture",
+    "s": "Work teams of the Navoi Regional Road Administration are clearing public roads of snow and ice. Special equipment and workers have been deployed, and a sand-salt mixture is being spread on the roads."
+   }
+  }
  },
  {
   "id": "d20261207-06",
@@ -6537,7 +6587,17 @@
   "summary": "D111 yo‘lining 15–16-km qismida joylashgan, Chortoq va Uychi tumanlarini tutashtiruvchi ko‘prikda to‘liq rekonstruksiya ishlari davom etmoqda. Qurilish jarayoni haqida viloyat teleradiokanalining “Namangan axboroti” dasturida syujet efirga uzatildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90434",
-  "createdAt": 1796648218713
+  "createdAt": 1796648218713,
+  "tr": {
+   "ru": {
+    "t": "В Намангане полностью реконструируется мост на дороге D111, соединяющей Чартакский и Уйчинский районы",
+    "s": "Продолжаются работы по полной реконструкции моста на участке 15–16 км дороги D111, соединяющего Чартакский и Уйчинский районы. Сюжет о ходе строительства вышел в эфир в программе «Намангон ахбороти» областного телерадиоканала."
+   },
+   "en": {
+    "t": "Bridge on the D111 road linking Chartak and Uychi districts in Namangan being fully rebuilt",
+    "s": "Full reconstruction of the bridge at km 15–16 of the D111 road, which links Chartak and Uychi districts, is continuing. A report on the construction was broadcast in the \"Namangan Axboroti\" programme of the regional TV and radio channel."
+   }
+  }
  },
  {
   "id": "d20261207-07",
@@ -6549,7 +6609,17 @@
   "summary": "Qo‘mitaning Markaziy sinov laboratoriyasi Toshkent davlat transport universiteti bilan malaka almashish mashg‘ulotini tashkil etdi. Unda zichlangan beton namunalarining mustahkamligi, gruntning standart zichlash asbobida maksimal zichligi, dinamik shtamp bilan dalada elastiklik modulini aniqlash hamda noorganik bog‘lovchili qum-shag‘al aralashmalarining mustahkamligi ko‘rib chiqildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90435",
-  "createdAt": 1796648218714
+  "createdAt": 1796648218714,
+  "tr": {
+   "ru": {
+    "t": "Специалисты Центральной испытательной лаборатории и ТГТУ провели учебное занятие по испытанию дорожных материалов",
+    "s": "Центральная испытательная лаборатория Комитета совместно с Ташкентским государственным транспортным университетом организовала занятие по обмену опытом. На нём рассмотрены определение прочности уплотнённых образцов бетона, максимальной плотности грунта на приборе стандартного уплотнения, модуля упругости в полевых условиях динамическим штампом, а также прочности песчано-гравийных смесей с неорганическими вяжущими."
+   },
+   "en": {
+    "t": "Central Testing Laboratory and TSTU specialists hold training session on road materials testing",
+    "s": "The Committee's Central Testing Laboratory organised a skills-sharing session together with Tashkent State Transport University. It covered determining the strength of compacted concrete specimens, the maximum density of soil using the standard compaction apparatus, the in-situ elastic modulus with a dynamic plate, and the strength of sand-gravel mixtures with inorganic binders."
+   }
+  }
  },
  {
   "id": "d20261207-08",
@@ -6561,7 +6631,17 @@
   "summary": "Bojxona qo‘mitasi ma’lumotiga ko‘ra, “Tranzit Lite” mobil ilovasi (iOS va Android) orqali haydovchi safardan oldin o‘z ma’lumotlari, yo‘nalishi va chegara postini kiritadi, ma’lumotlar bojxonaga avtomobil yetib kelishidan oldin elektron tarzda boradi. Xizmat yengil va yuk avtomobillari, avtobus, mikroavtobus va mototsikllarni qamrab oladi; Qozog‘iston bilan G‘ishtko‘prik chegara posti qariyb ikki yillik rekonstruksiyadan so‘ng qayta ishga tushgani ham qayd etildi.",
   "source": "Podrobno.uz",
   "url": "https://podrobno.uz/cat/obchestvo/peresechenie-granitsy-stanet-bystree-v-uzbekistane-predstavili-prilozhenie-dlya-avtomobilistov-video/",
-  "createdAt": 1796648218715
+  "createdAt": 1796648218715,
+  "tr": {
+   "ru": {
+    "t": "Представлено приложение «Tranzit Lite» для предварительной отправки водителями таможенных данных на границе",
+    "s": "По данным Таможенного комитета, через мобильное приложение «Tranzit Lite» (iOS и Android) водитель перед поездкой вводит свои данные, маршрут и пограничный пост, и сведения поступают в таможню в электронном виде до прибытия автомобиля. Сервис охватывает легковые и грузовые автомобили, автобусы, микроавтобусы и мотоциклы; также отмечено, что пограничный пост «Гишткуприк» на границе с Казахстаном возобновил работу после почти двухлетней реконструкции."
+   },
+   "en": {
+    "t": "\"Tranzit Lite\" app presented for drivers to submit border customs data in advance",
+    "s": "According to the Customs Committee, through the \"Tranzit Lite\" mobile app (iOS and Android) a driver enters their details, route and border post before the trip, and the data reach customs electronically before the vehicle arrives. The service covers cars and trucks, buses, minibuses and motorcycles; it was also noted that the G‘ishtko‘prik border post with Kazakhstan has resumed operation after nearly two years of reconstruction."
+   }
+  }
  },
  {
   "id": "d20261207-09",
@@ -6573,7 +6653,17 @@
   "summary": "LTA ma’lumotiga ko‘ra, sun’iy yo‘ldosh navigatsiyasiga (GNSS) asoslangan ERP 2 tizimida bort qurilmasi (OBU) o‘rnatish qonun bilan majburiy bo‘ladi; 1-dekabr holatiga mos avtomobillarning 99 foizida OBU bor, qolgan 8 mingtasi tezroq o‘rnatishi kerak. OBUsiz avtomobillar egalariga 20 ming dollargacha jarima yoki 12 oygacha qamoq jazosi qo‘llanishi mumkin; to‘lov joylari oval ko‘k yo‘l chiziqlari va belgilar bilan ko‘rsatiladi.",
   "source": "LTA (Singapur)",
   "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/erp-2-transition-from-1-jan-27.html",
-  "createdAt": 1796648218716
+  "createdAt": 1796648218716,
+  "tr": {
+   "ru": {
+    "t": "Сингапур с 1 января 2027 года переходит на систему оплаты дорог ERP 2 без рамок",
+    "s": "По данным LTA, в системе ERP 2, основанной на спутниковой навигации (GNSS), установка бортового устройства (OBU) станет обязательной по закону; по состоянию на 1 декабря OBU установлены на 99 % соответствующих автомобилей, остальным 8 тыс. необходимо установить их как можно скорее. Владельцам автомобилей без OBU грозит штраф до 20 тыс. долларов или лишение свободы до 12 месяцев; места оплаты обозначаются овальными синими дорожными линиями и знаками."
+   },
+   "en": {
+    "t": "Singapore to switch to gantry-free ERP 2 road pricing from 1 January 2027",
+    "s": "According to LTA, under the ERP 2 system based on satellite navigation (GNSS), installation of an on-board unit (OBU) will be mandatory by law; as of 1 December, 99% of eligible vehicles have an OBU, and the remaining 8,000 must install one quickly. Owners of vehicles without an OBU may face a fine of up to 20,000 dollars or imprisonment of up to 12 months; charging points are marked with oval blue road markings and signs."
+   }
+  }
  },
  {
   "id": "d20261207-10",
@@ -6585,7 +6675,17 @@
   "summary": "RTA ma’lumotiga ko‘ra, 2026-yil 14-dekabrdan Al Maktum ko‘prigi dengiz transporti uchun yakshanba va payshanba o‘rniga dushanba va juma kunlari ko‘tariladi. Ko‘tarish vaqti yil davomida soat 1:00–5:00, Ramazon oyida esa 2:00–6:00; haydovchilarga muqobil yo‘nalishlardan foydalanish tavsiya etildi.",
   "source": "RTA (Dubay)",
   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/raising-al-maktoum-bridge-for-marine-traffic-on-mondays-and-fridays-starting-14-december-2026",
-  "createdAt": 1796648218717
+  "createdAt": 1796648218717,
+  "tr": {
+   "ru": {
+    "t": "Мост Аль-Мактум в Дубае с 14 декабря будет подниматься для судов по понедельникам и пятницам",
+    "s": "По данным RTA, с 14 декабря 2026 года мост Аль-Мактум будет подниматься для морского транспорта по понедельникам и пятницам вместо воскресенья и четверга. Время подъёма в течение года — с 1:00 до 5:00, в месяц Рамадан — с 2:00 до 6:00; водителям рекомендовано пользоваться альтернативными маршрутами."
+   },
+   "en": {
+    "t": "Al Maktoum Bridge in Dubai to open for vessels on Mondays and Fridays from 14 December",
+    "s": "According to RTA, from 14 December 2026 the Al Maktoum Bridge will be raised for marine traffic on Mondays and Fridays instead of Sundays and Thursdays. The opening times are 1:00–5:00 throughout the year and 2:00–6:00 during Ramadan; drivers are advised to use alternative routes."
+   }
+  }
  },
  {
   "id": "d20261207-11",
@@ -6597,7 +6697,17 @@
   "summary": "Osiyo taraqqiyot banki Karnataka shtati uchun jami qariyb 525 mln dollarlik ikki loyihani ma’qulladi, shundan 341,33 mln dollar barcha 31 tumandagi 5 ming km dan ortiq qishloq yo‘llarini modernizatsiya qilishga yo‘naltiriladi. Bank hisob-kitobiga ko‘ra, taxminan 500 ming aholining asosiy xizmatlargacha yo‘l vaqti ikki baravar qisqaradi.",
   "source": "Highways Today",
   "url": "https://highways.today/2026/12/07/karnataka-rural-roads/",
-  "createdAt": 1796648218718
+  "createdAt": 1796648218718,
+  "tr": {
+   "ru": {
+    "t": "АБР выделил 341 млн долларов на модернизацию более 5 тыс. км сельских дорог в Карнатаке",
+    "s": "Азиатский банк развития одобрил для штата Карнатака два проекта общей стоимостью около 525 млн долларов, из которых 341,33 млн долларов будут направлены на модернизацию более 5 тыс. км сельских дорог во всех 31 округах. По расчётам банка, время в пути до основных услуг для примерно 500 тыс. жителей сократится вдвое."
+   },
+   "en": {
+    "t": "ADB allocates USD 341 million to upgrade more than 5,000 km of rural roads in Karnataka",
+    "s": "The Asian Development Bank approved two projects totalling about USD 525 million for the state of Karnataka, of which USD 341.33 million will go to modernising more than 5,000 km of rural roads in all 31 districts. According to the bank's estimates, travel time to essential services will be halved for about 500,000 residents."
+   }
+  }
  },
  {
   "id": "d20261207-12",
@@ -6609,7 +6719,17 @@
   "summary": "Shahar meri Yuriy Shalabayevning xabar berishicha, 45 yil ichida ilk bor kapital ta’mirlangan yo‘l o‘tkazgichda harakat to‘liq tiklandi; ishlar 2025-yil 17-yanvarda “Hayot uchun infratuzilma” milliy loyihasi doirasida boshlangan edi. Ta’mir uch bosqichda olib borilib, qoplama, oraliq to‘sinlar va plita almashtirildi, tayanchlar kuchaytirildi, gidroizolyatsiya, yoritish va suv qochirish tizimi yangilandi.",
   "source": "Нижегородская правда",
   "url": "https://pravda-nn.ru/news/dvizhenie-po-puteprovodu-u-myzinskogo-mosta-polnostyu-otkryli-posle-remonta/",
-  "createdAt": 1796648218719
+  "createdAt": 1796648218719,
+  "tr": {
+   "ru": {
+    "t": "Путепровод у Мызинского моста в Нижнем Новгороде полностью открыт после капитального ремонта",
+    "s": "Как сообщил мэр города Юрий Шалабаев, движение по путепроводу, впервые за 45 лет прошедшему капитальный ремонт, полностью восстановлено; работы начались 17 января 2025 года в рамках национального проекта «Инфраструктура для жизни». Ремонт проводился в три этапа: заменены покрытие, пролётные балки и плита, усилены опоры, обновлены гидроизоляция, освещение и система водоотвода."
+   },
+   "en": {
+    "t": "Overpass near Myza Bridge in Nizhny Novgorod fully reopened after major repair",
+    "s": "Mayor Yuri Shalabaev reported that traffic has been fully restored on the overpass, which underwent major repair for the first time in 45 years; work began on 17 January 2025 under the national project \"Infrastructure for Life\". The repair was carried out in three stages: the surfacing, span beams and slab were replaced, the piers were strengthened, and the waterproofing, lighting and drainage system were renewed."
+   }
+  }
  },
  {
   "id": "d20261207-13",
@@ -6621,7 +6741,17 @@
   "summary": "“Grodnoavtodor” ma’lumotiga ko‘ra, R-145 Grodno–Ostrino–Radun yo‘lining 39-km dagi Bervyanka daryosi ustidagi ko‘prikda harakat 2026-yil 14-dekabrda tiklanadi. Ko‘prik 15-sentabrdan to‘liq yopilgan edi, qolgan ishlar qatnov qismidan tashqarida bajariladi.",
   "source": "GS.BY",
   "url": "https://www.gs.by/2026/12/07/most-cherez-bervyanku-na-trasse-grodno-ostrino-otkroyut-ranshe-sroka/",
-  "createdAt": 1796648218720
+  "createdAt": 1796648218720,
+  "tr": {
+   "ru": {
+    "t": "Мост через реку Бервянка на дороге Гродно–Острино откроется досрочно 14 декабря",
+    "s": "По данным «Гродноавтодора», движение по мосту через реку Бервянка на 39-м км дороги Р-145 Гродно–Острино–Радунь будет восстановлено 14 декабря 2026 года. Мост был полностью закрыт с 15 сентября, оставшиеся работы будут выполняться за пределами проезжей части."
+   },
+   "en": {
+    "t": "Bridge over the Bervyanka River on the Grodno–Ostrino road to open ahead of schedule on 14 December",
+    "s": "According to Grodnoavtodor, traffic on the bridge over the Bervyanka River at km 39 of the R-145 Grodno–Ostrino–Radun road will be restored on 14 December 2026. The bridge had been fully closed since 15 September; the remaining work will be carried out outside the carriageway."
+   }
+  }
  },
  {
   "id": "d20261207-14",
@@ -6633,7 +6763,17 @@
   "summary": "Osan meri Cho Yong-xo e’lon qilishicha, eng yirik loyiha — Nueup-dongdan 1-milliy yo‘lgacha bo‘lgan 1,54 km lik Kyonbu temiryo‘li kesishmasi yo‘li uchun 133,9 mlrd von ajratilgan, u 2029-yil dekabrida to‘liq ochiladi. Shuningdek, 590 metrlik olti qatorli bog‘lovchi yo‘l 2027-yil iyunida, Devon yer osti o‘tish yo‘li esa 2028-yil dekabrida vaqtincha ikki qatorda ochilishi rejalashtirilgan.",
   "source": "Joongdo Ilbo",
   "url": "https://m.joongdo.co.kr/view.php?key=20261207010002308",
-  "createdAt": 1796648218721
+  "createdAt": 1796648218721,
+  "tr": {
+   "ru": {
+    "t": "В корейском городе Осан до 2029 года построят шесть основных дорог",
+    "s": "По сообщению мэра Осана Чо Ён Хо, на крупнейший проект — дорогу длиной 1,54 км с пересечением железной дороги Кёнбу от Ныып-дона до национальной дороги № 1 — выделено 133,9 млрд вон; она будет полностью открыта в декабре 2029 года. Также планируется открыть шестиполосную соединительную дорогу длиной 590 м в июне 2027 года, а подземный проезд Двон — временно по двум полосам в декабре 2028 года."
+   },
+   "en": {
+    "t": "Six major roads to be built in Osan, Korea, by 2029",
+    "s": "Osan Mayor Cho Yong-ho announced that 133.9 billion won has been allocated for the largest project — a 1.54 km road crossing the Gyeongbu railway from Nueup-dong to National Road 1 — which will fully open in December 2029. A 590-metre six-lane connecting road is also planned to open in June 2027, and the Dwon underpass to open temporarily with two lanes in December 2028."
+   }
+  }
  },
  {
   "id": "d20261207-15",
@@ -6645,7 +6785,17 @@
   "summary": "Yongin shahri Choin-gu, Pogok-eup, Dunjeon-ri hududida Dunjeon boshlang‘ich maktabigacha boradigan uzunligi 380 m, kengligi 20 m bo‘lgan yangi yo‘lni foydalanishga topshirdi. Loyiha shahar byudjetidan 17,5 mlrd von hisobiga amalga oshirilgan va tor mahalliy yo‘ldagi tirbandlikni kamaytirishi kutilmoqda.",
   "source": "Ilgan Today (일간투데이)",
   "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808791",
-  "createdAt": 1796648218722
+  "createdAt": 1796648218722,
+  "tr": {
+   "ru": {
+    "t": "В Ёнъине открыта новая городская дорога длиной 380 м стоимостью 17,5 млрд вон",
+    "s": "Город Ёнъин ввёл в эксплуатацию в районе Дунджон-ри, Погок-ып, Чхоин-гу новую дорогу длиной 380 м и шириной 20 м, ведущую к начальной школе Дунджон. Проект реализован за счёт городского бюджета в объёме 17,5 млрд вон и, как ожидается, уменьшит заторы на узкой местной дороге."
+   },
+   "en": {
+    "t": "New 380-metre city road worth 17.5 billion won opens in Yongin",
+    "s": "Yongin City has opened a new road 380 m long and 20 m wide leading to Dunjeon Elementary School in Dunjeon-ri, Pogok-eup, Cheoin-gu. The project was funded from the city budget at a cost of 17.5 billion won and is expected to reduce congestion on a narrow local road."
+   }
+  }
  },
  {
   "id": "d20261207-16",
@@ -6657,7 +6807,17 @@
   "summary": "Sokcho shahri Eunggol qishlog‘i va Cheongho-dong hududlarida uchta yo‘l loyihasini dekabr oyida tugatishni rejalashtirmoqda. Ular orasida Eunggoldagi 360 metrlik va Cheongho-dongdagi 210 metrlik yo‘llar hamda Yongnangho ko‘liga bog‘lovchi yo‘l bor.",
   "source": "News1",
   "url": "https://www.news1.kr/local/kangwon/6378281",
-  "createdAt": 1796648218723
+  "createdAt": 1796648218723,
+  "tr": {
+   "ru": {
+    "t": "В Сокчхо в этом месяце завершится строительство трёх дорог по градостроительному плану",
+    "s": "Город Сокчхо планирует в декабре завершить три дорожных проекта в деревне Ынгголь и районе Чхонхо-дон. Среди них дороги длиной 360 м в Ынгголе и 210 м в Чхонхо-доне, а также дорога, ведущая к озеру Ённанхо."
+   },
+   "en": {
+    "t": "Sokcho to complete construction of three city-plan roads this month",
+    "s": "Sokcho City plans to complete three road projects in Eunggol village and the Cheongho-dong area in December. They include a 360-metre road in Eunggol and a 210-metre road in Cheongho-dong, as well as a road connecting to Yongnangho Lake."
+   }
+  }
  },
  {
   "id": "d20261207-17",
@@ -6669,7 +6829,17 @@
   "summary": "RTA ko‘rgazmada Dubai Mobility Labs (248 sinov ssenariysi), Dubai Glydways avtonom tizimi (sinovlarda 3 ming km dan ortiq yurish) va 30 dan ortiq birlikdan iborat ko‘chma texnik ko‘rik xizmatini taqdim etadi. Shuningdek, 57 turdagi aktivni kuzatuvchi aqlli inspeksiya tizimi va 2027-yil oxirigacha RTA operatsiyalarining 50 foizida agentli sun’iy intellektni joriy etish maqsadi e’lon qilindi.",
   "source": "RTA (Dubay)",
   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/13-initiatives-harnessing-ai-to-advance-mobility-at-gitex-global-2026",
-  "createdAt": 1796648218724
+  "createdAt": 1796648218724,
+  "tr": {
+   "ru": {
+    "t": "RTA Дубая представит на GITEX GLOBAL 2026 13 инициатив на основе искусственного интеллекта в транспорте",
+    "s": "На выставке RTA представит Dubai Mobility Labs (248 тестовых сценариев), автономную систему Dubai Glydways (более 3 тыс. км пробега в испытаниях) и мобильную службу техосмотра из более чем 30 единиц. Также объявлены интеллектуальная система инспекции, отслеживающая 57 типов активов, и цель внедрить агентный искусственный интеллект в 50 % операций RTA до конца 2027 года."
+   },
+   "en": {
+    "t": "Dubai RTA to showcase 13 AI-based transport initiatives at GITEX GLOBAL 2026",
+    "s": "At the exhibition, RTA will present Dubai Mobility Labs (248 test scenarios), the Dubai Glydways autonomous system (more than 3,000 km travelled in trials) and a mobile technical inspection service of more than 30 units. A smart inspection system monitoring 57 types of assets and a goal of introducing agentic artificial intelligence in 50% of RTA operations by the end of 2027 were also announced."
+   }
+  }
  },
  {
   "id": "d20261207-18",
@@ -6681,7 +6851,17 @@
   "summary": "Tyanszin yo‘l harakati politsiyasi ma’lumotiga ko‘ra, 6-dekabr kuni shahar hududidagi barcha tezyurar avtomobil yo‘llari to‘liq yopildi. Xabarda yopilish sababi ko‘rsatilmagan.",
   "source": "京报网 (Beijing Daily)",
   "url": "https://news.bjd.com.cn/2026/12/06/12057229.shtml",
-  "createdAt": 1796648218725
+  "createdAt": 1796648218725,
+  "tr": {
+   "ru": {
+    "t": "Все скоростные дороги на территории Тяньцзиня временно закрыты",
+    "s": "По данным дорожной полиции Тяньцзиня, 6 декабря все скоростные автомобильные дороги на территории города были полностью закрыты. Причина закрытия в сообщении не указана."
+   },
+   "en": {
+    "t": "All expressways in the Tianjin area temporarily closed",
+    "s": "According to the Tianjin traffic police, on 6 December all expressways within the city area were completely closed. The reason for the closure was not given in the report."
+   }
+  }
  },
  {
   "id": "d20261207-19",
@@ -6693,7 +6873,17 @@
   "summary": "6-dekabr kuni Istanbulning bir qator tumanlariga qor yog‘ib, kvadrat metrga 15–30 kg yog‘in kutildi. Gubernator Davut Gul 5 sm qor ham harakatni izdan chiqarishi mumkinligini aytib, haydovchilarni muzlama va bo‘ronga qarshi ehtiyotkor bo‘lishga chaqirdi.",
   "source": "Daily Sabah",
   "url": "https://www.dailysabah.com/turkiye/istanbul/snow-covers-parts-of-istanbul-as-temperatures-approach-freezing",
-  "createdAt": 1796648218726
+  "createdAt": 1796648218726,
+  "tr": {
+   "ru": {
+    "t": "Из-за снегопада в Стамбуле губернаторство предупредило о гололёде на дорогах",
+    "s": "6 декабря в ряде районов Стамбула выпал снег, ожидалось 15–30 кг осадков на квадратный метр. Губернатор Давут Гюль заявил, что даже 5 см снега могут нарушить движение, и призвал водителей соблюдать осторожность из-за гололёда и метели."
+   },
+   "en": {
+    "t": "Istanbul governorate warns of icy roads due to snowfall",
+    "s": "On 6 December, snow fell in a number of Istanbul districts, with 15–30 kg of precipitation per square metre expected. Governor Davut Gül said that even 5 cm of snow could disrupt traffic and urged drivers to be careful of ice and blizzards."
+   }
+  }
  },
  {
   "id": "d20261207-20",
@@ -6705,6 +6895,16 @@
   "summary": "Jorjiya transport departamenti 7-dekabrdan Talmadj memorial ko‘prigida ikki yo‘nalishda chetki qatorlarni yopishni boshladi; cheklovlar 2030–2031-yillargacha davom etishi kutilmoqda. Loyiha yirik kemalar o‘tishi uchun ko‘prikni vantli tizim yordamida 20 futga ko‘tarishni ko‘zda tutadi.",
   "source": "tl;dr daily news (WJCL, WTOC asosida)",
   "url": "https://tldrdailynews.com/news/business/infrastructure/gdot-to-begin-talmadge-bridge-lane-closures-dec-7-kegstdw2jb",
-  "createdAt": 1796648218727
+  "createdAt": 1796648218727,
+  "tr": {
+   "ru": {
+    "t": "В Саванне начались закрытия полос для подъёма моста Толмаджа на 20 футов",
+    "s": "Департамент транспорта Джорджии с 7 декабря начал закрывать крайние полосы в обоих направлениях на мемориальном мосту Толмаджа; ограничения, как ожидается, продлятся до 2030–2031 годов. Проект предусматривает подъём моста на 20 футов с помощью вантовой системы для прохода крупных судов."
+   },
+   "en": {
+    "t": "Lane closures begin in Savannah for raising the Talmadge Bridge by 20 feet",
+    "s": "From 7 December, the Georgia Department of Transportation began closing the outer lanes in both directions on the Talmadge Memorial Bridge; the restrictions are expected to last until 2030–2031. The project provides for raising the bridge by 20 feet using a cable-stayed system to allow large vessels to pass."
+   }
+  }
  }
 ]
