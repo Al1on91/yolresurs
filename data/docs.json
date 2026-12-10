@@ -10404,6 +10404,10 @@
    "uz": {
     "t": "To‘liq kompozit ko‘prik piyodalar yo‘lagi",
     "ab": "Tor ko‘prikka piyodalar yo‘lagi qo‘shish uchun an’anaviy po‘lat-beton yechim juda og‘ir (har yugurik fut uchun qariyb 300 funt) va korroziyaga moyil bo‘lgani sababli to‘liq kompozit konsol yo‘lak ishlab chiqildi. Tayanchlar uglerod tola va epoksiddan yasalgan 18 dyuymli qo‘shtavr to‘sinlardan, yo‘lakning o‘zi esa shisha tolali fermadan iborat bo‘ldi. 16 650 funtlik loyiha yuklamasigacha statik sinovda buzilish belgisi kuzatilmadi, eng katta kuchlanish taxminan 10 ksi bo‘lib, mustahkamlikdan ancha past chiqdi, salqilik ham ruxsat etilgan chegaradan kam bo‘ldi; tizim po‘lat-beton variantdan taxminan uch barobar yengil. O‘zbekistondagi tor eski ko‘priklarni piyodalar uchun kengaytirishda tayanch konstruksiyani kuchaytirmasdan yengil kompozit yechimlar qo‘l kelishi mumkin."
+   },
+   "ru": {
+    "t": "Полностью композитный тротуар для моста",
+    "ab": "Поскольку традиционное сталежелезобетонное решение для добавления пешеходного тротуара к узкому мосту слишком тяжёлое (около 300 фунтов на погонный фут) и подвержено коррозии, был разработан полностью композитный консольный тротуар. Опоры выполнены из 18-дюймовых двутавровых балок из углеродного волокна и эпоксидной смолы, а сам тротуар — из стеклопластиковой фермы. При статических испытаниях до проектной нагрузки 16 650 фунтов признаков разрушения не наблюдалось, наибольшее напряжение составило около 10 ksi, что значительно ниже прочности, прогиб также оказался меньше допустимого предела; система примерно в три раза легче сталежелезобетонного варианта. При расширении узких старых мостов в Узбекистане для пешеходов лёгкие композитные решения могут оказаться полезными без усиления опорной конструкции."
    }
   },
   "fileId": "",
@@ -10443,6 +10447,10 @@
    "uz": {
     "t": "Yo‘l poyi va asos qatlamlarida namlik o‘zgarishini cheklovchi geokompozit kapillyar to‘siqli drena",
     "ab": "Asos qatlami va yo‘l poyida namlik to‘planishi ularning mustahkamligini pasaytirib, iz hosil bo‘lishi va ko‘pchishga olib keladi, oddiy drenajlar esa faqat to‘yingan suvni chiqaradi. Tadqiqotchilar uch qatlamli geokompozit kapillyar to‘siqli drena (transport geotekstili, georeshyotka va ajratuvchi geotekstil) yaratib, uni 6,2 m uzunlikdagi sinov qutisidagi yo‘l modelida 6 soatlik va 1 soatlik jala sharoitida sinadi. Uzoq muddatli namlanishda drena berilgan suvning taxminan 37 % ini chiqarib yubordi (ariqqa ~24 %), ko‘p sinovlarda yo‘l poyi namlanmadi, ammo shisha tolali transport qatlami qimmatligi qayd etildi. O‘zbekistonning sho‘rlangan va kapillyar namlik ko‘tariladigan gruntlarida yo‘l poyini suv va tuzdan himoyalash uchun bunday kapillyar to‘siq g‘oyasi juda dolzarb."
+   },
+   "ru": {
+    "t": "Геокомпозитный дренаж с капиллярным барьером для ограничения изменения влажности земляного полотна и оснований дорожной одежды",
+    "ab": "Накопление влаги в слое основания и земляном полотне снижает их прочность, приводя к колееобразованию и пучению, а обычные дренажи отводят только гравитационную воду. Исследователи создали трёхслойный геокомпозитный дренаж с капиллярным барьером (транспортный геотекстиль, георешётка и разделительный геотекстиль) и испытали его на модели дороги в испытательном лотке длиной 6,2 м в условиях 6-часового и 1-часового ливня. При длительном увлажнении дренаж отвёл около 37 % поданной воды (в кювет ~24 %), во многих испытаниях земляное полотно не увлажнилось, однако отмечена высокая стоимость стекловолоконного транспортного слоя. Для защиты земляного полотна от воды и солей на засолённых грунтах Узбекистана с капиллярным подъёмом влаги идея такого капиллярного барьера весьма актуальна."
    }
   },
   "fileId": "",
@@ -10480,6 +10488,10 @@
    "uz": {
     "t": "Raqamli tasvirga ishlov berish orqali to‘ldiruvchi shaklini tavsiflash",
     "ab": "To‘ldiruvchi donalarining yassi, cho‘ziq va qirrali ekanini qo‘lda shtangensirkul bilan aniqlash sekin va sub’ektiv. Loyihada kameralar, orqa yoritish va tasvirni qayta ishlash dasturiga ega WipShape tizimi takomillashtirilib, 20 ta namunadagi jami 56 926 dona bo‘yicha ASTM D4791 qo‘lda o‘lchash natijalari bilan solishtirildi. Tasvir usuli qo‘lda o‘lchashdan barqarorroq chiqdi (masalan, 12,5 mm fraksiyada qayta tiklanuvchanlik 1,30 % ga qarshi 6,01 %), yangi “o‘rtacha minimal egrilik radiusi” ko‘rsatkichi esa bo‘shliqlik sinovlari bilan bog‘liqlik ko‘rsatdi; zarbali maydalagichlar kubsimonroq dona berishi ham aniqlandi. O‘zbekiston karyerlari va asfalt zavodlari laboratoriyalarida chaqiq tosh sifatini tez va xolis nazorat qilish uchun bu yondashuv foydali."
+   },
+   "ru": {
+    "t": "Определение формы зёрен заполнителя с помощью цифровой обработки изображений",
+    "ab": "Определение лещадности, удлинённости и угловатости зёрен заполнителя вручную штангенциркулем — медленно и субъективно. В проекте была усовершенствована система WipShape с камерами, подсветкой и программой обработки изображений, и её результаты сопоставлены с ручными измерениями по ASTM D4791 для 56 926 зёрен в 20 пробах. Метод изображений оказался стабильнее ручного измерения (например, воспроизводимость для фракции 12,5 мм — 1,30 % против 6,01 %), а новый показатель «средний минимальный радиус кривизны» показал связь с испытаниями на пустотность; также установлено, что ударные дробилки дают более кубовидные зёрна. Этот подход полезен для быстрого и объективного контроля качества щебня в лабораториях карьеров и асфальтобетонных заводов Узбекистана."
    }
   },
   "fileId": "",
@@ -10517,6 +10529,10 @@
    "uz": {
     "t": "Jamoat transporti uchun keng maydonli optik sirt ifloslanishini aniqlash tizimi",
     "ab": "Ko‘priklar va shamol ochiq uchastkalardagi “qora muz” jiddiy xavf bo‘lgani uchun samolyotlarda qo‘llanadigan IceHawk lazer-polyarizatsion muz detektori yo‘l sirtini masofadan kuzatishga moslashtirildi. Skandinaviya, Shimoliy Amerika va Osiyoda ma’lumot yig‘ilgach, burilib-egiluvchi lazer yo‘l sirti sensori prototiplari yasalib, sinovdan o‘tkazildi; tasvirda muz qizil, qor to‘q ko‘k, suv och ko‘k rangda ko‘rsatiladi. Laboratoriya baholariga ko‘ra 23 fut balandlikka o‘rnatilganda qor va muz 75 futgacha, suv ko‘lmaklari taxminan 45–50 futgacha aniqlanadi, ammo bu raqamlar dala sinovida to‘liq tasdiqlanmagan. Tog‘ dovonlari va ko‘priklarda qishki xizmatni o‘z vaqtida yuborish uchun bunday masofaviy sensorlar O‘zbekiston yo‘llari uchun ham qiziqarli."
+   },
+   "ru": {
+    "t": "Разработка системы оптического обнаружения загрязнения поверхности на большой площади для общественного транспорта",
+    "ab": "Поскольку «чёрный лёд» на мостах и открытых ветру участках представляет серьёзную опасность, лазерно-поляризационный детектор льда IceHawk, применяемый в авиации, был адаптирован для дистанционного контроля поверхности дороги. После сбора данных в Скандинавии, Северной Америке и Азии были изготовлены и испытаны прототипы поворотно-наклонного лазерного датчика поверхности дороги; на изображении лёд показывается красным, снег — тёмно-синим, вода — голубым цветом. По лабораторным оценкам, при установке на высоте 23 футов снег и лёд обнаруживаются на расстоянии до 75 футов, лужи воды — примерно до 45–50 футов, однако эти цифры полностью не подтверждены полевыми испытаниями. Такие дистанционные датчики представляют интерес и для дорог Узбекистана — для своевременного направления зимней службы на горные перевалы и мосты."
    }
   },
   "fileId": "",
@@ -10555,6 +10571,10 @@
    "uz": {
     "t": "Vant tebranishini boshqarish uchun moslashuvchan dempfer",
     "ab": "Vantli ko‘priklar vantlari yomg‘ir-shamol ta’sirida 1–2 m gacha tebranadi, oddiy mexanik dempferlar esa faqat vant uchiga yaqin joyda samarali. Tadqiqotda ikki tijoriy magnitoreologik (MR) dempfer tok, chastota va harorat ta’sirida sinab ko‘rilib, so‘ng sozlangan massali dempfer bilan birlashtirilgan maxsus TMD-MR qurilmasi yasaldi va 7,16 m uzunlikdagi masshtabli vant modelida tekshirildi. Gibrid dempfer tebranishni boshqarilmagan holatning taxminan 20 % iga tushirdi, toksiz (passiv) rejimda ham ishladi, ammo rezonansdan tashqarida tokni oshirish natijani yomonlashtirishi mumkinligi aniqlandi. O‘zbekistonda yangi vantli ko‘priklarni loyihalash va saqlashda tebranishni moslashuvchan boshqarish tajribasi foydali bo‘ladi."
+   },
+   "ru": {
+    "t": "Разработка адаптивного демпфера для гашения колебаний вант",
+    "ab": "Ванты вантовых мостов под воздействием дождя и ветра колеблются с амплитудой до 1–2 м, а обычные механические демпферы эффективны только вблизи конца ванты. В исследовании два коммерческих магнитореологических (MR) демпфера были испытаны при различных токе, частоте и температуре, затем было изготовлено специальное устройство TMD-MR, объединённое с настроенным массовым демпфером, и проверено на масштабной модели ванты длиной 7,16 м. Гибридный демпфер снизил колебания примерно до 20 % от неуправляемого состояния, работал и в обесточенном (пассивном) режиме, однако установлено, что вне резонанса увеличение тока может ухудшить результат. Опыт адаптивного управления колебаниями будет полезен при проектировании и содержании новых вантовых мостов в Узбекистане."
    }
   },
   "fileId": "",
@@ -10593,6 +10613,10 @@
    "uz": {
     "t": "Ish zonalari va hodisalarni boshqarish tizimlari uchun ilg‘or transport sensori",
     "ab": "Vaqtinchalik ish zonalarida mavjud harakat sensorlarini o‘rnatish, sozlash va quvvat bilan ta’minlash qiyin va qimmat bo‘lgani uchun “qo‘yib unutiladigan” ko‘chma sensor prototipi yaratildi. Qurilmada K-diapazonli Doppler radar, qiyalikni sezuvchi raqamli kompas, quyosh paneli bilan akkumulyator va GPS-li sun’iy yo‘ldosh aloqa terminali birlashtirildi. Aleksandriya (Virjiniya) ko‘chasidagi sinovda 97 ta tezlik o‘lchami yig‘ildi, ma’lumot uzatish 5–10 soniya davom etdi, qurilma qiyalik 20° dan oshsa ogohlantirdi; uskunaning umumiy narxi 4150 dollar bo‘ldi, ammo ko‘p bo‘lakli yo‘llarda radar aniqligi pasaydi. Uyali aloqa qamrovi zaif uzoq hududlardagi O‘zbekiston yo‘llarida ta’mirlash zonalarini kuzatish uchun bunday avtonom sensorlar qo‘l kelishi mumkin."
+   },
+   "ru": {
+    "t": "Усовершенствованный датчик транспортного потока для систем управления зонами дорожных работ и инцидентами",
+    "ab": "Поскольку установка, настройка и электропитание существующих датчиков движения во временных зонах работ сложны и дороги, был создан прототип мобильного датчика по принципу «установил и забыл». В устройстве объединены доплеровский радар K-диапазона, цифровой компас с датчиком наклона, аккумулятор с солнечной панелью и терминал спутниковой связи с GPS. При испытании на улице в Александрии (Вирджиния) собрано 97 измерений скорости, передача данных занимала 5–10 секунд, устройство предупреждало при наклоне более 20°; общая стоимость оборудования составила 4150 долларов, однако на многополосных дорогах точность радара снижалась. Такие автономные датчики могут пригодиться для контроля зон ремонта на дорогах Узбекистана в удалённых районах со слабым покрытием сотовой связи."
    }
   },
   "fileId": "",
@@ -10630,6 +10654,10 @@
    "uz": {
     "t": "Vertikal kompozit drenalar bilan gruntning suyulishini kamaytirish: to‘liq o‘lchamli sinov",
     "ab": "Suvga to‘yingan bo‘sh qumlarda zilzila paytida grunt suyulib, yo‘l va ko‘priklarga katta zarar yetkazadi, uni zichlashtirishning an’anaviy usullari esa qimmat va sekin. Vankuver yaqinidagi sinov maydonida 10 sm diametrli teshikli plastik drenalar 1,22 m oraliqda 12,8 m chuqurlikkacha o‘rnatilib, so‘ng portlatish orqali suyulish sun’iy hosil qilindi. Drenalar dastlabki suyulishning oldini olmadi, lekin g‘ovak bosimini ancha tez pasaytirdi va cho‘kishni ishlov berilmagan maydondagining taxminan 60 % iga kamaytirdi; narxi kvadrat metr uchun ~48 dollar bo‘lib, tosh ustunlar (~107) va vibrozichlashdan (~75) arzon chiqdi. Seysmik faol O‘zbekistonda suvga to‘yingan qumli gruntlardagi ko‘prik va ko‘tarmalarni himoyalash uchun bu usul e’tiborga loyiq."
+   },
+   "ru": {
+    "t": "Снижение разжижения грунтов с помощью вертикальных композитных дрен: натурные испытания",
+    "ab": "В водонасыщенных рыхлых песках при землетрясении происходит разжижение грунта, наносящее большой ущерб дорогам и мостам, а традиционные методы их уплотнения дороги и медленны. На испытательной площадке близ Ванкувера перфорированные пластиковые дрены диаметром 10 см были установлены с шагом 1,22 м на глубину до 12,8 м, после чего разжижение было вызвано искусственно взрывом. Дрены не предотвратили первоначальное разжижение, но значительно быстрее снизили поровое давление и уменьшили осадку примерно до 60 % от осадки на необработанной площадке; стоимость составила ~48 долларов за квадратный метр, что дешевле каменных колонн (~107) и виброуплотнения (~75). В сейсмически активном Узбекистане этот метод заслуживает внимания для защиты мостов и насыпей на водонасыщенных песчаных грунтах."
    }
   },
   "fileId": "",
@@ -10669,6 +10697,10 @@
    "uz": {
     "t": "Ko‘prikning seysmik cheklagichlari uchun tolali plastiklar",
     "ab": "Zilzila paytida ko‘prik oraliq qurilmalari tayanchdan sirg‘alib tushmasligi uchun qo‘llanadigan po‘lat trosli cheklagichlarni o‘rnatish uchun betonni teshish kerak, ularni ko‘zdan kechirish ham qiyin. Tadqiqotda shisha va uglerod tolali plastik (FRP) lentalar turli deformatsiya tezligida cho‘zishga, betonga yopishishi esa 40 ta namunada sug‘urib olishga sinaldi, so‘ng FRP cheklagichlar loyihalanib, silkituvchi stolda tekshirildi. Elastomer qoplama uglerod lenta mustahkamligini taxminan 40 % ga oshirdi, betonga yopishish mustahkamligi esa yuklash tezligi bilan o‘sdi (50 000 µε/s da ~30 % ga); mualliflar FRP cheklagichlarni po‘latga istiqbolli muqobil deb baholadi. Seysmik faol O‘zbekistonda mavjud ko‘priklarni zilzilaga moslab kuchaytirishda bu yengil va korroziyaga chidamli yechim foydali bo‘lishi mumkin."
+   },
+   "ru": {
+    "t": "Исследование волокнистых пластиков для сейсмических ограничителей мостов",
+    "ab": "Для установки стальных тросовых ограничителей, применяемых для предотвращения соскальзывания пролётных строений моста с опор при землетрясении, требуется сверлить бетон, а их осмотр также затруднён. В исследовании ленты из стекло- и углепластика (FRP) испытаны на растяжение при различных скоростях деформации, а их сцепление с бетоном — на выдёргивание на 40 образцах; затем были запроектированы FRP-ограничители и проверены на сейсмоплатформе. Эластомерное покрытие повысило прочность углеродной ленты примерно на 40 %, а прочность сцепления с бетоном росла со скоростью нагружения (при 50 000 µε/s — на ~30 %); авторы оценили FRP-ограничители как перспективную альтернативу стали. В сейсмически активном Узбекистане это лёгкое и коррозионностойкое решение может быть полезно при сейсмоусилении существующих мостов."
    }
   },
   "fileId": "",
@@ -10706,6 +10738,10 @@
    "uz": {
     "t": "Mobil geofizik texnologiya: loyihada kutilmagan to‘siqlarni kamaytirish uchun yer osti tekshiruvi",
     "ab": "Yo‘l qurilishidagi kechikishlarning asosiy sabablaridan biri — oldindan ma’lum bo‘lmagan yer osti sharoitlari: ko‘milgan kommunikatsiyalar, eski quvurlar, kutilmagan grunt o‘zgarishlari. Loyihada kvadrotsiklga tirkalgan EM3 elektromagnit induksiya tizimi (soatiga 8–16 km tezlikda, ~6 m chuqurlikkacha) Kaliforniyadagi ikki yo‘l loyihasida sinaldi. I-80 yo‘lida ikki kunda qariyb 32 mil chiziq tekshirilib, 58 ta ko‘ndalang ob’ekt topildi, ulardan 18 tasi chizmalarda yo‘q edi (jumladan, rejaga kiritilmagan quvurlar); boshqa uchastkada esa neft ifloslanishi bo‘lishi mumkin bo‘lgan yuqori o‘tkazuvchanlik zonasi aniqlandi. O‘zbekistonda yo‘llarni rekonstruksiya qilishda eski kommunikatsiyalar xaritasi ko‘pincha to‘liq emas, shuning uchun burg‘ilashdan oldin tezkor geofizik tekshiruv loyihalash xatolari va kechikishlarni kamaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Мобильная геофизическая технология: инструмент предварительного обследования подземного пространства для сокращения непредвиденных препятствий при реализации проектов",
+    "ab": "Одна из основных причин задержек в дорожном строительстве — заранее неизвестные подземные условия: заглублённые коммуникации, старые трубы, неожиданные изменения грунта. В проекте система электромагнитной индукции EM3, буксируемая квадроциклом (при скорости 8–16 км/ч, на глубину до ~6 м), была испытана на двух дорожных проектах в Калифорнии. На дороге I-80 за два дня обследовано почти 32 мили профилей и обнаружено 58 поперечных объектов, 18 из которых отсутствовали на чертежах (в том числе не учтённые в плане трубы); на другом участке выявлена зона высокой проводимости, возможно связанная с нефтяным загрязнением. В Узбекистане при реконструкции дорог схемы старых коммуникаций часто неполны, поэтому оперативное геофизическое обследование перед бурением может сократить ошибки проектирования и задержки."
    }
   },
   "fileId": "",
@@ -10744,6 +10780,10 @@
    "uz": {
     "t": "To‘ldiruvchi shakli tasvir tahlili orqali qoplama mikroteksturasini bashorat qilish metodikasi",
     "ab": "Qoplamaning ho‘l holatdagi ishqalanishi past bo‘lsa, avariyalar ko‘payadi, ammo an’anaviy Britaniya mayatnik sinovi to‘ldiruvchilarni bir-biridan yaxshi ajrata olmaydi. Tadqiqotchilar donalarni Micro-Deval barabanida silliqlab, sirt teksturasini AIMS tasvir tizimida o‘lchadilar va natijani Texasdagi IH-20 yo‘lining to‘qqizta sinov uchastkasida tekshirdilar. Ishqalanishni aralashma turi emas, to‘ldiruvchi turi belgiladi: 2005 yilda qumtosh qo‘llangan uchastkalarda ishqalanish soni ~48, kvarsitda 40, kremniyli shag‘alda ~37 bo‘ldi; bir xil teksturali donalar yaxshiroq natija berdi. O‘zbekistonda asfalt uchun mahalliy chaqiq tosh manbalarini tanlashda ularning silliqlanishga chidamliligini oldindan baholash yo‘l harakati xavfsizligini oshirishga xizmat qiladi."
+   },
+   "ru": {
+    "t": "Связь текстуры заполнителя со сцепными качествами асфальтобетонного покрытия на основе анализа изображений формы заполнителя",
+    "ab": "При низком коэффициенте сцепления покрытия во влажном состоянии число аварий растёт, однако традиционное испытание британским маятником плохо различает заполнители между собой. Исследователи полировали зёрна в барабане Micro-Deval, измеряли текстуру поверхности системой изображений AIMS и проверили результат на девяти опытных участках дороги IH-20 в Техасе. Сцепление определял тип заполнителя, а не тип смеси: на участках, построенных в 2005 году с песчаником, число сцепления составило ~48, с кварцитом — 40, с кремнистым гравием — ~37; зёрна с однородной текстурой показали лучший результат. Предварительная оценка стойкости местных источников щебня к полировке при выборе их для асфальтобетона в Узбекистане служит повышению безопасности дорожного движения."
    }
   },
   "fileId": "",
@@ -10781,6 +10821,10 @@
    "uz": {
     "t": "Asfalt aralashmalarining past haroratdagi siljuvchanligini aniqlovchi oddiy sinov",
     "ab": "Past haroratdagi yoriqlar sovuq hududlarda asfalt qoplamaning asosiy nuqsoni, uni baholovchi standart IDT sinovi esa qimmat uskunani talab qiladi. Minnesota universiteti jamoasi bitum sinovida keng tarqalgan egiluvchi balka reometrida (BBR) asfalt aralashmasidan kesilgan yupqa balkachalarni sinash mumkinligini tekshirdi: 660 ta balka uch haroratda sinaldi. Ikkita yuqoriroq haroratda laboratoriya aralashmalari uchun IDT bikrligi BBR qiymatining taxminan 86,5% ini tashkil qildi, eng past haroratdagi natijalar esa ishonchsiz bo‘lib, ular yuqoriroq haroratlardan hisoblab topilishi tavsiya etildi; AASHTO uchun standart loyihasi tayyorlandi. Qishi sovuq, haroratlar farqi katta bo‘lgan O‘zbekiston hududlari uchun asfaltning past haroratga chidamliligini mavjud laboratoriya uskunasi bilan arzon baholash imkonini beradi."
+   },
+   "ru": {
+    "t": "Разработка простого испытания для определения податливости при ползучести асфальтобетонных смесей при низких температурах",
+    "ab": "Низкотемпературные трещины — основной дефект асфальтобетонного покрытия в холодных регионах, а оценивающее их стандартное испытание IDT требует дорогостоящего оборудования. Группа Миннесотского университета проверила возможность испытания тонких балочек, вырезанных из асфальтобетонной смеси, на реометре изгиба балки (BBR), широко используемом при испытании битума: 660 балочек испытаны при трёх температурах. При двух более высоких температурах жёсткость по IDT для лабораторных смесей составила около 86,5 % от значения BBR, результаты при самой низкой температуре оказались ненадёжными, и их рекомендовано рассчитывать по более высоким температурам; подготовлен проект стандарта для AASHTO. Для регионов Узбекистана с холодной зимой и большими перепадами температур это позволяет недорого оценивать низкотемпературную стойкость асфальтобетона на имеющемся лабораторном оборудовании."
    }
   },
   "fileId": "",
@@ -10820,6 +10864,10 @@
    "uz": {
     "t": "Bitum va aralashmaning mo‘rtlashish haroratini akustik emissiya bilan aniqlash sinovi",
     "ab": "Sovuq iqlimda asfalt qoplamaning termik yorilishi keng tarqalgan, ammo uni tez va arzon baholaydigan amaliy sinov yo‘q edi. Illinoys universiteti olimlari bitum plyonkasi va asfalt namunalarini +20 °C dan −50 °C gacha sovutib, mikroyoriqlar paydo bo‘lganda chiqadigan tovush to‘lqinlarini akustik emissiya datchiklari bilan qayd etdilar va birinchi kuchli signal haroratini “mo‘rtlashish harorati” deb belgiladilar. Natijalar BBR sinoviga juda yaqin chiqdi (masalan, −36,3 °C va −34,5 °C), takrorlanuvchanlik koeffitsiyenti asosan 1–6% bo‘ldi; RAP qo‘shilgan aralashmalarning mo‘rtlashish harorati yuqoriroq ekani aniqlandi, mualliflar qurilmani tijoriy ishlab chiqishga tayyor deb baholadi. O‘zbekistonda qayta ishlangan asfalt (RAP) qo‘llash kengayayotgan va qishki sovuqlar ham bo‘ladigan sharoitda bitumning past haroratdagi sifatini nazorat qilish uchun bu usul qiziqarli."
+   },
+   "ru": {
+    "t": "Испытание на основе акустической эмиссии для определения температуры охрупчивания битумного вяжущего и асфальтобетонной смеси",
+    "ab": "В холодном климате температурное трещинообразование асфальтобетонного покрытия широко распространено, однако практичного испытания для его быстрой и недорогой оценки не было. Учёные Иллинойсского университета охлаждали плёнки битума и образцы асфальтобетона от +20 °C до −50 °C, регистрируя датчиками акустической эмиссии звуковые волны, возникающие при появлении микротрещин, и определили температуру первого сильного сигнала как «температуру охрупчивания». Результаты оказались очень близки к испытанию BBR (например, −36,3 °C и −34,5 °C), коэффициент воспроизводимости составил в основном 1–6 %; установлено, что у смесей с добавлением RAP температура охрупчивания выше, и авторы оценили устройство как готовое к коммерческой разработке. В условиях Узбекистана, где расширяется применение переработанного асфальтобетона (RAP) и бывают зимние морозы, этот метод интересен для контроля качества битума при низких температурах."
    }
   },
   "fileId": "",
@@ -10858,6 +10906,10 @@
    "uz": {
     "t": "Mikrobli bio-sement bilan yo‘l qiyaliklarini tez tiklash",
     "ab": "Yong‘in yoki qurilishdan keyin yalang‘och qolgan yo‘l qiyaliklari shamol va suvdan yemirilib, chang ko‘taradi va suv o‘tkazgich quvurlarni loyqa bilan to‘ldiradi. Tadqiqotda S. pasteurii bakteriyasi, karbamid va kalsiy xloridi bilan bir martalik, kam dozali mikrobli kalsit cho‘ktirish (BioCaN) usuli uch xil gruntda laboratoriyada hamda Janubiy Dakotadagi 16 ta dala maydonchasida an’anaviy usullar bilan solishtirildi. Ishlov berilmagan qumning sirt mustahkamligi 0 bo‘lsa, 0,5x dozada taxminan 240 kPa, 2x dozada 430 kPa dan oshdi; qobiq eroziya va changni kamaytirgani holda o‘simlik o‘sishiga to‘sqinlik qilmadi, biroq eritma suvga to‘kilsa evtrofikatsiya xavfi borligi qayd etildi. Quruq va changli iqlimli O‘zbekistonda, ayniqsa Orolbo‘yi va cho‘l hududlaridagi yo‘l qiyaliklari va yo‘l bo‘yi chang nazorati uchun bu usul e’tiborga loyiq."
+   },
+   "ru": {
+    "t": "Быстрое восстановление откосов автомобильных дорог с помощью микробного биоцемента с посевом",
+    "ab": "Откосы дорог, оставшиеся оголёнными после пожара или строительства, разрушаются ветром и водой, пылят и заиливают водопропускные трубы. В исследовании метод однократного малодозного микробного осаждения кальцита (BioCaN) с бактерией S. pasteurii, карбамидом и хлоридом кальция сравнивался с традиционными методами на трёх видах грунта в лаборатории и на 16 полевых площадках в Южной Дакоте. Если поверхностная прочность необработанного песка равнялась 0, то при дозе 0,5x она составила около 240 кПа, при дозе 2x превысила 430 кПа; корка снижала эрозию и пыль, не препятствуя росту растений, однако отмечен риск эвтрофикации при попадании раствора в воду. В Узбекистане с сухим и пыльным климатом этот метод заслуживает внимания для откосов дорог и борьбы с придорожной пылью, особенно в Приаралье и пустынных районах."
    }
   },
   "fileId": "",
@@ -15689,6 +15741,10 @@
    "uz": {
     "t": "Ta’mirlovchi kimyoviy moddalarni ichkaridan sekin ajratish orqali ko‘prik va qoplamalarni foydalanish davrida ta’mirlash",
     "ab": "Betonda yoriq paydo bo‘lganda uning ichiga joylangan shisha naychalar sinib, yelimni o‘zi yoriqqa chiqarishi — ya’ni inshootni to‘xtatmasdan \"o‘z-o‘zini ta’mirlash\" g‘oyasi sinaldi. Laboratoriya ramalarida, to‘rtta to‘liq o‘lchamli ko‘prik qoplamasi plitasida va kichik balkalarda sianoakrilat, epoksid va silikon yelimlar tekshirildi. Sianoakrilat yoriqlarni eng mustahkam yopdi; faqat sirtqi yelimli plita ikkinchi yuklashda dastlabki 1500 psi o‘rniga taxminan 1800 psi ko‘tardi (≈20% ko‘p), nazorat plitasi esa ≈33% kuchsizlandi, biroq balkalarda yoriq ≈1/3 dyuymgacha kengayib, natija aniq bo‘lmadi. O‘zbekistonda yozgi issiq va keskin harorat farqidan betonning kirishib yorilishi keng tarqalgan, shu sababli bu yondashuv ko‘prik qoplamalarini suv va tuzdan himoya qilishda kelajakda qo‘llanishi mumkin bo‘lgan g‘oya sifatida qiziqarli."
+   },
+   "ru": {
+    "t": "Ремонт мостов и дорожных покрытий в процессе эксплуатации путём внутреннего замедленного высвобождения ремонтных химикатов",
+    "ab": "Была испытана идея «самовосстановления» сооружения без прекращения эксплуатации: при появлении трещины в бетоне заложенные в него стеклянные трубки разрушаются и клей сам выходит в трещину. На лабораторных рамах, четырёх полноразмерных плитах мостового настила и малых балках были проверены цианоакрилатный, эпоксидный и силиконовый клеи. Цианоакрилат наиболее прочно закрывал трещины; только плита с поверхностным клеем при повторном нагружении выдержала около 1800 psi вместо первоначальных 1500 psi (≈ на 20 % больше), контрольная плита ослабла на ≈33 %, однако в балках трещина расширилась до ≈1/3 дюйма, и результат оказался неоднозначным. В Узбекистане широко распространено усадочное трещинообразование бетона от летней жары и резких перепадов температур, поэтому этот подход интересен как идея, которая в будущем может применяться для защиты мостовых настилов от воды и солей."
    }
   },
   "fileId": "",
@@ -15726,6 +15782,10 @@
    "uz": {
     "t": "Past haroratda bitum ishlashini bashorat qilishning mexanikaga asoslangan sinov usuli",
     "ab": "Shimoliy Ontariodagi 17 ta tajriba uchastkasida bir xil PG markali bitumli qoplamalar nega turlicha yorilishi o‘rganildi: bir yo‘lda bir xil markali ikki uchastkada ko‘ndalang yoriqlar soni qariyb 20 baravar farq qildi. Bitumlar uzoqroq (12 va 72 soat) sovuqda saqlanib, spektroskopiya va kesikli namunalarda sinish sinovlari o‘tkazildi; 12 soatdan so‘ng sifatsiz bitumlar markasini 10–13 °C ga yo‘qotdi, yaxshisi faqat 3 °C, sirtqi 2,5 sm qatlamdagi oksidlanish esa laboratoriya RTFO+PAV eskirtirishidan 2,5–4,2 baravar kuchli chiqdi. Muallif sinish energiyasiga asoslangan mezonni taklif qildi va u yoriqlar boshlanishini amaldagi M320 usulidan aniqroq bashorat qildi. O‘zbekistonda qishki sovuq va yozgi kuchli quyosh bitumni tez eskirtiradi, shuning uchun bitum markasini real eskirish sharoitida baholash tamoyili mahalliy bitum sifatini nazorat qilishda foydali."
+   },
+   "ru": {
+    "t": "Основанный на механике метод испытания битумного вяжущего для прогнозирования низкотемпературных эксплуатационных свойств",
+    "ab": "На 17 опытных участках в Северном Онтарио изучалось, почему покрытия с битумом одной марки PG растрескиваются по-разному: на одной дороге на двух участках с битумом одной марки число поперечных трещин различалось почти в 20 раз. Битумы выдерживались на холоде дольше (12 и 72 часа), проводились спектроскопия и испытания на разрушение образцов с надрезом; через 12 часов некачественные битумы теряли 10–13 °C марки, лучший — лишь 3 °C, а окисление в поверхностном слое 2,5 см оказалось в 2,5–4,2 раза сильнее лабораторного старения RTFO+PAV. Автор предложил критерий, основанный на энергии разрушения, и он точнее действующего метода M320 прогнозировал начало трещинообразования. В Узбекистане зимние морозы и сильное летнее солнце быстро старят битум, поэтому принцип оценки марки битума в реальных условиях старения полезен для контроля качества местного битума."
    }
   },
   "fileId": "",
@@ -15763,6 +15823,10 @@
    "uz": {
     "t": "Kompozit bilan o‘ralgan beton ko‘prik elementlarini buzmasdan tekshirish uchun aqlli antenna massivi",
     "ab": "Eskirgan beton ko‘prik elementlarini kuchaytirish uchun ular FRP (shisha yoki uglerod tolali kompozit) bilan o‘raladi, ammo o‘rama ostida beton bilan kompozit orasida havo bo‘shlig‘i (ajralish) paydo bo‘lsa, uni ko‘z bilan ko‘rib bo‘lmaydi. Loyihada ≈10 GGs chastotali mikroto‘lqinni elektron yo‘l bilan fokuslaydigan oltita antenna massividan iborat prototip yaratildi: u taxminan 1 soniyada bir uchastkani skanerlaydi va signalni shikastlanmagan nuqta bilan solishtiradi. Laboratoriyada ikki qatlam FRP ostidagi qalinligi 1–1,5 mm bo‘shliqlar va ko‘p qatlamli kompozit ichidagi ajralishlar aniqlandi, lekin dala sinovlari hali zarurligi qayd etildi. O‘zbekistonda eski temir-beton ko‘priklarni kompozit bilan kuchaytirish ko‘paysa, bunday buzmasdan nazorat usullari ta’mir sifatini tekshirish uchun kerak bo‘ladi."
+   },
+   "ru": {
+    "t": "Интеллектуальная антенная решётка для неразрушающего контроля бетонных элементов мостов, обёрнутых FRP",
+    "ab": "Для усиления изношенных бетонных элементов мостов их обёртывают FRP (стекло- или углеволокнистым композитом), однако если под обёрткой между бетоном и композитом образуется воздушный зазор (отслоение), его невозможно увидеть глазом. В проекте создан прототип из решётки шести антенн, электронно фокусирующей микроволны частотой ≈10 ГГц: он сканирует участок примерно за 1 секунду и сравнивает сигнал с неповреждённой точкой. В лаборатории обнаружены зазоры толщиной 1–1,5 мм под двумя слоями FRP и отслоения внутри многослойного композита, однако отмечено, что полевые испытания ещё необходимы. Если в Узбекистане усиление старых железобетонных мостов композитами станет более распространённым, такие методы неразрушающего контроля понадобятся для проверки качества ремонта."
    }
   },
   "fileId": "",
@@ -15800,6 +15864,10 @@
    "uz": {
     "t": "Ko‘prik tayanchlarini uzoq muddat masofadan kuzatish tizimi",
     "ab": "Ko‘prik tayanchlari suv yuvishi, cho‘kish yoki tiqilib qolgan tayanch qismlar tufayli asta-sekin og‘ishi mumkin, ammo mavjud qimmat datchiklar vaqt o‘tishi bilan \"suzadi\" va sekin harakatni sezmaydi. Loyihada ko‘plab arzon elektrolitik qiyalik datchiklari guruhlarga birlashtirildi va maxsus algoritmlar ularning ma’lumotini tayanchning uch o‘lchamli siljishiga aylantirib, haroratdan kelib chiqadigan oddiy kunlik harakatni ajratdi. Guruhlash signal/shovqin nisbatini ≈1 dan ≈3 ga oshirdi, 0,0265° dan katta og‘ish va 0,045 dyuymli vertikal siljish aniqlandi, Nyu-Yorkdagi ko‘prikda 16 datchikli tizim 13 oydan ortiq uzluksiz ishladi. O‘zbekistonda daryo va kanallar ustidagi ko‘priklar (masalan, sel va yuvilish xavfi bor joylarda) uchun tayanchlarni arzon uzluksiz kuzatish tizimi sifatida ahamiyatli."
+   },
+   "ru": {
+    "t": "Система долговременного дистанционного мониторинга опор мостов",
+    "ab": "Опоры мостов могут постепенно отклоняться из-за подмыва, осадки или заклинивания опорных частей, однако существующие дорогие датчики со временем «дрейфуют» и не фиксируют медленные перемещения. В проекте множество недорогих электролитических датчиков наклона объединено в группы, а специальные алгоритмы преобразовали их данные в трёхмерное перемещение опоры, отделив обычные суточные движения, вызванные температурой. Группировка повысила отношение сигнал/шум с ≈1 до ≈3, были обнаружены наклоны более 0,0265° и вертикальное смещение 0,045 дюйма; на мосту в Нью-Йорке система из 16 датчиков непрерывно проработала более 13 месяцев. Для мостов через реки и каналы в Узбекистане (например, в местах с риском селей и подмыва) это важно как недорогая система непрерывного мониторинга опор."
    }
   },
   "fileId": "",
@@ -15837,6 +15905,10 @@
    "uz": {
     "t": "Ko‘prik qoplamasini to‘liq tasma bo‘yicha akustik skanerlash usulini tadqiq etish",
     "ab": "Ko‘prik qoplamalarida armatura korroziyasidan paydo bo‘ladigan ichki qatlamlanishni zanjir sudrash yoki bolg‘a bilan urib tekshirish sub’ektiv va ko‘p nuqsonni o‘tkazib yuboradi. Loyihada 12 futlik (≈3,7 m) bo‘lakni bir o‘tishda qamrab oladigan, 12 ta oddiy mikrofon va aylanuvchi bolg‘achalardan iborat, sirtga tegmaydigan tirkama skaner yaratildi va nuqsonlar tebranishi chekli elementlar usulida modellashtirildi. Joyida turgan holatda o‘lchangan chastotalar modelga mos keldi va nuqson chegaralari aniq ko‘rindi, ammo harakatlanishda bolg‘achalarning g‘adir-budur sirtdagi shovqini nuqsonlarni yashirib qo‘ydi, shuning uchun prototip hali dalaga tayyor emasligi qayd etildi. O‘zbekistonda ko‘priklarni harakatni to‘xtatmasdan tez tekshirish ehtiyoji katta, bu ish arzon mikrofonlar bilan shunday skaner yaratish yo‘lini ko‘rsatadi."
+   },
+   "ru": {
+    "t": "Исследование метода акустического сканирования на всю ширину полосы для неразрушающего контроля плит мостового настила",
+    "ab": "Проверка внутреннего расслоения плит мостового настила, возникающего от коррозии арматуры, путём протаскивания цепи или простукивания молотком субъективна и пропускает многие дефекты. В проекте создан бесконтактный прицепной сканер из 12 простых микрофонов и вращающихся молоточков, охватывающий за один проход полосу шириной 12 футов (≈3,7 м), а колебания дефектов смоделированы методом конечных элементов. Частоты, измеренные в стоячем положении, совпали с моделью, и границы дефектов были чётко видны, однако при движении шум молоточков на шероховатой поверхности маскировал дефекты, поэтому отмечено, что прототип ещё не готов к полевому применению. В Узбекистане велика потребность в быстром обследовании мостов без остановки движения, и эта работа показывает путь к созданию такого сканера на недорогих микрофонах."
    }
   },
   "fileId": "",
@@ -15874,6 +15946,10 @@
    "uz": {
     "t": "Betondagi xloridni aniqlovchi ikkinchi avlod neytron detektori",
     "ab": "Betondagi xlorid miqdorini aniqlash odatda burg‘ulash, maydalash va kimyoviy tahlil talab qiladi, shu sababli dalada kam bajariladi. Loyihada neytron nurlanishi ta’sirida chiqadigan gamma nurlarni o‘lchaydigan ikkinchi avlod detektor ishlab chiqildi: ikki detektorni bir vaqtda ishlatuvchi elektron kollimatsiya o‘lchanadigan hajmni ≈100 000 sm³ dan ≈1000 sm³ ga kamaytirishi kerak edi. Radioaktiv manba bilan sinovda bu usul fon signallarini 4442 tadan 3 tagacha kamaytirdi (og‘ir qo‘rg‘oshin himoyasi o‘rniga), ammo ko‘chma neytron manbai bo‘lmagani uchun betonda o‘lchov va dala sinovi o‘tkazilmadi. O‘zbekistonda sho‘r tuproqlar va qishki tuz sepish betonga xlorid kiritadi, shuning uchun xloridni buzmasdan aniqlash g‘oyasi ko‘priklarni saqlash uchun muhim yo‘nalish."
+   },
+   "ru": {
+    "t": "Разработка детектора хлоридов в бетоне на нейтронной основе второго поколения",
+    "ab": "Определение содержания хлоридов в бетоне обычно требует бурения, измельчения и химического анализа, поэтому в полевых условиях выполняется редко. В проекте разработан детектор второго поколения, измеряющий гамма-излучение, возникающее под действием нейтронного облучения: электронная коллимация с одновременным использованием двух детекторов должна была уменьшить измеряемый объём с ≈100 000 см³ до ≈1000 см³. При испытании с радиоактивным источником этот метод снизил фоновые сигналы с 4442 до 3 (вместо тяжёлой свинцовой защиты), однако из-за отсутствия переносного источника нейтронов измерения в бетоне и полевые испытания не проводились. В Узбекистане засолённые грунты и зимняя посыпка солью вносят хлориды в бетон, поэтому идея неразрушающего определения хлоридов — важное направление для содержания мостов."
    }
   },
   "fileId": "",
@@ -15914,6 +15990,10 @@
    "uz": {
     "t": "Asfalt aralashmalarining past haroratdagi mustahkamligini aniqlovchi oddiy sinov",
     "ab": "Asfaltning past haroratda yorilishga qarshiligini o‘lchovchi mavjud mustahkamlik sinovlari (IDT, DTT) qimmat uskuna talab qiladi yoki natijasini talqin qilish qiyin. Tadqiqotchilar ko‘pchilik laboratoriyada bor bo‘lgan bitum sinovi qurilmasi — BBR (egiluvchi balka reometri) yordamida bitum va asfaltbetonning ingichka balkachalarini sindirib, mustahkamlikni aniqlash mumkinligini ko‘rsatdi va natijalarni katta namunalarga o‘tkazish uchun o‘lcham effekti (Veybull) nazariyasini qo‘lladi. Havoda sovutilgan bitum namunalari DTT natijasidan atigi ≈6% farq qildi (masalan, 3,7 va 3,9 MPa), etanol esa qiymatlarni keskin pasaytirgani uchun yaroqsiz deb topildi. O‘zbekiston laboratoriyalari uchun qo‘shimcha qimmat uskunasiz qishki yorilishga chidamlilikni baholash imkonini beradigan arzon yo‘l sifatida qiziqarli."
+   },
+   "ru": {
+    "t": "Разработка простого испытания для определения низкотемпературной прочности асфальтобетонных смесей",
+    "ab": "Существующие испытания на прочность, измеряющие сопротивление асфальтобетона растрескиванию при низких температурах (IDT, DTT), требуют дорогостоящего оборудования или сложны в интерпретации результатов. Исследователи показали, что прочность можно определять, разрушая тонкие балочки битума и асфальтобетона на имеющемся в большинстве лабораторий приборе для испытания битума — BBR (реометре изгиба балки), и применили теорию масштабного эффекта (Вейбулла) для переноса результатов на крупные образцы. Образцы битума, охлаждённые на воздухе, отличались от результата DTT всего на ≈6 % (например, 3,7 и 3,9 МПа), а этанол был признан непригодным, поскольку резко снижал значения. Для лабораторий Узбекистана это интересно как недорогой способ оценки стойкости к зимнему растрескиванию без дополнительного дорогостоящего оборудования."
    }
   },
   "fileId": "",
@@ -15953,6 +16033,10 @@
    "uz": {
     "t": "Qoplama nuqsonlarini avtonom aniqlash, joylashtirish va miqdorini baholashning arzon ko‘rish usuli",
     "ab": "Yo‘l qoplamasi holatini avtomatik tekshiruvchi maxsus avtomobillar ≈1 mln dollar turadi, qo‘lda baholash esa sekin va sub’ektiv. Loyihada avtomobilga to‘rtta arzon Microsoft Kinect chuqurlik kamerasi, quyosh soyaboni, stroboskop yorug‘lik, akselerometr va GPS/INS o‘rnatilib, chuqur va yoriqlarni aniqlash hamda kamera buzilishini tuzatish algoritmlari ishlab chiqildi. Kaliforniyadagi 3,86 km yo‘lda sinovda nuqtalarning ≈70% lazer skaner (LIDAR) natijasidan 2,5 mm ichida bo‘ldi, tizim ≈30 mil/soat (≈48 km/soat) dan past tezlikda yaxshi tasvir berdi, yuqori tezlikda esa ishonchli natija ko‘rsatilmadi. O‘zbekistonda tarmoq bo‘ylab qoplama holatini arzon usulda kuzatish ehtiyoji katta, shu bois bunday past xarajatli tizimlar tumanlar darajasidagi yo‘l xizmatlari uchun foydali namuna."
+   },
+   "ru": {
+    "t": "Недорогой подход на основе машинного зрения для автономного обнаружения, локализации и количественной оценки дефектов дорожного покрытия",
+    "ab": "Специальные автомобили для автоматического обследования состояния дорожного покрытия стоят ≈1 млн долларов, а ручная оценка медленна и субъективна. В проекте на автомобиль установлены четыре недорогие камеры глубины Microsoft Kinect, солнцезащитный козырёк, стробоскопическое освещение, акселерометр и GPS/INS, разработаны алгоритмы обнаружения выбоин и трещин, а также коррекции искажений камеры. При испытании на 3,86 км дороги в Калифорнии ≈70 % точек оказались в пределах 2,5 мм от результата лазерного сканера (LIDAR), система давала хорошее изображение при скорости ниже ≈30 миль/ч (≈48 км/ч), при более высокой скорости надёжного результата не показано. В Узбекистане велика потребность в недорогом мониторинге состояния покрытий по сети, поэтому такие малозатратные системы — полезный пример для дорожных служб районного уровня."
    }
   },
   "fileId": "",
@@ -15990,6 +16074,10 @@
    "uz": {
     "t": "Neft asosidagi asfaltga barqaror bioasosli muqobil ishlab chiqarish",
     "ab": "Eski avtoshinadan olingan rezina kukuni asfaltni yaxshilaydi, ammo bitum qovushqoqligini keskin oshirib, aralashtirish va zichlash haroratini ko‘taradi. Loyihada 15% rezinali bitumga cho‘chqa go‘ngidan olingan bio-bog‘lovchi qo‘shilib, \"bio-modifikatsiyalangan rezina\" (BMR) bitum yaratildi va bitum hamda Superpave aralashmalari sinovlaridan o‘tkazildi. 20% gacha bio-bog‘lovchi qovushqoqlikni 71% ga kamaytirdi, 5% qo‘shimchaning o‘zi 135 °C da 3 Pa·s chegarasidan pastga tushirdi, zichlash harorati taxminan 201–208 °C dan 190–198 °C gacha pasaydi, eskirgan namunalarda esa past haroratdagi sinish energiyasi va namlikka chidamlilik oddiy rezina-bitumdan yaxshi chiqdi. O‘zbekistonda eskirgan shinalarni yo‘l qurilishida utilizatsiya qilish va rezina-bitumni zavodda ishlatishni osonlashtirish uchun foydali tajriba."
+   },
+   "ru": {
+    "t": "Получение устойчивой альтернативы нефтяному асфальту на биологической основе",
+    "ab": "Резиновая крошка из старых автошин улучшает асфальтобетон, но резко повышает вязкость битума, увеличивая температуры смешения и уплотнения. В проекте к битуму с 15 % резины добавлено биовяжущее, полученное из свиного навоза, создан битум «биомодифицированной резины» (BMR) и проведены испытания битума и смесей Superpave. До 20 % биовяжущего снизило вязкость на 71 %, уже 5 % добавки опустили её ниже предела 3 Па·с при 135 °C, температура уплотнения снизилась примерно с 201–208 °C до 190–198 °C, а на состаренных образцах энергия разрушения при низкой температуре и влагостойкость оказались лучше, чем у обычного резинобитума. Полезный опыт для утилизации изношенных шин в дорожном строительстве Узбекистана и упрощения применения резинобитума на заводах."
    }
   },
   "fileId": "",
@@ -16028,6 +16116,10 @@
    "uz": {
     "t": "Asfalt aralashmalarini sinash uchun kichik namuna geometriyasi",
     "ab": "Yo‘ldagi yupqa asfalt qatlamlaridan standart 100 mm li namuna olish qiyin, shuning uchun kichik namunalarda sinash imkoniyati o‘rganildi. Besh xil aralashmada 38 mm diametrli silindrlar va 25×50×110 mm prizmalar standart namunalar bilan dinamik modul va to‘g‘ridan-to‘g‘ri cho‘zilishdagi charchoq sinovlarida solishtirildi. Past va o‘rta haroratda natijalar statistik jihatdan bir xil chiqdi, Pavement ME bashoratidagi charchoq yoriqlari ko‘p hollarda 5% dan kam farq qildi; yuqori haroratda (54,4 °C) kichik namunalar qattiqroq ko‘rindi, shuning uchun vertikal kesib olish va sinov haroratini cheklash tavsiya etildi. O‘zbekistonda mavjud yo‘llardan kern olib, yangi qatlam sifatini laboratoriyada baholash uchun bu yondashuv amaliy ahamiyatga ega."
+   },
+   "ru": {
+    "t": "Разработка малой геометрии образцов для испытаний эксплуатационных свойств асфальтобетонных смесей",
+    "ab": "Из тонких асфальтобетонных слоёв на дороге трудно отобрать стандартный образец 100 мм, поэтому изучалась возможность испытаний на малых образцах. Для пяти смесей цилиндры диаметром 38 мм и призмы 25×50×110 мм сравнивались со стандартными образцами в испытаниях на динамический модуль и усталость при прямом растяжении. При низкой и средней температуре результаты статистически совпали, усталостные трещины по прогнозу Pavement ME в большинстве случаев различались менее чем на 5 %; при высокой температуре (54,4 °C) малые образцы оказались жёстче, поэтому рекомендовано вырезать их вертикально и ограничить температуру испытания. Этот подход имеет практическое значение для лабораторной оценки качества нового слоя по кернам, отобранным с существующих дорог Узбекистана."
    }
   },
   "fileId": "",
@@ -16066,6 +16158,10 @@
    "uz": {
     "t": "DART tizimini dalada tekshirish va prototipni takomillashtirish",
     "ab": "Bitumning PG markasini AASHTO M320 bo‘yicha to‘liq aniqlash laboratoriyada ≈2 kun oladi, shu sababli qurilishda noto‘g‘ri bitum ishlatilsa, bu kech aniqlanadi. Loyihada pyezoelektrik datchikli ko‘chma DART qurilmasi dalaga moslab mustahkamlandi va bitumning 150–70 °F oralig‘idagi \"barmoq izi\" sertifikatlangan namuna bilan solishtirildi. Ikki shtat laboratoriyasi namunalarida u bir markali bitumlarni mos deb topdi, turli markalarni ajratdi va me’yorga to‘g‘ri kelmagan namunalarni belgiladi; sinov 2,5 soatda bajariladi, ammo M320 o‘rnini bosmaydi, faqat to‘ldiradi. O‘zbekistonda bitum sifati muammosi dolzarb, shu sababli obyektda kelgan bitumni tez tekshiradigan bunday qurilma sifat nazoratini kuchaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Полевая валидация DART и доработка прототипа",
+    "ab": "Полное определение марки PG битума по AASHTO M320 занимает в лаборатории ≈2 дня, поэтому применение на строительстве неподходящего битума выявляется поздно. В проекте переносное устройство DART с пьезоэлектрическими датчиками было усилено для полевых условий, а «отпечаток» битума в диапазоне 150–70 °F сравнивался с сертифицированным образцом. На образцах двух лабораторий штатов оно признало битумы одной марки соответствующими, различило разные марки и отметило образцы, не отвечающие нормам; испытание выполняется за 2,5 часа, однако не заменяет M320, а лишь дополняет его. В Узбекистане проблема качества битума актуальна, поэтому такое устройство для быстрой проверки поступившего на объект битума может усилить контроль качества."
    }
   },
   "fileId": "",
@@ -16103,6 +16199,10 @@
    "uz": {
     "t": "Asfalt aralashmasini loyihalash va sifat nazorati uchun IDEAL yorilish sinovi",
     "ab": "Asfalt aralashmasini loyihalash va sifat nazorati uchun oddiy, ammo yo‘ldagi yorilishni aks ettiradigan sinov yo‘q edi. Loyihada IDEAL-CT sinovi yaratildi: 150 mm diametrli namuna 25 °C da 50 mm/min tezlikda bilvosita cho‘zilishga sinaladi va \"yorilishga chidamlilik indeksi\" (CTIndex) hisoblanadi, sinov ≈1 daqiqa davom etadi. Indeks RAP qo‘shilganda keskin tushdi (172,9 dan 20% RAPda 42,8 gacha), bitum markasi va miqdori ortganda o‘sdi, natijalar tarqoqligi asosan 20% dan kam bo‘ldi va FHWA sinov poligoni hamda dala uchastkalaridagi yoriqlar bilan mos keldi; oltita shtat uni joriy qilishga kirishdi. O‘zbekiston laboratoriyalarida mavjud oddiy press bilan bajariladigan bu sinov qayta ishlangan asfalt (RAP) qo‘shilgan aralashmalarni nazorat qilish uchun juda mos."
+   },
+   "ru": {
+    "t": "Разработка испытания на трещиностойкость IDEAL для проектирования состава асфальтобетонных смесей, контроля и обеспечения качества",
+    "ab": "Не существовало простого испытания для проектирования и контроля качества асфальтобетонных смесей, которое при этом отражало бы растрескивание на дороге. В проекте создано испытание IDEAL-CT: образец диаметром 150 мм испытывается на непрямое растяжение при 25 °C со скоростью 50 мм/мин и рассчитывается «индекс трещиностойкости» (CTIndex), испытание длится ≈1 минуту. Индекс резко падал при добавлении RAP (с 172,9 до 42,8 при 20 % RAP), рос при повышении марки и содержания битума, разброс результатов в основном был менее 20 % и согласовывался с трещинами на испытательном полигоне FHWA и полевых участках; шесть штатов приступили к его внедрению. Это испытание, выполняемое на имеющемся простом прессе, хорошо подходит лабораториям Узбекистана для контроля смесей с добавлением переработанного асфальтобетона (RAP)."
    }
   },
   "fileId": "",
@@ -16140,6 +16240,10 @@
    "uz": {
     "t": "Yo‘l belgilari, chiroqlar va svetoforlar tayanchlarining yirik anker boltlari uchun aqlli o‘rnatish va monitoring tizimi",
     "ab": "Yo‘l belgilari, chiroq va svetofor tayanchlari asosidagi anker boltlar bo‘shab qolsa, inshoot qulashi mumkin, ularni bolg‘a bilan urib tekshirish esa sekin va kech ogohlantiradi. Loyihada 3D bosmada tayyorlangan izolyatsiyali sig‘imli \"aqlli shayba\" yaratildi: boltdagi tortish kuchi o‘zgarganda shaybalar orasidagi masofa va elektr sig‘imi o‘zgaradi; 2,5 dyuymli boltda bo‘sh holatda ≈30 pF, 132 kips tortishda ≈140 pF qayd etildi, takroriy o‘lchov xatosi 0,3% dan kam bo‘ldi. Laboratoriyada usul ishladi, ammo ochiq havoda 80% dan yuqori namlikda o‘lchov buzildi va chidamli suv o‘tkazmaydigan qoplama hali yo‘qligi ta’kidlandi. O‘zbekiston yo‘llarida yirik portal va konsol belgilar soni ko‘paymoqda, ularning boltlarini masofadan nazorat qilish g‘oyasi xavfsizlik uchun foydali."
+   },
+   "ru": {
+    "t": "Интеллектуальная система установки и мониторинга крупных анкерных болтов опорных конструкций дорожных знаков, светильников и светофоров",
+    "ab": "Если анкерные болты в основании опор дорожных знаков, светильников и светофоров ослабнут, сооружение может обрушиться, а их проверка простукиванием молотком медленна и даёт запоздалое предупреждение. В проекте создана изолированная ёмкостная «умная шайба», изготовленная 3D-печатью: при изменении усилия натяжения болта меняются расстояние между шайбами и электрическая ёмкость; на 2,5-дюймовом болте в ненагруженном состоянии зафиксировано ≈30 пФ, при натяжении 132 kips — ≈140 пФ, погрешность повторных измерений была менее 0,3 %. В лаборатории метод работал, однако на открытом воздухе при влажности выше 80 % измерения нарушались, и отмечено, что стойкого водонепроницаемого покрытия пока нет. На дорогах Узбекистана растёт число крупных портальных и консольных знаков, и идея дистанционного контроля их болтов полезна для безопасности."
    }
   },
   "fileId": "",
@@ -16178,6 +16282,10 @@
    "uz": {
     "t": "Armaturaga ulanmasdan beton ko‘prik qoplamasini baholovchi vertikal impedans skaneri",
     "ab": "Ko‘prik qoplamasida armatura atrofidagi betonning himoya qobiliyatini elektr impedansi bilan baholash ilgari armaturaga bevosita ulanishni va sekin aravachalarni talab qilardi. Loyihada armaturaga ulanmasdan katta maydonli elektrod orqali ishlaydigan, GPS va LiDAR bilan joylashuvni aniqlaydigan ko‘p kanalli tirkama skaner yaratildi; u daqiqasiga 1500 kv. futdan ortiq maydonni ≈2–3 mil/soat tezlikda skanerlaydi. Yuta va Nebraskadagi sinovlarda impedansi ≈10⁴ Om dan past joylarda xlorid ko‘p va himoya zaif, 10⁵ Om dan yuqorisida holat yaxshi ekani ko‘rsatildi, texnologiya tijorat litsenziyasiga berildi. O‘zbekistonda qishki tuz va sho‘r suvlar ko‘prik armaturasini zanglatadi, bunday tez skanerlash ta’mirga muhtoj uchastkalarni oldindan aniqlashga yordam beradi."
+   },
+   "ru": {
+    "t": "Вертикальный импедансный сканер для оценки бетонных плит мостового настила без прямого подключения к арматуре",
+    "ab": "Оценка защитной способности бетона вокруг арматуры в мостовом настиле по электрическому импедансу ранее требовала непосредственного подключения к арматуре и медленных тележек. В проекте создан многоканальный прицепной сканер, работающий через электрод большой площади без подключения к арматуре и определяющий местоположение с помощью GPS и LiDAR; он сканирует более 1500 кв. футов в минуту при скорости ≈2–3 мили/ч. Испытания в Юте и Небраске показали, что в местах с импедансом ниже ≈10⁴ Ом хлоридов много и защита слабая, а выше 10⁵ Ом состояние хорошее; технология передана по коммерческой лицензии. В Узбекистане зимняя соль и минерализованные воды вызывают коррозию арматуры мостов, и такое быстрое сканирование помогает заранее выявлять участки, нуждающиеся в ремонте."
    }
   },
   "fileId": "",
@@ -17167,6 +17275,10 @@
    "uz": {
     "t": "Svetofor konstruksiyalaridagi katta tebranishlarni kamaytiruvchi yangi aerodinamik yechim",
     "ab": "Konsolli svetofor ustunlarida shamol keltirib chiqaradigan tebranish deyarli so‘nmaydi (mexanik so‘nish atigi 0,1–0,4%), shuning uchun konsol bilan ustun birikmasida charchoq yoriqlari paydo bo‘ladi. Tadqiqotchilar svetofor korpusiga qalinligi taxminan 2,5 mm bo‘lgan yassi plastinalar — “aerodinamik so‘ndirgichlar”ni o‘rnatib, ularni shamol trubasida va Ames shahridagi (Ayova) haqiqiy ustunda olti oy davomida sinab ko‘rishdi. Kalibrlangan model natijasiga ko‘ra, ikkinchi tebranish shaklida so‘nish 0,44% dan 4% gacha oshdi, tebranish amplitudasi esa qariyb ikki baravar kamaydi. O‘zbekistonning ochiq, shamolli dasht yo‘llari va shahar chorrahalaridagi svetofor hamda belgi ustunlarining xizmat muddatini uzaytirish uchun arzon yechim sifatida qiziqarli."
+   },
+   "ru": {
+    "t": "Разработка нового аэродинамического решения для снижения больших колебаний светофорных конструкций",
+    "ab": "В консольных светофорных опорах вызванные ветром колебания почти не затухают (механическое демпфирование всего 0,1–0,4 %), поэтому в узле соединения консоли с опорой возникают усталостные трещины. Исследователи установили на корпус светофора плоские пластины толщиной около 2,5 мм — «аэродинамические демпферы» — и испытывали их в аэродинамической трубе и на реальной опоре в городе Эймс (Айова) в течение шести месяцев. По результатам калиброванной модели демпфирование по второй форме колебаний возросло с 0,44 % до 4 %, а амплитуда колебаний уменьшилась почти вдвое. Интересно как недорогое решение для продления срока службы светофорных опор и опор знаков на открытых ветреных степных дорогах и городских перекрёстках Узбекистана."
    }
   },
   "fileId": "",
@@ -17204,6 +17316,10 @@
    "uz": {
     "t": "Joylashuvni kuzatishdan uzluksiz tahlilgacha: ish zonasi xavfsizligini qoidalar asosida avtomatlashtirish",
     "ab": "Yo‘l ish zonalarida ishchilarning transport va og‘ir texnika urib ketishi natijasida halok bo‘lishi asosiy xavflardan biri; ularni UWB (o‘ta keng polosali) radiotizim bilan kuzatish esa yuk mashinalari signalni to‘sganda xato beradi. Loyihada signal to‘silganini aniqlaydigan yangi sensor va bunday o‘lchovlarni chiqarib tashlab, mashinaning holatini bir nechta metka bo‘yicha hisoblaydigan ViPER dasturi yaratildi. Shahar sharoitidagi sinovda ishchi joylashuvidagi xato ulushi 3–5% dan 0% ga tushdi, ma’lumot yangilanishi 100% saqlandi, mualliflar esa avvalgi versiyaga nisbatan xatolar 92% kamayganini qayd etishgan. O‘zbekistonda yo‘l ta’mirlash ishlari harakat to‘xtatilmasdan olib boriladigan joylarda ishchilarni himoya qilish tizimlarini joriy etish uchun foydali tajriba."
+   },
+   "ru": {
+    "t": "Автоматизированная система мониторинга безопасности на основе правил для зон дорожных работ",
+    "ab": "Гибель рабочих в зонах дорожных работ от наезда транспорта и тяжёлой техники — одна из главных опасностей, а их отслеживание сверхширокополосной (UWB) радиосистемой даёт ошибки, когда грузовики загораживают сигнал. В проекте созданы новый датчик, определяющий блокировку сигнала, и программа ViPER, исключающая такие измерения и рассчитывающая положение машины по нескольким меткам. При испытании в городских условиях доля ошибок в определении местоположения рабочего снизилась с 3–5 % до 0 %, обновление данных сохранилось на 100 %, а авторы отмечают сокращение ошибок на 92 % по сравнению с предыдущей версией. Полезный опыт для внедрения систем защиты рабочих в Узбекистане там, где ремонт дорог ведётся без прекращения движения."
    }
   },
   "fileId": "",
@@ -17241,6 +17357,10 @@
    "uz": {
     "t": "Georadar bilan ko‘prik qoplamasidagi xlorid miqdorini aniqlash",
     "ab": "Muzga qarshi tuzlardan kelgan xloridlar ko‘prik qoplamasidagi armaturani zanglatadi, uni o‘lchash uchun esa odatda harakatni to‘xtatib ko‘plab kern (namuna) olish kerak bo‘ladi. Tadqiqotda havodan ishlaydigan georadar (GPR) signalining yuqori armatura sathidagi so‘nishi bir nechta laboratoriyada sinalgan kern bilan bog‘lanib, Virjiniyadagi ko‘prikning butun qoplamasi bo‘yicha xlorid xaritasi tuzildi. Atigi uchta kern bilan kalibrlash yetarli bo‘ldi: tekshiruv xatosi taxminan ±0,073 funt/yard³ ni tashkil etdi, qoplamaning 47,7% maydonida xlorid 2 funt/yard³ chegarasidan oshgani aniqlandi; ammo usul qoplama namligi bir xil bo‘lgandagina ishonchli, juda quruq yoki muzlagan holatda emas. Qishda tuz sepiladigan O‘zbekiston ko‘priklarini kam kern bilan tez tekshirish va ta’mirni rejalashtirish uchun foydali."
+   },
+   "ru": {
+    "t": "Определение содержания хлоридов в плитах мостового настила с помощью георадара",
+    "ab": "Хлориды от противогололёдных солей вызывают коррозию арматуры в мостовом настиле, а для их измерения обычно приходится останавливать движение и отбирать много кернов (образцов). В исследовании затухание сигнала воздушного георадара (GPR) на уровне верхней арматуры было увязано с несколькими кернами, испытанными в лаборатории, и составлена карта хлоридов по всему настилу моста в Вирджинии. Оказалось достаточно калибровки всего по трём кернам: погрешность проверки составила около ±0,073 фунта/ярд³, на 47,7 % площади настила содержание хлоридов превысило порог 2 фунта/ярд³; однако метод надёжен только при одинаковой влажности настила, но не в очень сухом или замёрзшем состоянии. Полезно для быстрого обследования мостов Узбекистана, где зимой применяется соль, с малым числом кернов и для планирования ремонта."
    }
   },
   "fileId": "",
@@ -17278,6 +17398,10 @@
    "uz": {
     "t": "Aerosuratlardan piyodalar infratuzilmasi ma’lumotlarini avtomatik yig‘ish tizimi",
     "ab": "AQShda piyodalar o‘tish joylari va trotuarlar haqida ma’lumot kam, chunki ularni dalada qo‘lda yig‘ish qimmat va ko‘p vaqt talab qiladi. Tadqiqotchilar OpenStreetMap belgilari asosida aerosuratlarda o‘tish joyi va trotuarni aniqlaydigan neyron tarmoqlarni o‘qitishdi, daraxt yoki mashina to‘sib qo‘ygan joylarni ko‘cha panoramalari bilan tekshirishdi va o‘tish joyi uzunligini o‘lchaydigan modelni qo‘shishdi. Sinovlarda o‘tish joylari taxminan 96%, trotuarlar 93% aniqlik bilan topildi, to‘silgan holatlarda esa aniqlik 55,6% dan 83% gacha oshdi. O‘zbekiston shaharlarida piyodalar infratuzilmasini raqamli inventarizatsiya qilish va yo‘l xavfsizligini rejalashtirish uchun tayyor yondashuv."
+   },
+   "ru": {
+    "t": "Автоматизированная система сбора данных о пешеходной инфраструктуре по аэрофотоснимкам",
+    "ab": "В США мало данных о пешеходных переходах и тротуарах, поскольку их ручной сбор в полевых условиях дорог и требует много времени. Исследователи обучили нейронные сети распознавать на аэрофотоснимках переходы и тротуары на основе разметки OpenStreetMap, проверяли места, закрытые деревьями или машинами, по уличным панорамам и добавили модель, измеряющую длину перехода. В испытаниях переходы обнаруживались с точностью около 96 %, тротуары — 93 %, а в случаях с перекрытием точность возросла с 55,6 % до 83 %. Готовый подход для цифровой инвентаризации пешеходной инфраструктуры и планирования безопасности дорожного движения в городах Узбекистана."
    }
   },
   "fileId": "",
@@ -17316,6 +17440,10 @@
    "uz": {
     "t": "Ko‘prik ustunlari seysmik barqarorligi uchun mis asosidagi o‘ta elastik qotishmalar xossalari",
     "ab": "Zilziladan keyin ko‘prik ustunlarini asl holatiga qaytarish uchun nikel-titan o‘ta elastik qotishmalari ishlatiladi, ammo ular qimmat, ishlov berish qiyin va past haroratda xossasini yo‘qotadi. Tadqiqotda arzonroq mis-alyuminiy-marganes (CAM) qotishmasi -40°C dan 50°C gacha haroratda charchoqqa, 1051 kunlik korroziyaga, tokarlik ishlov berishga va po‘lat armatura bilan ulanishga sinaldi. Monokristall CAM sterjenlar 5% deformatsiyada 50 000 tsiklga yoriqsiz bardosh berdi (NiTi esa 6–89 tsiklda sindi), korroziya tezligi oddiy po‘latnikidan qariyb uch baravar past bo‘ldi (0,0565 va 0,191 mm/yil), qo‘shimcha xarajat esa NiTi variantining taxminan to‘rtdan biriga teng chiqdi. Seysmik faol O‘zbekiston hududlarida ko‘priklarni zilzilaga chidamli loyihalash bo‘yicha istiqbolli material yo‘nalishi."
+   },
+   "ru": {
+    "t": "Характеристики сверхупругих сплавов на основе меди для применения в опорах мостов с целью повышения сейсмостойкости",
+    "ab": "Для возврата опор мостов в исходное положение после землетрясения применяются сверхупругие никель-титановые сплавы, однако они дороги, трудно обрабатываются и теряют свойства при низких температурах. В исследовании более дешёвый медно-алюминиево-марганцевый (CAM) сплав испытан на усталость при температурах от -40°C до 50°C, на коррозию в течение 1051 дня, на токарную обработку и соединение со стальной арматурой. Монокристаллические стержни CAM выдержали без трещин 50 000 циклов при деформации 5 % (NiTi разрушался на 6–89 циклах), скорость коррозии оказалась почти в три раза ниже, чем у обычной стали (0,0565 и 0,191 мм/год), а дополнительные затраты составили примерно четверть от варианта с NiTi. Перспективное материаловедческое направление для сейсмостойкого проектирования мостов в сейсмически активных районах Узбекистана."
    }
   },
   "fileId": "",
@@ -17352,6 +17480,10 @@
    "uz": {
     "t": "Ochilmaydigan turdagi to‘siq uch qismlari",
     "ab": "An’anaviy yo‘l to‘sig‘i (metall ograda) uch qismiga burchak ostida urilganda u “darvoza” kabi ochilib, avtomobil to‘siq ortiga o‘tib ketadi; shuning uchun uning orqasida keng xavfsiz zona qoldirish kerak bo‘ladi. Mualliflar 47 ta to‘qnashuv sinovini tahlil qilib, LS-DYNA dasturida modellashtirishdi va buklanadigan uch qism, kvadrat ustunlar hamda langarlangan trosdan iborat prototip yasashdi. 15 daraja burchakdagi ikki sinovda (Ford Explorer ~80 km/soat va Mazda Protégé ~103 km/soat) avtomobil to‘siq uch qismidan ajralmay to‘xtadi va mualliflar fikricha MASH talablariga javob bergan bo‘lardi, ammo bu sinovlar hali rasmiy emas. O‘zbekiston magistral yo‘llarida to‘siqlar uchlarida sodir bo‘ladigan og‘ir avariyalarni kamaytirish uchun muhim yo‘nalish."
+   },
+   "ru": {
+    "t": "Неразворачивающийся концевой элемент дорожного ограждения",
+    "ab": "При угловом ударе в конец традиционного дорожного ограждения (металлического барьера) он раскрывается как «ворота», и автомобиль проезжает за ограждение; поэтому за ним приходится оставлять широкую зону безопасности. Авторы проанализировали 47 краш-тестов, выполнили моделирование в программе LS-DYNA и изготовили прототип из складывающегося концевого участка, квадратных стоек и заанкеренного троса. В двух испытаниях под углом 15 градусов (Ford Explorer ~80 км/ч и Mazda Protégé ~103 км/ч) автомобиль остановился, не отделившись от концевого участка ограждения, и, по мнению авторов, это отвечало бы требованиям MASH, однако эти испытания пока не являются официальными. Важное направление для снижения тяжёлых аварий на концах ограждений на магистральных дорогах Узбекистана."
    }
   },
   "fileId": "",
@@ -17388,6 +17520,10 @@
    "uz": {
     "t": "SEAHIVE — daryo quyilishi va dengiz qirg‘oqlari uchun barqaror himoya qoplamasi",
     "ab": "Qirg‘oq bo‘yidagi yo‘llarni himoya qiluvchi vertikal devorlar to‘lqin energiyasini yutmay, qaytaradi va tabiiy qirg‘oqqa nisbatan biologik xilma-xillikni kamaytiradi. SEAHIVE — teshikli olti burchakli modulli beton elementlardan iborat tizim bo‘lib, Mayami universitetining to‘lqin havzasida yakka elementlar, 15 elementli devor va suv ostidagi rif shakli sinaldi. Teshiklar to‘lqin qaytishini 15–70% kamaytirdi, tizim esa yaxlit devorga nisbatan 1,2–3,5 baravar ko‘p energiya so‘ndirdi; Florida janubida uchta tajriba inshooti qurildi. O‘zbekistonda dengiz yo‘q, lekin daryo va kanal bo‘yidagi yo‘l ko‘tarmalari hamda ko‘prik tayanchlarini yuvilishdan himoya qilishda teshikli beton elementlar g‘oyasidan foydalanish mumkin."
+   },
+   "ru": {
+    "t": "SEAHIVE — устойчивое берегоукрепление для эстуариев и морских берегов",
+    "ab": "Вертикальные стены, защищающие прибрежные дороги, не поглощают энергию волн, а отражают её и снижают биоразнообразие по сравнению с естественным берегом. SEAHIVE — система из перфорированных шестигранных модульных бетонных элементов; в волновом бассейне Университета Майами были испытаны отдельные элементы, стена из 15 элементов и подводная форма рифа. Отверстия снизили отражение волн на 15–70 %, а система гасила в 1,2–3,5 раза больше энергии, чем сплошная стена; на юге Флориды построены три опытных сооружения. В Узбекистане нет моря, однако идею перфорированных бетонных элементов можно использовать для защиты дорожных насыпей вдоль рек и каналов, а также опор мостов от размыва."
    }
   },
   "fileId": "",
@@ -17425,6 +17561,10 @@
    "uz": {
     "t": "Mobil qurilmalar bilan tarmoq miqyosida burilishlar xavfsizligini baholash va kuzatish",
     "ab": "AQShda halokatli avariyalarning 25% yo‘llarning atigi 5% ini tashkil etadigan burilishlarda sodir bo‘ladi, burilishlardagi tavsiya etilgan tezlikni maxsus asboblar bilan aniqlash esa bir shtat uchun bir-ikki yil davom etadi. Jorjiya texnologiya instituti arzon smartfon va GoPro kamerasi hamda GPS, inersial datchik va video yozib oluvchi AllGather ilovasidan foydalanib, burilish radiusini giroskop orqali hisobladi va avtomobil kuzovining og‘ishini tuzatdi. NCAT sinov trassasida ko‘ndalang qiyalik xatosi 1,4–1,5% gacha kamaydi, radius loyiha qiymatiga juda yaqin chiqdi (478 va 476 fut), tavsiya etilgan tezlik esa etalondan taxminan 1 mil/soat farq qildi. O‘zbekistonning tog‘li va serqatnov yo‘llarida burilishlarni arzon usulda baholab, ogohlantiruvchi belgilarni to‘g‘ri o‘rnatish uchun amaliy usul."
+   },
+   "ru": {
+    "t": "Усовершенствованная оценка и мониторинг безопасности кривых на сетевом уровне с использованием мобильных устройств",
+    "ab": "В США 25 % аварий со смертельным исходом происходят на кривых, составляющих лишь 5 % дорог, а определение рекомендуемой скорости на кривых специальными приборами занимает для одного штата один-два года. Технологический институт Джорджии, используя недорогой смартфон и камеру GoPro, а также приложение AllGather, записывающее GPS, инерциальные данные и видео, рассчитал радиус кривой с помощью гироскопа и скорректировал крен кузова автомобиля. На испытательной трассе NCAT погрешность поперечного уклона снизилась до 1,4–1,5 %, радиус оказался очень близок к проектному значению (478 и 476 футов), а рекомендуемая скорость отличалась от эталона примерно на 1 милю/ч. Практичный метод для недорогой оценки кривых и правильной установки предупреждающих знаков на горных и интенсивных дорогах Узбекистана."
    }
   },
   "fileId": "",
@@ -17462,6 +17602,10 @@
    "uz": {
     "t": "Bo‘ylama egilishi cheklangan bog‘lamalar bilan ko‘p oraliqli ko‘priklarning chidamliligini oshirish",
     "ab": "Ko‘p oraliqli ko‘priklar zilzilada odatda ustunlarida plastik sharnir hosil bo‘lishi (ya’ni shikastlanish) yoki qimmat seysmik izolyatsiya hisobiga omon qoladi. Buffalo universiteti tadqiqotchilari oraliqlar uchidagi diafragmalarga bo‘ylama egilishi cheklangan bog‘lamalar (BRB) — “saqlagich” vazifasini bajaruvchi almashtiriladigan elementlarni o‘rnatib, 2–11 oraliqli ko‘priklarni nochiziqli hisoblashdi va oddiy loyihalash usulini taklif qilishdi. 1/2,5 masshtabli namuna seysmik platformada sinalganda bog‘lamalar 20 dan ortiq plastiklikka erishdi, hisob esa o‘lchangan ta’sirlardan biroz yuqori, ya’ni xavfsiz tomonga chiqdi; bitta bog‘lama narxi 2000–5000 dollar atrofida. Seysmik hududlarda joylashgan O‘zbekiston ko‘priklarini zilziladan keyin ham foydalanishga yaroqli qilib loyihalash uchun muhim."
+   },
+   "ru": {
+    "t": "Обеспечение живучести многопролётного моста с помощью связей, ограниченных от потери устойчивости",
+    "ab": "Многопролётные мосты при землетрясении обычно выживают за счёт образования пластических шарниров в опорах (т.е. повреждений) или дорогой сейсмоизоляции. Исследователи Университета Буффало установили в диафрагмы на концах пролётов связи с ограниченной продольной потерей устойчивости (BRB) — заменяемые элементы, выполняющие роль «предохранителя», выполнили нелинейные расчёты мостов с 2–11 пролётами и предложили простой метод проектирования. При испытании образца в масштабе 1/2,5 на сейсмоплатформе связи достигли пластичности более 20, а расчёт оказался несколько выше измеренных воздействий, т.е. в запас надёжности; стоимость одной связи — около 2000–5000 долларов. Важно для проектирования мостов Узбекистана, расположенных в сейсмических районах, пригодными к эксплуатации и после землетрясения."
    }
   },
   "fileId": "",
@@ -17498,6 +17642,10 @@
    "uz": {
     "t": "Bir bo‘lakli ko‘chma transport hisoblagich qurilmasi",
     "ab": "Pnevmatik shlanglar yordamida transport sanash uchun ishchilar harakatlanayotgan bo‘lakda tiz cho‘kib, qoplamaga mix qoqishlari kerak — bu xavfli va ma’lumot sifati ham past. Leetron Vision kompaniyasi kamera, kompyuter va akkumulyator bitta korpusda joylashgan, bir bo‘lakni kuzatadigan ko‘chma videohisoblagich yaratdi; u oddiy tasvir tahlilini zarur paytdagina sun’iy intellekt bilan birlashtirib, hisoblash quvvatini 50–70% tejaydi va batareyani 2 kundan 4 kundan ortiq muddatga yetkazadi. Ichki sinovlarda sanash va 13 toifali tasnif aniqligi 98% dan oshdi, o‘rnatish 15–20 daqiqa o‘rniga bir necha daqiqa oldi, qurilma narxi 2500 dollar. O‘zbekistonda yo‘llardagi transport jadalligini xavfsiz va arzon hisobga olish, ta’mir va qurilishni rejalashtirish uchun foydali."
+   },
+   "ru": {
+    "t": "Переносное устройство для учёта движения на одной полосе",
+    "ab": "Для учёта транспорта с помощью пневматических шлангов рабочим приходится вставать на колени на полосе с движением и забивать гвозди в покрытие — это опасно, а качество данных низкое. Компания Leetron Vision создала переносной видеосчётчик для одной полосы, у которого камера, компьютер и аккумулятор размещены в одном корпусе; он сочетает простой анализ изображений с искусственным интеллектом только при необходимости, экономя 50–70 % вычислительной мощности и продлевая работу батареи с 2 до более чем 4 дней. Во внутренних испытаниях точность подсчёта и классификации по 13 категориям превысила 98 %, установка заняла несколько минут вместо 15–20, стоимость устройства — 2500 долларов. Полезно для безопасного и недорогого учёта интенсивности движения на дорогах Узбекистана, планирования ремонта и строительства."
    }
   },
   "fileId": "",
@@ -17534,6 +17682,10 @@
    "uz": {
     "t": "Radar ma’lumotlari asosida chorraha xavfsizligini real vaqtda kuzatish va vizuallashtirish tizimi",
     "ab": "Chorrahalardagi xavfni baholash odatda allaqachon sodir bo‘lgan avariyalar statistikasiga tayanadi, ya’ni kechikib harakat qilinadi. Luisvill universiteti chorrahaga to‘rtta 24 GGs Doppler radarini o‘rnatib, ma’lumotni avtomatik tozalaydigan, harakat yo‘nalishlarini ajratadigan va “to‘qnashuvgacha vaqt” (TTC) bo‘yicha orqadan urilish va kesishuv ziddiyatlarini aniqlaydigan IPSV tizimini yaratdi. Dala sinovida ziddiyat og‘irligi taxminan 95% aniqlik bilan baholandi, ziddiyatlar soni bo‘yicha to‘g‘ri aniqlash 80%, noto‘g‘ri signal yo‘qligi 100% bo‘ldi; bir haftada bitta chorrahada 823 kesishuv va 1349 orqadan urilish ziddiyati qayd etildi. O‘zbekiston shaharlaridagi xavfli chorrahalarni avariya sodir bo‘lishidan oldin aniqlash va svetofor rejimini takomillashtirish uchun foydali."
+   },
+   "ru": {
+    "t": "Система упреждающего мониторинга и визуализации безопасности перекрёстков в реальном времени на основе данных радарных датчиков",
+    "ab": "Оценка опасности на перекрёстках обычно опирается на статистику уже произошедших аварий, т.е. меры принимаются с запозданием. Университет Луисвилла установил на перекрёстке четыре доплеровских радара 24 ГГц и создал систему IPSV, которая автоматически очищает данные, разделяет направления движения и выявляет конфликты типа попутного столкновения и пересечения по «времени до столкновения» (TTC). В полевых испытаниях тяжесть конфликтов оценивалась с точностью около 95 %, правильное определение числа конфликтов составило 80 %, отсутствие ложных сигналов — 100 %; за неделю на одном перекрёстке зафиксировано 823 конфликта пересечения и 1349 попутных конфликтов. Полезно для выявления опасных перекрёстков в городах Узбекистана до того, как произойдёт авария, и совершенствования режимов светофорного регулирования."
    }
   },
   "fileId": "",
@@ -17571,6 +17723,10 @@
    "uz": {
     "t": "Ko‘prik qoplamasi germetigini kuzatish: Thermal Sealcheck",
     "ab": "Ko‘prik qoplamasiga shimdiriladigan himoya germetiklari hanuzgacha ishlayotganini joyida tekshirishning standart usuli yo‘q, shu sababli qayta ishlov odatda har 3–10 yilda reja asosida bajariladi. SealCheck tizimi qoplamani suv bilan namlab, infraqizil kamera orqali vaqt bo‘yicha suratga oladi va bug‘lanish natijasida hosil bo‘ladigan harorat izini tahlil qiladi: germetiklangan beton boshqacha bug‘lanadi. Laboratoriyada germetiklangan va germetiklanmagan plitalar bug‘lanish tezligi nisbati 1,80 ± 0,06 ni tashkil qildi, ikki amaldagi ko‘prikda hududlarning taxminan 90% to‘g‘ri baholandi, o‘lchash uchun bir soatdan kam vaqt ketdi. O‘zbekiston ko‘priklarida tuz va namlikdan himoya ishlarini rejaga emas, haqiqiy holatga qarab o‘tkazish orqali mablag‘ni tejash imkonini beradi."
+   },
+   "ru": {
+    "t": "Монитор пропитки мостового настила: Thermal SealCheck",
+    "ab": "Стандартного метода проверки на месте того, продолжают ли работать защитные пропиточные герметики мостового настила, нет, поэтому повторная обработка обычно выполняется по плану каждые 3–10 лет. Система SealCheck смачивает настил водой, снимает его во времени инфракрасной камерой и анализирует температурный след, возникающий при испарении: обработанный герметиком бетон испаряет влагу иначе. В лаборатории отношение скоростей испарения обработанных и необработанных плит составило 1,80 ± 0,06, на двух эксплуатируемых мостах около 90 % зон оценены правильно, измерение заняло менее часа. Позволяет экономить средства на мостах Узбекистана, проводя работы по защите от соли и влаги по фактическому состоянию, а не по плану."
    }
   },
   "fileId": "",
@@ -17608,6 +17764,10 @@
    "uz": {
     "t": "Quduqda gruntni joyida tsiklik siljishga sinash qurilmasi",
     "ab": "Poydevor va tirgak devorlarni loyihalash uchun gruntning ichki ishqalanish burchagi va bog‘lanishi kerak, ammo laboratoriya sinovlari uzoq davom etadi va namuna buziladi, SPT va CPT esa taxminiy korrelyatsiyaga tayanib, tsiklik yuklama bermaydi. Ayova shtat universiteti 76 mm diametrli quduq devoriga siqiladigan va gruntni joyida statik hamda tsiklik siljishga sinaydigan CBST qurilmasini yaratib, uni Ayova, Janubiy Karolina va Oregonda sinab ko‘rdi. G‘arbiy Ayova lyossida qurilma ichki ishqalanish burchagini 37,4° va bog‘lanishni 0,84 psi deb ko‘rsatdi, mavjud quduq sinovi esa 36,2° va 0,96 psi berdi; mualliflar siljish va deformatsiya o‘rtasidagi bog‘liqlik hali qo‘shimcha tadqiqot talab qilishini ta’kidlashgan. O‘zbekistonda keng tarqalgan lyoss va cho‘kuvchan gruntlarda yo‘l ko‘tarmalari va ko‘prik poydevorlarini, ayniqsa seysmik yuklamani hisobga olib, loyihalash uchun juda dolzarb."
+   },
+   "ru": {
+    "t": "Разработка устройства для циклических испытаний грунта на сдвиг в скважине in situ",
+    "ab": "Для проектирования фундаментов и подпорных стен необходимы угол внутреннего трения и сцепление грунта, однако лабораторные испытания длительны и нарушают образец, а SPT и CPT опираются на приближённые корреляции и не дают циклической нагрузки. Университет штата Айова создал устройство CBST, прижимаемое к стенке скважины диаметром 76 мм и испытывающее грунт на месте на статический и циклический сдвиг, и испытал его в Айове, Южной Каролине и Орегоне. В лёссе Западной Айовы устройство показало угол внутреннего трения 37,4° и сцепление 0,84 psi, тогда как существующее скважинное испытание дало 36,2° и 0,96 psi; авторы отметили, что зависимость между сдвигом и деформацией ещё требует дополнительных исследований. Весьма актуально для проектирования дорожных насыпей и фундаментов мостов на широко распространённых в Узбекистане лёссовых и просадочных грунтах, особенно с учётом сейсмической нагрузки."
    }
   },
   "fileId": "",
@@ -17645,6 +17805,10 @@
    "uz": {
     "t": "Kompyuter ko‘rishi va to‘ldirilgan reallik bilan charchoq yoriqlarini tekshirish",
     "ab": "Po‘lat ko‘priklardagi charchoq yoriqlarini ko‘z bilan topish qiyin, kontur asosidagi tasvir tahlili esa ularni tirnalish, zang izi yoki konstruksiya chegaralari bilan adashtiradi. Kanzas universiteti yuk ta’siridagi konstruksiyaning qisqa videosida sirt nuqtalarining harakatini kuzatib, yoriq ikki tomoni turlicha siljishidan uni aniqlaydigan usulni ishlab chiqdi, kamera tebranishini kompensatsiya qildi va natijani HoloLens 2 ko‘zoynagi orqali inspektorga to‘ldirilgan reallikda ko‘rsatdi. Tezlashtirilgan usul kadrga 0,2 soniya sarfladi (avvalgisi 1,75 soniya), laboratoriyada aniqlash ko‘rsatkichi (IoU) 0,77 gacha yetdi; dala sinovi juda ingichka yoriqlarni aniqlash hali qiyinligini ko‘rsatdi. O‘zbekistonda eskirib borayotgan po‘lat ko‘priklarni tekshirishni raqamlashtirish va inspektorlar malakasiga bog‘liqlikni kamaytirish uchun istiqbolli yo‘nalish."
+   },
+   "ru": {
+    "t": "Контроль усталостных трещин с помощью компьютерного зрения и дополненной реальности",
+    "ab": "Усталостные трещины в стальных мостах трудно обнаружить визуально, а анализ изображений на основе контуров путает их с царапинами, следами ржавчины или границами конструкций. Канзасский университет разработал метод, который отслеживает движение точек поверхности на коротком видео конструкции под нагрузкой и выявляет трещину по различному смещению её двух берегов, компенсировал дрожание камеры и показывал результат инспектору в дополненной реальности через очки HoloLens 2. Ускоренный метод затрачивал 0,2 секунды на кадр (предыдущий — 1,75 секунды), в лаборатории показатель обнаружения (IoU) достиг 0,77; полевые испытания показали, что обнаружение очень тонких трещин пока затруднено. Перспективное направление для цифровизации обследования стареющих стальных мостов в Узбекистане и снижения зависимости от квалификации инспекторов."
    }
   },
   "fileId": "",
@@ -19351,6 +19515,10 @@
    "uz": {
     "t": "Asfalt zavodlarida to‘ldiruvchi granulometriyasini real vaqtda o‘lchash va boshqarish uchun to‘liq o‘lchamli prototip yaratish",
     "ab": "Asfalt zavodida to‘ldiruvchi tarkibi (granulometriyasi) odatda kechikib, elak tahlili bilan tekshiriladi, shu sababli aralashma me’yordan chiqib ketishi mumkin. Loyihada konveyer lentasidagi toshni videokamera va tasvirni qayta ishlash orqali har 5 daqiqada o‘lchaydigan va bunkerlar uzatmasini avtomatik sozlaydigan AGCT prototipi yaratilib, Solt-Leyk-Siti shahridagi zavodda sinaldi. Takroriy o‘lchashlar har bir elak o‘lchami bo‘yicha 2% ichida, standart elak tahliliga nisbatan esa 4% ichida mos keldi; nam mayda zarrachalar yopishib qolgani uchun #200 elakdan o‘tgan ulushga taxminan 4% tuzatish kiritildi. O‘zbekistondagi asfalt zavodlarida aralashma sifatini real vaqtda nazorat qilish va qoplamaning bir xilligini oshirish uchun bu yondashuv foydali."
+   },
+   "ru": {
+    "t": "Оперативное измерение и регулирование зернового состава заполнителя в реальном времени на асфальтобетонных заводах",
+    "ab": "На асфальтобетонном заводе состав (гранулометрия) заполнителя обычно проверяется с опозданием ситовым анализом, поэтому смесь может выйти за пределы норм. В проекте создан прототип AGCT, который каждые 5 минут измеряет камень на ленте конвейера с помощью видеокамеры и обработки изображений и автоматически регулирует подачу из бункеров; он испытан на заводе в Солт-Лейк-Сити. Повторные измерения совпадали в пределах 2 % по каждому размеру сита и в пределах 4 % по сравнению со стандартным ситовым анализом; поскольку влажные мелкие частицы налипали, для доли, проходящей через сито #200, введена поправка около 4 %. Этот подход полезен для контроля качества смеси в реальном времени и повышения однородности покрытия на асфальтобетонных заводах Узбекистана."
    }
   },
   "fileId": "",
@@ -19388,6 +19556,10 @@
    "uz": {
     "t": "Dengiz ko‘priklari tayanchlarida armatura korroziyasini nazorat qilish uchun arzon purkalgan rux galvanik anodi bo‘yicha tavsiyalar",
     "ab": "Dengiz suvidagi xloridlar ko‘prik tayanchlaridagi armaturani zanglatib, betonni yorib yuboradi, tok bilan ishlaydigan katod himoyasi esa qimmat. Tadqiqotda tozalangan beton va armatura ustiga 0,4–0,5 mm qalinlikda rux purkalib, u “qurbon” anod sifatida ishlatildi va Tampa ko‘rfazidagi 1959-yilgi ko‘prikning 7 ta uchastkasida taxminan 18 oy kuzatildi. Armaturadagi tok zichligi odatda 0,11–1,1 µA/sm², qutblanish pasayishi esa ko‘pincha 100 mV dan yuqori bo‘lib, qabul qilingan himoya mezoniga javob berdi; anod qatlami butun sinov davomida butun saqlandi. Qishda tuz sepiladigan va sho‘r gruntli hududlardagi O‘zbekiston ko‘priklari tayanchlarini ta’mirlashda bu arzon usul oddiy yamoq qo‘yishga muqobil bo‘lishi mumkin."
+   },
+   "ru": {
+    "t": "Разработка рекомендаций по недорогому напыляемому цинковому гальваническому аноду для борьбы с коррозией арматуры в опорах морских мостов",
+    "ab": "Хлориды морской воды вызывают коррозию арматуры в опорах мостов и разрушают бетон, а катодная защита наложенным током дорога. В исследовании на очищенный бетон и арматуру напылялся цинк толщиной 0,4–0,5 мм, использовавшийся как «жертвенный» анод, и в течение примерно 18 месяцев велись наблюдения на 7 участках моста 1959 года в заливе Тампа. Плотность тока на арматуре обычно составляла 0,11–1,1 µA/см², а спад поляризации чаще всего превышал 100 мВ, что отвечало принятому критерию защиты; слой анода сохранялся целым на протяжении всего испытания. При ремонте опор мостов Узбекистана в районах, где зимой применяется соль, и на засолённых грунтах этот недорогой метод может стать альтернативой обычному ремонту заплатами."
    }
   },
   "fileId": "",
@@ -19427,6 +19599,10 @@
    "uz": {
     "t": "Lateksni asfalt emulsiyasi bilan almashtirish",
     "ab": "Ko‘prik qoplamasi ustidagi beton qatlamga suv va xlorid kirmasligi uchun qimmat lateks qo‘shiladi; tadqiqot uning o‘rniga arzon asfalt emulsiyasini ishlatish mumkinmi, degan savolga javob izladi. Betonga sement og‘irligiga nisbatan 10% va 20% emulsiya qo‘shilib, mustahkamlik, xlorid o‘tkazuvchanligi va sovuqqa chidamlilik sinaldi. Emulsiya betonda havo miqdorini 3% dan 10–12% gacha oshirib, mustahkamlikni pasaytirdi, 28 kunlik xlorid o‘tkazuvchanligi esa (oddiy betonda ~4700 kulon) deyarli kamaymadi; mualliflar natijani hali amaliyotga tayyor emas deb baholadi. Bitum mahsulotlari arzon bo‘lgan O‘zbekistonda bu ish emulsiya-beton aralashmalarini sinashda qanday xatolardan qochish kerakligini ko‘rsatadi."
+   },
+   "ru": {
+    "t": "Изучение возможности замены латекса битумной эмульсией в слоях покрытия мостового настила",
+    "ab": "Чтобы в бетонный слой поверх мостового настила не проникали вода и хлориды, в него добавляют дорогой латекс; исследование искало ответ на вопрос, можно ли вместо него использовать дешёвую битумную эмульсию. В бетон добавлялось 10 % и 20 % эмульсии от массы цемента, испытывались прочность, хлоридопроницаемость и морозостойкость. Эмульсия увеличила содержание воздуха в бетоне с 3 % до 10–12 % и снизила прочность, а 28-суточная хлоридопроницаемость (у обычного бетона ~4700 кулонов) почти не уменьшилась; авторы оценили результат как ещё не готовый к практическому применению. Для Узбекистана, где битумные продукты дёшевы, эта работа показывает, каких ошибок следует избегать при испытании эмульсионно-бетонных смесей."
    }
   },
   "fileId": "",
@@ -19465,6 +19641,10 @@
    "uz": {
     "t": "Magnit rezonans texnologiyasini tadqiq etish",
     "ab": "Asfalt qoplamaning ichki holatini, ayniqsa bitumning eskirishini, ko‘z bilan ko‘rib baholab bo‘lmaydi. Tadqiqotda 12 xil bitum laboratoriyada yadro magnit rezonansi (NMR) va elektron paramagnit rezonans (EPR) usullari bilan o‘lchandi, so‘ng 60°C da kislorod bilan 740 soatgacha sun’iy eskirtirildi; dalada esa sirtdan o‘lchaydigan NMR qurilmasi sinaldi. T1 relaksatsiya vaqti penetratsiya bilan yaxshi bog‘landi, T2 esa oksidlanishdan eskirishni eng barqaror ko‘rsatdi; dalada 25 mm chuqurlikdan signal olindi, ammo mavjud uskuna sezgirligi yetarli emasligi va yangi, tirkamaga o‘rnatiladigan tizim kerakligi aytildi. Issiq iqlimda bitum tez eskiradigan O‘zbekiston yo‘llari uchun qoplamani buzmasdan baholash usullari dolzarb."
+   },
+   "ru": {
+    "t": "Магнитный резонанс для определения старения и влажности асфальтобетона на месте",
+    "ab": "Внутреннее состояние асфальтобетонного покрытия, особенно старение битума, невозможно оценить визуально. В исследовании 12 видов битума измерены в лаборатории методами ядерного магнитного резонанса (ЯМР) и электронного парамагнитного резонанса (ЭПР), затем искусственно состарены кислородом при 60°C до 740 часов; в полевых условиях испытан прибор ЯМР, измеряющий с поверхности. Время релаксации T1 хорошо коррелировало с пенетрацией, а T2 наиболее стабильно показывало старение от окисления; в поле получен сигнал с глубины 25 мм, однако отмечено, что чувствительности имеющегося оборудования недостаточно и нужна новая система, устанавливаемая на прицеп. Для дорог Узбекистана, где в жарком климате битум быстро стареет, актуальны методы неразрушающей оценки покрытия."
    }
   },
   "fileId": "",
@@ -19502,6 +19682,10 @@
    "uz": {
     "t": "Kompozit qoplama qatlami",
     "ab": "Yumshoq grunt ustidagi yo‘l asosida shag‘al grunt bilan aralashib, qoplama cho‘kadi va suv to‘planadi. Loyihada bir vaqtning o‘zida ajratuvchi, mustahkamlovchi va drenaj vazifasini bajaradigan, rulon holida yotqiziladigan kompozit qatlam ishlab chiqildi va siljish, CBR hamda 1,83×1,83 m katta stendda 292 kPa takroriy yuklama bilan sinaldi. Yangi qatlam to‘qilgan geotekstil va geopanjaraga nisbatan siljishga ko‘proq qarshilik ko‘rsatdi va doimiy deformatsiyani sezilarli kamaytirdi, geopanjarali va qatlamsiz uchastkalarda esa asos bilan grunt aralashib ketdi. Sho‘r va nam, kuchsiz gruntli hududlarda yo‘l qurayotgan O‘zbekiston uchun bunday ko‘p funksiyali qatlamlar asos xizmat muddatini uzaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Разработанный композитный многофункциональный слой для дорожных конструкций",
+    "ab": "В основании дороги на слабом грунте щебень перемешивается с грунтом, покрытие проседает и накапливается вода. В проекте разработан укладываемый в рулонах композитный слой, одновременно выполняющий функции разделения, армирования и дренажа, и испытан на сдвиг, CBR и на большом стенде 1,83×1,83 м повторной нагрузкой 292 кПа. Новый слой показал большее сопротивление сдвигу по сравнению с тканым геотекстилем и георешёткой и существенно уменьшил остаточную деформацию, тогда как на участках с георешёткой и без прослойки основание перемешалось с грунтом. Для Узбекистана, строящего дороги в районах с засолёнными, влажными и слабыми грунтами, такие многофункциональные слои могут продлить срок службы основания."
    }
   },
   "fileId": "",
@@ -19541,6 +19725,10 @@
    "uz": {
     "t": "Qat’iy abraziv tozalashsiz konstruktiv po‘latni qoplash strategiyasi",
     "ab": "Eski qo‘rg‘oshinli bo‘yoqli po‘lat ko‘priklarni qum oqimi bilan tozalash qimmat va atrof-muhitni ifloslantiradi. Loyihada eski bo‘yoq ustidan singuvchi epoksi grunt va termik purkalgan polimer yoki uchuvchi moddasiz suyuq qoplama surtish usuli sinaldi; namunalar 1704 soat davomida tuzli tuman, ultrabinafsha nur va muzlash-erishga duchor qilindi. Termik purkalgan qoplamalarda pufaklanish kuzatilmadi va ular 7,9 J zarbaga shikastlanmasdan chidadi, nazorat bo‘yoqlari esa 3,4 J yoki undan kam zarbada buzildi; shisha mikrosferalarning foydasi isbotlanmadi. O‘zbekistondagi eski po‘lat ko‘prik va yo‘l o‘tkazgichlarini qayta bo‘yashda bu usul tozalash xarajatini kamaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Стратегия окраски строительной стали без жёстких требований к абразивоструйной очистке",
+    "ab": "Очистка старых стальных мостов со свинцовой краской пескоструйной обработкой дорога и загрязняет окружающую среду. В проекте испытан метод нанесения поверх старой краски проникающей эпоксидной грунтовки и термически напыляемого полимера или жидкого покрытия без летучих веществ; образцы в течение 1704 часов подвергались воздействию солевого тумана, ультрафиолета и замораживания-оттаивания. На термически напылённых покрытиях вздутия не наблюдались, и они выдержали удар 7,9 Дж без повреждений, тогда как контрольные краски разрушались при ударе 3,4 Дж или менее; польза стеклянных микросфер не доказана. При перекраске старых стальных мостов и путепроводов Узбекистана этот метод может снизить затраты на очистку."
    }
   },
   "fileId": "",
@@ -19578,6 +19766,10 @@
    "uz": {
     "t": "Energiya tejovchi svetofor yuklama kaliti",
     "ab": "Svetofor lampalari tez kuyadi, ularni almashtirish esa qimmat va ishchilar uchun xavfli; asosiy sabab – yuqori harorat va yoqilganda keladigan katta tok zarbasi. Loyihada lampani asta-sekin yoqadigan va kuchlanishini 102 V da ushlab turadigan mikrokontrollerli yuklama kaliti yaratildi, 100 dona ishlab chiqarilib, ularning 70 ga yaqini shtatlar laboratoriyalarida −34°C dan +74°C gacha sinaldi. Kirish kuchlanishi 102–135 V oralig‘ida o‘zgarganda chiqish ±1 V ichida qoldi, lampa umri kamida 4 barobar uzayishi baholandi; sinovlarda bitta qurilma ishdan chiqdi va o‘rnini bosgani o‘tdi. Tarmoq kuchlanishi tebranadigan O‘zbekiston chorrahalarida bunday qurilma svetoforga xizmat ko‘rsatish xarajatlarini kamaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Энергосберегающий силовой ключ для светофорного регулирования",
+    "ab": "Лампы светофоров быстро перегорают, а их замена дорога и опасна для рабочих; основная причина — высокая температура и большой бросок тока при включении. В проекте создан силовой ключ с микроконтроллером, плавно включающий лампу и поддерживающий её напряжение на уровне 102 В; изготовлено 100 штук, около 70 из них испытаны в лабораториях штатов при температурах от −34°C до +74°C. При изменении входного напряжения в диапазоне 102–135 В выходное оставалось в пределах ±1 В, срок службы лампы, по оценке, увеличивается как минимум в 4 раза; в испытаниях одно устройство вышло из строя, а заменившее его прошло испытания. На перекрёстках Узбекистана с колебаниями напряжения в сети такое устройство может снизить затраты на обслуживание светофоров."
    }
   },
   "fileId": "",
@@ -19616,6 +19808,10 @@
    "uz": {
     "t": "Korroziyaga chidamli po‘lat armatura sterjenlari",
     "ab": "Muzga qarshi tuzlar va dengiz muhitida beton ichidagi armatura zanglashi ko‘priklar ta’mirini juda qimmatlashtiradi. Tadqiqotda mis, xrom va fosfor qo‘shilgan korroziyaga chidamli po‘lat oddiy armatura bilan qorishma va betonda, 15% NaCl eritmasida ho‘llash-quritish sikllari bilan taxminan 48 hafta sinaldi. Past xlorid konsentratsiyasida yangi po‘lat oddiysiga qaraganda taxminan ikki marta sekin zanglidi, korroziya boshlanishi uchun ~0,6 o‘rniga ~1,1 kg/m³ xlorid kerak bo‘ldi, toblab bo‘shatilgan turi Grade 60 talablariga javob berdi; epoksi qoplama bilan birga ishlatilganda korroziya ancha kech boshlandi. Qishda yo‘lga tuz sepiladigan O‘zbekistonda ko‘prik va yo‘l o‘tkazgichlar uchun armatura tanlashda bu natijalar foydali."
+   },
+   "ru": {
+    "t": "Коррозионностойкая стальная арматура",
+    "ab": "Коррозия арматуры в бетоне под действием противогололёдных солей и морской среды делает ремонт мостов очень дорогим. В исследовании коррозионностойкая сталь с добавками меди, хрома и фосфора испытывалась вместе с обычной арматурой в растворе и бетоне циклами смачивания-высушивания в 15 % растворе NaCl в течение примерно 48 недель. При низкой концентрации хлоридов новая сталь корродировала примерно в два раза медленнее обычной, для начала коррозии потребовалось ~1,1 кг/м³ хлоридов вместо ~0,6, закалённо-отпущенный вариант отвечал требованиям Grade 60; при совместном применении с эпоксидным покрытием коррозия начиналась значительно позже. Эти результаты полезны при выборе арматуры для мостов и путепроводов в Узбекистане, где зимой дороги посыпают солью."
    }
   },
   "fileId": "",
@@ -19653,6 +19849,10 @@
    "uz": {
     "t": "Zamonaviy kompozit materiallar yordamida po‘lat ko‘priklarni tiklash",
     "ab": "Zanglagan po‘lat ko‘prik to‘sinlarining pastki tokchasi yupqalashib, ko‘prik yuk ko‘tarish qobiliyatini yo‘qotadi; an’anaviy po‘lat plastina bilan kuchaytirish og‘ir va harakatni to‘xtatishni talab qiladi. Tadqiqotda to‘sinlarga yelim bilan uglerod tolali kompozit plastinalar yopishtirildi: kichik to‘sinlarda besh xil sxema, so‘ng buzilgan ko‘prikdan olingan ikkita haqiqiy zanglagan to‘sin sinab ko‘rildi. Kichik to‘sinlarda bikrlik 11–30%, mustahkamlik 37–71% oshdi; ko‘proq zanglagan to‘liq o‘lchamli to‘sinning mustahkamligi dastlabki plastik momentning ~68% idan ~85% igacha ko‘tarildi, asosiy xavf esa plastina uchlarida yelimning ajralishi ekani aniqlandi. Eskirgan po‘lat ko‘priklarni harakatni uzoq to‘xtatmasdan kuchaytirish O‘zbekiston yo‘l tarmog‘i uchun ham dolzarb."
+   },
+   "ru": {
+    "t": "Восстановление стальных балок мостов с применением современных композитных материалов",
+    "ab": "У корродированных стальных балок мостов утончается нижний пояс, и мост теряет грузоподъёмность; традиционное усиление стальными пластинами тяжело и требует остановки движения. В исследовании к балкам приклеивались углепластиковые композитные пластины: на малых балках — пять различных схем, затем испытаны две реальные корродированные балки, взятые с разобранного моста. На малых балках жёсткость повысилась на 11–30 %, прочность — на 37–71 %; прочность более корродированной полноразмерной балки поднялась с ~68 % до ~85 % первоначального пластического момента, а основной опасностью оказалось отслоение клея на концах пластин. Усиление стареющих стальных мостов без длительной остановки движения актуально и для дорожной сети Узбекистана."
    }
   },
   "fileId": "",
@@ -19691,6 +19891,10 @@
    "uz": {
     "t": "Yo‘l qoplamasi sirtini baholovchi avtomatik buzmasdan nazorat (NDE) tizimini sinovdan o‘tkazish",
     "ab": "Yo‘l qoplamasini ko‘z bilan tekshirish harakatni to‘sishni talab qiladi va sub’ektiv, lazerli avtomatik tizimlar esa kichik tashkilotlar uchun qimmat. Loyihada tirkamaga o‘rnatilgan “soya muare” tizimi sinaldi: panjara orqali yorug‘lik qoplamaga tushirilib, kamera hosil bo‘lgan chiziqlarni yozib oladi, dastur esa sirt balandligi va notekisligini hisoblaydi. Tizim 88 km/soat tezlikda ishladi, balandlik xatosi 4% dan oshmadi, masofa o‘lchash xatosi o‘rtacha 0,0125% bo‘ldi, narxi taxminan 60 000 dollar; u izlanish (koleya), do‘ngliklar va chuqurlarni yaxshi aniqladi, ammo tekislikdagi yoriqlarni deyarli sezmadi. Arzon mobil diagnostika vositalari O‘zbekistondagi viloyat yo‘l tashkilotlari uchun qoplama holatini muntazam baholashga yordam berishi mumkin."
+   },
+   "ru": {
+    "t": "Расширенные испытания автоматизированной системы неразрушающего контроля для оценки состояния поверхности дорожного покрытия",
+    "ab": "Визуальное обследование дорожного покрытия требует перекрытия движения и субъективно, а лазерные автоматические системы дороги для небольших организаций. В проекте испытана установленная на прицеп система «теневого муара»: свет через решётку проецируется на покрытие, камера записывает образующиеся полосы, а программа рассчитывает высоту и неровности поверхности. Система работала на скорости 88 км/ч, погрешность по высоте не превышала 4 %, погрешность измерения расстояния в среднем составила 0,0125 %, стоимость — около 60 000 долларов; она хорошо выявляла колейность, бугры и выбоины, но почти не замечала трещины на ровной поверхности. Недорогие мобильные средства диагностики могут помочь областным дорожным организациям Узбекистана регулярно оценивать состояние покрытий."
    }
   },
   "fileId": "",
@@ -19728,6 +19932,10 @@
    "uz": {
     "t": "Beton chidamliligini oshirish va armatura korroziyasining oldini olish uchun yangi qo‘shimchalar",
     "ab": "Betonning muzlash-erishdan buzilishi va armatura korroziyasi yo‘l inshootlarining asosiy muammolaridan; oddiy havo jalb qiluvchi qo‘shimcha esa titratishda yo‘qolishi mumkin. Tadqiqotda yangi organik tuz (dikarbon kislotaning diammoniy tuzi) sement og‘irligiga nisbatan 1–8% qo‘shilib, mustahkamlik, sovuqqa chidamlilik, kapillyar so‘rilish va kuldan og‘ir metallar yuvilishi sinaldi. 300 sikldan keyin 1% qo‘shimchali beton dinamik modulining ~98% ini saqladi, oddiy beton esa 300 siklgacha buzildi; ammo mustahkamlik sezilarli pasaydi, qo‘shimcha bilan ishlov berilgan kuldan qo‘rg‘oshin yuvilishi esa taxminan 11 000 dan 106 µg/l gacha kamaydi. O‘zbekistonda qishda tuz sepiladigan yo‘llardagi ajratuvchi to‘siqlar kabi yig‘ma beton buyumlar uchun bunday qo‘shimchalar qiziqarli."
+   },
+   "ru": {
+    "t": "Новая добавка для повышения долговечности бетона и предотвращения коррозии арматуры",
+    "ab": "Разрушение бетона от замораживания-оттаивания и коррозия арматуры — одни из основных проблем дорожных сооружений, а обычная воздухововлекающая добавка может теряться при вибрировании. В исследовании новая органическая соль (диаммониевая соль дикарбоновой кислоты) добавлялась в количестве 1–8 % от массы цемента; испытывались прочность, морозостойкость, капиллярное всасывание и вымывание тяжёлых металлов из золы. После 300 циклов бетон с 1 % добавки сохранил ~98 % динамического модуля, тогда как обычный бетон разрушился до 300 циклов; однако прочность заметно снизилась, а вымывание свинца из обработанной добавкой золы уменьшилось примерно с 11 000 до 106 мкг/л. Такие добавки интересны для сборных бетонных изделий, например разделительных ограждений на дорогах Узбекистана, где зимой применяется соль."
    }
   },
   "fileId": "",
@@ -19765,6 +19973,10 @@
    "uz": {
     "t": "Armaturasiz, markazdan oldindan zo‘riqtirilgan beton ustunlar va qoziqlar",
     "ab": "Oddiy temir-beton ustunlarda beton va po‘lat bir-biriga mos ishlamaydi, armatura zanglab himoya qatlamini ko‘chiradi va zilzilada ustunlar yomon ishlaydi. Tadqiqotda barcha zo‘riqtiruvchi po‘lat markazdagi bitta arqonga yig‘ilgan, ko‘ndalang armaturasiz ustun va qoziqlar 16 ta qisqa ustun sinovida an’anaviy turlar bilan solishtirildi, ustunlarni ulash uchun esa beton plastinali egiluvchan sharnir sinaldi. Markazdan zo‘riqtirilgan qoziqning chegaraviy momenti an’anaviynikidan biroz yuqori bo‘ldi (2795 ga qarshi 2720 kip-dyuym), sharnirli ko‘prik modelida esa me’yoriy seysmik javob koeffitsiyenti taxminan 68,5% kamaydi; natijalar kichik masshtabli va dastlabki. Seysmik faol O‘zbekistonda ko‘prik tayanchlarini korroziya va zilzilaga chidamli qilish yo‘llarini izlashda bu g‘oya e’tiborga loyiq."
+   },
+   "ru": {
+    "t": "Неармированные колонны и сваи с центральным преднапряжением",
+    "ab": "В обычных железобетонных колоннах бетон и сталь работают несогласованно, арматура корродирует и отслаивает защитный слой, а при землетрясении колонны работают плохо. В исследовании колонны и сваи без поперечной арматуры, у которых вся напрягаемая сталь собрана в один центральный канат, сравнивались с традиционными в 16 испытаниях коротких колонн, а для соединения колонн испытан гибкий шарнир с бетонной пластиной. Предельный момент сваи с центральным преднапряжением оказался несколько выше традиционной (2795 против 2720 кип-дюймов), а в модели моста с шарнирами нормативный коэффициент сейсмического отклика снизился примерно на 68,5 %; результаты получены в малом масштабе и являются предварительными. В сейсмически активном Узбекистане эта идея заслуживает внимания при поиске способов сделать опоры мостов стойкими к коррозии и землетрясениям."
    }
   },
   "fileId": "",
@@ -21733,6 +21945,10 @@
    "uz": {
     "t": "Po‘lat armatura va detallar uchun arzon korroziyabardosh qoplama",
     "ab": "Muzga qarshi tuz va dengiz muhitidagi xloridlar ko‘prik betonidagi armaturani zanglatib, betonni yorib yuboradi, epoksi qoplamalar esa ba’zi sharoitlarda yaxshi ishlamaydi. SRI International jamoasi armaturani kremniy, titan, nikel va qalay asosidagi metall qoplamalar bilan uch usulda — kimyoviy bug‘dan cho‘ktirish, kukunni surtib induksion qizdirish va plazma purkash bilan qopladi. Tuzli tuman va 5% NaCl eritmasidagi sinovlarda qoplanmagan po‘lat yiliga taxminan 27,6 mil tezlikda zanglagan bo‘lsa, eng yaxshi Ti-Ni va Si(Cu)-Sn qoplamalar bu ko‘rsatkichni 20 martadan ko‘proq, taxminan 1,3 milgacha kamaytirdi; qoplama qalinligi 5–80 mikron bo‘ldi. O‘zbekistonning sho‘r tuproqlari va qishda tuz sepiladigan yo‘llaridagi ko‘prik armaturasini himoya qilishda bunday qoplamalar ta’mirlash xarajatini kamaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Недорогое коррозионностойкое покрытие для стальной арматуры и элементов",
+    "ab": "Хлориды от противогололёдных солей и морской среды вызывают коррозию арматуры в бетоне мостов и разрушают бетон, а эпоксидные покрытия в некоторых условиях работают плохо. Группа SRI International покрывала арматуру металлическими покрытиями на основе кремния, титана, никеля и олова тремя способами — химическим осаждением из паровой фазы, нанесением порошка с индукционным нагревом и плазменным напылением. В испытаниях в солевом тумане и 5 % растворе NaCl непокрытая сталь корродировала со скоростью около 27,6 мил в год, а лучшие покрытия Ti-Ni и Si(Cu)-Sn снизили этот показатель более чем в 20 раз, примерно до 1,3 мил; толщина покрытия составляла 5–80 микрон. Такие покрытия могут снизить затраты на ремонт при защите арматуры мостов на засолённых грунтах Узбекистана и на дорогах, где зимой применяется соль."
    }
   },
   "fileId": "",
@@ -21770,6 +21986,10 @@
    "uz": {
     "t": "Yo‘l ishchilari uchun ko‘chma lazerli ogohlantirish tizimi: konsepsiya va namoyish",
     "ab": "Qisqa muddatli yo‘l ta’mirlash zonalarida ishchilar adashgan avtomobillardan himoyalanmagan, chunki u yerda beton to‘siqlar odatda qo‘yilmaydi. Loral kompaniyasi harbiy MILES lazer tizimini moslashtirib, konuslarga o‘rnatiladigan lazer nurlari bilan ish zonasining kirish qismini «to‘sib», nur kesilganda sirena, chiroq va ishchilarning peydjeri orqali signal beradigan qurilma yaratdi. Hisob-kitoblarga ko‘ra 48 km/soat tezlikda ishchilarga taxminan 4 soniya ogohlantirish vaqti qoladi; laboratoriya va cheklangan namoyish sinovlari g‘oya amalga oshirilishi mumkinligini ko‘rsatdi, olti ishchilik tizim narxi esa taxminan 1500 dollar deb baholandi. O‘zbekiston yo‘llaridagi ta’mirlash ishlarida ishchilar xavfsizligini oshirish uchun shunday arzon ogohlantirish tizimlari foydali bo‘lishi mumkin."
+   },
+   "ru": {
+    "t": "Разработка концепции и демонстрация переносной лазерной системы предупреждения для дорожных бригад",
+    "ab": "В зонах краткосрочного ремонта дорог рабочие не защищены от сбившихся с пути автомобилей, поскольку бетонные ограждения там обычно не устанавливаются. Компания Loral адаптировала военную лазерную систему MILES и создала устройство, которое лазерными лучами, устанавливаемыми на конусы, «перекрывает» въезд в зону работ и при пересечении луча подаёт сигнал сиреной, светом и через пейджеры рабочих. По расчётам при скорости 48 км/ч у рабочих остаётся около 4 секунд на предупреждение; лабораторные и ограниченные демонстрационные испытания показали реализуемость идеи, а стоимость системы на шесть рабочих оценена примерно в 1500 долларов. Такие недорогие системы предупреждения могут быть полезны для повышения безопасности рабочих при ремонтных работах на дорогах Узбекистана."
    }
   },
   "fileId": "",
@@ -21806,6 +22026,10 @@
    "uz": {
     "t": "Qoplamadagi bo‘yoqni lazer bilan olib tashlash",
     "ab": "Eski yo‘l chiziqlarini qum oqimi yoki jilvirlash bilan olib tashlash chang, ifloslanish beradi va qoplamani shikastlaydi. MOXTEK jamoasi qisqa impulsli Nd:YAG lazer yordamida bo‘yoqni kuydirmasdan, zarba to‘lqini bilan ko‘chirib tashlash usulini o‘rgandi va 30 ta beton plitkada tajriba o‘tkazdi. Bo‘yoq 1,6 J/sm² dan past energiyada ko‘chishi, eng mos impuls davomiyligi taxminan 5–50 nanosoniya ekani aniqlandi; har bir impuls 0,1 mm gacha bo‘yoqni olib tashladi va dala sinovida avtoturargohdagi chiziqlar tozalandi, ammo usul jilvirlashga nisbatan sekin bo‘lib chiqdi. Shahar ko‘chalarida harakat sxemasi o‘zgarganda chiziqlarni changsiz va qoplamaga zarar yetkazmay olib tashlash uchun bu yo‘nalish O‘zbekiston uchun ham qiziqarli."
+   },
+   "ru": {
+    "t": "Лазерное удаление краски с дорожного покрытия",
+    "ab": "Удаление старой дорожной разметки пескоструйной обработкой или шлифованием даёт пыль, загрязнение и повреждает покрытие. Группа MOXTEK изучила метод удаления краски короткоимпульсным лазером Nd:YAG без выжигания — ударной волной — и провела эксперименты на 30 бетонных плитках. Установлено, что краска отслаивается при энергии ниже 1,6 Дж/см², а оптимальная длительность импульса — около 5–50 наносекунд; каждый импульс удалял до 0,1 мм краски, и в полевом испытании были удалены линии на автостоянке, однако метод оказался медленнее шлифования. Это направление интересно и для Узбекистана — для беспыльного удаления разметки без повреждения покрытия при изменении схемы движения на городских улицах."
    }
   },
   "fileId": "",
@@ -21843,6 +22067,10 @@
    "uz": {
     "t": "SHRP bog‘lovchilarini sinash uchun avtonom ko‘chma qurilma: Duomorph bilan dala sifat nazorati",
     "ab": "Superpave bitum talablarini tekshiradigan dinamik siljish reometri (DSR) qimmat, katta va faqat laboratoriyada ishlaydi. Illinoys universiteti jamoasi ikki pyezokristall orasidagi po‘lat plastinadan iborat sensorni bitumga botirib, uning tebranishiga qarab kompleks modul va faza burchagini o‘lchaydigan ko‘chma DART qurilmasini yaratdi. PAV usulida eskirtirilgan bitumda 22 °C da DART faza burchagi 42,3°, DSR esa 44,9° ko‘rsatdi, ya’ni natijalar yaqin chiqdi; lekin yuqori haroratda yangi bitum uchun qurilma juda qattiq bo‘lib, natijalar ishonchsiz bo‘ldi; elektronika narxi 8000 dollardan kam. O‘zbekistonda bitum sifati dolzarb muammo bo‘lgani uchun zavod va qurilish maydonchasida arzon tezkor bitum nazorati laboratoriya imkoniyatlarini kengaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Разработка автономного переносного устройства для испытаний вяжущих по SHRP: полевой контроль и обеспечение качества с помощью дуоморфного реологического тестера асфальта",
+    "ab": "Динамический сдвиговой реометр (DSR), проверяющий требования Superpave к битуму, дорог, громоздок и работает только в лаборатории. Группа Иллинойсского университета создала переносное устройство DART, которое погружает в битум датчик из стальной пластины между двумя пьезокристаллами и по его колебаниям измеряет комплексный модуль и фазовый угол. На битуме, состаренном методом PAV, при 22 °C DART показал фазовый угол 42,3°, а DSR — 44,9°, т.е. результаты оказались близкими; однако при высокой температуре для нового битума устройство было слишком жёстким, и результаты оказались ненадёжными; стоимость электроники — менее 8000 долларов. Поскольку качество битума в Узбекистане — актуальная проблема, недорогой оперативный контроль битума на заводе и строительной площадке может расширить лабораторные возможности."
    }
   },
   "fileId": "",
@@ -21881,6 +22109,10 @@
    "uz": {
     "t": "Korroziyabardosh armatura uchun alyuminiy bronza qotishmasi",
     "ab": "Muzga qarshi tuzlar oddiy po‘lat armaturani tez zanglatib, yo‘l va ko‘priklarning xizmat muddatini qisqartiradi. Tadqiqotchilar alyuminiy bronza (C95800) qotishmasidan armatura quyib, uni cho‘yan va oddiy po‘lat bilan 3,5% NaCl eritmasida solishtirdilar, mustahkamlikni esa ASTM A370 bo‘yicha sinadilar. pH 12 da bronza yiliga 6,6 mil, oddiy po‘lat esa 102,8 mil tezlikda zangladi; quyma bronzaning oquvchanlik chegarasi 40,2 ksi bo‘lib talabdan (65 ksi) past chiqdi, ammo kesimni 18% ga kamaytirib sovuq cho‘zish uni talab darajasiga yetkazdi. Sho‘r tuproq va tuzli suv ta’siridagi O‘zbekiston ko‘priklari uchun zanglamaydigan muqobil armatura materiallarini baholashda bu natijalar foydali."
+   },
+   "ru": {
+    "t": "Сплав алюминиевой бронзы для коррозионностойкой арматуры",
+    "ab": "Противогололёдные соли быстро вызывают коррозию обычной стальной арматуры, сокращая срок службы дорог и мостов. Исследователи отлили арматуру из сплава алюминиевой бронзы (C95800) и сравнили её с чугуном и обычной сталью в 3,5 % растворе NaCl, а прочность испытали по ASTM A370. При pH 12 бронза корродировала со скоростью 6,6 мил в год, а обычная сталь — 102,8 мил; предел текучести литой бронзы составил 40,2 ksi, что ниже требования (65 ksi), однако холодная вытяжка с уменьшением сечения на 18 % довела его до требуемого уровня. Эти результаты полезны при оценке альтернативных некорродирующих материалов арматуры для мостов Узбекистана, подверженных воздействию засолённых грунтов и солёной воды."
    }
   },
   "fileId": "",
@@ -21916,6 +22148,10 @@
    "uz": {
     "t": "Yo‘l harakatini boshqarish vositalari uchun LED yorug‘lik manbaini ishlab chiqish",
     "ab": "Batareyada ishlaydigan cho‘g‘lanma lampali ogohlantiruvchi chiroqlar tez-tez xizmat ko‘rsatishni talab qiladi va energiyani isrof qiladi. Loyihada almashtiriladigan modulli LED yorug‘lik manbai va yorug‘likni bir xil ushlab turadigan alohida quvvat boshqaruvchisi yaratilib, oddiy ogohlantiruvchi chiroq korpusiga o‘rnatildi va cho‘g‘lanma lampali chiroq bilan solishtirildi. Uzoq muddatli sinovda LED namunalar o‘rtacha 374 soat, cho‘g‘lanma chiroqlar esa 270 soat davomida 2 kandeladan yuqori yorug‘lik berdi, ya’ni xizmat muddati deyarli 40% oshdi. O‘zbekiston yo‘llaridagi ta’mirlash zonalari va vaqtinchalik belgilar uchun LED chiroqlar batareya almashtirish va xizmat xarajatlarini kamaytiradi."
+   },
+   "ru": {
+    "t": "Разработка светодиодного источника света для средств регулирования дорожного движения",
+    "ab": "Предупреждающие фонари с лампами накаливания на батареях требуют частого обслуживания и расходуют энергию впустую. В проекте создан сменный модульный светодиодный источник света и отдельный регулятор питания, поддерживающий стабильную яркость; они установлены в корпус обычного предупреждающего фонаря и сравнивались с фонарём с лампой накаливания. В длительных испытаниях светодиодные образцы в среднем 374 часа, а фонари с лампами накаливания — 270 часов давали силу света выше 2 кандел, т.е. срок службы увеличился почти на 40 %. Для зон ремонта и временных знаков на дорогах Узбекистана светодиодные фонари снижают затраты на замену батарей и обслуживание."
    }
   },
   "fileId": "",
@@ -21953,6 +22189,10 @@
    "uz": {
     "t": "Ko‘prikning tunda muzlashining oldini olish uchun fazaviy o‘tish materiallaridan foydalanish",
     "ab": "Ko‘prik qoplamasi yondagi yo‘ldan oldinroq soviydi va muzlaydi, bu haydovchilar uchun kutilmagan xavf tug‘diradi. Deyton universiteti olimlari betonga issiqlikni yig‘ib, muzlash haroratida chiqaradigan fazaviy o‘tish materiali (PCM) qo‘shishni 19 xil variantda kompyuterda modelladi, so‘ng 1,2×2,4 m li uchta beton plitani ochiq havoda sinadi. Modelga ko‘ra yuqori 10 sm qatlamga 20% PCM granula qo‘shib, pastdan izolyatsiya qilish xavfli vaqtni 84% ga qisqartirishi kerak edi, ammo dala sinovida PCM betonning issiqlik o‘tkazuvchanligini pasaytirgani sababli muzlash kechikmadi; qoplama yuzasini qoraytirish esa haroratni barqaror oshirdi. O‘zbekistonning tog‘li hududlaridagi ko‘priklarda tungi muzlashga qarshi oddiy passiv choralarni tanlashda bu tajriba foydali."
+   },
+   "ru": {
+    "t": "Применение материалов с фазовым переходом для предотвращения ночного обледенения мостового настила",
+    "ab": "Мостовой настил остывает и обледеневает раньше прилегающей дороги, что создаёт неожиданную опасность для водителей. Учёные Дейтонского университета смоделировали на компьютере в 19 вариантах добавление в бетон материала с фазовым переходом (PCM), накапливающего тепло и отдающего его при температуре замерзания, а затем испытали на открытом воздухе три бетонные плиты размером 1,2×2,4 м. По модели добавление 20 % гранул PCM в верхний 10-сантиметровый слой с утеплением снизу должно было сократить опасное время на 84 %, однако в полевом испытании обледенение не задержалось, поскольку PCM снизил теплопроводность бетона; затемнение поверхности настила, напротив, стабильно повышало температуру. Этот опыт полезен при выборе простых пассивных мер против ночного обледенения на мостах в горных районах Узбекистана."
    }
   },
   "fileId": "",
@@ -21990,6 +22230,10 @@
    "uz": {
     "t": "Po‘lat konstruksiyalardan bo‘yoqni olib tashlash",
     "ab": "Po‘lat ko‘priklardagi qo‘rg‘oshinli bo‘yoqni qum oqimi bilan tozalash havoga zaharli chang chiqaradi va ko‘p xavfli chiqindi hosil qiladi. EMEC jamoasi bo‘yoq yuzasini chizib, ustiga natriy sulfat eritmasi shimdirilgan va magnit bilan mahkamlangan yostiqcha qo‘yadigan hamda o‘zgarmas tok o‘tkazib bo‘yoqni elektrokimyoviy yo‘l bilan ko‘chiradigan ElectroStrip usulini sinadi. Pensilvaniyadagi ko‘priklarda ba’zi uchastkalarda 1,5 soatda bo‘yoqning 95% dan ortig‘i ko‘chdi, boshqalarida 40–85% ko‘chdi, qalin rezinasimon qoplamada esa natija past bo‘ldi; oddiy konstruksion po‘lat vodorod mo‘rtlashuviga moyil emasligi qayd etildi. O‘zbekistondagi eski po‘lat ko‘priklarni changsiz qayta bo‘yashga tayyorlashda bunday usullar ekologik xavfni kamaytirishi mumkin."
+   },
+   "ru": {
+    "t": "Удаление краски со стальных конструкций",
+    "ab": "Очистка свинцовой краски на стальных мостах пескоструйной обработкой выбрасывает в воздух токсичную пыль и образует много опасных отходов. Группа EMEC испытала метод ElectroStrip, при котором поверхность краски надрезается, на неё накладывается пропитанная раствором сульфата натрия подушка, закрепляемая магнитом, и пропускается постоянный ток, отделяющий краску электрохимическим путём. На мостах в Пенсильвании на некоторых участках за 1,5 часа отслоилось более 95 % краски, на других — 40–85 %, а на толстом резиноподобном покрытии результат был низким; отмечено, что обычная конструкционная сталь не склонна к водородному охрупчиванию. При подготовке старых стальных мостов Узбекистана к беспыльной перекраске такие методы могут снизить экологический риск."
    }
   },
   "fileId": "",
@@ -22027,6 +22271,10 @@
    "uz": {
     "t": "Yo‘l inshootlarini uzoq muddatli monitoring qilish uchun yangi optik tolali deformatsiya sensori tizimi",
     "ab": "Elektr qarshilikli tenzodatchiklar zanglaydi, faqat bir nuqtada o‘lchaydi va ko‘p sim talab qiladi, shu sababli ko‘priklarni uzoq kuzatish qiyin. Simula kompaniyasi ikkita aks ettiruvchi belgili optik tolani shisha tolali epoksi qatlamlar orasiga joylab, nur o‘tish vaqti o‘zgarishidan deformatsiyani aniqlaydigan 3, 5 va 10 metrli sensor «yamoqlar» yasadi va ularni po‘lat va kompozit namunalarda, kompozit to‘sinda hamda beton to‘sinda sinadi. Kichik namunalarda tizim ishladi, lekin reflektometr aniqligi 10 pikosoniya o‘rniga taxminan 40 pikosoniya bo‘lgani uchun beton to‘sindagi juda kichik deformatsiyalar sezilmadi, mualliflar fikricha ±3 pikosoniya kerak; optik sim esa betonga joylash uchun juda mo‘rt chiqdi. O‘zbekiston ko‘priklarida sensorli monitoring tizimlarini tanlashda bu ish qurilma aniqligi va mustahkamligiga oid muhim saboqlarni beradi."
+   },
+   "ru": {
+    "t": "Разработка новой волоконно-оптической системы датчиков деформации для долговременного мониторинга дорожных сооружений",
+    "ab": "Тензорезисторы корродируют, измеряют лишь в одной точке и требуют много проводов, поэтому долговременный мониторинг мостов затруднён. Компания Simula разместила оптическое волокно с двумя отражающими метками между слоями стеклоэпоксидного материала и изготовила датчики-«накладки» длиной 3, 5 и 10 метров, определяющие деформацию по изменению времени прохождения света; они испытаны на стальных и композитных образцах, композитной балке и бетонной балке. На малых образцах система работала, однако из-за точности рефлектометра около 40 пикосекунд вместо 10 очень малые деформации в бетонной балке не фиксировались — по мнению авторов, необходима точность ±3 пикосекунды; оптический кабель оказался слишком хрупким для заделки в бетон. При выборе систем датчикового мониторинга для мостов Узбекистана эта работа даёт важные уроки о точности и прочности приборов."
    }
   },
   "fileId": "",
@@ -22062,6 +22310,10 @@
    "uz": {
     "t": "Bazalt tolali kompozit armaturali ilg‘or beton konsepsiyasi",
     "ab": "Po‘lat armaturaning zanglashi betonga xizmat ko‘rsatish va almashtirish xarajatini oshiradi, shuning uchun zanglamaydigan va arzon muqobil izlandi. Tadqiqotda Ukrainadan keltirilgan uzluksiz bazalt tolasi ip, epoksi bilan presslangan sterjen va kompozit plastina shaklida sinaldi hamda betonga qo‘shib ko‘rildi. Bazalt kompozit bir yo‘nalishli variantda 220 ksi mustahkamlik va 13,5 Msi modul ko‘rsatdi (E-shisha tolada 160 ksi va 6 Msi), 70 °C suvda 1200 soatdan keyin ham mustahkamligini saqladi, E-shisha esa faqat 200 soat chidadi; ammo natijalar faqat laboratoriya miqyosida. Bazalt xomashyosi mavjud bo‘lgan O‘zbekiston uchun sho‘r muhitdagi ko‘prik va drenaj inshootlarida bazalt armaturadan foydalanish istiqbolli yo‘nalish."
+   },
+   "ru": {
+    "t": "Композитное армирование бетона базальтовым волокном",
+    "ab": "Коррозия стальной арматуры увеличивает затраты на обслуживание и замену бетона, поэтому искалась некорродирующая и недорогая альтернатива. В исследовании непрерывное базальтовое волокно, привезённое из Украины, испытано в виде нити, прессованного с эпоксидом стержня и композитной пластины, а также опробовано в бетоне. Базальтовый композит в однонаправленном варианте показал прочность 220 ksi и модуль 13,5 Msi (у E-стекловолокна 160 ksi и 6 Msi), сохранил прочность после 1200 часов в воде при 70 °C, тогда как E-стекло выдержало лишь 200 часов; однако результаты получены только в лабораторном масштабе. Для Узбекистана, располагающего базальтовым сырьём, применение базальтовой арматуры в мостах и водоотводных сооружениях в засолённой среде — перспективное направление."
    }
   },
   "fileId": "",
@@ -22097,6 +22349,10 @@
    "uz": {
     "t": "Ko‘prik oraliq qoplamasini avtomatik muzlashdan saqlash va muzdan tozalash tizimi",
     "ab": "Ko‘prik qoplamasi yo‘ldan oldin muzlaydi va xizmat mashinalarini o‘z vaqtida yuborish qiyin. Yuta universiteti Solt-Leyk-Sitidagi 465 futlik ko‘prikning bir yo‘nalishiga 49 ta purkagichli, sensor yoki masofadan buyruq bilan ishga tushadigan suyuq magniy xlorid purkash tizimini o‘rnatdi, qarama-qarshi yo‘nalish esa nazorat uchun qoldirildi. 1997/98 qishida 18 ta qor bo‘ronida ishlov berildi: oldingi olti qishda ishlov berilgan va berilmagan yo‘nalishlardagi qor-muz bilan bog‘liq avariyalar nisbati 1 dan katta bo‘lgan bo‘lsa, bu qishda 0,7 ga tushdi; ammo kuchli uzluksiz qorda tizim qoplamani toza ushlay olmadi. O‘zbekistonning tog‘ dovonlaridagi ko‘priklar va yo‘l o‘tkazgichlarida qishki xavfsizlikni oshirish uchun bunday avtomatik tizimlar ko‘rib chiqilishi mumkin."
+   },
+   "ru": {
+    "t": "Автоматизированная система предотвращения и удаления гололёда на мостовом настиле",
+    "ab": "Мостовой настил обледеневает раньше дороги, и своевременно направить уборочные машины затруднительно. Университет Юты установил на одном направлении 465-футового моста в Солт-Лейк-Сити систему распыления жидкого хлорида магния с 49 форсунками, запускаемую по датчику или дистанционной командой, а противоположное направление оставлено для контроля. Зимой 1997/98 гг. обработка проводилась при 18 снегопадах: если в предыдущие шесть зим соотношение аварий, связанных со снегом и льдом, на обрабатываемом и необрабатываемом направлениях превышало 1, то этой зимой оно снизилось до 0,7; однако при сильном непрерывном снегопаде система не могла удерживать настил чистым. Такие автоматические системы могут быть рассмотрены для повышения зимней безопасности на мостах и путепроводах горных перевалов Узбекистана."
    }
   },
   "fileId": "",
@@ -22134,6 +22390,10 @@
    "uz": {
     "t": "Beton uchun yangi korroziyabardosh kam uglerodli ikki fazali po‘latlar",
     "ab": "Xlorid ta’sirida armaturaning zanglashi davlat va mulk egalariga katta iqtisodiy zarar keltiradi. Berkli universiteti olimlari tarkibida 0,1% uglerod va 1,8% kremniy bo‘lgan po‘latni ma’lum haroratda prokatlab, suvda tez sovutib, ferrit-martensitli ikki fazali (DFM) armatura po‘latini oldilar va uni tuzli suvda namlash-quritish sikllari bilan oddiy A615 va A706 armaturalari bilan solishtirdilar. Taxminan 25–30% martensitli po‘lat 480–515 MPa oquvchanlik chegarasi bilan 60-sinf talablarini qondirdi va uzoq muddatli tuzli sinovlarda oddiy armaturadan kam zangladi, biroq qisqa elektrokimyoviy sinov qarama-qarshi natija berdi. Sho‘r tuproqlar va yer osti suvlari ko‘p bo‘lgan O‘zbekiston hududlaridagi ko‘prik va inshootlar uchun zanglashga chidamli arzon armatura po‘latlari muhim."
+   },
+   "ru": {
+    "t": "Новые коррозионностойкие низкоуглеродистые стали для армирования бетона",
+    "ab": "Коррозия арматуры под действием хлоридов наносит большой экономический ущерб государству и собственникам. Учёные Университета Беркли, прокатывая при определённой температуре сталь с 0,1 % углерода и 1,8 % кремния и быстро охлаждая её в воде, получили ферритно-мартенситную двухфазную (DFM) арматурную сталь и сравнили её с обычной арматурой A615 и A706 циклами смачивания-высушивания в солёной воде. Сталь с примерно 25–30 % мартенсита при пределе текучести 480–515 МПа удовлетворила требованиям класса 60 и в длительных солевых испытаниях корродировала меньше обычной арматуры, однако краткое электрохимическое испытание дало противоположный результат. Недорогие коррозионностойкие арматурные стали важны для мостов и сооружений в районах Узбекистана с засолёнными грунтами и обильными грунтовыми водами."
    }
   },
   "fileId": "",
@@ -22170,6 +22430,10 @@
    "uz": {
     "t": "O‘ta elastiklikka asoslangan ko‘prik konstruksiyalarini tiklash va keyingi zo‘riqtirish",
     "ab": "Temir-beton ko‘prik elementlarini an’anaviy po‘lat arqonlar bilan kuchaytirishda zo‘riqish vaqt o‘tib yo‘qoladi, ish qimmat va ko‘prikni uzoq yopishni talab qiladi. Tadqiqotchilar 8% gacha deformatsiyadan keyin asl shakliga qaytadigan xrom qo‘shilgan nikel-titan (o‘ta elastik) simdan sterjen va kompozit plastinalar yasab, ular bilan beton to‘sinni ta’mirlash va kuchaytirishni sinadilar. Ta’mirlangan to‘sinning yuk ko‘tarish qobiliyati 60 kN dan 100 kN ga oshdi, 1,4 mm li yoriqlar 0,1 mm dan kichik bo‘lib yopildi; tayanch rigelini kuchaytirish narxi po‘lat arqonga nisbatan taxminan 40% arzon (435 ming dollar va 740 ming dollar), ko‘prik yopilish vaqti esa 126 soatdan 30 soatga qisqarishi hisoblandi. O‘zbekistondagi eskirgan temir-beton ko‘priklarni harakatni uzoq to‘xtatmasdan kuchaytirish uchun bu yondashuv qiziqarli."
+   },
+   "ru": {
+    "t": "Восстановление и постнапряжение мостовых конструкций на основе сверхупругости",
+    "ab": "При усилении железобетонных элементов мостов традиционными стальными канатами напряжение со временем теряется, работа дорога и требует длительного закрытия моста. Исследователи изготовили стержни и композитные пластины из легированной хромом никель-титановой (сверхупругой) проволоки, возвращающейся к исходной форме после деформации до 8 %, и испытали с их помощью ремонт и усиление бетонной балки. Несущая способность отремонтированной балки возросла с 60 кН до 100 кН, трещины шириной 1,4 мм закрылись до менее чем 0,1 мм; по расчёту стоимость усиления ригеля опоры примерно на 40 % ниже, чем стальными канатами (435 тыс. и 740 тыс. долларов), а время закрытия моста сокращается со 126 до 30 часов. Этот подход интересен для усиления стареющих железобетонных мостов Узбекистана без длительной остановки движения."
    }
   },
   "fileId": "",
@@ -26748,6 +27012,10 @@
    "uz": {
     "t": "Tez almashtiriladigan kompozit ko‘prik №1",
     "ab": "Eski ko‘priklarni almashtirish uzoq vaqt oladi va qimmatga tushadi, shuning uchun loyihada shisha tolali polimer (FRP) asalari uyasimon sendvich panellardan yig‘iladigan, mavjud tayanchlarga bir necha soatda o‘rnatiladigan kichik oraliqli ko‘prik ishlab chiqildi. Panellar AASHTO HS-25 yuklamasi bo‘yicha hisoblandi va sinovlarda 42,5 kip (≈19 t) gacha yuklamani strukturaviy shikastlanishsiz ko‘tardi. Oralig‘i 23 fut 3 dyuym (≈7,1 m), eni 27 fut 9 dyuym (≈8,5 m) bo‘lgan uch panelli ko‘prik 1996-yil noyabrida Kanzas shtatidagi soy ustiga o‘rnatildi va taxminan bir yarim kunlik ishdan so‘ng harakat ochildi. O‘zbekistondagi qishloq yo‘llaridagi kichik, eskirgan ko‘priklarni tez almashtirish va yengil, korroziyaga chidamli materiallarni qo‘llash uchun bu tajriba foydali namuna bo‘ladi."
+   },
+   "ru": {
+    "t": "Короткопролётный мост из сотовых панелей из волокнистого полимера для быстрой установки",
+    "ab": "Замена старых мостов занимает много времени и обходится дорого, поэтому в проекте разработан короткопролётный мост, собираемый из стеклопластиковых (FRP) сотовых сэндвич-панелей и устанавливаемый на существующие опоры за несколько часов. Панели рассчитаны на нагрузку AASHTO HS-25 и в испытаниях выдержали нагрузку до 42,5 kip (≈19 т) без конструктивных повреждений. Трёхпанельный мост пролётом 23 фута 3 дюйма (≈7,1 м) и шириной 27 футов 9 дюймов (≈8,5 м) был установлен в ноябре 1996 года через ручей в штате Канзас, и после примерно полутора дней работы движение было открыто. Этот опыт — полезный пример для быстрой замены небольших изношенных мостов на сельских дорогах Узбекистана и применения лёгких коррозионностойких материалов."
    }
   },
   "fileId": "",
@@ -26786,6 +27054,10 @@
    "uz": {
     "t": "Yo‘l holatini mikroto‘lqinli usulda arzon aniqlash",
     "ab": "Yo‘l qoplamasidagi qor, muz va namlikni aniqlaydigan qoplamaga o‘rnatiladigan datchiklar har biri 20–50 ming dollardan qimmat bo‘lgani uchun loyihada arzon, kontaktsiz mikroto‘lqinli tizim sinaldi. Qurilma 2 va 10 GGs chastotada yo‘lga signal yuboradi, qaytgan signalni esa naqshni tanish (k-yaqin qo‘shni) usuli bilan tahlil qilib, qoplama holatini tasniflaydi. 1997-yil bahoridagi dala sinovlarida quruq, nam va qorli yo‘l 88–95% hollarda to‘g‘ri aniqlandi, lekin qor-suv aralashmasi (shalcha) faqat 16–48% hollarda tanildi, qor qalinligini o‘lchash maqsadiga esa erishilmadi; seriyali ishlab chiqarish narxi 2–6 ming dollar deb baholandi. O‘zbekistonning tog‘li dovonlari (masalan, Qamchiq) va shimoliy hududlaridagi qishki yo‘l xizmati uchun arzon yo‘l holati monitoringi g‘oyasi sifatida qiziqarli."
+   },
+   "ru": {
+    "t": "Экономичное микроволновое определение состояния автомобильных дорог",
+    "ab": "Поскольку встраиваемые в покрытие датчики снега, льда и влажности на дороге стоят дороже 20–50 тысяч долларов каждый, в проекте испытана недорогая бесконтактная микроволновая система. Устройство посылает на дорогу сигнал частотой 2 и 10 ГГц и классифицирует состояние покрытия, анализируя отражённый сигнал методом распознавания образов (k ближайших соседей). В полевых испытаниях весной 1997 года сухая, влажная и заснеженная дорога правильно определялись в 88–95 % случаев, однако снежно-водяная каша (шуга) распознавалась лишь в 16–48 % случаев, а цель измерения толщины снега не была достигнута; стоимость серийного производства оценена в 2–6 тысяч долларов. Интересно как идея недорогого мониторинга состояния дорог для зимней дорожной службы на горных перевалах Узбекистана (например, Камчик) и в северных районах."
    }
   },
   "fileId": "",
@@ -26824,6 +27096,10 @@
    "uz": {
     "t": "Asfalt qoplama sifatini real vaqtda ko‘rsatuvchi arzon tizimni sinash va joriy etish",
     "ab": "Asfalt qoplamaning zichligi odatda kern (namuna) kesib olib yoki litsenziya talab qiladigan yadroviy o‘lchagich bilan aniqlanadi, bu esa sekin va noqulay. Loyihada elektr sig‘imiga asoslangan, radioaktiv manbasiz «Asfalt qoplama sifati indikatori» (PQI) uchta prototipda oltita yo‘l obyektida sinaldi: 180 ta kern, 360 ta yadroviy va 1080 ta PQI o‘lchovi solishtirildi. I-74 yo‘lida PQI ko‘rsatkichlarining 58 foizi kern zichligidan ±2 funt/fut³ chegarada bo‘ldi, yadroviy asbobda esa bu ko‘rsatkich atigi 3% edi; bitta PQI o‘lchovi 5 soniyadan kam vaqt oladi va asbob 10 funtdan (≈4,5 kg) yengil. O‘zbekiston yo‘l qurilishida asfalt zichlanishini joyida, tez va radiatsiyasiz nazorat qilish laboratoriya va sifat nazorati xizmatlari uchun dolzarb."
+   },
+   "ru": {
+    "t": "Испытания и опытное внедрение экономичной системы индикации качества асфальтобетонного покрытия в реальном времени",
+    "ab": "Плотность асфальтобетонного покрытия обычно определяется вырубкой кернов (образцов) или ядерным плотномером, требующим лицензии, что медленно и неудобно. В проекте «Индикатор качества асфальтобетонного покрытия» (PQI), основанный на электрической ёмкости и не имеющий радиоактивного источника, испытан в трёх прототипах на шести дорожных объектах: сопоставлены 180 кернов, 360 ядерных и 1080 измерений PQI. На дороге I-74 58 процентов показаний PQI находились в пределах ±2 фунта/фут³ от плотности кернов, тогда как у ядерного прибора этот показатель составил всего 3 %; одно измерение PQI занимает менее 5 секунд, а прибор весит менее 10 фунтов (≈4,5 кг). Быстрый безрадиационный контроль уплотнения асфальтобетона на месте актуален для лабораторий и служб контроля качества в дорожном строительстве Узбекистана."
    }
   },
   "fileId": "",
@@ -26863,6 +27139,10 @@
    "uz": {
     "t": "Kompozit materiallar bilan ko‘prik tayanchlarini tiklashning yangi texnologiyasini baholash",
     "ab": "Yemirilgan beton ko‘prik tayanchlarini tiklash uchun ularni shisha yoki aramid tolali epoksid kompozit (FRP) bilan o‘rash usuli qo‘llanadi, ammo bunday o‘ramaning og‘ir sharoitdagi chidamliligi noma’lum edi. Loyihada o‘ralgan beton silindrlar va kompozit namunalar ishqoriy eritmalarda (pH 9,4–12,4), issiq suvda, quruq issiqda va muzlash-erishda 1000 dan 8000 soatgacha sun’iy eskirtirildi, so‘ng siqilish va cho‘zilishga sinaldi hamda ultratovush bilan tekshirildi; G‘arbiy Virjiniyadagi I-77 yo‘l o‘tkazgichida dala namoyishi o‘tkazildi. O‘rash betonning mustahkamligi va plastikligini oshirdi, lekin yuqori harorat (150°F ≈ 65°C) va namlik birgalikda eng zararli bo‘lib, pH 12,4 eritmada 1000–1500 soatdan keyin mustahkamlik sezilarli pasaydi; ultratovush signal energiyasi esa yakuniy mustahkamlik bilan bog‘liq chiqdi. Issiq iqlim va sho‘r, ishqoriy tuproqli O‘zbekistonda ko‘prik tayanchlarini kompozit bilan kuchaytirishda bu natijalar material tanlash va xizmat muddatini baholash uchun muhim."
+   },
+   "ru": {
+    "t": "Оценка новой технологии восстановления опор мостов композитными материалами",
+    "ab": "Для восстановления разрушающихся бетонных опор мостов применяется обёртывание их эпоксидным композитом на стеклянных или арамидных волокнах (FRP), однако долговечность такой обмотки в тяжёлых условиях была неизвестна. В проекте обёрнутые бетонные цилиндры и композитные образцы подвергались искусственному старению от 1000 до 8000 часов в щелочных растворах (pH 9,4–12,4), горячей воде, сухом тепле и при замораживании-оттаивании, затем испытывались на сжатие и растяжение и проверялись ультразвуком; полевая демонстрация проведена на путепроводе I-77 в Западной Вирджинии. Обёртывание повысило прочность и пластичность бетона, однако наиболее вредным оказалось сочетание высокой температуры (150°F ≈ 65°C) и влажности, а в растворе с pH 12,4 после 1000–1500 часов прочность заметно снизилась; энергия ультразвукового сигнала оказалась связана с конечной прочностью. В Узбекистане с жарким климатом и засолёнными щелочными грунтами эти результаты важны для выбора материалов и оценки срока службы при усилении опор мостов композитами."
    }
   },
   "fileId": "",
@@ -26901,6 +27181,10 @@
    "uz": {
     "t": "Yo‘l to‘siqlari infratuzilmasi: xavfsizroq uch qismi konstruksiyasi",
     "ab": "Yo‘l chetidagi metall to‘siqlarning uchlari (terminallari) avtomobil to‘g‘ridan-to‘g‘ri yoki kichik burchak ostida urilganda kabinaga sanchilib kirishi mumkin. Loyihada egilgan, to‘lqinsimon, uchiga qarab torayadigan po‘lat terminal uchun plastik sharnir (bukilish nuqtasi) nazariyasi ishlab chiqildi, chekli elementlar modeli bilan tekshirildi va yarim masshtabli modellar statik hamda ≈5 mil/soat tezlikdagi avtomobil to‘qnashuvlarida sinaldi. Statik sinovda bukilish mahkamlangan uchdan uchinchi nuqtada, to‘qnashuvlarda esa uzunlikning taxminan uchdan ikki qismida yuz berdi, ya’ni terminal oldindan belgilangan joyda xavfsiz bukilishi mumkinligi ko‘rsatildi; dinamik zarba nazariyasi keyingi bosqichga qoldirildi. O‘zbekiston magistral yo‘llarida to‘siqlarni o‘rnatish ko‘payayotgani sababli ularning uchlarini xavfsiz loyihalash yo‘l harakati xavfsizligi uchun dolzarb masala."
+   },
+   "ru": {
+    "t": "Инфраструктура дорожных ограждений: более безопасная конструкция концевых элементов",
+    "ab": "Концы (терминалы) металлических ограждений на обочине при прямом ударе автомобиля или ударе под малым углом могут пробивать кабину. В проекте разработана теория пластического шарнира (точки изгиба) для изогнутого волнистого стального терминала, сужающегося к концу, проверена конечно-элементной моделью, а полумасштабные модели испытаны статически и при наездах автомобиля со скоростью ≈5 миль/ч. В статическом испытании изгиб произошёл в трети длины от закреплённого конца, а при наездах — примерно на двух третях длины, т.е. показано, что терминал может безопасно сгибаться в заранее заданном месте; теория динамического удара оставлена на следующий этап. Поскольку на магистральных дорогах Узбекистана установка ограждений расширяется, безопасное проектирование их концов — актуальный вопрос безопасности дорожного движения."
    }
   },
   "fileId": "",
@@ -26938,6 +27222,10 @@
    "uz": {
     "t": "Po‘lat konstruksiyalardan bo‘yoqni olib tashlash (2-bosqich)",
     "ab": "Eski po‘lat ko‘priklardagi qo‘rg‘oshinli bo‘yoqni qumoqim bilan tozalash zaharli chang chiqaradi va qimmat to‘siq-qobiq talab qiladi. Loyihada «ElectroStrip» elektrokimyoviy usuli sinaldi: magnit bilan yopishtiriladigan elektrolitli yostiqchalar orqali katod toki yuborilib, bo‘yoq metalldan ajratiladi, so‘ng yuvib olinadi. 1998-yil mayida Virjiniyadagi I-66 yo‘l o‘tkazgichida taxminan 800 fut² (≈74 m²) yuza ishlov berildi, soatiga 40 fut² maqsadli tezlikka erishildi, bo‘yoqning o‘rtacha 78% (70–90%) qismi ko‘chirildi va usul ≈5000 fut² gacha bo‘lgan obyektlar uchun deyarli raqobatbardosh deb baholandi. O‘zbekistondagi sovet davrida qurilgan po‘lat ko‘priklarni qayta bo‘yash va korroziyadan himoyalashda changsiz, ekologik xavfsiz tozalash usullari uchun foydali tajriba."
+   },
+   "ru": {
+    "t": "Удаление краски со стальных конструкций (этап II)",
+    "ab": "Очистка свинцовой краски на старых стальных мостах пескоструйной обработкой выбрасывает токсичную пыль и требует дорогого защитного укрытия. В проекте испытан электрохимический метод «ElectroStrip»: через прикрепляемые магнитами подушки с электролитом подаётся катодный ток, краска отделяется от металла и затем смывается. В мае 1998 года на путепроводе I-66 в Вирджинии обработано около 800 фут² (≈74 м²) поверхности, достигнута целевая производительность 40 фут² в час, в среднем удалено 78 % (70–90 %) краски, и метод оценён как почти конкурентоспособный для объектов площадью до ≈5000 фут². Полезный опыт беспыльных, экологически безопасных методов очистки при перекраске и защите от коррозии стальных мостов советской постройки в Узбекистане."
    }
   },
   "fileId": "",
@@ -26975,6 +27263,10 @@
    "uz": {
     "t": "Ko‘prik deformatsiya ma’lumotlari asosida harakatdagi yuk mashinasi yuklamasini aniqlash",
     "ab": "Ko‘prik orqali harakatdagi yuk mashinalarini tortish (WIM) tizimlari yo‘lga yopishtiriladigan lenta datchiklarga tayanadi, ular og‘ir harakatda tez buziladi va haydovchilarni ogohlantirib, ma’lumotni buzadi. Loyihada datchiksiz yondashuv sinaldi: ko‘prik to‘sinlaridagi deformatsiya egri chiziqlaridan ikki bosqichli neyron tarmoq avval yuk mashinasi turini aniqlaydi, so‘ng o‘q yuklamalari, o‘qlar orasidagi masofa va tezlikni baholaydi; tarmoqlar 80–112 km/soat tezlikdagi 4131 ta modellashtirilgan egri chiziqda o‘qitildi. Mashina turi o‘rtacha ≈89% aniqlikda tasniflandi (eng qiyin sinfda 76,1%), EHAM tarmog‘i RGIN bilan bir xil aniqlikda, lekin taxminan 430 marta tezroq o‘qitildi. O‘zbekiston yo‘llarida ortiqcha yuklangan yuk mashinalari qoplamani va ko‘priklarni tez buzayotgani uchun mavjud ko‘priklardan foydalanib arzon yuk nazoratini tashkil qilish g‘oyasi dolzarb."
+   },
+   "ru": {
+    "t": "Оценка характеристик грузовиков по данным деформаций моста с помощью нейронных сетей",
+    "ab": "Системы взвешивания грузовиков в движении (WIM) через мост опираются на ленточные датчики, наклеиваемые на дорогу; они быстро выходят из строя при интенсивном движении, предупреждают водителей и искажают данные. В проекте испытан бездатчиковый подход: по кривым деформаций в балках моста двухэтапная нейронная сеть сначала определяет тип грузовика, затем оценивает осевые нагрузки, межосевые расстояния и скорость; сети обучены на 4131 смоделированной кривой при скоростях 80–112 км/ч. Тип машины классифицировался со средней точностью ≈89 % (в самом сложном классе — 76,1 %), сеть EHAM обучалась с той же точностью, что и RGIN, но примерно в 430 раз быстрее. Поскольку перегруженные грузовики быстро разрушают покрытия и мосты на дорогах Узбекистана, идея организации недорогого весового контроля с использованием существующих мостов актуальна."
    }
   },
   "fileId": "",
@@ -27013,6 +27305,10 @@
    "uz": {
     "t": "Duomorph asfalt reologiyasini sinash qurilmasi",
     "ab": "Bitumning (asfalt bog‘lovchisining) qattiqligi va elastikligini Superpave talablari bo‘yicha baholash uchun odatda qimmat dinamik siljish reometri (DSR) ishlatiladi. Loyihada bitum ichiga joylanadigan, kuchlanish berilganda egiladigan 25 mm li pyezokeramik «duomorf» plastinka — DART asbobi sinaldi va AC-10, AC-40 hamda PAV usulida eskirtirilgan AC-20 bitumlarida DSR natijalari bilan solishtirildi. Asbob bitumning kompleks siljish moduli (G*) va faza burchagiga sezgir ekani, takroriylik variatsiya koeffitsiyenti 2,3–3,1% ekani ko‘rsatildi, ammo ishlash diapazoni taxminan 40–45 °C bilan cheklandi va ma’lumotlarni qayta ishlash usulini takomillashtirish zarurligi aniqlandi. Issiq yozda qoplama harorati juda yuqori bo‘ladigan O‘zbekistonda bitum sifatini arzon va tez nazorat qiluvchi laboratoriya asboblari yo‘l laboratoriyalari salohiyatini oshirish uchun muhim."
+   },
+   "ru": {
+    "t": "Испытание битума с помощью дуоморфного реологического тестера асфальта (DART)",
+    "ab": "Для оценки жёсткости и упругости битума (асфальтового вяжущего) по требованиям Superpave обычно используется дорогой динамический сдвиговой реометр (DSR). В проекте испытан прибор DART — погружаемая в битум 25-миллиметровая пьезокерамическая «дуоморфная» пластинка, изгибающаяся при подаче напряжения, — и сопоставлен с результатами DSR на битумах AC-10, AC-40 и AC-20, состаренном методом PAV. Показано, что прибор чувствителен к комплексному модулю сдвига (G*) и фазовому углу битума, коэффициент вариации повторяемости составил 2,3–3,1 %, однако рабочий диапазон ограничился примерно 40–45 °C, и выявлена необходимость совершенствования метода обработки данных. В Узбекистане, где жарким летом температура покрытия очень высока, недорогие приборы для быстрого контроля качества битума важны для повышения потенциала дорожных лабораторий."
    }
   },
   "fileId": "",
@@ -27051,6 +27347,10 @@
    "uz": {
     "t": "Ikki o‘zakli optik tolali harakatda tortish (WIM) tizimi",
     "ab": "Yo‘ldagi yuk mashinalarining g‘ildirak yuklamasini harakatda o‘lchaydigan (WIM) datchiklar qimmat, shuning uchun loyihada ikki o‘zakli optik tolaga asoslangan arzon datchik ishlab chiqildi. G‘ildirak bosimi shtift va prujina orqali tolani egadi, natijada ichki o‘zakdan o‘tayotgan yorug‘lik kamayadi: 36 mm egilish radiusida yorug‘lik 10%, 7 mm da 50% ga tushdi. Laboratoriyada va ≈5 mil/soat tezlikda o‘tgan yengil avtomobil bilan o‘tkazilgan sinovlarda signal yuklama bilan juda yaqin bog‘liq bo‘ldi (uch shtiftli sxemada 50–850 funt oralig‘ida R = 0,99); prototip yuklama kattaligi va joyini aniqlashda katta salohiyat ko‘rsatdi, ammo gisterezis, signal kuchsizligi va dinamik yuklamani statikka o‘tkazish masalalari hal qilinmay qoldi. O‘zbekiston yo‘llarida ortiqcha yuk tashishni nazorat qilish uchun arzon tortish datchiklari qoplama va ko‘priklarni saqlashda katta ahamiyatga ega."
+   },
+   "ru": {
+    "t": "Двухжильная волоконно-оптическая система WIM на основе FTDM",
+    "ab": "Датчики взвешивания в движении (WIM), измеряющие нагрузку от колёс грузовиков на дороге, дороги, поэтому в проекте разработан недорогой датчик на основе двухжильного оптического волокна. Давление колеса через штифт и пружину изгибает волокно, в результате чего свет, проходящий через внутреннюю жилу, ослабевает: при радиусе изгиба 36 мм свет снизился на 10 %, при 7 мм — на 50 %. В испытаниях в лаборатории и с легковым автомобилем, проезжавшим со скоростью ≈5 миль/ч, сигнал очень тесно коррелировал с нагрузкой (R = 0,99 в диапазоне 50–850 фунтов в трёхштифтовой схеме); прототип показал большой потенциал в определении величины и места нагрузки, однако вопросы гистерезиса, слабости сигнала и пересчёта динамической нагрузки в статическую остались нерешёнными. Недорогие весовые датчики для контроля перегрузки на дорогах Узбекистана имеют большое значение для сохранности покрытий и мостов."
    }
   },
   "fileId": "",
@@ -27090,6 +27390,10 @@
    "uz": {
     "t": "Ko‘priklarni suv ostida tekshirish va yuvilishni baholash uchun robot tizimi",
     "ab": "Daryo ustidagi ko‘prik tayanchlari atrofida suv tuproqni yuvib ketishi (skour) ko‘priklar qulashining asosiy sabablaridan biri, ammo uni suv ostida tekshirish uchun g‘avvoslar kerak va bu qimmat hamda xavfli. Loyihada video kamera va chiroq o‘rnatilgan, kabel bilan boshqariladigan ikki g‘ildirakli robot yaratildi va 1500 gallonli (≈5,7 m³) hovuzda suv loyqaligi 0–60 NTU bo‘lgan sharoitda 200 dan ortiq tasvir varianti yozib olindi; loyqa suv uchun kamera oldiga toza suvli xalta qo‘yish ham sinaldi. Past va o‘rta loyqalikda video tekshiruv amalda mumkinligi isbotlandi; tizim narxi 25–50 ming dollar bo‘lib, soatiga 1200 dollarlik g‘avvos xizmatiga nisbatan ≈30 soat ishda o‘zini oqlashi hisoblandi. Amudaryo, Sirdaryo va tog‘ daryolari kabi loyqa suvli daryolar ustidagi O‘zbekiston ko‘priklarida tayanch yuvilishini xavfsiz kuzatish uchun bu yondashuv foydali."
+   },
+   "ru": {
+    "t": "Роботизированная система подводного обследования мостов и оценки размыва",
+    "ab": "Размыв грунта водой вокруг опор мостов через реки (подмыв) — одна из основных причин обрушения мостов, однако для его подводного обследования нужны водолазы, что дорого и опасно. В проекте создан управляемый по кабелю двухколёсный робот с видеокамерой и светильником, и в бассейне объёмом 1500 галлонов (≈5,7 м³) при мутности воды 0–60 NTU записано более 200 вариантов изображений; для мутной воды испытан также мешок с чистой водой перед камерой. Доказано, что при низкой и средней мутности видеообследование практически осуществимо; стоимость системы — 25–50 тысяч долларов, и по расчёту по сравнению с услугами водолаза за 1200 долларов в час она окупается за ≈30 часов работы. Этот подход полезен для безопасного контроля подмыва опор мостов Узбекистана через реки с мутной водой, такие как Амударья, Сырдарья и горные реки."
    }
   },
   "fileId": "",
@@ -27128,6 +27432,10 @@
    "uz": {
     "t": "Asfalt qoplama sifatini real vaqtda o‘lchovchi mikroto‘lqinli sensor",
     "ab": "Asfaltni zichlash paytida katok haydovchisi qoplama yetarlicha zichlanganini real vaqtda bilmaydi, zichlik esa keyinroq kern yoki yadroviy asbob bilan tekshiriladi. Loyihada katokka o‘rnatiladigan, yuzaga tegmasdan ishlaydigan differensial mikroto‘lqinli qaytish datchigi sinaldi va asfalt namunalarining dielektrik xossalari 100 Gs–12 GGs oralig‘ida o‘rganildi. Laboratoriyada zichlik oshgani sari qaytgan signal tebranishi kamaygani, minimum Rice zichligining ≈93% atrofida bo‘lgani aniqlandi; mikroto‘lqin 8 GGs da ≈12–14 sm, 30 GGs da ≈4 sm chuqurlikka kiradi, lekin Ayova shtatidagi ikki dala sinovida bu qonuniyat takrorlanmadi va natija «aniq emas» deb topildi. O‘zbekistonda asfalt qoplamalarning tez buzilishiga ko‘pincha yetarli zichlanmaslik sabab bo‘lgani uchun katokda zichlikni uzluksiz nazorat qilish g‘oyasi va uning qiyinchiliklarini bilish foydali."
+   },
+   "ru": {
+    "t": "Устанавливаемый на каток индикатор качества асфальтобетонного покрытия",
+    "ab": "При уплотнении асфальтобетона машинист катка не знает в реальном времени, достаточно ли уплотнено покрытие, а плотность проверяется позже по кернам или ядерным прибором. В проекте испытан устанавливаемый на каток бесконтактный дифференциальный датчик отражения микроволн, а диэлектрические свойства образцов асфальтобетона изучены в диапазоне 100 Гц–12 ГГц. В лаборатории установлено, что по мере роста плотности колебания отражённого сигнала уменьшаются, а минимум приходится примерно на ≈93 % плотности по Райсу; микроволны проникают на глубину ≈12–14 см при 8 ГГц и ≈4 см при 30 ГГц, однако в двух полевых испытаниях в штате Айова эта закономерность не повторилась, и результат признан «неопределённым». Поскольку быстрое разрушение асфальтобетонных покрытий в Узбекистане часто вызвано недостаточным уплотнением, полезно знать идею непрерывного контроля плотности на катке и её трудности."
    }
   },
   "fileId": "",
@@ -41828,6 +42136,10 @@
    "uz": {
     "t": "Guayule o‘simligi: egiluvchan qoplama aralashmalari uchun qayta tiklanuvchi bog‘lovchi manbai",
     "ab": "Tadqiqotda guayule o‘simligidan aseton bilan ajratilgan smola eski asfalt (RAP) va tom yopqich chiqindisi bitumi ko‘p bo‘lgan aralashmalar uchun “qayta tiklovchi agent” sifatida sinab ko‘rilgan, maqsad — yangi neft bitumini deyarli ishlatmaslik. Taxminan 24,8% smola qo‘shilgan eski bog‘lovchilar aralashmasi PG64-22 talablariga massa yo‘qotishidan tashqari (3,1%, me’yor ±1,0%) javob bergan. Tayyor aralashmada 53% qayta ishlangan tosh ishlatilib, yangi bitum umumiy massaning atigi 0,23% ini tashkil etgan; Hamburg sinovida iz hosil bo‘lishi tijorat agenti darajasida bo‘lgan, ammo namlikka chidamlilik va past haroratda yorilishga moyillik biroz yomonroq chiqqan. O‘zbekistonda bitum tanqisligi va eski asfaltni ko‘proq qayta ishlash vazifasi uchun mahalliy o‘simlik xomashyosidan bog‘lovchi olish g‘oyasi foydali yo‘nalishdir."
+   },
+   "ru": {
+    "t": "Растение гваюла: возобновляемый отечественный источник вяжущих материалов для смесей нежёстких дорожных одежд",
+    "ab": "В исследовании смола, извлечённая ацетоном из растения гваюла, испытана в качестве «омолаживающего агента» для смесей с большим содержанием старого асфальтобетона (RAP) и битума из отходов кровельного материала; цель — почти не использовать новый нефтяной битум. Смесь старых вяжущих с добавлением около 24,8 % смолы отвечала требованиям PG64-22, за исключением потери массы (3,1 % при норме ±1,0 %). В готовой смеси использовано 53 % переработанного каменного материала, а новый битум составил всего 0,23 % от общей массы; в испытании Hamburg колееобразование было на уровне коммерческого агента, однако влагостойкость и склонность к растрескиванию при низкой температуре оказались несколько хуже. Для Узбекистана, с учётом дефицита битума и задачи более широкой переработки старого асфальтобетона, идея получения вяжущего из местного растительного сырья — полезное направление."
    }
   },
   "fileId": "",
@@ -41867,6 +42179,10 @@
    "uz": {
     "t": "Chiqindi beton mayda fraksiyalaridan foydalanish bo‘yicha tavsiyalar",
     "ab": "Beton aralashtirgich mashinalarni yuvishda va qoplamani olmos bilan silliqlashda hosil bo‘ladigan sement zarrali suv odatda tashlab yuboriladi; tadqiqot uni beton qorishma suvi sifatida qayta ishlatish mumkinligini o‘rgangan. Hisobotga ko‘ra, bitta mashina kuniga taxminan 1 500 litr yuvindi suv chiqaradi. Mualliflar suvning elektr o‘tkazuvchanligi, sindirish ko‘rsatkichi va CaO miqdorini o‘lchab, shu ko‘rsatkichlar orqali qorishmaning qotish vaqti va mustahkamligini oldindan baholovchi modellar tuzgan va bu o‘lchovlar suvni tavsiflash uchun yetarli degan xulosaga kelgan, biroq tekshiruv natijalari bir xil chiqmagan. Suv tanqis bo‘lgan O‘zbekiston beton zavodlari uchun yuvindi suvni xavfsiz qayta ishlatish tartibi ham tejamkor, ham ekologik ahamiyatga ega."
+   },
+   "ru": {
+    "t": "Рекомендации по использованию отходов мелких фракций бетона",
+    "ab": "Вода с частицами цемента, образующаяся при мойке бетоносмесителей и алмазной шлифовке покрытий, обычно сбрасывается; исследование изучало возможность её повторного использования в качестве воды затворения бетона. По данным отчёта, одна машина в день даёт около 1 500 литров промывной воды. Авторы измеряли электропроводность, показатель преломления и содержание CaO в воде, построили модели, позволяющие по этим показателям заранее оценивать сроки схватывания и прочность смеси, и пришли к выводу, что этих измерений достаточно для характеристики воды, однако результаты проверки оказались неоднородными. Для бетонных заводов Узбекистана, испытывающего дефицит воды, порядок безопасного повторного использования промывной воды имеет как экономическое, так и экологическое значение."
    }
   },
   "fileId": "",
@@ -41904,6 +42220,10 @@
    "uz": {
     "t": "Betondagi po‘lat uchun yuqori samarali rux qoplamasi",
     "ab": "Ko‘prik va yo‘l inshootlarida muzga qarshi tuzlar sabab armaturaning zanglashi asosiy muammolardan biri; tadqiqotda zanglamaydigan po‘latdan arzonroq yechim — termik diffuziya usulida rux qoplangan armatura (TZD) va uning epoksi qoplamali varianti sinalgan. TZD qoplamasi qalinligi taxminan 2,6 mil bo‘lib, issiq usulda ruxlangan armaturada bu 6,9 mil. Yoriq hosil qilingan beton to‘sinlar 3% li tuz eritmasi bilan 52 sikl davomida sinalganda chidamlilik tartibi quyidagicha chiqqan: oddiy armatura < issiq ruxlangan < kam xromli A1035 < TZD-epoksi ≈ TZD < epoksi qoplamali va zanglamaydigan po‘lat; ammo U-shaklli namunalarda issiq ruxlangan armatura TZD dan yaxshiroq natija bergan. Qishda tuz sepiladigan O‘zbekiston yo‘l va ko‘priklarida armatura himoyasini tanlash va laboratoriyada yoriqli to‘sin sinovini joriy etish uchun foydali ma’lumot."
+   },
+   "ru": {
+    "t": "Цинковое покрытие повышенной эффективности для стали в бетоне",
+    "ab": "Коррозия арматуры от противогололёдных солей — одна из основных проблем мостов и дорожных сооружений; в исследовании испытано более дешёвое, чем нержавеющая сталь, решение — арматура с цинковым покрытием, нанесённым методом термодиффузии (TZD), и её вариант с эпоксидным покрытием. Толщина покрытия TZD составляет около 2,6 мил, а у горячеоцинкованной арматуры — 6,9 мил. При испытании бетонных балок с созданными трещинами 3 % солевым раствором в течение 52 циклов порядок стойкости оказался следующим: обычная арматура < горячеоцинкованная < низкохромистая A1035 < TZD-эпоксид ≈ TZD < арматура с эпоксидным покрытием и нержавеющая сталь; однако на U-образных образцах горячеоцинкованная арматура показала лучший результат, чем TZD. Полезная информация для выбора защиты арматуры на дорогах и мостах Узбекистана, где зимой применяется соль, и для внедрения в лабораториях испытаний балок с трещинами."
    }
   },
   "fileId": "",

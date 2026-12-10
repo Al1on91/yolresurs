@@ -6917,7 +6917,17 @@
   "summary": "“QazAvtoJol” ma’lumotiga ko‘ra, 10-dekabr ertalabki holatda Aqto‘be–Alimbet (39–136-km) hamda Qizilo‘rda–Qarag‘anda yo‘lining 12–424-km oralig‘idagi qismlar qor tozalangach qayta ochildi. Aqto‘be–Uralsk–Rossiya chegarasi va Dossor–Beyneu–Aqtau yo‘llarining ayrim qismlarida esa qor, bo‘ron va muzlama tufayli harakat to‘liq yoki qisman cheklangan.",
   "source": "Kazinform",
   "url": "https://inform.kz/ru/kakie-trassi-kazahstana-otkriti-izakriti-10dekabrya-37b1bdf2",
-  "createdAt": 1796879339890
+  "createdAt": 1796879339890,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане из-за снега и метели закрыт ряд республиканских дорог, некоторые участки вновь открыты",
+    "s": "По данным «КазАвтоЖол», по состоянию на утро 10 декабря участки Актобе–Алимбет (39–136 км) и 12–424 км дороги Кызылорда–Караганда вновь открыты после расчистки от снега. На отдельных участках дорог Актобе–Уральск–граница РФ и Доссор–Бейнеу–Актау движение полностью или частично ограничено из-за снега, метели и гололёда."
+   },
+   "en": {
+    "t": "Several national roads closed in Kazakhstan due to snow and blizzards, some sections reopened",
+    "s": "According to KazAvtoZhol, as of the morning of 10 December the Aktobe–Alimbet (km 39–136) sections and km 12–424 of the Kyzylorda–Karaganda road were reopened after snow clearing. On certain sections of the Aktobe–Uralsk–Russian border and Dossor–Beineu–Aktau roads, traffic is fully or partially restricted due to snow, blizzards and ice."
+   }
+  }
  },
  {
   "id": "d20261210-02",
@@ -6929,7 +6939,17 @@
   "summary": "Toshkent viloyati Zangiota tumanida M-39 Toshkent–Termiz yo‘lining 822-kilometrida yer osti piyodalar o‘tish joyi barpo etilmoqda. 8-dekabrdan boshlab harakat bosqichma-bosqich cheklanib, transport qarama-qarshi qatnov qismining bir qatoriga o‘tkazilmoqda. Inshoot Vazirlar Mahkamasining 2026-yildagi 379-son qarori asosida YTH oldini olish va piyodalar xavfsizligi uchun qurilmoqda.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/12/09/toshkent-termiz/",
-  "createdAt": 1796879339891
+  "createdAt": 1796879339891,
+  "tr": {
+   "ru": {
+    "t": "На участке дороги М-39 в Зангиатинском районе строится подземный пешеходный переход",
+    "s": "В Зангиатинском районе Ташкентской области на 822-м километре дороги М-39 Ташкент–Термез сооружается подземный пешеходный переход. С 8 декабря движение поэтапно ограничивается, транспорт переводится на одну полосу встречной проезжей части. Сооружение строится на основании постановления Кабинета Министров № 379 2026 года для предотвращения ДТП и обеспечения безопасности пешеходов."
+   },
+   "en": {
+    "t": "Underground pedestrian crossing under construction on the M-39 road in Zangiota District",
+    "s": "An underground pedestrian crossing is being built at km 822 of the M-39 Tashkent–Termez road in Zangiota District, Tashkent Region. From 8 December traffic is being restricted in stages, with vehicles diverted to one lane of the opposite carriageway. The structure is being built under Cabinet of Ministers Resolution No. 379 of 2026 to prevent road accidents and ensure pedestrian safety."
+   }
+  }
  },
  {
   "id": "d20261210-03",
@@ -6941,7 +6961,17 @@
   "summary": "Toshkent shahar halqa yo‘li M39b ning 27–32-kilometrlarida, “Turkiston” mehmonxonasi yaqinida qurilish-ta’mirlash ishlari sababli 10-dekabr soat 08:00 dan harakat qisman cheklanadi. Ishlar tugaguniga qadar haydovchilar vaqtinchalik aylanma yo‘lga yo‘naltiriladi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90485",
-  "createdAt": 1796879339892
+  "createdAt": 1796879339892,
+  "tr": {
+   "ru": {
+    "t": "На участке 27–32 км Ташкентской кольцевой дороги M39b с 10 декабря частично ограничивается движение",
+    "s": "На 27–32 км Ташкентской городской кольцевой дороги M39b, вблизи гостиницы «Туркистан», в связи со строительно-ремонтными работами с 08:00 10 декабря частично ограничивается движение. До завершения работ водители будут направляться по временному объезду."
+   },
+   "en": {
+    "t": "Traffic partially restricted on km 27–32 of the Tashkent ring road M39b from 10 December",
+    "s": "On km 27–32 of the Tashkent city ring road M39b, near the \"Turkiston\" hotel, traffic will be partially restricted from 08:00 on 10 December due to construction and repair works. Until the works are completed, drivers will be directed to a temporary detour."
+   }
+  }
  },
  {
   "id": "d20261210-04",
@@ -6953,7 +6983,17 @@
   "summary": "“O‘zyo‘lko‘prik” klasteri D028 (Qibray aylanma yo‘li) va D012d (Chirchiq, 32-km) yo‘llari kesishmasida tunnel qurmoqda. Hozirda asfaltlash, devorlarni pardozlash va piyodalar yo‘lagi uchun beton ishlari uzluksiz olib borilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90484",
-  "createdAt": 1796879339893
+  "createdAt": 1796879339893,
+  "tr": {
+   "ru": {
+    "t": "На пересечении Кибрайской обходной дороги и дороги на Чирчик круглосуточно продолжается строительство тоннеля",
+    "s": "Кластер «Узйулкуприк» строит тоннель на пересечении дорог D028 (Кибрайская обходная дорога) и D012d (Чирчик, 32 км). В настоящее время непрерывно ведутся асфальтирование, отделка стен и бетонные работы для пешеходной дорожки."
+   },
+   "en": {
+    "t": "Round-the-clock tunnel construction continues at the junction of the Qibray bypass and the Chirchiq road",
+    "s": "The \"O‘zyo‘lko‘prik\" cluster is building a tunnel at the junction of roads D028 (Qibray bypass) and D012d (Chirchiq, km 32). Asphalting, wall finishing and concrete works for the pedestrian walkway are currently under way continuously."
+   }
+  }
  },
  {
   "id": "d20261210-05",
@@ -6965,7 +7005,17 @@
   "summary": "Qoraqalpog‘istonning Beruniy tumanida “Beruniy”–“Biybozor”–To‘llik ovuli yo‘lining 2,7-kilometridagi ko‘prik qayta qurilmoqda. Ishlar 2026-yilgi tabiiy ofat oqibatlarini bartaraf etish dasturi doirasida Taxiatosh tumani yo‘ldan foydalanish davlat muassasasi tomonidan bajarilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90460",
-  "createdAt": 1796879339894
+  "createdAt": 1796879339894,
+  "tr": {
+   "ru": {
+    "t": "На дороге 95V049 в Берунийском районе реконструируется мост",
+    "s": "В Берунийском районе Каракалпакстана перестраивается мост на 2,7 км дороги «Беруний»–«Бийбазар»–аул Туллик. Работы выполняются Тахиаташским районным государственным учреждением по эксплуатации дорог в рамках программы ликвидации последствий стихийных бедствий 2026 года."
+   },
+   "en": {
+    "t": "Bridge being reconstructed on road 95V049 in Beruniy District",
+    "s": "In Beruniy District of Karakalpakstan, the bridge at km 2.7 of the \"Beruniy\"–\"Biybozor\"–Tullik aul road is being rebuilt. The works are being carried out by the Takhiatosh District state road maintenance institution under the 2026 programme for eliminating the consequences of natural disasters."
+   }
+  }
  },
  {
   "id": "d20261210-06",
@@ -6977,7 +7027,17 @@
   "summary": "Xiva shahridagi 3 km lik halqa yo‘lning qatnov qismi avval 6,5 metrdan 15 metrgacha kengaytirilgan, 6 km piyodalar yo‘lagi qurilib, 186 ta tungi yoritgich o‘rnatilgan va ko‘prik ta’mirlangan edi. Endi yo‘l ta’mirlanib, yo‘l chiziqlari chizish ishlari yakunlandi; ishlar Xorazm viloyati yo‘l boshqarmasi va YHXB bilan hamkorlikda bajarildi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90476",
-  "createdAt": 1796879339895
+  "createdAt": 1796879339895,
+  "tr": {
+   "ru": {
+    "t": "В Хиве отремонтирована 3-километровая кольцевая дорога, соединяющая махалли Сангар и Гиламчи, нанесена разметка",
+    "s": "Проезжая часть 3-километровой кольцевой дороги в Хиве ранее была расширена с 6,5 до 15 метров, построено 6 км пешеходных дорожек, установлено 186 ночных светильников и отремонтирован мост. Теперь дорога отремонтирована и завершены работы по нанесению дорожной разметки; работы выполнены совместно с дорожным управлением Хорезмской области и УБДД."
+   },
+   "en": {
+    "t": "3 km ring road linking Sangar and Gilamchi mahallas in Khiva repaired and marked",
+    "s": "The carriageway of the 3 km ring road in Khiva had earlier been widened from 6.5 to 15 metres, 6 km of footpaths built, 186 street lights installed and a bridge repaired. Now the road has been repaired and road marking works completed; the works were carried out jointly with the Khorezm Regional Road Department and the Road Safety Service (YHXB)."
+   }
+  }
  },
  {
   "id": "d20261210-07",
@@ -6989,7 +7049,17 @@
   "summary": "Namangan viloyati Uychi tumani Xizirobod mahallasida Yangichek, Ittifoq va “Mustaqillikning 23 yilligi” ko‘chalarida qariyb 3 km ichki yo‘llar asfaltlandi. Taxminan 4 100 aholi yashaydigan mahalladagi 11 ko‘chadan avval faqat ikkitasi asfaltlangan edi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90472",
-  "createdAt": 1796879339896
+  "createdAt": 1796879339896,
+  "tr": {
+   "ru": {
+    "t": "В махалле Хизирабад Уйчинского района за счёт «Инициативного бюджета» заасфальтировано 3 км внутренних дорог",
+    "s": "В махалле Хизирабад Уйчинского района Наманганской области на улицах Янгичек, Иттифок и «23-летия Независимости» заасфальтировано около 3 км внутренних дорог. Ранее из 11 улиц махалли, где проживает около 4 100 жителей, были заасфальтированы только две."
+   },
+   "en": {
+    "t": "3 km of internal roads asphalted in Khizirobod mahalla of Uychi District under the \"Initiative Budget\"",
+    "s": "In Khizirobod mahalla of Uychi District, Namangan Region, about 3 km of internal roads were asphalted on Yangichek, Ittifoq and \"23 Years of Independence\" streets. Previously, only two of the 11 streets of the mahalla, home to about 4,100 residents, had been asphalted."
+   }
+  }
  },
  {
   "id": "d20261210-08",
@@ -7001,7 +7071,17 @@
   "summary": "Xorazm viloyati yo‘l boshqarmasi xodimlari noqulay ob-havo sharoitida D219 yo‘lidagi suv o‘tkazgichlarni qor va muzdan tozaladi. Shuningdek, D215 yo‘lining 8-kilometrida qor kurab olinib, D216 yo‘lining 30–36-km oralig‘ida qatnov qismi tozalandi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90451",
-  "createdAt": 1796879339897
+  "createdAt": 1796879339897,
+  "tr": {
+   "ru": {
+    "t": "В Хорезме проведена очистка дорог D215, D216 и D219 от снега и льда",
+    "s": "Сотрудники дорожного управления Хорезмской области в неблагоприятных погодных условиях очистили водопропускные трубы на дороге D219 от снега и льда. Кроме того, на 8-м километре дороги D215 убран снег, а на участке 30–36 км дороги D216 очищена проезжая часть."
+   },
+   "en": {
+    "t": "Snow and ice clearing carried out on roads D215, D216 and D219 in Khorezm",
+    "s": "Staff of the Khorezm Regional Road Department cleared culverts on road D219 of snow and ice in adverse weather conditions. In addition, snow was ploughed at km 8 of road D215, and the carriageway was cleared on the 30–36 km section of road D216."
+   }
+  }
  },
  {
   "id": "d20261210-09",
@@ -7013,7 +7093,17 @@
   "summary": "Sirdaryo viloyati Boyovut tumanida 20V029 mahalliy yo‘lining 18–20-km oralig‘ida, Olmazor mahallasi yaqinida profilaktik xavfsizlik ishlari bajarildi. Asosiy e’tibor ko‘priklar va keskin burilishlarga qaratilib, muzlamaga qarshi qum-tuz aralashmasi zaxirasi tayyorlandi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90457",
-  "createdAt": 1796879339898
+  "createdAt": 1796879339898,
+  "tr": {
+   "ru": {
+    "t": "В Баяутском районе на мостах и крутых поворотах дороги 20V029 приняты меры против гололёда",
+    "s": "В Баяутском районе Сырдарьинской области на участке 18–20 км местной дороги 20V029, вблизи махалли Олмазор, выполнены профилактические работы по безопасности. Основное внимание уделено мостам и крутым поворотам, подготовлен запас противогололёдной песчано-солевой смеси."
+   },
+   "en": {
+    "t": "Anti-icing measures taken at bridges and sharp bends of road 20V029 in Boyovut District",
+    "s": "In Boyovut District of Syrdarya Region, preventive safety works were carried out on the 18–20 km section of local road 20V029, near Olmazor mahalla. The main focus was on bridges and sharp bends, and a stock of anti-icing sand-salt mixture was prepared."
+   }
+  }
  },
  {
   "id": "d20261210-10",
@@ -7025,7 +7115,17 @@
   "summary": "Qo‘mitaning Markaziy sinov laboratoriyasi shag‘aldan olingan chaqiqtoshdagi maydalangan (singan) donalar miqdorini aniqlash sinovini o‘tkazdi. Mutaxassis bu ko‘rsatkich yo‘l qoplamasi materiallari sifatini baholashdagi ahamiyatini izohlab berdi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90465",
-  "createdAt": 1796879339899
+  "createdAt": 1796879339899,
+  "tr": {
+   "ru": {
+    "t": "В Центральной испытательной лаборатории испытана доля дроблёных зёрен в щебне из гравия",
+    "s": "Центральная испытательная лаборатория Комитета провела испытание по определению содержания дроблёных (колотых) зёрен в щебне из гравия. Специалист разъяснил значение этого показателя при оценке качества материалов дорожного покрытия."
+   },
+   "en": {
+    "t": "Central Testing Laboratory tests the crushed-particle content of crushed gravel",
+    "s": "The Committee's Central Testing Laboratory carried out a test to determine the content of crushed (fractured) particles in crushed stone produced from gravel. A specialist explained the importance of this indicator in assessing the quality of road surfacing materials."
+   }
+  }
  },
  {
   "id": "d20261210-11",
@@ -7037,7 +7137,17 @@
   "summary": "Lagos shtati gubernatori Babajide Sanvo-Olu 9-dekabr kuni Opebi–Mende–Ojota bog‘lovchi ko‘prigini rasman ochdi. Ko‘prik Opebi, Mende va Ojota hududlarini bog‘lab, Merilend va Ikeja tomon muqobil yo‘l yaratadi hamda tirbandlikni kamaytirishi kutilmoqda.",
   "source": "Nairametrics",
   "url": "https://nairametrics.com/2026/12/09/sanwo-olu-opens-opebi-mende-ojota-link-bridge-to-motorists/",
-  "createdAt": 1796879339900
+  "createdAt": 1796879339900,
+  "tr": {
+   "ru": {
+    "t": "В Лагосе открыт для движения соединительный мост Опеби–Менде–Оджота",
+    "s": "Губернатор штата Лагос Бабаджиде Санво-Олу 9 декабря официально открыл соединительный мост Опеби–Менде–Оджота. Мост соединяет районы Опеби, Менде и Оджота, создаёт альтернативный маршрут в сторону Мэриленда и Икеджи и, как ожидается, уменьшит заторы."
+   },
+   "en": {
+    "t": "Opebi–Mende–Ojota link bridge opened to traffic in Lagos",
+    "s": "Lagos State Governor Babajide Sanwo-Olu officially opened the Opebi–Mende–Ojota link bridge on 9 December. The bridge connects the Opebi, Mende and Ojota areas, creates an alternative route towards Maryland and Ikeja, and is expected to reduce congestion."
+   }
+  }
  },
  {
   "id": "d20261210-12",
@@ -7049,7 +7159,17 @@
   "summary": "Turkiya transport vaziri Abdulqodir Uralo‘g‘li ma’lumotiga ko‘ra, 1915-yil Chanakkale ko‘prigiga ulanadigan 127 km lik Kınalı–Malkara avtomagistrali qurilishi davom etmoqda. Loyihada 20 ta ko‘prik, 52 ta yo‘l o‘tkazgich, 17 ta tutashma va 9 ta pullik o‘tish punkti bor; ishlarda 862 xodim va 377 texnika band. Yo‘l Istanbul–Chanakkale safarini 3,5 soatdan 2 soatga qisqartirishi kutilmoqda.",
   "source": "Yeni Asır",
   "url": "https://www.yeniasir.com.tr/ege/canakkale/2026/12/09/istanbul-canakkale-arasi-2-saate-dusuyor-yeni-otoyol-projesinde-son-durum",
-  "createdAt": 1796879339901
+  "createdAt": 1796879339901,
+  "tr": {
+   "ru": {
+    "t": "127-километровая автомагистраль Кыналы–Малкара сократит путь Стамбул–Чанаккале на 2 часа",
+    "s": "По данным министра транспорта Турции Абдулкадира Уралоглу, продолжается строительство 127-километровой автомагистрали Кыналы–Малкара, примыкающей к мосту Чанаккале 1915 года. Проект включает 20 мостов, 52 путепровода, 17 развязок и 9 пунктов взимания платы; на работах заняты 862 сотрудника и 377 единиц техники. Ожидается, что дорога сократит поездку Стамбул–Чанаккале с 3,5 до 2 часов."
+   },
+   "en": {
+    "t": "127 km Kınalı–Malkara motorway to cut the Istanbul–Çanakkale trip by 2 hours",
+    "s": "According to Turkish Transport Minister Abdulkadir Uraloğlu, construction continues on the 127 km Kınalı–Malkara motorway connecting to the 1915 Çanakkale Bridge. The project includes 20 bridges, 52 overpasses, 17 interchanges and 9 toll stations; 862 workers and 377 machines are engaged. The road is expected to reduce the Istanbul–Çanakkale trip from 3.5 hours to 2 hours."
+   }
+  }
  },
  {
   "id": "d20261210-13",
@@ -7061,7 +7181,17 @@
   "summary": "Shiziyang o‘tish yo‘liga ulanuvchi Nanzhong ko‘prigi har tomondan 2,25 metrga kengaytirilib, mavjud pilon va vantlar saqlangan holda 8 qatorli bo‘ladi. Chjunshandagi Huangpu shaharchasidan Guanchjou Nansha tumanidagi Dagangacha bo‘lgan 2 033 metrlik tutashuv qismi 2027-yil Bahor bayramigacha ochilishi rejalashtirilgan.",
   "source": "21jingji (21世纪经济报道)",
   "url": "https://www.21jingji.com/article/20261209/herald/f5c34e6fff884a56524edbb2f3f99c0d.html",
-  "createdAt": 1796879339902
+  "createdAt": 1796879339902,
+  "tr": {
+   "ru": {
+    "t": "В Гуандуне мост Наньчжун расширяется с 6 до 8 полос без демонтажа пилонов и вант",
+    "s": "Мост Наньчжун, примыкающий к переходу Шицзыян, расширяется на 2,25 метра с каждой стороны и станет 8-полосным с сохранением существующих пилонов и вант. Соединительный участок длиной 2 033 метра от посёлка Хуанпу в Чжуншане до Дагана в районе Наньша Гуанчжоу планируется открыть до Праздника весны 2027 года."
+   },
+   "en": {
+    "t": "Nanzhong Bridge in Guangdong being widened from 6 to 8 lanes without dismantling pylons and stay cables",
+    "s": "The Nanzhong Bridge, connecting to the Shiziyang crossing, is being widened by 2.25 metres on each side and will have 8 lanes while retaining the existing pylons and stay cables. The 2,033-metre connecting section from Huangpu Town in Zhongshan to Dagang in Guangzhou's Nansha District is planned to open before the 2027 Spring Festival."
+   }
+  }
  },
  {
   "id": "d20261210-14",
@@ -7073,7 +7203,17 @@
   "summary": "Janubiy Koreyada 4 qatorli, 51,1 km uzunlikdagi Kanjin–Kvanju tezyurar yo‘lining 24-dekabrda ochilishi kutilmoqda. Yo‘l Kvanju va Kanjin orasidagi safar vaqtini 65 daqiqadan 31 daqiqagacha qisqartiradi; Kanjin okrugi 92 ta tashkilot bilan turizm va mahalliy iste’molni oshirish choralarini tayyorlamoqda.",
   "source": "G.Economy",
   "url": "https://www.geconomy.co.kr/news/article.html?no=326770",
-  "createdAt": 1796879339903
+  "createdAt": 1796879339903,
+  "tr": {
+   "ru": {
+    "t": "Скоростная дорога Канджин–Кванджу протяжённостью 51,1 км откроется в конце декабря",
+    "s": "В Южной Корее ожидается открытие 24 декабря 4-полосной скоростной дороги Канджин–Кванджу протяжённостью 51,1 км. Дорога сократит время в пути между Кванджу и Канджином с 65 до 31 минуты; уезд Канджин совместно с 92 организациями готовит меры по развитию туризма и местного потребления."
+   },
+   "en": {
+    "t": "51.1 km Gangjin–Gwangju expressway to open at the end of December",
+    "s": "In South Korea, the 4-lane, 51.1 km Gangjin–Gwangju expressway is expected to open on 24 December. The road will cut travel time between Gwangju and Gangjin from 65 to 31 minutes; Gangjin County is preparing measures with 92 organisations to boost tourism and local consumption."
+   }
+  }
  },
  {
   "id": "d20261210-15",
@@ -7085,7 +7225,17 @@
   "summary": "Riyod infratuzilma loyihalari markazi (RIPC) ma’lumotiga ko‘ra, pudratchilar 2027-yil yanvar boshidan ish boshlashdan oldin texnik tayyorgarligini tasdiqlashi shart bo‘ladi. Markaz 100 dan ortiq tashkilot bilan muvofiqlashib, 23 mingdan ortiq loyiha bo‘yicha ma’lumot to‘plagan va takroriy qazish hamda yo‘l yopilishiga sabab bo‘lgan 112 mingdan ortiq ziddiyatni bartaraf etgan. Loyihalarni bajarish muddati o‘rtacha 34 kundan 21,5 kungacha (37 foiz) qisqargan.",
   "source": "Arab News",
   "url": "https://www.arabnews.com/saudi-arabia/mandatory-technical-accreditation-for-riyadh-infrastructure-contractors-to-begin-next-month-3015729",
-  "createdAt": 1796879339904
+  "createdAt": 1796879339904,
+  "tr": {
+   "ru": {
+    "t": "В Эр-Рияде с января 2027 года вводится обязательная техническая аккредитация подрядчиков инфраструктуры",
+    "s": "По данным Центра инфраструктурных проектов Эр-Рияда (RIPC), с начала января 2027 года подрядчики будут обязаны подтверждать техническую готовность до начала работ. Центр, взаимодействуя с более чем 100 организациями, собрал данные по более чем 23 тысячам проектов и устранил более 112 тысяч коллизий, приводивших к повторным раскопкам и перекрытию дорог. Средний срок выполнения проектов сократился с 34 до 21,5 дня (на 37 процентов)."
+   },
+   "en": {
+    "t": "Mandatory technical accreditation for infrastructure contractors in Riyadh from January 2027",
+    "s": "According to the Riyadh Infrastructure Projects Center (RIPC), from early January 2027 contractors will be required to confirm their technical readiness before starting work. Coordinating with more than 100 organisations, the Center has collected data on more than 23,000 projects and resolved more than 112,000 conflicts that caused repeated excavations and road closures. The average project completion time has fallen from 34 to 21.5 days (by 37 percent)."
+   }
+  }
  },
  {
   "id": "d20261210-16",
@@ -7097,7 +7247,17 @@
   "summary": "Germaniya Federal yo‘l tadqiqot instituti (BASt) kinderunfallatlas.de atlasini 2025-yilgi baxtsiz hodisalar va MiD 2023 harakatchanlik ma’lumotlari asosida yangiladi. Atlas piyoda, velosipedda yoki avtomobilda jabrlangan 0–14 yoshli bolalar ko‘rsatkichlarini federal yer va tumanlar kesimida solishtirish imkonini beradi.",
   "source": "BASt (Germaniya)",
   "url": "https://www.bast.de/DE/Presse/Mitteilungen/2026/06-2026.html?nn=407922",
-  "createdAt": 1796879339905
+  "createdAt": 1796879339905,
+  "tr": {
+   "ru": {
+    "t": "BASt обновил интерактивный атлас ДТП с участием детей данными за 2025 год",
+    "s": "Федеральный институт дорожных исследований Германии (BASt) обновил атлас kinderunfallatlas.de на основе данных о ДТП за 2025 год и данных о мобильности MiD 2023. Атлас позволяет сравнивать показатели пострадавших детей в возрасте 0–14 лет — пешеходов, велосипедистов или пассажиров автомобилей — в разрезе федеральных земель и районов."
+   },
+   "en": {
+    "t": "BASt updates the interactive children's road accident atlas with 2025 data",
+    "s": "The German Federal Highway Research Institute (BASt) has updated the kinderunfallatlas.de atlas based on 2025 accident data and MiD 2023 mobility data. The atlas makes it possible to compare figures for children aged 0–14 injured as pedestrians, cyclists or car occupants across federal states and districts."
+   }
+  }
  },
  {
   "id": "d20261210-17",
@@ -7109,7 +7269,17 @@
   "summary": "CROW tahlili 2012-yilda chiqqan 280-son nashrni iqlimga moslashish, biologik xilma-xillik, energetik o‘tish va raqamlashtirish talablari sababli yangilash zarurligini ko‘rsatdi. Qo‘llanmani keng ishchi guruh bilan 2027-yilda yangilash tavsiya etilgan; masala 2027-yil 13-yanvarda Rotterdamdagi InfraTech ko‘rgazmasida muhokama qilinadi.",
   "source": "CROW (Niderlandiya)",
   "url": "https://www.crow.nl/actueel/crow-publicatie-280-combineren-van-onder-en-bovengrondse-infrastructuur-met-bomen-toe-aan-actualisatie/",
-  "createdAt": 1796879339906
+  "createdAt": 1796879339906,
+  "tr": {
+   "ru": {
+    "t": "CROW обновляет руководство № 280 по согласованию подземной и надземной инфраструктуры с деревьями",
+    "s": "Анализ CROW показал необходимость обновления издания № 280, вышедшего в 2012 году, в связи с требованиями адаптации к климату, биоразнообразия, энергетического перехода и цифровизации. Рекомендовано обновить руководство в 2027 году с широкой рабочей группой; вопрос будет обсуждён 13 января 2027 года на выставке InfraTech в Роттердаме."
+   },
+   "en": {
+    "t": "CROW to update Publication 280 on reconciling underground and above-ground infrastructure with trees",
+    "s": "A CROW analysis showed that Publication 280, issued in 2012, needs updating due to requirements of climate adaptation, biodiversity, the energy transition and digitalisation. It is recommended to update the guideline in 2027 with a broad working group; the matter will be discussed on 13 January 2027 at the InfraTech exhibition in Rotterdam."
+   }
+  }
  },
  {
   "id": "d20261210-18",
@@ -7121,7 +7291,17 @@
   "summary": "Novgorod viloyatining Pestovo tumanida Votrosa daryosi ustidagi yaroqsiz yog‘och ko‘prik o‘rniga 19 metrlik arkali ko‘prik qurildi. “Novgorodavtodor” ma’lumotiga ko‘ra, inshoot “Hayot uchun infratuzilma” milliy loyihasi doirasida barpo etilgan va bu mavsumda viloyatda qurilgan ikkinchi arkali ko‘prikdir.",
   "source": "Brief24",
   "url": "https://brief24.ru/nov/2026/12/9/317762",
-  "createdAt": 1796879339907
+  "createdAt": 1796879339907,
+  "tr": {
+   "ru": {
+    "t": "В Новгородской области завершено строительство нового 19-метрового арочного моста через реку Вотроса",
+    "s": "В Пестовском районе Новгородской области вместо непригодного деревянного моста через реку Вотроса построен 19-метровый арочный мост. По данным «Новгородавтодора», сооружение возведено в рамках национального проекта «Инфраструктура для жизни» и стало вторым арочным мостом, построенным в области в этом сезоне."
+   },
+   "en": {
+    "t": "New 19-metre arch bridge over the Votrosa River completed in Novgorod Oblast",
+    "s": "In Pestovo District of Novgorod Oblast, a 19-metre arch bridge has been built over the Votrosa River to replace an unserviceable timber bridge. According to Novgorodavtodor, the structure was built under the national project \"Infrastructure for Life\" and is the second arch bridge built in the region this season."
+   }
+  }
  },
  {
   "id": "d20261210-19",
@@ -7133,7 +7313,17 @@
   "summary": "Tyumen viloyatidagi Borovskiy yaqinida federal yo‘lni to‘rt qatorga kengaytirish ishlari to‘xtatildi. “Uralupravtodor” ma’lumotiga ko‘ra, yo‘l mintaqasi Mudofaa vazirligiga tegishli o‘rmon yerlaridan o‘tadi va yer hujjatlari rasmiylashtirilmaguncha rekonstruksiya muddati belgilanmagan.",
   "source": "72.ru",
   "url": "https://72.ru/text/transport/2026/12/09/76820192/",
-  "createdAt": 1796879339908
+  "createdAt": 1796879339908,
+  "tr": {
+   "ru": {
+    "t": "Расширение федеральной дороги под Тюменью до 4 полос остановлено из-за земельного вопроса",
+    "s": "Работы по расширению федеральной дороги до четырёх полос у Боровского в Тюменской области остановлены. По данным «Уралуправтодора», полоса отвода проходит по лесным землям, принадлежащим Министерству обороны, и до оформления земельных документов сроки реконструкции не определены."
+   },
+   "en": {
+    "t": "Widening of a federal road near Tyumen to 4 lanes halted over a land issue",
+    "s": "Works to widen the federal road to four lanes near Borovsky in Tyumen Oblast have been halted. According to Uralupravtodor, the road corridor passes through forest land belonging to the Ministry of Defence, and the reconstruction timeline has not been set until the land documents are formalised."
+   }
+  }
  },
  {
   "id": "d20261210-20",
@@ -7145,7 +7335,17 @@
   "summary": "Amur viloyatidagi Blagoveshchensk–Bibikovo yo‘lining 0–6-km qismida ta’mirlash ishlari 14-dekabrdan bahorgacha to‘xtatiladi. 9-dekabr holatiga ko‘ra tayyorlik taxminan 45 foizni tashkil etadi, 4 km dan ortiq pastki qatlam yotqizilgan; ikkinchi bosqich 2027-yil oxirigacha yakunlanishi kerak.",
   "source": "Amurskaya pravda",
   "url": "https://ampravda.ru/2026/12/09/iz-za-morozov-remont-aeroportovskoi-trassy-pod-blagoveshhenskom-priostanoviat-do-vesny",
-  "createdAt": 1796879339909
+  "createdAt": 1796879339909,
+  "tr": {
+   "ru": {
+    "t": "Ремонт дороги к аэропорту Благовещенска приостанавливается до весны из-за морозов",
+    "s": "Ремонтные работы на участке 0–6 км дороги Благовещенск–Бибиково в Амурской области приостанавливаются с 14 декабря до весны. По состоянию на 9 декабря готовность составляет около 45 процентов, уложено более 4 км нижнего слоя; второй этап должен быть завершён до конца 2027 года."
+   },
+   "en": {
+    "t": "Repair of the Blagoveshchensk airport road suspended until spring due to cold weather",
+    "s": "Repair works on the 0–6 km section of the Blagoveshchensk–Bibikovo road in Amur Oblast are suspended from 14 December until spring. As of 9 December, the works are about 45 percent complete, with more than 4 km of the lower layer laid; the second stage is to be completed by the end of 2027."
+   }
+  }
  },
  {
   "id": "d20261210-21",
@@ -7157,6 +7357,16 @@
   "summary": "Leningrad viloyatida R-21 “Kola”, M-10, A-120, A-114, A-181 va boshqa federal yo‘llarda payshanba kuni soat 08:00 dan 17:00–20:00 gacha tezlik cheklovlari joriy etiladi. Cheklovlar yo‘lni tozalash, ta’mirlash va belgilar o‘rnatish ishlari bilan bog‘liq.",
   "source": "IVBG.ru",
   "url": "https://ivbg.ru/8432655-na-trassah-lenoblasti-10-dekabrya-ogranichat-dvizhenie-iz-za-dorozhnyh-rabot.html",
-  "createdAt": 1796879339910
+  "createdAt": 1796879339910,
+  "tr": {
+   "ru": {
+    "t": "Ограничения скорости на десяти федеральных дорогах Ленинградской области 10 декабря из-за ремонта и уборки",
+    "s": "В Ленинградской области в четверг с 08:00 до 17:00–20:00 вводятся ограничения скорости на федеральных дорогах Р-21 «Кола», М-10, А-120, А-114, А-181 и других. Ограничения связаны с работами по уборке дороги, ремонту и установке знаков."
+   },
+   "en": {
+    "t": "Speed restrictions on ten federal roads in Leningrad Oblast on 10 December due to repairs and cleaning",
+    "s": "In Leningrad Oblast, speed restrictions will be introduced on Thursday from 08:00 until 17:00–20:00 on the R-21 \"Kola\", M-10, A-120, A-114, A-181 and other federal roads. The restrictions are related to road cleaning, repair and sign installation works."
+   }
+  }
  }
 ]
