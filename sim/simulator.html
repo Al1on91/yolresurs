@@ -146,18 +146,21 @@ const PROJ={
  mag:{n:"Magistral (I toifa)",s:"1 km × 15 m · ogʻir yuk harakati",len:1000,w:15,mix:'A',life:15,cat:'mag',days0:12}
 };
 const BIT={
- g2035:{n:'BND 20/35',std:'GOST 33133-2014',pen:'20–35',rb:55,fr:-11,fl:230,t:[160,170],p:7.4},
- g3550:{n:'BND 35/50',std:'GOST 33133-2014',pen:'36–50',rb:53,fr:-14,fl:230,t:[155,165],p:7.3},
- g5070:{n:'BND 50/70',std:'GOST 33133-2014',pen:'51–70',rb:51,fr:-16,fl:230,t:[150,160],p:7.1},
- g70100:{n:'BND 70/100',std:'GOST 33133-2014',pen:'71–100',rb:47,fr:-18,fl:230,t:[145,155],p:6.9},
- g100130:{n:'BND 100/130',std:'GOST 33133-2014',pen:'101–130',rb:45,fr:-20,fl:230,t:[140,150],p:6.8},
- g130200:{n:'BND 130/200',std:'GOST 33133-2014',pen:'131–200',rb:42,fr:-21,fl:220,t:[130,140],p:6.6},
+ g2035:{n:'BND 20/35',std:'GOST 33133-2014',pen:'20–35',rb:55,fr:-11,fl:230,t:[160,170],p:7.4,d0:null,d25:40,dm:0.5,drb:6,fra:-8,p0:10},
+ g3550:{n:'BND 35/50',std:'GOST 33133-2014',pen:'36–50',rb:53,fr:-14,fl:230,t:[155,165],p:7.3,d0:null,d25:50,dm:0.5,drb:6,fra:-11,p0:14},
+ g5070:{n:'BND 50/70',std:'GOST 33133-2014',pen:'51–70',rb:51,fr:-16,fl:230,t:[150,160],p:7.1,d0:3.5,d25:60,dm:0.6,drb:7,fra:-13,p0:18},
+ g70100:{n:'BND 70/100',std:'GOST 33133-2014',pen:'71–100',rb:47,fr:-18,fl:230,t:[145,155],p:6.9,d0:3.7,d25:62,dm:0.6,drb:7,fra:-15,p0:21},
+ g100130:{n:'BND 100/130',std:'GOST 33133-2014',pen:'101–130',rb:45,fr:-20,fl:230,t:[140,150],p:6.8,d0:4.0,d25:70,dm:0.7,drb:7,fra:-17,p0:30},
+ g130200:{n:'BND 130/200',std:'GOST 33133-2014',pen:'131–200',rb:42,fr:-21,fl:220,t:[130,140],p:6.6,d0:6.0,d25:80,dm:0.8,drb:7,fra:-18,p0:40},
  b4060:{n:'BND 40/60 (GOST 22245)',std:'GOST 22245-90',pen:'40–60',rb:51,fr:-12,fl:230,t:[150,160],p:7.2},
  b6090:{n:'BND 60/90 (GOST 22245)',std:'GOST 22245-90',pen:'61–90',rb:47,fr:-15,fl:230,t:[145,155],p:7.0},
  b90130:{n:'BND 90/130 (GOST 22245)',std:'GOST 22245-90',pen:'91–130',rb:43,fr:-17,fl:230,t:[140,150],p:6.8},
  b130200:{n:'BND 130/200 (GOST 22245)',std:'GOST 22245-90',pen:'131–200',rb:39,fr:-18,fl:220,t:[130,140],p:6.6},
  pbv:{n:'PBV 60 (polimer-bitum)',std:'GOST R 52056-2003',pen:'≥ 60',rb:54,fr:-20,fl:230,t:[155,170],p:11.5,pol:1}
 };
+/* GOST 33133-2014, A ilova (tavsiya etiladigan), A.1-jadval: eng sovuq davrning o‘rtacha oylik harorati bo‘yicha markalar */
+const ZON={z1:{n:'−20 °C va undan past',a:['g100130','g130200'],fr:-20},z2:{n:'−20 °C dan −10 °C gacha',a:['g5070','g70100','g100130','g130200'],fr:-16},z3:{n:'−10 °C dan +5 °C gacha',a:['g5070','g70100','g100130','g130200'],fr:-16},z4:{n:'+5 °C va undan yuqori',a:['g2035','g3550','g5070','g70100','g100130'],fr:-11}};
+const zonName=k=>ZON[k]?ZON[k].a.map(x=>BIT[x].n).join(', '):'';
 const BITREQ={mfy:{g:45,r:43},vil:{g:47,r:45},mag:{g:51,r:47}};
 const bitSub=b=>`${b.std.replace(/-(2014|90|2003)$/,'')} · P25 ${b.pen} · KiSh ≥${b.rb} °C · Fraas ≤${String(b.fr).replace('-','−')} °C · chiqarish ${b.t[0]}–${b.t[1]} °C`;
 const PLANT={k:{n:'Kichik zavod',Q:80,d:8},o:{n:'Oʻrta zavod',Q:160,d:15},kt:{n:'Katta zavod',Q:240,d:35}};
@@ -224,21 +227,26 @@ function model(S){
 /* ===== EVALUATORS: return [status,msg,ref] ===== */
 const ev={
  proj:S=>['g',`Loyiha: ${PROJ[S.proj].s}. Ustki qatlam 5 sm, ${PROJ[S.proj].mix} turidagi issiq zich asfaltbeton.`,'Loyiha hujjati'],
+ zon:S=>['g',`Bu iqlim uchun tavsiya etiladigan bitum markalari: ${zonName(S.zon)}.`,'GOST 33133-2014, A ilova, A.1-jadval'],
  sea:S=>({bahor:['g','Havo +10…+25 °C — yotqizish uchun qulay mavsum.'],yoz:['g','Issiq havo: aralashma sekin soviydi, zichlash oson. Bitum markasini issiq iqlimga mos tanlang.'],kuz:['y','Kuzda havo +10 °C dan sovuq kunlar boʻladi — ishni kunduzgi issiq soatlarga rejalashtiring.','SNiP 3.06.03-85 (tavsiya)'],qish:['r','Havo +5 °C dan past: issiq asfaltbeton yotqizilmaydi — aralashma tez soviydi va zichlanmaydi.','SNiP 3.06.03-85 (tavsiya)']})[S.sea],
  sg:S=>({2:['r','Juda kam: yer toʻshamasi yetarli zichlanmaydi, keyin choʻkib qoplamani yoradi.'],6:['g','Yer toʻshamasi talab darajasida zichlanadi.'],14:['y','Ortiqcha oʻtishlar foyda bermaydi — yonilgʻi va vaqt behuda sarflanadi.']})[S.sg],
  moist:S=>({opt:['g','Grunt optimal namlikda — eng yaxshi zichlanadi.'],quruq:['r','Quruq grunt zichlanmaydi, chang koʻtariladi.'],ortiq:['r','Haddan tashqari nam grunt “botqoq” boʻladi, katok ostida siqilib chiqadi.']})[S.moist],
  base:S=>{const c=S.proj;if(S.base==='chaq')return['g','Chaqiqtosh asos yukni yaxshi taqsimlaydi.'];if(S.base==='qsh')return c==='mfy'?['g','Yengil harakat uchun yetarli va arzonroq.']:c==='vil'?['y','Oʻrta harakat uchun zaifroq — chaqiqtosh afzal.']:['r','Ogʻir yuk harakatida qum-shagʻal asos deformatsiyalanadi.'];return['r','Asossiz qoplama yuk ostida tez buziladi.']},
- bit:S=>{const B=BIT[S.bit],q=BITREQ[S.proj]||BITREQ.mfy,src=B.std+(B.std==='GOST 33133-2014'?' (1-jadval)':'')+'; GOST 9128-2013 (tavsiya)';
+ bit:S=>{const B=BIT[S.bit],q=BITREQ[S.proj]||BITREQ.mfy,src=B.std+(B.std==='GOST 33133-2014'?' (1-jadval, A ilova)':'')+'; GOST 9128-2013 (tavsiya)';
    const props=`(${B.n}: P25 ${B.pen}, KiSh ≥${B.rb} °C, Fraas ≤${String(B.fr).replace('-','−')} °C)`;
+   const mn=v=>String(v).replace('-','−').replace('.',',');
+   const tab=B.d25?` 1-jadval boʻyicha qolgan meʼyorlar: chaqnash harorati ≥${B.fl} °C; choʻziluvchanlik 25 °C da ≥${B.d25} sm, 0 °C da ${B.d0?'≥'+mn(B.d0)+' sm':'aniqlanmaydi'}; eskirishdan keyin massa oʻzgarishi ≤${mn(B.dm)} %, KiSh oʻzgarishi ≤${B.drb} °C, Fraas ≤${mn(B.fra)} °C; P0 ≥${B.p0}×0,1 mm; eruvchanlik ≥99,0 %; parafin ≤3,0 %; penetratsiya indeksi −1,0…+1,0.`:'';
    if(B.rb<q.r)return['r',`Bu marka juda yumshoq ${props}: yumshash harorati (KiSh) bu loyiha uchun maqbul ${q.g} °C dan ancha past — issiq iqlim va yukda koleya va siljish paydo boʻladi.`,src];
    let st='g',m=[];
    if(B.rb<q.g){st='y';m.push(`yumshash harorati (KiSh) ${B.rb} °C — bu loyiha uchun ≥${q.g} °C maqbul, yozda koleya xavfi bor`)}
-   if(B.fr>-12){st='y';m.push(`moʻrtlik harorati (Fraas) ${String(B.fr).replace('-','−')} °C — juda qattiq marka, qishda sovuq yoriqlari xavfi bor`)}
+   const Z=ZON[S.zon]||ZON.z3;
+   if(B.std==='GOST 33133-2014'){if(!Z.a.includes(S.bit)){st='y';m.push(`GOST 33133-2014 A ilovasi (A.1-jadval) boʻyicha bu marka “${Z.n}” iqlimi uchun tavsiya etilmaydi; tavsiya etiladi: ${zonName(S.zon)}`)}}
+   else if(B.fr>Z.fr){st='y';m.push(`moʻrtlik harorati (Fraas) ${String(B.fr).replace('-','−')} °C — bu iqlim uchun GOST 33133-2014 A.1-jadvalidagi markalar darajasida ≤${String(Z.fr).replace('-','−')} °C kerak, qishda sovuq yoriqlari xavfi bor`)}
    if(S.proj==='mag'&&!B.pol){st='y';m.push('ishlaydi, lekin ogʻir yuk harakatida polimer-bitum uzoqroq xizmat qiladi')}
    if(S.proj==='mfy'&&B.pol){st='y';m.push('yaxshi, lekin bu loyiha uchun shart emas — narx ancha yuqori')}
    if(B.std==='GOST 22245-90'){m.push('eski standart markasi; GOST 33133-2014 dagi yaqin analogi — '+({b4060:'BND 50/70 yoki BND 35/50',b6090:'BND 70/100 yoki BND 50/70',b90130:'BND 100/130',b130200:'BND 130/200'}[S.bit]||''))}
-   if(st==='g'&&!m.length)return['g',`Iqlim va harakat yukiga mos marka ${props}.`,src];
-   return[st,(st==='g'?'Iqlim va harakat yukiga mos; ':'')+m.join('; ')+' '+props+'.',src]},
+   if(st==='g'&&!m.length)return['g',`Iqlim va harakat yukiga mos marka ${props}.${tab}`,src];
+   return[st,(st==='g'?'Iqlim va harakat yukiga mos; ':'')+m.join('; ')+' '+props+'.'+tab,src]},
  agg:S=>({granit:['g','Mustahkam chaqiqtosh. Granit nordon jins — bitum yaxshi yopishishi uchun adgeziya qoʻshimchasi tavsiya etiladi.'],bazalt:['g','Eng mustahkam va bitum bilan yaxshi ilashadi.'],ohak:S.proj==='mag'?['r','Ohaktosh yuqori qatlamda tez yeyiladi va silliqlanadi — ogʻir harakat uchun yaramaydi.']:['y','Arzon, lekin yuqori qatlamda tezroq yeyiladi.'],shagal:['r','Dumaloq donalar bir-biriga ilashmaydi — qoplama siljiydi, koleya boʻladi.']})[S.agg],
  sand:S=>({maydal:['g','Maydalangan qum ichki ishqalanishni oshiradi.'],daryo:['g','Yuvilgan daryo qumi — mos.'],loyli:['r','Loy zarralari bitum yopishishini buzadi, suvda boʻkadi.']})[S.sand],
  fill:S=>({ohak:['g','Mineral kukun bitum bilan mastika hosil qiladi, gʻovaklarni toʻldiradi.'],yoq:['r','Kukunsiz aralashma gʻovak boʻladi va suv oʻtkazadi.']})[S.fill],
@@ -267,7 +275,8 @@ const O=(v,l,s)=>({v,l,s});
 const STEPS=[
  {t:'Loyiha',h:'Loyihani va ish mavsumini tanlang',d:'Har bir loyiha oʻz meʼyorlari bilan keladi: toifa, kenglik, qatlam turi.',g:[
   {k:'proj',l:'Loyiha',o:Object.entries(PROJ).map(([k,p])=>O(k,p.n,p.s))},
-  {k:'sea',l:'Ish mavsumi',o:Object.entries(SEA).map(([k,p])=>O(k,p.n,`havo ~${p.a} °C`))}]},
+  {k:'sea',l:'Ish mavsumi',o:Object.entries(SEA).map(([k,p])=>O(k,p.n,`havo ~${p.a} °C`))},
+  {k:'zon',l:'Iqlim: eng sovuq davrning oʻrtacha oylik harorati (GOST 33133-2014, A ilova)',o:Object.entries(ZON).map(([k,z])=>O(k,z.n,'tavsiya: '+zonName(k)))}]},
  {t:'Asos',h:'Yer toʻshamasi va asos',d:'Yoʻl pastdan boshlanadi: grunt zichlanadi, ustiga asos qatlami yotqiziladi.',g:[
   {k:'moist',l:'Grunt namligi',o:[O('opt','Optimal namlikda','suv sepib'),O('quruq','Quruq holda',''),O('ortiq','Haddan tashqari nam','yomgʻirdan keyin')]},
   {k:'sg',l:'Grunt katok oʻtishlari',o:[O('2','2 marta',''),O('6','6–8 marta',''),O('14','14 marta','')]},
@@ -388,7 +397,7 @@ function renderReport(D,out){
 }
 let LAST=null;
 function pdfHTML(img){const L=LAST,D=L.D,dt=new Date().toLocaleDateString('uz-UZ');const it=(x,c)=>`<div class="it pb" style="--c:${c}"><b>${esc(STEPS[x.i].t)}:</b> ${esc(x.m)}${x.ref?`<small>Manba: ${esc(x.ref)}</small>`:''}</div>`;
- return `<div class="pb"><div class="m">AvtoyulResurs.uz · Yoʻl qurilish simulyatori · ${esc(dt)}</div><h1>Simulyatsiya natijasi: ${esc(D.P.n)}</h1><div class="m">${esc(D.P.s)} · mavsum: ${esc(SEA[S.sea]?SEA[S.sea].n:'')}</div>
+ return `<div class="pb"><div class="m">AvtoyulResurs.uz · Yoʻl qurilish simulyatori · ${esc(dt)}</div><h1>Simulyatsiya natijasi: ${esc(D.P.n)}</h1><div class="m">${esc(D.P.s)} · mavsum: ${esc(SEA[S.sea]?SEA[S.sea].n:'')} · iqlim (eng sovuq oy): ${esc(ZON[S.zon]?ZON[S.zon].n:'')}</div>
  <div class="vd" style="--vc:${L.sc}"><b>${L.score}</b><div><div style="font-weight:800;font-size:16px">${esc(L.verdict)}</div><div class="m">${L.ng.length} ta toʻgʻri qaror · ${L.ny.length} ta ogohlantirish · ${L.nr.length} ta xato · K = ${D.K.toFixed(3)} · kern: ${S.cores} ta</div></div></div>
  <img src="${img}" alt=""></div>
  <h2 class="pb">Asosiy koʻrsatkichlar</h2><table class="pb"><tr><th>Koʻrsatkich</th><th class="n">Natija</th><th class="n">Toʻgʻri variant</th></tr>
@@ -404,7 +413,7 @@ function pdfHTML(img){const L=LAST,D=L.D,dt=new Date().toLocaleDateString('uz-UZ
  <h2 class="pb">Ogohlantirishlar (${L.ny.length})</h2>${L.ny.map(x=>it(x,'#d48a00')).join('')||'<div class="it pb" style="--c:#0f7a4f">Yoʻq</div>'}
  <h2 class="pb">Yutuqlar (${L.ng.length})</h2>${L.ng.map(x=>it(x,'#0f7a4f')).join('')}
  <div class="ft pb">Taʼlimiy model: narxlar shartli, xizmat muddati taxminiy. Meʼyoriy oraliqlar Avtomobil yoʻllari ilmiy-tadqiqot instituti mutaxassislari tomonidan tasdiqlanadi va haqiqiy maʼlumotlar bilan kalibrlanadi. Asosiy meʼyoriy hujjat: AV 3904-son Nizom (lex.uz/uz/docs/-8340873).</div>`}
-function OPT(p){const o={proj:p,sea:'bahor',sg:'6',moist:'opt',base:'chaq',bit:p==='mag'?'pbv':'g5070',agg:p==='mag'?'bazalt':'granit',sand:'maydal',fill:'ohak',add:'adg',plant:p==='mfy'?'o':'o',mixt:'40',truck:'t20',cover:'tent',tack:'em',paver:p==='mag'?'es':'or',tan:p==='mag'?2:1,pn:1,stc:1,pass:10,tt:'37',lab:'mus'};
+function OPT(p){const o={proj:p,sea:'bahor',zon:'z3',sg:'6',moist:'opt',base:'chaq',bit:p==='mag'?'pbv':'g5070',agg:p==='mag'?'bazalt':'granit',sand:'maydal',fill:'ohak',add:'adg',plant:p==='mfy'?'o':'o',mixt:'40',truck:'t20',cover:'tent',tack:'em',paver:p==='mag'?'es':'or',tan:p==='mag'?2:1,pn:1,stc:1,pass:10,tt:'37',lab:'mus'};
  o.bp=p==='mag'?5.2:5.6;o.temp=p==='mag'?162:150;
  const tmp=Object.assign({},S0,o);let D=model(Object.assign(tmp,{n:30,speed:3}));
  // speed to match supply, trucks to need
