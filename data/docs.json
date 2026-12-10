@@ -41430,5 +41430,277 @@
   "fileSize": 0,
   "createdAt": 1796631197827,
   "updatedAt": 1796631197827
+ },
+ {
+  "id": "trbidea-143",
+  "ident": "TRB-IDEA-143",
+  "title": "The Guayule Plant: A Renewable, Domestic Source of Binder Materials for Flexible Pavement Mixtures",
+  "authors": [
+   "David N. Richardson",
+   "Steven M. Lusher",
+   "Missouri University of Science and Technology"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2013,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bio-bog‘lovchi",
+   "guayule",
+   "RAP",
+   "qayta ishlash agenti",
+   "asfalt aralashmasi"
+  ],
+  "abs": "The project tested a resin extracted from the guayule plant as a bio-based recycling agent that lets high-RAP and shingle-binder pavement mixtures be made with almost no virgin petroleum binder. A blend of reclaimed binders with about a quarter guayule resin met PG64-22 requirements except mass change, and the final mixture used virgin binder equal to only 0.23% of its mass. Rutting performance matched a commercial recycling agent, while moisture and low-temperature results pointed to some added risk.",
+  "link": "https://onlinepubs.trb.org/Onlinepubs/IDEA/FinalReports/Highway/NCHRP143_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Guayule o‘simligi: egiluvchan qoplama aralashmalari uchun qayta tiklanuvchi bog‘lovchi manbai",
+    "ab": "Tadqiqotda guayule o‘simligidan aseton bilan ajratilgan smola eski asfalt (RAP) va tom yopqich chiqindisi bitumi ko‘p bo‘lgan aralashmalar uchun “qayta tiklovchi agent” sifatida sinab ko‘rilgan, maqsad — yangi neft bitumini deyarli ishlatmaslik. Taxminan 24,8% smola qo‘shilgan eski bog‘lovchilar aralashmasi PG64-22 talablariga massa yo‘qotishidan tashqari (3,1%, me’yor ±1,0%) javob bergan. Tayyor aralashmada 53% qayta ishlangan tosh ishlatilib, yangi bitum umumiy massaning atigi 0,23% ini tashkil etgan; Hamburg sinovida iz hosil bo‘lishi tijorat agenti darajasida bo‘lgan, ammo namlikka chidamlilik va past haroratda yorilishga moyillik biroz yomonroq chiqqan. O‘zbekistonda bitum tanqisligi va eski asfaltni ko‘proq qayta ishlash vazifasi uchun mahalliy o‘simlik xomashyosidan bog‘lovchi olish g‘oyasi foydali yo‘nalishdir."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-166",
+  "ident": "TRB-IDEA-166",
+  "title": "Guidelines for Use of Waste Concrete Fines",
+  "authors": [
+   "Nicole Dufalla",
+   "Julie M. Vandenbossche",
+   "Donald J. Janssen",
+   "University of Pittsburgh"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2015,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "beton",
+   "yuvindi suv",
+   "sement mayda zarralari",
+   "qayta foydalanish",
+   "ekologiya"
+  ],
+  "abs": "The study looked at reusing wash water from concrete trucks and grinding operations, which carries cement fines, as mixing water instead of disposing of it. Simple measurements of conductivity, refractive index and calcium oxide content were used to build models predicting setting time and strength of mortar made with such water. The authors concluded these measurements are enough to characterise the water, but validation results varied and more concrete data are needed.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP166_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chiqindi beton mayda fraksiyalaridan foydalanish bo‘yicha tavsiyalar",
+    "ab": "Beton aralashtirgich mashinalarni yuvishda va qoplamani olmos bilan silliqlashda hosil bo‘ladigan sement zarrali suv odatda tashlab yuboriladi; tadqiqot uni beton qorishma suvi sifatida qayta ishlatish mumkinligini o‘rgangan. Hisobotga ko‘ra, bitta mashina kuniga taxminan 1 500 litr yuvindi suv chiqaradi. Mualliflar suvning elektr o‘tkazuvchanligi, sindirish ko‘rsatkichi va CaO miqdorini o‘lchab, shu ko‘rsatkichlar orqali qorishmaning qotish vaqti va mustahkamligini oldindan baholovchi modellar tuzgan va bu o‘lchovlar suvni tavsiflash uchun yetarli degan xulosaga kelgan, biroq tekshiruv natijalari bir xil chiqmagan. Suv tanqis bo‘lgan O‘zbekiston beton zavodlari uchun yuvindi suvni xavfsiz qayta ishlatish tartibi ham tejamkor, ham ekologik ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-174",
+  "ident": "TRB-IDEA-174",
+  "title": "Enhanced Performance Zinc Coating for Steel in Concrete",
+  "authors": [
+   "Neal S. Berke",
+   "Tourney Consulting Group, LLC"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2016,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "armatura korroziyasi",
+   "rux qoplama",
+   "ko‘prik",
+   "xloridlar",
+   "beton"
+  ],
+  "abs": "The project evaluated thermal zinc diffusion (TZD) coated rebar, with and without an epoxy topcoat, as a cheaper corrosion-resistant alternative to stainless and conventional galvanized bars. In cracked concrete beams ponded with salt solution for 52 cycles, TZD and TZD-epoxy bars outperformed black, hot-dip galvanized and low-chromium bars, though in U-bend specimens hot-dip galvanized did better. The investigator recommended field trials and turning the cracked-beam test into an AASHTO provisional method.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP174_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Betondagi po‘lat uchun yuqori samarali rux qoplamasi",
+    "ab": "Ko‘prik va yo‘l inshootlarida muzga qarshi tuzlar sabab armaturaning zanglashi asosiy muammolardan biri; tadqiqotda zanglamaydigan po‘latdan arzonroq yechim — termik diffuziya usulida rux qoplangan armatura (TZD) va uning epoksi qoplamali varianti sinalgan. TZD qoplamasi qalinligi taxminan 2,6 mil bo‘lib, issiq usulda ruxlangan armaturada bu 6,9 mil. Yoriq hosil qilingan beton to‘sinlar 3% li tuz eritmasi bilan 52 sikl davomida sinalganda chidamlilik tartibi quyidagicha chiqqan: oddiy armatura < issiq ruxlangan < kam xromli A1035 < TZD-epoksi ≈ TZD < epoksi qoplamali va zanglamaydigan po‘lat; ammo U-shaklli namunalarda issiq ruxlangan armatura TZD dan yaxshiroq natija bergan. Qishda tuz sepiladigan O‘zbekiston yo‘l va ko‘priklarida armatura himoyasini tanlash va laboratoriyada yoriqli to‘sin sinovini joriy etish uchun foydali ma’lumot."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-177",
+  "ident": "TRB-IDEA-177",
+  "title": "Automated Turning Movement Counts for Shared Lanes Using Existing Vehicle Detection Infrastructure",
+  "authors": [
+   "David Noyce",
+   "Madhav Chitturi",
+   "Kelvin Santiago-Chaparro",
+   "Andrea R. Bill",
+   "University of Wisconsin–Madison"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 0,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakat jadalligi",
+   "chorraha",
+   "radar detektor",
+   "burilishlarni hisoblash",
+   "svetofor"
+  ],
+  "abs": "The project used trajectory data already produced by radar vehicle detectors at signalised intersections to classify vehicles in shared lanes as left, through or right movements. At the main test site the 15-minute counts had an average error of -0.26 vehicles and an average absolute error of 2.31 vehicles, but accuracy for left turns fell below 50% at an atypical intersection because of occlusion. The authors call it a promising proof of concept that still needs work before commercial use.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP177_Final_Report.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Umumiy bo‘laklarda burilish harakatlarini avtomatik hisoblash",
+    "ab": "Chorrahalarda burilishlarni qo‘lda sanash ko‘p mehnat talab qiladi, mavjud avtomatik tizimlar esa bir nechta yo‘nalishga xizmat qiluvchi umumiy bo‘lakda transportni chapga, to‘g‘riga va o‘ngga ajrata olmaydi. Tadqiqotchilar svetoforli chorrahada o‘rnatilgan radar detektorlarining har 500 millisekundda yozib boriladigan traektoriya ma’lumotlaridan foydalanib, harakat yo‘nalishini aniqlovchi algoritm yaratgan. Asosiy sinov joyida 15 daqiqalik hisoblarning o‘rtacha xatosi −0,26 avtomobil, o‘rtacha mutlaq xato 2,31 avtomobil bo‘lgan; noodatiy chorrahada esa to‘silish sababli chap burilish aniqligi 50% dan pastga tushgan. Shaharlarda svetofor rejimlarini optimallashtirish va harakat jadalligini arzon hisoblash uchun O‘zbekistonda mavjud detektorlardan qo‘shimcha foyda olish yo‘lini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-179",
+  "ident": "TRB-IDEA-179",
+  "title": "Development of a Portable Stress Measurement Instrument",
+  "authors": [
+   "Glenn Washer",
+   "Pedro Ruiz-Fabian",
+   "University of Missouri",
+   "Paul Fuchs",
+   "Fuchs Consulting, Inc."
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2017,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik",
+   "fermali ko‘prik",
+   "kuchlanish o‘lchash",
+   "ultratovush",
+   "buzmasdan nazorat"
+  ],
+  "abs": "The project developed a portable ultrasonic birefringence instrument with electromagnetic acoustic transducers to measure the absolute stress, including dead-load stress, in steel gusset plates of truss bridges, which strain gauges cannot capture. A single measurement takes about one to two minutes. The prototype is a first-generation device, and coatings on the steel remain a limitation for signal quality.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP179.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "To‘liq kuchlanishni o‘lchovchi ko‘chma asbob",
+    "ab": "Fermali ko‘priklarning tugun plastinalaridagi (gusset) haqiqiy yuklama noaniq — 2007 yildagi I-35W ko‘prigi qulashi shuni ko‘rsatgan, oddiy tenzodatchiklar esa doimiy yuk va qoldiq kuchlanishni o‘lchay olmaydi. Tadqiqotchilar ultratovush ikki nur sinishi (birefringence) usuliga asoslangan, elektromagnit-akustik datchikli ko‘chma asbob va dasturiy ta’minot ishlab chiqqan; bitta o‘lchov taxminan 1–2 daqiqa davom etadi. Bu birinchi avlod prototipi bo‘lib, po‘lat sirtidagi bo‘yoq qatlami signal sifatini cheklashi asosiy muammo sifatida qayd etilgan. O‘zbekistondagi eski metall ko‘priklarni buzmasdan tekshirish va yuk ko‘tarish qobiliyatini baholash uchun bu yo‘nalish dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-192",
+  "ident": "TRB-IDEA-192",
+  "title": "Application of Microbial Facilitated Stabilization for Sustainable Improvement of Expansive Pavement Subgrades",
+  "authors": [
+   "Bhaskar C. S. Chittoori",
+   "Boise State University",
+   "Malcolm Burbank",
+   "Global Micro Bio Technologies"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2019,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘pchuvchi grunt",
+   "yo‘l asosi",
+   "mikrobial kalsit",
+   "grunt barqarorlashtirish",
+   "MICP"
+  ],
+  "abs": "The project tested microbially induced calcite precipitation, stimulating bacteria already present in the soil, to reduce swelling of expansive pavement subgrades. In the laboratory, one-dimensional swell strain of artificial clay mixes dropped from 0.31–8.84% to 0.06–0.47%, and unconfined strength of natural soils rose by 22–342%. A preliminary field trial reached up to 8% total calcite and lowered the free swell index from 114% to 29%.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/HIghway/NCHRP192.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘pchuvchi yo‘l asos gruntlarini mikroblar yordamida barqarorlashtirish",
+    "ab": "Ko‘pchuvchi (bo‘kuvchan) gruntlar yo‘l qoplamasini jiddiy shikastlaydi: hisobotga ko‘ra AQShda bunday zarar 1973 yildagi 2,2 mlrd dollardan 2012 yilda 15 mlrd dollarga yetgan. Tadqiqotda gruntning o‘zidagi bakteriyalarni oziqlantirib, ular yordamida kalsit (ohaktosh) cho‘ktirish usuli sinalgan. Laboratoriyada sun’iy loy aralashmalarining bo‘kish deformatsiyasi 0,31–8,84% dan 0,06–0,47% gacha kamaygan, tabiiy gruntlarning bir o‘qli siqilishdagi mustahkamligi 22–342% ga oshgan; dala sinovida kalsit miqdori 8% gacha yetib, erkin bo‘kish indeksi 114% dan 29% ga tushgan. O‘zbekistonning loyli va sho‘rlangan gruntlarida yo‘l asosini sement yoki ohaksiz, ekologik toza usulda mustahkamlash imkoniyati sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
+ },
+ {
+  "id": "trbidea-205",
+  "ident": "TRB-IDEA-205",
+  "title": "Bio-Inspired \"MRI\" of Concrete Bridges using Waveform-Based Ultrasonic Tomography",
+  "authors": [
+   "Thomas Attard",
+   "PowerPolymer, LLC",
+   "Didem Ozevin",
+   "University of Illinois at Chicago"
+  ],
+  "org": "TRB / NCHRP IDEA (AQSh)",
+  "cat": "report",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "beton ko‘prik",
+   "ultratovush tomografiya",
+   "buzmasdan nazorat",
+   "ichki nuqsonlar",
+   "chiziqsiz akustika"
+  ],
+  "abs": "The project developed a dual ultrasonic tomography method that combines linear wave velocity with an acoustic nonlinearity coefficient (75 kHz excitation, 150 kHz second harmonic) to image deep damage inside concrete. Laboratory specimens with foam voids and rebar showed clearly higher nonlinearity than plain concrete, and the nonlinear approach needed fewer sensors than velocity tomography. A field test on a bridge pier revealed practical challenges such as sensor coupling.",
+  "link": "https://onlinepubs.trb.org/onlinepubs/IDEA/FinalReports/Highway/NCHRP205A.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "To‘lqin shakliga asoslangan ultratovush tomografiyasi bilan beton ko‘priklarning “MRT”si",
+    "ab": "Beton ko‘prik elementlarining chuqur ichki shikastlarini aniqlash qiyin, oddiy tezlik tomografiyasi esa ko‘p datchik talab qiladi. Tadqiqotda bitta o‘lchovda ikki xil tasvir beruvchi usul ishlab chiqilgan: to‘lqin tezligi va akustik chiziqsizlik koeffitsienti (75 kHz uzatish, 150 kHz ikkinchi garmonika). Laboratoriyada 162 to‘lqin yo‘li bo‘yicha o‘rtacha chiziqsizlik toza betonda 1,67×10⁻⁴, ko‘pikli bo‘shliqli namunada 2,95×10⁻⁴, armaturali namunada 3,81×10⁻⁴ chiqqan, chiziqsiz usul esa kamroq datchik talab qilgan; ko‘prik tayanchidagi dala sinovida datchiklarni sirtga ulash kabi amaliy qiyinchiliklar aniqlangan. O‘zbekistondagi eskirgan beton ko‘priklarni buzmasdan tekshirish va laboratoriya imkoniyatlarini kengaytirish uchun istiqbolli yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1,
+  "updatedAt": 1
  }
 ]
