@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<link rel="icon" type="image/png" href="../img/favicon-32.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AvtoyulResurs.uz — yoʻl qatlamlari 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<style>
+/* VOICE: oʻquv-sinov, jiddiy va jonli
+   IDEA: yoʻl kesmasini qatlamma-qatlam yigʻish — har javob qurilishni davom ettiradi
+   PICTURE: 3D xandaq-kesma, texnika yangi qatlamni yotqizadi, yashil/qizil konturlar
+   COLOUR and TYPE: toʻq asfalt fon, yashil=toʻgʻri, qizil=xato; Plus Jakarta Sans
+   LAYOUT: chapda katta 3D sahna, oʻngda savol kartasi, pastda qatlamlar yoʻli */
+:root{color-scheme:dark;--bg:#070d1a;--bg2:#0b1426;--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.1);--ink:#eef3fb;--mut:#93a3bd;--blue:#3b7bff;--cyan:#38d6ff;--g:#2fd39a;--y:#ffb020;--r:#ff4d4d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:#7fb0ff}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:12px max(3vw,14px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;background:rgba(7,13,26,.9);backdrop-filter:blur(10px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:var(--ink);text-decoration:none}.logo small{display:block;font-size:11px;color:var(--mut);font-weight:600}
+.sp{flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:12px;font:700 14px "Plus Jakarta Sans",sans-serif;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn.p{background:var(--blue);border-color:var(--blue);box-shadow:0 8px 24px -8px rgba(59,123,255,.8)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.wrap{max-width:1360px;margin:0 auto;padding:16px max(3vw,14px) 50px}
+.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0b1426}
+#cv{display:block;width:100%;height:clamp(300px,44vw,600px);cursor:grab}
+.hud{position:absolute;left:14px;top:12px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
+.hud span{font-size:12px;font-weight:700;padding:6px 10px;border-radius:10px;background:rgba(7,13,26,.78);border:1px solid var(--line)}
+.flash{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s}
+.flash.g{box-shadow:inset 0 0 0 4px var(--g),inset 0 0 80px rgba(47,211,154,.35);opacity:1}
+.flash.r{box-shadow:inset 0 0 0 4px var(--r),inset 0 0 80px rgba(255,77,77,.35);opacity:1}
+.vbox{position:absolute;inset:0;background:rgba(3,6,14,.86);display:none;align-items:center;justify-content:center;padding:16px;z-index:3}
+.vbox.on{display:flex;animation:fade .3s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.vin{width:min(100%,920px)}
+.vin video{width:100%;border-radius:14px;display:block;background:#000;max-height:calc(100% - 70px)}
+.vbar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.vbar b{font-size:16px}
+.card{border:1px solid var(--line);border-radius:20px;padding:20px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015))}
+.eyebrow{color:var(--cyan);font-size:13px;font-weight:700}
+h1{font-size:clamp(22px,2.3vw,28px);line-height:1.2;margin:6px 0 8px}
+.lead{color:var(--mut);margin:0}
+.opts{display:grid;gap:8px;margin-top:16px}
+.op{display:flex;gap:12px;align-items:center;text-align:left;min-height:62px;padding:10px 12px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:transform .15s,border-color .2s,background .2s}
+.op:hover{transform:translateX(3px);border-color:rgba(255,255,255,.3)}
+.op .sw{width:46px;height:34px;border-radius:8px;flex:none;background-size:cover;border:1px solid rgba(255,255,255,.2)}
+.op small{display:block;color:var(--mut);font-weight:500;font-size:12px}
+.op.g{border-color:var(--g);background:rgba(47,211,154,.12)}.op.r{border-color:var(--r);background:rgba(255,77,77,.1)}
+.op:disabled{cursor:default;transform:none}
+.fb{margin-top:16px;padding:14px;border-radius:14px;animation:fade .3s ease}
+.fb.g{background:rgba(47,211,154,.1);border:1px solid rgba(47,211,154,.4)}.fb.r{background:rgba(255,77,77,.1);border:1px solid rgba(255,77,77,.4)}
+.fb h3{margin:0 0 6px;font-size:17px}.fb.g h3{color:var(--g)}.fb.r h3{color:#ff7b7b}
+.fb p{margin:0 0 8px;color:#d3dbe8;font-size:14px}
+.fb .vbtn{margin-top:4px}
+.nav{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
+.path{display:flex;gap:6px;overflow-x:auto;padding:14px 2px 2px}
+.pt{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);font-size:13px;font-weight:600}
+.pt i{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;background:rgba(255,255,255,.1)}
+.pt.on{border-color:var(--blue);background:rgba(59,123,255,.18)}.pt.ok i{background:var(--g);color:#04121f}.pt.bad i{background:var(--y);color:#04121f}
+.score{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.score b{font-size:44px;line-height:1}
+.note{font-size:12px;color:var(--mut);margin-top:10px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.logo img.lgi{border-radius:8px;box-shadow:0 0 0 1px rgba(255,255,255,.16);flex:none}.logo em{font-style:normal;color:#8ea3bb}</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="../index.html#simulyator"><img class="lgi" src="../img/icon-192.png" width="34" height="34" alt=""><span>AvtoyulResurs<em>.uz</em><small>yoʻl qatlamlari · 3D oʻquv sinovi</small></span></a>
+  <div class="sp"></div>
+  <button class="btn" id="restart">Qaytadan boshlash</button>
+  <a class="btn" href="simulator.html">Qurilish simulyatori</a>
+  <a class="btn" href="../index.html#simulyator">← AvtoyulResurs.uz</a>
+</header>
+<div class="wrap">
+  <div class="grid">
+    <div>
+      <div class="stage"><canvas id="cv" aria-label="Yoʻl konstruksiyasi 3D kesmasi"></canvas><div class="hud" id="hud"></div><div class="flash" id="flash"></div>
+        <div class="vbox" id="vbox"><div class="vin"><video id="vid" controls playsinline preload="none"></video><div class="vbar"><b id="vtitle"></b><button class="btn p" id="vclose">Davom etish →</button></div></div></div></div>
+      <div class="path" id="path"></div>
+    </div>
+    <aside class="card" id="panel"></aside>
+  </div>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ===== Qatlamlar va savollar (diktor matnlari asosida) ===== */
+const LAY={
+ poy:{n:'Yoʻl poyining ishchi qatlami',s:'zichlangan grunt',sw:'#7a5a3c'},
+ himoya:{n:'Suv va sovuqdan himoyalovchi qatlam',s:'qum',sw:'#d9c08a'},
+ quyi:{n:'Asosning quyi qatlami',s:'shagʻal-qum aralashmasi',sw:'#b79a6e'},
+ yuqori:{n:'Asosning yuqori qatlami',s:'chaqiq tosh',sw:'#8f949c'},
+ emul:{n:'Bogʻlovchi ishlov',s:'bitum emulsiyasi',sw:'#3a2a1c'},
+ bogl:{n:'Asfaltbeton quyi (bogʻlovchi) qatlami',s:'gʻovakdor asfaltbeton',sw:'#3b3d42'},
+ ustki:{n:'Asfaltbeton ustki (yeyilish) qatlami',s:'zich asfaltbeton',sw:'#25272d'}
+};
+const Q=[
+ {k:'himoya',o:['himoya','yuqori','ustki','emul'],
+  ok:['Yoʻl poyining ishchi qatlamidan keyin, loyiha yechimida koʻzda tutilgan hollarda, suv va sovuqdan himoyalovchi qatlam yotqiziladi. Ushbu qatlam yoʻl poyining ortiqcha namlanishini kamaytirishga hamda past harorat va sovuq taʼsiridan himoyalashga yordam beradi.','Natijada ishchi qatlamning barqarorligi saqlanib, yoʻl konstruksiyasining keyingi qatlamlari uchun ishonchli sharoit yaratiladi. Shu sababli bu qatlam yoʻlning uzoq muddat mustahkam xizmat qilishida muhim himoya vazifasini bajaradi.'],
+  no:['Bu namunaviy sxemada yoʻl poyi ustida qumdan tashkil topgan suv oʻtkazuvchi va sovuqdan himoyalovchi qatlam joylashtiriladi. Qumning suv oʻtkazuvchan xususiyati namlikning yoʻl konstruksiyasida ortiqcha toʻplanib qolishini kamaytirishga yordam beradi.','Shu bilan birga, ushbu qatlam yoʻl poyini sovuq va muzlash taʼsiridan himoyalash vazifasini ham bajaradi. Natijada yuqoridagi yoʻl qatlamlari uchun barqaror va ishonchli asos yaratiladi.'],
+  vok:'video/q1_togri.mp4',vno:'video/q1_notogri.mp4',m:'grader'},
+ {k:'quyi',o:['bogl','quyi','emul','yuqori'],
+  ok:['Himoyalovchi qatlam ustiga shagʻal-qum aralashmasidan asosning quyi qatlami yotqiziladi. Bu qatlam transport vositalaridan tushadigan yukni yuqori qatlamlardan qabul qilib, uni kengroq maydonga taqsimlagan holda pastki qatlamlarga uzatadi.','Belgilangan darajada zichlangan shagʻal-qum aralashmasi yoʻl konstruksiyasi uchun bir tekis va barqaror tayanch hosil qiladi. Natijada keyingi qatlamlarning mustahkam ishlashi va yoʻl konstruksiyasining yuk taʼsiriga chidamliligi taʼminlanadi.'],
+  no:['Bu oʻrinda himoyalovchi qatlam ustida shagʻal-qum aralashmasidan asosning quyi qatlami joylashadi. Ushbu qatlam yoʻl konstruksiyasida yuqoridan tushadigan yuklarni qabul qilib, ularni pastki qatlamlarga bir tekisroq uzatishga xizmat qiladi.','Loyiha yechimiga qarab, asosning quyi qatlami boshqa mos material bilan almashtirilishi yoki boshqa konstruktiv qatlam bilan birgalikda qoʻllanishi mumkin. Shuning uchun qatlamning materiali va tuzilishi har bir loyiha talabiga muvofiq belgilanadi.'],m:'grader'},
+ {k:'yuqori',o:['ustki','emul','yuqori','himoya'],
+  ok:['Qum-shagʻal aralashmasidan tayyorlangan quyi asos ustiga chaqiq toshdan asosning yuqori qatlami yotqiziladi. Ushbu qatlam transport vositalaridan keladigan yukni qabul qilib, uni kengroq maydonga taqsimlash va pastki qatlamlarga bir tekis uzatishga xizmat qiladi.','Yaxshi zichlangan chaqiq tosh zarrachalari oʻzaro mustahkam bogʻlanib, tekis va barqaror tayanch hosil qiladi. Aynan shu tayanch keyinchalik yotqiziladigan asfaltbeton qoplamaning mustahkam va barqaror ishlashi uchun asos yaratadi.'],
+  no:['Bu oʻrinda chaqiq toshdan asosning yuqori qatlami joylashishi kerak. Ushbu qatlam yuqoridan tushadigan transport yuklarini qabul qilib, ularni kengroq maydonga taqsimlaydi va asfaltbeton qoplama uchun mustahkam tayanch hosil qiladi.','Agar bu qatlam yotqizilmasa yoki talab darajasida tayyorlanmasa, yuk pastki qatlamlarga notekis uzatilishi mumkin. Natijada vaqt oʻtishi bilan asfaltbeton qoplamada choʻkish, gʻildirak izi, deformatsiya va yoriqlar yuzaga kelishi ehtimoli ortadi.'],m:'grader'},
+ {k:'emul',o:['bogl','ustki','emul','himoya'],
+  ok:['Asos va asfaltbeton qoplama orasida mustahkam bogʻlanish hosil qilish uchun bitum emulsiyasi bilan bogʻlovchi ishlov beriladi. Emulsiya tayyorlangan asos yuzasiga yupqa va bir tekis qatlam qilib sepiladi.','Bu ishlov asfaltbetonning asos yuzasiga yaxshi yopishishiga yordam beradi hamda qatlamlarning bir-biriga nisbatan siljish ehtimolini kamaytiradi. Natijada asos va asfaltbeton qoplama yuk taʼsirida yaxlit konstruksiya sifatida samaraliroq ishlaydi.'],
+  no:['Bu oʻrinda asos va asfaltbeton qoplama orasida bitum emulsiyasi bilan bogʻlovchi ishlov berilishi kerak. Ushbu ishlov asos yuzasiga yupqa va bir tekis qatlam qilib sepilib, asfaltbetonning asosga mustahkam yopishishini taʼminlaydi.','Agar bu ishlov umuman bajarilmasa yoki notekis bajarilsa, qatlamlar orasidagi bogʻlanish sust boʻladi. Natijada transport yuklari taʼsirida asfaltbeton qoplama bilan asos orasida siljish, ajralish, koʻchish, yoriqlar va deformatsiyalar paydo boʻlishi mumkin.'],m:'spray'},
+ {k:'bogl',o:['ustki','bogl','yuqori','quyi'],
+  ok:['Asfaltbeton qoplamaning quyi, yaʼni bogʻlovchi qatlami ustki qoplama uchun tekis va mustahkam tayanch vazifasini bajaradi. Ushbu qatlam transport vositalaridan tushadigan yuklarni qabul qilib, ularni yoʻl konstruksiyasi boʻylab bir tekisroq taqsimlashga yordam beradi.','Toʻgʻri yotqizilgan va zichlangan bogʻlovchi qatlam ustki asfaltbeton qatlamining barqaror joylashishi uchun zarur asos yaratadi. Natijada qoplama qatlamlari birgalikda ishlab, yoʻlning mustahkamligi va xizmat barqarorligi taʼminlanadi.'],
+  no:['Asfaltbeton qoplama odatda quyi bogʻlovchi qatlam va ustki qatlamdan tuziladi. Qurilishning bu bosqichida avval quyi bogʻlovchi qatlam yotqizilishi kerak, chunki aynan shu qatlam yukni taqsimlaydi va ustki qoplama uchun tekis hamda mustahkam tayanch hosil qiladi.','Agar quyi bogʻlovchi qatlam yotqizilmasa yoki talab darajasida bajarilmasa, ustki qatlam ostida yetarli tayanch boʻlmaydi. Natijada transport yuklari taʼsirida qoplamada notekis choʻkish, siljish, gʻildirak izi, deformatsiya va yoriqlar paydo boʻlishi mumkin.'],m:'paver'},
+ {k:'ustki',o:['emul','himoya','ustki','quyi'],
+  ok:['Asfaltbeton qoplamaning ustki, yaʼni yeyilish qatlami — transport vositalari bevosita harakatlanadigan yoʻlning eng yuqori qatlamidir. Ushbu qatlam yoʻl yuzasining tekis va ravon boʻlishini taʼminlaydi hamda shina bilan qoplama orasida zarur tishlashish hosil qiladi.','Ustki qatlam transport harakati va tashqi muhit taʼsirini birinchi boʻlib qabul qiladi. Shu sababli uning bir tekis yotqizilishi va sifatli zichlanishi avtomobillarning xavfsiz, barqaror va ravon harakatlanishida muhim ahamiyatga ega.'],
+  no:['Yoʻlning eng yuqori qismida asfaltbeton qoplamaning ustki, yaʼni yeyilish qatlami joylashishi kerak. Aynan shu qatlam transport vositalari bilan bevosita kontaktda boʻlib, yoʻl yuzasining ravonligi va shina bilan zarur tishlashishini taʼminlaydi.','Agar ustki yeyilish qatlami yotqizilmasa yoki talab darajasida bajarilmasa, uning ostidagi bogʻlovchi qatlam transport va tashqi muhit taʼsiriga bevosita duch keladi. Natijada yeyilish tezlashishi, sirtning buzilishi, namlik taʼsiri va tishlashish xususiyatining pasayishi kabi muammolar yuzaga kelishi mumkin.'],m:'paver'}
+];
+let qi=0,first=[],tries=0,state='ask',lastWrong=null,anim={t0:0,kind:null,layer:null},built=['poy'];
+/* ===== UI ===== */
+function path(){$('path').innerHTML=[['poy',-1],...Q.map((q,i)=>[q.k,i])].map(([k,i])=>`<div class="pt ${i===qi&&state!=='done'?'on':''} ${i<0||i<qi||state==='done'?(i<0||first[i]?'ok':'bad'):''}"><i>${i<0?'✓':i+1}</i>${esc(LAY[k].n.replace('Asfaltbeton ',''))}</div>`).join('')}
+function hud(t){$('hud').innerHTML=t.map(x=>`<span>${esc(x)}</span>`).join('')}
+function render(fb){
+ path();
+ if(state==='done'){const sc=first.filter(Boolean).length;$('panel').innerHTML=`<div class="eyebrow">Yakun</div><h1>Yoʻl konstruksiyasi toʻliq qurildi</h1><p class="lead">Barcha qatlamlar toʻgʻri ketma-ketlikda yotqizildi. 3D sahnani aylantirib, har bir qatlamni koʻring.</p>
+  <div class="score"><b style="color:${sc>=5?'var(--g)':sc>=3?'var(--y)':'var(--r)'}">${sc}/${Q.length}</b><span class="lead">birinchi urinishdagi toʻgʻri javoblar</span></div>
+  <div class="opts">${['poy',...Q.map(q=>q.k)].reverse().map(k=>`<div class="op" style="cursor:default"><span class="sw" style="background:${LAY[k].sw}"></span><span>${esc(LAY[k].n)}<small>${esc(LAY[k].s)}</small></span></div>`).join('')}</div>
+  <div class="nav"><button class="btn p" id="again">Qaytadan boshlash</button></div>`;hud(['Yakun','Toʻliq kesma']);return}
+ const q=Q[qi];const below=LAY[['poy',...Q.map(x=>x.k)][qi]];
+ let h=`<div class="eyebrow">${qi+1}-savol / ${Q.length}</div><h1>“${esc(below.n)}” tayyor. Uning ustiga qaysi qatlam yotqiziladi?</h1><p class="lead">Variantni tanlang — 3D sahnada natija koʻrsatiladi.</p><div class="opts">`;
+ h+=q.o.map(k=>{const cls=fb&&fb.k===k?fb.ok?'g':'r':(fb&&fb.ok&&k===q.k?'g':'');return `<button class="op ${cls}" data-k="${k}" ${fb&&fb.ok?'disabled':''}><span class="sw" style="background:${LAY[k].sw}"></span><span>${esc(LAY[k].n)}<small>${esc(LAY[k].s)}</small></span></button>`}).join('')+'</div>';
+ if(fb){const t=fb.ok?q.ok:q.no,v=fb.ok?q.vok:q.vno;h+=`<div class="fb ${fb.ok?'g':'r'}"><h3>${fb.ok?'Siz toʻgʻri javob berdingiz!':'Siz notoʻgʻri javob berdingiz!'}</h3>${t.map(p=>`<p>${esc(p)}</p>`).join('')}${v?`<button class="btn vbtn" id="replay">▶ Videoni koʻrish</button>`:''}</div>`;
+  if(fb.ok)h+=`<div class="nav"><button class="btn p" id="next">${qi===Q.length-1?'Yakunlash →':'Keyingi qatlam →'}</button></div>`;else h+=`<p class="note">Yana bir bor tanlab koʻring.</p>`}
+ $('panel').innerHTML=h;hud([`${qi+1}/${Q.length}`,fb?(fb.ok?'Toʻgʻri':'Notoʻgʻri'):'Javobni tanlang','🖱 aylantirish · gʻildirak: yaqinlashtirish']);
+}
+let curFb=null;
+function playVideo(src,title){if(!src)return;const v=$('vid');v.src=src;$('vtitle').textContent=title;$('vbox').classList.add('on');v.currentTime=0;const p=v.play();if(p&&p.catch)p.catch(()=>{})}
+function closeVideo(){const v=$('vid');v.pause();$('vbox').classList.remove('on')}
+$('vclose').onclick=closeVideo;
+function flash(c){const f=$('flash');f.className='flash '+c;setTimeout(()=>f.className='flash',900)}
+$('panel').addEventListener('click',e=>{
+ const op=e.target.closest('.op[data-k]');
+ if(op&&!op.disabled&&state==='ask'||op&&!op.disabled&&state==='wrong'){const q=Q[qi],k=op.dataset.k,ok=k===q.k;if(first[qi]===undefined)first[qi]=ok;tries++;
+  curFb={k,ok};flash(ok?'g':'r');
+  if(ok){state='right';built.push(k);anim={t0:performance.now(),kind:'build',layer:k,m:q.m}}else{state='wrong';anim={t0:performance.now(),kind:'wrong',layer:k}}
+  render(curFb);const v=ok?q.vok:q.vno;if(v)setTimeout(()=>playVideo(v,ok?'Siz toʻgʻri javob berdingiz!':'Siz notoʻgʻri javob berdingiz!'),RM?0:1200);return}
+ if(e.target.id==='replay'){const q=Q[qi];playVideo(curFb.ok?q.vok:q.vno,curFb.ok?'Siz toʻgʻri javob berdingiz!':'Siz notoʻgʻri javob berdingiz!');return}
+ if(e.target.id==='next'){closeVideo();curFb=null;if(qi<Q.length-1){qi++;state='ask'}else{state='done';anim={t0:performance.now(),kind:'done'}}render();return}
+ if(e.target.id==='again')restart();
+});
+function restart(){closeVideo();qi=0;first=[];state='ask';curFb=null;built=['poy'];anim={t0:performance.now(),kind:null};render()}
+$('restart').onclick=restart;
+
+/* ===== 3D ===== */
+function init3D(){
+ const cv=$('cv');const T=THREE;let s=7;const rnd=()=>{s=(s*16807)%2147483647;return s/2147483647};
+ const renderer=new T.WebGLRenderer({canvas:cv,antialias:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;
+ renderer.outputEncoding=T.sRGBEncoding;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+ const scene=new T.Scene();const camera=new T.PerspectiveCamera(34,2,0.3,1500);
+ /* ---------- textures ---------- */
+ const CT=(w,h,draw,rep)=>{const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=4;if(rep){t.wrapS=t.wrapT=T.RepeatWrapping}return t};
+ const R=()=>rnd();
+ const stones=(g,w,h,bg,cols,n,rmin,rmax)=>{g.fillStyle=bg;g.fillRect(0,0,w,h);for(let i=0;i<n;i++){const x=R()*w,y=R()*h,r=rmin+R()*(rmax-rmin);g.fillStyle=cols[(R()*cols.length)|0];g.beginPath();g.ellipse(x,y,r,r*(.6+R()*.4),R()*3,0,7);g.fill();g.fillStyle='rgba(255,255,255,.12)';g.beginPath();g.ellipse(x-r*.25,y-r*.25,r*.4,r*.25,0,0,7);g.fill()}};
+ const TX={
+  asph:CT(256,256,(g,w,h)=>{g.fillStyle='#2a2c31';g.fillRect(0,0,w,h);for(let i=0;i<5000;i++){const v=40+R()*90|0;g.fillStyle=`rgba(${v},${v},${v+4},.55)`;g.fillRect(R()*w,R()*h,1+R()*2,1+R()*2)}},1),
+  binder:CT(256,256,(g,w,h)=>stones(g,w,h,'#222428',['#4a4c52','#5c5e64','#3b3d42','#6a6c70'],900,2,7),1),
+  gravel:CT(256,256,(g,w,h)=>stones(g,w,h,'#6f6f72',['#9a9a9e','#b3b2b0','#7d7e82','#c4c0b8','#8b8a86'],700,3,9),1),
+  sandg:CT(256,256,(g,w,h)=>{stones(g,w,h,'#b79a6e',['#a88b60','#c9ab7c','#8f7a5c','#d8c49a'],1400,1,4);},1),
+  soil:CT(256,256,(g,w,h)=>{stones(g,w,h,'#7a5a3c',['#6b4d33','#8a6847','#5e432c','#94714d'],1600,1,4)},1),
+  grass:CT(256,256,(g,w,h)=>{g.fillStyle='#5f8f3e';g.fillRect(0,0,w,h);for(let i=0;i<9000;i++){const v=R();g.fillStyle=v<.5?'#6fa04a':v<.8?'#557f37':'#7cad55';g.fillRect(R()*w,R()*h,1,2+R()*3)}},1),
+  shoulder:CT(256,256,(g,w,h)=>stones(g,w,h,'#9c8a6c',['#b5a283','#8a7a5f','#c2b394'],1200,1,4),1),
+ };
+ const skyT=CT(4,256,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#4f93d6');gr.addColorStop(.55,'#a9d3f2');gr.addColorStop(1,'#e8f3fa');g.fillStyle=gr;g.fillRect(0,0,w,h)});
+ scene.background=skyT;scene.fog=new T.Fog('#d4e8f5',360,1100);
+ /* env map for metal */
+ const pm=new T.PMREMGenerator(renderer);const envS=new T.Scene();const envM=new T.Mesh(new T.SphereGeometry(50,32,16),new T.MeshBasicMaterial({map:skyT,side:T.BackSide}));envS.add(envM);const gnd=new T.Mesh(new T.PlaneGeometry(200,200),new T.MeshBasicMaterial({color:'#6b7d55'}));gnd.rotation.x=-Math.PI/2;gnd.position.y=-5;envS.add(gnd);
+ scene.environment=pm.fromScene(envS,.04).texture;
+
+ const hemi=new T.HemisphereLight('#dcecff','#55663f',0.45);scene.add(hemi);
+ const sun=new T.DirectionalLight('#fff1d6',2.3);sun.position.set(-30,60,45);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-0.0004;Object.assign(sun.shadow.camera,{left:-40,right:40,top:30,bottom:-30,far:160});scene.add(sun);
+ /* ---------- helpers ---------- */
+ const MC={};const M=(c,o)=>{const k=c+JSON.stringify(o||{});if(MC[k])return MC[k];const m=new T.MeshStandardMaterial(Object.assign({color:c,roughness:.7,metalness:.1},o||{}));m.color.convertSRGBToLinear();if(m.emissive)m.emissive.convertSRGBToLinear();return MC[k]=m};
+ const UM=(c,o)=>{const m=new T.MeshStandardMaterial(Object.assign({color:c,roughness:.7,metalness:.1},o||{}));m.color.convertSRGBToLinear();return m};
+ const setC=(m,c)=>{m.color.set(c).convertSRGBToLinear()};
+ const add=(me,par,x=0,y=0,z=0)=>{me.position.set(x,y,z);me.castShadow=true;me.receiveShadow=true;(par||scene).add(me);return me};
+ const box=(w,h,d,m,par,x,y,z)=>add(new T.Mesh(new T.BoxGeometry(w,h,d),m),par,x,y,z);
+ const cyl=(rt,rb,h,m,par,x,y,z,seg=20)=>add(new T.Mesh(new T.CylinderGeometry(rt,rb,h,seg),m),par,x,y,z);
+ const G=(par,x=0,y=0,z=0)=>{const g=new T.Group();g.position.set(x,y,z);(par||scene).add(g);return g};
+ const UP=new T.Vector3(0,1,0);
+ const beam=(a,b,r,m,par)=>{const A=new T.Vector3(...a),B=new T.Vector3(...b),d=B.clone().sub(A),len=d.length();const me=new T.Mesh(new T.CylinderGeometry(r,r,len,6),m);me.position.copy(A).add(B).multiplyScalar(.5);me.quaternion.setFromUnitVectors(UP,d.normalize());me.castShadow=true;(par||scene).add(me);return me};
+ const sbeam=(a,b,s,m,par)=>{const A=new T.Vector3(...a),B=new T.Vector3(...b),d=B.clone().sub(A),len=d.length();const me=new T.Mesh(new T.BoxGeometry(s,len,s),m);me.position.copy(A).add(B).multiplyScalar(.5);me.quaternion.setFromUnitVectors(UP,d.normalize());me.castShadow=true;me.receiveShadow=true;(par||scene).add(me);return me};
+ const BLUE=M('#1d4fae',{metalness:.35,roughness:.45}),YEL=M('#f4b400',{metalness:.3,roughness:.45}),WHT=M('#e9edf2',{metalness:.25,roughness:.35}),GRY=M('#8d96a5',{metalness:.5,roughness:.35}),DRK=M('#2a2f38',{metalness:.3,roughness:.6}),RUB=M('#16181c',{roughness:.9,metalness:0}),GLS=M('#8fb8d8',{metalness:.6,roughness:.05,transparent:true,opacity:.55}),GRT=M('#4a515c',{metalness:.4,roughness:.6});
+ const railing=(pts,h,par,m=YEL)=>{for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],len=Math.hypot(b[0]-a[0],b[2]-a[2]),n=Math.max(1,Math.round(len/1.4));for(let k=0;k<=n;k++){const x=a[0]+(b[0]-a[0])*k/n,z=a[2]+(b[2]-a[2])*k/n;beam([x,a[1],z],[x,a[1]+h,z],.04,m,par)}beam([a[0],a[1]+h,a[2]],[b[0],b[1]+h,b[2]],.045,m,par);beam([a[0],a[1]+h*.5,a[2]],[b[0],b[1]+h*.5,b[2]],.035,m,par)}};
+ const rectRail=(x0,z0,x1,z1,y,par)=>railing([[x0,y,z0],[x1,y,z0],[x1,y,z1],[x0,y,z1],[x0,y,z0]],1.05,par);
+ const stairs=(x,y,z,h,dx,par)=>{const n=Math.round(h/.25);for(let i=0;i<n;i++)box(.9,.06,.28,GRT,par,x+dx*i/n,y+i*h/n,z);sbeam([x,y,z-.5],[x+dx,y+h,z-.5],.1,YEL,par);sbeam([x,y,z+.5],[x+dx,y+h,z+.5],.1,YEL,par);beam([x,y+1,z+.5],[x+dx,y+h+1,z+.5],.04,YEL,par)};
+ const frustum=(rt,rb,h,m,par,x,y,z,seg=4)=>{const me=cyl(rt,rb,h,m,par,x,y,z,seg);if(seg===4)me.rotation.y=Math.PI/4;return me};
+ const tire=(par,x,y,z,r=.75,w=.6,rim=YEL)=>{const g=G(par,x,y,z);const t=new T.Mesh(new T.TorusGeometry(r*.72,r*.3,10,22),RUB);g.add(t);t.castShadow=true;t.scale.z=w/(r*.55);const rm=new T.Mesh(new T.CylinderGeometry(r*.48,r*.48,w*.8,16),rim);rm.rotation.x=Math.PI/2;g.add(rm);return g};
+ const extr=(pts,depth,m,par,bevel=.08)=>{const sh=new T.Shape();sh.moveTo(pts[0][0],pts[0][1]);pts.slice(1).forEach(p=>sh.lineTo(p[0],p[1]));sh.closePath();const geo=new T.ExtrudeGeometry(sh,{depth,bevelEnabled:true,bevelSize:bevel,bevelThickness:bevel,bevelSegments:3,curveSegments:8});geo.translate(0,0,-depth/2);const me=new T.Mesh(geo,m);me.castShadow=me.receiveShadow=true;(par||scene).add(me);return me};
+ const stadium=(len,h,depth,m,par)=>{const r=h/2,sh=new T.Shape();sh.moveTo(-len/2+r,-r);sh.lineTo(len/2-r,-r);sh.absarc(len/2-r,0,r,-Math.PI/2,Math.PI/2,false);sh.lineTo(-len/2+r,r);sh.absarc(-len/2+r,0,r,Math.PI/2,Math.PI*1.5,false);const geo=new T.ExtrudeGeometry(sh,{depth,bevelEnabled:true,bevelSize:.04,bevelThickness:.04,bevelSegments:2,curveSegments:12});geo.translate(0,0,-depth/2);const me=new T.Mesh(geo,m);me.castShadow=true;(par||scene).add(me);return me};
+
+ /* labels */
+ function label(){const c=document.createElement('canvas');c.width=256;c.height=128;const tx=new T.CanvasTexture(c);tx.encoding=T.sRGBEncoding;const sp=new T.Sprite(new T.SpriteMaterial({map:tx,depthTest:false,transparent:true,toneMapped:false}));sp.renderOrder=10;sp.userData={c,tx,key:'',w:256};scene.add(sp);return sp}
+ function setLabel(sp,text,bg,fg='#fff',h=2.6){const k=text+bg+fg;if(sp.userData.key!==k){const {c,tx}=sp.userData;let g=c.getContext('2d');g.font='800 54px "Plus Jakarta Sans",sans-serif';const w=Math.ceil(g.measureText(text).width+60);c.width=w;c.height=128;g=c.getContext('2d');g.font='800 54px "Plus Jakarta Sans",sans-serif';g.fillStyle=bg;g.beginPath();g.roundRect(2,10,w-4,108,28);g.fill();g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';g.fillText(text,w/2,66);tx.needsUpdate=true;sp.userData.key=k;sp.userData.w=w}sp.scale.set(h*sp.userData.w/128,h,1);sp.visible=true}
+
+ const trunkM=M('#6b4f36',{roughness:1}),leafM=UM('#3f7d3a',{roughness:.9}),leafM2=UM('#4f8f45',{roughness:.9});
+ const tree=(x,z,s)=>{const g=G(null,x,0,z);cyl(.3*s,.45*s,2.6*s,trunkM,g,0,1.3*s,0,8);const lm=R()>.5?leafM:leafM2;for(let i=0;i<3;i++)add(new T.Mesh(new T.ConeGeometry((2.6-i*.6)*s,(3.4-i*.4)*s,9),lm),g,0,(3.2+i*1.6)*s,0)};
+
+ // extra textures
+ TX.sand=CT(256,256,(g,w,h)=>{g.fillStyle='#d9c08a';g.fillRect(0,0,w,h);for(let i=0;i<9000;i++){const v=R();g.fillStyle=v<.4?'#c9ae76':v<.7?'#e6d1a0':'#b89b62';g.fillRect(R()*w,R()*h,1+R()*1.5,1+R()*1.5)}},1);
+ // ground with trench
+ TX.soil.repeat.set(8,2);const soilM=new T.MeshStandardMaterial({map:TX.soil,roughness:1});
+ TX.grass.repeat.set(60,40);const gm=new T.MeshStandardMaterial({map:TX.grass,roughness:.95});gm.color.setRGB(.62,.7,.55);
+ const LEN=34,WD=12,DEP=7.2;
+ const gl=new T.Mesh(new T.PlaneGeometry(400,300),gm);gl.rotation.x=-Math.PI/2;gl.position.set(0,0,-150-WD/2);gl.receiveShadow=true;scene.add(gl);
+ for(const sx of[-1,1]){const g2=new T.Mesh(new T.PlaneGeometry(180,WD+1),gm);g2.rotation.x=-Math.PI/2;g2.position.set(sx*(90+LEN/2+1),0,0);g2.receiveShadow=true;scene.add(g2);
+  const w2=new T.Mesh(new T.PlaneGeometry(180,DEP),soilM);w2.position.set(sx*(90+LEN/2+1),-DEP/2,WD/2+.5);w2.receiveShadow=true;scene.add(w2)}
+ const pit=new T.Mesh(new T.PlaneGeometry(400,220),new T.MeshStandardMaterial({map:TX.soil.clone(),roughness:1}));pit.material.map.needsUpdate=true;pit.material.map.wrapS=pit.material.map.wrapT=T.RepeatWrapping;pit.material.map.repeat.set(60,30);pit.rotation.x=-Math.PI/2;pit.position.set(0,-DEP,WD/2+110);pit.receiveShadow=true;scene.add(pit);
+ // trench walls (soil)
+ const wall=(w,h,d,x,y,z)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,d),soilM);m.position.set(x,y,z);m.receiveShadow=true;scene.add(m);return m};
+ wall(LEN+2,DEP,1,0,-DEP/2,-WD/2-.5);wall(1,DEP,WD+1,-LEN/2-.5,-DEP/2,0);wall(1,DEP,WD+1,LEN/2+.5,-DEP/2,0);
+ const hillM=M('#6c9a58',{roughness:1});for(let i=0;i<10;i++){const h=new T.Mesh(new T.SphereGeometry(1,28,14),hillM);h.scale.set(40+R()*40,12+R()*18,26);h.position.set(-140+i*32,-4,-90-R()*30);scene.add(h)}
+ for(let i=0;i<30;i++)tree(-60+i*4.2+R()*3,-14-R()*24,.7+R()*.6);
+ // layer meshes
+ const SPEC={poy:{h:2.4,tex:TX.soil,rep:6},himoya:{h:1.2,tex:TX.sand,rep:6},quyi:{h:1.2,tex:TX.sandg,rep:6},yuqori:{h:1.1,tex:TX.gravel,rep:5},emul:{h:.12,tex:TX.asph,rep:6,col:'#3a2a1c'},bogl:{h:.7,tex:TX.binder,rep:5},ustki:{h:.5,tex:TX.asph,rep:6}};
+ const ORDER=['poy','himoya','quyi','yuqori','emul','bogl','ustki'];
+ const meshes={};let y0=-DEP;const base={};
+ ORDER.forEach(k=>{const sp=SPEC[k];const t=sp.tex.clone();t.needsUpdate=true;t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(sp.rep,sp.rep*.5);const m=new T.Mesh(new T.BoxGeometry(LEN,sp.h,WD),new T.MeshStandardMaterial({map:t,roughness:k==='emul'?.45:.9,metalness:0}));if(sp.col)m.material.color.set(sp.col).convertSRGBToLinear();if(k==='himoya')m.material.color.setRGB(.82,.8,.74);m.receiveShadow=m.castShadow=true;m.visible=false;scene.add(m);base[k]=y0;m.position.set(0,y0+sp.h/2,0);meshes[k]=m;y0+=sp.h});
+ const topY=y0;
+ const ghost=new T.Mesh(new T.BoxGeometry(LEN,1,WD),new T.MeshStandardMaterial({color:'#ff4d4d',transparent:true,opacity:.55}));ghost.visible=false;scene.add(ghost);
+ const crackM=M('#0b0b0c');const cracks=[];for(let i=0;i<14;i++){const c=new T.Mesh(new T.BoxGeometry(2+R()*3,.06,.18),crackM);c.rotation.y=R()*2-1;c.visible=false;scene.add(c);cracks.push(c)}
+ // outline (green/red line like the video)
+ const olG=new T.BufferGeometry();const ol=new T.Line(olG,new T.LineBasicMaterial({color:'#2fd39a',linewidth:2}));scene.add(ol);
+ const olM=ol.material;
+ function setOutline(y,h){const x0=-LEN/2,x1=LEN/2,z=WD/2+.02;olG.setFromPoints([new T.Vector3(x0,y,z),new T.Vector3(x1,y,z),new T.Vector3(x1,y+h,z),new T.Vector3(x0,y+h,z),new T.Vector3(x0,y,z)])}
+ const glowM=new T.MeshBasicMaterial({color:'#2fd39a',transparent:true,opacity:.0,toneMapped:false,depthWrite:false});const glow=new T.Mesh(new T.PlaneGeometry(LEN,1),glowM);glow.position.z=WD/2+.03;scene.add(glow);
+ // labels for layers
+ const lbl={};ORDER.forEach(k=>lbl[k]=label());
+ /* ---------- VEHICLES ---------- */
+ function truck(col){const g=G();const ch=box(8.4,.45,1.2,DRK,g,0,1.05,0);
+  const cab=G(g,3.1,0,0);extr([[0,0],[2.2,0],[2.3,1.6],[2.1,2.5],[0,2.6]],2.4,M(col,{metalness:.3,roughness:.35}),cab).position.set(-1.1,1.2,0);box(.08,1,2.1,GLS,cab,1.17,3.05,0);box(1.5,.9,.06,GLS,cab,.2,3.1,1.24);box(1.5,.9,.06,GLS,cab,.2,3.1,-1.24);box(.15,.8,1.8,DRK,cab,1.24,1.9,0);box(.1,.25,2.42,M('#1d4fae'),cab,.4,2,0);
+  const bed=G(g,-4.2,1.3,0);box(5.8,.15,2.5,GRY,bed,2.9,.1,0);box(5.8,1.4,.12,GRY,bed,2.9,.8,1.2);box(5.8,1.4,.12,GRY,bed,2.9,.8,-1.2);box(.12,1.6,2.5,GRY,bed,5.75,.9,0);for(let i=0;i<5;i++){box(.12,1.4,.08,DRK,bed,.6+i*1.1,.8,1.27);box(.12,1.4,.08,DRK,bed,.6+i*1.1,.8,-1.27)}
+  const load=box(5.4,.9,2.2,UM('#1c1c22',{roughness:.6}),bed,2.9,1.4,0);const tarp=box(5.9,.12,2.6,M('#2f6b3a',{roughness:.9}),bed,2.9,1.95,0);
+  for(const x of[3,-1.8,-3.2])for(const z of[1.05,-1.05])tire(g,x,.55,z,.55,.45,GRY);g.userData={bed,load,tarp};return g}
+ const trucks=[...Array(10)].map(()=>truck('#f2f4f7'));
+ const tLbl=[label(),label(),label()];
+ // paver (green body, yellow canopy, tracks, screed)
+ function paverM(){const g=G();const GR=M('#1f9a68',{metalness:.35,roughness:.35});
+  for(const z of[-1.15,1.15]){stadium(3.6,.9,.55,RUB,g).position.set(.2,.5,z);for(const x of[-1,0,1]){const w=cyl(.3,.3,.6,GRY,g,.2+x,.5,z,12);w.rotation.x=Math.PI/2}}
+  box(4.6,.5,2.4,GRY,g,0,1.2,0);
+  // hopper
+  box(1.8,.2,2.6,GRY,g,2.6,1.1,0);for(const s of[-1,1]){const w=box(1.8,1,.12,GR,g,2.6,1.75,s*1.35);w.rotation.x=-s*.35}box(.15,.9,2.6,GR,g,3.5,1.5,0);for(const s of[-1,1]){const r=cyl(.18,.18,.5,DRK,g,3.6,.7,s*.8,12);r.rotation.x=Math.PI/2}
+  // hood
+  extr([[0,0],[2.6,0],[2.6,.8],[2.2,1.25],[.2,1.3],[0,1]],2.4,GR,g).position.set(-.5,1.45,0);for(let i=0;i<5;i++)box(.05,.6,.02,DRK,g,.9+i*.2,2.2,1.23);
+  // operator platform
+  box(2,.12,2.8,GRT,g,-1.6,2.1,0);for(const z of[-.6,.6]){box(.6,.7,.55,DRK,g,-1.7,2.55,z);box(.15,.8,.55,DRK,g,-2,2.95,z)}box(.5,.9,.6,GRY,g,-.8,2.6,0);
+  for(const x of[-2.5,-.4])for(const z of[-1.3,1.3])beam([x,2.1,z],[x,4.2,z],.05,DRK,g);extr([[-2.9,0],[0,0],[0,.12],[-2.9,.12]],2.9,M('#f4c21d',{metalness:.2,roughness:.4}),g,.06).position.set(.1,4.2,0);
+  railing([[-2.6,2.1,1.4],[-2.6,2.1,-1.4]],1,g,GRY);
+  // screed
+  const scr=G(g,-2.9,0,0);box(.9,.6,1,GRY,scr,0,.75,0);box(.5,.9,.1,GRY,scr,-.2,.9,.5);box(.6,.5,1,DRK,scr,.45,.45,0);g.userData={scr};return g}
+ const paver=paverM(),paver2=paverM();
+ // rollers
+ function roller(type){const g=G();
+  if(type==='stc'){// single drum (image style): yellow frame + black drum + big tyres + cab
+   const fr=G(g,1.9,0,0);const drm=cyl(.85,.85,2.1,M('#2b2b2e',{metalness:.5,roughness:.4}),fr,0,.85,0,28);drm.rotation.x=Math.PI/2;for(const s of[-1,1])extr([[-1.1,0],[1.1,0],[1.1,1.3],[.6,1.9],[-1.1,1.9]],.18,YEL,fr).position.set(0,.4,s*1.15);box(2.4,.45,2.5,YEL,fr,0,2.2,0);
+   box(.5,.6,.8,DRK,g,.6,1.4,0);extr([[0,0],[2.6,0],[2.6,1.1],[2.2,1.5],[0,1.5]],2,YEL,g).position.set(-2.8,1.05,0);for(const z of[-1.05,1.05])tire(g,-1.6,.85,z,.85,.7);
+   for(const x of[-1.7,-.1])for(const z of[-.85,.85])beam([x,2.5,z],[x,4.3,z],.05,DRK,g);box(1.7,1.6,1.6,GLS,g,-.9,3.35,0);box(2.1,.15,1.9,DRK,g,-.9,4.35,0);return g}
+  if(type==='tan'){for(const x of[-1.6,1.6]){const d=cyl(.65,.65,1.7,M('#5d636e',{metalness:.6,roughness:.3}),g,x,.65,0,24);d.rotation.x=Math.PI/2;box(1.6,.5,1.9,YEL,g,x,1.55,0)}
+   extr([[-1,0],[1,0],[.9,.9],[-.9,.9]],1.6,YEL,g).position.set(0,1.1,0);box(.8,.6,.8,DRK,g,0,2.3,0);for(const x of[-.7,.7])for(const z of[-.7,.7])beam([x,2,z],[x,3.6,z],.04,DRK,g);box(1.8,.12,1.8,YEL,g,0,3.6,0);return g}
+  // pneumatic
+  for(const x of[-1.5,1.5])for(const z of[-.75,-.25,.25,.75])tire(g,x,.55,z,.55,.32,GRY);extr([[-2.1,0],[2.1,0],[2,1],[-2,1]],1.9,M('#2f7fe0',{metalness:.3,roughness:.4}),g).position.set(0,1,0);
+  for(const x of[-.6,.6])for(const z of[-.7,.7])beam([x,2,z],[x,3.4,z],.04,DRK,g);box(1.6,.12,1.8,M('#f4b400'),g,0,3.4,0);box(.7,.6,.7,DRK,g,0,2.3,0);return g}
+ const rollers={tan:[0,1,2].map(()=>roller('tan')),pn:[0,1].map(()=>roller('pn')),stc:[0,1].map(()=>roller('stc'))};
+ const grader=G();box(8,.5,1,YEL,grader,0,1.9,0);extr([[0,0],[2,0],[2,1.4],[0,1.4]],2,YEL,grader).position.set(-3.6,1.3,0);box(1.6,1.6,1.8,GLS,grader,-1.6,3.1,0);box(1.9,.12,2,DRK,grader,-1.6,3.95,0);const blade=box(.15,.8,3.4,GRY,grader,.6,.8,0);blade.rotation.y=.35;
+ for(const x of[3.4,-2.6,-3.8])for(const z of[-1,1])tire(grader,x,.7,z,.7,.5);
+ const sroll=roller('stc');
+ const spray=truck('#f2f4f7');spray.userData.bed.visible=false;const stank=cyl(1.1,1.1,5,M('#e07a2a',{metalness:.4,roughness:.35}),spray,-1.5,2.6,0,24);stank.rotation.z=Math.PI/2;box(.15,.15,3.2,DRK,spray,-4.3,.8,0);
+
+ trucks.forEach(t=>t.visible=false);paver2.visible=false;
+ const gradr=grader,rollr=sroll,spr=spray,pav=paver;pav.userData.scr.scale.z=WD;
+ [gradr,rollr,spr,pav].forEach(m=>m.visible=false);Object.values(rollers).flat().forEach(r=>r.visible=false);
+ const r2=rollers.tan[0];
+ const cars=[0,1].map(i=>{const g=G();const mm=M(i?'#2f6fe0':'#d63a3a',{metalness:.6,roughness:.25});extr([[-2,0],[2,0],[2.1,.6],[1.2,.75],[.6,1.35],[-1.3,1.35],[-2,.8]],1.75,mm,g,.12).position.set(0,.45,0);box(1.7,.5,1.72,GLS,g,-.3,1.5,0);for(const x of[1.3,-1.3])for(const z of[.85,-.85])tire(g,x,.4,z,.4,.25,GRY);g.visible=false;return g});
+ const dashes=[];for(let x=-LEN/2+2;x<LEN/2-2;x+=6){const d=box(3,.02,.22,M('#f4f4f4',{emissive:'#ffffff',emissiveIntensity:.08}),scene,x,topY+.01,0);d.visible=false;dashes.push(d)}
+ const steam=[];for(let i=0;i<10;i++){const m=new T.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:.2,roughness:1,depthWrite:false});const sp=new T.Mesh(new T.SphereGeometry(1,10,8),m);sp.visible=false;scene.add(sp);steam.push(sp)}
+ // camera
+ let yaw=0,zoom=1,drag=null;
+ cv.addEventListener('pointerdown',e=>{drag={x:e.clientX,yaw};cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'});
+ cv.addEventListener('pointermove',e=>{if(drag)yaw=drag.yaw-(e.clientX-drag.x)*.006});
+ cv.addEventListener('pointerup',()=>{drag=null;cv.style.cursor='grab'});
+ cv.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(.5,Math.min(2,zoom*(1+Math.sign(e.deltaY)*.1)))},{passive:false});
+ const camPos=new T.Vector3(-20,14,36),camTgt=new T.Vector3(0,-3,0),Y=new T.Vector3(0,1,0),tA=new T.Vector3(),tB=new T.Vector3();
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}size();addEventListener('resize',size);
+ function frame(t){
+  const sec=t/1000,at=(t-anim.t0)/1000;
+  // visible layers
+  ORDER.forEach(k=>{const m=meshes[k];const on=built.includes(k);m.visible=on;m.scale.set(1,1,1);m.position.y=base[k]+SPEC[k].h/2;lbl[k].visible=false});
+  // building animation for the newly added layer
+  let mach=null,mx=0;
+  if(anim.kind==='build'&&anim.layer){const k=anim.layer,d=RM?0:Math.min(1,at/4.5);const m=meshes[k];m.scale.x=Math.max(.01,d);m.position.x=-LEN/2+LEN*d/2;mx=-LEN/2+LEN*d;mach=anim.m;if(d>=1&&at>4.5)mach=at<8?'roll':null}
+  else{meshes[ORDER[ORDER.length-1]];}
+  // ghost (wrong)
+  ghost.visible=false;cracks.forEach(c=>c.visible=false);
+  const curTop=built.reduce((y,k)=>Math.max(y,base[k]+SPEC[k].h),-DEP);
+  if(anim.kind==='wrong'&&state==='wrong'){const k=anim.layer;const h=SPEC[k].h;ghost.visible=true;const d=Math.min(1,at/1.2);ghost.scale.set(1,Math.max(.05,h),1);ghost.position.set(0,curTop+h/2+ (1-d)*4,0);ghost.material.color.set('#ff4d4d').convertSRGBToLinear();
+   if(at>1.2){const sh=Math.sin(at*40)*.06*Math.max(0,1-(at-1.2)/2);ghost.position.x=sh;cracks.forEach((c,i)=>{c.visible=true;c.position.set(-LEN/2+2+i*2.3,curTop+h+.04,((i*7)%5-2)*1.8)});ghost.position.y-=Math.min(.5,(at-1.2)*.3)}}
+  // outline over slot
+  const nextK=state==='done'?null:Q[qi].k;const slotY=curTop,slotH=anim.kind==='build'&&state==='right'?SPEC[anim.layer].h:(nextK?SPEC[nextK].h:0);
+  if(state==='done'){ol.visible=false;glowM.opacity=0}else{ol.visible=true;const okc=state==='wrong'?'#ff4d4d':'#2fd39a';olM.color.set(okc);const ys=state==='right'?base[anim.layer]:slotY;setOutline(ys,Math.max(.12,state==='right'?SPEC[anim.layer].h:slotH));glow.position.y=ys+(state==='right'?SPEC[anim.layer].h:slotH)/2;glow.scale.y=Math.max(.12,state==='right'?SPEC[anim.layer].h:slotH);glowM.color.set(okc);glowM.opacity=.12+.1*Math.sin(sec*4)}
+  // machines
+  [gradr,rollr,spr,pav,r2].forEach(m=>m.visible=false);steam.forEach(s=>s.visible=false);
+  const surf=y=>y;
+  if(mach){const yTop=base[anim.layer]+SPEC[anim.layer].h;
+   if(mach==='grader'){gradr.visible=true;gradr.position.set(mx+3,yTop-.3,0);rollr.visible=true;rollr.position.set(Math.max(-LEN/2+2,mx-8+Math.sin(sec*1.6)*2),yTop-.3,0)}
+   if(mach==='spray'){spr.visible=true;spr.position.set(mx+4.5,base.yuqori+SPEC.yuqori.h-.4,0)}
+   if(mach==='paver'){pav.visible=true;pav.position.set(mx+1.2,yTop-.45,0);r2.visible=true;r2.position.set(Math.max(-LEN/2+2,mx-9+Math.sin(sec*1.3)*2.5),yTop-.25,1.5);steam.forEach((m,i)=>{m.visible=true;const q=((sec/2.5)+i/10)%1;m.position.set(mx-3-(i%4)*3+q,yTop+q*2.5,((i*7)%5-2)*1.6);const r=.3+q;m.scale.set(r,r,r);m.material.opacity=.18*(1-q)})}
+   if(mach==='roll'){const k=anim.layer;const rm=(k==='bogl'||k==='ustki')?r2:rollr;if(k!=='emul'){rm.visible=true;rm.position.set(Math.sin(sec*.8)*(LEN/2-4),yTop-(rm===r2?.25:.3),k==='bogl'||k==='ustki'?1.5:0)}}}
+  // done: cars + markings + labels
+  const fin=state==='done';dashes.forEach(d=>d.visible=fin);cars.forEach((c,i)=>{c.visible=fin;const dir=i?1:-1;const x=((sec*5+i*17)%(LEN+10))-LEN/2-5;c.position.set(dir>0?x:-x,topY,dir*2.6);c.rotation.y=dir>0?0:Math.PI});
+  if(fin||state==='ask'||state==='right'||state==='wrong'){let i=0;ORDER.forEach(k=>{if(!built.includes(k))return;const yy=base[k]+SPEC[k].h/2;setLabel(lbl[k],LAY[k].n,'rgba(7,13,26,.88)','#fff',1);lbl[k].position.set(-9+lbl[k].scale.x/2,yy+(k==='emul'?.35:0),WD/2+.8);i++})}
+  // camera
+  const tgy=Math.max(-4.5,curTop-2.6);let off=[6,8.5,33];if(mach&&!fin)off=[5,8,27];
+  tA.set(...off).applyAxisAngle(Y,yaw+(fin&&!RM?Math.sin(sec/6)*.5:0)).multiplyScalar(zoom);tB.set(fin?-4:(mach?mx-4:-6),tgy,WD/2-1);
+  const kk=RM?1:.05;camTgt.lerp(tB,kk);camPos.lerp(tB.clone().add(tA),kk);camera.position.copy(camPos);camera.lookAt(camTgt);
+  renderer.render(scene,camera);
+ }
+ const lp=t=>{frame(t);requestAnimationFrame(lp)};requestAnimationFrame(lp);
+}
+render();
+if(window.THREE){try{init3D()}catch(e){console.error(e);$('hud').innerHTML='<span>3D yuklanmadi — savollar ishlaydi</span>'}}else $('hud').innerHTML='<span>3D yuklanmadi — savollar ishlaydi</span>';
+}
+</script>
+</body>
+</html>

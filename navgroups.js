@@ -38,7 +38,7 @@ nav.main .ng-menu a.on{background:var(--surface2)}
   {const th=document.createElement("a");th.href="#catalog";th.dataset.cat="thesis";th.dataset.i="nav_thesis";const m=lib.querySelector(".ng-menu"),c=m.querySelector('a[data-nav="catalog"]');m.insertBefore(th,c?c.nextSibling:null)}
   const norm=group("norm","ng_norm",[["norms","nav_norms2"],["changes","nav_chg"],["harmon","nav_hm"],["glossary","nav_gl"]]);
   const sec=group("sec","ng_sec",[["projects","nav_prj"],["tenders","nav_tnd"],["tech","nav_tech"],["labs","nav_labs"],["opendata","nav_od"]]);
-  const edu=group("edu","ng_edu",[["lectures","nav_lec"],["quiz","qz_h"]]);
+  const edu=group("edu","ng_edu",[["lectures","nav_lec"],["quiz","qz_h"],["simulyator","nav_sim"]]);
   const com=group("com","ng_com",[["experts"],["qa"],["upload"]]);
   const rest=[...nav.children].filter(x=>x.tagName==="A"&&x!==home&&x!==news&&x!==adm&&x!==admE&&!x.closest(".ng"));
   [home,lib,norm,sec,edu,news,com,...rest,adm,admE].forEach(x=>{if(x)nav.appendChild(x)});
