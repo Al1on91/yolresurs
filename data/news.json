@@ -7368,5 +7368,445 @@
     "s": "In Leningrad Oblast, speed restrictions will be introduced on Thursday from 08:00 until 17:00–20:00 on the R-21 \"Kola\", M-10, A-120, A-114, A-181 and other federal roads. The restrictions are related to road cleaning, repair and sign installation works."
    }
   }
+ },
+ {
+  "id": "d20261210-22",
+  "scope": "local",
+  "cat": "winter",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "A373 yo‘lining Qamchiq qismida (142–158-km) qor yog‘ishi sabab haydovchilarga ogohlantirish berildi",
+  "summary": "Toshkent–Ohangaron–Angren–Qo‘qon–Shahrixon–Andijon (A373) yo‘lining 142–158-km oralig‘ida qor yog‘moqda, havo harorati +1°C, shamol 3–5 m/s. Qamchiq yo‘l xizmati haydovchilarga tezlikni oshirmaslik, masofa saqlash, quvib o‘tishda ehtiyot bo‘lish va chiroqlarni yoqib yurishni tavsiya qildi.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90488",
+  "createdAt": 1796907487697,
+  "tr": {
+   "ru": {
+    "t": "На участке Камчик дороги A373 (142–158 км) из-за снегопада водителям сделано предупреждение",
+    "s": "На 142–158 км дороги Ташкент–Ахангаран–Ангрен–Коканд–Шахрихан–Андижан (A373) идёт снег, температура воздуха +1°C, ветер 3–5 м/с. Дорожная служба Камчика рекомендует водителям не превышать скорость, соблюдать дистанцию, осторожно обгонять и ездить с включёнными фарами."
+   },
+   "en": {
+    "t": "Snow warning issued for drivers on the Kamchik section of the A373 (km 142–158)",
+    "s": "Snow is falling on km 142–158 of the Tashkent–Akhangaran–Angren–Kokand–Shakhrikhan–Andijan road (A373), with an air temperature of +1°C and wind of 3–5 m/s. The Kamchik road service advised drivers not to speed, to keep their distance, to overtake carefully and to drive with headlights on."
+   }
+  }
+ },
+ {
+  "id": "d20261210-23",
+  "scope": "local",
+  "cat": "winter",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "Sirdaryoda D047 yo‘lining 83–97-km qismida qum-tuz sepilib, qor tozalanmoqda",
+  "summary": "Oqoltin tuman yo‘llardan foydalanish korxonasi davlat ahamiyatidagi D047 yo‘lining 83–97-km oralig‘ida qishki saqlash ishlarini olib bormoqda. Qatnov qismi ish holatida saqlanishi uchun qum-tuz aralashmasi sepilib, qor tozalanmoqda.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90490",
+  "createdAt": 1796907487696,
+  "tr": {
+   "ru": {
+    "t": "В Сырдарье на 83–97 км дороги D047 рассыпается песчано-солевая смесь и убирается снег",
+    "s": "Предприятие по эксплуатации дорог Акалтынского района ведёт зимнее содержание на 83–97 км дороги государственного значения D047. Для поддержания проезжей части в рабочем состоянии рассыпается песчано-солевая смесь и убирается снег."
+   },
+   "en": {
+    "t": "Sand-salt spreading and snow clearing on km 83–97 of road D047 in Syrdarya",
+    "s": "The Akaltyn district road maintenance enterprise is carrying out winter maintenance on km 83–97 of the state road D047. Sand-salt mix is being spread and snow cleared to keep the carriageway serviceable."
+   }
+  }
+ },
+ {
+  "id": "d20261210-24",
+  "scope": "local",
+  "cat": "lab",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "Farg‘ona filiali laboratoriyasi O‘zbekiston tumanida yotqizilgan asfaltbeton qoplamadan kern namunalari oldi",
+  "summary": "Markaziy sinov laboratoriyasining Farg‘ona filiali O‘zbekiston tumanidagi Qayquobod, Katta Qaynar va Ziyo Nursux mahallalarida pudratchilar yotqizgan issiq mayda donali g‘ovakli asfaltbeton qoplamadan kern namunalari oldi. Namunalar sifat ko‘rsatkichlari va talablarga muvofiqligi bo‘yicha sinovdan o‘tkazilmoqda.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90493",
+  "createdAt": 1796907487695,
+  "tr": {
+   "ru": {
+    "t": "Ферганский филиал лаборатории отобрал керны из асфальтобетона, уложенного в Узбекистанском районе",
+    "s": "Ферганский филиал Центральной испытательной лаборатории отобрал керны из горячего мелкозернистого пористого асфальтобетона, уложенного подрядчиками в махаллях Кайкубод, Катта Кайнар и Зиё Нурсух Узбекистанского района. Образцы испытываются на соответствие показателям качества и требованиям."
+   },
+   "en": {
+    "t": "Fergana lab branch takes cores from asphalt laid in Uzbekistan district",
+    "s": "The Fergana branch of the Central Testing Laboratory took core samples of hot fine-grained porous asphalt concrete laid by contractors in the Kaykubod, Katta Kaynar and Ziyo Nursukh mahallas of Uzbekistan district. The samples are being tested for compliance with quality indicators and requirements."
+   }
+  }
+ },
+ {
+  "id": "d20261210-25",
+  "scope": "local",
+  "cat": "winter",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "Jizzaxda D048, D054 va 25V013 yo‘llarida qishki saqlash ishlari olib borilib, “Sirpanchiq yo‘l” belgilari o‘rnatilmoqda",
+  "summary": "Jizzax viloyati hududidan o‘tuvchi D048, D054 va 25V013 yo‘llarida harakat xavfsizligini ta’minlash uchun qishki saqlash ishlari bajarilmoqda. Shu bilan birga yo‘llarga 1.15 “Sirpanchiq yo‘l” ogohlantiruvchi belgilari o‘rnatilmoqda.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90497",
+  "createdAt": 1796907487694,
+  "tr": {
+   "ru": {
+    "t": "В Джизаке на дорогах D048, D054 и 25V013 ведётся зимнее содержание и устанавливаются знаки «Скользкая дорога»",
+    "s": "На дорогах D048, D054 и 25V013, проходящих по Джизакской области, для обеспечения безопасности движения ведутся работы по зимнему содержанию. Одновременно устанавливаются предупреждающие знаки 1.15 «Скользкая дорога»."
+   },
+   "en": {
+    "t": "Winter maintenance and 'Slippery road' signs on roads D048, D054 and 25V013 in Jizzakh",
+    "s": "Winter maintenance is under way on roads D048, D054 and 25V013 in Jizzakh region to keep traffic safe. Warning signs 1.15 'Slippery road' are also being installed."
+   }
+  }
+ },
+ {
+  "id": "d20261210-26",
+  "scope": "local",
+  "cat": "safety",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "A380 xalqaro yo‘lining 814–815-km qismida yangi yo‘nalish ko‘rsatkich belgilari o‘rnatildi",
+  "summary": "G‘uzor–Buxoro–Nukus–Beynov (A380) xalqaro avtomobil yo‘lining 814–815-km oralig‘ida yangi yo‘nalish ko‘rsatkich (axborot) belgilari o‘rnatildi. Ishlar haydovchilarni to‘g‘ri yo‘naltirish va harakat xavfsizligini oshirishga qaratilgan.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90509",
+  "createdAt": 1796907487693,
+  "tr": {
+   "ru": {
+    "t": "На 814–815 км международной дороги A380 установлены новые указатели направлений",
+    "s": "На 814–815 км международной автодороги Гузар–Бухара–Нукус–Бейнеу (A380) установлены новые информационные знаки-указатели направлений. Работы направлены на правильную ориентацию водителей и повышение безопасности движения."
+   },
+   "en": {
+    "t": "New direction signs installed at km 814–815 of the A380 international road",
+    "s": "New directional guide signs have been installed at km 814–815 of the Guzar–Bukhara–Nukus–Beyneu (A380) international road. The work aims to guide drivers correctly and improve traffic safety."
+   }
+  }
+ },
+ {
+  "id": "d20261210-27",
+  "scope": "local",
+  "cat": "projects",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "Yangi Namangan tumanida yo‘l bo‘ylariga “Yashil makon” doirasida daraxt ko‘chatlari ekildi",
+  "summary": "Namangan viloyatining Yangi Namangan tumanida tuman yo‘l korxonalari va “Namanganyo‘lko‘kalam” tashkiloti avtomobil yo‘llari bo‘ylariga daraxt ko‘chatlari ekdi. Ishlar “Yashil makon” umummilliy loyihasi doirasida bajarildi.",
+  "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
+  "url": "https://t.me/avtoyulqumita/90512",
+  "createdAt": 1796907487692,
+  "tr": {
+   "ru": {
+    "t": "В Янги-Наманганском районе вдоль дорог высажены деревья в рамках проекта «Яшил макон»",
+    "s": "В Янги-Наманганском районе Наманганской области районные дорожные предприятия и организация «Наманганйулкукалам» высадили саженцы деревьев вдоль автодорог. Работы проведены в рамках общенационального проекта «Яшил макон»."
+   },
+   "en": {
+    "t": "Trees planted along roads in Yangi Namangan district under the 'Green Space' project",
+    "s": "In Yangi Namangan district of Namangan region, district road enterprises and the Namanganyolkokalam organisation planted tree saplings along roads. The work was carried out under the national 'Yashil makon' (Green Space) project."
+   }
+  }
+ },
+ {
+  "id": "d20261210-28",
+  "scope": "local",
+  "cat": "winter",
+  "country": "O‘zbekiston",
+  "date": "2026-12-10",
+  "title": "O‘zgidromet: 11-dekabr kuni deyarli barcha tekislik hududlarida yo‘llarda yaxmalak kutilmoqda",
+  "summary": "O‘zgidromet ma’lumotiga ko‘ra, 11-dekabr kuni ko‘p hududlarda yomg‘ir qorga aylanadi, joylarda tuman va yo‘llarda yaxmalak bo‘ladi; Qoraqalpog‘iston va Xorazmda g‘arbiy shamol 13–18 m/s gacha kuchayishi mumkin. Haydovchilarga avtomagistrallarning sirpanchiq qismlarini hisobga olish tavsiya qilindi, Toshkent va Namangan tog‘larida qor ko‘chkisi xavfi saqlanmoqda.",
+  "source": "Tafs.uz",
+  "url": "https://tafs.uz/en/2026/12/10/uzhydromet-rain-snow-and-black-ice-expected-in-uzbekistan-on-december-11",
+  "createdAt": 1796907487691,
+  "tr": {
+   "ru": {
+    "t": "Узгидромет: 11 декабря почти во всех равнинных районах на дорогах ожидается гололедица",
+    "s": "По данным Узгидромета, 11 декабря во многих регионах дождь перейдёт в снег, местами туман и гололедица на дорогах; в Каракалпакстане и Хорезме западный ветер может усилиться до 13–18 м/с. Водителям рекомендовано учитывать скользкие участки автомагистралей, в горах Ташкентской и Наманганской областей сохраняется лавиноопасность."
+   },
+   "en": {
+    "t": "Uzhydromet: black ice expected on roads in almost all lowland regions on 11 December",
+    "s": "According to Uzhydromet, on 11 December rain will turn to snow in many regions, with fog and black ice on roads in places; westerly winds in Karakalpakstan and Khorezm may gust to 13–18 m/s. Drivers are advised to allow for slippery highway sections, and avalanche danger remains in the Tashkent and Namangan mountains."
+   }
+  }
+ },
+ {
+  "id": "d20261210-29",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Avstraliya",
+  "date": "2026-12-10",
+  "title": "Noosadagi Doonella ko‘li ko‘prigi 11-dekabrdan ikki tomonlama harakatga qayta ochiladi",
+  "summary": "Kvinslendning Noosa hududidagi Doonella Lake ko‘prigi 11-dekabr soat 7:00 dan ikki tomonlama harakat uchun ochiladi, biroq u hali qurilish maydoni hisoblanadi va 40 km/soat tezlik cheklovi saqlanadi. Yakuniy asfalt, yondashuvlar va to‘siqlar keyingi haftada yotqiziladi, 13–16-dekabr kunlari tungi yopilishlar rejalashtirilgan.",
+  "source": "Noosa Today",
+  "url": "https://noosatoday.com.au/news/10-12-2026/bridge-reopens/",
+  "createdAt": 1796907487690,
+  "tr": {
+   "ru": {
+    "t": "Мост через озеро Дунелла в Нусе с 11 декабря вновь открывается для двустороннего движения",
+    "s": "Мост Doonella Lake в Нусе (Квинсленд) открывается для двустороннего движения 11 декабря с 7:00, но остаётся стройплощадкой с ограничением скорости 40 км/ч. Финальный асфальт, подходы и ограждения уложат на следующей неделе, на 13–16 декабря запланированы ночные перекрытия."
+   },
+   "en": {
+    "t": "Doonella Lake Bridge in Noosa reopens to two-way traffic from 11 December",
+    "s": "Doonella Lake Bridge in Noosa, Queensland, reopens to two-way traffic from 7am on 11 December but remains a construction site with a 40 km/h limit. Final asphalt, approaches and guardrails follow next week, with night closures planned for 13–16 December."
+   }
+  }
+ },
+ {
+  "id": "d20261210-30",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Rossiya",
+  "date": "2026-12-10",
+  "title": "Boshqirdistonda Ay daryosi ustidagi 300 metrlik ko‘prik ta’mirdan so‘ng ochildi",
+  "summary": "Mechetli tumanidagi Kropachyovo–Mesyagutovo–Achit yo‘lida, Bolshoye Ustyikinskoye yaqinidagi Ay daryosi ko‘prigi (taxminan 300 pog. m) “Hayot uchun infratuzilma” milliy loyihasi doirasida ta’mirlandi. Ko‘prikda yangi gidroizolyatsiya, asfalt va to‘siqlar o‘rnatildi; yo‘ldan kuniga 3500 dan ortiq avtomobil o‘tadi.",
+  "source": "AiF Ufa",
+  "url": "https://ufa.aif.ru/auto/road/v-bashkirii-posle-remonta-otkryli-most-cherez-reku-ay",
+  "createdAt": 1796907487689,
+  "tr": {
+   "ru": {
+    "t": "В Башкирии после ремонта открыли 300-метровый мост через реку Ай",
+    "s": "Мост через реку Ай (около 300 пог. м) на дороге Кропачёво–Месягутово–Ачит у Большеустьикинского в Мечетлинском районе отремонтирован по нацпроекту «Инфраструктура для жизни». Обновлены гидроизоляция, асфальт и ограждения; по дороге проходит более 3500 машин в сутки."
+   },
+   "en": {
+    "t": "300 m bridge over the Ay River in Bashkortostan reopens after repair",
+    "s": "The roughly 300 m bridge over the Ay River on the Kropachevo–Mesyagutovo–Achit road near Bolsheustyikinskoye, Mechetlinsky district, was repaired under the 'Infrastructure for Life' national project. It received new waterproofing, asphalt and guardrails; the road carries over 3,500 vehicles a day."
+   }
+  }
+ },
+ {
+  "id": "d20261210-31",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Rossiya",
+  "date": "2026-12-10",
+  "title": "Penza viloyatida milliy loyiha doirasida oltita ko‘prik me’yoriy holatga keltirildi",
+  "summary": "2026-yilda Penza viloyatining Zemetchino, Maloserdobinsk, Bessonovka, Shemysheyka va Kameshkir tumanlarida oltita ko‘prik “Hayot uchun infratuzilma” milliy loyihasi bo‘yicha ta’mirlab foydalanishga topshirildi. Shulardan Vejnyanga daryosi ustidagi 59,8 m lik ko‘prikda oraliq qurilma, asfalt, yondashuvlar, panjaralar va suv qochirish tizimi yangilandi.",
+  "source": "RuNews24",
+  "url": "https://runews24.ru/penza/10/12/2026/shest-mostov-v-penzenskoj-oblasti-priveli-v-normativnoe-sostoyanie-po-naczproektu",
+  "createdAt": 1796907487688,
+  "tr": {
+   "ru": {
+    "t": "В Пензенской области по нацпроекту приведены в нормативное состояние шесть мостов",
+    "s": "В 2026 году в Земетчинском, Малосердобинском, Бессоновском, Шемышейском и Камешкирском районах Пензенской области по нацпроекту «Инфраструктура для жизни» отремонтированы и сданы шесть мостов. На 59,8-метровом мосту через реку Вежнянга обновлены пролётное строение, асфальт, подходы, перила и водоотвод."
+   },
+   "en": {
+    "t": "Six bridges in Penza region brought to standard condition under national project",
+    "s": "In 2026 six bridges in the Zemetchino, Maloserdobinsk, Bessonovka, Shemysheyka and Kameshkir districts of Penza region were repaired and commissioned under the 'Infrastructure for Life' project. On the 59.8 m bridge over the Vezhnyanga River the deck, asphalt, approaches, railings and drainage were renewed."
+   }
+  }
+ },
+ {
+  "id": "d20261210-32",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Turkiya",
+  "date": "2026-12-10",
+  "title": "Lüleburgazdagi tarixiy Sokollu Mehmet Pasha ko‘prigi valiylik roziligisiz yopilgach, yana avtomobillarga ochildi",
+  "summary": "Kırklareli viloyati Lüleburgaz tumanidagi 1569–1570-yillarda qurilgan tosh ko‘prik 8-dekabrda tuman yo‘l harakati komissiyasi qarori bilan transportga yopilgan, biroq valiylik bu qarorni tasdiqlamagani uchun ertasi kuni qayta ochildi. Ko‘prik uzunligi 92,60 m, eni 6,05 m, ravog‘ining oralig‘i 8,75 m.",
+  "source": "Habertürk",
+  "url": "https://www.haberturk.com/gundem/valilik-onaylamadi-tarihi-sokollu-mehmet-pasa-koprusu-yeniden-arac-trafigine-acildi-3933960",
+  "createdAt": 1796907487687,
+  "tr": {
+   "ru": {
+    "t": "Исторический мост Соколлу Мехмед-паши в Люлебургазе вновь открыт для машин после закрытия без согласия губернаторства",
+    "s": "Каменный мост 1569–1570 годов в Люлебургазе (провинция Кыркларели) 8 декабря был закрыт для транспорта решением районной комиссии по движению, но на следующий день вновь открыт, так как губернаторство решение не утвердило. Длина моста 92,60 м, ширина 6,05 м, пролёт арки 8,75 м."
+   },
+   "en": {
+    "t": "Historic Sokollu Mehmet Pasha Bridge in Lüleburgaz reopened to vehicles",
+    "s": "The 1569–1570 stone bridge in Lüleburgaz, Kırklareli, was closed to vehicles on 8 December by the district traffic commission but reopened the next day because the governorate had not approved the decision. The bridge is 92.60 m long and 6.05 m wide with an 8.75 m arch span."
+   }
+  }
+ },
+ {
+  "id": "d20261210-33",
+  "scope": "foreign",
+  "cat": "projects",
+  "country": "Turkiya",
+  "date": "2026-12-10",
+  "title": "KGM: 10-dekabr kuni Turkiyaning 10 ta yo‘nalishida ta’mir ishlari va yopilishlar",
+  "summary": "Turkiya Avtomobil yo‘llari bosh boshqarmasining 10-dekabr byulleteniga ko‘ra, Anadolu avtomagistralida İzmit Sharq–Adapazarı oralig‘ida tungi chiziq chizish ishlari, Aydın–Denizli magistralining 0–2 va 15–18-km qismlarida bir yo‘nalish yopilishi bor. Ankara halqa yo‘lida boshqariladigan portlatish ishlari sabab har 15 daqiqada to‘xtatishlar bo‘lmoqda, Malatya–Elazığ yo‘lidagi Handere-3 ko‘prigida nazoratli o‘tish joriy etilgan.",
+  "source": "Yeni Ankara (Anadolu Ajansı)",
+  "url": "https://www.yeniankara.com.tr/guncel/10-aralik-2026-kara-yollarinda-durum-kgm-yol-calismalari-ve-kapali-yollar-193336",
+  "createdAt": 1796907487686,
+  "tr": {
+   "ru": {
+    "t": "Генеральное управление дорог Турции: работы и перекрытия на 10 направлениях 10 декабря",
+    "s": "Согласно бюллетеню KGM на 10 декабря, на автомагистрали Анадолу между Измит-Восток и Адапазары ведётся ночная разметка, на магистрали Айдын–Денизли закрыто одно направление на 0–2 и 15–18 км. На кольцевой дороге Анкары из-за контролируемых взрывов движение останавливают каждые 15 минут, на мосту Хандере-3 трассы Малатья–Элязыг введён контролируемый проезд."
+   },
+   "en": {
+    "t": "Turkey's KGM: works and closures on 10 routes on 10 December",
+    "s": "According to KGM's 10 December bulletin, night lane-marking is under way on the Anatolian Motorway between İzmit East and Adapazarı, and one direction of the Aydın–Denizli motorway is closed at km 0–2 and 15–18. Controlled blasting on the Ankara Ring Motorway stops traffic every 15 minutes, and controlled passage applies on the Handere-3 Bridge on the Malatya–Elazığ road."
+   }
+  }
+ },
+ {
+  "id": "d20261210-34",
+  "scope": "foreign",
+  "cat": "projects",
+  "country": "Xitoy",
+  "date": "2026-12-10",
+  "title": "Guanchjouning to‘qqiz loyihasi, jumladan Mingzhu ko‘rfazi ko‘prigi, Lubang mukofotiga sazovor bo‘ldi",
+  "summary": "9-dekabr kuni Pekinda e’lon qilingan 2024–2026-yillar Xitoy qurilish sohasining Lubang mukofoti 300 g‘olibi orasida Guanchjouning 9 ta loyihasi bor. Ular qatorida ikki qavatli uch fermali po‘lat arkali Mingzhu ko‘rfazi ko‘prigi, Guanchjou kasb-hunar institutlari shaharchasining 33 km lik yo‘llari (4,487 mlrd yuan) va 11 353,99 m lik Xifu daryosi temir yo‘l ko‘prigi bor.",
+  "source": "21jingji (Guangzhou Daily)",
+  "url": "https://21jingji.com/article/20261210/herald/b385bd3adca302e484be910dc96f66b9.html",
+  "createdAt": 1796907487685,
+  "tr": {
+   "ru": {
+    "t": "Девять проектов Гуанчжоу, включая мост через залив Минчжу, получили премию Лубань",
+    "s": "Среди 300 лауреатов премии Лубань строительной отрасли Китая за 2024–2026 годы, объявленных 9 декабря в Пекине, девять проектов Гуанчжоу. В их числе двухъярусный трёхфермный стальной арочный мост через залив Минчжу, 33 км дорог городка профессиональных институтов (4,487 млрд юаней) и 11 353,99-метровый железнодорожный мост через реку Сифу."
+   },
+   "en": {
+    "t": "Nine Guangzhou projects, including the Mingzhu Bay Bridge, win the Luban Prize",
+    "s": "Nine Guangzhou projects are among the 300 winners of China's 2024–2026 Luban construction prize announced in Beijing on 9 December. They include the double-deck three-truss steel arch Mingzhu Bay Bridge, 33 km of roads for the vocational institutes campus (CNY 4.487 bn) and the 11,353.99 m Xifu River railway bridge."
+   }
+  }
+ },
+ {
+  "id": "d20261210-35",
+  "scope": "foreign",
+  "cat": "projects",
+  "country": "AQSh",
+  "date": "2026-12-10",
+  "title": "Virjiniya transport kengashi har yili 443,8 mln dollarni qurilishdan yo‘llarni saqlashga yo‘naltiradi",
+  "summary": "Virjiniya shtati transport kengashi 2028-moliya yilidan boshlab har yili 443,8 mln dollarni yangi qurilishdan yo‘llarni saqlash va ekspluatatsiyaga o‘tkazishni ma’qulladi; bu 1,7 mlrd dollarlik ta’mirlash taqchilligini qisqartirishga qaratilgan. Shuningdek, 530 mln dollar xavfsizlik va ustuvor loyihalarga, jumladan Long Bridge va I-81 dagi S-burilishlarni to‘g‘rilashga ajratildi.",
+  "source": "Virginia Mercury",
+  "url": "https://virginiamercury.com/2026/12/10/virginia-transportation-board-shifts-443-8-million-annually-from-construction-to-road-maintenance/",
+  "createdAt": 1796907487684,
+  "tr": {
+   "ru": {
+    "t": "Транспортный совет Вирджинии ежегодно перенаправит 443,8 млн долларов со строительства на содержание дорог",
+    "s": "Транспортный совет штата Вирджиния одобрил с 2028 финансового года ежегодно перенаправлять 443,8 млн долларов со строительства на содержание и эксплуатацию дорог, чтобы сократить дефицит в 1,7 млрд долларов. Ещё 530 млн долларов выделено на безопасность и приоритетные проекты, включая Long Bridge и спрямление S-образных поворотов на I-81."
+   },
+   "en": {
+    "t": "Virginia transportation board shifts $443.8m a year from construction to road maintenance",
+    "s": "Virginia's Commonwealth Transportation Board approved redirecting $443.8 million a year from construction to maintenance and operations from FY2028 to tackle a $1.7 billion maintenance gap. It also allocated $530 million to safety and priority projects, including the Long Bridge and the I-81 S-curves realignment."
+   }
+  }
+ },
+ {
+  "id": "d20261210-36",
+  "scope": "foreign",
+  "cat": "projects",
+  "country": "Koreya",
+  "date": "2026-12-10",
+  "title": "Yonvol okrugi Koreya Yer, infratuzilma va transport vazirligidan yo‘l loyihalarini qo‘llab-quvvatlashni so‘radi",
+  "summary": "Kangvon provinsiyasidagi Yonvol okrugi rasmiylari 10-dekabr kuni vazirlikka tashrif buyurib, 6-milliy va mahalliy yo‘l qurilishi rejasi (2026–2030) bo‘yicha loyihalarni qo‘llab-quvvatlashni so‘radi. Muhokamada iyulda qurilishi boshlangan Checheon–Yonvol tezyurar yo‘li, texnik-iqtisodiy asoslanishi davom etayotgan Yonvol–Samcheok yo‘nalishi va Janubiy Xan daryosi ko‘prigi masalasi ko‘rildi.",
+  "source": "Time News (Koreya)",
+  "url": "https://www.timenews.co.kr/article/1788053",
+  "createdAt": 1796907487683,
+  "tr": {
+   "ru": {
+    "t": "Округ Йонволь попросил Минземтранс Кореи поддержать дорожные проекты",
+    "s": "Представители округа Йонволь (провинция Канвон) 10 декабря посетили министерство и попросили поддержать проекты 6-го плана строительства национальных и местных дорог (2026–2030). Обсуждались строящаяся с июля скоростная дорога Чечхон–Йонволь, трасса Йонволь–Самчхок на стадии ТЭО и вопрос моста через реку Намханган."
+   },
+   "en": {
+    "t": "Yeongwol County asks Korea's land ministry to support road projects",
+    "s": "Officials of Yeongwol County, Gangwon Province, visited the ministry on 10 December to seek support for projects in the 6th National and Local Road Construction Plan (2026–2030). They discussed the Jecheon–Yeongwol Expressway under construction since July, the Yeongwol–Samcheok route under feasibility review and the South Han River bridge issue."
+   }
+  }
+ },
+ {
+  "id": "d20261210-37",
+  "scope": "foreign",
+  "cat": "safety",
+  "country": "Buyuk Britaniya",
+  "date": "2026-12-10",
+  "title": "Highways Today: gaz chirog‘idan sun’iy intellektgacha — svetoforlar evolyutsiyasi",
+  "summary": "Maqolada 1868-yilda Londonda parlament oldida o‘rnatilgan gazli signaldan tortib bugungi moslashuvchan, ulangan va sun’iy intellektga asoslangan boshqaruvgacha bo‘lgan svetofor tarixi yoritilgan. FHWA bahosiga ko‘ra, AQShda 330 mingdan ortiq svetofor bor, ularning aktiv qiymati 72 mlrd dollardan oshadi.",
+  "source": "Highways Today",
+  "url": "https://highways.today/2026/12/10/the-evolution-of-the-traffic-light/",
+  "createdAt": 1796907487682,
+  "tr": {
+   "ru": {
+    "t": "Highways Today: от газового фонаря до ИИ — эволюция светофора",
+    "s": "В статье прослеживается история светофора от газового сигнала у здания парламента в Лондоне 1868 года до современного адаптивного, подключённого и основанного на ИИ управления. По оценке FHWA, в США более 330 тыс. светофоров стоимостью свыше 72 млрд долларов."
+   },
+   "en": {
+    "t": "Highways Today: from gas lamps to AI — the evolution of the traffic light",
+    "s": "The article traces traffic signals from the 1868 gas-lamp signal outside the Houses of Parliament in London to today's adaptive, connected and AI-based control. According to an FHWA estimate, the US has more than 330,000 traffic signals with an asset value of over $72 billion."
+   }
+  }
+ },
+ {
+  "id": "d20261210-38",
+  "scope": "foreign",
+  "cat": "safety",
+  "country": "Singapur",
+  "date": "2026-12-10",
+  "title": "Singapurda elektromobillar uchun alohida davlat raqami dizayni tasdiqlandi",
+  "summary": "LTA va SCDF birinchi yordam xizmatlari va jamoatchilik elektromobillarni oson ajrata olishi uchun EV va PHEV transportiga to‘q ko‘k fonda oq belgili raqamlarni tasdiqladi. 2027-yil 1-martdan ro‘yxatdan o‘tadigan yangi EV lar shunday raqam olishi, mavjud egalari esa 2028-yil 29-fevralgacha almashtirishi kerak; birinchi qoidabuzarlik uchun 1000 dollargacha jarima nazarda tutilgan.",
+  "source": "LTA (Singapur)",
+  "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/12/news-releases/finalised-design-differentiated-licence-plate-ev.html",
+  "createdAt": 1796907487681,
+  "tr": {
+   "ru": {
+    "t": "В Сингапуре утверждён отдельный дизайн номерных знаков для электромобилей",
+    "s": "LTA и SCDF утвердили для EV и PHEV номера с белыми символами на тёмно-синем фоне, чтобы спасатели и общество могли легко распознавать электромобили. Новые EV, регистрируемые с 1 марта 2027 года, получат такие номера, а владельцы остальных должны заменить их до 29 февраля 2028 года; за первое нарушение — штраф до 1000 долларов."
+   },
+   "en": {
+    "t": "Singapore finalises a distinct licence plate design for electric vehicles",
+    "s": "LTA and SCDF finalised white-on-dark-blue plates for EVs and PHEVs so that first responders and the public can identify them easily. New EVs registered from 1 March 2027 must carry them and existing owners must switch by 29 February 2028; a first offence carries a fine of up to $1,000."
+   }
+  }
+ },
+ {
+  "id": "d20261210-39",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "Xitoy",
+  "date": "2026-12-10",
+  "title": "Guansida 8,5 km lik Tieshangang dengiz ustidagi temir yo‘l ko‘prigi qurilishi davom etmoqda",
+  "summary": "Beyxay shahridagi Tieshangang ko‘prigi Hepu–Chjanszyan tezyurar temir yo‘li (taxminan 139 km, 350 km/soat, 2028-yil oxirida ochilishi rejalashtirilgan) tarkibida quriladi. Uning umumiy uzunligi 8473,5 m, shundan 4,5 km ga yaqini dengiz ustida, eng katta oralig‘i 128 m; 23-noyabrda birinchi 32 m lik, taxminan 760 t og‘irlikdagi yig‘ma to‘sin o‘rnatilgan.",
+  "source": "Мосты Китая (Telegram)",
+  "url": "https://t.me/mostyCN/948",
+  "createdAt": 1796907487680,
+  "tr": {
+   "ru": {
+    "t": "В Гуанси продолжается строительство 8,5-километрового морского железнодорожного моста Тешаньган",
+    "s": "Мост Тешаньган в Бэйхае строится в составе ВСМ Хэпу–Чжаньцзян (около 139 км, 350 км/ч, открытие планируется в конце 2028 года). Общая длина 8473,5 м, из них около 4,5 км над морем, максимальный пролёт 128 м; 23 ноября установлена первая 32-метровая сборная балка массой около 760 т."
+   },
+   "en": {
+    "t": "Construction continues on the 8.5 km Tieshangang sea railway bridge in Guangxi",
+    "s": "The Tieshangang Bridge in Beihai is part of the Hepu–Zhanjiang high-speed railway (about 139 km, 350 km/h, opening planned for end-2028). It is 8,473.5 m long with about 4.5 km over the sea and a 128 m maximum span; the first 32 m precast girder of about 760 t was installed on 23 November."
+   }
+  }
+ },
+ {
+  "id": "d20261210-40",
+  "scope": "foreign",
+  "cat": "projects",
+  "country": "Koreya",
+  "date": "2026-12-09",
+  "title": "Gyonjuda Dongsan ko‘prigidan Hyenheimgacha 920 metrlik kengaytirilgan yo‘l to‘liq ochildi",
+  "summary": "Gyonju shahri Cheonbuk-myondagi Dongsan ko‘prigidan Hyenheim turar-joy majmuasigacha bo‘lgan 920 m lik yo‘lni 23 m kenglikka kengaytirib, 10-dekabr soat 11:00 dan harakatga ochdi. Loyiha doirasida Dongsan-1 va Dongsan-2 ko‘priklari qurildi, 400 m lik soy qismi 15 m gacha kengaytirildi; ishlarga shahar budjetidan 11,3 mlrd von sarflandi.",
+  "source": "Gukje News",
+  "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777118",
+  "createdAt": 1796907487679,
+  "tr": {
+   "ru": {
+    "t": "В Кёнджу полностью открыта расширенная 920-метровая дорога от моста Тонсан до Хюэнхайм",
+    "s": "Город Кёнджу расширил до 23 м 920-метровый участок дороги от моста Тонсан в Чхонбук-мёне до жилого комплекса Hyenheim и открыл движение 10 декабря в 11:00. Построены мосты Тонсан-1 и Тонсан-2, 400-метровый участок ручья расширен до 15 м; затраты из городского бюджета — 11,3 млрд вон."
+   },
+   "en": {
+    "t": "Gyeongju fully opens a widened 920 m road from Dongsan Bridge to Hyenheim",
+    "s": "Gyeongju widened the 920 m road from Dongsan Bridge in Cheonbuk-myeon to the Hyenheim apartments to 23 m and opened it at 11am on 10 December. Two new bridges, Dongsan 1 and 2, were built and a 400 m stream section widened to 15 m, at a city cost of KRW 11.3 billion."
+   }
+  }
+ },
+ {
+  "id": "d20261210-41",
+  "scope": "foreign",
+  "cat": "bridges",
+  "country": "AQSh",
+  "date": "2026-12-09",
+  "title": "Shorelinedagi I-5 ustidan o‘tadigan 40 mln dollarlik piyoda ko‘prigi arkalari ishlab chiqarishdagi nomuvofiqlik sabab kechikdi",
+  "summary": "Vashington shtatining Shoreline shahrida yengil metro bekatiga ulanadigan piyoda va velosiped ko‘prigining po‘lat arkalari 145-ko‘cha yaqinida yo‘l bo‘yida turibdi. Noyabrga rejalashtirilgan o‘rnatish loyiha va tayyorlangan konstruksiya o‘rtasidagi farqlar sabab 2027-yil boshiga ko‘chirildi, qurilishni 2027-yil bahorida yakunlash maqsadi saqlanmoqda.",
+  "source": "KOMO News",
+  "url": "https://komonews.com/news/local/shorelines-40m-i-5-pedestrian-bridge-arches-sit-roadside-after-fabrication-mismatch-interstate-november-infrastructure-light-rail-station-pedestrian-bicycle-bridge",
+  "createdAt": 1796907487678,
+  "tr": {
+   "ru": {
+    "t": "Установка арок 40-миллионного пешеходного моста над I-5 в Шорлайне задержана из-за несоответствия изготовления",
+    "s": "Стальные арки пешеходно-велосипедного моста к станции лёгкого метро в Шорлайне (штат Вашингтон) лежат у дороги возле 145-й улицы. Запланированная на ноябрь установка из-за расхождений между проектом и изготовленной конструкцией перенесена на начало 2027 года, завершение по-прежнему ожидается весной 2027 года."
+   },
+   "en": {
+    "t": "Arches of Shoreline's $40m I-5 pedestrian bridge delayed by fabrication mismatch",
+    "s": "The steel arches of Shoreline's pedestrian and bicycle bridge to the light rail station sit roadside near 145th Street. Placement over I-5, planned for November, slipped to early 2027 due to differences between design and fabrication; completion is still targeted for spring 2027."
+   }
+  }
  }
 ]
