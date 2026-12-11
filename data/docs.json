@@ -45288,5 +45288,823 @@
   "fileSize": 0,
   "createdAt": 1796900368156,
   "updatedAt": 1796900368156
+ },
+ {
+  "id": "a20261211-01",
+  "ident": "YR-20261211-01",
+  "title": "インフラ維持管理における既存構造物の３次元点群データ計測及びモデル作成の手引き（令和4年4月）",
+  "authors": [
+   "NILIM / MLIT, Shakai shihon jōhō kiban kenkyūshitsu"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "guide",
+  "year": 2022,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "3D nuqtali bulut",
+   "lazer skanerlash",
+   "ko‘prik saqlash",
+   "BIM/CIM",
+   "облако точек",
+   "point cloud",
+   "UAV",
+   "SLAM"
+  ],
+  "abs": "First-edition NILIM guidance (April 2022) on measuring existing infrastructure such as bridges with point clouds and turning the data into 3D models for maintenance. It compares MMS, terrestrial and handheld laser scanners, SLAM devices and UAV laser/photogrammetry, gives selection tables by bridge part and site condition, and describes the full workflow from control points and scanning to registration, filtering and solid/TIN modelling.",
+  "link": "https://www.nilim.go.jp/lab/qbg/researchfields/pdf/2204_3d-data-for-infra-maintainance-guidance.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Infratuzilmani saqlashda mavjud inshootlarni 3D nuqtali bulut bilan o‘lchash va model yaratish bo‘yicha qo‘llanma (2022)",
+    "ab": "Yaponiya NILIM institutining 2022-yil apreldagi qo‘llanmasi mavjud ko‘priklar va boshqa inshootlarni lazer skaner, qo‘lda ishlatiladigan SLAM qurilmalari va dronlar yordamida 3D o‘lchashni bosqichma-bosqich tushuntiradi. Usullar taqqoslanadi (masalan, statsionar skaner sekundiga ~1 mln nuqta, aniqligi ~1 mm; qo‘l SLAM qurilmalari ~±3 sm), bog‘lanish nuqtalari, skanlarni birlashtirish, filtrlash va solid/TIN modellash tartibi beriladi. O‘zbekistonda eskirgan ko‘priklar ro‘yxatini raqamlashtirish va ko‘rikdan o‘tkazishni tezlashtirish uchun tayyor metodik namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504426,
+  "updatedAt": 1796962504426
+ },
+ {
+  "id": "a20261211-02",
+  "ident": "YR-20261211-02",
+  "title": "維持管理でのＢＩＭ/ＣＩＭ活用を目的とした３次元モデル作成仕様（案）＜橋梁編＞（令和4年3月改訂）",
+  "authors": [
+   "NILIM / MLIT"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "BIM/CIM",
+   "ko‘prik",
+   "3D model",
+   "LOD",
+   "информационная модель моста",
+   "bridge maintenance",
+   "raqamli egizak"
+  ],
+  "abs": "Draft NILIM specification (revised March 2022) for creating 3D BIM/CIM models of new bridges intended for use during maintenance. It defines six maintenance use cases, a level-of-detail scale from LOD 100 to 500 with LOD 200 as default (LOD 300 for bearing areas), a four-level model hierarchy and the attributes and linked documents each component must carry.",
+  "link": "https://www.nilim.go.jp/lab/qbg/researchfields/pdf/2204_3d-models-spec-for-infra-maintainance-bridges.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Saqlash bosqichida BIM/CIM’dan foydalanish uchun 3D model yaratish spetsifikatsiyasi (loyiha), Ko‘priklar bo‘limi (2022)",
+    "ab": "Yaponiyada yangi ko‘priklar uchun loyihalash bosqichidayoq tayyorlanadigan va keyin ekspluatatsiyada ishlatiladigan BIM/CIM 3D modelga qo‘yiladigan talablar: oltita foydalanish holati (yer osti kommunikatsiyalari, tayanch qismlar, ko‘rik natijalarini vizuallashtirish, hujjat qidirish va h.k.), LOD 100–500 shkalasi (odatda LOD 200, tayanch qismlar uchun LOD 300) hamda inshoot–konstruksiya–element–detal ierarxiyasi va atributlar. O‘zbekistonda ko‘priklarni raqamli boshqarish (BIM) talablarini ishlab chiqishda tayyor andoza sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504427,
+  "updatedAt": 1796962504427
+ },
+ {
+  "id": "a20261211-03",
+  "ident": "YR-20261211-03",
+  "title": "Advanced technology and rules/regulations for the development of Sustainable and Resilient Road Infrastructure in Japan",
+  "authors": [
+   "Hirofumi Shimada, Road Bureau, MLIT"
+  ],
+  "org": "MLIT / UNCRD (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l infratuzilmasi",
+   "profilaktik ta’mirlash",
+   "ko‘prik ko‘rigi",
+   "RAP",
+   "профилактическое содержание",
+   "preventive maintenance",
+   "resilience"
+  ],
+  "abs": "Presentation by MLIT's Road Bureau at a UNCRD seminar in Tokyo (25 February 2026) on how Japan manages about 1.23 million km of roads, 730,000 bridges and 12,000 tunnels. It covers mandatory five-yearly close visual inspection, the projected rise of maintenance costs and the savings from switching to preventive maintenance, the inspection technology catalogue, asphalt recycling and the history of seismic design standards.",
+  "link": "https://uncrd.un.org/sites/default/files/2026-04/2026qiws_s2_1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yaponiyada barqaror va chidamli yo‘l infratuzilmasini rivojlantirish uchun ilg‘or texnologiyalar va me’yorlar (MLIT, 2026)",
+    "ab": "MLIT Yo‘llar byurosining 2026-yil fevraldagi taqdimoti: Yaponiyada ~1,23 mln km yo‘l, ~730 ming ko‘prik va ~12 ming tunnel bor, 2014-yildan har 5 yilda yaqindan vizual ko‘rik majburiy. Tuzatuvchi ta’mirlashda xarajat 30 yilda yiliga 5,2 dan 12,3 trln iyenagacha oshishi, profilaktik ta’mirlashga o‘tish esa uni ~50% kamaytirishi ko‘rsatilgan; asfalt qayta ishlash darajasi 99,5%, 60% RAP CO2 ni 16% kamaytiradi, ko‘rik texnologiyalari katalogida 375 ta texnologiya bor. O‘zbekiston yo‘l xo‘jaligi uchun profilaktik saqlash strategiyasi va ko‘priklarni majburiy davriy ko‘rikdan o‘tkazish tizimini asoslashda kuchli dalil."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504428,
+  "updatedAt": 1796962504428
+ },
+ {
+  "id": "a20261211-04",
+  "ident": "YR-20261211-04",
+  "title": "KICT: \"Installing Bridge Girders with Robots... Minimizing Human Casualties in High-Risk Operations\"",
+  "authors": [
+   "Korea Institute of Civil Engineering and Building Technology (KICT)"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik to‘sini",
+   "robot montaj",
+   "mehnat xavfsizligi",
+   "монтаж балок",
+   "bridge girder",
+   "robotics",
+   "qurilish avtomatlashtirish"
+  ],
+  "abs": "News report (11 September 2025) on KICT's remote precision installation technology for bridge girders, in which robots controlled from the ground place girders so workers no longer work at height. Developed since 2020 with partners and tested with Korea Expressway Corporation in 2023, it was trialled for the first time on a real railway construction site.",
+  "link": "https://view.asiae.co.kr/en/article/2025091108465432375",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "KICT: ko‘prik to‘sinlarini robotlar yordamida o‘rnatish — xavfli ishlarda baxtsiz hodisalarni kamaytirish (2025)",
+    "ab": "Koreya KICT instituti ko‘prik to‘sinlarini yerdan masofadan boshqariladigan aniq robotlar bilan o‘rnatish texnologiyasini yaratdi; ishchilar balandlikka chiqmaydi. Maqolada 2023-yilda Koreyada 584 ta o‘limli ishlab chiqarish hodisasidan 297 tasi (50,9%) qurilishda bo‘lgani keltiriladi; texnologiya 2020-yildan ishlab chiqilib, haqiqiy qurilish maydonida sinovdan o‘tgan. O‘zbekistonda ko‘plab yo‘l o‘tkazgichlari quriladigan sharoitda montaj xavfsizligi va tezligini oshirish yo‘nalishi sifatida e’tiborga loyiq."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504429,
+  "updatedAt": 1796962504429
+ },
+ {
+  "id": "a20261211-05",
+  "ident": "YR-20261211-05",
+  "title": "KICT Develops Self-Diagnosis System for Bridge Cable Safety",
+  "authors": [
+   "Korea Institute of Civil Engineering and Building Technology (KICT); research team leader Park Youngsoo"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "vantli ko‘prik",
+   "IoT monitoring",
+   "troslar tarangligi",
+   "мониторинг вант",
+   "cable monitoring",
+   "SHM",
+   "sensorlar"
+  ],
+  "abs": "News report (22 July 2025) on an IoT-based autonomous monitoring system from KICT that detects abnormal signals from bridge cables, analyses cable condition on the device and sends only meaningful data over LTE. Tests reported a 0.5% average tension error on the Seoul Olympic Bridge and a 98.5% tension detection rate; a pilot is under way on the Panguil Bay Bridge in the Philippines.",
+  "link": "https://view.asiae.co.kr/en/article/2025072209083302864",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "KICT ko‘prik troslari xavfsizligi uchun o‘z-o‘zini diagnostika qiluvchi tizim yaratdi (2025)",
+    "ab": "KICT ishlab chiqqan IoT tizimi vantli va osma ko‘priklar troslaridagi g‘ayrioddiy signallarni aniqlaydi, holatni qurilmaning o‘zida tahlil qilib, faqat muhim ma’lumotni LTE orqali yuboradi. Seul Olimpiya ko‘prigida taranglik o‘lchashdagi o‘rtacha xato 0,5%, 307 m minorada ma’lumot qabul qilish 99% va taranglikni aniqlash 98,5% bo‘lgan; Filippindagi Panguil Bay ko‘prigida sinov o‘tkazilmoqda. O‘zbekistonda yangi quriladigan katta ko‘priklar uchun arzon uzluksiz monitoring namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504430,
+  "updatedAt": 1796962504430
+ },
+ {
+  "id": "a20261211-06",
+  "ident": "YR-20261211-06",
+  "title": "\"Installation Time Halved\" KICT Develops Concrete Composite Mat Construction Technology",
+  "authors": [
+   "Korea Institute of Civil Engineering and Building Technology (KICT)"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tez qotuvchi beton",
+   "qishloq yo‘llari",
+   "beton mat",
+   "грунтовые дороги",
+   "rapid-setting concrete",
+   "unpaved roads",
+   "texnologiya transferi"
+  ],
+  "abs": "News report (3 July 2025) on KICT's ultra-rapid-setting concrete composite mat for unpaved roads: concrete held between fibre layers that hardens within about one hour after wetting and can be laid by hand without heavy equipment. A field test on an unpaved road in Pampanga, Philippines, was verified by a local agency, installation time was cut by more than half and the technology was transferred to a Korean company.",
+  "link": "https://view.asiae.co.kr/en/article/2025070308432513494",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "KICT o‘rnatish vaqtini ikki baravar qisqartiruvchi beton kompozit mat texnologiyasini yaratdi (2025)",
+    "ab": "Tola qatlamlari orasiga beton joylangan mat suv sepilgandan keyin taxminan 1 soatda qotadi, og‘ir texnikasiz qo‘lda yotqiziladi, yomg‘ir suvi singishi va cho‘kishning oldini oladi; o‘rnatish vaqti avvalgi mahsulotlarga nisbatan yarmidan ko‘proq qisqargan, Filippinda dala sinovidan o‘tgan. O‘zbekistonda qishloq va fermer yo‘llarini, ariq bo‘yidagi va tog‘li hududlardagi kam harakatli yo‘llarni arzon va tez qoplash uchun qiziqarli yechim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504431,
+  "updatedAt": 1796962504431
+ },
+ {
+  "id": "a20261211-07",
+  "ident": "YR-20261211-07",
+  "title": "Seoul National University of Science and Technology develops an AI framework for long-term bridge damage monitoring",
+  "authors": [
+   "Hyunjun Kim, Department of Civil Engineering, SEOULTECH"
+  ],
+  "org": "SEOULTECH (Koreya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "dron",
+   "ko‘prik shikastlanishi",
+   "darz monitoringi",
+   "ИИ мониторинг мостов",
+   "drone inspection",
+   "3D rekonstruksiya"
+  ],
+  "abs": "Research news (3 August 2026) on an AI framework that builds a 3D reference model of a bridge from initial drone images and aligns later routine inspection images to it, using GNSS data to convert measurements into real dimensions. Validated over 120 days on an in-service prestressed concrete bridge, it tracked cracks, spalling and leakage with a maximum error of 4.61% against manual measurements (paper in Structural Health Monitoring, 2026).",
+  "link": "https://www.eurekalert.org/news-releases/1138336",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SEOULTECH ko‘prik shikastlanishini uzoq muddat kuzatish uchun sun’iy intellekt tizimini yaratdi (2026)",
+    "ab": "Tizim dastlabki dron suratlaridan ko‘prikning 3D modelini quradi va keyingi ko‘rik suratlarini unga moslab, darz, betonning ko‘chishi va suv sizishini vaqt bo‘yicha kuzatadi. Faol foydalanilayotgan oldindan zo‘riqtirilgan beton ko‘prikda 120 kun sinovda qo‘lda o‘lchashga nisbatan maksimal xato 4,61% bo‘lgan (tekis elementlar uchun eng mos). O‘zbekistonda eskirgan temirbeton ko‘priklarni dron bilan arzon va muntazam ko‘rikdan o‘tkazishda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504432,
+  "updatedAt": 1796962504432
+ },
+ {
+  "id": "a20261211-08",
+  "ident": "YR-20261211-08",
+  "title": "LTA Annual Report 2025/26 – Moving You Reliably, Ready for Tomorrow",
+  "authors": [
+   "Land Transport Authority (LTA)"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yillik hisobot",
+   "transport siyosati",
+   "velosiped yo‘llari",
+   "yo‘l saqlash",
+   "годовой отчёт",
+   "annual report",
+   "Singapur"
+  ],
+  "abs": "Annual report of Singapore's Land Transport Authority for financial year 2025/26. It reviews rail expansion (about 3.7 million daily rail rides, Circle Line Stage 6 opened in July 2026), the North-South Corridor with more space for buses, walking and cycling, Friendly Streets, active-mobility rules and the refresh of the Land Transport Master Plan.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_AR2526.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "LTA yillik hisoboti 2025/26 (Singapur Quruqlik transporti boshqarmasi)",
+    "ab": "Hisobotda 2025/26 moliyaviy yilda Singapurda temir yo‘l tarmog‘ining kengayishi (kuniga ~3,7 mln safar), Shimol–Janub koridorida avtobus, piyoda va velosipedchilar uchun joy ajratilishi, «Friendly Streets» dasturi, shaxsiy harakat vositalari qoidalarining kuchaytirilishi va Quruqlik transporti bosh rejasini yangilash bo‘yicha 7000 dan ortiq jamoatchilik muhokamalari bayon qilingan. O‘zbekistonda shahar ko‘chalarini qayta rejalashtirish va transport siyosatini jamoatchilik bilan birga ishlab chiqish uchun tajriba manbai."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504433,
+  "updatedAt": 1796962504433
+ },
+ {
+  "id": "a20261211-09",
+  "ident": "YR-20261211-09",
+  "title": "Paving the Way for Eco-friendly Roads",
+  "authors": [
+   "Land Transport Authority (LTA), Connect newsletter"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "plastik chiqindili asfalt",
+   "fibrobeton",
+   "ekologik yo‘llar",
+   "qayta ishlash",
+   "пластик в асфальте",
+   "waste plastic asphalt",
+   "bus bay"
+  ],
+  "abs": "LTA article (24 February 2023) explaining how Singapore designs flexible and rigid pavements and trials greener materials. Asphalt mixes with waste-plastic additives were laid on urban roads and showed no significant defects after 12 months, with reported durability gains of 30%; synthetic-fibre-reinforced concrete was trialled at bus bays.",
+  "link": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/Connect/paving-the-way-for-eco-friendly-roads.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ekologik toza yo‘llarga yo‘l ochish (LTA, 2023)",
+    "ab": "Singapurda ko‘pchilik yo‘llar asfaltbetondan (≈95% tosh material, 5% bitum), og‘ir yuklangan chorrahalar va avtobus bekatlari esa sement-betondan quriladi. Plastik chiqindi qo‘shilgan asfalt shahar yo‘llarida 12 oy kuzatuvda chuqurcha va darz bermagan, chidamlilik 30% oshgani aytiladi; avtobus bekatlarida sintetik tolali beton sinalgan. O‘zbekistonda plastik chiqindilarni utilizatsiya qilish va avtobus bekatlarida g‘ildirak izi muammosini hal qilishda foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504434,
+  "updatedAt": 1796962504434
+ },
+ {
+  "id": "a20261211-10",
+  "ident": "YR-20261211-10",
+  "title": "New Road Markings and Signs to Support Transition to ERP 2 from October 2026",
+  "authors": [
+   "Land Transport Authority (LTA)"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "elektron yo‘l to‘lovi",
+   "GNSS",
+   "yo‘l belgilari",
+   "yo‘l chiziqlari",
+   "платные дороги",
+   "road pricing",
+   "ERP 2"
+  ],
+  "abs": "LTA news release (28 September 2026) on the switch to the satellite-based Electronic Road Pricing 2 system from 1 January 2027, which removes the need for physical gantries. It describes new blue ERP lane markings and an 'ERP Charge Zone' sign rolled out from October 2026 at 33 locations, the phased removal of all 95 gantries by June 2027, and a user study with about 1,000 motorists.",
+  "link": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/9/news-releases/new-road-markings-signs-erp-2-transition-oct-26.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ERP 2 ga o‘tish uchun yangi yo‘l chiziqlari va belgilari (LTA, 2026)",
+    "ab": "Singapur 2027-yil 1-yanvardan sun’iy yo‘ldosh (GNSS) asosidagi ERP 2 yo‘l to‘lovi tizimiga o‘tadi, shuning uchun ramkali portallar kerak bo‘lmaydi; to‘lov zonalari endi har bir bo‘lakdagi ko‘k «ERP» belgilar va «ERP Charge Zone» belgisi bilan ko‘rsatiladi. 95 ta portal 2027-yil iyungacha olib tashlanadi, ro‘yxatdan o‘tgan avtomobillarning 98% dan ortig‘i bortdagi qurilma bilan jihozlangan. O‘zbekistonda pullik avtomobil yo‘llari va shahar markaziga kirish to‘lovini joriy etishda portalsiz yechim namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504435,
+  "updatedAt": 1796962504435
+ },
+ {
+  "id": "a20261211-11",
+  "ident": "YR-20261211-11",
+  "title": "Field-Validated Aging Protocols for Paving Binders Using Chemo-Rheological and Data-Driven Analysis",
+  "authors": [
+   "S. Khalighi"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum eskirishi",
+   "dissertatsiya",
+   "laboratoriya eskirtirish",
+   "mashinali o‘qitish",
+   "старение битума",
+   "binder ageing",
+   "PhD"
+  ],
+  "abs": "Doctoral thesis, Delft University of Technology, defended 24 February 2026 (promotors A. Varveri and S.M.J.G. Erkens). It addresses the mismatch between laboratory bitumen ageing protocols and real field ageing, which leads to premature cracking, and develops data-driven, field-validated accelerated ageing protocols combining chemo-rheological tests, spectroscopy and machine learning. Full text is freely downloadable from the repository.",
+  "link": "https://repository.tudelft.nl/record/uuid:7d4d143f-d60d-41a9-906d-17eb8872a25d",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l bitumlari uchun dala sharoitida tasdiqlangan eskirtirish protokollari: kimyo-reologik va ma’lumotlarga asoslangan tahlil (PhD, 2026)",
+    "ab": "TU Delftda 2026-yil fevralda himoya qilingan PhD dissertatsiya laboratoriyadagi bitum eskirtirish usullari (RTFOT/PAV kabi) dala eskirishiga mos kelmasligi va bu erta darz ketishga olib kelishini o‘rganadi. Muallif atrof-muhit omillarining kimyo-reologik ta’sirini, yangi tezlashtirilgan eskirtirish protokolini hamda spektroskopiya va mashinali o‘qitishni birlashtirgan usulni taklif qiladi. Issiq quyoshli va keskin kontinental iqlimli O‘zbekistonda bitum tez eskiradi, shuning uchun mahalliy bitum sifatini baholash usullarini takomillashtirishda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504436,
+  "updatedAt": 1796962504436
+ },
+ {
+  "id": "a20261211-12",
+  "ident": "YR-20261211-12",
+  "title": "Multi-scale study of rejuvenation mechanism and evaluation method for aged bitumen recycling",
+  "authors": [
+   "S. Ren"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "regenerator",
+   "eskirgan bitum",
+   "RAP",
+   "molekulyar dinamika",
+   "омолаживающие добавки",
+   "rejuvenator",
+   "PhD"
+  ],
+  "abs": "Doctoral thesis, Delft University of Technology, 2024 (DOI 10.4233/uuid:18155f49-92bf-4724-8f27-3d9c06b979d5). Using molecular dynamics and laboratory tests it compares bio-oil, engine oil, naphthenic oil and aromatic oil rejuvenators for aged bitumen, ranking their compatibility and diffusion (10⁻¹¹–10⁻¹⁰ m²/s) and finding that bio-oil gives the best fatigue improvement.",
+  "link": "https://repository.tudelft.nl/record/uuid:18155f49-92bf-4724-8f27-3d9c06b979d5",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Eskirgan bitumni qayta ishlashda regeneratsiya mexanizmi va baholash usulining ko‘p masshtabli tadqiqi (PhD, 2024)",
+    "ab": "Dissertatsiyada to‘rt xil regenerator (bio-moy, ishlatilgan motor moyi, naften va aromatik moylar) molekulyar dinamika va laboratoriya sinovlari bilan taqqoslangan: moslik bo‘yicha aromatik moy eng yaxshi, diffuziya koeffitsiyentlari 10⁻¹¹–10⁻¹⁰ m²/s oralig‘ida, charchoq muddatini eng ko‘p bio-moy oshiradi; yuqori haroratda g‘ildirak izi bo‘yicha yemirilish harorati asosiy ko‘rsatkich deb topilgan. O‘zbekistonda frezalangan eski asfaltni (RAP) qayta ishlatish va mahalliy chiqindi moylardan regenerator tayyorlashda ilmiy asos bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504437,
+  "updatedAt": 1796962504437
+ },
+ {
+  "id": "a20261211-13",
+  "ident": "YR-20261211-13",
+  "title": "A mechanistic framework for evaluating the performance of asphalt pavements subjected to frost heave and thaw settlement",
+  "authors": [
+   "Saeed Vosoughian"
+  ],
+  "org": "KTH (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "muzlash ko‘tarilishi",
+   "erish cho‘kishi",
+   "asfalt qoplama",
+   "mexanistik model",
+   "морозное пучение",
+   "frost heave",
+   "PhD"
+  ],
+  "abs": "Doctoral thesis, KTH Royal Institute of Technology, publicly defended on 20 January 2026 (supervisor R. Balieu). It couples a thermomechanical frost heave and thaw settlement model of the subgrade with a thermodynamics-based damage model of asphalt, and tests it on freeze-thaw cycles and full-scale cases with measured climate data from Kiruna, capturing ice and water distribution, surface deformation and damage growth.",
+  "link": "https://www.kth.se/en/2.266/a-mechanistic-framework-for-evaluating-the-performance-of-asphalt-pavements-subjected-to-frost-heave-and-thaw-settlement-1.1448369",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Muzlash-ko‘tarilish va erish-cho‘kishga duchor bo‘lgan asfalt qoplamalar ishini baholashning mexanistik asosi (PhD, 2026)",
+    "ab": "KTHda himoya qilingan dissertatsiyada yo‘l poyi gruntining muzlab ko‘tarilishi va erib cho‘kishini hisoblovchi termomexanik model asfaltning shikastlanish modeli bilan birlashtirildi; Kiruna iqlim ma’lumotlari bilan sinab ko‘rilib, g‘ovaklik, muz va suv taqsimoti, sirt deformatsiyasi va asfaltdagi shikastlanish o‘sishi kuzatildi, yumshatish choralarini baholash ham mumkin. O‘zbekistonning tog‘li va shimoliy hududlarida (masalan, Qamchiq, Toshkent–O‘sh yo‘nalishi) bahorgi erish davridagi yo‘l buzilishlarini hisoblashda metodik namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504438,
+  "updatedAt": 1796962504438
+ },
+ {
+  "id": "a20261211-14",
+  "ident": "YR-20261211-14",
+  "title": "Maintenance and management of municipal street pavements in northern Sweden: Practices, challenges and performance models",
+  "authors": [
+   "Muhammad Amjad Afridi"
+  ],
+  "org": "KTH (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shahar ko‘chalari",
+   "qoplama boshqaruvi",
+   "PCI",
+   "random forest",
+   "управление покрытиями",
+   "pavement management",
+   "PhD"
+  ],
+  "abs": "Doctoral thesis, KTH Royal Institute of Technology, defended 21 November 2025 (supervisor S. Erlingsson). Five studies survey Swedish municipalities' street maintenance practices, model pavement condition index data from Skellefteå (2014, 2018, 2022) with machine learning, where random forest gave the best predictions and pavement age was the key variable, and fit sigmoid deterioration curves for different street types.",
+  "link": "https://www.kth.se/en/2.266/maintenance-and-management-of-municipal-street-pavements-in-northern-sweden-1.1436221",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shimoliy Shvetsiyada shahar ko‘chalari qoplamalarini saqlash va boshqarish: amaliyot, muammolar va holat modellari (PhD, 2025)",
+    "ab": "Dissertatsiya kichik munitsipalitetlar ko‘cha qoplamalarini qanday saqlashini o‘rganadi: eng ko‘p uchraydigan nuqsonlar chuqurchalar, notekislik va to‘rsimon darzlar, avtomatik ma’lumot yig‘ish va qoplama boshqaruv tizimlari kam qo‘llaniladi. Skelleftea shahrining PCI ma’lumotlarida random forest modeli eng aniq bashorat bergan, sigmasimon yomonlashish egri chiziqlari tuzilgan, frezalash va qayta qoplash narx–samara jihatidan muvozanatli deb topilgan. O‘zbekiston shahar va tuman ko‘chalari uchun arzon qoplama boshqaruv tizimini joriy etishda bevosita qo‘llanadigan yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504439,
+  "updatedAt": 1796962504439
+ },
+ {
+  "id": "a20261211-15",
+  "ident": "YR-20261211-15",
+  "title": "A design approach for cost effective, climate smart and buildable bridges",
+  "authors": [
+   "Johan Lagerkvist"
+  ],
+  "org": "Chalmers (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik loyihalash",
+   "set-based design",
+   "iqlimga ta’sir",
+   "material tejash",
+   "проектирование мостов",
+   "bridge design",
+   "PhD"
+  ],
+  "abs": "Doctoral thesis, Chalmers University of Technology, 2025 (ISBN 978-91-8103-292-5). It shows that diverging incentives of contractors, clients and designers hinder long-term productivity, that set-based design reduced cross-section material in bridges and so cut cost and climate impact, that optimising groups of bridges brings gains from repetition, and that a probabilistic analysis of soil-steel composite bridges allows less conservative load models.",
+  "link": "https://research.chalmers.se/publication/548183/file/548183_Fulltext.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Arzon, iqlimga kam ta’sir qiluvchi va qurish oson ko‘priklarni loyihalash yondashuvi (PhD, 2025)",
+    "ab": "Dissertatsiya buyurtmachi, pudratchi va loyihachi manfaatlari mos kelmasligi uzoq muddatli unumdorlikka to‘sqinlik qilishini ko‘rsatadi; «set-based design» usuli ko‘prik kesimidagi materialni kamaytirib, narx va CO2 chiqindisini pasaytirgan, bir turdagi ko‘priklar guruhini birga optimallashtirish takrorlanish hisobiga vaqt va pul tejagan. Gofrirlangan po‘lat–grunt kompozit ko‘priklar uchun ehtimoliy tahlil kamroq konservativ yuk modelini qo‘llash mumkinligini ko‘rsatgan. O‘zbekistonda ko‘plab kichik ko‘prik va quvurlarni qayta qurishda tipik loyihalarni optimallashtirish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504440,
+  "updatedAt": 1796962504440
+ },
+ {
+  "id": "a20261211-16",
+  "ident": "YR-20261211-16",
+  "title": "Temperature-Dependent Models for Rutting Performance of Asphalt Pavement Surface Layer Materials Under Varying Load Conditions",
+  "authors": [
+   "Jincai Yang",
+   "Guanqing Li",
+   "Yantao Chen",
+   "Zhentao Yan",
+   "Yue Wang",
+   "Shenghan Zhuang",
+   "Yingjun Jiang"
+  ],
+  "org": "Chang‘an universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "g‘ildirak izi",
+   "harorat",
+   "SBS bitum",
+   "dinamik barqarorlik",
+   "колееобразование",
+   "rutting",
+   "Materials"
+  ],
+  "abs": "Open-access article in Materials 18(20):4708 (2025), DOI 10.3390/ma18204708. Rutting tests on AC-13 and AC-16 mixtures with five binders show that dynamic stability falls along an S-shaped curve as temperature rises, with transition temperatures of 39–46 °C for base bitumens and 56 °C for SBS and high-modulus binders, and the authors fit rut-depth models in temperature, load and load repetitions with correlation above 0.95.",
+  "link": "https://www.mdpi.com/1996-1944/18/20/4708",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Har xil yuklamalarda asfalt qoplama ustki qatlami materiallarining g‘ildirak izi bo‘yicha haroratga bog‘liq modellari (2025)",
+    "ab": "Besh xil bitumli (70#, 50#, 30#, SBS va yuqori modulli) AC-13 va AC-16 aralashmalarida harorat oshishi bilan dinamik barqarorlik S-simon egri bo‘yicha keskin tushishi, iz chuqurligi esa eksponensial o‘sishi aniqlangan. «O‘tish harorati» oddiy bitumlar uchun 39–46 °C, SBS va yuqori modulli bitum uchun 56 °C; yuklama, harorat va takrorlanishlar soniga bog‘liq iz modeli korrelyatsiyasi 0,95 dan yuqori. Yozda qoplama harorati 60 °C dan oshadigan O‘zbekistonda bitum markasini tanlash va polimer bitumni asoslashda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504441,
+  "updatedAt": 1796962504441
+ },
+ {
+  "id": "a20261211-17",
+  "ident": "YR-20261211-17",
+  "title": "Asphalt Road Pavements to Address Climate Change Challenges—An Overview",
+  "authors": [
+   "Arminda Almeida",
+   "Luís Picado-Santos"
+  ],
+  "org": "Koimbra universiteti (Portugaliya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iqlim o‘zgarishi",
+   "asfalt qoplama",
+   "moslashuv",
+   "issiqlik to‘lqini",
+   "изменение климата",
+   "climate adaptation",
+   "Applied Sciences"
+  ],
+  "abs": "Open-access perspective article in Applied Sciences 12(24):12515 (2022), DOI 10.3390/app122412515, by authors from the University of Coimbra and IST Lisbon. It explains for transportation engineers how climate change affects asphalt pavement materials, design and condition and reviews available pavement solutions, concluding that they depend on local climate and must be built into planning, design and maintenance.",
+  "link": "https://www.mdpi.com/2076-3417/12/24/12515",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Iqlim o‘zgarishi muammolariga javob beruvchi asfalt yo‘l qoplamalari — sharh (2022)",
+    "ab": "Maqola iqlim o‘zgarishi asfalt qoplama materiallari, loyihasi va holatiga qanday ta’sir qilishini va mavjud yechimlarni (bitum tanlash, sovuq/o‘tkazuvchan qoplamalar, drenaj, loyihalash iqlim ma’lumotlarini yangilash) umumlashtiradi; keltirilgan tadqiqotlarga ko‘ra 20 yilda charchoq shikastlanishi 2–9%, g‘ildirak izi 9–40% oshishi mumkin. O‘zbekistonda isib borayotgan yozlar sharoitida yo‘l me’yorlarida harorat parametrlarini qayta ko‘rib chiqish uchun asos."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504442,
+  "updatedAt": 1796962504442
+ },
+ {
+  "id": "a20261211-18",
+  "ident": "YR-20261211-18",
+  "title": "A review of rutting in asphalt concrete pavement",
+  "authors": [
+   "Amjad H. Albayati"
+  ],
+  "org": "Open Engineering (De Gruyter, Germaniya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "g‘ildirak izi",
+   "asfaltbeton",
+   "sinov usullari",
+   "bashorat modeli",
+   "колея",
+   "rutting review",
+   "Open Engineering"
+  ],
+  "abs": "Open-access review in Open Engineering 13(1):20220463 (2023), DOI 10.1515/eng-2022-0463. It brings together rutting mechanisms, measurement and severity criteria, material and external factors, laboratory test methods, prediction models and mitigation measures, noting that under the AASHTO design equation a rut of about 28 mm lowers the serviceability index from 4.2 to 2.5.",
+  "link": "https://www.degruyterbrill.com/document/doi/10.1515/eng-2022-0463/html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton qoplamada g‘ildirak izi hosil bo‘lishi bo‘yicha sharh (2023)",
+    "ab": "Sharhda iz hosil bo‘lish mexanizmlari, o‘lchash va og‘irlik mezonlari (6–13 mm yengil, 13–25 mm o‘rta, 25 mm dan ortiq og‘ir), ichki va tashqi omillar, laboratoriya sinovlari, bashorat modellari va kamaytirish choralari bir joyga jamlangan; AASHTO bo‘yicha ~28 mm iz qoplamaning xizmat ko‘rsatkichini 4,2 dan 2,5 gacha tushiradi. O‘zbekiston yo‘llarida eng ko‘p uchraydigan nuqson — g‘ildirak izi bo‘yicha talaba va muhandislar uchun yaxlit qo‘llanma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504443,
+  "updatedAt": 1796962504443
+ },
+ {
+  "id": "a20261211-19",
+  "ident": "YR-20261211-19",
+  "title": "Improving Weak Subgrade Soil Using Different Additives",
+  "authors": [
+   "M. S. Eisa",
+   "M. E. Basiouny",
+   "A. Mohamady",
+   "M. Mira"
+  ],
+  "org": "Benha universiteti (Misr)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l poyi",
+   "grunt mustahkamlash",
+   "ohak",
+   "sement changi",
+   "CBR",
+   "укрепление грунта",
+   "subgrade stabilization"
+  ],
+  "abs": "Open-access article in Materials 15(13):4462 (2022), DOI 10.3390/ma15134462. Weak swelling clay subgrade was first improved with 20–50% natural sand and then treated with lime, cement kiln dust, fibreglass, a polymer and gypsum at 2–6%; at least 50% sand was needed, 6% lime or cement kiln dust markedly raised strength and cut plasticity, and more than 4% gypsum harmed CBR.",
+  "link": "https://mdpi.com/1996-1944/15/13/4462",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kuchsiz yo‘l poyi gruntini turli qo‘shimchalar bilan yaxshilash (2022)",
+    "ab": "Bo‘kuvchi gil grunt avval 20–50% qum, so‘ng 2–6% ohak, sement pechi changi, shisha tola, polimer va gips bilan mustahkamlangan: 50% qumda CBR 4,9 dan 9,8 gacha oshgan, plastiklik soni 15,5 dan 9,3 gacha tushgan; 6% ohak yoki sement changi eng katta samara bergan, 4% dan ortiq gips esa CBR ni pasaytirgan. Sement changi O‘zbekiston sement zavodlarida chiqindi sifatida ko‘p, shuning uchun mahalliy gil va lyoss gruntlarni arzon mustahkamlashda qo‘llash imkoniyati bor."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504444,
+  "updatedAt": 1796962504444
+ },
+ {
+  "id": "a20261211-20",
+  "ident": "YR-20261211-20",
+  "title": "Stabilization of Different Soil Types Using a Hydraulic Binder",
+  "authors": [
+   "Fawzia Kired",
+   "Miloš Šešlija",
+   "Tiana Milović",
+   "Anka Starčev-Ćurčin",
+   "Vesna Bulatović",
+   "Nebojša Radović"
+  ],
+  "org": "Novi Sad universiteti (Serbiya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "gidravlik bog‘lovchi",
+   "grunt stabilizatsiyasi",
+   "UCS",
+   "CBR",
+   "гидравлическое вяжущее",
+   "soil stabilization",
+   "Buildings"
+  ],
+  "abs": "Open-access article in Buildings 13(8):2040 (2023), DOI 10.3390/buildings13082040. Cohesive clays and non-cohesive silty sands from 15 locations in Vojvodina were stabilised with 3–9% of a cement–lime hydraulic binder and tested for unconfined compressive and indirect tensile strength at 7 and 28 days and for CBR; strength rose with binder content, but non-cohesive soils gained less than cohesive ones.",
+  "link": "https://www.mdpi.com/2075-5309/13/8/2040",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Har xil turdagi gruntlarni gidravlik bog‘lovchi bilan stabilizatsiyalash (2023)",
+    "ab": "Serbiyaning Voevodina hududidagi 15 joydan olingan gil va changsimon qum gruntlar 3, 5, 7 va 9% sement–ohak bog‘lovchi bilan aralashtirilib, 7 va 28 kunlik siqilish va bilvosita cho‘zilishga mustahkamlik hamda CBR bo‘yicha sinalgan; bog‘lovchi ko‘paygan sari yuk ko‘tarish qobiliyati oshgan, ammo changsimon qumlarda samara gillarga nisbatan kamroq. O‘zbekistondagi changsimon lyoss gruntlar uchun bog‘lovchi miqdorini tanlashda solishtirma ma’lumot beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504445,
+  "updatedAt": 1796962504445
+ },
+ {
+  "id": "a20261211-21",
+  "ident": "YR-20261211-21",
+  "title": "Influence of Ceramic Waste and Cement on the Mechanical and Hydraulic Properties, and Microstructure of the Road Sub-Base Layer",
+  "authors": [
+   "Sadek Deboucha",
+   "Hocine Ziani",
+   "Abderrachid Amriou",
+   "Walid Maherzi",
+   "Walid Deboucha"
+  ],
+  "org": "Bordj Bou Arreridj universiteti (Jazoir)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "keramika chiqindisi",
+   "asos qatlami",
+   "sement",
+   "filtratsiya",
+   "керамические отходы",
+   "ceramic waste",
+   "sub-base"
+  ],
+  "abs": "Open-access article in The Baltic Journal of Road and Bridge Engineering 19(3):132–157 (2024), DOI 10.7250/bjrbe.2024-19.645. Adding 5–15% ceramic waste and 1.5–2% Portland cement to a sub-base soil sharply reduced permeability and settlement and raised unconfined compressive strength under wet and immersed conditions, with microstructure examined by SEM, IR and mercury porosimetry.",
+  "link": "https://bjrbe-journals.rtu.lv/bjrbe/article/view/bjrbe.2024-19.645",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Keramika chiqindisi va sementning yo‘l asos qatlami mexanik, gidravlik xossalari va mikrostrukturasiga ta’siri (2024)",
+    "ab": "Asos qatlami gruntiga 5–15% maydalangan keramika chiqindisi va 1,5–2% sement qo‘shilganda filtratsiya ~100% kamaygan, cho‘kish ~43% kamaygan, nam va suvga botirilgan holatda siqilishga mustahkamlik mos ravishda ~182% va 20 baravar oshgan. O‘zbekistonda g‘isht-keramika zavodlari chiqindisini yo‘l asosida ishlatish va sho‘r, namlanuvchi gruntli hududlarda asos qatlamini mustahkamlash uchun istiqbolli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1796962504446,
+  "updatedAt": 1796962504446
  }
 ]
