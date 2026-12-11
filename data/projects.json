@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-11",
  "note": "Xaritadagi belgilar loyiha hududini taxminiy ko‘rsatadi (tuman yoki shahar markazi bo‘yicha); aniq trassa loyiha hujjatlarida.",
  "items": [
   {
@@ -12,7 +12,7 @@
    "cost": "≈2,18–2,25 mlrd AQSh dollari",
    "years": "2026–",
    "line": true,
-   "desc": "Olti qatorli, 150 km/soat tezlikka mo‘ljallangan pullik yo‘l; Toshkent halqa yo‘lidan (Sergeli) boshlanib, mavjud yo‘lga parallel o‘tadi. 108 km qismi Jizzax, 47 km qismi Samarqand viloyatidan o‘tadi. Tender g‘olibi — Xitoy kompaniyasi; qurilish 2026-yil iyulda boshlanishi rejalashtirilgan.",
+   "desc": "Olti qatorli, 150 km/soat tezlikka mo‘ljallangan pullik yo‘l; Toshkent halqa yo‘lidan (Sergeli) boshlanib, mavjud yo‘lga parallel o‘tadi. 108 km qismi Jizzax, 47 km qismi Samarqand viloyatidan o‘tadi. Pudratchi — China Overseas Engineering Group (COVEC); qurilish 22-iyul kuni Toshkent viloyatida boshlangan. 27.11.2026 da Prezident qurilishni jadallashtirishni topshirdi — loyiha muddatidan bir yarim yil oldin yakunlanishi mumkin.",
    "pts": [
     [
      41.23,
@@ -43,6 +43,10 @@
     {
      "t": "Tashkent Times — trassa hududlar bo‘yicha",
      "u": "https://www.tashkenttimes.uz/national/17774-uzbekistan-selects-chinese-contractor-for-2-18-billion-high-speed-toll-highway-to-samarkand"
+    },
+    {
+     "t": "TAFS — Prezident qurilishni bir yarim yilga tezlashtirishni topshirdi (01.12.2026)",
+     "u": "https://tafs.uz/en/2026/12/01/president-orders-tashkent-samarkand-toll-road-construction-to-be-accelerated-by-a-year-and-a-half"
     }
    ]
   },
@@ -282,7 +286,7 @@
    "len": "516,1 km",
    "cost": "173,47 mln AQSh dollari (AIIB)",
    "years": "2025–2029",
-   "desc": "23 tumanda mahalliy yo‘llar. 1-bosqich — Xorazm (71,1 mln $ qarz shartnomasi imzolangan), 2-bosqich — Qoraqalpog‘iston. Raqamli geofazoviy platforma ham yaratiladi.",
+   "desc": "23 tumanda mahalliy yo‘llar. 1-bosqich — Xorazm (71,1 mln $ qarz shartnomasi imzolangan), 2-bosqich — Qoraqalpog‘iston. Raqamli geofazoviy platforma ham yaratiladi. 2-bosqich bo‘yicha KKLRNP-CW-02-2 (2-lot, 83 km: Kegeyli, Chimboy, Nukus, Taxtako‘pir, Qorao‘zak) shartnomasi «Asilbek Fayz» MChJ va Yüksel İnşaat konsorsiumiga berildi — 24,53 mln $, qurilish muddati 1095 kun.",
    "pts": [
     [
      41.55,
@@ -301,6 +305,10 @@
     {
      "t": "Avtomobil yo‘llari qo‘mitasi — Xorazm tenderi",
      "u": "https://gov.uz/en/uzavtoyul/sections/view/120007"
+    },
+    {
+     "t": "AIIB — KKLRNP-CW-02-2 shartnomasi berilgani haqida e’lon",
+     "u": "https://www.aiib.org/en/projects/details/2026/_download/Uzbekistan/Karakalpakstan-and-Khorezm-Local-Roads-Network-Rehabilitation-ProjectKKLRNP-CW-02-2_Contract_AwardGoods_Works_NCS.pdf"
     }
    ]
   },
