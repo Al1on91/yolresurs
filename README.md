@@ -1,6 +1,6 @@
 # Yo‘lResurs.uz
 
-Avtomobil yo‘llari ilmiy-tadqiqot institutining yo‘l sohasi bo‘yicha milliy ilmiy-texnik hujjatlar elektron kutubxonasi.
+Avtomobil yo‘llari ilmiy-tadqiqot institutining yo‘l sohasi bo‘yicha ilmiy-texnik axborot-resurs platformasi.
 
 Sayt hech qanday ro‘yxatdan o‘tishsiz, istalgan hududdan ochiladi (GitHub Pages).
 
