@@ -42264,6 +42264,10 @@
    "uz": {
     "t": "Umumiy bo‘laklarda burilish harakatlarini avtomatik hisoblash",
     "ab": "Chorrahalarda burilishlarni qo‘lda sanash ko‘p mehnat talab qiladi, mavjud avtomatik tizimlar esa bir nechta yo‘nalishga xizmat qiluvchi umumiy bo‘lakda transportni chapga, to‘g‘riga va o‘ngga ajrata olmaydi. Tadqiqotchilar svetoforli chorrahada o‘rnatilgan radar detektorlarining har 500 millisekundda yozib boriladigan traektoriya ma’lumotlaridan foydalanib, harakat yo‘nalishini aniqlovchi algoritm yaratgan. Asosiy sinov joyida 15 daqiqalik hisoblarning o‘rtacha xatosi −0,26 avtomobil, o‘rtacha mutlaq xato 2,31 avtomobil bo‘lgan; noodatiy chorrahada esa to‘silish sababli chap burilish aniqligi 50% dan pastga tushgan. Shaharlarda svetofor rejimlarini optimallashtirish va harakat jadalligini arzon hisoblash uchun O‘zbekistonda mavjud detektorlardan qo‘shimcha foyda olish yo‘lini ko‘rsatadi."
+   },
+   "ru": {
+    "t": "Автоматический подсчёт поворотных движений на совмещённых полосах",
+    "ab": "Ручной подсчёт поворотов на перекрёстках трудоёмок, а существующие автоматические системы не могут разделить транспорт на совмещённой полосе, обслуживающей несколько направлений, на левоповоротный, прямой и правоповоротный. Исследователи создали алгоритм определения направления движения по траекторным данным радарных детекторов, установленных на светофорном перекрёстке и записываемым каждые 500 миллисекунд. На основном испытательном объекте средняя ошибка 15-минутных подсчётов составила −0,26 автомобиля, средняя абсолютная ошибка — 2,31 автомобиля; на нетипичном перекрёстке из-за перекрытия обзора точность для левых поворотов опустилась ниже 50%. Показывает путь получения дополнительной пользы от имеющихся детекторов в Узбекистане для оптимизации светофорного регулирования в городах и недорогого учёта интенсивности движения."
    }
   },
   "fileId": "",
@@ -42304,6 +42308,10 @@
    "uz": {
     "t": "To‘liq kuchlanishni o‘lchovchi ko‘chma asbob",
     "ab": "Fermali ko‘priklarning tugun plastinalaridagi (gusset) haqiqiy yuklama noaniq — 2007 yildagi I-35W ko‘prigi qulashi shuni ko‘rsatgan, oddiy tenzodatchiklar esa doimiy yuk va qoldiq kuchlanishni o‘lchay olmaydi. Tadqiqotchilar ultratovush ikki nur sinishi (birefringence) usuliga asoslangan, elektromagnit-akustik datchikli ko‘chma asbob va dasturiy ta’minot ishlab chiqqan; bitta o‘lchov taxminan 1–2 daqiqa davom etadi. Bu birinchi avlod prototipi bo‘lib, po‘lat sirtidagi bo‘yoq qatlami signal sifatini cheklashi asosiy muammo sifatida qayd etilgan. O‘zbekistondagi eski metall ko‘priklarni buzmasdan tekshirish va yuk ko‘tarish qobiliyatini baholash uchun bu yo‘nalish dolzarb."
+   },
+   "ru": {
+    "t": "Портативный прибор для измерения полных напряжений",
+    "ab": "Фактическая нагрузка в узловых фасонках (gusset) ферменных мостов неизвестна — это показало обрушение моста I-35W в 2007 году, а обычные тензодатчики не могут измерить напряжения от постоянной нагрузки и остаточные напряжения. Исследователи разработали портативный прибор с электромагнитно-акустическими датчиками, основанный на методе ультразвукового двулучепреломления (birefringence), и программное обеспечение; одно измерение занимает примерно 1–2 минуты. Это прототип первого поколения; основной проблемой отмечено ограничение качества сигнала лакокрасочным слоем на поверхности стали. Направление актуально для неразрушающего контроля и оценки грузоподъёмности старых металлических мостов в Узбекистане."
    }
   },
   "fileId": "",
@@ -42343,6 +42351,10 @@
    "uz": {
     "t": "Ko‘pchuvchi yo‘l asos gruntlarini mikroblar yordamida barqarorlashtirish",
     "ab": "Ko‘pchuvchi (bo‘kuvchan) gruntlar yo‘l qoplamasini jiddiy shikastlaydi: hisobotga ko‘ra AQShda bunday zarar 1973 yildagi 2,2 mlrd dollardan 2012 yilda 15 mlrd dollarga yetgan. Tadqiqotda gruntning o‘zidagi bakteriyalarni oziqlantirib, ular yordamida kalsit (ohaktosh) cho‘ktirish usuli sinalgan. Laboratoriyada sun’iy loy aralashmalarining bo‘kish deformatsiyasi 0,31–8,84% dan 0,06–0,47% gacha kamaygan, tabiiy gruntlarning bir o‘qli siqilishdagi mustahkamligi 22–342% ga oshgan; dala sinovida kalsit miqdori 8% gacha yetib, erkin bo‘kish indeksi 114% dan 29% ga tushgan. O‘zbekistonning loyli va sho‘rlangan gruntlarida yo‘l asosini sement yoki ohaksiz, ekologik toza usulda mustahkamlash imkoniyati sifatida qiziqarli."
+   },
+   "ru": {
+    "t": "Стабилизация набухающих грунтов основания дорог с помощью микроорганизмов",
+    "ab": "Набухающие грунты серьёзно повреждают дорожное покрытие: по данным отчёта, ущерб от них в США вырос с 2,2 млрд долларов в 1973 году до 15 млрд долларов в 2012 году. В исследовании испытан метод осаждения кальцита (известняка) бактериями, уже имеющимися в грунте, за счёт их подпитки. В лаборатории деформация набухания искусственных глинистых смесей снизилась с 0,31–8,84% до 0,06–0,47%, прочность природных грунтов при одноосном сжатии выросла на 22–342%; в полевом испытании содержание кальцита достигло 8%, а индекс свободного набухания снизился со 114% до 29%. Интересен как возможность экологически чистого укрепления оснований дорог на глинистых и засолённых грунтах Узбекистана без цемента и извести."
    }
   },
   "fileId": "",
@@ -42382,6 +42394,10 @@
    "uz": {
     "t": "To‘lqin shakliga asoslangan ultratovush tomografiyasi bilan beton ko‘priklarning “MRT”si",
     "ab": "Beton ko‘prik elementlarining chuqur ichki shikastlarini aniqlash qiyin, oddiy tezlik tomografiyasi esa ko‘p datchik talab qiladi. Tadqiqotda bitta o‘lchovda ikki xil tasvir beruvchi usul ishlab chiqilgan: to‘lqin tezligi va akustik chiziqsizlik koeffitsienti (75 kHz uzatish, 150 kHz ikkinchi garmonika). Laboratoriyada 162 to‘lqin yo‘li bo‘yicha o‘rtacha chiziqsizlik toza betonda 1,67×10⁻⁴, ko‘pikli bo‘shliqli namunada 2,95×10⁻⁴, armaturali namunada 3,81×10⁻⁴ chiqqan, chiziqsiz usul esa kamroq datchik talab qilgan; ko‘prik tayanchidagi dala sinovida datchiklarni sirtga ulash kabi amaliy qiyinchiliklar aniqlangan. O‘zbekistondagi eskirgan beton ko‘priklarni buzmasdan tekshirish va laboratoriya imkoniyatlarini kengaytirish uchun istiqbolli yo‘nalish."
+   },
+   "ru": {
+    "t": "«МРТ» бетонных мостов с помощью ультразвуковой томографии на основе формы волны",
+    "ab": "Глубокие внутренние повреждения элементов бетонных мостов выявить сложно, а обычная скоростная томография требует много датчиков. В исследовании разработан метод, дающий за одно измерение два вида изображений: по скорости волны и по коэффициенту акустической нелинейности (возбуждение 75 kHz, вторая гармоника 150 kHz). В лаборатории по 162 волновым путям средняя нелинейность составила 1,67×10⁻⁴ для чистого бетона, 2,95×10⁻⁴ для образца с пенопластовыми пустотами и 3,81×10⁻⁴ для армированного образца, причём нелинейный метод потребовал меньше датчиков; при полевом испытании на опоре моста выявлены практические трудности, такие как контакт датчиков с поверхностью. Перспективное направление для неразрушающего контроля изношенных бетонных мостов и расширения лабораторных возможностей в Узбекистане."
    }
   },
   "fileId": "",
@@ -45319,6 +45335,14 @@
    "uz": {
     "t": "Infratuzilmani saqlashda mavjud inshootlarni 3D nuqtali bulut bilan o‘lchash va model yaratish bo‘yicha qo‘llanma (2022)",
     "ab": "Yaponiya NILIM institutining 2022-yil apreldagi qo‘llanmasi mavjud ko‘priklar va boshqa inshootlarni lazer skaner, qo‘lda ishlatiladigan SLAM qurilmalari va dronlar yordamida 3D o‘lchashni bosqichma-bosqich tushuntiradi. Usullar taqqoslanadi (masalan, statsionar skaner sekundiga ~1 mln nuqta, aniqligi ~1 mm; qo‘l SLAM qurilmalari ~±3 sm), bog‘lanish nuqtalari, skanlarni birlashtirish, filtrlash va solid/TIN modellash tartibi beriladi. O‘zbekistonda eskirgan ko‘priklar ro‘yxatini raqamlashtirish va ko‘rikdan o‘tkazishni tezlashtirish uchun tayyor metodik namuna bo‘la oladi."
+   },
+   "ru": {
+    "t": "Руководство по измерению существующих сооружений 3D облаками точек и созданию моделей для содержания инфраструктуры (2022)",
+    "ab": "Руководство японского института NILIM (апрель 2022 года) пошагово объясняет 3D-измерение существующих мостов и других сооружений с помощью лазерных сканеров, ручных SLAM-устройств и дронов. Методы сравниваются (например, стационарный сканер — ~1 млн точек в секунду, точность ~1 мм; ручные SLAM-устройства — ~±3 см), приводится порядок работы с опорными точками, сшивки сканов, фильтрации и моделирования solid/TIN. Может служить готовым методическим образцом для оцифровки перечня изношенных мостов и ускорения их осмотров в Узбекистане."
+   },
+   "en": {
+    "t": "Guide to measuring existing structures with 3D point clouds and creating models for infrastructure maintenance (2022)",
+    "ab": "The April 2022 guide of Japan's NILIM explains step by step the 3D measurement of existing bridges and other structures using laser scanners, handheld SLAM devices and drones. The methods are compared (e.g., a terrestrial scanner ~1 million points per second with ~1 mm accuracy; handheld SLAM devices ~±3 cm), and the procedure for control points, scan registration, filtering and solid/TIN modelling is given. It can serve as a ready methodological model for digitising the inventory of ageing bridges and speeding up their inspection in Uzbekistan."
    }
   },
   "fileId": "",
@@ -45357,6 +45381,14 @@
    "uz": {
     "t": "Saqlash bosqichida BIM/CIM’dan foydalanish uchun 3D model yaratish spetsifikatsiyasi (loyiha), Ko‘priklar bo‘limi (2022)",
     "ab": "Yaponiyada yangi ko‘priklar uchun loyihalash bosqichidayoq tayyorlanadigan va keyin ekspluatatsiyada ishlatiladigan BIM/CIM 3D modelga qo‘yiladigan talablar: oltita foydalanish holati (yer osti kommunikatsiyalari, tayanch qismlar, ko‘rik natijalarini vizuallashtirish, hujjat qidirish va h.k.), LOD 100–500 shkalasi (odatda LOD 200, tayanch qismlar uchun LOD 300) hamda inshoot–konstruksiya–element–detal ierarxiyasi va atributlar. O‘zbekistonda ko‘priklarni raqamli boshqarish (BIM) talablarini ishlab chiqishda tayyor andoza sifatida foydali."
+   },
+   "ru": {
+    "t": "Спецификация создания 3D-моделей для использования BIM/CIM на стадии содержания (проект), раздел «Мосты» (2022)",
+    "ab": "Требования к 3D-модели BIM/CIM, которая в Японии готовится для новых мостов ещё на стадии проектирования и затем используется при эксплуатации: шесть сценариев использования (подземные коммуникации, опорные части, визуализация результатов осмотров, поиск документов и т. д.), шкала LOD 100–500 (обычно LOD 200, для опорных частей LOD 300), а также иерархия сооружение–конструкция–элемент–деталь и атрибуты. Полезно в качестве готового образца при разработке требований к цифровому управлению мостами (BIM) в Узбекистане."
+   },
+   "en": {
+    "t": "Specification for creating 3D models for BIM/CIM use in maintenance (draft), Bridges volume (2022)",
+    "ab": "Requirements for the BIM/CIM 3D model that in Japan is prepared for new bridges already at the design stage and then used in operation: six use cases (underground utilities, bearings, visualisation of inspection results, document search, etc.), an LOD 100–500 scale (LOD 200 by default, LOD 300 for bearings), and a structure–component–element–detail hierarchy with attributes. Useful as a ready template when developing requirements for digital bridge management (BIM) in Uzbekistan."
    }
   },
   "fileId": "",
@@ -45395,6 +45427,10 @@
    "uz": {
     "t": "Yaponiyada barqaror va chidamli yo‘l infratuzilmasini rivojlantirish uchun ilg‘or texnologiyalar va me’yorlar (MLIT, 2026)",
     "ab": "MLIT Yo‘llar byurosining 2026-yil fevraldagi taqdimoti: Yaponiyada ~1,23 mln km yo‘l, ~730 ming ko‘prik va ~12 ming tunnel bor, 2014-yildan har 5 yilda yaqindan vizual ko‘rik majburiy. Tuzatuvchi ta’mirlashda xarajat 30 yilda yiliga 5,2 dan 12,3 trln iyenagacha oshishi, profilaktik ta’mirlashga o‘tish esa uni ~50% kamaytirishi ko‘rsatilgan; asfalt qayta ishlash darajasi 99,5%, 60% RAP CO2 ni 16% kamaytiradi, ko‘rik texnologiyalari katalogida 375 ta texnologiya bor. O‘zbekiston yo‘l xo‘jaligi uchun profilaktik saqlash strategiyasi va ko‘priklarni majburiy davriy ko‘rikdan o‘tkazish tizimini asoslashda kuchli dalil."
+   },
+   "ru": {
+    "t": "Передовые технологии и нормы для развития устойчивой и надёжной дорожной инфраструктуры в Японии (MLIT, 2026)",
+    "ab": "Презентация Дорожного бюро MLIT, февраль 2026 года: в Японии ~1,23 млн км дорог, ~730 тыс. мостов и ~12 тыс. тоннелей, с 2014 года обязателен близкий визуальный осмотр каждые 5 лет. Показано, что при корректирующем ремонте затраты за 30 лет вырастут с 5,2 до 12,3 трлн иен в год, а переход на профилактическое содержание снизит их примерно на 50%; уровень переработки асфальта — 99,5%, 60% RAP снижает CO2 на 16%, в каталоге технологий осмотра 375 технологий. Сильный аргумент для обоснования стратегии профилактического содержания и системы обязательного периодического осмотра мостов в дорожном хозяйстве Узбекистана."
    }
   },
   "fileId": "",
@@ -45433,6 +45469,10 @@
    "uz": {
     "t": "KICT: ko‘prik to‘sinlarini robotlar yordamida o‘rnatish — xavfli ishlarda baxtsiz hodisalarni kamaytirish (2025)",
     "ab": "Koreya KICT instituti ko‘prik to‘sinlarini yerdan masofadan boshqariladigan aniq robotlar bilan o‘rnatish texnologiyasini yaratdi; ishchilar balandlikka chiqmaydi. Maqolada 2023-yilda Koreyada 584 ta o‘limli ishlab chiqarish hodisasidan 297 tasi (50,9%) qurilishda bo‘lgani keltiriladi; texnologiya 2020-yildan ishlab chiqilib, haqiqiy qurilish maydonida sinovdan o‘tgan. O‘zbekistonda ko‘plab yo‘l o‘tkazgichlari quriladigan sharoitda montaj xavfsizligi va tezligini oshirish yo‘nalishi sifatida e’tiborga loyiq."
+   },
+   "ru": {
+    "t": "KICT: монтаж балок пролётных строений мостов с помощью роботов — снижение несчастных случаев на опасных работах (2025)",
+    "ab": "Корейский институт KICT создал технологию монтажа балок мостов точными роботами с дистанционным управлением с земли; рабочим не нужно подниматься на высоту. В статье приводится, что в 2023 году в Корее из 584 производственных несчастных случаев со смертельным исходом 297 (50,9%) пришлись на строительство; технология разрабатывается с 2020 года и прошла испытания на реальной строительной площадке. Заслуживает внимания как направление повышения безопасности и скорости монтажа в Узбекистане, где строится много путепроводов."
    }
   },
   "fileId": "",
@@ -45471,6 +45511,10 @@
    "uz": {
     "t": "KICT ko‘prik troslari xavfsizligi uchun o‘z-o‘zini diagnostika qiluvchi tizim yaratdi (2025)",
     "ab": "KICT ishlab chiqqan IoT tizimi vantli va osma ko‘priklar troslaridagi g‘ayrioddiy signallarni aniqlaydi, holatni qurilmaning o‘zida tahlil qilib, faqat muhim ma’lumotni LTE orqali yuboradi. Seul Olimpiya ko‘prigida taranglik o‘lchashdagi o‘rtacha xato 0,5%, 307 m minorada ma’lumot qabul qilish 99% va taranglikni aniqlash 98,5% bo‘lgan; Filippindagi Panguil Bay ko‘prigida sinov o‘tkazilmoqda. O‘zbekistonda yangi quriladigan katta ko‘priklar uchun arzon uzluksiz monitoring namunasi."
+   },
+   "ru": {
+    "t": "KICT создал систему самодиагностики для безопасности вантов мостов (2025)",
+    "ab": "Разработанная KICT IoT-система выявляет аномальные сигналы в вантах вантовых и висячих мостов, анализирует их состояние непосредственно на устройстве и передаёт по LTE только значимые данные. На Олимпийском мосту в Сеуле средняя погрешность измерения натяжения составила 0,5%, приём данных на 307-метровом пилоне — 99%, обнаружение натяжения — 98,5%; испытания проводятся на мосту Panguil Bay на Филиппинах. Пример недорогого непрерывного мониторинга для новых крупных мостов в Узбекистане."
    }
   },
   "fileId": "",
@@ -45509,6 +45553,10 @@
    "uz": {
     "t": "KICT o‘rnatish vaqtini ikki baravar qisqartiruvchi beton kompozit mat texnologiyasini yaratdi (2025)",
     "ab": "Tola qatlamlari orasiga beton joylangan mat suv sepilgandan keyin taxminan 1 soatda qotadi, og‘ir texnikasiz qo‘lda yotqiziladi, yomg‘ir suvi singishi va cho‘kishning oldini oladi; o‘rnatish vaqti avvalgi mahsulotlarga nisbatan yarmidan ko‘proq qisqargan, Filippinda dala sinovidan o‘tgan. O‘zbekistonda qishloq va fermer yo‘llarini, ariq bo‘yidagi va tog‘li hududlardagi kam harakatli yo‘llarni arzon va tez qoplash uchun qiziqarli yechim."
+   },
+   "ru": {
+    "t": "KICT создал технологию бетонного композитного мата, вдвое сокращающую время монтажа (2025)",
+    "ab": "Мат с бетоном между слоями волокна твердеет примерно через 1 час после смачивания водой, укладывается вручную без тяжёлой техники, предотвращает впитывание дождевой воды и просадки; время монтажа сократилось более чем вдвое по сравнению с прежними продуктами, технология прошла полевые испытания на Филиппинах. Интересное решение для дешёвого и быстрого покрытия сельских и фермерских дорог, дорог вдоль арыков и малоинтенсивных дорог в горных районах Узбекистана."
    }
   },
   "fileId": "",
@@ -45547,6 +45595,10 @@
    "uz": {
     "t": "SEOULTECH ko‘prik shikastlanishini uzoq muddat kuzatish uchun sun’iy intellekt tizimini yaratdi (2026)",
     "ab": "Tizim dastlabki dron suratlaridan ko‘prikning 3D modelini quradi va keyingi ko‘rik suratlarini unga moslab, darz, betonning ko‘chishi va suv sizishini vaqt bo‘yicha kuzatadi. Faol foydalanilayotgan oldindan zo‘riqtirilgan beton ko‘prikda 120 kun sinovda qo‘lda o‘lchashga nisbatan maksimal xato 4,61% bo‘lgan (tekis elementlar uchun eng mos). O‘zbekistonda eskirgan temirbeton ko‘priklarni dron bilan arzon va muntazam ko‘rikdan o‘tkazishda qo‘llash mumkin."
+   },
+   "ru": {
+    "t": "SEOULTECH создал систему искусственного интеллекта для долгосрочного мониторинга повреждений мостов (2026)",
+    "ab": "Система строит 3D-модель моста по первичным снимкам с дрона и, совмещая с ней снимки последующих осмотров, отслеживает во времени трещины, отслоение бетона и протечки воды. При 120-дневном испытании на эксплуатируемом мосту из предварительно напряжённого бетона максимальная погрешность относительно ручных измерений составила 4,61% (наиболее подходит для плоских элементов). Может применяться в Узбекистане для недорогого регулярного осмотра изношенных железобетонных мостов с помощью дронов."
    }
   },
   "fileId": "",
@@ -45585,6 +45637,10 @@
    "uz": {
     "t": "LTA yillik hisoboti 2025/26 (Singapur Quruqlik transporti boshqarmasi)",
     "ab": "Hisobotda 2025/26 moliyaviy yilda Singapurda temir yo‘l tarmog‘ining kengayishi (kuniga ~3,7 mln safar), Shimol–Janub koridorida avtobus, piyoda va velosipedchilar uchun joy ajratilishi, «Friendly Streets» dasturi, shaxsiy harakat vositalari qoidalarining kuchaytirilishi va Quruqlik transporti bosh rejasini yangilash bo‘yicha 7000 dan ortiq jamoatchilik muhokamalari bayon qilingan. O‘zbekistonda shahar ko‘chalarini qayta rejalashtirish va transport siyosatini jamoatchilik bilan birga ishlab chiqish uchun tajriba manbai."
+   },
+   "ru": {
+    "t": "Годовой отчёт LTA 2025/26 (Управление наземного транспорта Сингапура)",
+    "ab": "В отчёте описаны расширение железнодорожной сети Сингапура в 2025/26 финансовом году (~3,7 млн поездок в сутки), выделение места для автобусов, пешеходов и велосипедистов в коридоре Север–Юг, программа «Friendly Streets», ужесточение правил для средств индивидуальной мобильности и более 7000 общественных обсуждений по обновлению генерального плана наземного транспорта. Источник опыта для перепланировки городских улиц и совместной с общественностью разработки транспортной политики в Узбекистане."
    }
   },
   "fileId": "",
@@ -45623,6 +45679,10 @@
    "uz": {
     "t": "Ekologik toza yo‘llarga yo‘l ochish (LTA, 2023)",
     "ab": "Singapurda ko‘pchilik yo‘llar asfaltbetondan (≈95% tosh material, 5% bitum), og‘ir yuklangan chorrahalar va avtobus bekatlari esa sement-betondan quriladi. Plastik chiqindi qo‘shilgan asfalt shahar yo‘llarida 12 oy kuzatuvda chuqurcha va darz bermagan, chidamlilik 30% oshgani aytiladi; avtobus bekatlarida sintetik tolali beton sinalgan. O‘zbekistonda plastik chiqindilarni utilizatsiya qilish va avtobus bekatlarida g‘ildirak izi muammosini hal qilishda foydali tajriba."
+   },
+   "ru": {
+    "t": "Прокладывая путь к экологичным дорогам (LTA, 2023)",
+    "ab": "В Сингапуре большинство дорог строится из асфальтобетона (≈95% каменного материала, 5% битума), а сильно нагруженные перекрёстки и автобусные остановки — из цементобетона. Асфальт с добавкой пластиковых отходов на городских дорогах за 12 месяцев наблюдения не дал выбоин и трещин, сообщается о росте долговечности на 30%; на автобусных остановках испытан бетон с синтетической фиброй. Полезный опыт для утилизации пластиковых отходов и решения проблемы колейности на автобусных остановках в Узбекистане."
    }
   },
   "fileId": "",
@@ -45661,6 +45721,10 @@
    "uz": {
     "t": "ERP 2 ga o‘tish uchun yangi yo‘l chiziqlari va belgilari (LTA, 2026)",
     "ab": "Singapur 2027-yil 1-yanvardan sun’iy yo‘ldosh (GNSS) asosidagi ERP 2 yo‘l to‘lovi tizimiga o‘tadi, shuning uchun ramkali portallar kerak bo‘lmaydi; to‘lov zonalari endi har bir bo‘lakdagi ko‘k «ERP» belgilar va «ERP Charge Zone» belgisi bilan ko‘rsatiladi. 95 ta portal 2027-yil iyungacha olib tashlanadi, ro‘yxatdan o‘tgan avtomobillarning 98% dan ortig‘i bortdagi qurilma bilan jihozlangan. O‘zbekistonda pullik avtomobil yo‘llari va shahar markaziga kirish to‘lovini joriy etishda portalsiz yechim namunasi."
+   },
+   "ru": {
+    "t": "Новая дорожная разметка и знаки для перехода на ERP 2 (LTA, 2026)",
+    "ab": "С 1 января 2027 года Сингапур переходит на систему платы за проезд ERP 2 на основе спутниковой навигации (GNSS), поэтому рамные порталы больше не нужны; зоны оплаты теперь обозначаются синей разметкой «ERP» на каждой полосе и знаком «ERP Charge Zone». 95 порталов будут демонтированы до июня 2027 года, более 98% зарегистрированных автомобилей оснащены бортовым устройством. Пример безпортального решения для внедрения платных автомобильных дорог и платы за въезд в центр города в Узбекистане."
    }
   },
   "fileId": "",
@@ -45699,6 +45763,10 @@
    "uz": {
     "t": "Yo‘l bitumlari uchun dala sharoitida tasdiqlangan eskirtirish protokollari: kimyo-reologik va ma’lumotlarga asoslangan tahlil (PhD, 2026)",
     "ab": "TU Delftda 2026-yil fevralda himoya qilingan PhD dissertatsiya laboratoriyadagi bitum eskirtirish usullari (RTFOT/PAV kabi) dala eskirishiga mos kelmasligi va bu erta darz ketishga olib kelishini o‘rganadi. Muallif atrof-muhit omillarining kimyo-reologik ta’sirini, yangi tezlashtirilgan eskirtirish protokolini hamda spektroskopiya va mashinali o‘qitishni birlashtirgan usulni taklif qiladi. Issiq quyoshli va keskin kontinental iqlimli O‘zbekistonda bitum tez eskiradi, shuning uchun mahalliy bitum sifatini baholash usullarini takomillashtirishda bevosita foydali."
+   },
+   "ru": {
+    "t": "Подтверждённые в полевых условиях протоколы старения дорожных битумов: химико-реологический анализ и анализ на основе данных (PhD, 2026)",
+    "ab": "Диссертация PhD, защищённая в TU Delft в феврале 2026 года, изучает несоответствие лабораторных методов старения битума (таких как RTFOT/PAV) полевому старению, приводящее к раннему трещинообразованию. Автор предлагает учёт химико-реологического воздействия факторов окружающей среды, новый протокол ускоренного старения и метод, объединяющий спектроскопию и машинное обучение. В Узбекистане с жарким солнечным и резко континентальным климатом битум стареет быстро, поэтому работа непосредственно полезна для совершенствования методов оценки качества местного битума."
    }
   },
   "fileId": "",
@@ -45737,6 +45805,10 @@
    "uz": {
     "t": "Eskirgan bitumni qayta ishlashda regeneratsiya mexanizmi va baholash usulining ko‘p masshtabli tadqiqi (PhD, 2024)",
     "ab": "Dissertatsiyada to‘rt xil regenerator (bio-moy, ishlatilgan motor moyi, naften va aromatik moylar) molekulyar dinamika va laboratoriya sinovlari bilan taqqoslangan: moslik bo‘yicha aromatik moy eng yaxshi, diffuziya koeffitsiyentlari 10⁻¹¹–10⁻¹⁰ m²/s oralig‘ida, charchoq muddatini eng ko‘p bio-moy oshiradi; yuqori haroratda g‘ildirak izi bo‘yicha yemirilish harorati asosiy ko‘rsatkich deb topilgan. O‘zbekistonda frezalangan eski asfaltni (RAP) qayta ishlatish va mahalliy chiqindi moylardan regenerator tayyorlashda ilmiy asos bo‘ladi."
+   },
+   "ru": {
+    "t": "Многомасштабное исследование механизма регенерации и метода оценки при переработке состаренного битума (PhD, 2024)",
+    "ab": "В диссертации четыре вида регенераторов (биомасло, отработанное моторное масло, нафтеновое и ароматическое масла) сравнены методами молекулярной динамики и лабораторными испытаниями: по совместимости лучшим является ароматическое масло, коэффициенты диффузии лежат в диапазоне 10⁻¹¹–10⁻¹⁰ m²/s, усталостную долговечность больше всего повышает биомасло; при высоких температурах основным показателем признана температура разрушения по колееобразованию. Служит научной основой для повторного использования фрезерованного старого асфальта (RAP) и приготовления регенераторов из местных отработанных масел в Узбекистане."
    }
   },
   "fileId": "",
@@ -45775,6 +45847,10 @@
    "uz": {
     "t": "Muzlash-ko‘tarilish va erish-cho‘kishga duchor bo‘lgan asfalt qoplamalar ishini baholashning mexanistik asosi (PhD, 2026)",
     "ab": "KTHda himoya qilingan dissertatsiyada yo‘l poyi gruntining muzlab ko‘tarilishi va erib cho‘kishini hisoblovchi termomexanik model asfaltning shikastlanish modeli bilan birlashtirildi; Kiruna iqlim ma’lumotlari bilan sinab ko‘rilib, g‘ovaklik, muz va suv taqsimoti, sirt deformatsiyasi va asfaltdagi shikastlanish o‘sishi kuzatildi, yumshatish choralarini baholash ham mumkin. O‘zbekistonning tog‘li va shimoliy hududlarida (masalan, Qamchiq, Toshkent–O‘sh yo‘nalishi) bahorgi erish davridagi yo‘l buzilishlarini hisoblashda metodik namuna."
+   },
+   "ru": {
+    "t": "Механистическая основа оценки работы асфальтовых покрытий, подверженных морозному пучению и осадке при оттаивании (PhD, 2026)",
+    "ab": "В диссертации, защищённой в KTH, термомеханическая модель морозного пучения и осадки при оттаивании грунта земляного полотна объединена с моделью повреждения асфальта; при проверке на климатических данных Кируны прослежены пористость, распределение льда и воды, деформация поверхности и рост повреждений в асфальте, возможна также оценка мер по смягчению. Методический образец для расчёта разрушений дорог в период весеннего оттаивания в горных и северных районах Узбекистана (например, Камчик, направление Ташкент–Ош)."
    }
   },
   "fileId": "",
@@ -45813,6 +45889,10 @@
    "uz": {
     "t": "Shimoliy Shvetsiyada shahar ko‘chalari qoplamalarini saqlash va boshqarish: amaliyot, muammolar va holat modellari (PhD, 2025)",
     "ab": "Dissertatsiya kichik munitsipalitetlar ko‘cha qoplamalarini qanday saqlashini o‘rganadi: eng ko‘p uchraydigan nuqsonlar chuqurchalar, notekislik va to‘rsimon darzlar, avtomatik ma’lumot yig‘ish va qoplama boshqaruv tizimlari kam qo‘llaniladi. Skelleftea shahrining PCI ma’lumotlarida random forest modeli eng aniq bashorat bergan, sigmasimon yomonlashish egri chiziqlari tuzilgan, frezalash va qayta qoplash narx–samara jihatidan muvozanatli deb topilgan. O‘zbekiston shahar va tuman ko‘chalari uchun arzon qoplama boshqaruv tizimini joriy etishda bevosita qo‘llanadigan yondashuv."
+   },
+   "ru": {
+    "t": "Содержание и управление покрытиями муниципальных улиц на севере Швеции: практика, проблемы и модели состояния (PhD, 2025)",
+    "ab": "Диссертация изучает, как небольшие муниципалитеты содержат покрытия улиц: наиболее распространённые дефекты — выбоины, неровность и сетчатые трещины, автоматизированный сбор данных и системы управления покрытиями применяются мало. На данных PCI города Шеллефтео наиболее точный прогноз дала модель random forest, построены сигмоидальные кривые деградации, а фрезерование с повторной укладкой покрытия признано сбалансированным по соотношению цена–эффективность. Подход напрямую применим при внедрении недорогой системы управления покрытиями для городских и районных улиц Узбекистана."
    }
   },
   "fileId": "",
@@ -45851,6 +45931,10 @@
    "uz": {
     "t": "Arzon, iqlimga kam ta’sir qiluvchi va qurish oson ko‘priklarni loyihalash yondashuvi (PhD, 2025)",
     "ab": "Dissertatsiya buyurtmachi, pudratchi va loyihachi manfaatlari mos kelmasligi uzoq muddatli unumdorlikka to‘sqinlik qilishini ko‘rsatadi; «set-based design» usuli ko‘prik kesimidagi materialni kamaytirib, narx va CO2 chiqindisini pasaytirgan, bir turdagi ko‘priklar guruhini birga optimallashtirish takrorlanish hisobiga vaqt va pul tejagan. Gofrirlangan po‘lat–grunt kompozit ko‘priklar uchun ehtimoliy tahlil kamroq konservativ yuk modelini qo‘llash mumkinligini ko‘rsatgan. O‘zbekistonda ko‘plab kichik ko‘prik va quvurlarni qayta qurishda tipik loyihalarni optimallashtirish uchun foydali."
+   },
+   "ru": {
+    "t": "Подход к проектированию экономичных, климатически рациональных и технологичных в строительстве мостов (PhD, 2025)",
+    "ab": "Диссертация показывает, что несовпадение интересов заказчика, подрядчика и проектировщика препятствует долгосрочному росту производительности; метод «set-based design» сократил расход материала в сечении моста, снизив стоимость и выбросы CO2, а совместная оптимизация группы однотипных мостов сэкономила время и деньги за счёт повторяемости. Для гофрированных стальных грунтово-композитных мостов вероятностный анализ показал возможность применения менее консервативной модели нагрузки. Полезно для оптимизации типовых проектов при реконструкции множества малых мостов и труб в Узбекистане."
    }
   },
   "fileId": "",
@@ -45895,6 +45979,10 @@
    "uz": {
     "t": "Har xil yuklamalarda asfalt qoplama ustki qatlami materiallarining g‘ildirak izi bo‘yicha haroratga bog‘liq modellari (2025)",
     "ab": "Besh xil bitumli (70#, 50#, 30#, SBS va yuqori modulli) AC-13 va AC-16 aralashmalarida harorat oshishi bilan dinamik barqarorlik S-simon egri bo‘yicha keskin tushishi, iz chuqurligi esa eksponensial o‘sishi aniqlangan. «O‘tish harorati» oddiy bitumlar uchun 39–46 °C, SBS va yuqori modulli bitum uchun 56 °C; yuklama, harorat va takrorlanishlar soniga bog‘liq iz modeli korrelyatsiyasi 0,95 dan yuqori. Yozda qoplama harorati 60 °C dan oshadigan O‘zbekistonda bitum markasini tanlash va polimer bitumni asoslashda bevosita foydali."
+   },
+   "ru": {
+    "t": "Зависящие от температуры модели колееобразования материалов верхнего слоя асфальтового покрытия при различных нагрузках (2025)",
+    "ab": "Установлено, что в смесях AC-13 и AC-16 с пятью видами битума (70#, 50#, 30#, SBS и высокомодульный) с ростом температуры динамическая устойчивость резко падает по S-образной кривой, а глубина колеи растёт экспоненциально. «Температура перехода» для обычных битумов — 39–46 °C, для SBS и высокомодульного битума — 56 °C; корреляция модели колеи в зависимости от нагрузки, температуры и числа повторений превышает 0,95. Непосредственно полезно для выбора марки битума и обоснования применения полимербитума в Узбекистане, где летом температура покрытия превышает 60 °C."
    }
   },
   "fileId": "",
@@ -45934,6 +46022,10 @@
    "uz": {
     "t": "Iqlim o‘zgarishi muammolariga javob beruvchi asfalt yo‘l qoplamalari — sharh (2022)",
     "ab": "Maqola iqlim o‘zgarishi asfalt qoplama materiallari, loyihasi va holatiga qanday ta’sir qilishini va mavjud yechimlarni (bitum tanlash, sovuq/o‘tkazuvchan qoplamalar, drenaj, loyihalash iqlim ma’lumotlarini yangilash) umumlashtiradi; keltirilgan tadqiqotlarga ko‘ra 20 yilda charchoq shikastlanishi 2–9%, g‘ildirak izi 9–40% oshishi mumkin. O‘zbekistonda isib borayotgan yozlar sharoitida yo‘l me’yorlarida harorat parametrlarini qayta ko‘rib chiqish uchun asos."
+   },
+   "ru": {
+    "t": "Асфальтовые дорожные покрытия, отвечающие на вызовы изменения климата, — обзор (2022)",
+    "ab": "Статья обобщает, как изменение климата влияет на материалы, проектирование и состояние асфальтовых покрытий, и существующие решения (подбор битума, охлаждающие/проницаемые покрытия, дренаж, обновление климатических данных для проектирования); по приведённым исследованиям за 20 лет усталостные повреждения могут возрасти на 2–9%, колееобразование — на 9–40%. Основание для пересмотра температурных параметров в дорожных нормах в условиях всё более жаркого лета в Узбекистане."
    }
   },
   "fileId": "",
@@ -45972,6 +46064,10 @@
    "uz": {
     "t": "Asfaltbeton qoplamada g‘ildirak izi hosil bo‘lishi bo‘yicha sharh (2023)",
     "ab": "Sharhda iz hosil bo‘lish mexanizmlari, o‘lchash va og‘irlik mezonlari (6–13 mm yengil, 13–25 mm o‘rta, 25 mm dan ortiq og‘ir), ichki va tashqi omillar, laboratoriya sinovlari, bashorat modellari va kamaytirish choralari bir joyga jamlangan; AASHTO bo‘yicha ~28 mm iz qoplamaning xizmat ko‘rsatkichini 4,2 dan 2,5 gacha tushiradi. O‘zbekiston yo‘llarida eng ko‘p uchraydigan nuqson — g‘ildirak izi bo‘yicha talaba va muhandislar uchun yaxlit qo‘llanma."
+   },
+   "ru": {
+    "t": "Обзор колееобразования в асфальтобетонном покрытии (2023)",
+    "ab": "В обзоре собраны механизмы колееобразования, методы измерения и критерии тяжести (6–13 мм — лёгкая, 13–25 мм — средняя, более 25 мм — тяжёлая), внутренние и внешние факторы, лабораторные испытания, прогнозные модели и меры по снижению; по AASHTO колея ~28 мм снижает показатель эксплуатационного состояния покрытия с 4,2 до 2,5. Целостное пособие для студентов и инженеров по колейности — наиболее распространённому дефекту на дорогах Узбекистана."
    }
   },
   "fileId": "",
@@ -46013,6 +46109,10 @@
    "uz": {
     "t": "Kuchsiz yo‘l poyi gruntini turli qo‘shimchalar bilan yaxshilash (2022)",
     "ab": "Bo‘kuvchi gil grunt avval 20–50% qum, so‘ng 2–6% ohak, sement pechi changi, shisha tola, polimer va gips bilan mustahkamlangan: 50% qumda CBR 4,9 dan 9,8 gacha oshgan, plastiklik soni 15,5 dan 9,3 gacha tushgan; 6% ohak yoki sement changi eng katta samara bergan, 4% dan ortiq gips esa CBR ni pasaytirgan. Sement changi O‘zbekiston sement zavodlarida chiqindi sifatida ko‘p, shuning uchun mahalliy gil va lyoss gruntlarni arzon mustahkamlashda qo‘llash imkoniyati bor."
+   },
+   "ru": {
+    "t": "Улучшение слабого грунта земляного полотна различными добавками (2022)",
+    "ab": "Набухающий глинистый грунт сначала укрепляли 20–50% песка, затем 2–6% извести, пыли цементных печей, стекловолокна, полимера и гипса: при 50% песка CBR вырос с 4,9 до 9,8, число пластичности снизилось с 15,5 до 9,3; наибольший эффект дали 6% извести или цементной пыли, а гипс свыше 4% снижал CBR. Цементной пыли как отхода много на цементных заводах Узбекистана, поэтому есть возможность её применения для дешёвого укрепления местных глинистых и лёссовых грунтов."
    }
   },
   "fileId": "",
@@ -46056,6 +46156,10 @@
    "uz": {
     "t": "Har xil turdagi gruntlarni gidravlik bog‘lovchi bilan stabilizatsiyalash (2023)",
     "ab": "Serbiyaning Voevodina hududidagi 15 joydan olingan gil va changsimon qum gruntlar 3, 5, 7 va 9% sement–ohak bog‘lovchi bilan aralashtirilib, 7 va 28 kunlik siqilish va bilvosita cho‘zilishga mustahkamlik hamda CBR bo‘yicha sinalgan; bog‘lovchi ko‘paygan sari yuk ko‘tarish qobiliyati oshgan, ammo changsimon qumlarda samara gillarga nisbatan kamroq. O‘zbekistondagi changsimon lyoss gruntlar uchun bog‘lovchi miqdorini tanlashda solishtirma ma’lumot beradi."
+   },
+   "ru": {
+    "t": "Стабилизация грунтов различных типов гидравлическим вяжущим (2023)",
+    "ab": "Глинистые и пылеватые песчаные грунты, отобранные в 15 пунктах края Воеводина (Сербия), были смешаны с 3, 5, 7 и 9% цементно-известкового вяжущего и испытаны на прочность при сжатии и непрямом растяжении в возрасте 7 и 28 суток, а также по CBR; с увеличением содержания вяжущего несущая способность повышалась, однако у пылеватых песков эффект был меньше, чем у глин. Даёт сравнительные данные для подбора количества вяжущего для пылеватых лёссовых грунтов Узбекистана."
    }
   },
   "fileId": "",
@@ -46098,6 +46202,10 @@
    "uz": {
     "t": "Keramika chiqindisi va sementning yo‘l asos qatlami mexanik, gidravlik xossalari va mikrostrukturasiga ta’siri (2024)",
     "ab": "Asos qatlami gruntiga 5–15% maydalangan keramika chiqindisi va 1,5–2% sement qo‘shilganda filtratsiya ~100% kamaygan, cho‘kish ~43% kamaygan, nam va suvga botirilgan holatda siqilishga mustahkamlik mos ravishda ~182% va 20 baravar oshgan. O‘zbekistonda g‘isht-keramika zavodlari chiqindisini yo‘l asosida ishlatish va sho‘r, namlanuvchi gruntli hududlarda asos qatlamini mustahkamlash uchun istiqbolli."
+   },
+   "ru": {
+    "t": "Влияние керамических отходов и цемента на механические и гидравлические свойства и микроструктуру основания дорожной одежды (2024)",
+    "ab": "При добавлении в грунт основания 5–15% измельчённых керамических отходов и 1,5–2% цемента фильтрация снизилась на ~100%, осадка — на ~43%, а прочность на сжатие во влажном и водонасыщенном состоянии выросла соответственно на ~182% и в 20 раз. Перспективно для использования отходов кирпично-керамических заводов Узбекистана в основаниях дорог и для укрепления оснований в районах с засолёнными, переувлажняемыми грунтами."
    }
   },
   "fileId": "",
