@@ -1,6 +1,35 @@
 {
- "v": "2026-12-05",
+ "v": "2026-12-11",
  "items": [
+  {
+   "id": "aholi-punktlarida-transport-va-kocha-yol-tarmogi",
+   "title": "Aholi punktlarida transport va ko‘cha-yo‘l tarmog‘ini shaharsozlik jihatidan rejalashtirish",
+   "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+   "date": "2026-12-11",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "ShNQ 2.07.01-23",
+    "ko‘cha-yo‘l tarmog‘i",
+    "magistral ko‘cha",
+    "jamoat transporti bekati",
+    "avtoturargoh",
+    "qizil chiziq",
+    "yoqilg‘i quyish shoxobchasi"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 2068,
+    "15": 3588,
+    "20": 5030
+   }
+  },
   {
    "id": "avtomobil-tunnellarini-loyihalash",
    "title": "Avtomobil tunnellarini loyihalash: qoplama, shamollatish, yoritish va xavfsizlik",

@@ -1,0 +1,1047 @@
+{
+ "id": "aholi-punktlarida-transport-va-kocha-yol-tarmogi",
+ "title": "Aholi punktlarida transport va ko‘cha-yo‘l tarmog‘ini shaharsozlik jihatidan rejalashtirish",
+ "subject": "Shahar ko‘chalari va yo‘llarini loyihalash",
+ "date": "2026-12-11",
+ "checked": "2026-12-11",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "ShNQ 2.07.01-23",
+  "ko‘cha-yo‘l tarmog‘i",
+  "magistral ko‘cha",
+  "jamoat transporti bekati",
+  "avtoturargoh",
+  "qizil chiziq",
+  "yoqilg‘i quyish shoxobchasi"
+ ],
+ "src": {
+  "r": {
+   "s": "ShNQ 2.07.01-23",
+   "t": "ShNQ 2.07.01-23 «Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish» (Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 20-maydagi buyrug‘i bilan tasdiqlangan, AV tomonidan 24.06.2024 da 261-son bilan ro‘yxatga olingan; 2025–2026-yillardagi o‘zgartishlar bilan)",
+   "u": "https://lex.uz/docs/7024185",
+   "st": "amended"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar va qishloqlarning transport tizimi bir kunda paydo bo‘lmaydi: uning skeleti — magistral ko‘chalar, jamoat transporti yo‘nalishlari, avtoturargohlar va yoqilg‘i quyish shoxobchalarining o‘rni — aholi punktining bosh rejasi va boshqa shaharsozlik hujjatlarida o‘nlab yillar oldin belgilab qo‘yiladi. Keyinchalik yo‘l muhandisi aynan shu rejada ajratilgan qizil chiziqlar ichida ko‘chani loyihalaydi. Agar rejalashtirish bosqichida ko‘cha-yo‘l tarmog‘i zichligi, bekatlar orasidagi masofa yoki turar joydan yo‘lgacha bo‘lgan oraliq noto‘g‘ri belgilansa, uni keyin loyihalash yo‘li bilan tuzatish juda qimmatga tushadi yoki umuman imkonsiz bo‘ladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston Respublikasida aholi punktlari hududlarini rejalashtirish talablari amaldagi **ShNQ 2.07.01-23 «Aholi punktlarining hududlarini rivojlantirish va qurishni shaharsozlik jihatidan rejalashtirish»** shaharsozlik normalari va qoidalarida belgilangan. Hujjat Qurilish va uy-joy kommunal xo‘jaligi vazirining 2024-yil 20-maydagi buyrug‘i bilan tasdiqlangan va Adliya vazirligida 2024-yil 24-iyunda 261-son bilan ro‘yxatga olingan; keyinchalik unga 2025–2026-yillarda o‘zgartishlar kiritilgan. Ushbu ma’ruzada hujjatning 8-bobi — muhandislik va transport infratuzilmalari zonalari, aniqrog‘i uning transport va ko‘cha-yo‘l tarmog‘iga oid paragraflari ko‘rib chiqiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga aholi punktlari transport tizimini shaharsozlik darajasida rejalashtirishning me’yoriy asoslarini tushuntirish: tashqi yo‘llarning aholi punktiga nisbatan joylashuvi, ko‘cha-yo‘l tarmog‘i tasnifi, magistral yo‘l va ko‘chalarga qo‘yiladigan talablar, jamoat transporti, velosiped infratuzilmasi, avtoturargohlar hamda avtoservis obyektlarini joylashtirish qoidalari. Barcha raqamli qiymatlar me’yorning tegishli bandi ko‘rsatilgan holda keltiriladi.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Me’yoriy asos va 8-bobning tuzilishi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.01-23 ning 8-bobi muhandislik va transport infratuzilmalari zonalariga bag‘ishlangan. Bob boshidagi umumiy talablarga ko‘ra, bu zonalarda havo, temir yo‘l, avtomobil, daryo va quvur transporti inshootlari, aloqa vositalari va muhandislik jihozlari joylashtiriladi [[r|179-band]]. Transport infratuzilmasini rivojlantirish shaharsozlik hujjatlari va maxsus sxemalar asosida belgilanadi; joy tanlash va qurilish jarayonida daraxt va butalar, zarur bo‘lsa ko‘chirib o‘tqazish yo‘li bilan, saqlab qolinishi kerak [[r|296-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Rejalashtirishda jamoat markazlari, turar joy, landshaft-rekreatsiya va ko‘kalamzor hududlarni tranzit va yuk harakatidan himoya qilish uchun zaxira hududlar ko‘zda tutiladi, transport kesishuv (almashuv) tugunlari ham shu tizimga kiritiladi [[r|297-band]]. Avtomobillashuv darajasi statistik ma’lumotlar asosida, hududning ijtimoiy, iqtisodiy, geografik va funksional xususiyatlarini hisobga olgan holda hisoblanadi [[r|298-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "ShNQ 2.07.01-23 8-bobining transportga oid paragraflari",
+   "head": [
+    "Paragraf",
+    "Mazmuni",
+    "Bandlar"
+   ],
+   "rows": [
+    [
+     "12-§",
+     "Transport va ko‘cha-yo‘l tarmoqlari",
+     "296–298"
+    ],
+    [
+     "13-§",
+     "Tashqi va shahar atrofi transporti",
+     "299–307"
+    ],
+    [
+     "14-§",
+     "Ko‘cha-yo‘l tarmog‘i",
+     "308–313"
+    ],
+    [
+     "15-§",
+     "Magistral yo‘llar",
+     "314–324"
+    ],
+    [
+     "16-§",
+     "Shahar ahamiyatidagi magistral ko‘chalar",
+     "325–349"
+    ],
+    [
+     "17–20-§",
+     "Tashqi transport: temir yo‘l, havo, daryo transporti",
+     "350–375"
+    ],
+    [
+     "21–22-§",
+     "Jamoat transporti, metropolitenlar",
+     "376–399"
+    ],
+    [
+     "23-§",
+     "Velosiped infratuzilmasi",
+     "400–408"
+    ],
+    [
+     "24–26-§",
+     "Texnik xizmat ko‘rsatish, yoqilg‘i quyish shoxobchalari, avtokorxonalar va garajlar",
+     "409–432"
+    ]
+   ],
+   "src": "r|296–432-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Muhim jihat shundaki, ShNQ 2.07.01-23 yo‘l va ko‘chalarning konstruktiv yechimlarini to‘liq takrorlamaydi, balki ularni boshqa amaldagi me’yorlarga yo‘naltiradi. Umumiy foydalanishdagi yo‘llarning aholi punktlari orqali o‘tadigan qismlari ShNQ 2.05.02-23 va ShNQ 2.07.06-24 bo‘yicha loyihalanadi [[r|301-band]]; ko‘cha va yo‘llarning reja va ko‘ndalang kesim elementlari ShNQ 2.07.06-24 ga [[r|311-band]], yo‘l poyi va yo‘l to‘shamasi konstruksiyalari esa ShNQ 2.05.02-23 ga muvofiq qabul qilinadi [[r|330-band]]. Demak, rejalashtiruvchi hujjat «qayerda va qancha» degan savolga, loyihalash me’yorlari esa «qanday» degan savolga javob beradi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘cha profilida muhandislik tarmoqlarini joylashtirish ham yo‘l muhandisi uchun ahamiyatli. Yer osti tarmoqlari ko‘cha ko‘ndalang kesimi ichida — piyodalar yo‘laklari yoki ajratuvchi tasmalar ostida, transheya yoki tunnellarda joylashtiriladi [[r|188-band]]. Qatnov qismining kengligi 22 m dan ortiq bo‘lsa, suv quvurlari ko‘chaning ikkala tomonida yotqiziladi [[r|189-band]]. Qatnov qismlarini rekonstruksiya qilishda yo‘l ostidagi tarmoqlarni piyodalar yo‘laklari yoki ajratuvchi tasmalar ostiga ko‘chirish mumkin [[r|190-band]]. Tarmoqlarni joylashtirishda harakatga to‘sqinlik va yo‘l qoplamasining shikastlanishini kamaytirish talab qilinadi [[r|186-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tashqi yo‘llar va aholi punkti",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tashqi va shahar atrofi transporti yagona transport tarmog‘ining bir qismi hisoblanadi; avtomobil yo‘llari xalqaro, davlat va mahalliy ahamiyatdagi yo‘llarga bo‘linadi [[r|299-band]]. Umumiy foydalanishdagi yo‘llar aholi punktlarini ularning istiqboldagi chegaralaridan tashqarida aylanib o‘tishi kerak [[r|300-band]]. Asoslangan hollarda umumiy foydalanishdagi yo‘llarni shahar orqali o‘tkazishga yo‘l qo‘yiladi va ular ShNQ 2.05.02-23 bo‘yicha loyihalanadi [[r|305-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Istiqboldagi chegara ichida yo‘llar qurilishdan bo‘sh hududlar orqali o‘tkaziladi; bunda shovqindan himoya sifatida jarlik, soy kabi relyef elementlaridan foydalaniladi, turar joy, ijtimoiy, rekreatsiya va madaniy meros muhofazasi zonalari chetlab o‘tiladi [[r|306-band]]. Aholi punktlari ichida yo‘llar bo‘ylab shovqin va chiqindi gazlar ta’sirini kamaytiruvchi, kengligi kamida 10 m bo‘lgan himoya ko‘kalamzor tasmasi barpo etiladi [[r|304-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Umumiy foydalanishdagi yo‘l o‘qidan eng kichik masofalar",
+   "head": [
+    "Qaysi hudud chegarasigacha",
+    "Yo‘l toifasi",
+    "Masofa, m",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Turar joy zonasi chegarasi",
+     "I–III",
+     "100",
+     "[[r|302-band]]"
+    ],
+    [
+     "Bog‘dorchilik, uzumchilik va polizchilik shirkatlari chegarasi",
+     "I–III",
+     "50",
+     "[[r|303-band]]"
+    ],
+    [
+     "Bog‘dorchilik, uzumchilik va polizchilik shirkatlari chegarasi",
+     "IV",
+     "25",
+     "[[r|303-band]]"
+    ],
+    [
+     "Bog‘dorchilik, uzumchilik va polizchilik shirkatlari chegarasi",
+     "V",
+     "me’yorlanmaydi",
+     "[[r|303-band]]"
+    ]
+   ],
+   "src": "r|302–303-bandlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shahar atrofidagi qatnov uchun me’yor o‘rtacha yo‘l vaqtini cheklaydi: eng yirik va yirik shaharlar uchun 40 daqiqa, katta va o‘rta shaharlar uchun 30 daqiqa, kichik shaharlar va shaharchalar uchun 20 daqiqadan oshmasligi kerak; piyodaning shahar atrofi transporti bekatigacha yuradigan masofasi 1 km dan oshmasligi lozim [[r|307-band]]. Bu talab shahar atrofi yo‘nalishlari va ular bilan bog‘liq yo‘llarni rejalashtirishda asosiy mezonlardan biri hisoblanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shaharlarning ko‘cha-yo‘l tarmog‘ida favqulodda vaziyatlarda aholini evakuatsiya qilish uchun temir yo‘l stansiyalariga olib boruvchi magistral yo‘llar bo‘lishi kerak [[r|308-band]]. Eng yirik, yirik va katta shaharlarning chegaralarida umumiy foydalanishdagi yo‘llarda maxsus texnika va odamlarni sanitar ishlovdan o‘tkazish imkoniyati ko‘zda tutiladi [[r|309-band]].",
+   "k": 3
+  },
+  {
+   "t": "note",
+   "x": "Yo‘l toifasi (I–V) ShNQ 2.05.02-23 bo‘yicha belgilanadi; ShNQ 2.07.01-23 esa shu toifaga qarab yo‘lni aholi punkti hududiga nisbatan qayerda joylashtirish mumkinligini belgilaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘cha-yo‘l tarmog‘ining tasnifi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ko‘cha va yo‘llarining toifalari va asosiy ko‘rsatkichlari me’yorning 19- va 20-jadvallariga muvofiq qabul qilinadi [[r|310-band]]. 19-jadvalga ko‘ra, **shaharlarning magistral yo‘llari** uzluksiz harakatli (1-sinf) va boshqariladigan harakatli (2-sinf) bo‘ladi; uzluksiz harakatli yo‘llarda piyodalar o‘tish joylari yo‘l sathidan tashqarida tashkil etiladi. Undan keyin **shahar ahamiyatidagi magistral ko‘chalar**, **tuman ahamiyatidagi magistral ko‘chalar** va **mahalliy ko‘chalar** (turar joy, ijtimoiy-amaliy va savdo, ishlab chiqarish va kommunal-ombor zonalaridagi ko‘chalar, piyodalar ko‘chalari) keladi. Piyodalar hududlari — transport harakati, maxsus transportdan tashqari, taqiqlangan obodonlashtirilgan maydonlar [[r|310-band, 19-jadval]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "20-jadvalga ilova qilingan izohlarda qizil chiziqlar orasidagi kenglik belgilangan: magistral yo‘llar uchun 50–100 m, magistral ko‘chalar uchun 40–100 m, mahalliy ko‘cha va yo‘llar uchun 15–30 m [[r|310-band, 20-jadval izohi]]. Murakkab relyefli sharoitda rekonstruksiyada hisobiy tezlikni 10 km/soatga kamaytirishga yo‘l qo‘yiladi; o‘n tasmali yo‘llarda turli sathli kesishmalar orasidagi eng kichik masofa 20 foizga oshiriladi; eng yirik, yirik va katta shaharlarda magistral ko‘chalarda jamoat transporti uchun kengligi 3,75 m bo‘lgan alohida tasmalar ajratilishi mumkin [[r|310-band, 20-jadval izohi]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Ko‘cha toifasiga qarab qizil chiziqlar orasidagi kenglik",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"30\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Qizil chiziqlar orasidagi kenglik, m (20-jadval izohi)</text>\n<g font-size=\"14\" fill=\"#0f1c2d\"><text x=\"20\" y=\"85\">Magistral yo‘llar</text><text x=\"20\" y=\"155\">Magistral ko‘chalar</text><text x=\"20\" y=\"225\">Mahalliy ko‘cha va yo‘llar</text></g>\n<line x1=\"220\" y1=\"260\" x2=\"800\" y2=\"260\" stroke=\"#888\"/><g font-size=\"12\" fill=\"#556476\" text-anchor=\"middle\"><text x=\"220\" y=\"278\">0</text><text x=\"365\" y=\"278\">25</text><text x=\"510\" y=\"278\">50</text><text x=\"655\" y=\"278\">75</text><text x=\"800\" y=\"278\">100</text></g>\n<rect x=\"510\" y=\"65\" width=\"290\" height=\"30\" fill=\"#e8f0fb\" stroke=\"#0d5aa7\"/><text x=\"655\" y=\"86\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0d5aa7\">50–100</text>\n<rect x=\"452\" y=\"135\" width=\"348\" height=\"30\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"626\" y=\"156\" font-size=\"14\" text-anchor=\"middle\" fill=\"#9a6200\">40–100</text>\n<rect x=\"307\" y=\"205\" width=\"87\" height=\"30\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"350\" y=\"226\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0e7a52\">15–30</text>\n</svg>",
+   "src": "r|310-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shaharcha va qishloq aholi punktlari ko‘chalarining toifalari va asosiy ko‘rsatkichlari 21- va 22-jadvallar bo‘yicha belgilanadi [[r|312-band]]. Qishloq aholi punktining **bosh ko‘chasi** butun aholi punkti bo‘ylab o‘tib, transport va piyodalarga xizmat qiladi, turar joyni jamoat markazi bilan bog‘laydi va tashqi yo‘llarga chiqishni ta’minlaydi; **mahalliy ko‘chalar** turar joy dahalarini bosh ko‘chalar bilan, **mahalliy yo‘llar** turar joy va ishlab chiqarish hududlarini bog‘laydi; **o‘tish yo‘llari (proyezdlar)** binolarga bevosita kirishni ta’minlaydi [[r|312-band, 21-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Qishloq aholi punktlari ko‘chalarining asosiy ko‘rsatkichlari",
+   "head": [
+    "Ko‘cha toifasi",
+    "Hisobiy tezlik, km/soat",
+    "Tasma kengligi, m",
+    "Tasmalar soni",
+    "Rejadagi eng kichik radius, m",
+    "Piyodalar yo‘lagining eng kichik kengligi, m"
+   ],
+   "rows": [
+    [
+     "Bosh ko‘cha",
+     "60",
+     "3,5",
+     "2–4",
+     "220",
+     "1,5–2,25"
+    ],
+    [
+     "Mahalliy ko‘cha",
+     "40",
+     "3,0",
+     "2",
+     "80",
+     "1,5"
+    ],
+    [
+     "Mahalliy yo‘l",
+     "30",
+     "2,75",
+     "2",
+     "40",
+     "1,0"
+    ],
+    [
+     "O‘tish yo‘li (proyezd)",
+     "30",
+     "4,5",
+     "1",
+     "40",
+     "—"
+    ]
+   ],
+   "src": "r|312-band, 22-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Park yo‘llari, o‘tish yo‘llari va velosiped yo‘laklari 23- va 24-jadvallar bo‘yicha loyihalanadi [[r|313-band]]. Park yo‘llari uchun hisobiy tezlik 40 km/soat, tasma kengligi 3,0 m, tasmalar soni 2 ta, rejadagi eng kichik radius 75 m; asosiy o‘tish yo‘llari uchun 40 km/soat, 3,0 m, 2 ta tasma, 50 m radius va 1,00 m piyodalar yo‘lagi; ikkinchi darajali o‘tish yo‘llari uchun 30 km/soat, 3,5 m kenglikdagi bitta tasma, 25 m radius va 0,75 m yo‘lak qabul qilinadi [[r|313-band, 24-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Tasnifning amaliy ma’nosi shundaki, ko‘chaning toifasi uning vazifasini belgilaydi: magistral yo‘l tranzit oqimni tez o‘tkazishi, mahalliy ko‘cha esa uylarga kirishni ta’minlashi kerak. Bir ko‘chaga ikkala vazifani yuklash harakat xavfsizligini pasaytiradi, shuning uchun rejalashtirishda toifalar ierarxiyasi (magistral yo‘l → magistral ko‘cha → mahalliy ko‘cha → proyezd) izchil saqlanadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Magistral yo‘llar: zichlik va o‘tkazuvchanlik",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Magistral ko‘chalar tarmog‘ining zichligi aholi punktining qurilgan hududi bo‘yicha 2,2–2,4 km/km² qabul qilinadi [[r|314-band]]. Markaziy hududlarni rekonstruksiya qilishda qatnov qismining kengligi yetarli bo‘lmasa, bir-biridan 350 m dan oshmaydigan masofadagi parallel ko‘chalarda bir tomonlama harakat tashkil etiladi; rekonstruksiya qilinayotgan ko‘chalarni faqat jamoat transporti va piyodalar uchun qurish mumkin [[r|315-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Harakat jadalligini hisoblashda turli transport vositalari yengil avtomobilga keltiriladi. Keltirish koeffitsiyentlari quyidagi jadvalda berilgan; avtopoyezdlar uchun koeffitsiyent ShNQ 2.05.02-23 bo‘yicha olinadi [[r|316-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Transport vositalarini yengil avtomobilga keltirish koeffitsiyentlari",
+   "head": [
+    "Transport vositasi",
+    "Koeffitsiyent"
+   ],
+   "rows": [
+    [
+     "Yengil avtomobil",
+     "1"
+    ],
+    [
+     "Yuk avtomobili, yuk ko‘tarishi 2,0 t gacha",
+     "1,5"
+    ],
+    [
+     "Yuk avtomobili, 2,0–5 t",
+     "2,0"
+    ],
+    [
+     "Yuk avtomobili, 5–8 t",
+     "2,5"
+    ],
+    [
+     "Yuk avtomobili, 8 t dan ortiq",
+     "3,5"
+    ],
+    [
+     "Avtobus",
+     "2,5"
+    ],
+    [
+     "Trolleybus",
+     "3,0"
+    ],
+    [
+     "Bo‘g‘imli avtobus, trolleybus va tramvay",
+     "4,0"
+    ],
+    [
+     "Mototsikl va moped",
+     "0,5"
+    ]
+   ],
+   "src": "r|316-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tasmaning o‘tkazish qobiliyati transport turi, hisobiy tezlik, bo‘ylama nishablik, tasmalar soni va burilish oqimlarini hisobga olib hisoblanadi [[r|317-band]]. Dastlabki hisoblarda kesishmalardagi bir tasmaning o‘tkazish qobiliyati: turli sathli kesishmalarda soatiga 1200–1500 keltirilgan avtomobil, bir sathli kesishmalarda soatiga 750–850 avtomobil qabul qilinadi [[r|318-band]]. Chapga burilish bo‘lgan bir sathli svetoforli kesishmalarda tasmaning o‘tkazish qobiliyati chapga buriluvchi oqim ulushiga mutanosib ravishda kamayadi [[r|319-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: kesishmaga yaqinlashishdagi tasmalar sonini taxminlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bir sathli svetoforli kesishmaga bir yo‘nalishda soatiga 600 yengil avtomobil, 2–5 t li 100 yuk avtomobili, 50 avtobus va 8 t dan og‘ir 40 yuk avtomobili yaqinlashadi. Keltirilgan jadallik: 600×1 + 100×2,0 + 50×2,5 + 40×3,5 = 600 + 200 + 125 + 140 = 1065 keltirilgan avtomobil/soat [[r|316-band]]. Bir sathli kesishmada bir tasma soatiga 750–850 avtomobil o‘tkazadi [[r|318-band]], demak 1065 / 850 ≈ 1,25 — kamida ikkita tasma kerak. Agar oqimda chapga buriluvchilar ko‘p bo‘lsa, o‘tkazish qobiliyati kamayadi [[r|319-band]] va qo‘shimcha burilish tasmasi zarur bo‘ladi. Bunday kesishmalarga yaqinlashishda qatnov qismi to‘xtash chizig‘idan kamida 50 m masofada 1–2 tasmaga kengaytiriladi [[r|327-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Uzluksiz harakatli magistral yo‘llarda markaziy qatnov qismlari va bir tomonlama harakatli mahalliy o‘tish yo‘llari ko‘zda tutiladi [[r|320-band]]. Mahalliy o‘tish yo‘llarining kengligi aholi punkti ichida 11,25 m gacha, undan tashqarida 7,5 m gacha bo‘ladi [[r|321-band]]; qurilgan hududlarda ularni 8 m gacha toraytirishga yo‘l qo‘yiladi [[r|322-band]]. Qatnov qismi chetidan turar joy binolarigacha masofa kamida 50 m, shovqinni pasaytiruvchi qurilmalar bo‘lganda 25 m gacha kamaytirilishi mumkin [[r|323-band]]. Uzluksiz harakatli magistral yo‘llarning markaziy qatnov qismlari boshqa magistral yo‘llar va temir yo‘llar bilan turli sathlarda, bir-biridan 1500–2000 m oraliqda kesishadi [[r|324-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzluksiz harakatli magistral yo‘llarda markaziy ajratuvchi tasma kengligi 4 m qabul qilinadi [[r|342-band]]; to‘siq o‘rnatilganda uni 2 m gacha kamaytirish mumkin [[r|343-band]]. Kengligi 5 m dan kam markaziy tasmada harakat xavfsizligiga aloqador bo‘lmagan inshootlar joylashtirilmaydi [[r|344-band]]. Bunday yo‘llarning markaziy qatnov qismlarida piyodalar o‘tish joylari turli sathlarda quriladi [[r|347-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Uzluksiz harakatli magistral yo‘l ko‘ndalang kesimining sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 290\" width=\"820\" height=\"290\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"290\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Uzluksiz harakatli magistral yo‘l (sxema, masshtabsiz)</text>\n<rect x=\"20\" y=\"110\" width=\"60\" height=\"90\" fill=\"#d9d2c3\"/><text x=\"50\" y=\"100\" font-size=\"12\" text-anchor=\"middle\">Turar joy</text>\n<rect x=\"140\" y=\"160\" width=\"90\" height=\"40\" fill=\"#b8c2cc\"/><text x=\"185\" y=\"185\" font-size=\"12\" text-anchor=\"middle\">Mahalliy</text>\n<rect x=\"240\" y=\"160\" width=\"140\" height=\"40\" fill=\"#8a96a3\"/><text x=\"310\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\">Markaziy q.q.</text>\n<rect x=\"380\" y=\"160\" width=\"60\" height=\"40\" fill=\"#bfe3c9\"/><text x=\"410\" y=\"185\" font-size=\"12\" text-anchor=\"middle\">4 m</text>\n<rect x=\"440\" y=\"160\" width=\"140\" height=\"40\" fill=\"#8a96a3\"/><text x=\"510\" y=\"185\" font-size=\"12\" text-anchor=\"middle\" fill=\"#fff\">Markaziy q.q.</text>\n<rect x=\"590\" y=\"160\" width=\"90\" height=\"40\" fill=\"#b8c2cc\"/><text x=\"635\" y=\"185\" font-size=\"12\" text-anchor=\"middle\">Mahalliy</text>\n<line x1=\"80\" y1=\"230\" x2=\"140\" y2=\"230\" stroke=\"#0d5aa7\" stroke-width=\"2\"/><text x=\"110\" y=\"250\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0d5aa7\">≥ 50 m</text><text x=\"110\" y=\"266\" font-size=\"11\" text-anchor=\"middle\" fill=\"#556476\">(25 m — shovqin</text><text x=\"110\" y=\"280\" font-size=\"11\" text-anchor=\"middle\" fill=\"#556476\">to‘sig‘i bilan)</text>\n<text x=\"410\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0e7a52\">ajratuvchi tasma (to‘siq bilan 2 m)</text>\n<text x=\"185\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#556476\">≤ 11,25 m (shaharda)</text>\n<text x=\"635\" y=\"225\" font-size=\"11\" text-anchor=\"middle\" fill=\"#556476\">≤ 7,5 m (tashqarida)</text>\n<text x=\"410\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0f1c2d\">Kesishmalar boshqa magistral va temir yo‘llar bilan turli sathda, 1500–2000 m oraliqda</text>\n</svg>",
+   "src": "r|321–343-bandlar",
+   "k": 1
+  },
+  {
+   "t": "h2",
+   "x": "Magistral ko‘chalar, kesishmalar va kirish yo‘llari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Boshqariladigan harakatli magistral ko‘chalar boshqa transport yo‘llari bilan bir sathda kesishadi; asoslangan hollarda turli sathli yechimlarga yo‘l qo‘yiladi [[r|325-band]]. Shahar magistral ko‘chalarining boshqa ko‘chalar bilan kesishmalari orasidagi masofa kamida 500 m bo‘lishi, tor ko‘chaning magistral ko‘chaga qo‘shilish joyi esa kesishmadan kamida 100 m uzoqlikda bo‘lishi kerak [[r|326-band]]. Bir sathli piyodalar o‘tish joylarida avtomobil va piyoda o‘rtasidagi ko‘rinish uchburchagi ShNQ 2.07.06-24 bo‘yicha hisobga olinadi [[r|328-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Radiusi 750 m gacha bo‘lgan gorizontal egriliklarda bir tomonlama bir va ikki tasmali harakatli yo‘llarning qatnov qismi 25-jadval bo‘yicha har bir tasmaga kengaytiriladi [[r|331-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Gorizontal egriliklarda qatnov qismini kengaytirish",
+   "head": [
+    "Egrilik radiusi, m",
+    "Har bir harakat tasmasiga kengayish, m"
+   ],
+   "rows": [
+    [
+     "551–750",
+     "0,20"
+    ],
+    [
+     "401–550",
+     "0,25"
+    ],
+    [
+     "301–400",
+     "0,30"
+    ],
+    [
+     "201–300",
+     "0,35"
+    ],
+    [
+     "151–200",
+     "0,60"
+    ],
+    [
+     "91–150",
+     "0,70"
+    ],
+    [
+     "51–90",
+     "0,80"
+    ]
+   ],
+   "src": "r|331-band, 25-jadval",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: egrilikda kengaytirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Bir tomonlama ikki tasmali yo‘l radiusi 180 m bo‘lgan egrilikdan o‘tadi. 25-jadvalga ko‘ra 151–200 m oralig‘ida har bir tasmaga 0,60 m kengayish qo‘shiladi [[r|331-band, 25-jadval]]. Ikki tasma uchun umumiy kengayish 2 × 0,60 = 1,20 m ni tashkil etadi. Agar radius 320 m bo‘lsa, kengayish har bir tasmaga 0,30 m, jami 0,60 m bo‘ladi. Ko‘rinib turibdiki, radius kichraygan sari kengayish keskin ortadi: 200 m dan kichik radiuslarda u ikki baravar katta.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ikki tasmali yo‘llarda katta bo‘ylama nishabli va uzunligi 300 m dan ortiq ko‘tarilishlarda yuqoriga harakat uchun qo‘shimcha tasma ko‘zda tutiladi [[r|332-band]]. Quvib o‘tish tasmasining uzunligi kamida 70 m, shundan to‘liq kenglikdagi qismi kamida 40 m, o‘tish qismi kamida 30 m bo‘ladi [[r|333-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Berk ko‘chalar radiusi kamida 15 m bo‘lgan burilish maydonchasi yoki 20×20 m o‘lchamli burilish maydonchasi bilan tugallanadi; bunday maydonchalarda jamoat transportining oxirgi bekatlari va avtoturargohlar joylashtirilmaydi [[r|334-band]]. Uzunligi 150 m gacha bo‘lgan berk tor ko‘chalarni kengligi kamida 3,5 m bo‘lgan piyodalar yo‘lagi bilan birlashtirish mumkin; ular 12×12 m maydoncha yoki radiusi kamida 20 m bo‘lgan halqa bilan tugaydi [[r|335-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Berk ko‘chaning burilish maydonchasi variantlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 280\" width=\"820\" height=\"280\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"280\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Berk ko‘cha oxiridagi burilish maydonchalari (334-band)</text>\n<rect x=\"60\" y=\"120\" width=\"200\" height=\"50\" fill=\"#b8c2cc\"/><circle cx=\"300\" cy=\"145\" r=\"75\" fill=\"#b8c2cc\"/><line x1=\"300\" y1=\"145\" x2=\"375\" y2=\"145\" stroke=\"#0d5aa7\" stroke-width=\"2\"/><text x=\"337\" y=\"138\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">R ≥ 15 m</text>\n<text x=\"215\" y=\"250\" font-size=\"14\" text-anchor=\"middle\">1-variant: aylana maydoncha</text>\n<rect x=\"460\" y=\"120\" width=\"160\" height=\"50\" fill=\"#b8c2cc\"/><rect x=\"620\" y=\"70\" width=\"150\" height=\"150\" fill=\"#b8c2cc\"/><text x=\"695\" y=\"150\" font-size=\"14\" text-anchor=\"middle\" fill=\"#0d5aa7\">20 × 20 m</text>\n<text x=\"615\" y=\"250\" font-size=\"14\" text-anchor=\"middle\">2-variant: kvadrat maydoncha</text>\n<text x=\"410\" y=\"272\" font-size=\"12\" text-anchor=\"middle\" fill=\"#9a6200\">Maydonchada oxirgi bekat va avtoturargoh joylashtirilmaydi</text>\n</svg>",
+   "src": "r|334-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Mavzelarga kirish yo‘llari va binolar orasidagi o‘tish yo‘llari bir-biridan kamida 300 m, qurilgan perimetrda rekonstruksiya qilishda kamida 180 m oraliqda joylashtiriladi [[r|336-band]]. Tranzit yo‘llar va piyodalar yo‘laklari turar joy va jamoat binolari devorlaridan kamida 5 m uzoqlikda bo‘ladi [[r|337-band]]. Aholisi 3000 kishidan ortiq ko‘p qavatli turar joy guruhlariga kirish yo‘llari ikki tasmali, qatnov qismi kengligi 5,5 m va piyodalar yo‘lagi 1,5 m qilib loyihalanadi [[r|338-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 300 m gacha bo‘lgan bir tomonlama aylanma kirish yo‘llari kengligi 3,5 m bo‘lgan bitta tasmali bo‘lishi mumkin; bir tasmali kirish yo‘llarida bir-biridan 100 m dan oshmaydigan oraliqda 6×15 m o‘lchamli aylanib o‘tish maydonchalari quriladi [[r|339-band]]. Turar joy va jamoat binolariga kirish yo‘llari yong‘in-qutqaruv texnikasi o‘ta olishini ta’minlashi shart [[r|340-band]]. Qatnov qismining burilish radiuslari piyodalar yo‘lagi yoki ajratuvchi tasma chetidan kamida 15 m, rekonstruksiya va qurilgan hududlarda 5 m gacha qabul qilinadi [[r|341-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Piyodalar oqimini hisoblashda o‘tkazish qobiliyati quyidagicha olinadi: qizil chiziq bo‘ylab piyodalar yo‘laklari — soatiga 700 kishi, qatnov qismi orqali bir sathli o‘tish joylari — soatiga 1200 kishi, yer osti o‘tish joylari — soatiga 1500 kishi [[r|345-band]]. Yer osti piyodalar tunnellarining kengligi kamida 3 m, ularga tushadigan zinalarning kengligi har tomondan kamida 2,25 m bo‘ladi [[r|348-band]]; barcha yer osti tunnellarida bolalar va nogironligi bo‘lgan shaxslar aravachalari uchun kengligi 1 m bo‘lgan pandus quriladi [[r|349-band]]. Piyodalar yo‘laklari nogironlar aravachasi o‘tishiga imkon berishi kerak [[r|346-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Magistral ko‘chalar va kirish yo‘llarining asosiy rejalashtirish parametrlari",
+   "head": [
+    "Parametr",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Magistral ko‘chalar kesishmalari orasidagi masofa",
+     "kamida 500 m",
+     "[[r|326-band]]"
+    ],
+    [
+     "Tor ko‘chaning qo‘shilish joyi — kesishmadan",
+     "kamida 100 m",
+     "[[r|326-band]]"
+    ],
+    [
+     "Svetoforli kesishma oldida kengaytirish uzunligi",
+     "kamida 50 m (1–2 tasma)",
+     "[[r|327-band]]"
+    ],
+    [
+     "Mavzega kirish yo‘llari orasidagi masofa",
+     "kamida 300 m (rekonstruksiyada 180 m)",
+     "[[r|336-band]]"
+    ],
+    [
+     "Tranzit yo‘ldan bino devorigacha",
+     "kamida 5 m",
+     "[[r|337-band]]"
+    ],
+    [
+     "Burilish radiusi (qatnov qismi chetidan)",
+     "kamida 15 m (rekonstruksiyada 5 m gacha)",
+     "[[r|341-band]]"
+    ]
+   ],
+   "src": "r|326–341-bandlar",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Jamoat transporti tarmog‘ini rejalashtirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Eng yirik, yirik va katta shaharlarda jamoat transporti turlari va yo‘nalishlari hisob-kitob asosida tanlanadi [[r|376-band]]. Hisobiy muddatga aholi jon boshiga yillik qatnovlar soni eng yirik shaharlarda 350–425, yirik shaharlarda 425–470 qabul qilinadi [[r|377-band]]. Shaharcha va qishloqlarda uy va ish joyi orasidagi masofa 1,5 km dan oshmasa, jamoat transporti bo‘lmasligi mumkin [[r|378-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qurilgan shahar hududida jamoat transporti yo‘nalishlari tarmog‘ining zichligi yo‘lovchi oqimiga qarab 1,5–2,5 km/km², eng yirik va yirik shaharlarning markaziy qismlarida 4,5 km/km² gacha qabul qilinadi [[r|379-band]]. Transport vositasining sig‘imi uning nominal sig‘imi bo‘yicha yoki bo‘sh maydon me’yori bo‘yicha — oddiy qatnovda 1 m² ga 4 kishi, tezyurar qatnovda 1 m² ga 3 kishi hisobida belgilanadi [[r|380-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Jamoat transporti turlarining o‘rtacha harakat tezligi",
+   "head": [
+    "Transport turi",
+    "O‘rtacha tezlik, km/soat"
+   ],
+   "rows": [
+    [
+     "Avtobus (60 yo‘lovchigacha va undan ortiq)",
+     "18–20"
+    ],
+    [
+     "Tezyurar avtobus",
+     "20–25"
+    ],
+    [
+     "Trolleybus",
+     "18"
+    ],
+    [
+     "Tramvay",
+     "18–20"
+    ],
+    [
+     "Tezyurar tramvay",
+     "25–30"
+    ],
+    [
+     "Metropoliten (5 va 8 vagonli)",
+     "40–45"
+    ],
+    [
+     "Elektrlashtirilgan temir yo‘l",
+     "50–60"
+    ],
+    [
+     "Monorels",
+     "60–70"
+    ]
+   ],
+   "src": "r|381-band, 27-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘lovchi uchun eng muhim ko‘rsatkich — bekatgacha piyoda yurish masofasi. Uy yoki ish joyidan eng yaqin bekatgacha masofa 400 m dan oshmasligi kerak; eng yirik, yirik va katta shaharlarning yakka tartibdagi uy-joy hududlarida u 600 m gacha, o‘rta va kichik shaharlarda 800 m gacha bo‘lishi mumkin [[r|382-band]]. Eng yirik va yirik shaharlarning shahar markazlarida bu masofa 250 m dan, ommaviy dam olish va sport zonalarida 800 m dan oshmasligi kerak; murakkab relyefda har 10 m ko‘tarilish uchun masofa 50 m ga kamaytiriladi [[r|383-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Bekatgacha piyoda yurishning eng katta masofalari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 320\" width=\"820\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"320\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Eng yaqin bekatgacha piyoda masofa, m (382–383-bandlar)</text>\n<circle cx=\"300\" cy=\"180\" r=\"128\" fill=\"#fff5df\" stroke=\"#9a6200\"/><circle cx=\"300\" cy=\"180\" r=\"96\" fill=\"#e8f0fb\" stroke=\"#0d5aa7\"/><circle cx=\"300\" cy=\"180\" r=\"64\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><circle cx=\"300\" cy=\"180\" r=\"40\" fill=\"#fde8e8\" stroke=\"#b42318\"/>\n<rect x=\"292\" y=\"172\" width=\"16\" height=\"16\" fill=\"#0b3a6e\"/>\n<g font-size=\"13\"><text x=\"560\" y=\"90\" fill=\"#b42318\">250 — shahar markazlari</text><text x=\"560\" y=\"130\" fill=\"#0e7a52\">400 — umumiy talab</text><text x=\"560\" y=\"170\" fill=\"#0d5aa7\">600 — yakka uylar (katta shaharlar)</text><text x=\"560\" y=\"210\" fill=\"#9a6200\">800 — o‘rta va kichik shaharlar,</text><text x=\"560\" y=\"228\" fill=\"#9a6200\">dam olish va sport zonalari</text>\n<text x=\"560\" y=\"270\" fill=\"#556476\">Relyefda: har 10 m ko‘tarilishga −50 m</text></g>\n</svg>",
+   "src": "r|382–383-bandlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shahar ichidagi bekatlar orasidagi masofa transport turiga bog‘liq: avtobus, trolleybus va tramvay uchun 400–600 m, tezyurar avtobus va tramvay uchun 800–1200 m, metropoliten uchun 1000–2000 m, elektrlashtirilgan temir yo‘l uchun 1500–2000 m [[r|384-band]]. Avtobus va trolleybus bekatlari kesishmadan keyin kamida 20 m masofada, ko‘rinish uchburchagi ta’minlangan holda joylashtiriladi [[r|393-band]]. Bitta yo‘nalishli bekatlarda chiqish maydonchasining uzunligi 20 m, ko‘p yo‘nalishli bekatlarda kamida 30 m, kengligi kamida 1,5 m bo‘ladi [[r|394-band]]; bekat va chiqish maydonchalarini qatnov qismini toraytirish hisobiga qurish mumkin emas [[r|395-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Bekatlar orasidagi masofa",
+   "head": [
+    "Transport turi",
+    "Masofa, m"
+   ],
+   "rows": [
+    [
+     "Avtobus, trolleybus, tramvay",
+     "400–600"
+    ],
+    [
+     "Tezyurar avtobus va tramvay",
+     "800–1200"
+    ],
+    [
+     "Metropoliten",
+     "1000–2000"
+    ],
+    [
+     "Elektrlashtirilgan temir yo‘l",
+     "1500–2000"
+    ]
+   ],
+   "src": "r|384-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Eng yirik, yirik va katta shaharlarda almashuv tugunlari barcha jamoat transporti turlarini birlashtiruvchi majmua sifatida tashkil etiladi [[r|385-band]]. Bir bekatdan ikkinchisiga o‘tish vaqti, kutish vaqtisiz, yo‘lovchi oqimidan qat’i nazar 5 daqiqadan oshmasligi kerak [[r|387-band]]; keksa va nogironligi bo‘lgan yo‘lovchilar uchun eskalatorlar, liftlar va harakatlanuvchi yo‘laklar ko‘zda tutiladi [[r|388-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Eng yirik, yirik va katta shaharlarda jamoat transporti yo‘nalishlari boshqariladigan magistral ko‘chalarda ajratilgan tasmada yoki alohida qatnov qismida joylashtiriladi [[r|389-band]]. Turar joy hududlari orqali o‘tadigan yo‘nalishlarda harakat soatiga 30 ta transport vositasidan, tezlik esa 40 km/soatdan oshmasligi kerak [[r|390-band]]. Oxirgi bekatlarda dispetcherlik, haydovchilar dam olishi va ovqatlanishi uchun xonalar, vaqtinchalik turargoh joylashtiriladi; ular uchun 1–1,5 ga maxsus maydon ajratiladi [[r|396-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Velosiped infratuzilmasi",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Velosiped infratuzilmasi, jumladan velosiped yo‘laklari, aholi punkti chegarasida shaharning velosiped sxemasi asosida loyihalanadi [[r|400-band]]. Magistral ko‘chalarda velosiped yo‘laklari qatnov qismidan yoki piyodalar yo‘lagidan ajratiladi, mahalliy ko‘chalarda esa velosiped harakati qatnov qismi bo‘ylab tashkil etiladi [[r|401-band]]. Tuman ahamiyatidagi magistral ko‘chalarda velosiped yo‘laklari ajratuvchi tasmalar bilan ajratiladi [[r|402-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Velosiped yo‘lagi chetidan eng kichik xavfsizlik masofalari",
+   "head": [
+    "To‘siq yoki obyekt",
+    "Masofa, m"
+   ],
+   "rows": [
+    [
+     "Qatnov qismi, transport inshootlari tayanchlari va daraxtlar",
+     "0,75"
+    ],
+    [
+     "Piyodalar yo‘laklari",
+     "0,5"
+    ],
+    [
+     "Avtoturargohlar va jamoat transporti bekatlari",
+     "1,5"
+    ]
+   ],
+   "src": "r|403-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Rekreatsiya va ko‘kalamzor hududlarda velosiped yo‘laklari boshqa yo‘l, ko‘cha va yo‘laklardan ajratilgan holda, bir yoki ikki tomonlama harakat uchun quriladi [[r|403-band]]. Qatnov qismi chetida juft chiziqlar bilan belgilanadigan velosiped tasmasining kengligi bir yo‘nalishli harakatda kamida 1,2 m, qarama-qarshi harakatda kamida 1,5 m; piyodalar yo‘lagi yonidagi tasma kamida 1,0 m bo‘ladi [[r|404-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Velosiped yo‘nalishlari quriladigan yoki rekonstruksiya qilinadigan, sutkalik harakati kamida 4 ming bo‘lgan va dastlabki besh yilda velosiped (moped) harakati me’yorda ko‘rsatilgan chegaraga — bir yo‘nalishda 200 ta yoki sutkasiga 1000 taga — yetadigan yo‘l uchastkalarida loyihalanadi [[r|405-band]]. Yangi uy-joy qurilishida har 5 xonadonga kamida bitta velosiped turargohi ko‘zda tutiladi [[r|407-band]]; velosiped turargohlari ko‘p kvartirali, jamoat, ma’muriy, ijtimoiy va ishlab chiqarish binolari, ko‘kalamzor hududlar va avtoturargohlar yonida joylashtiriladi [[r|408-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtoturargohlar va garajlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Fuqarolarning yengil avtomobillarini doimiy saqlash joylari avtomobillarning 100 foizi uchun, egasining yashash joyidan 1000 m dan oshmaydigan masofada ko‘zda tutiladi; rekonstruksiya qilinadigan va tarixiy zonalarda bu masofa 1,5 baravar oshirilishi mumkin; nogironligi bo‘lgan shaxslarning avtomobillari uchun boks garajlar yashash joyidan 200 m dan uzoq bo‘lmasligi kerak [[r|409-band]]. Yer osti yoki ko‘p qavatli avtoturargohlar hisobiy muddatdagi ehtiyoj bo‘yicha ShNQ 2.05.07-24 asosida loyihalanadi; shaharsozlik hujjatining birinchi navbati uchun ochiq avtoturargohlarga ruxsat beriladi [[r|410-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtoturargoh joylarining kamida 5 foizi, lekin kamida bittasi, nogironligi bo‘lgan shaxslarning avtomobillari uchun ajratiladi [[r|411-band]]. Savdo va biznes markazlari, ko‘ngilochar obyektlar, yoqilg‘i quyish shoxobchalari, mehmonxonalar hamda xalqaro va davlat ahamiyatidagi yo‘llardagi infratuzilma obyektlarida elektromobillarni quvvatlash stansiyalari bo‘lishi, avtoturargoh joylarining kamida 5 foizi (kamida bittasi) elektromobil va gibrid avtomobillar uchun ajratilishi shart [[r|412-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Bir avtomobil o‘rni uchun yer maydonining eng kichik me’yori",
+   "head": [
+    "Avtoturargoh turi",
+    "Maydon, m²"
+   ],
+   "rows": [
+    [
+     "2 qavatli",
+     "20"
+    ],
+    [
+     "3 qavatli",
+     "14"
+    ],
+    [
+     "4 qavatli",
+     "12"
+    ],
+    [
+     "5 qavatli",
+     "10"
+    ],
+    [
+     "Ochiq",
+     "25"
+    ],
+    [
+     "Ko‘kalamzorlashtirilgan ochiq",
+     "35"
+    ]
+   ],
+   "src": "r|413-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtoturargohlarga kirish joylari magistral ko‘chalar kesishmalaridan kamida 50 m, mahalliy ko‘chalardan kamida 20 m, jamoat transporti bekatlaridan kamida 5 m uzoqlikda bo‘ladi [[r|414-band]]. Yer osti avtoturargohlariga kirish joylari turar joy va jamoat binolari derazalaridan, ta’lim va sog‘liqni saqlash muassasalari hududlaridan kamida 15 m uzoqlikda joylashtiriladi [[r|415-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtoturargoh joylarining hisobiy me’yorlari (tanlab olingan qatorlar)",
+   "head": [
+    "Obyekt",
+    "Hisob birligi",
+    "Joylar soni"
+   ],
+   "rows": [
+    [
+     "Ko‘p kvartirali uylar — Toshkent shahri va viloyati",
+     "10 xonadon",
+     "7"
+    ],
+    [
+     "Ko‘p kvartirali uylar — boshqa hududlar",
+     "2 xonadon",
+     "1"
+    ],
+    [
+     "Maktabgacha ta’lim tashkiloti",
+     "25 bola",
+     "1"
+    ],
+    [
+     "Maktab",
+     "25 o‘quvchi",
+     "1"
+    ],
+    [
+     "Oliy ta’lim muassasasi",
+     "4 talaba",
+     "1"
+    ],
+    [
+     "Kasalxona",
+     "5 o‘rin",
+     "1"
+    ],
+    [
+     "Ma’muriy binolar",
+     "10 m² maydon",
+     "1"
+    ],
+    [
+     "Umumiy ovqatlanish va to‘yxonalar",
+     "4 o‘rin",
+     "1"
+    ],
+    [
+     "Sanoat korxonalari",
+     "20 xodim",
+     "2"
+    ],
+    [
+     "Savdo markazlari (savdo maydoni 200 m² dan ortiq)",
+     "10 m² savdo maydoni",
+     "1"
+    ],
+    [
+     "Mehmonxonalar",
+     "5 o‘rin",
+     "1"
+    ],
+    [
+     "Aeroport, temir yo‘l va avtovokzallar",
+     "eng ko‘p soatdagi 5 yo‘lovchi",
+     "1"
+    ]
+   ],
+   "src": "r|416-band, 29-jadval",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: turar joy uchun avtoturargoh hisobi",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Toshkent shahrida 120 xonadonli ko‘p kvartirali uy loyihalanmoqda. 29-jadvalga ko‘ra har 10 xonadonga 7 joy talab qilinadi: 120 / 10 × 7 = 84 joy [[r|416-band, 29-jadval]]. Shundan kamida 5 foizi nogironligi bo‘lgan shaxslar uchun: 84 × 0,05 = 4,2, ya’ni yuqoriga yaxlitlab 5 joy [[r|411-band]]. Agar barcha joylar ochiq avtoturargohda joylashtirilsa, yer maydoni kamida 84 × 25 = 2100 m², besh qavatli avtoturargohda esa 84 × 10 = 840 m² bo‘ladi [[r|413-band]]. Misol yer tanqis bo‘lgan shaharlarda ko‘p qavatli va yer osti turargohlarining afzalligini yaqqol ko‘rsatadi. Agar shu uy boshqa viloyatda qurilsa, me’yor har 2 xonadonga 1 joy bo‘lib, 60 joy talab qilinadi [[r|416-band, 29-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Vaqtinchalik avtoturargohlar aeroportlar, vokzallar, temir yo‘l bekatlari va savdo majmualariga 100 m, boshqa obyektlarga 300 m masofa ichida xizmat qiladi [[r|417-band]]. Ochiq avtoturargohlar va texnik xizmat ko‘rsatish stansiyalaridan turar joy va jamoat binolari derazalarigacha, bolalar va tibbiyot muassasalari maydonchalarigacha masofa 30-jadvalda berilgan qiymatlardan kam bo‘lmasligi kerak [[r|418-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Ochiq avtoturargohlardan eng kichik masofalar, m",
+   "head": [
+    "Obyekt",
+    "10 tagacha avt.",
+    "11–50",
+    "51–100",
+    "101–300",
+    "300 dan ortiq"
+   ],
+   "rows": [
+    [
+     "Turar joy binolarining old devori",
+     "12",
+     "15",
+     "25",
+     "35",
+     "50"
+    ],
+    [
+     "Jamoat binolari",
+     "10",
+     "10",
+     "15",
+     "25",
+     "25"
+    ],
+    [
+     "Maktablar va ta’lim muassasalari",
+     "15",
+     "25",
+     "25",
+     "50",
+     "—"
+    ],
+    [
+     "Statsionar davolash muassasalari",
+     "25",
+     "50",
+     "—",
+     "—",
+     "—"
+    ]
+   ],
+   "src": "r|418-band, 30-jadval",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Avtoservis, yoqilg‘i quyish shoxobchalari va avtokorxonalar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yengil avtomobillarga texnik xizmat ko‘rsatish stansiyalari (TXS) har 200 avtomobilga bitta post hisobidan loyihalanadi. Ularning yer maydoni postlar soniga bog‘liq: 3–5 post uchun 0,3–0,5 ga, 10 post — 1,0 ga, 15 post — 1,5 ga, 25 post — 2,0 ga, 40 post — 3,5 ga [[r|419-band]]. TXS aholi punktlarining markaziy va magistral ko‘chalarida joylashtirilmaydi; magistral yo‘llar bo‘ylab ular bir-biridan 1,5–2,0 km oraliqda bo‘ladi [[r|420-band]]. Yirik TXS kommunal-ombor va ishlab chiqarish zonalarida joylashadi [[r|421-band]], ularning bokslaridan chiqish joylari bevosita magistral ko‘chalarga ochilmaydi [[r|422-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtomobillarga yoqilg‘i quyish shoxobchalari turar joy va jamoat hududlaridan tashqarida, avtomobillashuv darajasi, harakat jadalligi va ehtiyojga mos holda joylashtiriladi [[r|423-band]]; ular haydovchilarga xizmat, savdo, tezkor ovqatlanish, avtoservis va avtomobil yuvish majmuasi sifatida loyihalanishi mumkin [[r|425-band]]. Har 1200 yengil avtomobilga bitta yoqilg‘i quyish kolonkasi ko‘zda tutiladi [[r|426-band]]; o‘rtacha avtomobillashuv darajasi 1000 kishiga 80 avtomobil qabul qilinadi [[r|427-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shaharlarda yoqilg‘i quyish shoxobchalari umumshahar va tuman ahamiyatidagi magistral yo‘llarda hamda ishlab chiqarish va kommunal-ombor zonalaridagi ko‘chalar bo‘ylab, harakat yo‘nalishi va yoqilg‘i turidan qat’i nazar, bir-biridan kamida 2,5–3,0 km oraliqda joylashtiriladi; har bir shoxobchada kamida 2 ta elektromobil quvvatlash qurilmasi bo‘ladi [[r|429-band]]. Aholi punktlari orasidagi yo‘llardagi shoxobchalarning joylashuvi va oralig‘i ShNQ 2.05.02-23 bo‘yicha belgilanadi [[r|430-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: yoqilg‘i quyish kolonkalari sonini baholash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Aholisi 150 ming kishi bo‘lgan shahar uchun o‘rtacha avtomobillashuv darajasi 1000 kishiga 80 avtomobil olinsa [[r|427-band]], yengil avtomobillar soni 150 000 / 1000 × 80 = 12 000 ta bo‘ladi. Har 1200 avtomobilga bitta kolonka [[r|426-band]] hisobidan 12 000 / 1200 = 10 ta kolonka talab qilinadi. Xuddi shu avtomobillar parki uchun texnik xizmat postlari soni har 200 avtomobilga bittadan [[r|419-band]]: 12 000 / 200 = 60 post. Bunday hisob bosh reja bosqichida avtoservis va yoqilg‘i quyish obyektlari uchun yer ajratish hajmini oldindan aniqlash imkonini beradi.",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Avtokorxonalar va depolarda bir transport birligiga yer maydoni",
+   "head": [
+    "Korxona turi",
+    "Maydon, m²"
+   ],
+   "rows": [
+    [
+     "Avtobuslarni ochiq saqlovchi to‘liq xizmat korxonalari",
+     "160"
+    ],
+    [
+     "Yuk avtomobillari korxonalari",
+     "120–150"
+    ],
+    [
+     "Yengil taksi korxonalari",
+     "85–120"
+    ],
+    [
+     "Yopiq saqlovchi yengil avtomobil korxonalari",
+     "32–40"
+    ],
+    [
+     "Ta’mirlash ustaxonasiz tramvay deposi",
+     "500–600"
+    ],
+    [
+     "Ta’mirlash ustaxonali tramvay deposi",
+     "400–600"
+    ],
+    [
+     "Trolleybus parklari",
+     "300–350"
+    ]
+   ],
+   "src": "r|432-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtokorxonalar, yengil va yuk avtomobillari garajlari, tramvay va trolleybus depolari ishlab chiqarish zonalarida joylashtiriladi [[r|431-band]]. Bu talab turar joy hududlarini og‘ir texnika harakati, shovqin va ifloslanishdan himoya qilishga qaratilgan.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Temir yo‘l, havo va daryo transporti bilan bog‘liqlik",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l, avtomobil va havo yo‘lovchi terminallari shahar markazi, turar joy va ishlab chiqarish zonalari hamda tashqi yo‘llar bilan bog‘lanadi [[r|350-band]]. Avtovokzallar, avtostansiyalar va shahar atrofi avtobuslarining oxirgi bekatlari aralash yoki jamoat-savdo markazlarida: eng yirik, yirik va katta shaharlarda markaziy yoki oraliq hududlarda, o‘rta va kichik shaharlarda markaziy zonada joylashtiriladi [[r|351-band]]; temir yo‘l stansiyalari va avtobus bekatlari bir-biriga yaqin joylashtiriladi [[r|352-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Turar joy temir yo‘ldan (chekka yo‘l o‘qidan) kengligi 100 m bo‘lgan sanitariya-himoya zonasi bilan ajratiladi, uni 50 m gacha kamaytirish mumkin [[r|359-band]]. Temir yo‘ldan bog‘dorchilik shirkatlarigacha sanitariya zonasi kengligi kamida 50 m [[r|361-band]]. Sanitariya zonasida yo‘llar, avtoturargohlar, avtoservis korxonalari, omborlar joylashtirilishi mumkin, lekin zona maydonining kamida 60 foizi ko‘kalamzorlashtirilishi shart [[r|362-band]]. Aholi punktlari ichida temir yo‘l bilan bir sathli kesishmalar ShNQ 2.05.02-23 va ShNQ 2.05.09-22 bo‘yicha loyihalanadi [[r|358-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shahardan aeroportgacha masofa 10 km dan ortiq bo‘lsa, shahar ichida aerovokzal loyihalanadi [[r|365-band]]. Daryo portlari turar joy zonalaridan tashqarida, oqim bo‘yicha pastda, turar joydan kamida 100 m uzoqlikda joylashtiriladi [[r|368-band]]; changli yuklarni qayta ishlash va saqlash maydonlari turar joydan kamida 300 m [[r|369-band]], I toifali yonuvchi va yoqilg‘i omborlari kamida 200 m, II va III toifalilari kamida 100 m uzoqlikda bo‘ladi [[r|370-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "Tashqi transport obyektlaridan turar joygacha masofalar",
+   "head": [
+    "Obyekt",
+    "Masofa",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Temir yo‘l — turar joy (sanitariya zonasi)",
+     "100 m (50 m gacha kamaytirish mumkin)",
+     "[[r|359-band]]"
+    ],
+    [
+     "Temir yo‘l — bog‘dorchilik shirkatlari",
+     "kamida 50 m",
+     "[[r|361-band]]"
+    ],
+    [
+     "Daryo porti — turar joy",
+     "kamida 100 m",
+     "[[r|368-band]]"
+    ],
+    [
+     "Changli yuk maydonlari — turar joy",
+     "kamida 300 m",
+     "[[r|369-band]]"
+    ],
+    [
+     "I toifali yoqilg‘i omborlari — turar joy",
+     "kamida 200 m",
+     "[[r|370-band]]"
+    ],
+    [
+     "II–III toifali yoqilg‘i omborlari — turar joy",
+     "kamida 100 m",
+     "[[r|370-band]]"
+    ]
+   ],
+   "src": "r|359–370-bandlar",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.07.01-23 aholi punktlari transport tizimini rejalashtirishning asosiy «o‘lchov birliklari»ni belgilaydi: tashqi yo‘llarning turar joydan uzoqligi, magistral ko‘chalar tarmog‘ining zichligi (2,2–2,4 km/km²), kesishmalar oralig‘i, bekatgacha piyoda masofa (umumiy holda 400 m), avtoturargoh joylari me’yorlari va avtoservis obyektlarining joylashuvi [[r|302-band]], [[r|314-band]], [[r|382-band]], [[r|416-band]]. Bu ko‘rsatkichlar bosh reja bosqichida shakllanadi va yo‘l loyihachisi uchun boshlang‘ich shart bo‘lib xizmat qiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shu bilan birga, hujjat yo‘l va ko‘chalarni konstruktiv loyihalashni ShNQ 2.05.02-23 va ShNQ 2.07.06-24 ga yo‘naltiradi [[r|301-band]], [[r|311-band]]. Shuning uchun amaliy ishda uch hujjat birga qo‘llanadi: rejalashtirish me’yori qizil chiziqlar, toifa va tarmoq tuzilishini, loyihalash me’yorlari esa geometriya, yo‘l to‘shamasi va jihozlashni belgilaydi. Hujjatga 2025–2026-yillarda o‘zgartishlar kiritilganini hisobga olib, har bir loyihada lex.uz dagi amaldagi tahrirni tekshirish zarur.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzada keltirilgan misollar ko‘rsatganidek, me’yoriy ko‘rsatkichlar oddiy arifmetik hisoblar bilan kesishmadagi tasmalar soni, avtoturargoh hajmi va avtoservis obyektlari ehtiyojini dastlabki baholash imkonini beradi. Bunday hisoblar loyiha variantlarini asoslash va shaharsozlik hujjatlarini ekspertizadan o‘tkazishda muhim ahamiyatga ega.",
+   "k": 3
+  }
+ ],
+ "questions": [
+  "ShNQ 2.07.01-23 ning qaysi bobi transport va ko‘cha-yo‘l tarmog‘iga bag‘ishlangan va u qaysi paragraflardan iborat?",
+  "Umumiy foydalanishdagi I–III toifali yo‘l o‘qidan turar joy zonasi chegarasigacha eng kichik masofa qancha?",
+  "Aholi punktlari ichida yo‘llar bo‘ylab qanday kenglikdagi himoya ko‘kalamzor tasmasi barpo etiladi?",
+  "Shahar atrofi qatnovida o‘rtacha yo‘l vaqti shahar kattaligiga qarab qanday cheklanadi?",
+  "Magistral ko‘chalar, magistral yo‘llar va mahalliy ko‘chalar uchun qizil chiziqlar orasidagi kenglik qanday?",
+  "Magistral ko‘chalar tarmog‘ining zichligi qancha qabul qilinadi?",
+  "Yuk avtomobillari va avtobuslar yengil avtomobilga qanday koeffitsiyentlar bilan keltiriladi?",
+  "Turli sathli va bir sathli kesishmalarda bir tasmaning dastlabki o‘tkazish qobiliyati qancha?",
+  "Uzluksiz harakatli magistral yo‘llarda markaziy ajratuvchi tasma kengligi va mahalliy o‘tish yo‘llari kengligiga qanday talablar qo‘yiladi?",
+  "Gorizontal egriliklarda qatnov qismi qanday kengaytiriladi? Radiusi 180 m bo‘lgan egrilik uchun misol keltiring.",
+  "Berk ko‘chalarning burilish maydonchalariga qanday talablar qo‘yiladi?",
+  "Uydan eng yaqin jamoat transporti bekatigacha piyoda masofa qanday me’yorlanadi?",
+  "Avtobus, metro va elektrlashtirilgan temir yo‘l bekatlari orasidagi masofalar qancha?",
+  "Toshkent shahridagi va boshqa hududlardagi ko‘p kvartirali uylar uchun avtoturargoh joylari qanday hisoblanadi?",
+  "Avtoturargohlarga kirish joylari kesishmalar va bekatlardan qanday masofada joylashtiriladi?"
+ ]
+}
