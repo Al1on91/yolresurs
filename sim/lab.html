@@ -531,7 +531,7 @@ fric:{
  src:[["SHNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»: 54-band, 383-band, 58-jadval","https://lex.uz/docs/-7205692"]],
  hud(c,p){return["φ = "+fm(p.phi,2),"S = "+fm(c.tot,0)+" m"]},
  cam:[.5,1.05,60],
- build(g,p,c){const tm=Math.max(40,c.tot,c.totq),k=38/tm,x0=-19;
+ build0(g,p,c){const tm=Math.max(40,c.tot,c.totq),k=38/tm,x0=-19;
   box(g,42,.3,7,0xffffff,0,-.15,0,{map:TM('asph',9,1.5,5)});[-1,1].forEach(q=>box(g,42,.31,.12,0xeeeeee,0,-.14,q*3.2));
   const seg=(a,b,col,h)=>{const w=Math.max(.05,(b-a)*k);box(g,w,.12,2,col,x0+a*k+w/2,h,0)};
   seg(0,c.Sr,0xffb020,.1);seg(c.Sr,c.Sr+c.Sb,c.ok?0x5cc8ff:0xd9483b,.1);
@@ -539,7 +539,19 @@ fric:{
   const xr=x0+c.tot*k;box(g,.3,3,.3,c.ok?0x5cc8ff:0xd9483b,xr,1.5,-2.8);
   vehicle(g,"car","#b3201f",x0-2.2,0,0,0,1);{const sk=Math.max(.2,c.Sb*k);[-.75,.75].forEach(q=>box(g,sk,.02,.22,0x0c0c0e,x0+c.Sr*k+sk/2,.01,q))}
   setLbl([["Reaksiya "+fm(c.Sr,1)+" m|"+fm(c.Sr,0)+" m",new T.Vector3(x0+c.Sr*k/2,.4,1.6),"B"],["Tormozlanish "+fm(c.Sb,1)+" m|"+fm(c.Sb,0)+" m",new T.Vector3(x0+(c.Sr+c.Sb/2)*k,.4,-1.6),"B"],["Talab bo‘yicha to‘xtash nuqtasi|Talab",new T.Vector3(xe,3.4,2.8),"B"],["Avtomobil|Avto",new T.Vector3(x0,2.6,0),"L"]]);
-  O.t.set(0,0,0)}
+  O.t.set(0,0,0)},
+ build(g,p,c){if(!T.GLTFLoader)return this.build0(g,p,c);
+  const R0=60/3.6,B0=R0*R0/(2*9.81*.45),S0=R0+B0,v=p.v/3.6,ig=p.i/100,r=c.Sr,b=c.Sb,s=c.tot,sq=c.totq,Lr=Math.max(s,sq)+12,aa=v*v/(2*Math.max(.5,b)),tb=v/aa,tr=p.tr;
+  g.matrixAutoUpdate=false;g.matrix.set(1,0,0,0,ig,1,0,0,0,0,1,0,0,0,0,1);g.matrixWorldNeedsUpdate=true;
+  const ob=[];const place=gl=>{if(G!==g)return;const m=gl.clone(true);g.add(m);m.traverse(o=>{const n=o.name||"";let sx=1,dx=0,car=false;
+    if(n.startsWith("car_"))car=true;else if(n.startsWith("reaction_end_"))dx=r-R0;else if(n.startsWith("reaction_"))sx=r/R0;else if(n.startsWith("brake_")){sx=b/B0;dx=r-R0*sx}else if(n.startsWith("stop_"))dx=s-S0;else if(n.startsWith("required_"))dx=sq-S0;else if(n.startsWith("road")||n.startsWith("lane_")){sx=Lr/(S0+12);dx=6*(sx-1)}else return;
+    o.scale.x=sx;o.position.x=dx;if(car)ob.push(o)})};
+  if(window.__TISH)place(window.__TISH);else new T.GLTFLoader().load("tishlashish.glb?v=20261213x",gl=>{window.__TISH=gl.scene;place(gl.scene)},undefined,()=>{});
+  const pos=t=>t<=tr?v*t:Math.min(s,r+v*Math.min(t-tr,tb)-aa*Math.min(t-tr,tb)*Math.min(t-tr,tb)/2);
+  let tt=0;const Tend=tr+tb+2.5;const y=x=>x*ig;
+  ANIMS.push(dt=>{tt+=dt;if(tt>Tend)tt=0;const x=pos(tt);ob.forEach(o=>o.position.x=x);if(LB[4]){LB[4].v.set(x-2,1.6+y(x-2),1.65);LB[4].t=(tt<tr?"Avtomobil":(tt-tr<tb?"Tormozlanmoqda":"To‘xtadi"))+"|Avto"}});
+  setLbl([["Reaksiya "+fm(r,1)+" m|"+fm(r,0)+" m",new T.Vector3(r/2,.2+y(r/2),1.9),"Y"],["Tormozlanish "+fm(b,1)+" m|"+fm(b,0)+" m",new T.Vector3(r+b/2,.2+y(r+b/2),1.9),"B"],["To‘xtash "+fm(s,1)+" m|"+fm(s,0)+" m",new T.Vector3(s,.2+y(s),1.9),c.ok?"G":"R"],["Talab "+fm(sq,1)+" m|"+fm(sq,0)+" m",new T.Vector3(sq,.2+y(sq),-1.9),"L"],["Avtomobil|Avto",new T.Vector3(-2,1.6,1.65),"S"]]);
+  O.t.set(Lr/2-3,(Lr/2-3)*ig+.25,0);if(this._L===undefined||Math.abs(this._L-Lr)/Lr>.25){this._L=Lr;O.r=Math.min(150,Math.max(26,Lr*(cv.clientWidth<600?2.4:.9)));O.th=-.15;O.ph=.9}}
 },
 comp:{
  name:"Zichlash",
@@ -577,7 +589,7 @@ comp:{
   O.t.set(0,-1.5,0)},
  build(g,p,c){if(p.mat==="a"||!T.GLTFLoader)return this.build0(g,p,c);
   const mv=[];let tt=0;const place=gl=>{if(G!==g)return;const m=gl.clone(true);g.add(m);m.traverse(o=>{if(/^roller/.test(o.name)||(o.parent&&/^roller/.test(o.parent.name)))mv.push(o)});mv.forEach(o=>o.userData.x0=o.position.x)};
-  if(window.__ZICH)place(window.__ZICH);else new T.GLTFLoader().load("zichlash.glb?v=20261213w",gl=>{window.__ZICH=gl.scene;place(gl.scene)},undefined,()=>{});
+  if(window.__ZICH)place(window.__ZICH);else new T.GLTFLoader().load("zichlash.glb?v=20261213x",gl=>{window.__ZICH=gl.scene;place(gl.scene)},undefined,()=>{});
   const kx=1.05;ANIMS.push(dt=>{tt+=dt;const sh=2.8*Math.sin(tt*.65);mv.forEach(o=>{o.position.x=(o.userData.x0||0)+sh});if(LB[2])LB[2].v.x=sh+kx});
   setLbl([["Zichlanmagan zona|Bo‘sh",new T.Vector3(-2.7,-.3,2.41),"L"],["Zichlangan zona|Zich",new T.Vector3(2.7,-.3,2.41),"G"],["K = "+fm(c.K,3)+(c.r?" (talab ≥ "+fm(c.req,2)+")":"")+"|K "+fm(c.K,2),new T.Vector3(kx,1.05,0),c.ok?"G":"R"],["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarra",new T.Vector3(4.5,-1,2.41),"Y"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(-4.5,-1,2.41),"R"]]);O.t.set(0,.2,0)}
 },
@@ -982,7 +994,7 @@ axl:{
    L.push([ws[i]+" kN: "+fm(c.share[i],0)+" %|"+ws[i]+" kN",new T.Vector3(x,3.6+ws[i]/150,z),["G","Y","R"][i]])}
   let tt=0;ANIMS.push(dt=>{tt+=dt;arr.forEach((a,i)=>{a.position.y=Math.sin(tt*3+i)*.12});rings.forEach((r,i)=>{r.material.opacity=.45+.4*Math.sin(tt*2.2-(i%3)*.8)})});
   const done=m=>{if(G!==g)return;const mm=m.clone(true);g.add(mm)};
-  if(window.__ESAL)done(window.__ESAL);else if(T.GLTFLoader){new T.GLTFLoader().load("esal.glb?v=20261213w",gl=>{window.__ESAL=gl.scene;done(gl.scene)},undefined,()=>{})}else{box(g,30,.3,10,0x44474d,0,-.15,0)}
+  if(window.__ESAL)done(window.__ESAL);else if(T.GLTFLoader){new T.GLTFLoader().load("esal.glb?v=20261213x",gl=>{window.__ESAL=gl.scene;done(gl.scene)},undefined,()=>{})}else{box(g,30,.3,10,0x44474d,0,-.15,0)}
   setLbl(L);O.t.set(0,.45,0)}
 },
 
