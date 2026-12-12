@@ -119,6 +119,22 @@ main.wrap{padding-top:32px;padding-bottom:80px}
 .kpi:hover{background:color-mix(in srgb,var(--ka,var(--brand-2)) 6%,var(--surface))}.kpi:focus-visible{outline:2px solid var(--accent,#0b5d3b);outline-offset:-2px}
 .kpis .kpi:first-child{border-radius:12px 0 0 12px}.kpis .kpi:last-child{border-radius:0 12px 12px 0}
 .kpi:first-child{border-left:0}
+/* animatsion ikonkalar */
+.ab-ic svg{animation:icBub 3s ease-in-out infinite;transform-origin:50% 90%}
+.quizband .ab-ic{display:inline-block;animation:icTarget 2.6s ease-in-out infinite}
+.cat .ci svg{animation:icFloat 3.2s ease-in-out infinite;transform-origin:50% 60%}
+.cat:nth-child(2n) .ci svg{animation-delay:-.8s}.cat:nth-child(3n) .ci svg{animation-delay:-1.6s}.cat:nth-child(4n) .ci svg{animation-delay:-2.4s}
+.cat:hover .ci svg{animation:icWiggle .7s ease-in-out infinite}
+.rec-f .star{display:inline-block;font-style:normal;color:#e0a100;animation:icStar 2.4s ease-in-out infinite}
+.rec-f input:checked~span .star{animation:icStarOn 1.2s ease-in-out infinite}
+@keyframes icBub{0%,100%{transform:scale(1) rotate(0)}30%{transform:scale(1.1) rotate(-6deg)}60%{transform:scale(1.04) rotate(4deg)}}
+@keyframes icTarget{0%,100%{transform:scale(1) rotate(0)}40%{transform:scale(1.18) rotate(-10deg)}70%{transform:scale(.96) rotate(6deg)}}
+@keyframes icFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px) rotate(-4deg)}}
+@keyframes icWiggle{0%,100%{transform:rotate(0) scale(1.08)}25%{transform:rotate(-10deg) scale(1.12)}75%{transform:rotate(10deg) scale(1.12)}}
+@keyframes icStar{0%,100%{transform:scale(1) rotate(0);opacity:.85}50%{transform:scale(1.25) rotate(18deg);opacity:1}}
+@keyframes icStarOn{0%{transform:scale(1) rotate(0)}50%{transform:scale(1.4) rotate(180deg)}100%{transform:scale(1) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ab-ic svg,.quizband .ab-ic,.cat .ci svg,.rec-f .star{animation:none!important}}
+
 .kpi{position:relative}.kic{position:absolute;top:14px;right:16px;width:30px;height:30px;fill:none;stroke:var(--ka,var(--brand-2));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
 .kic .kd{stroke-dasharray:60;animation:kDraw 4s ease-in-out infinite}.kic .kl{stroke-dasharray:20;animation:kDraw 4s ease-in-out .5s infinite}
 .kic .kb{animation:kBob 2.4s ease-in-out infinite;transform-origin:12px 20px}
@@ -841,7 +857,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
     <aside class="rail">
       <div class="fbox">
         <h3 data-i="filters"></h3>
-        <label class="switch rec-f"><input type="checkbox" id="fRec"><span><b>★ <span data-i="f_rec"></span></b> <small id="fRecN"></small></span></label>
+        <label class="switch rec-f"><input type="checkbox" id="fRec"><span><b><i class="star" aria-hidden="true">★</i> <span data-i="f_rec"></span></b> <small id="fRecN"></small></span></label>
         <div class="field"><span class="lab" data-i="f_cat"></span><div class="checks" id="fCats"></div></div>
         <div class="field"><span class="lab" data-i="f_type"></span><div class="checks" id="fTypes"></div></div>
         <div class="field"><span class="lab" data-i="f_year"></span><div class="row2"><input id="y1" type="number" min="1900" max="2100" placeholder="1940" aria-label="from"><input id="y2" type="number" min="1900" max="2100" placeholder="2026" aria-label="to"></div></div>
@@ -2632,8 +2648,8 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="stage4.js?v=20261129m"></script>
 <script src="journal.js?v=20261129n"></script>
 <script src="defenses.js?v=20261207c"></script>
-<script src="sim.js?v=20261214d"></script>
-<script src="lab.js?v=20261214d"></script>
+<script src="sim.js?v=20261214e"></script>
+<script src="lab.js?v=20261214e"></script>
 <script src="harmon.js?v=20261130a"></script>
 <script src="roadcat.js?v=20261213a"></script>
 <script src="navgroups.js?v=20261213a"></script>
