@@ -1,5 +1,5 @@
 {
- "v": "2026-12-11",
+ "v": "2026-12-12",
  "items": [
   {
    "id": "aholi-punktlarida-transport-va-kocha-yol-tarmogi",
@@ -133,8 +133,12 @@
     "temir yo‘l kesishmasi",
     "ShNQ 2.05.02-23"
    ],
-   "topics": [],
-   "reqIds": [],
+   "topics": [
+    "Avtomobil yo'llarida kesishma va tutashmalarni loyihalash"
+   ],
+   "reqIds": [
+    "lmxjytpv7cyut"
+   ],
    "pages": {
     "10": 10,
     "15": 15,
@@ -263,6 +267,36 @@
     "10": 2060,
     "15": 3604,
     "20": 4910
+   }
+  },
+  {
+   "id": "yol-harakati-qoidalari-yol-mutaxassislari-uchun",
+   "title": "Yo‘l harakati qoidalari: yo‘l loyihachisi va yo‘l xo‘jaligi xodimlari uchun asosiy talablar",
+   "subject": "Yo‘l harakatini tashkil etish va harakat xavfsizligi",
+   "date": "2026-12-12",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "Yo‘l harakati qoidalari",
+    "tezlik chegaralari",
+    "to‘xtash taqiqlari",
+    "temir yo‘l kesishmasi",
+    "yo‘l belgilari",
+    "yo‘l chiziqlari",
+    "yo‘l ishlari zonasi",
+    "DYHXX bilan kelishish"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 2016,
+    "15": 3609,
+    "20": 5216
    }
   },
   {

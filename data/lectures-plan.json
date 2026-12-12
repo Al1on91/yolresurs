@@ -95,9 +95,9 @@
   {
    "id": "s14",
    "topic": "Yo‘l harakati qoidalari: yo‘l loyihachisi va yo‘l xo‘jaligi xodimlari uchun asosiy talablar",
-   "basis": "Yo‘l harakati qoidalari (VMQ-172, 12.04.2022)",
-   "status": "queued",
-   "lecture": ""
+   "basis": "Yo‘l harakati qoidalari (lex.uz 5953883)",
+   "status": "done",
+   "lecture": "yol-harakati-qoidalari-yol-mutaxassislari-uchun"
   }
  ],
  "normsSeen": [
@@ -275,5 +275,5 @@
   "a20261207-25",
   "a20261207-23"
  ],
- "updated": "2026-12-11"
+ "updated": "2026-12-12"
 }
