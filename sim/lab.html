@@ -655,6 +655,35 @@ conc:{
   O.t.set(0,17,0)}
 },
 
+cool:{
+ name:"Asfalt sovishi",
+ title:"Yotqizilgan asfalt sovishi va zichlash oynasi",
+ desc:"Qatlam yotqizilgach sovib boradi. Zichlash faqat harorat belgilangan yuqori va quyi chegara orasida bo‘lganda samarali: sovigach katokning ta’siri kamayadi. Model — bir o‘lchamli sovish (asos va havo bilan issiqlik almashinuvi, birinchi garmonika).",
+ def:{h:5,t0:150,ta:15,tb:15,ts:130,tm:80,al:.7,tt:6},
+ ctl:[["h","Qatlam qalinligi","sm",2,15,.5,1],["t0","Yotqizish harorati","°C",100,190,1,0],["ta","Havo harorati","°C",-10,35,1,0],["tb","Asos harorati","°C",-10,40,1,0],["ts","Zichlash boshlanish harorati (namunaviy)","°C",90,170,1,0],["tm","Zichlash tugash harorati (namunaviy)","°C",50,120,1,0],["al","Issiqlik o‘tkazuvchanlik (harorat) koeff. α (namunaviy)","mm²/s",.4,1.2,.05,2],["tt","Ko‘rsatiladigan vaqt","min",0,30,.5,1]],
+ calc(p){const tau=Math.pow(2*p.h*10,2)/(9.8696*p.al),te=(p.ta+p.tb)/2,T=t=>te+(p.t0-te)*Math.exp(-t*60/tau),tf=T0=>T0<=te||T0>=p.t0?(T0>=p.t0?0:Infinity):tau*Math.log((p.t0-te)/(T0-te))/60;const t1=tf(p.ts),t2=tf(p.tm);return{tau,te,T,t1,t2,win:t2-t1,Tn:T(p.tt)}},
+ rows(c,p){return[["Sovish vaqt doimiysi τ",fm(c.tau/60,1)+" min"],["Zichlash boshlanishiga qadar",isFinite(c.t1)?fm(c.t1,1)+" min":"—"],["Zichlash tugashigacha",isFinite(c.t2)?fm(c.t2,1)+" min":"hech qachon"],["Zichlash oynasi",isFinite(c.win)?fm(c.win,1)+" min":"—",c.win>=8?"g":"r"],["Tanlangan vaqtda harorat",fm(c.Tn,0)+" °C"+(c.Tn<p.tm?" — juda sovuq":c.Tn>p.ts?" — hali issiq":" — zichlash oynasida")]]},
+ msg(c,p){return c.win>=8?["g","Zichlash oynasi "+fm(c.win,1)+" min: katok shu vaqtda ishlashi kerak."]:["r","Zichlash oynasi atigi "+fm(isFinite(c.win)?c.win:0,1)+" min. Qatlam tez soviydi — katokni payvandga yaqin ishga tushiring yoki qalinlikni/haroratni oshiring."]},
+ chart(x,w,h,c,p){const L=44,B=h-24,T0=12,Tmx=p.t0+10,Tmn=Math.min(p.ta,p.tb)-5,X=t=>L+(w-L-10)*t/30,Y=v=>B-(B-T0)*(v-Tmn)/(Tmx-Tmn);x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();if(isFinite(c.t1)&&isFinite(c.t2)){x.fillStyle="rgba(47,211,154,.18)";x.fillRect(X(c.t1),T0,Math.min(X(c.t2),X(30))-X(c.t1),B-T0)}[[p.ts,"#ffb020"],[p.tm,"#ff5a5a"]].forEach(a=>{x.strokeStyle=a[1];x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(a[0]));x.lineTo(w-10,Y(a[0]));x.stroke();x.setLineDash([]);x.fillStyle=a[1];x.font="11px system-ui";x.textAlign="left";x.fillText(a[0]+"°",L+3,Y(a[0])-3)});x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let i=0;i<=60;i++){const t=i/2,X1=X(t),Y1=Y(c.T(t));i?x.lineTo(X1,Y1):x.moveTo(X1,Y1)}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.tt),Y(c.Tn),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[0,10,20,30].forEach(t=>x.fillText(t+" min",X(t),B+14))},
+ fm:["T(t) = Te + (T₀ − Te)·exp(−t/τ), Te = (havo + asos)/2","τ = (2h)² / (π²·α) — qalinligi h bo‘lgan qatlamning bir tomonlama sovish vaqt doimiysi","Zichlash oynasi: harorat yuqori chegaradan quyi chegaragacha tushish vaqti t = τ·ln[(T₀−Te)/(T−Te)]","Bu — soddalashtirilgan model: shamol, quyosh, asos namligi va bog‘lovchi turi hisobga olinmagan","Zichlash harorati chegaralari va α qiymatini loyiha texnik shartidan va laboratoriya o‘lchovidan kiriting (bu yerdagilar namunaviy)"],
+ src:[["Issiqlik o‘tkazuvchanlik (diffuziya) tenglamasi — birinchi garmonika yaqinlashuvi (umumiy fizika)","https://en.wikipedia.org/wiki/Heat_equation"],["GOST R 58406.9-2019 (Marshall zichlagich) — namuna tayyorlash harorati bo‘yicha talablar","https://www.rst.gov.ru/"]],
+ hud(c,p){return[fm(c.Tn,0)+" °C","oyna "+(isFinite(c.win)?fm(c.win,1):"—")+" min"]},
+ cam:[.55,1.1,38],
+ build(g,p,c){ensureK3();const M=(geo,mat,x,y,z)=>{const m=new T.Mesh(geo,mat);m.position.set(x,y,z);g.add(m);return m};const Lx=24,hh=Math.max(.5,p.h*.18);
+  M(new T.BoxGeometry(Lx+2,3,8),new T.MeshStandardMaterial({map:TM("base",6,1,2),roughness:1}),0,-1.5,0);
+  const cv=document.createElement("canvas");cv.width=512;cv.height=32;const x=cv.getContext("2d");const rnd=RNG(5);
+  for(let i=0;i<512;i++){const t=i/511*30,Tv=c.T(t),f=Math.max(0,Math.min(1,(Tv-50)/(p.t0-50)));const r=Math.round(30+225*f),gg=Math.round(30+90*f*f),b=Math.round(32*(1-f));x.fillStyle="rgb("+r+","+gg+","+b+")";x.fillRect(i,0,1,32)}
+  const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;
+  const mat=new T.MeshStandardMaterial({map:tx,roughness:.9});M(new T.BoxGeometry(Lx,hh,6.4),mat,0,hh/2,0);
+  const X=t=>-Lx/2+Lx*t/30;
+  if(isFinite(c.t1)&&isFinite(c.t2)){const a=Math.max(0,X(c.t1)),b=Math.min(Lx/2,X(c.t2));if(b>a){const m=M(new T.BoxGeometry(b-a,.08,6.6),new T.MeshBasicMaterial({color:0x2fd39a,transparent:true,opacity:.45}),(a+b)/2,hh+.06,0)}
+   if(b>a){const v=K3.v.roller("tan");v.scale.setScalar(.55);v.rotation.y=Math.PI/2;v.position.set((a+b)/2,hh,0);g.add(v)}}
+  const pv=K3.v.paver();pv.scale.setScalar(.6);pv.rotation.y=-Math.PI/2;pv.position.set(-Lx/2-3,0,0);g.add(pv);
+  g.add(new T.Mesh(new T.BoxGeometry(.15,hh+2.5,6.8),new T.MeshBasicMaterial({color:0xffffff})).translateX(X(p.tt)).translateY((hh+2.5)/2));
+  setLbl([["Asfalt yotqizgich|Paver",new T.Vector3(-Lx/2-3,4.5,0),"L"],["Issiq (yangi yotqizilgan)|Issiq",new T.Vector3(-Lx/2+1,hh+.4,3.6),"R"],["Sovigan|Sovuq",new T.Vector3(Lx/2-1,hh+.4,3.6),"B"],["Tanlangan vaqt: "+fm(c.Tn,0)+" °C|"+fm(c.Tn,0)+"°",new T.Vector3(X(p.tt),hh+2.8,0),"Y"]]);
+  O.t.set(0,1,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -818,7 +847,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
