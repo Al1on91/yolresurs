@@ -710,6 +710,47 @@ rut:{
   O.t.set(0,0,0)}
 },
 
+crk:{
+ name:"Asfalt yorilishi",
+ title:"Charchash yorilishi (timsohsimon yoriqlar)",
+ desc:"Takroriy yuk ostida asfalt qatlami pastki tolasida cho‘zilish deformatsiyasi hosil bo‘ladi. Yuk takrorlanishi bilan mikroyoriqlar to‘planadi va sirtga chiqadi. Chidamlilik N_f = A·(100/ε)^k, shikastlanish D = N / N_f (Miner qoidasi).",
+ def:{e:100,A:3,k:4,n:1500,y:4,d:1},
+ ctl:[["e","Cho‘zilish deformatsiyasi ε (qatlam tagida)","µε",40,400,5,0],["A","Chidamlilik koeffitsienti A, ε=100 µε da (namunaviy)","mln o‘tish",.1,10,.1,1],["k","Daraja k (namunaviy)","",2,6,.1,1],["n","Sutkada og‘ir o‘qlar o‘tishi","o‘tish",100,10000,100,0],["y","Ko‘rsatiladigan muddat","yil",0,30,.5,1],["d","Yoriqlar zichligi (faqat 3D, ko‘rinish)","×",1,3,.5,1]],
+ calc(p){const Nf=p.A*1e6*Math.pow(100/p.e,p.k),N=p.n*365*p.y,D=N/Nf,yl=Nf/(p.n*365);return{Nf,N,D,yl,Dy:y=>p.n*365*y/Nf}},
+ rows(c,p){return[["Chidamlilik N_f",fm(c.Nf/1e6,2)+" mln o‘tish"],["Hozirgi o‘tishlar N",fm(c.N/1e6,2)+" mln"],["Shikastlanish D = N/N_f",fm(c.D,2),c.D>=1?"r":c.D>.6?"r":"g"],["Yorilishgacha muddat (D=1)",fm(c.yl,1)+" yil",c.yl>=10?"g":"r"]]},
+ msg(c,p){return c.D>=1?["r","D = "+fm(c.D,2)+" ≥ 1: charchash yoriqlari sirtda ko‘rinadi, ta’mir yoki qatlamni kuchaytirish kerak."]:["g","D = "+fm(c.D,2)+": qatlam hali chiday oladi; D=1 ≈ "+fm(c.yl,1)+" yildan so‘ng."]},
+ chart(x,w,h,c,p){const L=40,B=h-24,T0=12,Ym=30,mx=Math.max(1.2,c.Dy(Ym)>3?3:c.Dy(Ym)*1.1),X=y=>L+(w-L-10)*y/Ym,Y=v=>B-(B-T0)*Math.min(v,mx)/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ff5a5a";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(1));x.lineTo(w-10,Y(1));x.stroke();x.setLineDash([]);x.fillStyle="#ff5a5a";x.font="11px system-ui";x.fillText("D = 1",L+4,Y(1)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let i=0;i<=120;i++){const y=i/4;i?x.lineTo(X(y),Y(c.Dy(y))):x.moveTo(X(y),Y(c.Dy(y)))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.y),Y(c.D),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[0,10,20,30].forEach(y=>x.fillText(y+" yil",X(y),B+14))},
+ fm:["N_f = A·10⁶ · (100 / ε)^k — qatlamning charchash chidamliligi (ε — mikrodeformatsiya, µε)","D = N / N_f — Miner qoidasi bo‘yicha shikastlanish; D ≥ 1 — yoriqlar paydo bo‘ladi","A va k — asfaltbeton sinovidan (to‘rt nuqtali egilish) topiladigan qiymatlar; bu yerdagilari namunaviy","ε qatlam tagidagi cho‘zilish deformatsiyasi; uni yo‘l kiyimi hisobi (elastik qatlamli model) beradi","Yoriqlar zichligi slayderi faqat ko‘rinish uchun, hisobga ta’sir qilmaydi"],
+ src:[["Charchash yorilishi (fatigue cracking) va Miner qoidasi","https://en.wikipedia.org/wiki/Fatigue_cracking"],["SHNQ 2.05.02-23 «Avtomobil yo‘llari»","https://lex.uz/docs/-7205692"]],
+ hud(c,p){return["D = "+fm(c.D,2),"N_f "+fm(c.Nf/1e6,1)+" mln"]},
+ cam:[.6,1.0,52],
+ build(g,p,c){const W=16,Ln=16,cv=document.createElement("canvas");cv.width=cv.height=512;const x=cv.getContext("2d"),r=RNG(7);x.fillStyle="#555a60";x.fillRect(0,0,512,512);for(let i=0;i<6000;i++){const v=70+Math.floor(r()*60);x.fillStyle="rgb("+v+","+v+","+(v+4)+")";x.fillRect(r()*512,r()*512,2,2)}
+  const dm=Math.min(1,c.D*p.d*.8),nc=Math.floor(dm*120);x.strokeStyle="rgba(8,8,8,.9)";x.lineCap="round";
+  for(let i=0;i<nc;i++){let X=r()*512,Y=r()*512;x.lineWidth=1+r()*1.5;x.beginPath();x.moveTo(X,Y);const n=2+Math.floor(r()*4);for(let j=0;j<n;j++){X+=(r()-.5)*70;Y+=(r()-.5)*70;x.lineTo(X,Y)}x.stroke()}
+  for(let i=0;i<nc*.5;i++){const X=r()*512,Y=r()*512,s=14+r()*22;x.lineWidth=1;x.strokeRect(X,Y,s,s*(.6+r()*.8))}
+  const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;tx.anisotropy=4;
+  const top=new T.Mesh(new T.BoxGeometry(W,1.2,Ln),[null,null,null,null,null,null].map((_,i)=>i===2?new T.MeshStandardMaterial({map:tx,roughness:.95,envMapIntensity:.2}):new T.MeshStandardMaterial({color:0x3a3d42,roughness:1})));top.position.y=-.6;g.add(top);
+  const bs=new T.Mesh(new T.BoxGeometry(W,2.4,Ln),new T.MeshStandardMaterial({color:0x8a8478,map:TM("base",3,1,5),roughness:1,envMapIntensity:.2}));bs.position.y=-2.4;g.add(bs);
+  const ar=new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,5,0),3.6,0xc8161a,1,.8);g.add(ar);
+  setLbl([["Asfalt qatlami|Asfalt",new T.Vector3(-W/2,-.6,Ln/2),"L"],["Asos|Asos",new T.Vector3(-W/2,-2.4,Ln/2),"L"],["D = "+fm(c.D,2)+"|D "+fm(c.D,2),new T.Vector3(0,1.2,0),dm>.5?"R":"G"],["Takroriy yuk|Yuk",new T.Vector3(0,5.2,0),"Y"]]);O.t.set(0,-1,0)}
+},
+rap:{
+ name:"RAP (qayta ishlatish)",
+ title:"Frezalangan eski asfalt (RAP) — yangi aralashmadagi ulushi",
+ desc:"RAP — eski asfaltning frezalab olingan qismi. Uning ichidagi bitum aralashmaga qisman o‘tadi, shuning uchun yangi bitum kamroq kerak bo‘ladi. Bitum o‘tkazish koeffitsienti va RAP bitum qovushqoqligi aralash sifatiga ta’sir qiladi.",
+ def:{pb:5.2,r:30,pr:4.6,ef:80,p1:60,p2:18,c1:520,c2:380,c3:55},
+ ctl:[["pb","Aralashmadagi umumiy bitum miqdori","%",3.5,7,.1,1],["r","RAP ulushi aralashmada","%",0,60,1,0],["pr","RAP dagi bitum miqdori","%",3,7,.1,1],["ef","RAP bitumining faollashuvi (namunaviy)","%",30,100,5,0],["p1","Yangi bitum penetratsiyasi (25 °C)","0,1 mm",40,130,1,0],["p2","RAP bitumi penetratsiyasi (25 °C)","0,1 mm",5,50,1,0],["c1","Yangi sheben narxi (misol)","so‘m/t",100,1500,10,0],["c2","RAP narxi (misol)","so‘m/t",0,1000,10,0],["c3","Yangi bitum narxi (misol)","ming so‘m/t",2000,12000,100,0]],
+ calc(p){const bin_rap=p.r*p.pr/100*p.ef/100,nb=Math.max(0,p.pb-bin_rap),frac=Math.min(1,bin_rap/p.pb),lp=frac*Math.log10(p.p2)+(1-frac)*Math.log10(p.p1),pen=Math.pow(10,lp),agg_rap=p.r*(1-p.pr/100),nagg=100-p.r-nb;const cost=nagg*p.c1/1000+p.r*p.c2/1000+nb*p.c3*1000/1000/1000*1000/1000;return{bin_rap,nb,frac,pen,agg_rap,nagg,save:(p.r*(p.c1-p.c2)/1000)+bin_rap*p.c3}},
+ rows(c,p){return[["RAP dan o‘tadigan bitum",fm(c.bin_rap,2)+" % (aralashma massasiga)"],["Yangi bitum kerak",fm(c.nb,2)+" %"],["RAP bitumining umumiy bitumdagi ulushi",fm(c.frac*100,0)+" %"],["Aralash bitum penetratsiyasi (taxminiy)",fm(c.pen,0)+" · 0,1 mm"],["Yangi toshdan",fm(c.nagg,1)+" %"],["RAP toshi",fm(c.agg_rap,1)+" %"]]},
+ msg(c,p){return p.r>40?["r","RAP ulushi 40 % dan yuqori: bunday aralashma uchun maxsus loyiha va qovushqoqlikni tiklovchi qo‘shimcha kerak bo‘ladi."]:["g","Yangi bitum "+fm(c.nb,2)+" % kerak; "+fm(c.bin_rap,2)+" % ni RAP beradi. Aralashma penetratsiyasi ≈ "+fm(c.pen,0)+"."]},
+ chart(x,w,h,c,p){const L=40,B=h-24,T0=14,bw=(w-L-20)/2-20,mx=p.pb*1.15;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();const bars=[["Yangi bitum",c.nb,"#2a2a2a"],["RAP bitumi",c.bin_rap,"#b8860b"]];bars.forEach((b,i)=>{const X=L+16+i*(bw+20),y=B-(B-T0)*b[1]/mx;x.fillStyle=b[2];x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(b[1],2)+" %",X+bw/2,y-5);x.fillText(b[0],X+bw/2,B+15)})},
+ fm:["RAP dan o‘tadigan bitum = r · p_R / 100 · faollashuv/100 (aralashma massasiga, %)","Yangi bitum = P_umumiy − RAP dan o‘tadigan bitum","Aralash bitum penetratsiyasi: log P = f·log P_RAP + (1−f)·log P_yangi, f — RAP bitumining umumiy bitumdagi ulushi (log-chiziqli aralashtirish, taxminiy)","Faollashuv foizi (RAP bitumining qanchasi ishlaydi) namunaviy: laboratoriya sinovidan aniqlanadi","Narxlar — misol sifatida, o‘zingizning narxlaringizni kiriting; RAP ulushining ruxsat etilgan chegarasi loyiha va normadan olinadi"],
+ src:[["RAP — Reclaimed asphalt pavement (qayta ishlatiladigan asfalt)","https://en.wikipedia.org/wiki/Reclaimed_asphalt_pavement"],["Asfalt aralashmalari uchun milliy qurilish spetsifikatsiyasi (RAP bo‘limi bo‘yicha loyiha hujjatini tekshiring)","https://avtoyulnorma.uz/uz"]],
+ hud(c,p){return["yangi bitum "+fm(c.nb,2)+" %","RAP "+p.r+" %"]},
+ cam:[.6,1.0,40],
+ build(g,p,c){const H=14,w=6,M=(h,col,y)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,w),new T.MeshStandardMaterial({color:col,roughness:.85,envMapIntensity:.2}));m.position.y=y+h/2;g.add(m)};let y=0;const fs=[[c.nagg,0x8a8a86,"Yangi sheben va qum","Yangi tosh"],[c.agg_rap,0x6b5e4a,"RAP toshi","RAP tosh"],[p.r*p.pr/100,0xb8860b,"RAP bitumi","RAP bit."],[c.nb,0x111111,"Yangi bitum","Yangi bit."]];const L=[];fs.forEach((f,i)=>{const h=Math.max(.05,f[0]/100*H);M(h,f[1],y);const lf=i%2;L.push([f[2]+" "+fm(f[0],1)+" %|"+f[3]+" "+fm(f[0],1)+"%",new T.Vector3(lf?-w/2:w/2,y+h/2+(i>1?(lf?-.5:.9):0),0),lf?"L":"R"]);y+=h});setLbl(L);O.t.set(0,H/2,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -873,7 +914,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
