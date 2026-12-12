@@ -1027,6 +1027,49 @@ prd:{
   setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(-8,4.5,0),"Y"],["Katok|Katok",new T.Vector3(-16,3.5,0),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,-5.5),"R"]]);O.t.set(-4,0,0)}
 },
 
+prs:{
+ name:"G‘ovak asfalt (drenaj)",
+ title:"G‘ovak asfaltbeton qatlamining suv o‘tkazish qobiliyati",
+ desc:"G‘ovak asfaltda suv qatlam ichidagi bo‘shliqlardan oqib, yo‘l chetiga chiqib ketadi. Darsi qonuni: q = k·i·h — qatlamning bir metr uzunlikdagi oqim qobiliyati. Yomg‘ir oqimi shundan oshmasa, yuzada suv to‘planmaydi.",
+ def:{k:1.5,i:3,h:5,B:3.5,r:20,cl:0,ne:18},
+ ctl:[["k","Filtratsiya koeffitsienti k (namunaviy)","sm/s",.05,5,.05,2],["i","Ko‘ndalang nishablik","%",.5,6,.5,1],["h","G‘ovak qatlam qalinligi","sm",3,10,.5,1],["B","Suv oqish yo‘li (yarim kenglik)","m",2,12,.5,1],["r","Yomg‘ir jadalligi","mm/soat",10,150,5,0],["cl","Bo‘shliqlarning tiqilishi","%",0,90,5,0],["ne","Samarali g‘ovaklik","%",10,28,1,0]],
+ calc(p){const ke=p.k*(1-p.cl/100)/100,q=ke*p.i/100*p.h/100,inflow=p.r/1000/3600*p.B,ratio=inflow/q,vs=ke*p.i/100/(p.ne/100),tr=p.B/vs/60;return{ke,q,inflow,ratio,vs,tr,ok:ratio<=1,R:cl=>p.r/1000/3600*p.B/(p.k*(1-cl/100)/100*p.i/100*p.h/100)}},
+ rows(c,p){return[["Qatlam oqim qobiliyati q",fm(c.q*1e6,2)+" mL/(s·m)"],["Yomg‘irdan oqim",fm(c.inflow*1e6,2)+" mL/(s·m)"],["Yuklanish nisbati",fm(c.ratio,2),c.ok?"g":"r"],["Suv oqish vaqti (yo‘l chetigacha)",fm(c.tr,1)+" min"]]},
+ msg(c,p){return c.ok?["g","Qatlam yomg‘irni o‘tkaza oladi (nisbat "+fm(c.ratio,2)+")."]:["r","Qatlam yetarli emas (nisbat "+fm(c.ratio,2)+" > 1): suv yuzada oqadi. Nishablikni/qalinlikni oshiring yoki tiqilishni tozalang."]},
+ chart(x,w,h,c,p){const L=42,B=h-24,T0=12,mx=Math.max(2,Math.min(c.R(90),6)),X=cl=>L+(w-L-10)*cl/90,Y=v=>B-(B-T0)*Math.min(v,mx)/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ff5a5a";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(1));x.lineTo(w-10,Y(1));x.stroke();x.setLineDash([]);x.fillStyle="#ff5a5a";x.font="11px system-ui";x.fillText("nisbat = 1",L+4,Y(1)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let cl=0;cl<=90;cl+=3){cl?x.lineTo(X(cl),Y(c.R(cl))):x.moveTo(X(cl),Y(c.R(cl)))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.cl),Y(c.ratio),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[0,30,60,90].forEach(cl=>x.fillText(cl+" %",X(cl),B+14));x.fillText("tiqilish →",(L+w)/2,B+14)},
+ fm:["Darsi: v = k·i — filtratsiya tezligi; q = k·i·h — bir metr uzunlikdagi qatlam oqimi (m²/s)","k_eff = k·(1 − tiqilish) — bo‘shliqlar tiqilganda suv o‘tkazish pasayadi","Yomg‘irdan oqim: r·B (r m/s, B — suv oqish yo‘li, m)","Yuklanish nisbati = yomg‘ir oqimi / qatlam oqimi; ≤ 1 bo‘lsa suv yuzaga chiqmaydi","Haqiqiy tezlik v_s = k·i/n_e; oqish vaqti = B / v_s. k laboratoriyada (suv o‘tkazuvchanlik) topiladi"],
+ src:[["Darsi qonuni (Darcy's law)","https://en.wikipedia.org/wiki/Darcy%27s_law"],["Porous asphalt (g‘ovak asfalt)","https://en.wikipedia.org/wiki/Porous_asphalt"]],
+ hud(c,p){return["nisbat "+fm(c.ratio,2),"oqish "+fm(c.tr,1)+" min"]},
+ cam:[.6,1.05,36],
+ build(g,p,c){const W=16,hp=p.h*.18+.3,sl=p.i*.2;box(g,W,3,8,0x7a6a54,0,-1.5,0);
+  const cv=document.createElement("canvas");cv.width=cv.height=256;const x=cv.getContext("2d"),r=RNG(8);x.fillStyle="#3c3f44";x.fillRect(0,0,256,256);for(let i=0;i<500;i++){x.fillStyle="rgba(10,10,12,"+(.5+r()*.4)+")";x.beginPath();x.arc(r()*256,r()*256,2+r()*5*(1-p.cl/110),0,7);x.fill()}for(let i=0;i<300;i++){const v=90+Math.floor(r()*70);x.fillStyle="rgb("+v+","+v+","+v+")";x.beginPath();x.arc(r()*256,r()*256,1+r()*3,0,7);x.fill()}
+  const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;
+  const lay=new T.Mesh(new T.BoxGeometry(W,hp,8),[0,1,2,3,4,5].map(i=>new T.MeshStandardMaterial({map:i===2||i===4?tx:null,color:i===2||i===4?0xffffff:0x2f3237,roughness:.95})));lay.position.set(0,hp/2,0);g.add(lay);
+  for(let i=0;i<14;i++){const a=new T.ArrowHelper(new T.Vector3(1,-.18,0).normalize(),new T.Vector3(-6.5+(i%7)*1.8,hp+3+(i%2)*.8,-3+Math.floor(i/7)*5),2.4,0x6cb8ff,.5,.35);g.add(a)}
+  const fl=new T.Mesh(new T.BoxGeometry(W*.9,.06,.35),new T.MeshBasicMaterial({color:0x3a78c8,transparent:true,opacity:.8}));fl.position.set(0,hp*.5,0);g.add(fl);
+  g.add(new T.ArrowHelper(new T.Vector3(1,0,0),new T.Vector3(-W/2+1,hp*.5,0),W-2,0x6cb8ff,.9,.7));
+  box(g,.6,hp+.2,8,0x6a6258,W/2+.3,hp/2,0);
+  setLbl([["G‘ovak asfalt "+p.h+" sm, tiqilish "+p.cl+" %|G‘ovak asfalt",new T.Vector3(-W/2,hp,4),"B"],["Suv qatlam ichida oqadi|Suv oqimi",new T.Vector3(0,hp*.6,4),c.ok?"G":"R"],["Yo‘l chetiga chiqish|Chiqish",new T.Vector3(W/2,hp+.8,0),"Y"],["Yomg‘ir "+p.r+" mm/soat|"+p.r,new T.Vector3(-4,hp+4.4,0),"S"]]);O.t.set(0,.5,0)}
+},
+svc:{
+ name:"Yo‘l xizmat muddati",
+ title:"Yo‘l kiyimining xizmat muddati: iz, charchash yoki ESAL bo‘yicha",
+ desc:"Qoplama bir necha sababdan buziladi. Bu shablon avvalgi hisoblarni birlashtiradi: g‘ildirak izi chuqurligi chegaraga yetishi va charchash yoriqlari (D = 1) muddati. Qaysi biri avval kelsa, o‘sha xizmat muddatini belgilaydi.",
+ def:{n:1500,a:.8,b:.35,lim:20,e:100,A:3,k:4,tg:15},
+ ctl:[["n","Sutkada og‘ir o‘qlar o‘tishi","o‘tish",100,10000,100,0],["a","Iz koeffitsienti a (namunaviy)","mm",.2,3,.05,2],["b","Iz darajasi b (namunaviy)","",.2,.6,.01,2],["lim","Chegaraviy iz chuqurligi","mm",5,40,1,0],["e","Cho‘zilish deformatsiyasi ε","µε",40,400,5,0],["A","Charchash koeffitsienti A (namunaviy)","mln o‘tish",.1,10,.1,1],["k","Charchash darajasi k (namunaviy)","",2,6,.1,1],["tg","Loyihaviy muddat","yil",5,40,1,0]],
+ calc(p){const yr=Math.pow(p.lim/p.a,1/p.b)*1000/(p.n*365),Nf=p.A*1e6*Math.pow(100/p.e,p.k),yf=Nf/(p.n*365),y=Math.min(yr,yf);return{yr,yf,y,bind:yr<yf?"iz (koleya)":"charchash yorilishi",ok:y>=p.tg,rut:t=>p.a*Math.pow(p.n*365*t/1000,p.b)/p.lim,dam:t=>p.n*365*t/Nf}},
+ rows(c,p){return[["Iz chegaraga yetishi",fm(c.yr,1)+" yil",c.yr>=p.tg?"g":"r"],["Charchash yoriqlari (D=1)",fm(c.yf,1)+" yil",c.yf>=p.tg?"g":"r"],["Xizmat muddati (kichigi)",fm(c.y,1)+" yil",c.ok?"g":"r"],["Cheklovchi sabab",c.bind]]},
+ msg(c,p){return c.ok?["g","Xizmat muddati ≈ "+fm(c.y,1)+" yil ≥ "+p.tg+" yil (cheklovchi: "+c.bind+")."]:["r","Xizmat muddati ≈ "+fm(c.y,1)+" yil < "+p.tg+" yil; birinchi buziladigan: "+c.bind+". Shu bo‘yicha qatlam/aralashmani kuchaytiring."]},
+ chart(x,w,h,c,p){const L=42,B=h-24,T0=12,Ym=30,X=t=>L+(w-L-10)*t/Ym,Y=v=>B-(B-T0)*Math.min(v,1.5)/1.5;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ff5a5a";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(1));x.lineTo(w-10,Y(1));x.stroke();x.setLineDash([]);x.fillStyle="#ff5a5a";x.font="11px system-ui";x.fillText("chegara = 1",L+4,Y(1)-4);[[c.rut,"#6cb8ff","iz"],[c.dam,"#ffb020","charchash"]].forEach(a=>{x.strokeStyle=a[1];x.lineWidth=2.5;x.beginPath();for(let t=0;t<=Ym;t+=.5){t?x.lineTo(X(t),Y(a[0](t))):x.moveTo(X(t),Y(a[0](t)))}x.stroke();x.fillStyle=a[1];x.fillText(a[2],X(Ym)-60,Y(a[0](Ym))>T0+14?Y(a[0](Ym))-4:T0+14)});x.strokeStyle="#fff";x.setLineDash([3,3]);x.beginPath();x.moveTo(X(p.tg),T0);x.lineTo(X(p.tg),B);x.stroke();x.setLineDash([]);x.fillStyle="#9fb0cc";x.textAlign="center";[0,10,20,30].forEach(t=>x.fillText(t+" yil",X(t),B+14))},
+ fm:["Iz: d = a·(N/1000)^b → d_chegara ga yetish muddati = 1000·(d_lim/a)^(1/b)/(n·365)","Charchash: N_f = A·10⁶·(100/ε)^k, D = N/N_f → D = 1 muddati = N_f/(n·365)","Xizmat muddati = ikkala muddatning kichigi (cheklovchi mexanizm)","Parametrlar (a, b, A, k) laboratoriya sinovidan topilishi kerak; bu yerdagilari namunaviy","Haroratli yorilish, muzlash, korroziya kabi boshqa mexanizmlar bu yerga kiritilmagan"],
+ src:[["Rut (roads) — iz hosil bo‘lishi","https://en.wikipedia.org/wiki/Rut_(roads)"],["Fatigue cracking — charchash yorilishi","https://en.wikipedia.org/wiki/Fatigue_cracking"]],
+ hud(c,p){return["xizmat "+fm(c.y,1)+" yil",c.bind]},
+ cam:[.5,1.05,36],
+ build(g,p,c){const mx=Math.max(c.yr,c.yf,p.tg,1),k=10/mx;box(g,22,.3,9,0x44474d,0,-.15,0);
+  [[c.yr,"Iz",0x6cb8ff,-6],[c.yf,"Charchash",0xffb020,0],[p.tg,"Loyiha",0xffffff,6]].forEach(a=>{const h=Math.max(.2,a[0]*k);box(g,3,h,3,a[2],a[3],h/2,0)});
+  setLbl([["Iz: "+fm(c.yr,1)+" yil|"+fm(c.yr,0),new T.Vector3(-6,Math.max(.2,c.yr*k)+.8,0),"B"],["Charchash: "+fm(c.yf,1)+" yil|"+fm(c.yf,0),new T.Vector3(0,Math.max(.2,c.yf*k)+.8,0),"Y"],["Loyiha: "+p.tg+" yil|"+p.tg,new T.Vector3(6,Math.max(.2,p.tg*k)+.8,0),c.ok?"G":"R"]]);O.t.set(0,4,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
