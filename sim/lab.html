@@ -749,7 +749,7 @@ crk:{
  rows(c,p){return[["Chidamlilik N_f",fm(c.Nf/1e6,2)+" mln o‘tish"],["Hozirgi o‘tishlar N",fm(c.N/1e6,2)+" mln"],["Shikastlanish D = N/N_f",fm(c.D,2),c.D>=1?"r":c.D>.6?"r":"g"],["Yorilishgacha muddat (D=1)",fm(c.yl,1)+" yil",c.yl>=10?"g":"r"]]},
  msg(c,p){return c.D>=1?["r","D = "+fm(c.D,2)+" ≥ 1: charchash yoriqlari sirtda ko‘rinadi, ta’mir yoki qatlamni kuchaytirish kerak."]:["g","D = "+fm(c.D,2)+": qatlam hali chiday oladi; D=1 ≈ "+fm(c.yl,1)+" yildan so‘ng."]},
  chart(x,w,h,c,p){const L=40,B=h-24,T0=12,Ym=30,mx=Math.max(1.2,c.Dy(Ym)>3?3:c.Dy(Ym)*1.1),X=y=>L+(w-L-10)*y/Ym,Y=v=>B-(B-T0)*Math.min(v,mx)/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ff5a5a";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(1));x.lineTo(w-10,Y(1));x.stroke();x.setLineDash([]);x.fillStyle="#ff5a5a";x.font="11px system-ui";x.fillText("D = 1",L+4,Y(1)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let i=0;i<=120;i++){const y=i/4;i?x.lineTo(X(y),Y(c.Dy(y))):x.moveTo(X(y),Y(c.Dy(y)))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.y),Y(c.D),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[0,10,20,30].forEach(y=>x.fillText(y+" yil",X(y),B+14))},
- fm:["N_f = A·10⁶ · (100 / ε)^k — qatlamning charchash chidamliligi (ε — mikrodeformatsiya, µε)","D = N / N_f — Miner qoidasi bo‘yicha shikastlanish; D ≥ 1 — yoriqlar paydo bo‘ladi","A va k — asfaltbeton sinovidan (to‘rt nuqtali egilish) topiladigan qiymatlar; bu yerdagilari namunaviy","ε qatlam tagidagi cho‘zilish deformatsiyasi; uni yo‘l kiyimi hisobi (elastik qatlamli model) beradi","Yoriqlar zichligi slayderi faqat ko‘rinish uchun, hisobga ta’sir qilmaydi"],
+ fm:["N_f = A·10⁶ · (100 / ε)^k — qatlamning charchash chidamliligi (ε — mikrodeformatsiya, µε)","D = N / N_f — Miner qoidasi bo‘yicha shikastlanish; D ≥ 1 — yoriqlar paydo bo‘ladi","A va k — asfaltbeton sinovidan (to‘rt nuqtali egilish) topiladigan qiymatlar; bu yerdagilari namunaviy","ε qatlam tagidagi cho‘zilish deformatsiyasi; uni yo‘l qoplamasi hisobi (elastik qatlamli model) beradi","Yoriqlar zichligi slayderi faqat ko‘rinish uchun, hisobga ta’sir qilmaydi"],
  src:[["Charchash yorilishi (fatigue cracking) va Miner qoidasi","https://en.wikipedia.org/wiki/Fatigue_cracking"],["SHNQ 2.05.02-23 «Avtomobil yo‘llari»","https://lex.uz/docs/-7205692"]],
  hud(c,p){return["D = "+fm(c.D,2),"N_f "+fm(c.Nf/1e6,1)+" mln"]},
  cam:[.6,1.0,52],
@@ -907,7 +907,7 @@ axl:{
  rows(c,p){return[["Ekvivalent koeffitsientlar (80 kN ga)",c.f.map(v=>fm(v,2)).join(" / ")],["Sutkada ESAL",fm(c.d,0)],["Hisobiy muddatda ESAL",fm(c.tot/1e6,2)+" mln"],["Eng ko‘p shikast beruvchi guruh",["1","2","3"][c.share.indexOf(Math.max(...c.share))]+" ("+fm(Math.max(...c.share),0)+" %)"]]},
  msg(c,p){const W=Math.max(p.w1,p.w2,p.w3);return["g","Eng ko‘p shikast beruvchi guruh jami shikastning "+fm(Math.max(...c.share),0)+" % ini beradi; "+W+" kN o‘q 80 kN o‘qdan "+fm(Math.pow(W/80,p.m),1)+" marta ko‘p zarar beradi."]},
  chart(x,w,h,c,p){const L=40,B=h-24,T0=14,mx=Math.max(...c.e,1)*1.15,bw=(w-L-20)/3-14;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();c.e.forEach((e,i)=>{const X=L+12+i*(bw+14),y=B-(B-T0)*e/mx;x.fillStyle=["#2fd39a","#ffb020","#ff5a5a"][i];x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(e,0),X+bw/2,y-5);x.fillText([p.w1,p.w2,p.w3][i]+" kN",X+bw/2,B+15)})},
- fm:["Ekvivalent koeffitsient: f = (W / 80)^m, W — o‘q yuki, kN; m ≈ 4 (AASHO yo‘l sinovi bo‘yicha taxminiy qoida)","ESAL = Σ n_i · f_i — bir sutkadagi ekvivalent standart o‘qlar soni","Hisobiy muddatda: ESAL · 365 · yillar (o‘sish koeffitsienti kiritilmagan)","To‘rtinchi daraja qoidasining aniqligi tortishuvli: qoplama qalinligi, iqlim va o‘q turi ta’sir qiladi; ba’zi tadqiqotlar uchinchi darajaga yaqinroq natija beradi","Aniq ekvivalent koeffitsientlar uchun amaldagi yo‘l kiyimi hisob usulidan foydalaning"],
+ fm:["Ekvivalent koeffitsient: f = (W / 80)^m, W — o‘q yuki, kN; m ≈ 4 (AASHO yo‘l sinovi bo‘yicha taxminiy qoida)","ESAL = Σ n_i · f_i — bir sutkadagi ekvivalent standart o‘qlar soni","Hisobiy muddatda: ESAL · 365 · yillar (o‘sish koeffitsienti kiritilmagan)","To‘rtinchi daraja qoidasining aniqligi tortishuvli: qoplama qalinligi, iqlim va o‘q turi ta’sir qiladi; ba’zi tadqiqotlar uchinchi darajaga yaqinroq natija beradi","Aniq ekvivalent koeffitsientlar uchun amaldagi yo‘l qoplamasi hisob usulidan foydalaning"],
  src:[["Fourth power law (to‘rtinchi daraja qoidasi)","https://en.wikipedia.org/wiki/Fourth_power_law"],["FHWA — Load equivalence factors (ESAL tushunchasi)","https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf"]],
  hud(c,p){return["ESAL/sutka "+fm(c.d,0),fm(c.tot/1e6,1)+" mln"]},
  cam:[.5,1.1,50],
@@ -967,14 +967,14 @@ tun:{
 frz:{
  name:"Muzlash va ko‘tarilish",
  title:"Gruntning muzlash chuqurligi va muzlash natijasidagi ko‘tarilish",
- desc:"Sovuq mavsumda muzlash fronti yuzadan pastga siljiydi. Stefan formulasi bo‘yicha chuqurlik muzlash indeksining kvadrat ildiziga proporsional. Namlik muzga aylanganda hajm taxminan 9 % ga ortadi — yo‘l kiyimi ko‘tariladi (muzlash natijasida shishish).",
+ desc:"Sovuq mavsumda muzlash fronti yuzadan pastga siljiydi. Stefan formulasi bo‘yicha chuqurlik muzlash indeksining kvadrat ildiziga proporsional. Namlik muzga aylanganda hajm taxminan 9 % ga ortadi — yo‘l qoplamasi ko‘tariladi (muzlash natijasida shishish).",
  def:{F:300,la:1.8,rd:1700,w:15,h:.5,fs:1,hv:20},
- ctl:[["F","Muzlash indeksi (°C·kun)","°C·kun",50,1200,10,0],["la","Muzlagan gruntning issiqlik o‘tkazuvchanligi λ (namunaviy)","Vt/(m·K)",.8,3,.1,1],["rd","Quruq zichlik ρd","kg/m³",1300,2000,10,0],["w","Namlik w","%",5,35,1,0],["h","Yo‘l kiyimi qalinligi","m",.1,1.5,.05,2],["fs","Tuproq muzlashga moyilmi (1 = ha)","",0,1,1,0],["hv","Ko‘rinishni kattalashtirish (faqat 3D)","×",1,40,1,0]],
+ ctl:[["F","Muzlash indeksi (°C·kun)","°C·kun",50,1200,10,0],["la","Muzlagan gruntning issiqlik o‘tkazuvchanligi λ (namunaviy)","Vt/(m·K)",.8,3,.1,1],["rd","Quruq zichlik ρd","kg/m³",1300,2000,10,0],["w","Namlik w","%",5,35,1,0],["h","Yo‘l qoplamasi qalinligi","m",.1,1.5,.05,2],["fs","Tuproq muzlashga moyilmi (1 = ha)","",0,1,1,0],["hv","Ko‘rinishni kattalashtirish (faqat 3D)","×",1,40,1,0]],
  calc(p){const Fs=p.F*86400,Lv=p.rd*p.w/100*334000,z=Math.sqrt(2*p.la*Fs/Lv),zs=Math.max(0,z-p.h),thv=p.rd*p.w/100/1000,hv=p.fs?.09*thv*zs*1000:0;return{z,zs,Lv,hv,thv,Z:F=>Math.sqrt(2*p.la*F*86400/Lv)}},
- rows(c,p){return[["Muzlash chuqurligi z",fm(c.z,2)+" m"],["Yo‘l kiyimidan pastda (tuproqda)",fm(c.zs,2)+" m",c.zs>0?"r":"g"],["Hajmiy namlik",fm(c.thv*100,0)+" %"],["Ko‘tarilish (yuqori baho)",p.fs?fm(c.hv,0)+" mm":"muzlashga moyil emas",c.hv>30?"r":"g"]]},
- msg(c,p){return c.zs>0?["r","Muzlash fronti kiyimdan "+fm(c.zs,2)+" m pastga o‘tadi. Muzlashga moyil tuproqda bu ko‘tarilishga olib keladi (≤ "+fm(c.hv,0)+" mm). Drenaj/issiqlik izolyatsiyasi yoki qatlam qalinligini oshirish kerak."]:["g","Muzlash chuqurligi "+fm(c.z,2)+" m ≤ kiyim qalinligi: tuproq muzlamaydi."]},
- chart(x,w,h,c,p){const L=44,B=h-24,T0=12,mx=Math.max(c.Z(1200),p.h)*1.05,X=F=>L+(w-L-10)*F/1200,Y=z=>T0+(B-T0)*z/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ffb020";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(p.h));x.lineTo(w-10,Y(p.h));x.stroke();x.setLineDash([]);x.fillStyle="#ffb020";x.font="11px system-ui";x.fillText("kiyim "+p.h+" m",L+4,Y(p.h)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let F=0;F<=1200;F+=20){F?x.lineTo(X(F),Y(c.Z(F))):x.moveTo(X(F),Y(c.Z(F)))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.F),Y(c.z),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[0,400,800,1200].forEach(F=>x.fillText(F,X(F),B+14));x.fillText("chuqurlik ↓ (m), indeks (°C·kun) →",(L+w)/2,T0+10)},
- fm:["z = √(2·λ·F / L_v) — Stefan formulasi; F — muzlash indeksi (°C·s), L_v = ρd·w·334 kJ/kg — muz hosil bo‘lishining hajmiy issiqligi","F (°C·kun) × 86400 → °C·s","Ko‘tarilish (yuqori baho): ≈ 0,09 · (hajmiy namlik) · (tuproqda muzlagan qatlam qalinligi); suv oqib kelishi (muz linzalari) bo‘lsa ko‘proq bo‘ladi","Stefan formulasi yo‘l kiyimi qatlamlarining issiqlik xususiyatlarini alohida hisobga olmaydi (Berggren usuli aniqroq); bu — dastlabki baho","λ, namlik va muzlash indeksi hududiy ma’lumot va laboratoriya sinovidan olinadi"],
+ rows(c,p){return[["Muzlash chuqurligi z",fm(c.z,2)+" m"],["Yo‘l qoplamasidan pastda (tuproqda)",fm(c.zs,2)+" m",c.zs>0?"r":"g"],["Hajmiy namlik",fm(c.thv*100,0)+" %"],["Ko‘tarilish (yuqori baho)",p.fs?fm(c.hv,0)+" mm":"muzlashga moyil emas",c.hv>30?"r":"g"]]},
+ msg(c,p){return c.zs>0?["r","Muzlash fronti qoplamasidan "+fm(c.zs,2)+" m pastga o‘tadi. Muzlashga moyil tuproqda bu ko‘tarilishga olib keladi (≤ "+fm(c.hv,0)+" mm). Drenaj/issiqlik izolyatsiyasi yoki qatlam qalinligini oshirish kerak."]:["g","Muzlash chuqurligi "+fm(c.z,2)+" m ≤ qoplama qalinligi: tuproq muzlamaydi."]},
+ chart(x,w,h,c,p){const L=44,B=h-24,T0=12,mx=Math.max(c.Z(1200),p.h)*1.05,X=F=>L+(w-L-10)*F/1200,Y=z=>T0+(B-T0)*z/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ffb020";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(p.h));x.lineTo(w-10,Y(p.h));x.stroke();x.setLineDash([]);x.fillStyle="#ffb020";x.font="11px system-ui";x.fillText("qoplama "+p.h+" m",L+4,Y(p.h)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let F=0;F<=1200;F+=20){F?x.lineTo(X(F),Y(c.Z(F))):x.moveTo(X(F),Y(c.Z(F)))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.F),Y(c.z),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[0,400,800,1200].forEach(F=>x.fillText(F,X(F),B+14));x.fillText("chuqurlik ↓ (m), indeks (°C·kun) →",(L+w)/2,T0+10)},
+ fm:["z = √(2·λ·F / L_v) — Stefan formulasi; F — muzlash indeksi (°C·s), L_v = ρd·w·334 kJ/kg — muz hosil bo‘lishining hajmiy issiqligi","F (°C·kun) × 86400 → °C·s","Ko‘tarilish (yuqori baho): ≈ 0,09 · (hajmiy namlik) · (tuproqda muzlagan qatlam qalinligi); suv oqib kelishi (muz linzalari) bo‘lsa ko‘proq bo‘ladi","Stefan formulasi yo‘l qoplamasi qatlamlarining issiqlik xususiyatlarini alohida hisobga olmaydi (Berggren usuli aniqroq); bu — dastlabki baho","λ, namlik va muzlash indeksi hududiy ma’lumot va laboratoriya sinovidan olinadi"],
  src:[["Stefan va Berggren usullari — muzlash chuqurligini hisoblash (USACE/PCASE)","https://apps.dtic.mil/sti/html/tr/ADA559915/index.html"],["Frost penetration — LTPP (FHWA)","https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/08057"]],
  hud(c,p){return["z = "+fm(c.z,2)+" m","ko‘tarilish "+(p.fs?fm(c.hv,0)+" mm":"—")]},
  cam:[.6,1.05,40],
@@ -984,7 +984,7 @@ frz:{
   box(g,W,hp,8,0x44474d,0,-hp/2+lift,0);box(g,W,.04,8,0x2a2d32,0,lift+.01,0);
   const fl=new T.Mesh(new T.BoxGeometry(W+.5,.08,8.5),new T.MeshBasicMaterial({color:0x6cb8ff,transparent:true,opacity:.7}));fl.position.set(0,-zz,0);g.add(fl);
   box(g,W+.5,.05,8.5,0x2f6fdb,0,-Hh+.8,0);
-  setLbl([["Yo‘l kiyimi "+p.h+" m|Kiyim",new T.Vector3(-W/2,-hp/2+lift,4),"L"],["Muzlash fronti: "+fm(c.z,2)+" m|"+fm(c.z,2)+" m",new T.Vector3(W/2,-zz,4),"B"],["Ko‘tarilish "+(p.fs?fm(c.hv,0):"0")+" mm (×"+p.hv+")|↑"+fm(c.hv,0),new T.Vector3(0,lift+1,4),c.hv>30?"R":"G"],["Grunt suvi|Suv",new T.Vector3(-W/2,-Hh+.8,4),"S"]]);O.t.set(0,-Hh*.35,0)}
+  setLbl([["Yo‘l qoplamasi "+p.h+" m|Qoplama",new T.Vector3(-W/2,-hp/2+lift,4),"L"],["Muzlash fronti: "+fm(c.z,2)+" m|"+fm(c.z,2)+" m",new T.Vector3(W/2,-zz,4),"B"],["Ko‘tarilish "+(p.fs?fm(c.hv,0):"0")+" mm (×"+p.hv+")|↑"+fm(c.hv,0),new T.Vector3(0,lift+1,4),c.hv>30?"R":"G"],["Grunt suvi|Suv",new T.Vector3(-W/2,-Hh+.8,4),"S"]]);O.t.set(0,-Hh*.35,0)}
 },
 kor:{
  name:"Temirbeton korroziyasi",
@@ -1083,21 +1083,52 @@ prs:{
 },
 svc:{
  name:"Yo‘l xizmat muddati",
- title:"Yo‘l kiyimining xizmat muddati: iz, charchash yoki ESAL bo‘yicha",
- desc:"Qoplama bir necha sababdan buziladi. Bu shablon avvalgi hisoblarni birlashtiradi: g‘ildirak izi chuqurligi chegaraga yetishi va charchash yoriqlari (D = 1) muddati. Qaysi biri avval kelsa, o‘sha xizmat muddatini belgilaydi.",
+ title:"Yo‘l qoplamasining xizmat muddati: iz, charchash yoki ESAL bo‘yicha",
+ desc:"Qoplama ikki yo‘l bilan buziladi: g‘ildirak izi chuqurlashadi va asfaltda charchash yoriqlari paydo bo‘ladi. D — zararlanish darajasi: D = 0 yangi qoplama, D = 1 yoriqlar paydo bo‘lgan holat. Qaysi chegaraga avval yetilsa, o‘sha xizmat muddatini belgilaydi. Sahnada yillar o‘tishi bilan iz chuqurlashib, yoriqlar ko‘payishi ko‘rsatiladi (iz chuqurligi ko‘rinishi uchun kattalashtirilgan).",
  def:{n:1500,a:.8,b:.35,lim:20,e:100,A:3,k:4,tg:15},
  ctl:[["n","Sutkada og‘ir o‘qlar o‘tishi","o‘tish",100,10000,100,0],["a","Iz koeffitsienti a (namunaviy)","mm",.2,3,.05,2],["b","Iz darajasi b (namunaviy)","",.2,.6,.01,2],["lim","Chegaraviy iz chuqurligi","mm",5,40,1,0],["e","Cho‘zilish deformatsiyasi ε","µε",40,400,5,0],["A","Charchash koeffitsienti A (namunaviy)","mln o‘tish",.1,10,.1,1],["k","Charchash darajasi k (namunaviy)","",2,6,.1,1],["tg","Loyihaviy muddat","yil",5,40,1,0]],
  calc(p){const yr=Math.pow(p.lim/p.a,1/p.b)*1000/(p.n*365),Nf=p.A*1e6*Math.pow(100/p.e,p.k),yf=Nf/(p.n*365),y=Math.min(yr,yf);return{yr,yf,y,bind:yr<yf?"iz (koleya)":"charchash yorilishi",ok:y>=p.tg,rut:t=>p.a*Math.pow(p.n*365*t/1000,p.b)/p.lim,dam:t=>p.n*365*t/Nf}},
- rows(c,p){return[["Iz chegaraga yetishi",fm(c.yr,1)+" yil",c.yr>=p.tg?"g":"r"],["Charchash yoriqlari (D=1)",fm(c.yf,1)+" yil",c.yf>=p.tg?"g":"r"],["Xizmat muddati (kichigi)",fm(c.y,1)+" yil",c.ok?"g":"r"],["Cheklovchi sabab",c.bind]]},
+ rows(c,p){return[["Zararlanish D (loyiha muddatida)",fm(c.dam(p.tg),2),c.dam(p.tg)<1?"g":"r"],["Iz chuqurligi / chegara (loyiha muddatida)",fm(c.rut(p.tg),2),c.rut(p.tg)<1?"g":"r"],["Iz chegaraga yetishi",fm(c.yr,1)+" yil",c.yr>=p.tg?"g":"r"],["Charchash yoriqlari (D = 1 bo‘lguncha)",fm(c.yf,1)+" yil",c.yf>=p.tg?"g":"r"],["Xizmat muddati (kichigi)",fm(c.y,1)+" yil",c.ok?"g":"r"],["Cheklovchi sabab",c.bind]]},
  msg(c,p){return c.ok?["g","Xizmat muddati ≈ "+fm(c.y,1)+" yil ≥ "+p.tg+" yil (cheklovchi: "+c.bind+")."]:["r","Xizmat muddati ≈ "+fm(c.y,1)+" yil < "+p.tg+" yil; birinchi buziladigan: "+c.bind+". Shu bo‘yicha qatlam/aralashmani kuchaytiring."]},
  chart(x,w,h,c,p){const L=42,B=h-24,T0=12,Ym=30,X=t=>L+(w-L-10)*t/Ym,Y=v=>B-(B-T0)*Math.min(v,1.5)/1.5;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ff5a5a";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(1));x.lineTo(w-10,Y(1));x.stroke();x.setLineDash([]);x.fillStyle="#ff5a5a";x.font="11px system-ui";x.fillText("chegara = 1",L+4,Y(1)-4);[[c.rut,"#6cb8ff","iz"],[c.dam,"#ffb020","charchash"]].forEach(a=>{x.strokeStyle=a[1];x.lineWidth=2.5;x.beginPath();for(let t=0;t<=Ym;t+=.5){t?x.lineTo(X(t),Y(a[0](t))):x.moveTo(X(t),Y(a[0](t)))}x.stroke();x.fillStyle=a[1];x.fillText(a[2],X(Ym)-60,Y(a[0](Ym))>T0+14?Y(a[0](Ym))-4:T0+14)});x.strokeStyle="#fff";x.setLineDash([3,3]);x.beginPath();x.moveTo(X(p.tg),T0);x.lineTo(X(p.tg),B);x.stroke();x.setLineDash([]);x.fillStyle="#9fb0cc";x.textAlign="center";[0,10,20,30].forEach(t=>x.fillText(t+" yil",X(t),B+14))},
  fm:["Iz: d = a·(N/1000)^b → d_chegara ga yetish muddati = 1000·(d_lim/a)^(1/b)/(n·365)","Charchash: N_f = A·10⁶·(100/ε)^k, D = N/N_f → D = 1 muddati = N_f/(n·365)","Xizmat muddati = ikkala muddatning kichigi (cheklovchi mexanizm)","Parametrlar (a, b, A, k) laboratoriya sinovidan topilishi kerak; bu yerdagilari namunaviy","Haroratli yorilish, muzlash, korroziya kabi boshqa mexanizmlar bu yerga kiritilmagan"],
  src:[["Rut (roads) — iz hosil bo‘lishi","https://en.wikipedia.org/wiki/Rut_(roads)"],["Fatigue cracking — charchash yorilishi","https://en.wikipedia.org/wiki/Fatigue_cracking"]],
  hud(c,p){return["xizmat "+fm(c.y,1)+" yil",c.bind]},
- cam:[.5,1.05,36],
- build(g,p,c){const mx=Math.max(c.yr,c.yf,p.tg,1),k=10/mx;box(g,22,.3,9,0x44474d,0,-.15,0);
-  [[c.yr,"Iz",0x6cb8ff,-6],[c.yf,"Charchash",0xffb020,0],[p.tg,"Loyiha",0xffffff,6]].forEach(a=>{const h=Math.max(.2,a[0]*k);box(g,3,h,3,a[2],a[3],h/2,0)});
-  setLbl([["Iz: "+fm(c.yr,1)+" yil|"+fm(c.yr,0),new T.Vector3(-6,Math.max(.2,c.yr*k)+.8,0),"B"],["Charchash: "+fm(c.yf,1)+" yil|"+fm(c.yf,0),new T.Vector3(0,Math.max(.2,c.yf*k)+.8,0),"Y"],["Loyiha: "+p.tg+" yil|"+p.tg,new T.Vector3(6,Math.max(.2,p.tg*k)+.8,0),c.ok?"G":"R"]]);O.t.set(0,4,0)}
+ cam:[.45,.95,50],
+ build(g,p,c){
+  const W=26,D=14,hA=1.6,NX=64,rnd=RNG(21),Y0=p.tg;
+  const B=layerBlock(g,W,D,[{h:2.2,kind:"base",seed:6},{h:2.6,kind:"stone",seed:9},{h:5,kind:"soil",seed:12}],{ppm:30});B.m.position.y-=hA;edges(g,B.m);
+  const xs=[];for(let i=0;i<=NX;i++)xs.push(-W/2+W*i/NX);
+  const prof=(x,dep)=>-dep*(Math.exp(-Math.pow((x-W*.2)/1.9,2))+Math.exp(-Math.pow((x+W*.2)/1.9,2)));
+  const nv=6*(NX+1),pos=new Float32Array(nv*3),uv=new Float32Array(nv*2),idx=[];
+  const tO=0,fO=2*(NX+1),bO=4*(NX+1);
+  for(let i=0;i<=NX;i++){const x=xs[i];
+    uv.set([x*.3,D/2*.3],(tO+2*i)*2);uv.set([x*.3,-D/2*.3],(tO+2*i+1)*2);
+    uv.set([x*.3,0],(fO+2*i)*2);uv.set([x*.3,-hA*.3],(fO+2*i+1)*2);
+    uv.set([x*.3,0],(bO+2*i)*2);uv.set([x*.3,-hA*.3],(bO+2*i+1)*2);
+    if(i<NX){[tO,fO,bO].forEach(o=>{const a=o+2*i,b2=o+2*i+1,c2=o+2*i+2,d2=o+2*i+3;idx.push(a,b2,d2,a,d2,c2)})}}
+  const geo=new T.BufferGeometry();geo.setAttribute("position",new T.BufferAttribute(pos,3));geo.setAttribute("uv",new T.BufferAttribute(uv,2));geo.setIndex(idx);
+  const am=new T.Mesh(geo,new T.MeshStandardMaterial({map:TM("asph",1,1,3),color:0xffffff,emissive:0x40434a,roughness:.95,side:T.DoubleSide}));g.add(am);
+  const setProf=dep=>{for(let i=0;i<=NX;i++){const x=xs[i],y=prof(x,dep);
+    pos.set([x,y,D/2],(tO+2*i)*3);pos.set([x,y,-D/2],(tO+2*i+1)*3);
+    pos.set([x,y,D/2],(fO+2*i)*3);pos.set([x,-hA,D/2],(fO+2*i+1)*3);
+    pos.set([x,y,-D/2],(bO+2*i)*3);pos.set([x,-hA,-D/2],(bO+2*i+1)*3)}
+    geo.attributes.position.needsUpdate=true;geo.computeVertexNormals()};
+  const NC=90,cr=[];for(let q=0;q<NC;q++){const sg=q%2?1:-1;let cx=sg*W*.2+(rnd()-.5)*4.2,cz=(rnd()-.5)*(D-2);const pts=[[cx,cz]];for(let k=0;k<3;k++){cx+=(rnd()-.5)*1.3;cz+=(rnd()-.5)*1.3;pts.push([cx,cz])}cr.push(pts)}
+  const cp=new Float32Array(NC*3*2*3),cg=new T.BufferGeometry();cg.setAttribute("position",new T.BufferAttribute(cp,3));
+  const cl=new T.LineSegments(cg,new T.LineBasicMaterial({color:0x0b0b0d}));cl.frustumCulled=false;g.add(cl);
+  const setCr=(dep,dm)=>{const n=Math.floor(NC*Math.min(1,Math.pow(Math.max(0,dm),.8)));let o=0;for(let q=0;q<n;q++){const pt=cr[q];for(let k=0;k<3;k++){[pt[k],pt[k+1]].forEach(v=>{cp[o++]=v[0];cp[o++]=prof(v[0],dep)+.035;cp[o++]=v[1]})}}geo.attributes.position.needsUpdate=true;cg.attributes.position.needsUpdate=true;cg.setDrawRange(0,n*6)};
+  const bar=box(g,W,.35,.7,0x2fd39a,0,-hA-.8,D/2+1.4);
+  const gD=box(g,W,.35,.7,0xffb020,0,-hA-3.2,D/2+1.4),gR=box(g,W,.35,.7,0x6cb8ff,0,-hA-5.6,D/2+1.4);
+  [-hA-3.2,-hA-5.6].forEach(yy=>box(g,.15,.6,.9,0xffffff,W/2,yy,D/2+1.4));
+  const ys=Math.max(.01,c.y),tg=Math.max(1,Y0);let tt=0;const TG=7,HOLD=2.2;
+  const upd=age=>{const rf=Math.min(1.05,c.rut(age)),dm=Math.min(1.05,c.dam(age));setProf(rf*1.0);setCr(rf*1.0,dm);const f=Math.min(1,age/tg)+.0001;bar.scale.x=f;bar.position.x=-W/2+W*f/2;{const fd=Math.max(.0001,Math.min(1,dm)),fr=Math.max(.0001,Math.min(1,rf));gD.scale.x=fd;gD.position.x=-W/2+W*fd/2;gD.material.color.setHex(dm>=.999?0xe0463a:0xffb020);gR.scale.x=fr;gR.position.x=-W/2+W*fr/2;gR.material.color.setHex(rf>=.999?0xe0463a:0x6cb8ff)}bar.material.color.setHex(age>=ys-1e-6&&ys<tg?0xe0463a:0x2fd39a)};
+  upd(0);ANIMS.push(dt=>{tt+=dt;if(tt>TG+HOLD)tt=0;const u=Math.min(1,tt/TG),e=1-Math.pow(1-u,1.6);upd(Math.min(ys,ys*e))});
+  const xe=-W/2+W*Math.min(1,ys/tg);
+  setLbl([["Iz: "+fm(c.yr,1)+" yil|Iz "+fm(c.yr,0),new T.Vector3(W*.2,.9,-1),"B"],["Yoriqlar: "+fm(c.yf,1)+" yil|Yoriq "+fm(c.yf,0),new T.Vector3(-W*.2,.9,-1),"Y"],
+   ["Yillar: "+fm(c.y,1)+" / loyiha "+p.tg+"|"+fm(c.y,0)+"/"+p.tg,new T.Vector3(-W/2-.8,-hA-.8,D/2+1.4),c.ok?"G":"R"],["D (zararlanish): 1 = yoriq|D",new T.Vector3(-W/2-.8,-hA-3.2,D/2+1.4),"Y"],["Iz chuqurligi / chegara|Iz",new T.Vector3(-W/2-.8,-hA-5.6,D/2+1.4),"B"],["Chegara = 1|1",new T.Vector3(W/2,-hA-4.4,D/2+1.4),"R"]]);
+  O.t.set(0,-2,0)}
+
 },
 
 bit:{
@@ -1273,6 +1304,7 @@ const CATS=[["Konstruksiya",["road","load","temp","bridge","cap","plt","frz","ko
 let curCat=0;
 function showCat(i){curCat=i;const set=CATS[i][1];[...document.querySelectorAll("#tabs .tab")].forEach(b=>{b.hidden=set.indexOf(b.dataset.t)<0});[...document.querySelectorAll("#cats .cat")].forEach((b,j)=>b.classList.toggle("on",j===i))}
 $("cats").innerHTML=CATS.map((c,i)=>'<button class="cat" type="button" data-c="'+i+'">'+c[0]+"<i>"+c[1].length+"</i></button>").join("");
+showCat(0);
 $("cats").addEventListener("click",e=>{const b=e.target.closest(".cat");if(!b)return;const i=+b.dataset.c;showCat(i);const f=CATS[i][1].find(k=>TPL[k]);if(f&&CATS[i][1].indexOf(cur)<0)setTpl(f,true)});
 
 
