@@ -176,6 +176,28 @@ function fieldCanvas(p,c){const Nx=256,Hm=(p.h1+p.h2+p.h3)*VS+SUBH,Ny=Math.max(4
 function arrow(g,x,z,len,r,col){const m=new T.MeshStandardMaterial({color:col,emissive:0xff4a00,emissiveIntensity:.55,roughness:.4}),sh=new T.Mesh(new T.CylinderGeometry(r,r,len*.62,14),m),hd=new T.Mesh(new T.ConeGeometry(r*2.1,len*.38,16),m);sh.position.set(x,.15+len*.38+len*.31,z);hd.rotation.x=Math.PI;hd.position.set(x,.15+len*.19,z);g.add(sh,hd)}
 function ensureK3(){if(K3)return;K3=Kit3D(T,scene,rd,{seed:5,domeR:400});K3.dome.visible=false;scene.background=null;ENV=scene.environment}
 function vehicle(g,kind,col,x,y,z,rot,sc){ensureK3();const v=kind==="truck"?K3.v.truck(col,{bed:"#8a9099"}):K3.v.car(col);v.scale.setScalar(sc||1);v.rotation.y=rot||0;v.position.set(x,y,z);g.add(v);return v}
+function RDK(g,cat,Ln,o){o=o||{};const R=TPL.road.R[cat]||TPL.road.R.II,B=R.bed,nl=R.nl,lw=R.lw,md=R.md,half=md?nl/2:nl,sh=(B-nl*lw-md)/2,cx=o.cx||0,py=o.y||0;
+ const pp=14,cw=Math.round(Ln*pp),ch=Math.round(B*pp),cv=document.createElement("canvas");cv.width=cw;cv.height=ch;const x=cv.getContext("2d"),rnd=RNG(5+nl+Math.round(B));
+ const Z=z=>Math.round((z+B/2)*pp);
+ const fill=(z0,z1,kind)=>{const y0=Z(z0),h=Math.max(1,Z(z1)-y0);if(kind==="g"){x.fillStyle="#2e6125";x.fillRect(0,y0,cw,h);for(let i=0;i<cw*h/30;i++){x.fillStyle=rnd()<.5?"#3f7d30":"#234d1c";x.fillRect(rnd()*cw,y0+rnd()*h,2,2)}}else if(kind==="s"){paintLayer(x,"base",0,y0,cw,h,41);x.fillStyle="rgba(120,120,115,.35)";x.fillRect(0,y0,cw,h)}else paintLayer(x,"asph",0,y0,cw,h,31+(y0%7))};
+ const line=(z,col,dash)=>{x.fillStyle=col;const y=Z(z)-1;if(!dash)x.fillRect(0,y,cw,3);else for(let q=0;q<cw;q+=pp*7)x.fillRect(q,y,pp*3.5,3)};
+ const lanes=[];let z=-B/2;const shPart=(left)=>{const ed=R.ed,st=R.st,ou=Math.max(0,sh-ed-st),P=left?[["g",ou],["s",st],["a",ed]]:[["a",ed],["s",st],["g",ou]];P.forEach(q=>{if(q[1]>.001){fill(z,z+q[1],q[0]);z+=q[1]}})};
+ shPart(true);
+ const grp=(n,dir)=>{const z0=z;fill(z0,z0+n*lw,"a");for(let i=0;i<n;i++){lanes.push({z:z0+(i+.5)*lw,dir:dir,w:lw});if(i)line(z0+i*lw,"#f2f2f2",true)}z+=n*lw;return z0};
+ if(md){const a=grp(half,-1);line(a,"#f2f2f2");const sf=R.sf;fill(z,z+sf,"a");z+=sf;fill(z,z+md-2*sf,"g");z+=md-2*sf;fill(z,z+sf,"a");z+=sf;const b=grp(half,1);line(b+half*lw,"#f2f2f2")}
+ else if(nl===1){const a=grp(1,1);lanes[0].dir=1}
+ else{const nL=Math.floor(nl/2),a=grp(nL,-1);const b=grp(nl-nL,1);line(b,"#f2f2f2",true);line(a,"#f2f2f2");line(b+(nl-nL)*lw,"#f2f2f2")}
+ shPart(false);
+ if(o.gap){const gx=Math.round((Ln/2-o.gap)*pp),gw=Math.round(2*o.gap*pp);paintLayer(x,"asph",gx,0,gw,ch,77)}
+ const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;tx.anisotropy=4;
+ const nx=Math.max(8,Math.round(Ln/1.2)),nz=Math.max(8,Math.round(B*4)),geo=new T.PlaneGeometry(Ln,B,nx,nz);geo.rotateX(-Math.PI/2);
+ if(o.dm){const ps=geo.attributes.position;for(let i=0;i<ps.count;i++){const zz=ps.getZ(i);let yy=0;lanes.forEach(l=>[-.9,.9].forEach(sd=>{const u=(zz-l.z-sd)/.38;yy-=o.dm*Math.exp(-u*u)}));ps.setY(i,yy)}geo.computeVertexNormals()}
+ const m=new T.Mesh(geo,new T.MeshStandardMaterial({map:tx,roughness:.95,envMapIntensity:.25}));m.position.set(cx,py,0);g.add(m);
+ const dd=o.dm?o.dm+.04:0;const eb=new T.Mesh(new T.BoxGeometry(Ln,3,B+12),[0x6b4e33,0x6b4e33,new T.MeshStandardMaterial({color:0x2e6125,roughness:1}),0x4a3622,0x6b4e33,0x6b4e33].map(c=>c.isMaterial?c:new T.MeshStandardMaterial({color:c,roughness:1})));eb.position.set(cx,py-1.52-dd,0);g.add(eb);
+ const gp=new T.Mesh(new T.PlaneGeometry(Ln,6,1,1),new T.MeshStandardMaterial({color:0x2e6125,roughness:1}));[-1,1].forEach(sd=>{const q=gp.clone();q.rotation.x=-Math.PI/2;q.position.set(cx,py-.01-dd,sd*(B/2+3));g.add(q)});
+ const tr=RNG(3);for(let q=0;q<Math.floor(Ln/9);q++)[-1,1].forEach(sd=>{if(tr()<.25)return;const tz=sd*(B/2+2.6+tr()*2.2),tx2=cx-Ln/2+q*9+2+tr()*3;const h=2.4+tr()*1.6;const t1=new T.Mesh(new T.CylinderGeometry(.18,.24,h*.5,6),new T.MeshStandardMaterial({color:0x5a3d22}));t1.position.set(tx2,py+h*.25,tz);g.add(t1);const t2=new T.Mesh(new T.SphereGeometry(h*.42,10,8),new T.MeshStandardMaterial({color:0x2f6b2a,roughness:1}));t2.position.set(tx2,py+h*.75,tz);g.add(t2)});
+ const lane=d=>{const L=lanes.filter(l=>l.dir===d);if(!L.length)return lanes[lanes.length-1];return d>0?L[L.length-1]:L[0]};
+ return{lanes,lane,B,R,hw:B/2}}
 function ensureVeh(){if(VEH)return;ensureK3();VEH=new T.Group();const tr=K3.v.truck("#c8161a",{bed:"#7d848e"}),car=K3.v.car("#b9bec6");tr.rotation.y=-Math.PI/2;tr.position.set(XT,0,ZF-3);car.rotation.y=-Math.PI/2;car.position.set(XC,0,ZF-1.32);VEH.add(tr,car);VEH.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}})}
 function loadScene(g,p,c){ensureVeh();const Hm=(p.h1+p.h2+p.h3)*VS+SUBH,fc=document.createElement("canvas"),lc=layersCanvas(p);fc.width=lc.width;fc.height=lc.height;const fx=fc.getContext("2d");fx.drawImage(lc,0,0);fx.imageSmoothingEnabled=true;fx.imageSmoothingQuality="high";fx.drawImage(fieldCanvas(p,c),0,0,fc.width,fc.height);
  const ms=(t,o)=>new T.MeshStandardMaterial(Object.assign({map:t,roughness:.95,metalness:0},o||{}));if(!SIDEM){const tx=mkTex(lc);tx.keep=1;SIDEM=ms(tx);SIDEM.userData.keep=1}const side=SIDEM;
@@ -191,6 +213,7 @@ let LB=[],LBe=[];const pv=new T.Vector3();
 function updLabels(){if(!LB.length)return;const w=cv.clientWidth,h=cv.clientHeight,gap=w<600?22:27,P=LB.map(l=>{pv.copy(l.v).project(cam);return{x:(pv.x*.5+.5)*w,y:(-pv.y*.5+.5)*h,z:pv.z}});
  for(let i=1;i<Math.min(4,LB.length);i++)if(LB[i].sp&&LB[i-1].sp&&P[i].y<P[i-1].y+gap)P[i].y=P[i-1].y+gap;
  const sm=w<600;LB.forEach((l,i)=>{const e=LBe[i];if(!e)return;const nm=l.t.split("|")[sm?1:0]||l.t.split("|")[0];if(l.c!=="C"&&e.textContent!==nm)e.textContent=nm;if(P[i].z>1){e.style.display="none";return}e.style.display="";e.style.transform="translate("+P[i].x.toFixed(1)+"px,"+P[i].y.toFixed(1)+"px) translate("+(l.ax*100)+"%,"+(l.ay*100)+"%)"})}
+const CATSEL=[["Ia","Ia — avtomagistral"],["Ib","Ib — tezkor yo‘l"],["II","II toifa"],["III","III toifa"],["IV","IV toifa"],["V","V toifa"]];
 const TPL={
 load:{
  name:"Yuklama",
@@ -726,16 +749,10 @@ rut:{
  fm:["d = a · (N / 1000)^b — iz chuqurligining o‘tishlar soniga bog‘liqligi (daraja qonuni)","N = sutkalik o‘tishlar × 365 × yillar","Chegaraga yetish muddati: yil = 1000·(d_lim/a)^(1/b) / (n·365)","a va b qiymatlari g‘ildirak izi (wheel-tracking) sinovidan topiladi; bu yerdagilari namunaviy","Chegaraviy chuqurlik loyiha yoki ekspluatatsiya normasidan olinadi (maydonga kiriting)"],
  src:[["Asfalt izi (rutting) va daraja qonuni modeli","https://en.wikipedia.org/wiki/Rut_(roads)"],["SHNQ 2.05.02-23 «Avtomobil yo‘llari»","https://lex.uz/docs/-7205692"]],
  hud(c,p){return["iz "+fm(c.d,1)+" mm","chegara "+p.lim+" mm"]},
- cam:[.6,1.0,60],
- build(g,p,c){ensureK3();const W=14,Ln=36,nx=56,nz=40,dm=c.d*p.hv*.04;
-  const geo=new T.PlaneGeometry(W,Ln,nx,nz);geo.rotateX(-Math.PI/2);const ps=geo.attributes.position;
-  for(let i=0;i<ps.count;i++){const x=ps.getX(i);let y=0;[-3.4,3.4].forEach(cx=>{const u=(x-cx)/1.0;y-=dm*Math.exp(-u*u);const v=(x-cx-(cx<0?-1:1)*1.9)/.7;y+=dm*.3*Math.exp(-v*v)});ps.setY(i,y)}
-  geo.computeVertexNormals();const t=TM("asph",4,5,3);const m=new T.Mesh(geo,new T.MeshStandardMaterial({map:t,color:0x6a6e74,roughness:.95,envMapIntensity:.25}));g.add(m);
-  const bs=new T.Mesh(new T.BoxGeometry(W,2,Ln),new T.MeshStandardMaterial({map:TM("base",3,3,4),color:0x8a8478,roughness:1,envMapIntensity:.2}));bs.position.y=-1.02-.0;g.add(bs);
-  [-.2,.2].forEach(()=>{});[-1,1].forEach(sd=>{const l=new T.Mesh(new T.BoxGeometry(.18,.02,Ln),new T.MeshBasicMaterial({color:0xffffff}));l.position.set(sd*6.6,.03,0);g.add(l)});
-  const v=K3.v.truck("#c8161a",{bed:"#8a9099"});v.scale.setScalar(.45);v.rotation.y=Math.PI;v.position.set(-3.4,0,-9);g.add(v);
-  const rm=new T.Mesh(new T.BoxGeometry(2.4,.03,2),new T.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.0}));g.add(rm);
-  setLbl([["Iz: "+fm(c.d,1)+" mm|"+fm(c.d,1)+" mm",new T.Vector3(3.4,.6,2),"R"],["Chetidagi do‘nglik|Do‘nglik",new T.Vector3(5.3,.4,8),"L"],["Ko‘rinish "+p.hv+"× kattalashtirilgan|×"+p.hv,new T.Vector3(-6,1.2,12),"S"]]);
+ cam:[.55,1.0,52],
+ build(g,p,c){ensureK3();const Ln=36,dm=Math.min(.4,c.d*p.hv*.012),RD=RDK(g,p.cat,Ln,{dm});
+  const ln=RD.lane(1),v=K3.v.truck("#c8161a",{bed:"#8a9099"});v.scale.setScalar(.45);v.position.set(-Ln/2+3,0,ln.z);g.add(v);ANIMS.push(dt=>{v.position.x+=4*dt;if(v.position.x>Ln/2-2)v.position.x=-Ln/2+3});
+  setLbl([["Iz: "+fm(c.d,1)+" mm|"+fm(c.d,1)+" mm",new T.Vector3(2,.7,ln.z+.9),"R"],["Ko‘rinish "+p.hv+"× kattalashtirilgan|×"+p.hv,new T.Vector3(-8,1.2,RD.B/2+1),"S"]]);
   O.t.set(0,0,0)}
 },
 
@@ -795,13 +812,13 @@ stp:{
  hud(c,p){return["S = "+fm(c.S,0)+" m",c.hit?"URILADI":"to‘xtaydi"]},
  cam:[.35,1.1,64],
  build(g,p,c){ensureK3();const k=Math.min(.12,26/Math.max(c.S,p.d0)),x0=-14;
-  box(g,32,.2,7,0x44474d,x0+15,-.1,0);[-3.3,3.3].forEach(z=>box(g,32,.02,.12,0xffffff,x0+15,.02,z));
-  for(let m=0;m<=300;m+=20)box(g,.08,.03,.5,0xdddddd,x0+m*k,.03,3.6);
-  box(g,Math.max(.1,c.sr*k),.04,6.4,0xffb020,x0+c.sr*k/2,.03,0);
-  if(isFinite(c.sb))box(g,Math.max(.1,Math.min(c.sb,300)*k),.04,6.4,0xd42a2a,x0+c.sr*k+Math.min(c.sb,300)*k/2,.03,0);
-  const scar=vehicle(g,"car","#2f6fdb",x0-1,0,0,0,2);{const D=(c.sr+(isFinite(c.sb)?Math.min(c.sb,300):0))*k,Rk=c.sr*k,Bk=D-Rk,cap=c.hit?Math.max(0,p.d0*k-1.6):D;let tt=0;const T1=Math.max(.6,Rk/6),T2=2.2,T3=1.4;ANIMS.push(dt=>{tt+=dt;if(tt>T1+T2+T3)tt=0;let d=0;if(tt<T1)d=Rk*tt/T1;else if(tt<T1+T2){const u=(tt-T1)/T2;d=Rk+Bk*(1-(1-u)*(1-u))}else d=D;scar.position.x=x0-1+Math.min(d,cap)})}
-  const ob=new T.Mesh(new T.BoxGeometry(.8,1.6,1.6),new T.MeshStandardMaterial({color:c.hit?0xd42a2a:0x2fd39a,roughness:.6}));ob.position.set(x0+p.d0*k,.8,0);g.add(ob);
-  setLbl([["Reaksiya "+fm(c.sr,0)+" m|R "+fm(c.sr,0),new T.Vector3(x0+c.sr*k/2,.6,-4),"Y"],["Tormozlanish "+fm(c.sb,0)+" m|T "+fm(c.sb,0),new T.Vector3(x0+c.sr*k+Math.min(c.sb,300)*k/2,.6,4.2),"R"],["To‘siq "+p.d0+" m|"+p.d0+" m",new T.Vector3(x0+p.d0*k,2.4,0),c.hit?"R":"G"]]);O.t.set(x0+13,0,0)}
+  const RD=RDK(g,p.cat,32,{cx:x0+15}),ln=RD.lane(1),lz=ln.z,lwd=ln.w*.9;
+  for(let m=0;m<=300;m+=20)box(g,.08,.03,.5,0xdddddd,x0+m*k,.03,lz+ln.w/2-.3);
+  box(g,Math.max(.1,c.sr*k),.04,lwd,0xffb020,x0+c.sr*k/2,.03,lz);
+  if(isFinite(c.sb))box(g,Math.max(.1,Math.min(c.sb,300)*k),.04,lwd,0xd42a2a,x0+c.sr*k+Math.min(c.sb,300)*k/2,.03,lz);
+  const scar=vehicle(g,"car","#2f6fdb",x0-1,0,lz,0,2);{const D=(c.sr+(isFinite(c.sb)?Math.min(c.sb,300):0))*k,Rk=c.sr*k,Bk=D-Rk,cap=c.hit?Math.max(0,p.d0*k-1.6):D;let tt=0;const T1=Math.max(.6,Rk/6),T2=2.2,T3=1.4;ANIMS.push(dt=>{tt+=dt;if(tt>T1+T2+T3)tt=0;let d=0;if(tt<T1)d=Rk*tt/T1;else if(tt<T1+T2){const u=(tt-T1)/T2;d=Rk+Bk*(1-(1-u)*(1-u))}else d=D;scar.position.x=x0-1+Math.min(d,cap)})}
+  const ob=new T.Mesh(new T.BoxGeometry(.8,1.6,1.6),new T.MeshStandardMaterial({color:c.hit?0xd42a2a:0x2fd39a,roughness:.6}));ob.position.set(x0+p.d0*k,.8,lz);g.add(ob);
+  setLbl([["Reaksiya "+fm(c.sr,0)+" m|R "+fm(c.sr,0),new T.Vector3(x0+c.sr*k/2,.6,lz-3),"Y"],["Tormozlanish "+fm(c.sb,0)+" m|T "+fm(c.sb,0),new T.Vector3(x0+c.sr*k+Math.min(c.sb,300)*k/2,.6,lz+3),"R"],["To‘siq "+p.d0+" m|"+p.d0+" m",new T.Vector3(x0+p.d0*k,2.4,0),c.hit?"R":"G"]]);O.t.set(x0+13,0,0)}
 },
 aqu:{
  name:"Akvaplaning",
@@ -818,15 +835,15 @@ aqu:{
  hud(c,p){return["V = "+p.v,"V_p ≈ "+fm(c.Vp,0)]},
  cam:[.1,1.0,30],
  build(g,p,c){const R=3,lift=Math.max(0,Math.min(1.4,(c.risk-.6)*2.2)),wd=p.w*.12;
-  box(g,24,.4,10,0x3a3d42,0,-.2,0);
-  if(p.w>.2){const wm=new T.Mesh(new T.BoxGeometry(24,wd,10),new T.MeshStandardMaterial({color:0x3a78c8,transparent:true,opacity:.55,roughness:.1,metalness:.1}));wm.position.set(0,wd/2,0);g.add(wm)}
+  const RD=RDK(g,p.cat,24),ln=RD.lane(1),lz=ln.z;
+  if(p.w>.2){const wm=new T.Mesh(new T.BoxGeometry(24,wd,ln.w*1.05),new T.MeshStandardMaterial({color:0x3a78c8,transparent:true,opacity:.55,roughness:.1,metalness:.1}));wm.position.set(0,wd/2,lz);g.add(wm)}
   const wh=new T.Group(),tire=new T.Mesh(new T.CylinderGeometry(R,R,2.4,40),new T.MeshStandardMaterial({color:0x1a1a1c,roughness:.9}));tire.rotation.x=Math.PI/2;wh.add(tire);
   const rim=new T.Mesh(new T.CylinderGeometry(R*.55,R*.55,2.5,24),new T.MeshStandardMaterial({color:0xcfd4da,metalness:.8,roughness:.3}));rim.rotation.x=Math.PI/2;wh.add(rim);
   for(let i=0;i<24;i++){const a=i/24*Math.PI*2,gm=new T.Mesh(new T.BoxGeometry(.18,p.t*.05+.05,2.5),new T.MeshStandardMaterial({color:0x050505}));gm.position.set(Math.cos(a)*R,Math.sin(a)*R,0);gm.rotation.z=a;wh.add(gm)}
-  wh.position.set(0,R+lift*.8,0);g.add(wh);
+  wh.position.set(0,R+lift*.8,lz);g.add(wh);
   if(c.risk>.6){const wg=new T.Mesh(new T.ConeGeometry(1.6,2.2*c.risk,16,1,true),new T.MeshStandardMaterial({color:0x6fb0ff,transparent:true,opacity:.5,side:2}));wg.rotation.z=-Math.PI/2;wg.position.set(R+.9,.6+wd,0);g.add(wg)}
-  g.add(new T.ArrowHelper(new T.Vector3(1,0,0),new T.Vector3(-8,.8,4.5),5,0xffb020,1,.8));
-  setLbl([["Suv "+fm(p.w,1)+" mm|Suv "+p.w,new T.Vector3(-7,wd+.5,-4),"B"],["Suv «ponasi»|Pona",new T.Vector3(R+2,2,0),c.risk>.6?"R":"S"],["V = "+p.v+" km/soat|"+p.v,new T.Vector3(-8,1.8,4.5),"Y"]]);O.t.set(0,3,0)}
+  g.add(new T.ArrowHelper(new T.Vector3(1,0,0),new T.Vector3(-8,.8,lz+ln.w/2),5,0xffb020,1,.8));
+  setLbl([["Suv "+fm(p.w,1)+" mm|Suv "+p.w,new T.Vector3(-7,wd+.5,lz-3),"B"],["Suv «ponasi»|Pona",new T.Vector3(R+2,2,0),c.risk>.6?"R":"S"],["V = "+p.v+" km/soat|"+p.v,new T.Vector3(-8,1.8,lz+ln.w/2),"Y"]]);O.t.set(0,3,0)}
 },
 sgt:{
  name:"Ko‘rinish masofasi (egri)",
@@ -868,11 +885,11 @@ flow:{
  src:[["Greenshields modeli — tezlik-zichlik-oqim bog‘liqligi (Idaho)","https://www.webpages.uidaho.edu/niatt_labmanual/Chapters/trafficflowtheory/theoryandconcepts/GreenshieldsModel.htm"],["Fundamental diagram (TU Delft)","https://ocw.tudelft.nl/wp-content/uploads/Chapter-4.-Fundamental-diagrams.pdf"]],
  hud(c,p){return["v = "+fm(c.v,0),"q = "+fm(c.q,0)]},
  cam:[.4,1.1,70],
- build(g,p,c){ensureK3();const Ln=40;box(g,Ln+6,.2,8,0x44474d,0,-.1,0);[-1,1].forEach(z=>box(g,Ln+6,.03,.12,0xffffff,0,.02,z*3.8));box(g,Ln+6,.02,.1,0xffffff,0,.02,0);
-  const cars=[];const n=Math.max(1,Math.min(26,Math.round(c.k*.1*2)));const col=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a","#e0a020","#555"];const r=RNG(9);
-  for(let i=0;i<n;i++){const x=-Ln/2+(i+.5)*(Ln/n),z=(i%2?1.8:-1.8);cars.push({v:vehicle(g,"car",col[i%6],x,0,z,i%2?Math.PI:0,1.0),d:i%2?-1:1})}
-  const spd=Math.max(1.2,c.v*.07),hl=Ln/2+3;ANIMS.push(dt=>cars.forEach(o=>{const q=o.v.position;q.x+=o.d*spd*dt;if(q.x>hl)q.x-=2*hl;if(q.x<-hl)q.x+=2*hl}));
-  setLbl([["Zichlik "+fm(c.k,0)+" avt/km (≈"+Math.round(c.k*.1*2)+" avt / 20 m×2 polosa)|k "+fm(c.k,0),new T.Vector3(0,2.5,0),c.over?"R":"G"],["Tezlik "+fm(c.v,0)+" km/soat|"+fm(c.v,0)+" km/s",new T.Vector3(Ln/2-4,2,0),"Y"]]);O.t.set(0,0,0)}
+ build(g,p,c){ensureK3();const Ln=44,RD=RDK(g,p.cat,Ln),cars=[];
+  const n=Math.max(1,Math.min(26,Math.round(c.k*.1*2)));const col=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a","#e0a020","#555"];
+  const nlz=RD.lanes.length;for(let i=0;i<n;i++){const l=RD.lanes[i%nlz],per=Math.ceil(n/nlz),j=Math.floor(i/nlz),x=-Ln/2+(j+.5)*(Ln/per)+(l.z>0?1.3:0);cars.push({v:vehicle(g,"car",col[i%6],x,0,l.z,l.dir<0?Math.PI:0,1.0),d:l.dir})}
+  const spd=Math.max(1.2,c.v*.07),hl=Ln/2+2;ANIMS.push(dt=>cars.forEach(o=>{const q=o.v.position;q.x+=o.d*spd*dt;if(q.x>hl)q.x-=2*hl;if(q.x<-hl)q.x+=2*hl}));
+  setLbl([["Zichlik "+fm(c.k,0)+" avt/km|k "+fm(c.k,0),new T.Vector3(0,2.5,0),c.over?"R":"G"],["Tezlik "+fm(c.v,0)+" km/soat|"+fm(c.v,0)+" km/s",new T.Vector3(Ln/2-5,2,RD.lane(1).z),"Y"]]);O.t.set(0,0,0)}
 },
 sig:{
  name:"Svetofor (Webster)",
@@ -888,14 +905,14 @@ sig:{
  src:[["Webster tenglamasi — optimal sikl uzunligi (Idaho laboratoriya qo‘llanmasi)","https://www.webpages.uidaho.edu/niatt_labmanual/Chapters/signaltimingdesign/theoryandconcepts/CycleLengthDetermination.htm"],["Bir tekis kechikish formulasi (Wikibooks, Traffic Signals)","https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Traffic_Signals"]],
  hud(c,p){return["C₀ = "+(c.ok?fm(c.C0,0):"—")+" s","kech. "+fm(c.dav,0)+" s"]},
  cam:[.6,1.15,70],
- build(g,p,c){ensureK3();const W=40;box(g,W,.2,8,0x44474d,0,-.1,0);box(g,8,.2,W,0x44474d,0,-.1,0);box(g,8.02,.22,8.02,0x4b4e54,0,-.09,0);
+ build(g,p,c){ensureK3();const W=40,R1=RDK(g,p.cat,W,{gap:TPL.road.R[p.cat].bed/2}),gg=new T.Group();gg.rotation.y=Math.PI/2;gg.position.y=.012;g.add(gg);const R2=RDK(gg,p.cat,W,{gap:TPL.road.R[p.cat].bed/2}),hb=R1.B/2;
   const cyc=c.C,ph=p.t/100*cyc,inP1=ph<c.g1,inP2=ph>=c.g1+p.l&&ph<c.g1+p.l+c.g2;
   const lamp=(x,z,on)=>{const m=new T.Mesh(new T.CylinderGeometry(.2,.2,3,10),new T.MeshStandardMaterial({color:0x222}));m.position.set(x,1.5,z);g.add(m);const l=new T.Mesh(new T.SphereGeometry(.45,14,10),new T.MeshBasicMaterial({color:on?0x2fd39a:0xd42a2a}));l.position.set(x,3.2,z);g.add(l)};
-  lamp(-5,-5,inP1);lamp(5,5,inP1);lamp(5,-5,inP2);lamp(-5,5,inP2);
+  lamp(-hb-1,-hb-1,inP1);lamp(hb+1,hb+1,inP1);lamp(hb+1,-hb-1,inP2);lamp(-hb-1,hb+1,inP2);
   const n1=Math.max(1,Math.round(p.q1/300)),n2=Math.max(1,Math.round(p.q2/300));const col=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a"];
-  for(let i=0;i<n1;i++)vehicle(g,"car",col[i%4],-7-i*4.2,0,1.8,0,1);
-  for(let i=0;i<n2;i++)vehicle(g,"car",col[(i+1)%4],-1.8,0,-7-i*4.2,Math.PI/2,1);
-  setLbl([["1-faza: "+(inP1?"yashil":"qizil")+"|1-faza",new T.Vector3(-8,4.2,-5),inP1?"G":"R"],["2-faza: "+(inP2?"yashil":"qizil")+"|2-faza",new T.Vector3(8,4.2,-5),inP2?"G":"R"],["Sikl "+fm(cyc,0)+" s|"+fm(cyc,0)+" s",new T.Vector3(0,8,0),"Y"]]);O.t.set(0,0,0)}
+  for(let i=0;i<n1;i++)vehicle(g,"car",col[i%4],-hb-2-i*4.2,0,R1.lane(1).z,0,1);
+  for(let i=0;i<n2;i++)vehicle(g,"car",col[(i+1)%4],R2.lane(-1).z,0,-hb-2-i*4.2,Math.PI/2,1);
+  setLbl([["1-faza: "+(inP1?"yashil":"qizil")+"|1-faza",new T.Vector3(-hb-3,4.2,-hb-1),inP1?"G":"R"],["2-faza: "+(inP2?"yashil":"qizil")+"|2-faza",new T.Vector3(hb+3,4.2,-hb-1),inP2?"G":"R"],["Sikl "+fm(cyc,0)+" s|"+fm(cyc,0)+" s",new T.Vector3(0,8,0),"Y"]]);O.t.set(0,0,0)}
 },
 axl:{
  name:"O‘q yuklari (ESAL)",
@@ -931,9 +948,9 @@ noi:{
  src:[["FHWA — Highway Traffic Noise: masofa bo‘yicha pasayish (L₂ = L₁ + 10·log(d₁/d₂))","https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/design/design03.cfm"],["Maekawa formulasi — to‘siq ta’siri (Guarnaccia va boshq., 2014)","https://core.ac.uk/download/53749871.pdf"]],
  hud(c,p){return["to‘siqsiz "+fm(c.Lw,0)+" dB","to‘siq bilan "+fm(c.Lb,0)+" dB"]},
  cam:[.6,1.05,62],
- build(g,p,c){ensureK3();const W=44;box(g,W,.2,8,0x44474d,0,-.1,0);box(g,W,.1,30,0x3c5a34,0,-.15,19);
-  const nt=vehicle(g,"truck","#c8161a",-3,0,1,0,.9);ANIMS.push(dt=>{nt.position.x+=4*dt;if(nt.position.x>W/2+3)nt.position.x=-W/2-3;nt.userData.m=1});
-  const xb=4+p.db*.25,xr=Math.max(xb+3,4+c.d2*.2),hbv=Math.max(.05,p.hb*.9);
+ build(g,p,c){ensureK3();const W=44,RD=RDK(g,p.cat,W),hw=RD.B/2;
+  const nt=vehicle(g,"truck","#c8161a",-3,0,RD.lane(1).z,0,.9);ANIMS.push(dt=>{nt.position.x+=4*dt;if(nt.position.x>W/2+3)nt.position.x=-W/2-3;nt.userData.m=1});
+  const xb=hw+p.db*.25,xr=Math.max(xb+3,hw+c.d2*.2),hbv=Math.max(.05,p.hb*.9);
   if(p.hb>0)box(g,32,hbv,.5,0xb0b4ba,0,hbv/2,xb);
   const hs=new T.Mesh(new T.BoxGeometry(3,2.6,3),new T.MeshStandardMaterial({color:0xd8cfc0,roughness:.9}));hs.position.set(2,1.3,xr);g.add(hs);const rf=new T.Mesh(new T.ConeGeometry(2.6,1.4,4),new T.MeshStandardMaterial({color:0xa14a3a}));rf.position.set(2,3.3,xr);rf.rotation.y=Math.PI/4;g.add(rf);
   [1,2,3].forEach(i=>{const m=new T.Mesh(new T.TorusGeometry(2+i*2.2,.06,6,40,Math.PI),new T.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.6/i}));m.rotation.x=Math.PI/2;m.position.set(-3,.8,1);m.rotation.z=-Math.PI/2;m.rotation.y=Math.PI/2;g.add(m)});
@@ -978,13 +995,27 @@ frz:{
  src:[["Stefan va Berggren usullari — muzlash chuqurligini hisoblash (USACE/PCASE)","https://apps.dtic.mil/sti/html/tr/ADA559915/index.html"],["Frost penetration — LTPP (FHWA)","https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/ltpp/08057"]],
  hud(c,p){return["z = "+fm(c.z,2)+" m","ko‘tarilish "+(p.fs?fm(c.hv,0)+" mm":"—")]},
  cam:[.6,1.05,40],
- build(g,p,c){const W=16,Dm=Math.max(2.5,c.z+.8),k=3,hp=p.h*k,zz=c.z*k,Hh=Math.max(zz+3,10),lift=Math.min(2.5,c.hv/1000*p.hv*k*.5);
-  box(g,W,Hh,8,0x7a6a54,0,-hp-Hh/2,0);
-  if(zz>hp){const fh=zz-hp;box(g,W+.05,fh,8.05,0x9fd0ff,0,-hp-fh/2,0)}
-  box(g,W,hp,8,0x44474d,0,-hp/2+lift,0);box(g,W,.04,8,0x2a2d32,0,lift+.01,0);
-  const fl=new T.Mesh(new T.BoxGeometry(W+.5,.08,8.5),new T.MeshBasicMaterial({color:0x6cb8ff,transparent:true,opacity:.7}));fl.position.set(0,-zz,0);g.add(fl);
-  box(g,W+.5,.05,8.5,0x2f6fdb,0,-Hh+.8,0);
-  setLbl([["Yo‘l qoplamasi "+p.h+" m|Qoplama",new T.Vector3(-W/2,-hp/2+lift,4),"L"],["Muzlash fronti: "+fm(c.z,2)+" m|"+fm(c.z,2)+" m",new T.Vector3(W/2,-zz,4),"B"],["Ko‘tarilish "+(p.fs?fm(c.hv,0):"0")+" mm (×"+p.hv+")|↑"+fm(c.hv,0),new T.Vector3(0,lift+1,4),c.hv>30?"R":"G"],["Grunt suvi|Suv",new T.Vector3(-W/2,-Hh+.8,4),"S"]]);O.t.set(0,-Hh*.35,0)}
+ build(g,p,c){const W=28,D=10,k=3,ha=Math.min(1.1,p.h*k*.45),hp=Math.max(p.h*k,ha+.3),zz=Math.max(c.z*k,.05),Hh=Math.max(zz+3,10),lift=Math.min(2.2,c.hv/1000*p.hv*k*.5),NX=64,ppm=30;
+  const fc=document.createElement("canvas");fc.width=W*ppm;fc.height=Math.round((Hh+.0)*ppm);const fx=fc.getContext("2d"),r=RNG(14);
+  paintLayer(fx,"asph",0,0,fc.width,Math.round(ha*ppm),3);paintLayer(fx,"stone",0,Math.round(ha*ppm),fc.width,Math.round((hp-ha)*ppm),9);paintLayer(fx,"soil",0,Math.round(hp*ppm),fc.width,fc.height-Math.round(hp*ppm),12);
+  if(zz>hp){const y0=Math.round(hp*ppm),y1=Math.round(zz*ppm);fx.fillStyle="rgba(140,200,255,.42)";fx.fillRect(0,y0,fc.width,y1-y0);if(p.fs){for(let q=0;q<26;q++){const yy=y0+r()*(y1-y0),xx=r()*fc.width,ww=40+r()*140;fx.fillStyle="rgba(235,248,255,.8)";fx.fillRect(xx,yy,ww,1.5+r()*2.5)}}fx.fillStyle="#4fb0ff";fx.fillRect(0,y1-2,fc.width,3)}
+  fx.fillStyle="#2f6fdb";fx.fillRect(0,fc.height-Math.round(.5*ppm),fc.width,Math.round(.5*ppm));
+  const ft=new T.CanvasTexture(fc);ft.encoding=T.sRGBEncoding;
+  const tc=document.createElement("canvas"),pp=24;tc.width=W*pp;tc.height=D*pp;const tx=tc.getContext("2d");
+  const seg=(x0,x1,kind)=>{const X0=Math.round(x0*pp),w=Math.round((x1-x0)*pp);if(kind==="g"){tx.fillStyle="#2e6125";tx.fillRect(X0,0,w,tc.height);for(let q=0;q<w*tc.height/40;q++){tx.fillStyle=r()<.5?"#3f7d30":"#234d1c";tx.fillRect(X0+r()*w,r()*tc.height,2,2)}}else if(kind==="s"){paintLayer(tx,"base",X0,0,w,tc.height,41)}else paintLayer(tx,"asph",X0,0,w,tc.height,31)};
+  seg(0,7,"g");seg(7,9.5,"s");seg(9.5,10.25,"a");seg(10.25,17.75,"a");seg(17.75,18.5,"a");seg(18.5,21,"s");seg(21,28,"g");
+  tx.fillStyle="#f2f2f2";[10.25,17.75].forEach(xl=>tx.fillRect(Math.round(xl*pp)-1,0,3,tc.height));for(let q=0;q<tc.height;q+=pp*3)tx.fillRect(Math.round(14*pp)-1,q,3,pp*1.5);
+  const tt=new T.CanvasTexture(tc);tt.encoding=T.sRGBEncoding;tt.anisotropy=4;
+  const bump=x=>lift*Math.exp(-Math.pow(x/5.5,2)),nv=2*(NX+1);
+  const mk=(zs,tex,wide)=>{const pos=new Float32Array(nv*3),uv=new Float32Array(nv*2),idx=[];
+    for(let i=0;i<=NX;i++){const x=-W/2+W*i/NX,u=i/NX;if(wide){uv.set([u,1],2*i*2);uv.set([u,0],(2*i+1)*2)}else{uv.set([u,1],2*i*2);uv.set([u,0],(2*i+1)*2)}if(i<NX)idx.push(2*i,2*i+1,2*i+3,2*i,2*i+3,2*i+2)}
+    const geo=new T.BufferGeometry();geo.setAttribute("position",new T.BufferAttribute(pos,3));geo.setAttribute("uv",new T.BufferAttribute(uv,2));geo.setIndex(idx);
+    for(let i=0;i<=NX;i++){const x=-W/2+W*i/NX,y=bump(x);if(wide){pos.set([x,y,D/2],2*i*3);pos.set([x,y,-D/2],(2*i+1)*3)}else{pos.set([x,y,zs],2*i*3);pos.set([x,-Hh,zs],(2*i+1)*3)}}
+    geo.computeVertexNormals();const m=new T.Mesh(geo,new T.MeshStandardMaterial({map:tex,roughness:.95,side:T.DoubleSide}));g.add(m);return m};
+  mk(0,tt,true);mk(D/2,ft,false);mk(-D/2,ft,false);
+  [-1,1].forEach(sd=>{const e=new T.Mesh(new T.BoxGeometry(.05,Hh,D),new T.MeshStandardMaterial({color:0x5a4630,roughness:1}));e.position.set(sd*W/2,-Hh/2,0);g.add(e)});
+  const fl=new T.Mesh(new T.BoxGeometry(W+.4,.06,D+.4),new T.MeshBasicMaterial({color:0x6cb8ff,transparent:true,opacity:.5}));fl.position.set(0,-zz,0);g.add(fl);
+  setLbl([["Asfalt va asos: "+p.h+" m|Qoplama",new T.Vector3(-W/2,-hp/2,D/2),"L"],["Muzlash fronti: "+fm(c.z,2)+" m|"+fm(c.z,2)+" m",new T.Vector3(W/2,-zz,D/2),"B"],["Ko‘tarilish "+(p.fs?fm(c.hv,0):"0")+" mm (×"+p.hv+")|↑"+fm(c.hv,0),new T.Vector3(0,lift+1.4,0),c.hv>30?"R":"G"],["Grunt suvi|Suv",new T.Vector3(-W/2,-Hh+.4,D/2),"S"]]);O.t.set(0,-Hh*.35,0)}
 },
 kor:{
  name:"Temirbeton korroziyasi",
@@ -1050,11 +1081,11 @@ prd:{
  src:[["Unumdorlik hisobi: hajm/massa va aylanish vaqti bo‘yicha (umumiy muhandislik hisobi)","https://en.wikipedia.org/wiki/Asphalt_concrete"],["Asfalt yotqizgich (paver)","https://en.wikipedia.org/wiki/Asphalt_paver"]],
  hud(c,p){return[fm(c.P,0)+" t/soat",c.n+" mashina"]},
  cam:[.5,1.05,70],
- build(g,p,c){ensureK3();const Ln=44;box(g,Ln,.2,9,0x44474d,0,-.1,0);box(g,Ln,.05,9,0x2a2d32,-6,.04,0);
-  const pv=K3.v.paver();pv.scale.setScalar(.6);pv.rotation.y=-Math.PI/2;pv.position.set(-8,0,0);g.add(pv);
-  const rl=K3.v.roller("tan");rl.scale.setScalar(.55);rl.rotation.y=Math.PI/2;rl.position.set(-16,.0,0);g.add(rl);
-  const n=Math.min(c.n,6);for(let i=0;i<n;i++){const tr=K3.v.truck("#c8161a",{bed:"#8a9099"});tr.scale.setScalar(.5);tr.rotation.y=-Math.PI/2;tr.position.set(i===0?-1:2+i*6,0,i===0?0:-5.5);g.add(tr)}
-  setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(-8,4.5,0),"Y"],["Katok|Katok",new T.Vector3(-16,3.5,0),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,-5.5),"R"]]);O.t.set(-4,0,0)}
+ build(g,p,c){ensureK3();const Ln=44,RD=RDK(g,p.cat,Ln),ln=RD.lane(1),tz=RD.lanes.length>1?RD.lane(-1).z:-RD.B/2+.8;box(g,Ln/2,.05,ln.w,0x2a2d32,-Ln/4-2,.04,ln.z);
+  const pv=K3.v.paver();pv.scale.setScalar(.6);pv.rotation.y=-Math.PI/2;pv.position.set(-8,0,ln.z);g.add(pv);
+  const rl=K3.v.roller("tan");rl.scale.setScalar(.55);rl.rotation.y=Math.PI/2;rl.position.set(-16,.0,ln.z);g.add(rl);
+  const n=Math.min(c.n,6);for(let i=0;i<n;i++){const tr=K3.v.truck("#c8161a",{bed:"#8a9099"});tr.scale.setScalar(.5);tr.rotation.y=-Math.PI/2;tr.position.set(i===0?-1:2+i*6,0,i===0?ln.z:tz);g.add(tr)}
+  setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(-8,4.5,0),"Y"],["Katok|Katok",new T.Vector3(-16,3.5,0),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,tz),"R"]]);O.t.set(-4,0,0)}
 },
 
 prs:{
@@ -1268,6 +1299,8 @@ road:{
 };
 
 /* ---------- Boshqaruv ---------- */
+["rut","flow","stp","noi","sig","prd","aqu"].forEach(k=>{const t=TPL[k];t.def.cat=t.def.cat||"II";t.ctl.push(["cat","Yo‘l toifasi","select",CATSEL]);const h=t.hud;t.hud=(c,p)=>h(c,p).concat(["Yo‘l toifasi: "+p.cat])});
+
 let cur="load",P={},def=null,preset=null;
 const qs=new URLSearchParams(location.search);
 function setTpl(id,keepPreset){cur=id;const t=TPL[id];P=Object.assign({},t.def);if(keepPreset&&preset&&preset.tpl===id)Object.assign(P,preset.p||{});
