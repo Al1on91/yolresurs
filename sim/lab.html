@@ -20,8 +20,9 @@ a{color:#7fb0ff}
 .wrap{max-width:1360px;margin:0 auto;padding:14px max(3vw,14px) 40px}
 .docb{display:none;margin:0 0 12px;padding:12px 14px;border:1px solid rgba(56,214,255,.35);background:rgba(56,214,255,.07);border-radius:14px;font-size:14px}
 .docb.on{display:block}.docb b{display:block;color:var(--cyan);font-size:12px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
-.tabs{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:6px;margin-bottom:10px}.tabs .tab{flex:none;white-space:nowrap}
-.tab{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 14px inherit;cursor:pointer}
+.cats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.cats .cat{border:1px solid var(--line);background:transparent;color:var(--mute,#9fb0c8);font:700 13px inherit;padding:6px 12px;border-radius:999px;cursor:pointer;white-space:nowrap}.cats .cat.on{background:rgba(56,214,255,.16);color:var(--ink);border-color:var(--cyan)}.cats .cat i{font-style:normal;opacity:.6;margin-left:4px;font-weight:600}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:2px;margin-bottom:10px}.tabs .tab{flex:none;white-space:nowrap}.tabs .tab[hidden]{display:none}
+.tab{min-height:38px;padding:6px 11px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 13.5px inherit;cursor:pointer}
 .tab.on{border-color:var(--blue);background:rgba(59,123,255,.18)}
 .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
 @media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}.stage{position:relative;top:0}}
@@ -67,6 +68,7 @@ canvas#ch{width:100%;height:auto;display:block;margin-top:8px}
 </div>
 <div class="wrap">
   <div class="docb" id="docb"></div>
+  <div class="cats" id="cats"></div>
   <div class="tabs" id="tabs" role="tablist"></div>
   <div class="subtabs" id="subtabs"></div>
   <div class="grid">
@@ -1236,7 +1238,7 @@ let cur="load",P={},def=null,preset=null;
 const qs=new URLSearchParams(location.search);
 function setTpl(id,keepPreset){cur=id;const t=TPL[id];P=Object.assign({},t.def);if(keepPreset&&preset&&preset.tpl===id)Object.assign(P,preset.p||{});
   O.th=.65;O.ph=1.12;O.r=id==="water"?82:id==="temp"?40:78;if(t.cam){O.th=t.cam[0];O.ph=t.cam[1];O.r=t.cam[2]}if(id==="load"){O.th=.35;O.ph=1.2;O.r=23*Math.max(1,1.45/Math.max(.4,cv.clientWidth/Math.max(1,cv.clientHeight)))}
-  [...document.querySelectorAll(".tab")].forEach(b=>b.classList.toggle("on",b.dataset.t===id));{const on=document.querySelector(".tab.on");if(on&&on.scrollIntoView)try{on.scrollIntoView({inline:"center",block:"nearest"})}catch(e){}}
+  [...document.querySelectorAll(".tab")].forEach(b=>b.classList.toggle("on",b.dataset.t===id));{const ci=typeof CATS!=="undefined"?CATS.findIndex(c=>c[1].indexOf(id)>=0):-1;if(ci>=0&&ci!==curCat)showCat(ci)}
   $("tt").textContent=t.title;$("td").textContent=t.desc;
   $("fm").innerHTML=t.fm.map(s=>'<div class="fm">'+E(s)+"</div>").join("");
   $("src").innerHTML=t.src.map(s=>'<li><a href="'+E(s[1])+'" target="_blank" rel="noopener">'+E(s[0])+"</a></li>").join("");
@@ -1264,6 +1266,12 @@ let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document
 $("reset").onclick=()=>setTpl(cur,false);
 $("tabs").innerHTML=Object.keys(TPL).map(k=>'<button class="tab" role="tab" data-t="'+k+'" type="button">'+E(TPL[k].name)+"</button>").join("");
 $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)setTpl(b.dataset.t,true)});
+const CATS=[["Konstruksiya",["road","load","temp","bridge","cap","plt","frz","kor","svc"]],["Laboratoriya",["bit","mar","mix","comp","proc","cbr","conc"]],["Asfalt va ishlar",["cool","rut","crk","rap","prs","prd"]],["Grunt va suv",["water","slope","settle","drain"]],["Harakat va xavfsizlik",["fric","stp","aqu","sgt","flow","sig","axl","noi","tun"]]];
+let curCat=0;
+function showCat(i){curCat=i;const set=CATS[i][1];[...document.querySelectorAll("#tabs .tab")].forEach(b=>{b.hidden=set.indexOf(b.dataset.t)<0});[...document.querySelectorAll("#cats .cat")].forEach((b,j)=>b.classList.toggle("on",j===i))}
+$("cats").innerHTML=CATS.map((c,i)=>'<button class="cat" type="button" data-c="'+i+'">'+c[0]+"<i>"+c[1].length+"</i></button>").join("");
+$("cats").addEventListener("click",e=>{const b=e.target.closest(".cat");if(!b)return;const i=+b.dataset.c;showCat(i);const f=CATS[i][1].find(k=>TPL[k]);if(f&&CATS[i][1].indexOf(cur)<0)setTpl(f,true)});
+
 
 
 /* ---------- Umumiy asboblar: animatsiya, eksport, saqlash, A/B ---------- */
