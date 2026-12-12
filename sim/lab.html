@@ -751,6 +751,80 @@ rap:{
  build(g,p,c){const H=14,w=6,M=(h,col,y)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,w),new T.MeshStandardMaterial({color:col,roughness:.85,envMapIntensity:.2}));m.position.y=y+h/2;g.add(m)};let y=0;const fs=[[c.nagg,0x8a8a86,"Yangi sheben va qum","Yangi tosh"],[c.agg_rap,0x6b5e4a,"RAP toshi","RAP tosh"],[p.r*p.pr/100,0xb8860b,"RAP bitumi","RAP bit."],[c.nb,0x111111,"Yangi bitum","Yangi bit."]];const L=[];fs.forEach((f,i)=>{const h=Math.max(.05,f[0]/100*H);M(h,f[1],y);const lf=i%2;L.push([f[2]+" "+fm(f[0],1)+" %|"+f[3]+" "+fm(f[0],1)+"%",new T.Vector3(lf?-w/2:w/2,y+h/2+(i>1?(lf?-.5:.9):0),0),lf?"L":"R"]);y+=h});setLbl(L);O.t.set(0,H/2,0)}
 },
 
+stp:{
+ name:"To‘xtash masofasi",
+ title:"To‘xtash masofasi: reaksiya + tormozlanish",
+ desc:"Haydovchi xavfni ko‘rgach, avval reaksiya vaqtida bir xil tezlikda yuradi, so‘ng tormozlaydi. To‘liq masofa: S = 0,278·V·t + V²/(254·(f ± i)). To‘siqgacha masofa yetarlimi — shuni ko‘rsatadi.",
+ def:{v:90,tr:2.5,f:.4,g:0,d0:100},
+ ctl:[["v","Boshlang‘ich tezlik","km/soat",20,140,5,0],["tr","Reaksiya vaqti","s",.5,3.5,.1,1],["f","Ishqalanish koeffitsienti f (namunaviy)","",.05,.9,.01,2],["g","Nishablik (tepaga +)","%",-10,10,.5,1],["d0","To‘siqgacha masofa","m",10,250,5,0]],
+ calc(p){const sr=.278*p.v*p.tr,den=254*(p.f+p.g/100),sb=den>0?p.v*p.v/den:Infinity,S=sr+sb,hit=S>p.d0,vi2=p.v*p.v-den*Math.max(0,p.d0-sr),vi=hit?(p.d0<=sr?p.v:Math.sqrt(Math.max(0,vi2))):0;return{sr,sb,S,hit,vi,den,St:v=>.278*v*p.tr+v*v/den}},
+ rows(c,p){return[["Reaksiya masofasi",fm(c.sr,1)+" m"],["Tormozlanish masofasi",fm(c.sb,1)+" m"],["To‘liq to‘xtash masofasi",fm(c.S,1)+" m",c.hit?"r":"g"],["To‘siqqa urilish tezligi",c.hit?fm(c.vi,0)+" km/soat":"urilmaydi",c.hit?"r":"g"]]},
+ msg(c,p){return c.hit?["r","To‘liq masofa "+fm(c.S,0)+" m > "+p.d0+" m: to‘siqqa ≈ "+fm(c.vi,0)+" km/soat tezlikda uriladi."]:["g","To‘xtaydi: "+fm(c.S,0)+" m ≤ "+p.d0+" m, zaxira "+fm(p.d0-c.S,0)+" m."]},
+ chart(x,w,h,c,p){const L=42,B=h-24,T0=12,mx=Math.max(c.St(140),p.d0)*1.05,X=v=>L+(w-L-10)*(v-20)/120,Y=d=>B-(B-T0)*d/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ffb020";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(p.d0));x.lineTo(w-10,Y(p.d0));x.stroke();x.setLineDash([]);x.fillStyle="#ffb020";x.font="11px system-ui";x.fillText("to‘siq "+p.d0+" m",L+4,Y(p.d0)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let v=20;v<=140;v+=5){v>20?x.lineTo(X(v),Y(c.St(v))):x.moveTo(X(v),Y(c.St(v)))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(p.v),Y(c.S),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[20,60,100,140].forEach(v=>x.fillText(v,X(v),B+14))},
+ fm:["S = 0,278·V·t + V² / [254·(f ± i)] — V km/soat, t s, S metr; i — nishablik (tepaga +, pastga −)","0,278 = 1/3,6 — km/soat dan m/s ga o‘tkazish; 254 = 2·g·3,6²","Reaksiya vaqti odatda taxminan 2,5 s qabul qilinadi (loyihalash uchun), amalda 1–2 s bo‘lishi mumkin","f qiymati qoplama holatiga bog‘liq (quruq, ho‘l, qor, muz) — namunaviy; ishqalanish laboratoriyasidagi o‘lchovni kiriting","Urilish tezligi: V_u² = V² − 254·(f ± i)·(masofa − reaksiya masofasi)"],
+ src:[["Stopping sight distance — SSD = 0,278·V·t + 0,039·V²/a","https://en.wikipedia.org/wiki/Stopping_sight_distance"],["AASHTO tormozlanish masofasi d = V²/(254·(f ± G))","https://www.webpages.uidaho.edu/niatt_labmanual/Chapters/geometricdesign/professionalpractice/BrakingDistance.htm"]],
+ hud(c,p){return["S = "+fm(c.S,0)+" m",c.hit?"URILADI":"to‘xtaydi"]},
+ cam:[.35,1.1,64],
+ build(g,p,c){ensureK3();const k=Math.min(.12,26/Math.max(c.S,p.d0)),x0=-14;
+  box(g,32,.2,7,0x44474d,x0+15,-.1,0);[-3.3,3.3].forEach(z=>box(g,32,.02,.12,0xffffff,x0+15,.02,z));
+  for(let m=0;m<=300;m+=20)box(g,.08,.03,.5,0xdddddd,x0+m*k,.03,3.6);
+  box(g,Math.max(.1,c.sr*k),.04,6.4,0xffb020,x0+c.sr*k/2,.03,0);
+  if(isFinite(c.sb))box(g,Math.max(.1,Math.min(c.sb,300)*k),.04,6.4,0xd42a2a,x0+c.sr*k+Math.min(c.sb,300)*k/2,.03,0);
+  vehicle(g,"car","#2f6fdb",x0-1,0,0,0,2);
+  const ob=new T.Mesh(new T.BoxGeometry(.8,1.6,1.6),new T.MeshStandardMaterial({color:c.hit?0xd42a2a:0x2fd39a,roughness:.6}));ob.position.set(x0+p.d0*k,.8,0);g.add(ob);
+  setLbl([["Reaksiya "+fm(c.sr,0)+" m|R "+fm(c.sr,0),new T.Vector3(x0+c.sr*k/2,.6,-4),"Y"],["Tormozlanish "+fm(c.sb,0)+" m|T "+fm(c.sb,0),new T.Vector3(x0+c.sr*k+Math.min(c.sb,300)*k/2,.6,4.2),"R"],["To‘siq "+p.d0+" m|"+p.d0+" m",new T.Vector3(x0+p.d0*k,2.4,0),c.hit?"R":"G"]]);O.t.set(x0+13,0,0)}
+},
+aqu:{
+ name:"Akvaplaning",
+ title:"Akvaplaning: g‘ildirak suv qatlamida ko‘tarilishi",
+ desc:"Tezlik oshib, suv qatlami qalin bo‘lsa, g‘ildirak oldida suv «ponasi» hosil bo‘lib, g‘ildirakni yo‘ldan ajratadi va boshqaruv yo‘qoladi. Taxminiy kritik tezlik Horne formulasi bilan baholanadi: V_p = c·√p.",
+ def:{v:90,p:220,c:7,w:3,t:6},
+ ctl:[["v","Tezlik","km/soat",30,140,5,0],["p","G‘ildirak bosimi","kPa",150,350,5,0],["c","Horne koeffitsienti c (namunaviy)","",6,9,.1,1],["w","Suv qatlami qalinligi","mm",0,10,.5,1],["t","Protektor chuqurligi","mm",1,9,.5,1]],
+ calc(p){const psi=p.p*.145038,Vp=1.852*p.c*Math.sqrt(psi),r=p.v/Vp,risk=p.w<.5?0:r;return{psi,Vp,r,risk,low:p.t<3&&p.w>0}},
+ rows(c,p){return[["G‘ildirak bosimi",fm(c.psi,0)+" psi"],["Taxminiy kritik tezlik V_p",fm(c.Vp,0)+" km/soat"],["V / V_p",fm(c.r,2),c.risk>=1?"r":c.risk>.8?"r":"g"],["Protektor",p.t<3?"eskirgan (<3 mm)":"yetarli",p.t<3?"r":"g"]]},
+ msg(c,p){if(p.w<.5)return["g","Qoplama quruq: akvaplaning xavfi yo‘q."];return c.risk>=1?["r","V ≥ V_p: akvaplaning xavfi yuqori. Tezlikni kamaytiring."]:c.risk>.8?["r","V_p ga yaqin ("+fm(c.r*100,0)+" %): tezlikni kamaytiring."]:["g","V_p dan past ("+fm(c.r*100,0)+" %), lekin ho‘l yo‘lda ehtiyot bo‘ling."]},
+ chart(x,w,h,c,p){const L=40,B=h-24,T0=14,mx=Math.max(p.v,c.Vp)*1.2,bw=(w-L-20)/2-20;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();[["Tezlik",p.v,c.risk>=1?"#ff5a5a":"#2fd39a"],["V_p",c.Vp,"#ffb020"]].forEach((b,i)=>{const X=L+16+i*(bw+20),y=B-(B-T0)*b[1]/mx;x.fillStyle=b[2];x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(b[1],0),X+bw/2,y-5);x.fillText(b[0],X+bw/2,B+15)})},
+ fm:["V_p = c · √p — Horne bo‘yicha kritik tezlik; p — g‘ildirak bosimi, psi; c — tajribaviy koeffitsient","Manbalarda c uchun 6–9 oralig‘i keltiriladi (bu avval aviatsiya g‘ildiraklari uchun olingan); avtomobil uchun aniq qiymatni sinovdan oling — shuning uchun «namunaviy»","V_p km/soat da: 1,852·c·√psi (c tugunlarda)","Suv qalinligi, protektor chuqurligi va g‘ildirak kengligi V_p ni pasaytiradi, ammo bu modelga kiritilmagan — faqat ogohlantirish beradi","Ko‘rinish: suv ponasi tezlik V_p ga yaqinlashgan sari g‘ildirakni ko‘taradi (illyustrativ)"],
+ src:[["Horne, Dreher — Phenomena of Pneumatic Tire Hydroplaning, NASA TN D-2056","https://ntrs.nasa.gov/citations/19640000612"],["Aquaplaning (umumiy ta’rif)","https://en.wikipedia.org/wiki/Aquaplaning"]],
+ hud(c,p){return["V = "+p.v,"V_p ≈ "+fm(c.Vp,0)]},
+ cam:[.1,1.0,30],
+ build(g,p,c){const R=3,lift=Math.max(0,Math.min(1.4,(c.risk-.6)*2.2)),wd=p.w*.12;
+  box(g,24,.4,10,0x3a3d42,0,-.2,0);
+  if(p.w>.2){const wm=new T.Mesh(new T.BoxGeometry(24,wd,10),new T.MeshStandardMaterial({color:0x3a78c8,transparent:true,opacity:.55,roughness:.1,metalness:.1}));wm.position.set(0,wd/2,0);g.add(wm)}
+  const wh=new T.Group(),tire=new T.Mesh(new T.CylinderGeometry(R,R,2.4,40),new T.MeshStandardMaterial({color:0x1a1a1c,roughness:.9}));tire.rotation.x=Math.PI/2;wh.add(tire);
+  const rim=new T.Mesh(new T.CylinderGeometry(R*.55,R*.55,2.5,24),new T.MeshStandardMaterial({color:0xcfd4da,metalness:.8,roughness:.3}));rim.rotation.x=Math.PI/2;wh.add(rim);
+  for(let i=0;i<24;i++){const a=i/24*Math.PI*2,gm=new T.Mesh(new T.BoxGeometry(.18,p.t*.05+.05,2.5),new T.MeshStandardMaterial({color:0x050505}));gm.position.set(Math.cos(a)*R,Math.sin(a)*R,0);gm.rotation.z=a;wh.add(gm)}
+  wh.position.set(0,R+lift*.8,0);g.add(wh);
+  if(c.risk>.6){const wg=new T.Mesh(new T.ConeGeometry(1.6,2.2*c.risk,16,1,true),new T.MeshStandardMaterial({color:0x6fb0ff,transparent:true,opacity:.5,side:2}));wg.rotation.z=-Math.PI/2;wg.position.set(R+.9,.6+wd,0);g.add(wg)}
+  g.add(new T.ArrowHelper(new T.Vector3(1,0,0),new T.Vector3(-8,.8,4.5),5,0xffb020,1,.8));
+  setLbl([["Suv "+fm(p.w,1)+" mm|Suv "+p.w,new T.Vector3(-7,wd+.5,-4),"B"],["Suv «ponasi»|Pona",new T.Vector3(R+2,2,0),c.risk>.6?"R":"S"],["V = "+p.v+" km/soat|"+p.v,new T.Vector3(-8,1.8,4.5),"Y"]]);O.t.set(0,3,0)}
+},
+sgt:{
+ name:"Ko‘rinish masofasi (egri)",
+ title:"Egri chiziqda ko‘rinish masofasi",
+ desc:"Yo‘l egrilikda ichki tomondagi to‘siq (qiya, devor, daraxtlar) ko‘rinishni cheklaydi. Qarshidagi to‘siqni to‘xtash masofasidan oldin ko‘rish uchun to‘siq burilish markazidan qancha uzoqda bo‘lishi kerak: M = R·(1 − cos(S/2R)).",
+ def:{R:250,S:110,M:6,v:80,tr:2.5,f:.4},
+ ctl:[["R","Burilish radiusi (qatnov o‘qi)","m",30,800,10,0],["S","Zarur ko‘rinish masofasi","m",30,250,5,0],["M","To‘siq yo‘l o‘qidan masofasi (mavjud)","m",0,25,.5,1],["v","Tezlik (to‘xtash masofasi uchun)","km/soat",20,140,5,0],["tr","Reaksiya vaqti","s",.5,3.5,.1,1],["f","Ishqalanish f (namunaviy)","",.05,.9,.01,2]],
+ calc(p){const Mreq=p.R*(1-Math.cos(p.S/(2*p.R))),Sstop=.278*p.v*p.tr+p.v*p.v/(254*p.f),Sav=p.M>0?2*p.R*Math.acos(Math.max(-1,Math.min(1,1-p.M/p.R))):0,ok=Sav>=p.S;return{Mreq,Sstop,Sav,ok,okStop:Sav>=Sstop}},
+ rows(c,p){return[["Zarur M (S bo‘yicha)",fm(c.Mreq,1)+" m"],["Mavjud ko‘rinish masofasi",fm(c.Sav,0)+" m",c.ok?"g":"r"],["To‘xtash masofasi (V, t, f bo‘yicha)",fm(c.Sstop,0)+" m"],["Ko‘rinish yetarlimi (to‘xtashga)",c.okStop?"ha":"yo‘q",c.okStop?"g":"r"]]},
+ msg(c,p){return c.ok?["g","Ko‘rinish masofasi "+fm(c.Sav,0)+" m ≥ "+p.S+" m: yetarli."]:["r","Ko‘rinish "+fm(c.Sav,0)+" m < "+p.S+" m: to‘siqni "+fm(c.Mreq-p.M,1)+" m ga olib tashlash yoki tezlikni kamaytirish kerak."]},
+ chart(x,w,h,c,p){const L=40,B=h-24,T0=12,mx=Math.max(c.Sstop,c.Sav,p.S)*1.15,bw=(w-L-20)/3-14;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();[["Mavjud",c.Sav,c.ok?"#2fd39a":"#ff5a5a"],["Zarur S",p.S,"#ffb020"],["To‘xtash",c.Sstop,"#6cb8ff"]].forEach((b,i)=>{const X=L+10+i*(bw+14),y=B-(B-T0)*b[1]/mx;x.fillStyle=b[2];x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(b[1],0),X+bw/2,y-5);x.fillText(b[0],X+bw/2,B+15)})},
+ fm:["M = R·[1 − cos(S / 2R)] — ko‘rish chizig‘i (xorda) va yo‘l o‘qi orasidagi eng katta masofa (S ≪ R holatida S²/8R)","Mavjud ko‘rinish: S = 2R·arccos(1 − M/R)","To‘xtash masofasi: 0,278·V·t + V²/(254·f)","Bu geometrik hisob: ko‘z va to‘siq balandligi, vertikal egri hisobga olinmagan","Zarur S qiymatini loyiha me’yoridan oling (maydonga kiriting)"],
+ src:[["Stopping sight distance (to‘xtash va ko‘rinish masofasi)","https://en.wikipedia.org/wiki/Stopping_sight_distance"],["Aylana geometriyasi: segment balandligi (sagitta)","https://en.wikipedia.org/wiki/Sagitta_(geometry)"]],
+ hud(c,p){return["S mavjud "+fm(c.Sav,0)+" m","kerak "+p.S+" m"]},
+ cam:[.2,1.15,46],
+ build(g,p,c){const R=Math.min(p.R,400)*.12,sc=.12,a0=Math.PI*1.5,half=Math.min(1.1,p.S*sc/(2*R)*1.0);
+  const ring=(r0,r1,col,y)=>{const m=new T.Mesh(new T.RingGeometry(r0,r1,80,1,0,Math.PI*2),new T.MeshStandardMaterial({color:col,side:2,roughness:1}));m.rotation.x=-Math.PI/2;m.position.y=y;g.add(m)};
+  ring(R-2.6,R+2.6,0x3a3d42,0);ring(R-.1,R+.1,0xffffff,.02);
+  const th=Math.max(.2,Math.min(1.1,p.S/(2*p.R)))*1,pa=-th,pb=th;
+  const P=a=>new T.Vector3(R*Math.sin(a),.06,R*Math.cos(a));
+  const A=P(pa),B=P(pb);
+  box(g,.9,1,.9,c.ok?0x2fd39a:0xd42a2a,0,.5,R-p.M*.12);
+  const cyl=new T.Mesh(new T.CylinderGeometry(.35,.35,.06,12),new T.MeshStandardMaterial({color:0xffffff}));cyl.position.copy(A);g.add(cyl);const c2=cyl.clone();c2.position.copy(B);g.add(c2);
+  const ln=new T.Line(new T.BufferGeometry().setFromPoints([A,B]),new T.LineBasicMaterial({color:c.ok?0x2fd39a:0xff5a5a}));g.add(ln);
+  setLbl([["Haydovchi|Haydovchi",A,"B"],["Qarshi to‘siq|Maqsad",B,"Y"],["Ko‘rinish chizig‘i "+fm(c.Sav,0)+" m|"+fm(c.Sav,0)+" m",new T.Vector3(0,.4,R*Math.cos(th)),c.ok?"G":"R"],["To‘siq (ichki tomon)|To‘siq",new T.Vector3(0,1.2,R-p.M*.12),"S"]]);O.t.set(0,0,R)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -914,7 +988,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap","stp","aqu","sgt"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap","stp","aqu","sgt"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
