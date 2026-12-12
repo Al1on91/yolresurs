@@ -7819,7 +7819,17 @@
   "summary": "Toshkentda 2,7 gektar maydonda 42,3 mlrd so‘m sarflab qurilgan markazda asfaltbeton, sement-beton, to‘ldiruvchilar va bitumni sinash laboratoriyasi, 75 turdagi yo‘l elementlari bor o‘quv poligoni va yo‘l texnikasi parki joylashgan. Vaziyat markazi yo‘l holati, harakat va ob-havo ma’lumotlarini yig‘ib, A373 yo‘lining Qamchiq dovonidagi 100 km qismini kuzatadi.",
   "source": "UzA",
   "url": "https://uza.uz/uz/posts/toshkentda-yolsozlik-uchun-noyob-ilmiy-amaliy-markaz-faoliyat-boshladi_956914",
-  "createdAt": 1796993851041
+  "createdAt": 1796993851041,
+  "tr": {
+   "ru": {
+    "t": "В Ташкенте начал работу научно-практический центр дорожного строительства Комитета автомобильных дорог",
+    "s": "В центре, построенном в Ташкенте на площади 2,7 га за 42,3 млрд сумов, размещены лаборатория испытаний асфальтобетона, цементобетона, заполнителей и битума, учебный полигон с 75 видами дорожных элементов и парк дорожной техники. Ситуационный центр собирает данные о состоянии дорог, движении и погоде и ведёт мониторинг участка дороги A373 протяжённостью 100 км на перевале Камчик."
+   },
+   "en": {
+    "t": "Road Construction Research and Practice Centre of the Committee for Roads opens in Tashkent",
+    "s": "Built in Tashkent on a 2.7-hectare site at a cost of 42.3 billion soums, the centre houses a laboratory for testing asphalt concrete, cement concrete, aggregates and bitumen, a training ground with 75 types of road elements, and a fleet of road machinery. Its situation centre collects data on road conditions, traffic and weather and monitors the 100 km section of the A373 road at the Kamchik Pass."
+   }
+  }
  },
  {
   "id": "d20261211-02",
@@ -7831,7 +7841,17 @@
   "summary": "“O‘zyo‘lko‘prik” klasterining Toshkent viloyati filiali D006 “Toshkent – Chirchiq – Chimyon” va D012 “Bektemir – Chirchiq – G‘azalkent – Chorbog‘” yo‘llari o‘rtasida bog‘lovchi yo‘l hamda G‘azalkent shahri atrofida aylanma yo‘l qurmoqda. Shu loyiha doirasida Chirchiq daryosi ustida yangi ko‘prik barpo etilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90529",
-  "createdAt": 1796993850041
+  "createdAt": 1796993850041,
+  "tr": {
+   "ru": {
+    "t": "В Ташкентской области строятся дорога, соединяющая дороги D006 и D012, объездная дорога Газалкента и новый мост через реку Чирчик",
+    "s": "Ташкентский областной филиал кластера «Узйулкуприк» строит соединительную дорогу между дорогами D006 «Ташкент – Чирчик – Чимган» и D012 «Бектемир – Чирчик – Газалкент – Чарвак», а также объездную дорогу вокруг города Газалкент. В рамках этого проекта возводится новый мост через реку Чирчик."
+   },
+   "en": {
+    "t": "Link road between the D006 and D012 roads, a Gazalkent bypass and a new bridge over the Chirchik River under construction in Tashkent Region",
+    "s": "The Tashkent Region branch of the “Uzyulkuprik” cluster is building a link road between the D006 “Tashkent – Chirchik – Chimgan” and D012 “Bektemir – Chirchik – Gazalkent – Charvak” roads, as well as a bypass road around the town of Gazalkent. Under the same project, a new bridge is being built over the Chirchik River."
+   }
+  }
  },
  {
   "id": "d20261211-03",
@@ -7843,7 +7863,17 @@
   "summary": "Farg‘ona viloyat avtomobil yo‘llari buyurtmasi bo‘yicha Rishton (Mehnatobod), Buvayda (Tepalik) va Quva (Sultonobod) mahallalaridagi yo‘llardan zich issiq asfaltbeton kern namunalari olindi. Ishlarni “Estofa Stroy”, “Zeromax Free Build” va “Farg‘ona yo‘l qurilish UFK” bajargan; namunalar GOST talablariga muvofiqligi bo‘yicha sinovdan o‘tkaziladi.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90546",
-  "createdAt": 1796993849041
+  "createdAt": 1796993849041,
+  "tr": {
+   "ru": {
+    "t": "Ферганский филиал Центральной испытательной лаборатории отобрал керны асфальтобетона в Риштанском, Бувайдинском и Кувинском районах",
+    "s": "По заказу управления автомобильных дорог Ферганской области с дорог в махаллях Мехнатабад (Риштан), Тепалик (Бувайда) и Султанабад (Кува) отобраны керны плотного горячего асфальтобетона. Работы выполнили «Estofa Stroy», «Zeromax Free Build» и «Farg‘ona yo‘l qurilish UFK»; образцы будут испытаны на соответствие требованиям ГОСТ."
+   },
+   "en": {
+    "t": "Fergana branch of the Central Testing Laboratory takes asphalt concrete cores in Rishtan, Buvayda and Kuva districts",
+    "s": "At the request of the Fergana Region road authority, cores of dense hot-mix asphalt concrete were taken from roads in the Mehnatobod (Rishtan), Tepalik (Buvayda) and Sultonobod (Kuva) neighbourhoods. The works were carried out by “Estofa Stroy”, “Zeromax Free Build” and “Farg‘ona yo‘l qurilish UFK”; the samples will be tested for compliance with GOST requirements."
+   }
+  }
  },
  {
   "id": "d20261211-04",
@@ -7855,7 +7885,17 @@
   "summary": "Sirdaryo viloyati Xovos tumanida A376 xalqaro yo‘lining 70-kilometridagi ko‘prik zonasida qishki mavsumga tayyorgarlik ko‘rilmoqda. Qatnov qismida muzlama hosil bo‘lishining oldini olish uchun qum-tuz aralashmasi zaxiralanmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90537",
-  "createdAt": 1796993848041
+  "createdAt": 1796993848041,
+  "tr": {
+   "ru": {
+    "t": "В Хавастском районе на 70-м км дороги A376 «Коканд – Джизак» заготавливается запас песчано-солевой смеси",
+    "s": "В Хавастском районе Сырдарьинской области в зоне моста на 70-м километре международной дороги A376 ведётся подготовка к зимнему сезону. Для предотвращения образования гололёда на проезжей части создаётся запас песчано-солевой смеси."
+   },
+   "en": {
+    "t": "Sand-salt stockpile being prepared at km 70 of the A376 “Kokand – Jizzakh” road in Khavast District",
+    "s": "In Khavast District of Syrdarya Region, preparations for the winter season are under way in the bridge zone at kilometre 70 of the A376 international road. A stockpile of sand-salt mixture is being built up to prevent ice forming on the carriageway."
+   }
+  }
  },
  {
   "id": "d20261211-05",
@@ -7867,7 +7907,17 @@
   "summary": "Xorazm viloyati Xonqa tumani yo‘llardan foydalanish davlat korxonasi qishki va muzlamaga qarshi tadbirlar doirasida D213 yo‘lini qordan tozalamoqda. Ishlar harakat xavfsizligini ta’minlashga qaratilgan.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90543",
-  "createdAt": 1796993847041
+  "createdAt": 1796993847041,
+  "tr": {
+   "ru": {
+    "t": "В Ханкинском районе дорогу D213 очищают от снега",
+    "s": "Государственное предприятие по эксплуатации дорог Ханкинского района Хорезмской области в рамках зимних и противогололёдных мероприятий очищает от снега дорогу D213. Работы направлены на обеспечение безопасности движения."
+   },
+   "en": {
+    "t": "Road D213 being cleared of snow in Khanka District",
+    "s": "The Khanka District state road maintenance enterprise in Khorezm Region is clearing snow from road D213 as part of winter and anti-icing measures. The work is aimed at ensuring traffic safety."
+   }
+  }
  },
  {
   "id": "d20261211-06",
@@ -7879,7 +7929,17 @@
   "summary": "Sirdaryo viloyati Oqoltin tumani yo‘llardan foydalanish davlat korxonasi xodimlari A373 xalqaro yo‘lining qatnov qismida to‘plangan yomg‘ir suvlarini chiqarib yubormoqda. Bu yo‘l qoplamasini saqlash va harakat xavfsizligini ta’minlash maqsadida bajarilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90533",
-  "createdAt": 1796993846041
+  "createdAt": 1796993846041,
+  "tr": {
+   "ru": {
+    "t": "В Акалтынском районе с международной дороги A373 отводят скопившуюся дождевую воду",
+    "s": "Работники государственного предприятия по эксплуатации дорог Акалтынского района Сырдарьинской области отводят дождевую воду, скопившуюся на проезжей части международной дороги A373. Это делается для сохранности дорожного покрытия и обеспечения безопасности движения."
+   },
+   "en": {
+    "t": "Accumulated rainwater being drained from the A373 international road in Akaltyn District",
+    "s": "Staff of the Akaltyn District state road maintenance enterprise in Syrdarya Region are draining rainwater that has accumulated on the carriageway of the A373 international road. This is being done to preserve the road surface and ensure traffic safety."
+   }
+  }
  },
  {
   "id": "d20261211-07",
@@ -7891,7 +7951,17 @@
   "summary": "Andijon viloyati yo‘llardan foydalanish davlat korxonasi 60V-069 va 60V-021 yo‘llarida qoplama nuqsonlarini bartaraf etish ishlarini bajarmoqda. Maqsad — yo‘l holatini yaxshilash va xavfsiz harakatni ta’minlash.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90532",
-  "createdAt": 1796993845041
+  "createdAt": 1796993845041,
+  "tr": {
+   "ru": {
+    "t": "В Андижанской области на дорогах 60V-069 и 60V-021 ведётся текущий ремонт",
+    "s": "Государственное предприятие по эксплуатации дорог Андижанской области выполняет работы по устранению дефектов покрытия на дорогах 60V-069 и 60V-021. Цель — улучшить состояние дорог и обеспечить безопасное движение."
+   },
+   "en": {
+    "t": "Routine repairs under way on roads 60V-069 and 60V-021 in Andijan Region",
+    "s": "The Andijan Region state road maintenance enterprise is repairing surface defects on roads 60V-069 and 60V-021. The aim is to improve road condition and ensure safe traffic."
+   }
+  }
  },
  {
   "id": "d20261211-08",
@@ -7903,7 +7973,17 @@
   "summary": "Qoraqalpog‘iston Respublikasida Nukus shahri ko‘chalari qordan tozalanmoqda, qatnov qismlariga qum-tuz aralashmasi sepilmoqda. Xabarga ko‘ra, ishlar boshqa tumanlarda ham davom ettirilmoqda.",
   "source": "Avtomobil yo‘llari qo‘mitasi (Telegram)",
   "url": "https://t.me/avtoyulqumita/90524",
-  "createdAt": 1796993844041
+  "createdAt": 1796993844041,
+  "tr": {
+   "ru": {
+    "t": "Улицы Нукуса очищают от снега и посыпают песчано-солевой смесью",
+    "s": "В Республике Каракалпакстан улицы города Нукус очищают от снега, проезжую часть посыпают песчано-солевой смесью. По сообщению, работы продолжаются и в других районах."
+   },
+   "en": {
+    "t": "Nukus streets cleared of snow and treated with sand-salt mixture",
+    "s": "In the Republic of Karakalpakstan, the streets of Nukus are being cleared of snow and the carriageways treated with a sand-salt mixture. According to the report, the work is also continuing in other districts."
+   }
+  }
  },
  {
   "id": "d20261211-09",
@@ -7915,7 +7995,17 @@
   "summary": "Gazeta.uz Maxtumquli, Temur Malik va Parkent ko‘chalarini Ohangaron shossesi bilan bog‘lovchi uch sathli yo‘l o‘tkazgich haqida reportaj tayyorladi. Inshoot 2018–2020-yillarda 140 mlrd so‘mga qurilgan, loyiha o‘tkazish quvvati soatiga 20 ming avtomobil; biroq haydovchilar aylanib o‘tishga, piyodalar esa o‘tish uchun 15 daqiqagacha sarflashga majbur.",
   "source": "Gazeta.uz",
   "url": "https://www.gazeta.uz/oz/2026/12/11/tapoich/",
-  "createdAt": 1796993843041
+  "createdAt": 1796993843041,
+  "tr": {
+   "ru": {
+    "t": "Трёхуровневый путепровод у ТАПОиЧ в Ташкенте: проблемы пешеходов и водителей",
+    "s": "Gazeta.uz подготовила репортаж о трёхуровневом путепроводе, соединяющем улицы Махтумкули, Темур Малик и Паркентскую с Ахангаранским шоссе. Сооружение построено в 2018–2020 годах за 140 млрд сумов, проектная пропускная способность — 20 тысяч автомобилей в час; однако водители вынуждены ехать в объезд, а пешеходы тратят на переход до 15 минут."
+   },
+   "en": {
+    "t": "Three-level overpass near TAPOiCh in Tashkent: problems for pedestrians and drivers",
+    "s": "Gazeta.uz prepared a report on the three-level overpass linking Makhtumkuli, Temur Malik and Parkent streets with the Akhangaran Highway. The structure was built in 2018–2020 for 140 billion soums with a design capacity of 20 thousand vehicles per hour; however, drivers are forced to take detours and pedestrians spend up to 15 minutes to cross."
+   }
+  }
  },
  {
   "id": "d20261211-10",
@@ -7927,7 +8017,17 @@
   "summary": "Sergeli tumani hokimligi Yangi Sergeli ko‘chasida ikki bosqichda (1,4 km va 4,1 km) ajratilgan avtobus yo‘lagini tashkil etishni rejalashtirmoqda; 24 ta avtobus va 21 ta bekat ko‘zda tutilgan. Loyiha bilan jamoat transportining o‘rtacha tezligi 18 dan 23 km/soatga, ko‘cha o‘tkazish qobiliyati sutkasiga 26 mingdan 32 ming avtomobilga oshishi kutilmoqda.",
   "source": "Podrobno.uz",
   "url": "https://podrobno.uz/cat/obchestvo/eshche-odnu-ulitsu-tashkenta-oboruduyut-vydelennoy-polosoy-dlya-avtobusov/",
-  "createdAt": 1796993842041
+  "createdAt": 1796993842041,
+  "tr": {
+   "ru": {
+    "t": "На улице Янги Сергели в Ташкенте построят автобусную полосу BRT протяжённостью 5,5 км",
+    "s": "Хокимият Сергелийского района планирует организовать на улице Янги Сергели выделенную автобусную полосу в два этапа (1,4 км и 4,1 км); предусмотрены 24 автобуса и 21 остановка. Ожидается, что проект повысит среднюю скорость общественного транспорта с 18 до 23 км/ч, а пропускную способность улицы — с 26 до 32 тысяч автомобилей в сутки."
+   },
+   "en": {
+    "t": "5.5 km BRT bus lane to be built on Yangi Sergeli Street in Tashkent",
+    "s": "The Sergeli District khokimiyat plans to create a dedicated bus lane on Yangi Sergeli Street in two phases (1.4 km and 4.1 km), with 24 buses and 21 stops. The project is expected to raise the average speed of public transport from 18 to 23 km/h and the street's capacity from 26 thousand to 32 thousand vehicles per day."
+   }
+  }
  },
  {
   "id": "d20261211-11",
@@ -7939,7 +8039,17 @@
   "summary": "Toshkent shahar hokimining transport va yo‘l infratuzilmasi bo‘yicha o‘rinbosari Abdurahmon Baxtiyev Yaponiya transport rejalashtirish assotsiatsiyasi vakillari bilan uchrashdi. Muzokaralarda yo‘l infratuzilmasini modernizatsiya qilish, estakada yo‘llar tarmog‘i, tirbandlikni kamaytirish va harakatni raqamli boshqarish masalalari ko‘rildi.",
   "source": "UzA",
   "url": "https://uza.uz/uz/posts/toshkent-va-yaponiya-transport-infratuzilmasini-rivozhlantirishda-yangi-imkoniyatlar_957282",
-  "createdAt": 1796993841041
+  "createdAt": 1796993841041,
+  "tr": {
+   "ru": {
+    "t": "Ташкент и Японская ассоциация транспортного планирования обсудили сотрудничество в сфере дорожной инфраструктуры",
+    "s": "Заместитель хокима города Ташкента по транспортной и дорожной инфраструктуре Абдурахмон Бахтиёв встретился с представителями Японской ассоциации транспортного планирования. На переговорах рассмотрены вопросы модернизации дорожной инфраструктуры, сети эстакадных дорог, снижения заторов и цифрового управления движением."
+   },
+   "en": {
+    "t": "Tashkent city and the Japan transport planning association discuss cooperation on road infrastructure",
+    "s": "Abdurakhmon Bakhtiyev, Deputy Khokim of Tashkent for transport and road infrastructure, met representatives of the Japanese transport planning association. The talks covered modernisation of road infrastructure, a network of elevated roads, congestion reduction and digital traffic management."
+   }
+  }
  },
  {
   "id": "d20261211-12",
@@ -7951,7 +8061,17 @@
   "summary": "O‘zgidromet ma’lumotiga ko‘ra, 12–13-dekabr kunlari shamol tezligi 13–18 m/s ga yetadi va yo‘llarda joy-joyi bilan yaxmalak kuzatiladi. Tog‘li hududlarda qor yog‘ishi va qor ko‘chkisi xavfi bor, haydovchilardan ehtiyotkorlik talab etiladi.",
   "source": "Kun.uz",
   "url": "https://kun.uz/news/2026/12/11/hafta-oxirida-qor-yogishi-kutilmoqda-64362",
-  "createdAt": 1796993840041
+  "createdAt": 1796993840041,
+  "tr": {
+   "ru": {
+    "t": "На выходных ожидается снег: 12–13 декабря местами на дорогах гололедица",
+    "s": "По данным Узгидромета, 12–13 декабря скорость ветра достигнет 13–18 м/с, на дорогах местами ожидается гололедица. В горных районах возможны снегопады и существует опасность схода лавин; водителей призывают к осторожности."
+   },
+   "en": {
+    "t": "Snow expected at the weekend: patchy ice on roads on 12–13 December",
+    "s": "According to Uzhydromet, wind speeds will reach 13–18 m/s on 12–13 December and patchy ice is expected on roads. Snowfall and avalanche risk are expected in mountainous areas, and drivers are urged to take care."
+   }
+  }
  },
  {
   "id": "d20261211-13",
@@ -7963,7 +8083,17 @@
   "summary": "Hubey provinsiyasida Ezhou va Huanggang shaharlarini bog‘lovchi ikki qavatli po‘lat fermali osma ko‘prik 11-dekabr kuni ochildi. Yuqori qavatda soatiga 100 km tezlikka mo‘ljallangan 6 qatorli tezyurar yo‘l, pastki qavatda 80 km/soatli 4 qatorli oddiy yo‘l joylashgan; Huanggangdan Huahu aeroportigacha yo‘l vaqti 40 daqiqadan 15 daqiqaga qisqardi.",
   "source": "Xitoy Transport vazirligi",
   "url": "https://www.mot.gov.cn/xinwen/tupianxinwen/202612/t20261211_4229656.html",
-  "createdAt": 1796993839041
+  "createdAt": 1796993839041,
+  "tr": {
+   "ru": {
+    "t": "В Китае открыт для движения двухъярусный мост Эчжоу через Янцзы с основным пролётом 1 860 м",
+    "s": "В провинции Хубэй 11 декабря открыт двухъярусный висячий мост со стальной фермой, соединяющий города Эчжоу и Хуанган. На верхнем ярусе расположена 6-полосная скоростная дорога на 100 км/ч, на нижнем — 4-полосная обычная дорога на 80 км/ч; время в пути от Хуангана до аэропорта Хуаху сократилось с 40 до 15 минут."
+   },
+   "en": {
+    "t": "China opens double-deck Ezhou Yangtze River bridge with a 1,860 m main span to traffic",
+    "s": "In Hubei Province, a double-deck steel-truss suspension bridge linking the cities of Ezhou and Huanggang opened on 11 December. The upper deck carries a 6-lane expressway designed for 100 km/h and the lower deck a 4-lane ordinary road for 80 km/h; travel time from Huanggang to Huahu Airport has been cut from 40 to 15 minutes."
+   }
+  }
  },
  {
   "id": "d20261211-14",
@@ -7975,7 +8105,17 @@
   "summary": "Janubi-g‘arbiy Xitoyda Daxi daryosi ustidagi Fenglai ko‘prigining po‘lat-beton oralig‘i tutashtirildi; asosiy arka oralig‘i 580 m bo‘lib, bu po‘lat arkali ko‘priklar uchun rekord hisoblanadi. Inshootga 25 800 tonna po‘lat sarflangan, arka halqasidagi kuchlarni boshqarish uchun qo‘llangan tros tizimi po‘lat sarfini 37 foizga kamaytirgan.",
   "source": "Kun.uz",
   "url": "https://kun.uz/news/2026/12/11/xitoy-rekordchi-polat-koprik-qurishda-1-400-yillik-goyani-qolladi-64331",
-  "createdAt": 1796993838041
+  "createdAt": 1796993838041,
+  "tr": {
+   "ru": {
+    "t": "В Китае установлен мировой рекорд для стальных арочных мостов — пролёт 580 метров",
+    "s": "На юго-западе Китая замкнут сталебетонный пролёт моста Фэнлай через реку Даси; пролёт главной арки составляет 580 м, что является рекордом для стальных арочных мостов. На сооружение израсходовано 25 800 тонн стали, а тросовая система, применённая для управления усилиями в арочном кольце, позволила сократить расход стали на 37 процентов."
+   },
+   "en": {
+    "t": "China sets world record for steel arch bridges with a 580-metre span",
+    "s": "In south-west China, the steel-concrete span of the Fenglai Bridge over the Daxi River has been closed; the main arch span is 580 m, a record for steel arch bridges. The structure used 25,800 tonnes of steel, and the cable system used to control forces in the arch ring reduced steel consumption by 37 percent."
+   }
+  }
  },
  {
   "id": "d20261211-15",
@@ -7987,7 +8127,17 @@
   "summary": "1997-yilda ochilgan, uzunligi 15,76 km bo‘lgan olti qatorli Humen ko‘prigi 16-dekabrdan 2027-yil 17-yanvargacha to‘liq yopiladi. Ta’mirlash loyihasi 2029-yil mayida yakunlanishi, shundan so‘ng yuk mashinalari va katta avtobuslar harakati tiklanishi rejalashtirilgan.",
   "source": "21st Century Business Herald (Sina)",
   "url": "https://k.sina.cn/article_1651428902_626ece2602001mkbe.html",
-  "createdAt": 1796993837041
+  "createdAt": 1796993837041,
+  "tr": {
+   "ru": {
+    "t": "Мост Хумэнь в Гуанчжоу впервые полностью закроют на 33 дня для повышения безопасности",
+    "s": "Шестиполосный мост Хумэнь длиной 15,76 км, открытый в 1997 году, будет полностью закрыт с 16 декабря по 17 января 2027 года. Проект ремонта планируется завершить в мае 2029 года, после чего будет восстановлено движение грузовиков и больших автобусов."
+   },
+   "en": {
+    "t": "Humen Bridge in Guangzhou to close fully for 33 days for the first time to improve safety",
+    "s": "The six-lane, 15.76 km Humen Bridge, opened in 1997, will be fully closed from 16 December to 17 January 2027. The repair project is scheduled for completion in May 2029, after which traffic by trucks and large buses will be restored."
+   }
+  }
  },
  {
   "id": "d20261211-16",
@@ -7999,7 +8149,17 @@
   "summary": "Sichuan va Yunnan provinsiyalarini bog‘lovchi Xichang–Zhaotong tezyurar yo‘lidagi Jinyang tunneli topshirish-qabul sinovidan o‘tdi va yo‘l 2026-yil oxirida ochilishi kutilmoqda. Yunnandagi boshqa loyihalarda ham, jumladan asosiy oralig‘i 1 260 m bo‘lgan 2 309 metrlik Lapo Chongtian ko‘prigida ishlar davom etmoqda.",
   "source": "Xinwenyan (Sina)",
   "url": "https://k.sina.cn/article_5953190046_162d6789e06703z4hr.html",
-  "createdAt": 1796993836041
+  "createdAt": 1796993836041,
+  "tr": {
+   "ru": {
+    "t": "Скоростная дорога Сичан–Чжаотун протяжённостью 182,6 км откроется до конца года",
+    "s": "Тоннель Цзиньян на скоростной дороге Сичан–Чжаотун, соединяющей провинции Сычуань и Юньнань, прошёл приёмо-сдаточные испытания, открытие дороги ожидается в конце 2026 года. Работы продолжаются и на других объектах Юньнани, в том числе на мосту Лапо Чунтянь длиной 2 309 м с основным пролётом 1 260 м."
+   },
+   "en": {
+    "t": "182.6 km Xichang–Zhaotong expressway to open by year-end",
+    "s": "The Jinyang Tunnel on the Xichang–Zhaotong expressway, linking Sichuan and Yunnan provinces, has passed handover-acceptance testing, and the road is expected to open at the end of 2026. Work continues on other projects in Yunnan, including the 2,309-metre Lapo Chongtian Bridge with a 1,260 m main span."
+   }
+  }
  },
  {
   "id": "d20261211-17",
@@ -8011,7 +8171,17 @@
   "summary": "Uzunligi 148 m va og‘irligi qariyb 4 000 tonna bo‘lgan qalqonli mashina Changmin–Taizhou temir yo‘li uchun Yanszi daryosi ostida 13,2 km lik qazishni tugatdi. Qazish 2024-yil 29-aprelda Chongming orolida boshlangan, tunnelning umumiy uzunligi 14,25 km.",
   "source": "Kun.uz",
   "url": "https://kun.uz/news/2026/12/11/yantszi-ostidan-tunnel-qazigan-mashina-er-yuzasiga-chiqdi-64341",
-  "createdAt": 1796993835041
+  "createdAt": 1796993835041,
+  "tr": {
+   "ru": {
+    "t": "Тоннелепроходческий комплекс диаметром 15,4 м завершил проходку 13,2-километрового тоннеля под Янцзы",
+    "s": "Щитовой комплекс длиной 148 м и массой около 4 000 тонн завершил 13,2-километровую проходку под рекой Янцзы для железной дороги Чунмин–Тайчжоу. Проходка началась 29 апреля 2024 года на острове Чунмин, общая длина тоннеля — 14,25 км."
+   },
+   "en": {
+    "t": "15.4 m diameter tunnel boring machine completes 13.2 km tunnel under the Yangtze",
+    "s": "The 148 m long shield machine, weighing about 4,000 tonnes, has completed 13.2 km of boring under the Yangtze River for the Changmin–Taizhou railway. Boring began on 29 April 2024 on Chongming Island; the total tunnel length is 14.25 km."
+   }
+  }
  },
  {
   "id": "d20261211-18",
@@ -8023,7 +8193,17 @@
   "summary": "Sovet tumanidagi temir yo‘l ustidan o‘tuvchi yo‘l o‘tkazgichda 2026-yil 18-dekabrdan 2028-yil 31-dekabrgacha yuk va jamoat transporti harakati taqiqlanadi. Qaror inshootning texnik tekshiruvi xulosasiga asoslangan.",
   "source": "Uralpress",
   "url": "https://uralpress.ru/news/puteprovod-na-troickom-trakte-v-chelyabinske-zakroyut-na-dva-goda-2026-12-11",
-  "createdAt": 1796993834041
+  "createdAt": 1796993834041,
+  "tr": {
+   "ru": {
+    "t": "В Челябинске путепровод на Троицком тракте закроют для грузового и общественного транспорта на два года",
+    "s": "На путепроводе через железную дорогу в Советском районе с 18 декабря 2026 года по 31 декабря 2028 года будет запрещено движение грузового и общественного транспорта. Решение основано на заключении технического обследования сооружения."
+   },
+   "en": {
+    "t": "Overpass on Troitsky Trakt in Chelyabinsk to close to freight and public transport for two years",
+    "s": "Freight and public transport will be banned from the overpass over the railway in Sovetsky District from 18 December 2026 to 31 December 2028. The decision is based on the findings of a technical inspection of the structure."
+   }
+  }
  },
  {
   "id": "d20261211-19",
@@ -8035,7 +8215,17 @@
   "summary": "“QazAvtoJol” ma’lumotiga ko‘ra, 11-dekabr soat 07:00 dan Astana–Qarag‘anda–Olmaota yo‘lining 607–750 va 750–895-km qismlarida harakat tiklandi. Aqto‘be, G‘arbiy Qozog‘iston, Atirau, Qizilo‘rda, Mang‘istau va Jetisu viloyatlarida ob-havo sabab cheklovlar saqlanib qoldi, Qarag‘anda viloyatida 92–164-km qismida tezlik 140 dan 110 km/soatga tushirildi.",
   "source": "Kazinform",
   "url": "https://www.inform.kz/ru/kakie-trassi-kazahstana-otkriti-izakriti-11dekabrya-c94db928",
-  "createdAt": 1796993833041
+  "createdAt": 1796993833041,
+  "tr": {
+   "ru": {
+    "t": "В Казахстане вновь открыты участки дороги Астана–Караганда–Алматы в районе Балхаша",
+    "s": "По данным «КазАвтоЖол», с 07:00 11 декабря восстановлено движение на участках 607–750 и 750–895 км дороги Астана–Караганда–Алматы. В Актюбинской, Западно-Казахстанской, Атырауской, Кызылординской, Мангистауской и Жетысуской областях из-за погоды ограничения сохраняются, в Карагандинской области на участке 92–164 км скорость снижена со 140 до 110 км/ч."
+   },
+   "en": {
+    "t": "Sections of the Astana–Karaganda–Almaty road near Balkhash reopen in Kazakhstan",
+    "s": "According to “KazAvtoZhol”, traffic was restored from 07:00 on 11 December on the km 607–750 and km 750–895 sections of the Astana–Karaganda–Almaty road. Weather-related restrictions remain in Aktobe, West Kazakhstan, Atyrau, Kyzylorda, Mangystau and Zhetysu regions, and in Karaganda Region the speed limit on the km 92–164 section has been reduced from 140 to 110 km/h."
+   }
+  }
  },
  {
   "id": "d20261211-20",
@@ -8047,7 +8237,17 @@
   "summary": "Turkiya Karayollari Bosh boshqarmasining 11-dekabr byulletenida Honaz tunneli elektr tizimidagi nosozlikni ta’mirlash uchun yopilgani, transport shahar markazi orqali yo‘naltirilgani ma’lum qilindi. TEM avtomagistrali, Kırıkkale–Kırşehir va Karabük–Eskipazar yo‘llarida ham qisman yopilishlar bor.",
   "source": "Anadolu Ajansı (Yeni Ankara)",
   "url": "https://www.yeniankara.com.tr/guncel/11-aralik-2026-kara-yollarinda-son-durum-kapali-yollar-ve-calisma-yapilan-guzergahlar-193502",
-  "createdAt": 1796993832041
+  "createdAt": 1796993832041,
+  "tr": {
+   "ru": {
+    "t": "KGM: тоннель Хоназ в Денизли закрыт в обоих направлениях из-за неисправности электросистемы",
+    "s": "В бюллетене Главного управления автомобильных дорог Турции от 11 декабря сообщается, что тоннель Хоназ закрыт для устранения неисправности в электрической системе, движение направлено через центр города. Частичные закрытия действуют также на автомагистрали TEM и дорогах Кырыккале–Кыршехир и Карабюк–Эскипазар."
+   },
+   "en": {
+    "t": "KGM: Honaz Tunnel in Denizli closed in both directions due to an electrical fault",
+    "s": "The 11 December bulletin of Turkey's General Directorate of Highways reported that the Honaz Tunnel has been closed to repair a fault in its electrical system, with traffic diverted through the city centre. There are also partial closures on the TEM motorway and on the Kırıkkale–Kırşehir and Karabük–Eskipazar roads."
+   }
+  }
  },
  {
   "id": "d20261211-21",
@@ -8059,7 +8259,17 @@
   "summary": "AP-R771-26 hisobotida harakat kam va elektr tarmog‘i cheklangan hududlarda quvvatlash stansiyalarini qurish va saqlash qimmatroq, daromadi esa pastligi aniqlandi. Hisobot davlat subsidiyalari zarurligini ta’kidlab, AP-G98-22 qo‘llanmasini qishloq hududlari bo‘yicha tavsiyalar bilan to‘ldirishni taklif qiladi.",
   "source": "Austroads",
   "url": "https://austroads.gov.au/latest-news/new-research-identifies-practical-solutions-for-ev-charging-in-remote-and-rural-areas",
-  "createdAt": 1796993831041
+  "createdAt": 1796993831041,
+  "tr": {
+   "ru": {
+    "t": "Austroads опубликовала результаты исследования по зарядке электромобилей в отдалённых районах",
+    "s": "В отчёте AP-R771-26 установлено, что в районах с низкой интенсивностью движения и ограниченной электросетью строительство и обслуживание зарядных станций обходятся дороже, а доходы ниже. В отчёте подчёркивается необходимость государственных субсидий и предлагается дополнить руководство AP-G98-22 рекомендациями для сельских районов."
+   },
+   "en": {
+    "t": "Austroads publishes research findings on electric vehicle charging in remote areas",
+    "s": "Report AP-R771-26 found that in areas with low traffic and a constrained electricity grid, building and maintaining charging stations costs more while revenue is lower. The report stresses the need for government subsidies and proposes supplementing guide AP-G98-22 with recommendations for rural areas."
+   }
+  }
  },
  {
   "id": "d20261211-22",
@@ -8071,7 +8281,17 @@
   "summary": "Del Norte, Humboldt, Lake va Mendocino okruglarida haftalik yo‘l ishlari e’lon qilindi, jumladan US-101 dagi Dr. Fine ko‘prigini almashtirish va Route 36 dagi surilma oqibatlarini bartaraf etish. Haydovchilar 10–30 daqiqagacha kechikishga tayyor bo‘lishi kerak.",
   "source": "Caltrans (Redheaded Blackbelt)",
   "url": "https://kymkemp.com/2026/12/11/major-roadwork-scheduled-friday-december-11-through-thursday-december-17/",
-  "createdAt": 1796993830041
+  "createdAt": 1796993830041,
+  "tr": {
+   "ru": {
+    "t": "Caltrans проведёт крупные дорожные работы на севере Калифорнии 11–17 декабря",
+    "s": "Объявлены еженедельные дорожные работы в округах Дел-Норт, Гумбольдт, Лейк и Мендосино, в том числе замена моста Dr. Fine на US-101 и ликвидация последствий оползня на Route 36. Водителям следует быть готовыми к задержкам от 10 до 30 минут."
+   },
+   "en": {
+    "t": "Caltrans to carry out major roadworks in northern California on 11–17 December",
+    "s": "Weekly roadworks have been announced in Del Norte, Humboldt, Lake and Mendocino counties, including replacement of the Dr. Fine Bridge on US-101 and repair of slide damage on Route 36. Drivers should be prepared for delays of 10–30 minutes."
+   }
+  }
  },
  {
   "id": "d20261211-23",
@@ -8083,7 +8303,17 @@
   "summary": "Anson shahri Kyonggi provinsiyasidagi ikki qatorli, kengligi 10,5 m bo‘lgan yo‘lni 33,9 mlrd von sarflab qurib bitkazdi va 11-dekabrda harakatga ochdi. Yo‘l avgust oyida ochilgan Samheung–Mijang yo‘li bilan tutashib, shaharning sharqiy qismidagi transport tarmog‘ini kengaytiradi.",
   "source": "Gyeonggi News Plaza",
   "url": "https://www.ggplaza.co.kr/news/article.html?no=62600",
-  "createdAt": 1796993829041
+  "createdAt": 1796993829041,
+  "tr": {
+   "ru": {
+    "t": "В корейском городе Ансон открыта 2,5-километровая дорога Донмак–Окчон с тоннелем длиной 415 м",
+    "s": "Город Ансон в провинции Кёнгидо завершил строительство двухполосной дороги шириной 10,5 м стоимостью 33,9 млрд вон и открыл её для движения 11 декабря. Дорога примыкает к дороге Самхын–Миджан, открытой в августе, и расширяет транспортную сеть восточной части города."
+   },
+   "en": {
+    "t": "2.5 km Dongmak–Okjeong road with a 415-metre tunnel opens in Anseong, Korea",
+    "s": "Anseong in Gyeonggi Province completed the two-lane, 10.5 m wide road at a cost of 33.9 billion won and opened it to traffic on 11 December. The road connects with the Samheung–Mijang road opened in August, expanding the transport network in the eastern part of the city."
+   }
+  }
  },
  {
   "id": "d20261211-24",
@@ -8095,7 +8325,17 @@
   "summary": "GITEX GLOBAL 2026 doirasida imzolangan hujjat masofaviy zondlash va GIS yordamida infratuzilmani ob-havo va iqlim hodisalariga tayyorlashni ko‘zda tutadi. Raqamli relyef modellari, yuqori aniqlikdagi aerofotosuratlar, yog‘in va suv toshqini tahlili hamda Dubay va Xattaning muntazam sun’iy yo‘ldosh suratlari tayyorlanadi.",
   "source": "RTA (Dubay)",
   "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/an-mou-with-mohammed-bin-rashid-space-centre-to-harness-technologies-to-support-smart-transport",
-  "createdAt": 1796993828041
+  "createdAt": 1796993828041,
+  "tr": {
+   "ru": {
+    "t": "RTA Дубая и Космический центр имени Мухаммеда бин Рашида подписали меморандум о спутниковых технологиях для транспортной инфраструктуры",
+    "s": "Документ, подписанный в рамках GITEX GLOBAL 2026, предусматривает подготовку инфраструктуры к погодным и климатическим явлениям с помощью дистанционного зондирования и ГИС. Будут подготовлены цифровые модели рельефа, аэрофотоснимки высокого разрешения, анализ осадков и паводков, а также регулярные спутниковые снимки Дубая и Хатты."
+   },
+   "en": {
+    "t": "Dubai RTA and Mohammed bin Rashid Space Centre sign memorandum on satellite technologies for transport infrastructure",
+    "s": "The document, signed at GITEX GLOBAL 2026, provides for preparing infrastructure for weather and climate events using remote sensing and GIS. Digital elevation models, high-resolution aerial imagery, rainfall and flood analysis, and regular satellite images of Dubai and Hatta will be produced."
+   }
+  }
  },
  {
   "id": "d20261211-25",
@@ -8107,7 +8347,17 @@
   "summary": "Salem shahar ma’muriyati ta’mirlangan Bridge Street ko‘prigi 11-dekabr kuni kechki tig‘iz vaqtgacha harakatga ochilishini ma’lum qildi. Ochilish kuni yakuniy ishlar sabab vaqtincha qator yopilishlari bo‘lishi mumkin.",
   "source": "Town of Salem (NH)",
   "url": "https://news.salemnh.gov/bridge-street-bridge-scheduled-to-reopen-friday-evening-december-11-2026/",
-  "createdAt": 1796993827041
+  "createdAt": 1796993827041,
+  "tr": {
+   "ru": {
+    "t": "В городе Сейлем (Нью-Гэмпшир) мост Bridge Street вновь откроют вечером 11 декабря",
+    "s": "Администрация Сейлема сообщила, что отремонтированный мост Bridge Street откроется для движения 11 декабря до вечернего часа пик. В день открытия возможны временные закрытия полос из-за завершающих работ."
+   },
+   "en": {
+    "t": "Bridge Street bridge in Salem, New Hampshire, to reopen on the evening of 11 December",
+    "s": "The Town of Salem announced that the repaired Bridge Street bridge will open to traffic on 11 December before the evening rush hour. Temporary lane closures may occur on opening day due to finishing works."
+   }
+  }
  },
  {
   "id": "d20261211-26",
@@ -8119,6 +8369,16 @@
   "summary": "CROW 2027-yilda jamoat joylarida barqaror ko‘kalamzorlashtirish bo‘yicha amaliy savollarni o‘rganib, ularni mavjud nashrlarga, jumladan Handboek Wegontwerp (yo‘l loyihalash qo‘llanmasi) va velosiped harakati bo‘yicha qo‘llanmaga kiritish yo‘llarini aniqlaydi. Natijalar bo‘yicha hisobot 2027-yil II choragida, 2027–2030-yillar rejasi bilan birga tayyorlanadi.",
   "source": "CROW (Niderlandiya)",
   "url": "https://www.crow.nl/actueel/crow-verkent-duurzaam-groen-in-kennisproducten/",
-  "createdAt": 1796993826041
+  "createdAt": 1796993826041,
+  "tr": {
+   "ru": {
+    "t": "CROW изучит включение знаний об устойчивом озеленении в руководства по проектированию дорог",
+    "s": "В 2027 году CROW изучит практические вопросы устойчивого озеленения общественных пространств и определит пути их включения в существующие издания, в том числе в Handboek Wegontwerp (руководство по проектированию дорог) и руководство по велосипедному движению. Отчёт о результатах будет подготовлен во II квартале 2027 года вместе с планом на 2027–2030 годы."
+   },
+   "en": {
+    "t": "CROW to explore incorporating sustainable greening knowledge into road design guidelines",
+    "s": "In 2027 CROW will examine practical questions on sustainable greening of public spaces and identify ways to include them in existing publications, including the Handboek Wegontwerp (road design manual) and the guide on cycling traffic. A report on the results will be prepared in Q2 2027 together with the 2027–2030 plan."
+   }
+  }
  }
 ]
