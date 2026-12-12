@@ -511,6 +511,69 @@ comp:{
   setLbl([["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarralar",new T.Vector3(-W/2+1.5,H-.4,D/2),"L"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(W/2-1.5,.6,D/2),"R"],["K = "+fm(c.K,3)+(c.r?" (talab ≥ "+fm(c.req,2)+")":"")+"|Zichlanish",new T.Vector3(0,H+3.5,0),"B"]]);
   O.t.set(0,H/2,0)}
 },
+cbr:{
+ name:"CBR sinovi",
+ title:"CBR: grunt yuk ko‘tarish qobiliyati (penetratsiya sinovi)",
+ desc:"Diametri 50 mm bo‘lgan porshen gruntga 1,25 mm/min tezlikda botiriladi. 2,5 va 5,0 mm dagi yuk etalon (shag‘al) yukiga nisbatan foizda CBR beradi. Qiymat qancha katta bo‘lsa, asos shuncha mustahkam.",
+ def:{f25:1.2,f50:1.9,s:2.5,sk:"w"},
+ ctl:[["f25","Yuk 2,5 mm botganda","kN",.2,14,.05,2],["f50","Yuk 5,0 mm botganda","kN",.3,21,.05,2],["s","Porshen botishi (animatsiya)","mm",0,7.5,.1,1],["sk","Namuna holati","select",[["w","Suvga to‘yintirilgan (4 sutka)"],["d","Quruq / tabiiy namlik"]]]],
+ STD:{a:13.2,b:20},
+ calc(p){const S=TPL.cbr.STD,c25=p.f25/S.a*100,c50=p.f50/S.b*100,use=c50>c25?"5,0":"2,5",cbr=Math.max(c25,c50);const A=(p.f50-p.f25*4)/(5*2.5-25*2.5*1)*1;
+  // F(s)=a*s-b*s^2 orqali ikki nuqtadan
+  const b=(p.f25*2-p.f50)/(2*6.25*1-25)*-1,a=(p.f25+b*6.25)/2.5;const F=s=>Math.max(0,a*s-b*s*s);
+  const cls=cbr<3?["r","juda zaif asos (CBR < 3 %)"]:cbr<5?["y","zaif asos (3–4 %)"]:cbr<7?["y","o‘rtacha asos (5–6 %)"]:cbr<10?["g","yaxshi asos (7–9 %)"]:["g","juda yaxshi asos (≥ 10 %)"];
+  return{c25,c50,use,cbr,F,a,b,cls,Fs:F(p.s)}},
+ rows(c,p){return[["CBR 2,5 mm = F / 13,2 kN × 100",fm(c.c25,1)+" %"],["CBR 5,0 mm = F / 20,0 kN × 100",fm(c.c50,1)+" %"],["Hisobiy CBR (kattasi, 5 mm bo‘lsa sinov takrorlanadi)",fm(c.cbr,1)+" % ("+c.use+" mm)",c.cls[0]],["Hozirgi botishdagi yuk",fm(c.Fs,2)+" kN"]]},
+ msg(c,p){const w=c.c50>c.c25?" Diqqat: 5,0 mm dagi CBR 2,5 mm dagidan katta — sinovni takrorlang, agar yana shunday chiqsa 5,0 mm qiymati olinadi.":"";return[c.cls[0],"CBR = "+fm(c.cbr,1)+" %: "+c.cls[1]+"."+w]},
+ chart(x,w,h,c,p){const L=44,R=w-14,T0=14,B=h-30,X=s=>L+(R-L)*s/7.5,mx=Math.max(c.F(7.5),c.F(5),1)*1.1,Y=f=>B-(B-T0)*f/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(R,B);x.stroke();x.fillStyle="#93a3bd";x.font="11px system-ui";x.textAlign="center";[0,2.5,5,7.5].forEach(s=>x.fillText(s+" mm",X(s),B+16));x.textAlign="right";x.fillText("kN",L-6,T0+10);
+  x.strokeStyle="#5cc8ff";x.lineWidth=3;x.beginPath();for(let i=0;i<=75;i++){const s=i/10,f=c.F(s);i?x.lineTo(X(s),Y(f)):x.moveTo(X(s),Y(f))}x.stroke();
+  [[2.5,p.f25],[5,p.f50]].forEach(q=>{x.fillStyle="#2fd39a";x.beginPath();x.arc(X(q[0]),Y(q[1]),5,0,7);x.fill();x.fillStyle="#eef3fb";x.textAlign="center";x.fillText(fm(q[1],2)+" kN",X(q[0]),Y(q[1])-9)});
+  x.fillStyle="#ffb020";x.beginPath();x.arc(X(p.s),Y(c.Fs),6,0,7);x.fill()},
+ fm:["CBR = (sinov yuki / etalon yuk) × 100 %","Etalon (siqilgan shag‘al) yuklari: 2,5 mm da ≈ 13,2 kN, 5,0 mm da ≈ 20,0 kN (13,24 va 19,96 kN ham ishlatiladi)","Porshen diametri 50 mm, botish tezligi 1,25 mm/min","Odatda CBR 2,5 mm dagi qiymatdan olinadi; 5,0 mm dagisi katta chiqsa sinov takrorlanadi","Asos sifati (namunaviy tasnif): 3–4 % zaif, 5–6 % o‘rtacha, 7–9 % yaxshi","Egri chiziq faqat ikki o‘lchangan nuqtadan sxematik chizilgan; haqiqiy sinovda yuk har 0,5 mm da yoziladi"],
+ src:[["California bearing ratio — umumiy ma’lumot (etalon yuklar)","https://en.wikipedia.org/wiki/California_bearing_ratio"],["NPTEL: California Bearing Ratio Test (tartib va talqin)","https://archive.nptel.ac.in/content/storage2/courses/105101087/21-Ltexhtml/p6/p.html"],["Amaldagi O‘zbekiston standarti va loyiha talablari bo‘yicha minimal CBR — loyiha hujjatidan oling","https://avtoyulnorma.uz/uz"]],
+ hud(c,p){return["CBR = "+fm(c.cbr,1)+" %",p.sk==="w"?"to‘yintirilgan":"quruq"]},
+ cam:[.5,1.1,30],
+ build(g,p,c){box(g,16,.6,16,0x20242c,0,-.3,0);
+  const mat=new T.MeshStandardMaterial({color:0xd0d6dc,metalness:.45,roughness:.4,side:T.DoubleSide});
+  const m=new T.Mesh(new T.CylinderGeometry(3.8,3.8,5,48,1,true),mat);m.position.y=2.5;g.add(m);
+  const soil=new T.Mesh(new T.CylinderGeometry(3.7,3.7,4.6,48),new T.MeshStandardMaterial({map:TM('soil',3,1.2,9),roughness:1}));soil.position.y=2.4;g.add(soil);
+  const top=new T.Mesh(new T.CircleGeometry(3.7,48),new T.MeshStandardMaterial({map:TM('soil',2,2,4),roughness:1}));top.rotation.x=-Math.PI/2;top.position.y=4.7-p.s*.06;g.add(top);
+  if(p.sk==="w"){const wt=new T.Mesh(new T.CylinderGeometry(3.7,3.7,.15,48),new T.MeshPhysicalMaterial({color:0x6fb6e8,transparent:true,opacity:.35,roughness:.05}));wt.position.y=4.8;g.add(wt)}
+  const pl=new T.Mesh(new T.CylinderGeometry(1,1,3,24),new T.MeshStandardMaterial({color:0xe2e6ec,metalness:.5,roughness:.3}));pl.position.y=4.7+1.5+2-p.s*.06;g.add(pl);
+  const rod=new T.Mesh(new T.CylinderGeometry(.5,.5,8,16),new T.MeshStandardMaterial({color:0x8a929c,metalness:.8,roughness:.3}));rod.position.y=pl.position.y+5;g.add(rod);
+  box(g,.5,17,.5,0x2c5ca8,-7,8.5,0);box(g,.5,17,.5,0x2c5ca8,7,8.5,0);box(g,14.5,1,1.2,0x2c5ca8,0,17,0);box(g,16,1,3,0x2c5ca8,0,.3,0);
+  const arrow=new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,16.5,0),Math.min(5,1+c.Fs*.4),0xc8161a,1,.8);g.add(arrow);
+  setLbl([["Plunger Ø 50 mm|Porshen",new T.Vector3(1.2,pl.position.y,0),"R"],["Grunt namunasi|Grunt",new T.Vector3(-3.9,2.4,0),"L"],["F = "+fm(c.Fs,2)+" kN|"+fm(c.Fs,2)+" kN",new T.Vector3(0,15,0),"B"]]);
+  O.t.set(0,8,0)}
+},
+mar:{
+ name:"Marshall sinovi",
+ title:"Marshall usulida asfaltbetonni sinash: barqarorlik va oqish",
+ desc:"Silindrsimon asfaltbeton namuna (Ø 101,6 mm, ≈ 63,5 mm) yon yuzasidan ikki egri plita orasida siqiladi. Maksimal yuk — barqarorlik, shu paytdagi deformatsiya — oqish. Natijalar loyiha hujjatidagi chegaralar bilan solishtiriladi.",
+ def:{st:11,fl:3.2,gmb:2.38,gmm:2.47,smin:8,fmin:2,fmax:4,vmin:3,vmax:5,sh:100},
+ ctl:[["st","Barqarorlik (maksimal yuk)","kN",2,25,.1,1],["fl","Oqish (deformatsiya)","mm",.5,8,.1,1],["gmb","Namuna zichligi Gmb","g/sm³",2.2,2.55,.01,2],["gmm","Maksimal nazariy zichlik Gmm","g/sm³",2.35,2.7,.01,2],["smin","Talab: barqarorlik kamida","kN",4,16,.5,1],["fmin","Talab: oqish dan","mm",1,4,.5,1],["fmax","Talab: oqish gacha","mm",2,6,.5,1],["vmin","Talab: havo bo‘shlig‘i dan","%",2,5,.5,1],["vmax","Talab: havo bo‘shlig‘i gacha","%",3,8,.5,1],["sh","Yuklash bosqichi (animatsiya)","%",0,100,1,0]],
+ calc(p){const q=p.st/p.fl,va=(1-p.gmb/p.gmm)*100;const t=[["Barqarorlik ≥ "+fm(p.smin,1)+" kN",p.st>=p.smin,fm(p.st,1)+" kN"],["Oqish "+fm(p.fmin,1)+"–"+fm(p.fmax,1)+" mm",p.fl>=p.fmin&&p.fl<=p.fmax,fm(p.fl,1)+" mm"],["Havo bo‘shlig‘i "+fm(p.vmin,1)+"–"+fm(p.vmax,1)+" %",va>=p.vmin&&va<=p.vmax,fm(va,1)+" %"]];return{q,va,t,bad:t.filter(z=>!z[1])}},
+ rows(c,p){return[["Marshall nisbati Q = S / F",fm(c.q,2)+" kN/mm"],["Havo bo‘shlig‘i Va = (1 − Gmb/Gmm)·100",fm(c.va,1)+" %"]].concat(c.t.map(z=>[z[0],z[2],z[1]?"g":"r"]))},
+ msg(c,p){if(!c.bad.length)return["g","Namuna kiritilgan talablarga javob beradi (Q = "+fm(c.q,2)+" kN/mm)."];return["r","Talabga javob bermaydi: "+c.bad.map(z=>z[0]).join("; ")+"."+(c.va>p.vmax?" Havo bo‘shlig‘i yuqori — zichlash yetarli emas yoki bitum kam.":"")+(p.fl>p.fmax?" Oqish katta — bitum ko‘p yoki mineral skelet zaif.":"")]},
+ chart(x,w,h,c,p){const L=44,R=w-14,T0=14,B=h-30,mxF=Math.max(p.fl*1.5,5),mxS=Math.max(p.st*1.3,p.smin*1.3);const X=d=>L+(R-L)*d/mxF,Y=f=>B-(B-T0)*f/mxS;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(R,B);x.stroke();x.fillStyle="rgba(47,211,154,.18)";x.fillRect(X(p.fmin),Y(mxS),X(p.fmax)-X(p.fmin),Y(p.smin)-Y(mxS));
+  x.strokeStyle="#5cc8ff";x.lineWidth=3;x.beginPath();for(let i=0;i<=40;i++){const d=p.fl*1.35*i/40,r=d/p.fl,f=r<=1?p.st*(2*r-r*r):p.st*Math.max(.55,1-(r-1)*1.4);i?x.lineTo(X(d),Y(f)):x.moveTo(X(d),Y(f))}x.stroke();x.fillStyle=c.bad.length?"#ff5a5a":"#2fd39a";x.beginPath();x.arc(X(p.fl),Y(p.st),6,0,7);x.fill();x.fillStyle="#93a3bd";x.font="11px system-ui";x.textAlign="center";x.fillText("deformatsiya, mm",(L+R)/2,h-8);x.textAlign="left";x.fillText("yuk, kN",L+4,T0+8)},
+ fm:["Barqarorlik S — namunani yon tomondan siqishda maksimal yuk, kN","Oqish F — maksimal yukdagi deformatsiya, mm","Marshall nisbati Q = S / F, kN/mm (qattiqlik ko‘rsatkichi)","Havo bo‘shlig‘i Va = (1 − Gmb / Gmm) · 100 %","Talab chegaralari yo‘l toifasi, aralashma turi va amaldagi hujjatga bog‘liq — maydonlarga loyiha hujjatidagi qiymatni kiriting (ko‘rsatilgan sonlar namunaviy)","Egri chiziq sxematik: haqiqiy sinovda yuk–deformatsiya yozuvi asbobdan olinadi"],
+ src:[["ASTM D6927: Standard Test Method for Marshall Stability and Flow of Asphalt Mixtures","https://store.astm.org/d6927-22.html"],["O‘zbekiston asfaltbeton standartlari (O‘z DSt) va Milliy qurilish spetsifikatsiyasi — talab chegaralari uchun","https://avtoyulnorma.uz/uz"]],
+ hud(c,p){return["S = "+fm(p.st,1)+" kN","F = "+fm(p.fl,1)+" mm","Va = "+fm(c.va,1)+" %"]},
+ cam:[.5,1.1,36],
+ build(g,p,c){box(g,16,.6,16,0x20242c,0,-.3,0);const k=p.sh/100,d=p.fl*k*.35;const H=6.35-d;
+  const cy=5.4,sp=new T.Mesh(new T.CylinderGeometry(5.08,5.08,6.35,48),new T.MeshStandardMaterial({map:TM('asph',3,1,5),roughness:.9}));sp.rotation.x=Math.PI/2;sp.scale.set(1,1,1);sp.scale.x=1;sp.scale.z=1;sp.position.set(0,cy,0);sp.scale.y=1;g.add(sp);
+  sp.scale.set(1,1,Math.max(.8,H/6.35));
+  const jm=new T.MeshStandardMaterial({color:0xd8dee6,metalness:.5,roughness:.45,side:T.DoubleSide});
+  const jawLo=new T.Mesh(new T.CylinderGeometry(5.5,5.5,6.9,48,1,true,-Math.PI/2,Math.PI),jm);jawLo.rotation.x=Math.PI/2;jawLo.position.set(0,cy-d*.5,0);g.add(jawLo);
+  const jawUp=new T.Mesh(new T.CylinderGeometry(5.5,5.5,6.9,48,1,true,Math.PI/2,Math.PI),jm);jawUp.rotation.x=Math.PI/2;jawUp.position.set(0,cy+d*.5,0);g.add(jawUp);
+  box(g,12,.8,9,0x2c5ca8,0,cy-5.7-d*.5,0);box(g,2,.8,2,0x8a929c,0,cy+5.9+d*.5,0);
+  box(g,1.5,6,1.5,0x8a929c,0,cy+9.2+d*.5,0);
+  g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,cy+16,0),Math.min(5,1+p.st*.25*Math.max(.15,k)),0xc8161a,1,.8));
+  setLbl([["Asfaltbeton namuna Ø 101,6 mm|Namuna",new T.Vector3(-5.6,cy,3),"L"],["Siquvchi plita|Plita",new T.Vector3(5.6,cy+3,3),"R"],["S = "+fm(p.st*k,1)+" kN|"+fm(p.st*k,1)+" kN",new T.Vector3(0,cy+17,0),"B"]]);
+  O.t.set(0,7,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -673,7 +736,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
