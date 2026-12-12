@@ -2,9 +2,9 @@
    Mavjud havolalar (data-nav) o‘zgarmaydi, faqat guruhlar ichiga ko‘chiriladi. */
 (function(){
   const L={
-    uz:{ng_lib:"Kutubxona",ng_norm:"Me’yorlar",ng_sec:"Yo‘l xo‘jaligi",ng_edu:"Ta’lim",ng_com:"Hamjamiyat",nav_norms2:"Me’yorlar reyestri",nav_thesis:"Dissertatsiyalar"},
-    ru:{ng_lib:"Библиотека",ng_norm:"Нормы",ng_sec:"Дорожное хозяйство",ng_edu:"Обучение",ng_com:"Сообщество",nav_norms2:"Реестр норм",nav_thesis:"Диссертации"},
-    en:{ng_lib:"Library",ng_norm:"Standards",ng_sec:"Road Sector",ng_edu:"Learning",ng_com:"Community",nav_norms2:"Standards register",nav_thesis:"Theses"}};
+    uz:{ng_lib:"Kutubxona",ng_norm:"Me’yorlar",ng_sec:"Yo‘l xo‘jaligi",ng_edu:"Ta’lim",ng_com:"Hamjamiyat",ng_more:"Yana",nav_norms2:"Me’yorlar reyestri",nav_thesis:"Dissertatsiyalar"},
+    ru:{ng_lib:"Библиотека",ng_norm:"Нормы",ng_sec:"Дорожное хозяйство",ng_edu:"Обучение",ng_com:"Сообщество",ng_more:"Ещё",nav_norms2:"Реестр норм",nav_thesis:"Диссертации"},
+    en:{ng_lib:"Library",ng_norm:"Standards",ng_sec:"Road Sector",ng_edu:"Learning",ng_com:"Community",ng_more:"More",nav_norms2:"Standards register",nav_thesis:"Theses"}};
   try{for(const k in L)Object.assign(T[k],L[k])}catch(e){}
   const css=`.ng{position:relative;display:inline-flex}
 .ng-btn{background:none;border:0;font:inherit;color:var(--ink);font-weight:600;font-size:15px;padding:10px 10px;border-radius:6px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;position:relative}
@@ -19,6 +19,7 @@ nav.main .ng-menu a{padding:9px 12px!important;font-size:14.5px!important;border
 nav.main .ng-menu a.on::after{display:none}
 nav.main .ng-menu a.on{background:var(--surface2)}
 @media (max-width:1440px){.ng-btn{font-size:14.5px;padding:10px 7px}}
+.ng[data-g=more]{display:none}.mast.fitM .ng[data-g=more]{display:inline-flex}.mast.fitM .ng[data-g=com],.mast.fitM nav.main>a[data-nav=news]{display:none}.mast.fitM .ng-btn{padding:10px 4px;font-size:13.5px}
 .mast.fit1 .ng-btn{padding:10px 6px;font-size:14px}.mast.fit2 .ng-btn,.mast.fit2b .ng-btn{padding:10px 4px;font-size:13.5px}`;
   const st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
 
@@ -40,8 +41,9 @@ nav.main .ng-menu a.on{background:var(--surface2)}
   const sec=group("sec","ng_sec",[["projects","nav_prj"],["tenders","nav_tnd"],["tech","nav_tech"],["labs","nav_labs"],["opendata","nav_od"]]);
   const edu=group("edu","ng_edu",[["lectures","nav_lec"],["quiz","qz_h"],["simulyator","nav_sim"]]);
   const com=group("com","ng_com",[["experts"],["qa"],["upload"]]);
+  const more=group("more","ng_more",[["news"],["experts"],["qa"],["upload"]]);
   const rest=[...nav.children].filter(x=>x.tagName==="A"&&x!==home&&x!==news&&x!==adm&&x!==admE&&!x.closest(".ng"));
-  [home,lib,norm,sec,edu,news,com,...rest,adm,admE].forEach(x=>{if(x)nav.appendChild(x)});
+  [home,lib,norm,sec,edu,news,com,more,...rest,adm,admE].forEach(x=>{if(x)nav.appendChild(x)});
   nav.querySelectorAll(".ng [data-i]").forEach(el=>{try{el.textContent=t(el.dataset.i)}catch(e){}});
 
   const groups=[...nav.querySelectorAll(".ng")];

@@ -719,7 +719,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 /* menyu avtomatik sig'dirish (fit.js ichki skript) */
 .mast.fit1 .wrap{gap:14px}.mast.fit1 .brand .logo{height:42px}.mast.fit1 nav.main a{padding:10px 6px;font-size:14px}
 .mast.fit2 .wrap{gap:10px}.mast.fit2 .brand .logo{height:44px}.mast.fit2 nav.main a{padding:10px 4px;font-size:13.5px}
-.mast.fit2b .wrap{gap:10px}.mast.fit2b .brand .logo{height:38px}.mast.fit2b nav.main a{padding:10px 4px;font-size:13.5px}
+.mast.fit2b .wrap,.mast.fitM .wrap{gap:10px}.mast.fit2b .brand .logo,.mast.fitM .brand .logo{height:38px}.mast.fit2b nav.main a,.mast.fitM nav.main a{padding:10px 4px;font-size:13.5px}
 .mast.fit3 .wrap{flex-wrap:wrap;gap:6px 14px;padding-top:8px}.mast.fit3 nav.main{margin-left:0;width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}.mast.fit3 nav.main::-webkit-scrollbar{display:none}
 .ctry-wrap{margin:6px 0 18px}.ctry-h{font-size:17px;margin:0 0 10px}.ctry-bar{display:flex;flex-wrap:wrap;gap:8px}.ctry{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px 6px 8px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}.ctry:hover{border-color:var(--brand-2)}.ctry.on{background:var(--brand-2);border-color:var(--brand-2);color:#fff}.ctry small{font-weight:700;opacity:.7}.ctry-f svg{width:22px;height:15px;border-radius:3px;display:block;box-shadow:0 0 0 1px rgba(0,0,0,.12)}.ctry-sum{margin-top:12px;padding:12px 14px;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:8px;background:var(--surface);font-size:14.5px}.ctry-cats{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;color:var(--muted)}
 </style>
@@ -2608,12 +2608,12 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="sim.js?v=20261213g"></script>
 <script src="lab.js?v=20261213g"></script>
 <script src="harmon.js?v=20261130a"></script>
-<script src="navgroups.js?v=20261210a"></script>
+<script src="navgroups.js?v=20261213a"></script>
 <script>
 /* Menyu sarlavhaga sig'masa: avval yozuv/logotip kichrayadi, baribir sig'masa menyu ikkinchi qatorga tushadi */
 (function(){
   var m=document.querySelector('.mast'); if(!m) return;
-  var w=m.querySelector('.wrap'), n=m.querySelector('nav.main'), L=['fit1','fit2','fit2b','fit3'], q=0;
+  var w=m.querySelector('.wrap'), n=m.querySelector('nav.main'), L=['fit1','fit2','fit2b','fitM','fit3'], q=0;
   function ok(){
     var kids=[].filter.call(n.children,function(e){return e.offsetWidth>0}); if(!kids.length) return true;
     var wr=w.getBoundingClientRect(), pr=parseFloat(getComputedStyle(w).paddingRight)||0;
