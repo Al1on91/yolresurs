@@ -395,16 +395,27 @@ drain:{
  fm:["Manning tenglamasi: V = (1/n) · R^(2/3) · S^(1/2);  Q = A · V","To‘la oqayotgan doira quvur: A = π·D²/4,  R = D/4","Qisman to‘lgan quvur: A = D²/8·(θ − sin θ),  R = A / (D·θ/2) — chuqurlik Q bo‘yicha topiladi","Manning n qiymatlari AQSh (TxDOT) jadvalidan; O‘zbekiston normativida n qiymati topilmadi — loyihada amaldagi normativ/ishlab chiqaruvchi ma’lumoti olinadi."],
  src:[["TxDOT Hydraulic Design Manual: Flow in conduits (Manning, circular pipe)","https://www.txdot.gov/manuals/des/hyd/chapter-6--hydraulic-principles/section-2--flow-in-conduits.html"],["TxDOT: tavsiya etilgan quvur g‘adir-budurlik koeffitsientlari (beton 0,012; gofrirovka metall 0,015–0,027)","https://www.txdot.gov/manuals/des/hyd/chapter-6--hydraulic-principles/section-2--flow-in-conduits/roughness-coefficients.html"]],
  hud(c,p){return["Sig‘im "+fm(c.Qf*1000,0)+" l/s",c.over?"to‘lib ketadi":"y/D = "+fm(c.fill*100,0)+" %"]},
- cam:[.45,1.05,40],
- build(g,p,c){const k=11,r=p.D/2*k,Ln=18;
-  const soil=box(g,26,Math.max(16,r*2+7),Ln,0x7a5c40,0,-(Math.max(16,r*2+7))/2+r*2+3,0,{transparent:true,opacity:.14});
-  const roadH=1.4;box(g,26,roadH,Ln,0x2b2d31,0,r*2+3+roadH/2,0);
-  const pm=new T.Mesh(new T.CylinderGeometry(r,r,Ln+.2,48,1,true),new T.MeshStandardMaterial({color:0xcfd5dc,roughness:.5,side:T.DoubleSide,transparent:true,opacity:.55}));pm.rotation.x=Math.PI/2;g.add(pm);
-  const a=c.over?Math.PI:c.th/2,sh=new T.Shape();for(let i=0;i<=40;i++){const f=-a+2*a*i/40;const X=r*.985*Math.sin(f),Y=-r*.985*Math.cos(f);i?sh.lineTo(X,Y):sh.moveTo(X,Y)}sh.closePath();
-  const wm=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:Ln,bevelEnabled:false}),new T.MeshStandardMaterial({color:c.over?0xd9483b:0x2d7fd0,transparent:true,opacity:.7,roughness:.3}));wm.position.z=-Ln/2;g.add(wm);
-  g.add(new T.ArrowHelper(new T.Vector3(0,0,1),new T.Vector3(0,0,-Ln/2-6),5,0x5cc8ff,1.4,1));
-  setLbl([["Yo‘l qoplamasi|Qoplama",new T.Vector3(-15,r*2+3+roadH,Ln/2),"L",0,-.5],["Drenaj quvuri D = "+fm(p.D*100,0)+" sm|Quvur",new T.Vector3(r+.5,r*.2,Ln/2),"B",0,-.5],["Suv chuqurligi "+(c.over?"> 100":fm(c.fill*100,0))+" %|Suv",new T.Vector3(-r-.5,-r*.5,Ln/2),"R",-1,-.5]]);
-  O.t.set(0,r,0)}
+ cam:[.2,1.28,52],
+ build(g,p,c){const k=15,r=p.D/2*k,W=34,Dp=16,top=4,Hh=top+2*r+3.4,ppm=34,type=p.mat;
+  const pipeFx=(x,w,ch,pp,side)=>{if(side)return;const cx=w/2,cy=(top+r)*pp,R=r*pp,wall=Math.max(.4,r*(type==="pvc"?.05:.12))*pp,Ri=R-wall;
+   x.save();const gx=cx-R-2.4*pp,gy=(top-.6)*pp,gw=2*R+4.8*pp,gh=R*2+2.2*pp;paintLayer(x,"stone",gx,gy,gw,gh,31);x.restore();
+   x.fillStyle="rgba(0,0,0,.35)";x.fillRect(gx,gy,gw,3);
+   x.beginPath();x.arc(cx,cy,R,0,7);x.fillStyle=type==="pvc"?"#cfd3d6":type==="cmp"?"#9aa0a6":"#b5b2aa";x.fill();
+   const rnd=RNG(5);for(let q=0;q<700;q++){const a=rnd()*6.283,rr=Ri+rnd()*wall;const v=type==="cmp"?150+rnd()*40:170+rnd()*30;x.fillStyle="rgba("+v+","+v+","+(v-6)+",.5)";x.fillRect(cx+Math.cos(a)*rr,cy+Math.sin(a)*rr,2,2)}
+   if(type==="cmp"){x.strokeStyle="rgba(40,44,50,.6)";x.lineWidth=2;for(let a=0;a<360;a+=12){const rr=a*Math.PI/180;x.beginPath();x.moveTo(cx+Math.cos(rr)*Ri,cy+Math.sin(rr)*Ri);x.lineTo(cx+Math.cos(rr)*R,cy+Math.sin(rr)*R);x.stroke()}}
+   x.beginPath();x.arc(cx,cy,R,0,7);x.lineWidth=3;x.strokeStyle="#2b2d31";x.stroke();
+   x.save();x.beginPath();x.arc(cx,cy,Ri,0,7);x.clip();const gr=x.createRadialGradient(cx,cy-Ri*.3,Ri*.1,cx,cy,Ri);gr.addColorStop(0,"#2b3036");gr.addColorStop(1,"#0b0d10");x.fillStyle=gr;x.fillRect(cx-Ri,cy-Ri,2*Ri,2*Ri);
+   const lv=cy+Ri-Math.min(1,c.fill)*2*Ri;const wg=x.createLinearGradient(0,lv,0,cy+Ri);wg.addColorStop(0,c.over?"#d9584a":"#4aa3ea");wg.addColorStop(1,c.over?"#7a1c14":"#0f4f8e");x.fillStyle=wg;x.fillRect(cx-Ri,lv,2*Ri,cy+Ri-lv+1);
+   x.fillStyle="rgba(255,255,255,.55)";x.fillRect(cx-Ri,lv,2*Ri,2);for(let q=0;q<26;q++){x.fillStyle="rgba(255,255,255,.25)";x.fillRect(cx-Ri+rnd()*2*Ri,lv+rnd()*Math.max(3,cy+Ri-lv),12+rnd()*30,1.5)}x.restore();
+   x.fillStyle="rgba(0,0,0,.25)";x.fillRect(gx,gy+gh-3,gw,3)};
+  const topFx=(x,cw,sw,pp)=>{x.fillStyle="#d9d9d9";for(let y=0;y<sw;y+=pp*3.2)x.fillRect(cw/2-2,y,4,pp*1.6);x.fillRect(pp*.9,0,3,sw);x.fillRect(cw-pp*.9-3,0,3,sw)};
+  const B=layerBlock(g,W,Dp,[{h:1.3,kind:"asph",seed:3},{h:top-1.3,kind:"base",seed:6},{h:Hh-top,kind:"soil",seed:12}],{ppm,side:pipeFx,top:topFx,topMat:{roughness:.85}});edges(g,B.m);
+  const mh=new T.Mesh(new T.CylinderGeometry(1.3,1.3,.14,32),new T.MeshStandardMaterial({color:0x4a4d52,roughness:.5,metalness:.6}));mh.position.set(W/2-4,.07,-Dp/2+3.4);g.add(mh);
+  for(let q=-3;q<=3;q++){const b=new T.Mesh(new T.BoxGeometry(.12,.05,2),new T.MeshStandardMaterial({color:0x222}));b.position.set(W/2-4+q*.32,.16,-Dp/2+3.4);g.add(b)}
+  const cb=new T.Mesh(new T.BoxGeometry(1.4,.5,Dp),new T.MeshStandardMaterial({color:0xaaa9a2,roughness:.9}));cb.position.set(-W/2+.7,.25,0);g.add(cb);
+  const ar=new T.ArrowHelper(new T.Vector3(0,0,-1),new T.Vector3(0,-(top+r),Dp/2+8),6,0x5cc8ff,1.4,1);g.add(ar);
+  setLbl([["Asfalt va asos qatlamlari|Qatlamlar",new T.Vector3(-W/2+1,-1.8,Dp/2),"L"],["Drenaj quvuri D = "+fm(p.D*100,0)+" sm|Quvur",new T.Vector3(r+1.5,-(top+r)+r*.4,Dp/2),"B"],["Suv "+(c.over?"> 100":fm(c.fill*100,0))+" %: "+(c.over?"to‘lib ketadi":fm(c.V,2)+" m/s")+"|Suv "+(c.over?">100":fm(c.fill*100,0))+" %",new T.Vector3(-r-1.5,-(top+r)-r*.2,Dp/2),c.over?"R":"R"],["Shag‘al to‘shama|Shag‘al",new T.Vector3(-r-4,-(top+r)+r*.9,Dp/2),"S"],["Nishab "+p.S+" %, oqim yo‘nalishi|"+p.S+" %",new T.Vector3(0,-(top+r),Dp/2+8),"Y"]]);
+  O.t.set(0,-(Hh*.38),0)}
 },
 mix:{
  name:"Asfalt tarkibi",
@@ -420,12 +431,26 @@ mix:{
  fm:["Havo g‘ovakligi: Va = 100 · (1 − Gmb / Gmm)","Mineral materiallar orasidagi bo‘shliq: VMA = 100 − Gmb · Ps / Gsb,  Ps = 100 − Pb","Bitum bilan to‘lish: VFA = 100 · (VMA − Va) / VMA","Zichlash darajasi = Gmb / Gmm · 100 %"],
  src:[["GOST 9128-2013: qoldiq g‘ovaklik bo‘yicha turlar (4.1.4-band)","https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/3/gost_9128-2013_mezhgosudarstvennyy_standart_smesi.html"],["FHWA-HIF-11-033: Va, VMA, VFA formulalari","https://www.fhwa.dot.gov/pavement/materials/pubs/hif11033/hif11033.pdf"],["Maryland DOT: Volumetric calculations (VTM, VMA, VFA)","https://roads.maryland.gov/omt/09Chapter9Manual.pdf"]],
  hud(c,p){return["Va = "+fm(c.Va,1)+" %","VMA = "+fm(c.VMA,1)+" %"]},
- cam:[.6,1.0,42],
- build(g,p,c){const Hh=20,W=5,gap=2,X=[-(W+gap),0,W+gap],H=[c.agg,c.bin,c.Va].map(v=>Math.max(.05,Hh*v/100)),col=[0x8a8f98,0x3a2a1c,0x7fd8ff];
-  H.forEach((h,i)=>{const m=box(g,W,h,W,col[i],X[i],h/2,0,i===2?{transparent:true,opacity:.6}:{});edges(g,m)});
-  const pl=box(g,W*3+gap*2+3,.3,W+3,0x2b2d31,0,-.15,0);
-  setLbl([["Mineral material "+fm(c.agg,1)+" %|Mineral",new T.Vector3(X[0],H[0]+.6,0),"L",-.5,-1],["Bitum "+fm(c.bin,1)+" %|Bitum",new T.Vector3(X[1],H[1]+.6,0),"B",-.5,-1],["Havo "+fm(c.Va,1)+" %|Havo",new T.Vector3(X[2],H[2]+.6,0),"B",-.5,-1]]);
-  O.t.set(0,Hh/2.4,0)}
+ cam:[.2,1.15,40],
+ build(g,p,c){const R=5,H=6.4,rnd0=RNG(11);
+  const paint=(w,h,seed,vs)=>{const cv=document.createElement("canvas");cv.width=w;cv.height=h;const x=cv.getContext("2d"),r=RNG(seed),A=w*h;
+   x.fillStyle="#1c1511";x.fillRect(0,0,w,h);for(let q=0;q<w*h/40;q++){x.fillStyle="rgba(60,48,38,"+(.2+r()*.3)+")";x.fillRect(r()*w,r()*h,1.5,1.5)}
+   const tgt=c.agg/100*A*1.12;let acc=0;const cols=["#8c8a84","#7b7870","#a09a8c","#6a6862","#b0a898","#5e5c58","#948f86"];const sz=[[22,.1],[14,.25],[9,.3],[5,.35]];
+   const pick=()=>{let u=r(),a=0;for(const q of sz){a+=q[1];if(u<=a)return q[0]}return 5};
+   let guard=0;while(acc<tgt&&guard++<20000){const rr=pick()*(.7+r()*.6)*(w/512),cx=r()*w,cy=r()*h,n=6+Math.floor(r()*4),ph=r()*6.28;x.beginPath();for(let k=0;k<n;k++){const a=ph+k/n*6.283,q=rr*(.75+r()*.45);k?x.lineTo(cx+Math.cos(a)*q,cy+Math.sin(a)*q*.85):x.moveTo(cx+Math.cos(a)*q,cy+Math.sin(a)*q*.85)}x.closePath();const col=cols[Math.floor(r()*cols.length)];x.fillStyle=col;x.fill();x.lineWidth=1.2+p.Pb*.25;x.strokeStyle="#0d0907";x.stroke();x.fillStyle="rgba(255,255,255,.07)";x.beginPath();x.arc(cx-rr*.25,cy-rr*.25,rr*.35,0,7);x.fill();acc+=Math.PI*rr*rr*.8}
+   const va=c.Va/100*A;let ac=0;guard=0;while(ac<va&&guard++<8000){const rr=(1.2+r()*5)*vs*(w/512),cx=r()*w,cy=r()*h;x.beginPath();x.ellipse(cx,cy,rr,rr*(.7+r()*.5),r()*3,0,7);x.fillStyle="#050302";x.fill();x.beginPath();x.arc(cx+rr*.25,cy+rr*.25,rr*.55,0,3.5);x.strokeStyle="rgba(140,110,80,.45)";x.lineWidth=1;x.stroke();ac+=Math.PI*rr*rr}
+   const t=new T.CanvasTexture(cv);t.encoding=T.sRGBEncoding;t.anisotropy=4;return t};
+  const tf=paint(640,410,3,1),tl=paint(640,260,8,.6),tt=paint(512,512,9,.7);
+  const M=(t,ex)=>new T.MeshStandardMaterial(Object.assign({map:t,roughness:.95,metalness:0},ex||{}));
+  const bench=new T.Mesh(new T.BoxGeometry(40,.6,18),new T.MeshStandardMaterial({color:0x3a3e44,roughness:.8}));bench.position.set(4,-.3,0);g.add(bench);
+  const half=new T.Mesh(new T.CylinderGeometry(R,R,H,64,1,true,Math.PI/2,Math.PI),M(tl,{side:T.DoubleSide}));half.position.set(0,H/2,0);g.add(half);
+  const ht=new T.Mesh(new T.CircleGeometry(R,64,Math.PI/2,Math.PI),M(tt));ht.rotation.x=-Math.PI/2;ht.rotation.z=Math.PI/2;ht.position.set(0,H,0);g.add(ht);
+  const cutf=new T.Mesh(new T.PlaneGeometry(2*R,H),M(tf));cutf.position.set(0,H/2,0);g.add(cutf);
+  const full=new T.Mesh(new T.CylinderGeometry(R,R,H,64),[M(tl),M(tt),M(tt)]);full.position.set(2*R+2.4,H/2,-1);g.add(full);
+  const Hh=12,W=2.6,X=-R-5,hs=[c.agg,c.bin,c.Va].map(v=>Math.max(.05,Hh*v/100)),col=[0x8a8f98,0x2a1f16,0x7fd8ff];let yy=0;const nm=["Mineral","Bitum","Havo"],vv=[c.agg,c.bin,c.Va],L=[];
+  hs.forEach((h,i)=>{const m=box(g,W,h,W,col[i],X,yy+h/2,0,i===2?{transparent:true,opacity:.6}:{});edges(g,m);L.push([nm[i]+" "+fm(vv[i],1)+" %|"+nm[i].slice(0,3)+" "+fm(vv[i],0),new T.Vector3(X+(i===1?W/2+.2:-W/2-.2),yy+h/2+(i===2?.8:0),0),i===1?"R":"L"]);yy+=h});
+  L.push(["Kesilgan namuna (Marshall tipidagi)|Kesim",new T.Vector3(0,H+.9,0),"B"],["To‘liq namuna|Namuna",new T.Vector3(2*R+2.4,H+.9,-1),"S"],["Qora dog‘lar — havo g‘ovaklari ("+fm(c.Va,1)+" %)|Havo",new T.Vector3(R*.6,H*.2,.3),"Y"]);
+  setLbl(L);O.t.set(1,H/2,0)}
 },
 cap:{
  name:"Ko‘prik yuk ko‘tarish",
@@ -748,7 +773,7 @@ rap:{
  src:[["RAP — Reclaimed asphalt pavement (qayta ishlatiladigan asfalt)","https://en.wikipedia.org/wiki/Reclaimed_asphalt_pavement"],["Asfalt aralashmalari uchun milliy qurilish spetsifikatsiyasi (RAP bo‘limi bo‘yicha loyiha hujjatini tekshiring)","https://avtoyulnorma.uz/uz"]],
  hud(c,p){return["yangi bitum "+fm(c.nb,2)+" %","RAP "+p.r+" %"]},
  cam:[.6,1.0,40],
- build(g,p,c){const H=14,w=6,M=(h,col,y)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,w),new T.MeshStandardMaterial({color:col,roughness:.85,envMapIntensity:.2}));m.position.y=y+h/2;g.add(m)};let y=0;const fs=[[c.nagg,0x8a8a86,"Yangi sheben va qum","Yangi tosh"],[c.agg_rap,0x6b5e4a,"RAP toshi","RAP tosh"],[p.r*p.pr/100,0xb8860b,"RAP bitumi","RAP bit."],[c.nb,0x111111,"Yangi bitum","Yangi bit."]];const L=[];fs.forEach((f,i)=>{const h=Math.max(.05,f[0]/100*H);M(h,f[1],y);const lf=i%2;L.push([f[2]+" "+fm(f[0],1)+" %|"+f[3]+" "+fm(f[0],1)+"%",new T.Vector3(lf?-w/2:w/2,y+h/2+(i>1?(lf?-.5:.9):0),0),lf?"L":"R"]);y+=h});setLbl(L);O.t.set(0,H/2,0)}
+ build(g,p,c){const H=14,w=6,M=(h,col,y)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,w),new T.MeshStandardMaterial({color:col,roughness:.85,envMapIntensity:.2}));m.position.y=y+h/2;g.add(m)};let y=0;const fs=[[c.nagg,0x8a8a86,"Yangi sheben va qum","Yangi tosh"],[c.agg_rap,0x6b5e4a,"RAP toshi","RAP tosh"],[p.r*p.pr/100,0xb8860b,"RAP bitumi","RAP bit."],[c.nb,0x111111,"Yangi bitum","Yangi bit."]];const L=[];fs.forEach((f,i)=>{const h=Math.max(.05,f[0]/100*H);M(h,f[1],y);const lf=i%2;L.push([f[2]+" "+fm(f[0],1)+" %|"+f[3]+" "+fm(f[0],1)+"%",new T.Vector3(lf?-w/2:w/2,y+h/2+(i>1?(lf?-.5:.9):0),0),lf?"L":"R"]);y+=h});setLbl(L);O.t.set(1,H/2,0)}
 },
 
 stp:{
