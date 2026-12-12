@@ -123,7 +123,7 @@ function tire(g,x,r,wd,col){const t=new T.Mesh(new T.CylinderGeometry(r,r,wd,28)
 /* ---------- «Yuklama» sahnasi: kesim bloki, mashinalar, bosim maydoni ---------- */
 const VS=.04,BW=16,BD=16,SUBH=1.2,XT=4.2,XC=-3.8,ZF=BD/2-1.2;
 const U=5;
-const MAT={conc:["Beton quvur (n = 0,013)",.013],pvc:["Plastmassa (PVC/PE) quvur (n = 0,010)",.010],cmp:["Gofrirovka metall quvur (n = 0,024)",.024]};
+const MAT={conc:["Beton quvur (n = 0,012)",.012],pvc:["Silliq plastmassa quvur (n = 0,012)",.012],cmp:["Gofrirovka metall quvur (n = 0,021, oraliq 0,015–0,027)",.021]};
 function barCh(x,w,h,items,foot){const mx=Math.max(...items.map(i=>i[1]),1e-9),L=Math.min(150,w*.38),R=w-24,bh=Math.min(34,(h-44)/items.length-10);items.forEach((it,i)=>{const y=12+i*(bh+12);x.fillStyle="rgba(255,255,255,.08)";x.fillRect(L,y,R-L,bh);x.fillStyle=it[2];x.fillRect(L,y,(R-L)*Math.max(0,it[1])/mx,bh);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="right";x.fillText(it[0],L-8,y+bh*.66);x.textAlign="left";x.font="bold 12px system-ui";x.fillText(it[3],L+5,y+bh*.66)});x.fillStyle="#93a3bd";x.font="12px system-ui";x.textAlign="left";x.fillText(foot,L,h-6)}
 function setLbl(a){LB=a.map(l=>({t:l[0],v:l[1],c:l[2]||"B",ax:l[3]==null?-.5:l[3],ay:l[4]==null?-1.2:l[4]}));$("lbls").innerHTML=LB.map(l=>'<div class="pill '+l.c+'">'+E(l.t.split("|")[0])+"</div>").join("");LBe=[...$("lbls").children]}
 let K3=null,VEH=null,ENV=null;
@@ -175,8 +175,8 @@ load:{
  name:"Yuklama",
  title:"Transport yuklamasi yo‘l qatlamlariga qanday uzatiladi",
  desc:"Yengil avtomobil va og‘ir yuk mashinasi g‘ildiragi ostidagi bosim chuqurlashgan sari kamayadi. O‘q yukini va qatlamlarni o‘zgartirib, tuproq tagiga qancha kuchlanish yetib borishini ko‘ring.",
- def:{Q:10,p:.6,h1:12,E1:3000,h2:15,E2:400,h3:25,E3:250,E4:50},
- ctl:[["Q","Yuk mashinasi o‘qiga tushadigan yuklama","t",4,24,.5,1],["p","Shinadagi bosim","MPa",.3,1,.05,2],["h1","Asfalt qatlami qalinligi","sm",3,30,1,0],["E1","Asfalt moduli","MPa",1000,6000,100,0],["h2","Asos qatlami qalinligi","sm",8,40,1,0],["E2","Asos moduli","MPa",150,700,10,0],["h3","Chaqiq tosh (shag‘al) qalinligi","sm",10,50,1,0],["E3","Chaqiq tosh moduli","MPa",100,500,10,0],["E4","Tuproq (grunt) moduli","MPa",20,150,5,0]],
+ def:{norm:"0",Q:10,p:.6,h1:12,E1:3000,h2:15,E2:400,h3:25,E3:250,E4:50},
+ ctl:[["norm","Hisobiy o‘q yuki (SHNQ 2.05.02-23, 57-band)","select",[["0","Erkin tanlash"],["130","I–II toifa yo‘llar: 130 kN"],["100","III–V toifa yo‘llar: 100 kN"]]],["Q","Yuk mashinasi o‘qiga tushadigan yuklama","t",4,24,.1,1],["p","Shinadagi bosim","MPa",.3,1,.05,2],["h1","Asfalt qatlami qalinligi","sm",3,30,1,0],["E1","Asfalt moduli","MPa",1000,6000,100,0],["h2","Asos qatlami qalinligi","sm",8,40,1,0],["E2","Asos moduli","MPa",150,700,10,0],["h3","Chaqiq tosh (shag‘al) qalinligi","sm",10,50,1,0],["E3","Chaqiq tosh moduli","MPa",100,500,10,0],["E4","Tuproq (grunt) moduli","MPa",20,150,5,0]],
  mk(P,pp){const a=Math.sqrt(P/(Math.PI*pp*1000));return a},
  calc(p){const g=9.81,P=p.Q*g/4,a=Math.sqrt(P/(Math.PI*p.p*1000)),Pc=1.0*g/2,pc=.22,ac=Math.sqrt(Pc/(Math.PI*pc*1000));
   const tops=[0,p.h1,p.h1+p.h2,p.h1+p.h2+p.h3],Hs=[p.h1,p.h2,p.h3],Es=[p.E1,p.E2,p.E3,p.E4];
@@ -194,7 +194,7 @@ load:{
   x.fillStyle="#93a3bd";x.textAlign="right";x.font="12px system-ui";x.fillText("0",L-6,Tp+4);D.slice(1,4).forEach(d=>x.fillText(fm(d,0),L-6,Tp+(B-Tp)*d/mx+4));
   x.textAlign="left";x.fillText("σz kuchlanishi: 0 … "+fm(c.p0,0)+" kPa",L,h-6);x.save();x.translate(12,h/2);x.rotate(-Math.PI/2);x.textAlign="center";x.fillText("chuqurlik, sm",0,0);x.restore()},
  fm:["Aloqa doirasi radiusi: a = √( P / (π·p) ),  P = Q·g / 4  (qo‘sh g‘ildirakning bittasi)","Boussinesq (doira yuk, o‘q ostida): σz = p · [ 1 − 1 / (1 + (a/z)²)^1,5 ]","Odemark ekvivalent qalinligi: hₑ = h · (E₁ / E₂)^⅓  — qatlam sirtlaridagi kuchlanish shunday hisoblanadi; qatlam ichida logarifmik interpolyatsiya (indikativ), yon tomonga tarqalish Boussinesq bo‘yicha","Etalon o‘qqa nisbatan zarar (to‘rtinchi daraja qoidasi): (Q / 8,16 t)⁴","Yengil avtomobil: o‘q yuki ≈ 1 t, shinadagi bosim 0,22 MPa (namunaviy). Rasmda qatlam qalinliklari 4 marta kattalashtirilgan."],
- src:[["Boussinesq: doira yuk ostidagi vertikal kuchlanish (LibreTexts)","https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e/03%3A_STRESSES_IN_SOIL_FROM_EXTERNAL_LOADINGS/3.05%3A_Stresses_in_the_soil_due_to_a_circular_pressure"],["Odemark ekvivalent qalinliklar usuli","https://core.ac.uk/download/276327551.pdf"],["FHWA: o‘q yuki va qoplama yemirilishi — taxminan to‘rtinchi daraja, empirik qoida","https://www.fhwa.dot.gov/reports/tswstudy/Vol3-Chapter5.pdf"],["FHWA: 18 000 funt (8,16 t) o‘q = 1 ESAL","https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf"]],
+ src:[["SHNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari», 57-band: hisobiy o‘q yuki (I–II toifa 130 kN, III–V toifa 100 kN)","https://lex.uz/docs/-7205692"],["Boussinesq: doira yuk ostidagi vertikal kuchlanish (LibreTexts)","https://eng.libretexts.org/Bookshelves/Civil_Engineering/Fundamentals_of_Foundation_Engineering_and_their_Applications_2e/03%3A_STRESSES_IN_SOIL_FROM_EXTERNAL_LOADINGS/3.05%3A_Stresses_in_the_soil_due_to_a_circular_pressure"],["Odemark ekvivalent qalinliklar usuli","https://core.ac.uk/download/276327551.pdf"],["FHWA: o‘q yuki va qoplama yemirilishi — taxminan to‘rtinchi daraja, empirik qoida","https://www.fhwa.dot.gov/reports/tswstudy/Vol3-Chapter5.pdf"],["FHWA: 18 000 funt (8,16 t) o‘q = 1 ESAL","https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf"]],
  hud(c,p){return ["Q = "+fm(p.Q,1)+" t","σ(tuproq) = "+fm(c.s4,0)+" kPa","qatlam qalinligi ×4"]},
  build(g,p,c){loadScene(g,p,c)}
 },
@@ -257,14 +257,14 @@ slope:{
  name:"Qiyalik",
  title:"Qiyalik barqarorligi: yo‘l poyi nishabi qachon siljiydi",
  desc:"Nishab tuprog‘i o‘z og‘irligi ostida pastga siljishga intiladi, ichki ishqalanish va ilashish esa unga qarshilik qiladi. Burchak, chuqurlik va yer osti suvini o‘zgartirib, zaxira koeffitsienti FS qanday o‘zgarishini ko‘ring.",
- def:{b:24,H:2,c:5,phi:28,gm:19,m:.5},
- ctl:[["b","Nishab burchagi β","°",10,45,1,0],["H","Siljish tekisligigacha vertikal chuqurlik H","m",.5,6,.1,1],["c","Ilashish kuchi c′ (namunaviy)","kPa",0,30,1,0],["phi","Ichki ishqalanish burchagi φ′ (namunaviy)","°",15,40,1,0],["gm","Tuproq zichligi γ","kN/m³",16,22,.5,1],["m","Suv to‘yinganligi m (0 = quruq, 1 = to‘la)","",0,1,.05,2]],
+ def:{rat:"0",b:24,H:2,c:5,phi:28,gm:19,m:.5},
+ ctl:[["rat","Nishab qiyaligi (SHNQ 2.05.02-23)","select",[["0","Erkin tanlash (burchak)"],["1.5","1:1,5 (ko‘tarma yon bag‘ri, 244-band)"],["3","1:3 (past ko‘tarma)"],["4","1:4 (past ko‘tarma)"]]],["b","Nishab burchagi β","°",10,45,1,0],["H","Siljish tekisligigacha vertikal chuqurlik H","m",.5,6,.1,1],["c","Ilashish kuchi c′ (namunaviy)","kPa",0,30,1,0],["phi","Ichki ishqalanish burchagi φ′ (namunaviy)","°",15,40,1,0],["gm","Tuproq zichligi γ","kN/m³",16,22,.5,1],["m","Suv to‘yinganligi m (0 = quruq, 1 = to‘la)","",0,1,.05,2]],
  calc(p){const b=p.b*Math.PI/180,tp=Math.tan(p.phi*Math.PI/180),gw=9.81,dr=p.gm*p.H*Math.sin(b)*Math.cos(b),N=(p.gm-p.m*gw)*p.H*Math.cos(b)*Math.cos(b),Rw=p.c+N*tp,Rd=p.c+p.gm*p.H*Math.cos(b)*Math.cos(b)*tp;return{dr,Rw,Rd,FS:Rw/dr,FSd:Rd/dr}},
  rows(c,p){return [["Zaxira koeffitsienti FS",fm(c.FS,2),c.FS<1?"r":c.FS<1.5?"y":"g"],["FS (quruq holatda)",fm(c.FSd,2)],["Siljituvchi kuchlanish",fm(c.dr,1)+" kPa"],["Qarshilik kuchlanishi",fm(c.Rw,1)+" kPa"]]},
  msg(c,p){if(c.FS<1)return["r","FS < 1: siljituvchi kuch qarshilikdan katta — nishab turg‘unligini yo‘qotadi (sirpanish)."];if(c.FS<1.5)return["y","FS = "+fm(c.FS,2)+": turg‘un, lekin zaxira kam. Suv ko‘tarilsa yoki burchak oshsa FS 1 dan pastga tushishi mumkin."];return["g","FS = "+fm(c.FS,2)+": nazariy jihatdan turg‘un. Zaxira koeffitsientining talab qilinadigan qiymati normativ bo‘yicha olinadi."]},
  chart(x,w,h,c,p){barCh(x,w,h,[["Siljituvchi",c.dr,"#ff7a5a",fm(c.dr,1)+" kPa"],["Qarshilik (quruq)",c.Rd,"#2fd39a",fm(c.Rd,1)+" kPa"],["Qarshilik (hozir)",c.Rw,c.FS<1?"#ff5a5a":c.FS<1.5?"#ffb020":"#2fd39a",fm(c.Rw,1)+" kPa"]],"Siljish tekisligidagi kuchlanishlar, kPa")},
  fm:["Cheksiz nishab, nishabga parallel filtratsiya: FS = [ c′ + (γ − m·γw)·H·cos²β·tg φ′ ] / ( γ·H·sin β·cos β ),  H — sirtga vertikal chuqurlik","Siljituvchi kuchlanish τ = γ·H·sin β·cos β;  normal kuchlanish σ = γ·H·cos²β;  g‘ovak bosimi u = m·γw·H·cos²β","FS > 1 bo‘lsa qarshilik siljituvchi kuchdan katta (limit muvozanat usuli)","c′, φ′ qiymatlari namunaviy: haqiqiy loyihada laboratoriya sinovlaridan olinadi."],
- src:[["Infinite slope stability with slope-parallel seepage (PDX Earth Surface)","https://pdx.pressbooks.pub/earthsurface/?p=27"],["Tawfiq: Slope stability — infinite slope, c–φ soil with seepage (FSU)","https://web1.eng.famu.fsu.edu/~tawfiq/Geotech%8D%20Spring%202020/Module-5%20Slope%20Stability/Slope%20stability.pdf"]],
+ src:[["SHNQ 2.05.02-23: ko‘tarma yon bag‘ri qiyaliklari (244–245-bandlar)","https://lex.uz/docs/-7205692"],["Infinite slope stability with slope-parallel seepage (PDX Earth Surface)","https://pdx.pressbooks.pub/earthsurface/?p=27"],["Tawfiq: Slope stability — infinite slope, c–φ soil with seepage (FSU)","https://web1.eng.famu.fsu.edu/~tawfiq/Geotech%8D%20Spring%202020/Module-5%20Slope%20Stability/Slope%20stability.pdf"]],
  hud(c,p){return["β = "+fm(p.b,0)+"°","FS = "+fm(c.FS,2)]},
  cam:[.55,1.15,46],
  build(g,p,c){const b=p.b*Math.PI/180,Lx=26,th=Math.max(.6,p.H*Math.cos(b)),bt=3.2,gr=new T.Group();gr.rotation.z=-b;g.add(gr);
@@ -327,15 +327,15 @@ drain:{
  title:"Yo‘l drenaj quvurining o‘tkazish qobiliyati",
  desc:"Yomg‘ir suvini yo‘l qatlamidan olib ketuvchi quvur qancha suv o‘tkaza oladi? Diametr, nishab va quvur materialini tanlab, kelayotgan oqim bilan taqqoslang.",
  def:{D:.4,S:1,mat:"conc",Qin:80},
- ctl:[["D","Quvur diametri","m",.2,1.2,.05,2],["S","Quvur nishabi","%",.2,5,.1,1],["mat","Quvur materiali (Manning n, namunaviy)","select",Object.keys(MAT).map(k=>[k,MAT[k][0]])],["Qin","Kelayotgan suv oqimi","l/s",5,1500,5,0]],
+ ctl:[["D","Quvur diametri","m",.2,1.2,.05,2],["S","Quvur nishabi","%",.2,5,.1,1],["mat","Quvur materiali (Manning n, TxDOT)","select",Object.keys(MAT).map(k=>[k,MAT[k][0]])],["Qin","Kelayotgan suv oqimi","l/s",5,1500,5,0]],
  calc(p){const n=MAT[p.mat][1],S=p.S/100,D=p.D,Af=Math.PI*D*D/4,Qf=Af*Math.pow(D/4,2/3)*Math.sqrt(S)/n,Q=p.Qin/1000,Vf=Qf/Af;let th=Math.PI*2,y=D,V=Vf,over=Q>Qf;
   if(!over){let lo=0,hi=5.28;for(let i=0;i<60;i++){const m=(lo+hi)/2,A=D*D/8*(m-Math.sin(m)),Pw=D*m/2,R=A/Pw,q=A*Math.pow(R,2/3)*Math.sqrt(S)/n;if(q<Q)lo=m;else hi=m}th=(lo+hi)/2;y=D/2*(1-Math.cos(th/2));V=Q/(D*D/8*(th-Math.sin(th)))}
   return{n,Qf,Vf,th,y,V,over,fill:over?1:y/D}},
  rows(c,p){return [["Quvur to‘la oqqanda sig‘im",fm(c.Qf*1000,0)+" l/s"],["To‘la oqim tezligi",fm(c.Vf,2)+" m/s"],["Suv chuqurligi y / D",c.over?"> 100 % (to‘lib ketadi)":fm(c.fill*100,0)+" %",c.over?"r":c.fill>.8?"y":"g"],["Joriy oqim tezligi",c.over?"—":fm(c.V,2)+" m/s"]]},
  msg(c,p){if(c.over)return["r","Kelayotgan oqim ("+fm(p.Qin,0)+" l/s) quvur sig‘imidan ("+fm(c.Qf*1000,0)+" l/s) katta — suv quvurga sig‘maydi, yo‘l qatlamida to‘planadi."];if(c.fill>.8)return["y","Quvur "+fm(c.fill*100,0)+" % to‘lgan: sig‘im zaxirasi kam."];if(c.V<.6)return["y","Oqim tezligi past ("+fm(c.V,2)+" m/s): quvurda cho‘kindi to‘planishi mumkin (taxminiy chegara)."];return["g","Quvur oqimni zaxira bilan o‘tkazadi (chuqurlik "+fm(c.fill*100,0)+" %)."]},
  chart(x,w,h,c,p){barCh(x,w,h,[["Quvur sig‘imi",c.Qf*1000,"#2fd39a",fm(c.Qf*1000,0)+" l/s"],["Kelayotgan oqim",p.Qin,c.over?"#ff5a5a":"#5cc8ff",fm(p.Qin,0)+" l/s"]],"Oqim, l/s")},
- fm:["Manning tenglamasi: V = (1/n) · R^(2/3) · S^(1/2);  Q = A · V","To‘la oqayotgan doira quvur: A = π·D²/4,  R = D/4","Qisman to‘lgan quvur: A = D²/8·(θ − sin θ),  R = A / (D·θ/2) — chuqurlik Q bo‘yicha topiladi","Manning n qiymatlari namunaviy: material va holatga qarab o‘zgaradi."],
- src:[["TxDOT Hydraulic Design Manual: Flow in conduits (Manning, circular pipe)","https://www.txdot.gov/manuals/des/hyd/chapter-6--hydraulic-principles/section-2--flow-in-conduits.html"],["Gauckler–Manning formula","https://www.wikipedia.com/wiki/Manning%27s_n"]],
+ fm:["Manning tenglamasi: V = (1/n) · R^(2/3) · S^(1/2);  Q = A · V","To‘la oqayotgan doira quvur: A = π·D²/4,  R = D/4","Qisman to‘lgan quvur: A = D²/8·(θ − sin θ),  R = A / (D·θ/2) — chuqurlik Q bo‘yicha topiladi","Manning n qiymatlari AQSh (TxDOT) jadvalidan; O‘zbekiston normativida n qiymati topilmadi — loyihada amaldagi normativ/ishlab chiqaruvchi ma’lumoti olinadi."],
+ src:[["TxDOT Hydraulic Design Manual: Flow in conduits (Manning, circular pipe)","https://www.txdot.gov/manuals/des/hyd/chapter-6--hydraulic-principles/section-2--flow-in-conduits.html"],["TxDOT: tavsiya etilgan quvur g‘adir-budurlik koeffitsientlari (beton 0,012; gofrirovka metall 0,015–0,027)","https://www.txdot.gov/manuals/des/hyd/chapter-6--hydraulic-principles/section-2--flow-in-conduits/roughness-coefficients.html"]],
  hud(c,p){return["Sig‘im "+fm(c.Qf*1000,0)+" l/s",c.over?"to‘lib ketadi":"y/D = "+fm(c.fill*100,0)+" %"]},
  cam:[.45,1.05,40],
  build(g,p,c){const k=11,r=p.D/2*k,Ln=18;
@@ -355,12 +355,12 @@ mix:{
  def:{Gmm:2.5,Gmb:2.4,Gsb:2.68,Pb:5},
  ctl:[["Gmm","Eng katta nazariy solishtirma og‘irlik Gmm","",2.4,2.6,.005,3],["Gmb","Zichlangan namunaning solishtirma og‘irligi Gmb","",2.2,2.58,.005,3],["Gsb","Mineral material solishtirma og‘irligi Gsb","",2.5,2.8,.005,3],["Pb","Bitum miqdori (aralashma massasidan)","%",3,7,.1,1]],
  calc(p){const Va=Math.max(0,100*(1-p.Gmb/p.Gmm)),Ps=100-p.Pb,VMA=Math.max(Va,100-p.Gmb*Ps/p.Gsb),VFA=VMA>0?(VMA-Va)/VMA*100:0;return{Va,Ps,VMA,VFA,dens:Math.min(100,p.Gmb/p.Gmm*100),agg:100-VMA,bin:VMA-Va}},
- rows(c,p){return [["Havo g‘ovakligi Va",fm(c.Va,1)+" %",c.Va>8||c.Va<3?"y":"g"],["Mineral materiallar orasidagi bo‘shliq VMA",fm(c.VMA,1)+" %"],["Bitum bilan to‘lish VFA",fm(c.VFA,0)+" %"],["Zichlash darajasi (Gmb/Gmm)",fm(c.dens,1)+" %"]]},
- msg(c,p){if(c.Va>8)return["y","Va = "+fm(c.Va,1)+" %: g‘ovaklik katta — suv va havo kirishi oson, qoplama chidamliligi pasayadi (yetarli zichlanmagan)."];if(c.Va<3)return["y","Va = "+fm(c.Va,1)+" %: g‘ovaklik juda kichik — issiqda bitum siqilib chiqib, g‘ildirak izi hosil bo‘lish xavfi oshadi."];return["g","Va = "+fm(c.Va,1)+" %: loyihalashda ko‘pincha taxminan 4 % g‘ovaklik maqsad qilinadi."]},
+ rows(c,p){return [["Havo g‘ovakligi Va",fm(c.Va,1)+" %",c.Va>5||c.Va<2.5?"y":"g"],["Mineral materiallar orasidagi bo‘shliq VMA",fm(c.VMA,1)+" %"],["Bitum bilan to‘lish VFA",fm(c.VFA,0)+" %"],["Zichlash darajasi (Gmb/Gmm)",fm(c.dens,1)+" %"]]},
+ msg(c,p){const v=c.Va,t=v<=2.5?"yuqori zichlikli (1,0–2,5 %)":v<=5?"zich (2,5–5,0 %)":v<=10?"g‘ovak (5,0–10,0 %)":"yuqori g‘ovak (> 10 %)";const h="GOST 9128-2013, 4.1.4-band bo‘yicha qoldiq g‘ovaklik: "+t+". ";if(v>5)return["y",h+"Havo g‘ovakligi katta — suv va havo kirishi oson, chidamlilik pasayadi (yetarli zichlanmagan bo‘lishi mumkin)."];if(v<2.5)return["y",h+"G‘ovaklik juda kichik — issiqda bitum siqilib chiqib, g‘ildirak izi xavfi oshadi."];return["g",h+"Zich asfaltbeton uchun talab qilingan oraliqda."]},
  chart(x,w,h,c,p){const L=14,R=w-14,y=40,hh=44;let X=L;[[c.agg,"#8a8f98","Mineral "],[c.bin,"#3a2a1c","Bitum "],[c.Va,"#7fd8ff","Havo "]].forEach(s=>{const ww=(R-L)*Math.max(0,s[0])/100;x.fillStyle=s[1];x.fillRect(X,y,ww,hh);x.fillStyle="#eef3fb";x.font="bold 12px system-ui";x.textAlign="left";if(ww>34)x.fillText(fm(s[0],1)+"%",X+5,y+27);X+=ww});
   x.fillStyle="#93a3bd";x.font="12px system-ui";x.fillText("Hajm bo‘yicha: mineral / bitum / havo",L,y+hh+22)},
  fm:["Havo g‘ovakligi: Va = 100 · (1 − Gmb / Gmm)","Mineral materiallar orasidagi bo‘shliq: VMA = 100 − Gmb · Ps / Gsb,  Ps = 100 − Pb","Bitum bilan to‘lish: VFA = 100 · (VMA − Va) / VMA","Zichlash darajasi = Gmb / Gmm · 100 %"],
- src:[["FHWA-HIF-11-033: Va, VMA, VFA formulalari","https://www.fhwa.dot.gov/pavement/materials/pubs/hif11033/hif11033.pdf"],["Maryland DOT: Volumetric calculations (VTM, VMA, VFA)","https://roads.maryland.gov/omt/09Chapter9Manual.pdf"]],
+ src:[["GOST 9128-2013: qoldiq g‘ovaklik bo‘yicha turlar (4.1.4-band)","https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/3/gost_9128-2013_mezhgosudarstvennyy_standart_smesi.html"],["FHWA-HIF-11-033: Va, VMA, VFA formulalari","https://www.fhwa.dot.gov/pavement/materials/pubs/hif11033/hif11033.pdf"],["Maryland DOT: Volumetric calculations (VTM, VMA, VFA)","https://roads.maryland.gov/omt/09Chapter9Manual.pdf"]],
  hud(c,p){return["Va = "+fm(c.Va,1)+" %","VMA = "+fm(c.VMA,1)+" %"]},
  cam:[.6,1.0,42],
  build(g,p,c){const Hh=20,W=5,gap=2,X=[-(W+gap),0,W+gap],H=[c.agg,c.bin,c.Va].map(v=>Math.max(.05,Hh*v/100)),col=[0x8a8f98,0x3a2a1c,0x7fd8ff];
@@ -384,6 +384,8 @@ function setTpl(id,keepPreset){cur=id;const t=TPL[id];P=Object.assign({},t.def);
 function buildCtl(){const t=TPL[cur];$("ctls").innerHTML=t.ctl.map(c=>{const k=c[0];if(c[2]==="select")return '<div class="ctl"><label for="c_'+k+'">'+E(c[1])+'</label><select id="c_'+k+'">'+c[3].map(o=>'<option value="'+E(o[0])+'"'+(P[k]===o[0]?" selected":"")+">"+E(o[1])+"</option>").join("")+"</select></div>";
    return '<div class="ctl"><label for="c_'+k+'">'+E(c[1])+'</label><output id="o_'+k+'"></output><input type="range" id="c_'+k+'" min="'+c[3]+'" max="'+c[4]+'" step="'+c[5]+'" value="'+P[k]+'"></div>'}).join("");
   t.ctl.forEach(c=>{const k=c[0],el=$("c_"+k);el.addEventListener("input",()=>{P[k]=c[2]==="select"?el.value:parseFloat(el.value);
+    if(cur==="load"&&k==="norm"&&P.norm!=="0"){P.Q=Math.round(parseFloat(P.norm)/9.81*10)/10;buildCtl()}
+    if(cur==="slope"&&k==="rat"&&P.rat!=="0"){P.b=Math.round(Math.atan(1/parseFloat(P.rat))*180/Math.PI);buildCtl()}
     if(cur==="water"&&k==="soil"){const s=SOIL[P.soil];P.c=s.c;P.phi=s.phi;P.Kl=Math.log10(s.K);buildCtl()}
     update()})})}
 function outs(){TPL[cur].ctl.forEach(c=>{if(c[2]==="select")return;const o=$("o_"+c[0]);if(o)o.textContent=fm(P[c[0]],c[6])+(c[2]?" "+c[2]:"")})}
