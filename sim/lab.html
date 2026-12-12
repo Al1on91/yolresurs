@@ -548,8 +548,8 @@ comp:{
  fm:["Zichlanish koeffitsienti: K = ρd / ρd,max  (ρd — dalada, ρd,max — laboratoriyada standart zichlashda)","G‘ovaklik: n = 1 − ρd / ρs","Talab: SHNQ 2.05.02-23, 233-band, 36-jadval — yo‘l poyi elementi, yo‘l-iqlim mintaqasi va to‘shama turiga qarab grunt zichlanish koeffitsientining eng kichik qiymati (oraliq berilgan bo‘lsa, pastki chegara talab hisoblanadi)","Asfaltbeton qoplama: K = kernlarning o‘rtacha zichligi / qayta shakllantirilgan namuna zichligi; K ≥ 0,98 — to‘lov koeffitsienti 1,0; 0,97–0,98 → 0,95; 0,96–0,97 → 0,90; 0,95–0,96 → 0,85; 0,95 va undan past — uchastka qabul qilinmaydi (Milliy qurilish spetsifikatsiyasi)","Zarra zichligi ρs odatda 2,65–2,75 g/sm³ (namunaviy); ρd,max va ρd — laboratoriya va dala o‘lchovlaridan olinadi."],
  src:[["SHNQ 2.05.02-23: 233-band, 36-jadval (zichlanish koeffitsienti)","https://lex.uz/docs/-7205692"],["Yo‘l va ko‘priklarni qurish, qayta qurish hamda ta’mirlash ishlari uchun Milliy qurilish spetsifikatsiyasi (2026): asfalt zichligi va to‘lov koeffitsientlari","https://avtoyulnorma.uz/uz"]],
  hud(c,p){return["K = "+fm(c.K,3),c.r?"talab ≥ "+fm(c.req,2):"talab yo‘q"]},
- cam:[.35,1.15,31],
- build(g,p,c){const asp=p.mat==="a",W=16,D=7,H=4.5,solid=Math.min(.97,Math.max(.4,1-c.n));
+ cam:[.45,1.0,40],
+ build(g,p,c){const asp=p.mat==="a",W=26,D=10,H=3,solid=Math.min(.97,Math.max(.4,1-c.n));
   const pal=asp?["#5a5d63","#6e7178","#4a4c52","#80838a","#3f4147"]:["#9c7a52","#b08d63","#7e5f3e","#c2a07a","#6b4e31","#a38868","#8d6c47"];
   const cv=document.createElement("canvas");cv.width=512;cv.height=160;const x=cv.getContext("2d");const rnd=RNG(11);
   const m=document.createElement("canvas");m.width=128;m.height=40;const mx=m.getContext("2d");
@@ -558,11 +558,14 @@ comp:{
   const f=document.createElement("canvas");f.width=512;f.height=160;const fx=f.getContext("2d");fx.fillStyle=asp?"#0c0c0e":"#1a1109";fx.fillRect(0,0,512,160);fx.drawImage(cv,0,0);
   const tx=new T.CanvasTexture(f);tx.encoding=T.sRGBEncoding;
   const face=new T.Mesh(new T.PlaneGeometry(W,H),new T.MeshStandardMaterial({map:tx,roughness:1}));face.position.set(0,H/2,D/2+.01);g.add(face);
-  box(g,W,H,D,asp?0x3a3c42:0x8d6c47,0,H/2,0,{map:TM(asp?'asph':'soil',3,1,6)});
-  const topc=asp?0x2b2d31:0x9c7a52;box(g,W+.2,.12,D+.2,topc,0,H+.06,0,{map:TM(asp?'asph':'soil',4,2,7)});
-  ensureK3();const rl=K3.v.roller(asp?'stc':'pn');rl.scale.setScalar(.55);rl.position.set(c.ok?-2:3,H+.12,-.5);g.add(rl);
-  setLbl([["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarralar",new T.Vector3(-W/2+1.5,H-.4,D/2),"L"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(W/2-1.5,.6,D/2),"R"],["K = "+fm(c.K,3)+(c.r?" (talab ≥ "+fm(c.req,2)+")":"")+"|Zichlanish",new T.Vector3(0,H+3.5,0),"B"]]);
-  O.t.set(0,H/2,0)}
+  const sd=[0x8d6c47,0x8d6c47,0x8d6c47,0x8d6c47,0x8d6c47,0x8d6c47];
+  const bt=new T.Mesh(new T.BoxGeometry(W,H,D),[0,1,2,3,4,5].map(k=>new T.MeshStandardMaterial({color:asp?0x3a3c42:0x8d6c47,map:TM(asp?'asph':'soil',3,1,6),roughness:1})));bt.position.set(0,H/2,0);g.add(bt);
+  const topm=new T.Mesh(new T.PlaneGeometry(W,D),new T.MeshStandardMaterial({color:asp?0x6a6c72:0xb89a74,map:TM(asp?'asph':'soil',5,2,7),roughness:.95}));topm.rotation.x=-Math.PI/2;topm.position.set(0,H+.01,0);g.add(topm);
+  const LB=layerBlock(g,W,D,[{h:2.4,kind:"base",seed:6},{h:3.2,kind:"stone",seed:9},{h:4,kind:"soil",seed:12}],{ppm:26,noTop:true});edges(g,LB.m);
+  const fo=new T.Mesh(new T.BoxGeometry(W+3,3,D+10),new T.MeshStandardMaterial({color:0x2e6125,roughness:1}));fo.visible=false;
+  ensureK3();const rl=K3.v.roller('tan');rl.scale.setScalar(.8);rl.position.set(c.ok?-4:5,H,0);g.add(rl);let dir=1,x0=rl.position.x;ANIMS.push(dt=>{x0+=dir*2.2*dt;if(x0>W/2-5)dir=-1;if(x0<-W/2+5)dir=1;rl.position.x=x0;rl.rotation.y=dir>0?0:Math.PI});
+  setLbl([["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarralar",new T.Vector3(-W/2+1.5,H-.4,D/2),"L"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(W/2-1.5,H*.5,D/2),"R"],["K = "+fm(c.K,3)+(c.r?" (talab ≥ "+fm(c.req,2)+")":"")+"|Zichlanish",new T.Vector3(0,H+4.5,0),"B"]]);
+  O.t.set(0,-1.5,0)}
 },
 cbr:{
  name:"CBR sinovi",
