@@ -825,6 +825,68 @@ sgt:{
   setLbl([["Haydovchi|Haydovchi",A,"B"],["Qarshi to‘siq|Maqsad",B,"Y"],["Ko‘rinish chizig‘i "+fm(c.Sav,0)+" m|"+fm(c.Sav,0)+" m",new T.Vector3(0,.4,R*Math.cos(th)),c.ok?"G":"R"],["To‘siq (ichki tomon)|To‘siq",new T.Vector3(0,1.2,R-p.M*.12),"S"]]);O.t.set(0,0,R)}
 },
 
+flow:{
+ name:"Transport oqimi",
+ title:"Transport oqimi: tezlik, zichlik va o‘tkazish qobiliyati",
+ desc:"Greenshields modeli: zichlik oshgan sari tezlik chiziqli kamayadi. Oqim q = k·v zichlikning yarmida (k_j/2) eng katta qiymatga yetadi — bu yo‘l polosasining o‘tkazish qobiliyati.",
+ def:{vf:90,kj:120,k:30},
+ ctl:[["vf","Erkin oqim tezligi v_f","km/soat",40,130,5,0],["kj","To‘liq tiqilinch zichligi k_j","avt/km",80,200,5,0],["k","Joriy zichlik k","avt/km",1,200,1,0]],
+ calc(p){const k=Math.min(p.k,p.kj),v=p.vf*(1-k/p.kj),q=k*v,qm=p.vf*p.kj/4;return{k,v,q,qm,km:p.kj/2,vm:p.vf/2,over:k>p.kj/2}},
+ rows(c,p){return[["Tezlik v",fm(c.v,0)+" km/soat"],["Oqim q = k·v",fm(c.q,0)+" avt/soat"],["O‘tkazish qobiliyati q_max",fm(c.qm,0)+" avt/soat"],["Kritik zichlik k_j/2",fm(c.km,0)+" avt/km"],["Yuklanish q/q_max",fm(c.q/c.qm*100,0)+" %",c.over?"r":"g"]]},
+ msg(c,p){return c.over?["r","Zichlik kritikdan yuqori ("+fm(c.km,0)+"): oqim barqaror emas, tiqilinch holati."]:["g","Erkin oqim: yuklanish "+fm(c.q/c.qm*100,0)+" %."]},
+ chart(x,w,h,c,p){const L=44,B=h-24,T0=12,X=k=>L+(w-L-10)*k/p.kj,Y=q=>B-(B-T0)*q/(c.qm*1.1);x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let k=0;k<=p.kj;k+=2){const q=k*p.vf*(1-k/p.kj);k?x.lineTo(X(k),Y(q)):x.moveTo(X(k),Y(q))}x.stroke();x.setLineDash([5,4]);x.strokeStyle="#ffb020";x.beginPath();x.moveTo(X(c.km),T0);x.lineTo(X(c.km),B);x.stroke();x.setLineDash([]);x.fillStyle=c.over?"#ff5a5a":"#fff";x.beginPath();x.arc(X(c.k),Y(c.q),5,0,7);x.fill();x.fillStyle="#9fb0cc";x.font="11px system-ui";x.textAlign="center";x.fillText("zichlik k, avt/km",(L+w)/2,B+15);x.textAlign="left";x.fillText("q",L+4,T0+10)},
+ fm:["v = v_f·(1 − k/k_j) — tezlik va zichlik chiziqli bog‘langan (Greenshields)","q = k·v = v_f·k·(1 − k/k_j) — oqim","Maksimal oqim (qobiliyat): q_max = v_f·k_j/4, k = k_j/2 va v = v_f/2 da","Haqiqiy yo‘llarda egri chiziq shakli farq qilishi mumkin; v_f va k_j ni kuzatuv ma’lumotidan oling"],
+ src:[["Greenshields modeli — tezlik-zichlik-oqim bog‘liqligi (Idaho)","https://www.webpages.uidaho.edu/niatt_labmanual/Chapters/trafficflowtheory/theoryandconcepts/GreenshieldsModel.htm"],["Fundamental diagram (TU Delft)","https://ocw.tudelft.nl/wp-content/uploads/Chapter-4.-Fundamental-diagrams.pdf"]],
+ hud(c,p){return["v = "+fm(c.v,0),"q = "+fm(c.q,0)]},
+ cam:[.4,1.1,70],
+ build(g,p,c){ensureK3();const Ln=40;box(g,Ln+6,.2,8,0x44474d,0,-.1,0);[-1,1].forEach(z=>box(g,Ln+6,.03,.12,0xffffff,0,.02,z*3.8));box(g,Ln+6,.02,.1,0xffffff,0,.02,0);
+  const n=Math.max(1,Math.min(26,Math.round(c.k*.1*2)));const col=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a","#e0a020","#555"];const r=RNG(9);
+  for(let i=0;i<n;i++){const x=-Ln/2+(i+.5)*(Ln/n),z=(i%2?1.8:-1.8);vehicle(g,"car",col[i%6],x,0,z,0,1.0)}
+  setLbl([["Zichlik "+fm(c.k,0)+" avt/km (≈"+Math.round(c.k*.1*2)+" avt / 20 m×2 polosa)|k "+fm(c.k,0),new T.Vector3(0,2.5,0),c.over?"R":"G"],["Tezlik "+fm(c.v,0)+" km/soat|"+fm(c.v,0)+" km/s",new T.Vector3(Ln/2-4,2,0),"Y"]]);O.t.set(0,0,0)}
+},
+sig:{
+ name:"Svetofor (Webster)",
+ title:"Svetofor sikli va kechikish (Webster usuli)",
+ desc:"Ikki fazali svetofor uchun optimal sikl C₀ = (1,5·L + 5)/(1 − Y), bu yerda L — yo‘qotilgan vaqt, Y — kritik oqim nisbatlari yig‘indisi. Yashil vaqt nisbatlarga ko‘ra bo‘linadi, o‘rtacha kechikish hisoblanadi.",
+ def:{q1:600,q2:450,s:1800,l:5,t:0},
+ ctl:[["q1","Oqim, 1-faza (kritik yo‘nalish)","avt/soat",100,1500,10,0],["q2","Oqim, 2-faza (kritik yo‘nalish)","avt/soat",100,1500,10,0],["s","To‘yinish oqimi (polosa)","avt/soat",1200,2200,50,0],["l","Har fazada yo‘qotilgan vaqt","s",2,10,.5,1],["t","Siklda vaqt","%",0,100,1,0]],
+ calc(p){const y1=p.q1/p.s,y2=p.q2/p.s,Y=y1+y2,L=2*p.l,ok=Y<.95,C0=ok?(1.5*L+5)/(1-Y):120,C=Math.min(120,Math.max(30,C0)),G=C-L,g1=G*y1/Y,g2=G*y2/Y,d=(g,y)=>{const X=y*C/g;return .5*C*Math.pow(1-g/C,2)/(1-Math.min(1,X)*g/C)},d1=d(g1,y1),d2=d(g2,y2),dav=(p.q1*d1+p.q2*d2)/(p.q1+p.q2);const dc=Cc=>{const Gc=Cc-L;if(Gc<=0)return NaN;const a=Gc*y1/Y,b=Gc*y2/Y,f=(g,y)=>{const X=y*Cc/g;return .5*Cc*Math.pow(1-g/Cc,2)/(1-Math.min(.99,X)*g/Cc)};return(p.q1*f(a,y1)+p.q2*f(b,y2))/(p.q1+p.q2)};return{y1,y2,Y,L,ok,C0,C,g1,g2,dav,dc}},
+ rows(c,p){return[["Oqim nisbatlari y₁ + y₂ = Y",fm(c.y1,2)+" + "+fm(c.y2,2)+" = "+fm(c.Y,2),c.ok?"g":"r"],["Optimal sikl C₀ (Webster)",c.ok?fm(c.C0,0)+" s":"hisoblanmaydi"],["Yashil: 1-faza / 2-faza",fm(c.g1,0)+" s / "+fm(c.g2,0)+" s"],["O‘rtacha kechikish (bir tekis tashkil)",fm(c.dav,0)+" s/avt"]]},
+ msg(c,p){return c.ok?["g","Optimal sikl "+fm(c.C0,0)+" s; yashil "+fm(c.g1,0)+"/"+fm(c.g2,0)+" s, kechikish ≈ "+fm(c.dav,0)+" s."]:["r","Y = "+fm(c.Y,2)+" ≥ 0,95: chorraha to‘yingan, Webster formulasi ishlamaydi — qo‘shimcha polosa yoki fazalarni qayta ko‘rib chiqing."]},
+ chart(x,w,h,c,p){const L=40,B=h-24,T0=12,Cmin=Math.max(c.L+8,20),Cmax=120,X=C=>L+(w-L-10)*(C-Cmin)/(Cmax-Cmin);let mx=0;const pts=[];for(let C=Cmin;C<=Cmax;C+=2){const d=c.dc(C);if(isFinite(d)&&d<150){pts.push([C,d]);mx=Math.max(mx,d)}}mx=Math.min(mx,120)||60;const Y=d=>B-(B-T0)*Math.min(d,mx)/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();pts.forEach((q,i)=>i?x.lineTo(X(q[0]),Y(q[1])):x.moveTo(X(q[0]),Y(q[1])));x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(c.C),Y(c.dav),4,0,7);x.fill();x.fillStyle="#9fb0cc";x.font="11px system-ui";x.textAlign="center";[40,60,80,100,120].forEach(C=>x.fillText(C,X(C),B+14))},
+ fm:["C₀ = (1,5·L + 5) / (1 − Y) — Webster formulasi; L — siklda yo‘qotilgan vaqt yig‘indisi, Y = Σ(q/s) kritik oqim nisbatlari","Yashil vaqtlar: g_i = (C − L)·y_i / Y","Bir tekis kechikish: d = 0,5·C·(1 − g/C)² / [1 − min(1,X)·g/C], X = y·C/g","Formula Y 1 ga yaqinlashganda noaniq; natijani amaldagi texnik ko‘rsatma bilan solishtiring","Sikl 30–120 s oralig‘ida cheklangan (amaliy ehtiyot chegarasi)"],
+ src:[["Webster tenglamasi — optimal sikl uzunligi (Idaho laboratoriya qo‘llanmasi)","https://www.webpages.uidaho.edu/niatt_labmanual/Chapters/signaltimingdesign/theoryandconcepts/CycleLengthDetermination.htm"],["Bir tekis kechikish formulasi (Wikibooks, Traffic Signals)","https://en.wikibooks.org/wiki/Fundamentals_of_Transportation/Traffic_Signals"]],
+ hud(c,p){return["C₀ = "+(c.ok?fm(c.C0,0):"—")+" s","kech. "+fm(c.dav,0)+" s"]},
+ cam:[.6,1.15,70],
+ build(g,p,c){ensureK3();const W=40;box(g,W,.2,8,0x44474d,0,-.1,0);box(g,8,.2,W,0x44474d,0,-.1,0);box(g,8.02,.22,8.02,0x4b4e54,0,-.09,0);
+  const cyc=c.C,ph=p.t/100*cyc,inP1=ph<c.g1,inP2=ph>=c.g1+p.l&&ph<c.g1+p.l+c.g2;
+  const lamp=(x,z,on)=>{const m=new T.Mesh(new T.CylinderGeometry(.2,.2,3,10),new T.MeshStandardMaterial({color:0x222}));m.position.set(x,1.5,z);g.add(m);const l=new T.Mesh(new T.SphereGeometry(.45,14,10),new T.MeshBasicMaterial({color:on?0x2fd39a:0xd42a2a}));l.position.set(x,3.2,z);g.add(l)};
+  lamp(-5,-5,inP1);lamp(5,5,inP1);lamp(5,-5,inP2);lamp(-5,5,inP2);
+  const n1=Math.max(1,Math.round(p.q1/300)),n2=Math.max(1,Math.round(p.q2/300));const col=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a"];
+  for(let i=0;i<n1;i++)vehicle(g,"car",col[i%4],-7-i*4.2,0,1.8,0,1);
+  for(let i=0;i<n2;i++)vehicle(g,"car",col[(i+1)%4],-1.8,0,-7-i*4.2,Math.PI/2,1);
+  setLbl([["1-faza: "+(inP1?"yashil":"qizil")+"|1-faza",new T.Vector3(-5,4.2,-5),inP1?"G":"R"],["2-faza: "+(inP2?"yashil":"qizil")+"|2-faza",new T.Vector3(5,4.2,-5),inP2?"G":"R"],["Sikl "+fm(cyc,0)+" s|"+fm(cyc,0)+" s",new T.Vector3(0,5.5,0),"Y"]]);O.t.set(0,0,0)}
+},
+axl:{
+ name:"O‘q yuklari (ESAL)",
+ title:"O‘q yuklari va yo‘l qoplamasiga shikast (to‘rtinchi daraja qoidasi)",
+ desc:"Yo‘l qoplamasiga zarar o‘q yukining taxminan 4-darajasiga proporsional. Barcha o‘qlar 80 kN (18 kip) standart o‘qqa keltiriladi: ESAL = Σ n·(W/80)^m. Og‘ir yuk kam sonda bo‘lsa ham qoplamani tez buzadi.",
+ def:{w1:60,n1:2000,w2:100,n2:300,w3:130,n3:50,m:4,y:15},
+ ctl:[["w1","1-guruh o‘q yuki","kN",20,200,5,0],["n1","1-guruh o‘tishlari (sutkada)","o‘tish",0,10000,50,0],["w2","2-guruh o‘q yuki","kN",20,200,5,0],["n2","2-guruh o‘tishlari (sutkada)","o‘tish",0,10000,10,0],["w3","3-guruh o‘q yuki","kN",20,200,5,0],["n3","3-guruh o‘tishlari (sutkada)","o‘tish",0,10000,10,0],["m","Daraja m (odatda 4; baxslashadi)","",3,5,.1,1],["y","Hisobiy muddat","yil",1,30,1,0]],
+ calc(p){const f=w=>Math.pow(w/80,p.m),e=[p.n1*f(p.w1),p.n2*f(p.w2),p.n3*f(p.w3)],d=e[0]+e[1]+e[2],tot=d*365*p.y;return{f:[f(p.w1),f(p.w2),f(p.w3)],e,d,tot,share:e.map(v=>d>0?v/d*100:0)}},
+ rows(c,p){return[["Ekvivalent koeffitsientlar (80 kN ga)",c.f.map(v=>fm(v,2)).join(" / ")],["Sutkada ESAL",fm(c.d,0)],["Hisobiy muddatda ESAL",fm(c.tot/1e6,2)+" mln"],["Eng ko‘p shikast beruvchi guruh",["1","2","3"][c.share.indexOf(Math.max(...c.share))]+" ("+fm(Math.max(...c.share),0)+" %)"]]},
+ msg(c,p){const t=c.share[2];return["g","Eng og‘ir guruh jami shikastning "+fm(Math.max(...c.share),0)+" % ini beradi; 130 kN o‘q 80 kN o‘qdan "+fm(Math.pow(130/80,p.m),1)+" marta ko‘p zarar beradi."]},
+ chart(x,w,h,c,p){const L=40,B=h-24,T0=14,mx=Math.max(...c.e,1)*1.15,bw=(w-L-20)/3-14;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();c.e.forEach((e,i)=>{const X=L+12+i*(bw+14),y=B-(B-T0)*e/mx;x.fillStyle=["#2fd39a","#ffb020","#ff5a5a"][i];x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(e,0),X+bw/2,y-5);x.fillText([p.w1,p.w2,p.w3][i]+" kN",X+bw/2,B+15)})},
+ fm:["Ekvivalent koeffitsient: f = (W / 80)^m, W — o‘q yuki, kN; m ≈ 4 (AASHO yo‘l sinovi bo‘yicha taxminiy qoida)","ESAL = Σ n_i · f_i — bir sutkadagi ekvivalent standart o‘qlar soni","Hisobiy muddatda: ESAL · 365 · yillar (o‘sish koeffitsienti kiritilmagan)","To‘rtinchi daraja qoidasining aniqligi tortishuvli: qoplama qalinligi, iqlim va o‘q turi ta’sir qiladi; ba’zi tadqiqotlar uchinchi darajaga yaqinroq natija beradi","Aniq ekvivalent koeffitsientlar uchun amaldagi yo‘l kiyimi hisob usulidan foydalaning"],
+ src:[["Fourth power law (to‘rtinchi daraja qoidasi)","https://en.wikipedia.org/wiki/Fourth_power_law"],["FHWA — Load equivalence factors (ESAL tushunchasi)","https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf"]],
+ hud(c,p){return["ESAL/sutka "+fm(c.d,0),fm(c.tot/1e6,1)+" mln"]},
+ cam:[.5,1.1,50],
+ build(g,p,c){ensureK3();const mx=Math.max(...c.e,1);box(g,30,.3,10,0x44474d,0,-.15,0);
+  const cols=[0x2fd39a,0xffb020,0xd42a2a],ws=[p.w1,p.w2,p.w3],L=[];
+  for(let i=0;i<3;i++){const h=Math.max(.2,c.e[i]/mx*11),x=-9+i*9;box(g,4,h,4,cols[i],x,h/2,0);const tr=K3.v.truck("#c8161a",{bed:"#8a9099"});tr.scale.setScalar(.38);tr.rotation.y=Math.PI/2;tr.position.set(x,h+.1,0);g.add(tr);L.push([ws[i]+" kN: "+fm(c.share[i],0)+" %|"+ws[i]+" kN",new T.Vector3(x,h+3,0),["G","Y","R"][i]])}
+  setLbl(L);O.t.set(0,5,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -988,7 +1050,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap","stp","aqu","sgt"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap","stp","aqu","sgt"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap","stp","aqu","sgt","flow","sig","axl"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap","stp","aqu","sgt","flow","sig","axl"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
