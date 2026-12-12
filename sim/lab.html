@@ -784,15 +784,17 @@ crk:{
  src:[["Charchash yorilishi (fatigue cracking) va Miner qoidasi","https://en.wikipedia.org/wiki/Fatigue_cracking"],["SHNQ 2.05.02-23 «Avtomobil yo‘llari»","https://lex.uz/docs/-7205692"]],
  hud(c,p){return["D = "+fm(c.D,2),"N_f "+fm(c.Nf/1e6,1)+" mln"]},
  cam:[.6,1.0,52],
- build(g,p,c){const W=16,Ln=16,cv=document.createElement("canvas");cv.width=cv.height=512;const x=cv.getContext("2d"),r=RNG(7);x.fillStyle="#555a60";x.fillRect(0,0,512,512);for(let i=0;i<6000;i++){const v=70+Math.floor(r()*60);x.fillStyle="rgb("+v+","+v+","+(v+4)+")";x.fillRect(r()*512,r()*512,2,2)}
-  const dm=Math.min(1,c.D*p.d*.8),nc=Math.floor(dm*120);x.strokeStyle="rgba(8,8,8,.9)";x.lineCap="round";
-  for(let i=0;i<nc;i++){let X=r()*512,Y=r()*512;x.lineWidth=1+r()*1.5;x.beginPath();x.moveTo(X,Y);const n=2+Math.floor(r()*4);for(let j=0;j<n;j++){X+=(r()-.5)*70;Y+=(r()-.5)*70;x.lineTo(X,Y)}x.stroke()}
-  for(let i=0;i<nc*.5;i++){const X=r()*512,Y=r()*512,s=14+r()*22;x.lineWidth=1;x.strokeRect(X,Y,s,s*(.6+r()*.8))}
+ build(g,p,c){const W=22,Ln=16,pp=24,cv=document.createElement("canvas");cv.width=W*pp;cv.height=Ln*pp;const x=cv.getContext("2d"),r=RNG(7);paintLayer(x,"asph",0,0,cv.width,cv.height,5);
+  x.fillStyle="#f0c81a";[-.3,.3].forEach(o=>x.fillRect(cv.width/2+o*pp-3,0,6,cv.height));x.fillStyle="#f2f2f2";[-1,1].forEach(sd=>x.fillRect(cv.width/2+sd*W*.44*pp-3,0,6,cv.height));
+  const dm=Math.min(1,c.D*p.d*.8),nc=Math.floor(dm*150);x.strokeStyle="rgba(6,6,6,.95)";x.lineCap="round";
+  const wp=[-W*.2,W*.2];
+  for(let i=0;i<nc;i++){const cx0=cv.width/2+wp[i%2]*pp+(r()-.5)*3.6*pp;let X=cx0,Y=r()*cv.height;x.lineWidth=1.2+r()*1.8;x.beginPath();x.moveTo(X,Y);const n=2+Math.floor(r()*4);for(let j=0;j<n;j++){X+=(r()-.5)*60;Y+=(r()-.5)*60;x.lineTo(X,Y)}x.stroke()}
+  for(let i=0;i<nc*.6;i++){const X=cv.width/2+wp[i%2]*pp+(r()-.5)*3*pp,Y=r()*cv.height,s=12+r()*20;x.lineWidth=1.2;x.strokeRect(X,Y,s,s*(.6+r()*.8))}
   const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;tx.anisotropy=4;
-  const top=new T.Mesh(new T.BoxGeometry(W,1.2,Ln),[null,null,null,null,null,null].map((_,i)=>i===2?new T.MeshStandardMaterial({map:tx,roughness:.95,envMapIntensity:.2}):new T.MeshStandardMaterial({color:0x3a3d42,roughness:1})));top.position.y=-.6;g.add(top);
-  const bs=new T.Mesh(new T.BoxGeometry(W,2.4,Ln),new T.MeshStandardMaterial({color:0x8a8478,map:TM("base",3,1,5),roughness:1,envMapIntensity:.2}));bs.position.y=-2.4;g.add(bs);
-  const ar=new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,5,0),3.6,0xc8161a,1,.8);g.add(ar);
-  setLbl([["Asfalt qatlami|Asfalt",new T.Vector3(-W/2,-.6,Ln/2),"L"],["Asos|Asos",new T.Vector3(-W/2,-2.4,Ln/2),"L"],["D = "+fm(c.D,2)+"|D "+fm(c.D,2),new T.Vector3(0,1.2,0),dm>.5?"R":"G"],["Takroriy yuk|Yuk",new T.Vector3(0,5.2,0),"Y"]]);O.t.set(0,-1,0)}
+  const B=layerBlock(g,W,Ln,[{h:2,kind:"asph",seed:3},{h:2.2,kind:"base",seed:6},{h:2.8,kind:"stone",seed:9},{h:4,kind:"soil",seed:12}],{ppm:26,noTop:true});edges(g,B.m);
+  const tp=new T.Mesh(new T.PlaneGeometry(W,Ln),new T.MeshStandardMaterial({map:tx,roughness:.95,envMapIntensity:.2}));tp.rotation.x=-Math.PI/2;tp.position.y=.01;g.add(tp);
+  const ar=new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(W*.2,6,0),4,0xc8161a,1.1,.9);g.add(ar);
+  setLbl([["Asfalt qatlami|Asfalt",new T.Vector3(-W/2,-1,Ln/2),"L"],["Asos|Asos",new T.Vector3(-W/2,-3.1,Ln/2),"L"],["Shag‘al|Shag‘al",new T.Vector3(-W/2,-5.6,Ln/2),"L"],["Grunt|Grunt",new T.Vector3(-W/2,-9,Ln/2),"L"],["D = "+fm(c.D,2)+"|D "+fm(c.D,2),new T.Vector3(W*.2,.1,0),dm>.5?"R":"G"],["Takroriy yuk|Yuk",new T.Vector3(W*.2,6.2,0),"Y"]]);O.t.set(0,-3,0)}
 },
 rap:{
  name:"RAP (qayta ishlatish)",
