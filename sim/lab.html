@@ -172,7 +172,9 @@ function fieldCanvas(p,c){const Nx=256,Hm=(p.h1+p.h2+p.h3)*VS+SUBH,Ny=Math.max(4
    if(val<.03){im.data[o+3]=0;continue}const rgb=hsl((1-val)*.66,.95,.5);im.data[o]=rgb[0];im.data[o+1]=rgb[1];im.data[o+2]=rgb[2];im.data[o+3]=Math.min(1,val*5)*215}}
  x.putImageData(im,0,0);return cv2}
 function arrow(g,x,z,len,r,col){const m=new T.MeshStandardMaterial({color:col,emissive:0xff4a00,emissiveIntensity:.55,roughness:.4}),sh=new T.Mesh(new T.CylinderGeometry(r,r,len*.62,14),m),hd=new T.Mesh(new T.ConeGeometry(r*2.1,len*.38,16),m);sh.position.set(x,.15+len*.38+len*.31,z);hd.rotation.x=Math.PI;hd.position.set(x,.15+len*.19,z);g.add(sh,hd)}
-function ensureVeh(){if(VEH)return;K3=Kit3D(T,scene,rd,{seed:5,domeR:400});K3.dome.visible=false;scene.background=null;ENV=scene.environment;VEH=new T.Group();const tr=K3.v.truck("#c8161a",{bed:"#7d848e"}),car=K3.v.car("#b9bec6");tr.rotation.y=-Math.PI/2;tr.position.set(XT,0,ZF-3);car.rotation.y=-Math.PI/2;car.position.set(XC,0,ZF-1.32);VEH.add(tr,car);VEH.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}})}
+function ensureK3(){if(K3)return;K3=Kit3D(T,scene,rd,{seed:5,domeR:400});K3.dome.visible=false;scene.background=null;ENV=scene.environment}
+function vehicle(g,kind,col,x,y,z,rot,sc){ensureK3();const v=kind==="truck"?K3.v.truck(col,{bed:"#8a9099"}):K3.v.car(col);v.scale.setScalar(sc||1);v.rotation.y=rot||0;v.position.set(x,y,z);g.add(v);return v}
+function ensureVeh(){if(VEH)return;ensureK3();VEH=new T.Group();const tr=K3.v.truck("#c8161a",{bed:"#7d848e"}),car=K3.v.car("#b9bec6");tr.rotation.y=-Math.PI/2;tr.position.set(XT,0,ZF-3);car.rotation.y=-Math.PI/2;car.position.set(XC,0,ZF-1.32);VEH.add(tr,car);VEH.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}})}
 function loadScene(g,p,c){ensureVeh();const Hm=(p.h1+p.h2+p.h3)*VS+SUBH,fc=document.createElement("canvas"),lc=layersCanvas(p);fc.width=lc.width;fc.height=lc.height;const fx=fc.getContext("2d");fx.drawImage(lc,0,0);fx.imageSmoothingEnabled=true;fx.imageSmoothingQuality="high";fx.drawImage(fieldCanvas(p,c),0,0,fc.width,fc.height);
  const ms=(t,o)=>new T.MeshStandardMaterial(Object.assign({map:t,roughness:.95,metalness:0},o||{}));if(!SIDEM){const tx=mkTex(lc);tx.keep=1;SIDEM=ms(tx);SIDEM.userData.keep=1}const side=SIDEM;
  const blk=new T.Mesh(new T.BoxGeometry(BW,Hm,BD),[side,side,ms(topTex()),side,ms(mkTex(fc)),side]);blk.position.y=-Hm/2;blk.receiveShadow=true;g.add(blk);
@@ -374,7 +376,7 @@ bridge:{
   [-1,1].forEach(q=>{box(g,2.2,5,5.6,0x8a8f98,q*(L/2+1.1),-3.3,0).material.map=TM("stone",1,1,6)});
   const ym=ys[N/2];
   /* og'ir yuk mashinasi */
-  const tr=box(g,2.6,.5,2.2,0x23262b,0,ym+.8,0);box(g,5.6,1.7,2.3,0xe9edf2,.4,ym+1.9,0);box(g,2,1.6,2.2,0xc8161a,-3.2,ym+1.7,0);[[-3.2],[0],[1.8],[3.2]].forEach(a=>[-1,1].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.42,.42,.35,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.x=Math.PI/2;w.position.set(a[0],ym+.7,q*1.1);g.add(w)}));
+  vehicle(g,"truck","#c8161a",0,ym+.55,0,0,Math.min(1,L*.6/9.5));
   setLbl([["Ko‘prik to‘sini|To‘sin",new T.Vector3(-L/2+3,.6,2.8),"L"],["Og‘ir yuk|Yuk",new T.Vector3(0,ym+3.8,0),"B"],["Egilish "+fm(c.d*1000,1)+" mm"+(ex>1.5?" (×"+fm(ex,0)+")":"")+"|"+fm(c.d*1000,1)+" mm",new T.Vector3(0,ym-1.6,2.8),"R",-.5,0],["Tayanch|Tayanch",new T.Vector3(-L/2-1.1,-6.2,2.8),"L"]]);
   O.t.set(0,-1.5,0)}
 },
@@ -448,8 +450,8 @@ cap:{
   const Mx=(x)=>{let M=0;[c.bs,c.bs+p.a,c.bs+2*p.a].filter(q=>q>=0&&q<=L).forEach(xj=>{M+=P*(xj<=x?xj*(L-x)/L:x*(L-xj)/L)});return M};
   const Mm=Math.max(1,c.best);
   for(let i=0;i<N;i++){const x=(i+.5)*dx,f=Math.min(1,hs*Mx(x)/Mm),h=Math.max(.05,4*Mx(x)/Mm),col=new T.Color().setHSL(.34*(1-f),.8,.5);box(g,dx*.92,h,4.2,col.getHex(),-L/2+x,-.55-h/2,0)}
-  [c.bs,c.bs+p.a,c.bs+2*p.a].forEach(xj=>{if(xj<0||xj>L)return;const X=-L/2+xj;box(g,1,1,2.2,0x2b2d31,X,1.6,0);g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(X,5.2,0),3.2,0xc8161a,.9,.7))});
-  const x0=-L/2+Math.max(0,c.bs),x1=-L/2+Math.min(L,c.bs+2*p.a);box(g,Math.max(1,x1-x0)+1.4,.9,2.4,0xc8161a,(x0+x1)/2,2.5,0);
+  [c.bs,c.bs+p.a,c.bs+2*p.a].forEach(xj=>{if(xj<0||xj>L)return;const X=-L/2+xj;g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(X,5.2,0),3.2,0xc8161a,.9,.7))});
+  const x0=-L/2+Math.max(0,c.bs),x1=-L/2+Math.min(L,c.bs+2*p.a);vehicle(g,"truck","#c8161a",(x0+x1)/2,.55,0,0,Math.min(1,L*.5/9.5));
   setLbl([["Ko‘prik to‘sini|To‘sin",new T.Vector3(-L/2+3,.6,2.6),"L"],["Avtomobil "+fm(p.m,0)+" t|"+fm(p.m,0)+" t",new T.Vector3((x0+x1)/2,5.8,0),"B"],["Moment diagrammasi|Moment",new T.Vector3(0,-5.2,2.2),"B"],["Zo‘riqish "+fm(c.k*100,0)+" %|"+fm(c.k*100,0)+" %",new T.Vector3(L/2-3,-2.4,2.2),"R",-.5,0]]);
   O.t.set(0,-1.5,0)}
 },
@@ -466,14 +468,14 @@ fric:{
  fm:["Reaksiya masofasi: S₁ = v · t  (v — m/s, t — reaksiya vaqti)","Tormozlanish masofasi: S₂ = v² / (2 · g · (φ ± i))  (i — nishab; ko‘tarilishda +, tushishda −)","To‘xtash masofasi: S = S₁ + S₂","SHNQ 2.05.02-23, 54-band: nam toza qoplamada 60 km/soat tezlikda φ ≥ 0,45 (quruq 0,6); 383-band, 58-jadval: yengil sharoit 0,45, qiyinlashgan 0,50, xavfli 0,60 (I–III toifa yo‘llar)","To‘liq blokirovka bilan tormozlash taxmin qilingan; haqiqiy avtomobilda ABS, shina va yuk ta’sir qiladi."],
  src:[["SHNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»: 54-band, 383-band, 58-jadval","https://lex.uz/docs/-7205692"]],
  hud(c,p){return["φ = "+fm(p.phi,2),"S = "+fm(c.tot,0)+" m"]},
- cam:[.5,1.05,46],
+ cam:[.5,1.05,60],
  build(g,p,c){const tm=Math.max(40,c.tot,c.totq),k=38/tm,x0=-19;
   box(g,42,.3,7,0xffffff,0,-.15,0,{map:TM('asph',9,1.5,5)});[-1,1].forEach(q=>box(g,42,.31,.12,0xeeeeee,0,-.14,q*3.2));
   const seg=(a,b,col,h)=>{const w=Math.max(.05,(b-a)*k);box(g,w,.12,2,col,x0+a*k+w/2,h,0)};
   seg(0,c.Sr,0xffb020,.1);seg(c.Sr,c.Sr+c.Sb,c.ok?0x5cc8ff:0xd9483b,.1);
   const xe=x0+(c.Sr+c.Sq)*k;box(g,.3,3,.3,0x2fd39a,xe,1.5,2.8);box(g,.3,.12,5.6,0x2fd39a,xe,.1,0);
   const xr=x0+c.tot*k;box(g,.3,3,.3,c.ok?0x5cc8ff:0xd9483b,xr,1.5,-2.8);
-  box(g,3.4,1,2,0xc8161a,x0,.8,0);box(g,1.8,.8,1.8,0x7d848e,x0-.2,1.6,0);
+  vehicle(g,"car","#b3201f",x0-2.2,0,0,0,1);{const sk=Math.max(.2,c.Sb*k);[-.75,.75].forEach(q=>box(g,sk,.02,.22,0x0c0c0e,x0+c.Sr*k+sk/2,.01,q))}
   setLbl([["Reaksiya "+fm(c.Sr,1)+" m|"+fm(c.Sr,0)+" m",new T.Vector3(x0+c.Sr*k/2,.4,1.6),"B"],["Tormozlanish "+fm(c.Sb,1)+" m|"+fm(c.Sb,0)+" m",new T.Vector3(x0+(c.Sr+c.Sb/2)*k,.4,-1.6),"B"],["Talab bo‘yicha to‘xtash nuqtasi|Talab",new T.Vector3(xe,3.4,2.8),"B"],["Avtomobil|Avto",new T.Vector3(x0,2.6,0),"L"]]);
   O.t.set(0,0,0)}
 },
@@ -493,14 +495,21 @@ comp:{
  fm:["Zichlanish koeffitsienti: K = ρd / ρd,max  (ρd — dalada, ρd,max — laboratoriyada standart zichlashda)","G‘ovaklik: n = 1 − ρd / ρs","Talab: SHNQ 2.05.02-23, 233-band, 36-jadval — yo‘l poyi elementi, yo‘l-iqlim mintaqasi va to‘shama turiga qarab grunt zichlanish koeffitsientining eng kichik qiymati (oraliq berilgan bo‘lsa, pastki chegara talab hisoblanadi)","Asfaltbeton qoplama: K = kernlarning o‘rtacha zichligi / qayta shakllantirilgan namuna zichligi; K ≥ 0,98 — to‘lov koeffitsienti 1,0; 0,97–0,98 → 0,95; 0,96–0,97 → 0,90; 0,95–0,96 → 0,85; 0,95 va undan past — uchastka qabul qilinmaydi (Milliy qurilish spetsifikatsiyasi)","Zarra zichligi ρs odatda 2,65–2,75 g/sm³ (namunaviy); ρd,max va ρd — laboratoriya va dala o‘lchovlaridan olinadi."],
  src:[["SHNQ 2.05.02-23: 233-band, 36-jadval (zichlanish koeffitsienti)","https://lex.uz/docs/-7205692"],["Yo‘l va ko‘priklarni qurish, qayta qurish hamda ta’mirlash ishlari uchun Milliy qurilish spetsifikatsiyasi (2026): asfalt zichligi va to‘lov koeffitsientlari","https://avtoyulnorma.uz/uz"]],
  hud(c,p){return["K = "+fm(c.K,3),c.r?"talab ≥ "+fm(c.req,2):"talab yo‘q"]},
- cam:[.55,1,34],
- build(g,p,c){const W=6,H=20,sh=Math.min(H,H*p.rf/p.rs),vh=Math.max(.05,H-sh);
-  const a=box(g,W,sh,W,0xffffff,0,sh/2,0,{map:TM('soil',1.5,Math.max(1,sh/4),6)});edges(g,a);
-  const b=box(g,W,vh,W,0x7fd8ff,0,sh+vh/2,0,{transparent:true,opacity:.35});edges(g,b);
-  if(c.r){const ny=Math.min(H,H*c.need/p.rs);box(g,W+3,.25,W+3,0x2fd39a,0,ny,0)}
-  box(g,W+5,.3,W+5,0x2b2d31,0,-.15,0);
-  setLbl([["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarralar",new T.Vector3(-W/2-.3,sh/2,0),"L"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(W/2+.3,sh+vh/2,0),"R"],c.r?["Talab qilingan zichlik chizig‘i|Talab",new T.Vector3(W/2+1.6,Math.min(H,H*c.need/p.rs),0),"R"]:["Talab yo‘q|—",new T.Vector3(0,H+1,0),"B"]]);
-  O.t.set(0,H/2.2,0)}
+ cam:[.35,1.15,31],
+ build(g,p,c){const asp=p.mat==="a",W=16,D=7,H=4.5,solid=Math.min(.97,Math.max(.4,1-c.n));
+  const pal=asp?["#5a5d63","#6e7178","#4a4c52","#80838a","#3f4147"]:["#9c7a52","#b08d63","#7e5f3e","#c2a07a","#6b4e31","#a38868","#8d6c47"];
+  const cv=document.createElement("canvas");cv.width=512;cv.height=160;const x=cv.getContext("2d");const rnd=RNG(11);
+  const m=document.createElement("canvas");m.width=128;m.height=40;const mx=m.getContext("2d");
+  let cnt=0;for(let i=0;i<4000;i++){const r=2+rnd()*rnd()*9,px=rnd()*512,py=rnd()*160;x.fillStyle=pal[Math.floor(rnd()*pal.length)];x.beginPath();x.ellipse(px,py,r,r*(.7+rnd()*.3),rnd()*3,0,7);x.fill();mx.fillStyle="#fff";mx.beginPath();mx.ellipse(px/4,py/4,r/4,r/4*.85,0,0,7);mx.fill();
+   if(i%40===39){const d=mx.getImageData(0,0,128,40).data;let f=0;for(let k=3;k<d.length;k+=4)if(d[k]>128)f++;if(f/(128*40)>=solid)break}}
+  const f=document.createElement("canvas");f.width=512;f.height=160;const fx=f.getContext("2d");fx.fillStyle=asp?"#0c0c0e":"#1a1109";fx.fillRect(0,0,512,160);fx.drawImage(cv,0,0);
+  const tx=new T.CanvasTexture(f);tx.encoding=T.sRGBEncoding;
+  const face=new T.Mesh(new T.PlaneGeometry(W,H),new T.MeshStandardMaterial({map:tx,roughness:1}));face.position.set(0,H/2,D/2+.01);g.add(face);
+  box(g,W,H,D,asp?0x3a3c42:0x8d6c47,0,H/2,0,{map:TM(asp?'asph':'soil',3,1,6)});
+  const topc=asp?0x2b2d31:0x9c7a52;box(g,W+.2,.12,D+.2,topc,0,H+.06,0,{map:TM(asp?'asph':'soil',4,2,7)});
+  ensureK3();const rl=K3.v.roller(asp?'stc':'pn');rl.scale.setScalar(.55);rl.position.set(c.ok?-2:3,H+.12,-.5);g.add(rl);
+  setLbl([["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarralar",new T.Vector3(-W/2+1.5,H-.4,D/2),"L"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(W/2-1.5,.6,D/2),"R"],["K = "+fm(c.K,3)+(c.r?" (talab ≥ "+fm(c.req,2)+")":"")+"|Zichlanish",new T.Vector3(0,H+3.5,0),"B"]]);
+  O.t.set(0,H/2,0)}
 },
 bit:{
  name:"Bitum",
@@ -519,17 +528,24 @@ bit:{
  cam:[.4,1.3,30],
  build(g,p,c){const sc=.25,cupH=10,pen=p.pen/10*sc*2,G=c.G;
   box(g,18,.6,18,0x20242c,0,-.3,0);
-  const cup=new T.Mesh(new T.CylinderGeometry(5,4.6,cupH,48,1,true),new T.MeshStandardMaterial({color:0xcfd5dc,roughness:.3,transparent:true,opacity:.12,side:T.DoubleSide}));cup.position.y=cupH/2;g.add(cup);
-  const bt=new T.Mesh(new T.CylinderGeometry(4.85,4.5,cupH-1,48),new T.MeshStandardMaterial({color:0x2a2018,roughness:.2,metalness:.15,transparent:true,opacity:.62}));bt.position.y=(cupH-1)/2+.3;g.add(bt);
+  const tin=new T.MeshStandardMaterial({color:0xb9c0c8,metalness:.9,roughness:.28,side:T.DoubleSide});
+  const cup=new T.Mesh(new T.CylinderGeometry(5.1,4.7,cupH,48,1,true,Math.PI/2,Math.PI),tin);cup.position.y=cupH/2;g.add(cup);
+  const rim=new T.Mesh(new T.TorusGeometry(5.1,.14,10,48,Math.PI),tin);rim.rotation.x=Math.PI/2;rim.rotation.z=Math.PI/2;rim.position.y=cupH;g.add(rim);
+  const cc=document.createElement("canvas");cc.width=8;cc.height=128;const cx2=cc.getContext("2d");const gr=cx2.createLinearGradient(0,0,0,128);gr.addColorStop(0,"#4a3a2c");gr.addColorStop(.5,"#2a2018");gr.addColorStop(1,"#0e0a07");cx2.fillStyle=gr;cx2.fillRect(0,0,8,128);
+  const cutM=new T.MeshPhysicalMaterial({map:new T.CanvasTexture(cc),roughness:.25,clearcoat:.8,clearcoatRoughness:.15});
+  const cut=new T.Mesh(new T.PlaneGeometry(9.5,cupH-1),cutM);cut.position.set(0,(cupH-1)/2+.3,0);g.add(cut);
+  const bm=new T.MeshPhysicalMaterial({color:0x0b0806,roughness:.1,metalness:0,clearcoat:1,clearcoatRoughness:.05,side:T.DoubleSide});
+  const bt=new T.Mesh(new T.CylinderGeometry(4.95,4.62,cupH-1,48,1,true,Math.PI/2,Math.PI),bm);bt.position.y=(cupH-1)/2+.3;g.add(bt);
+  const surf=new T.Mesh(new T.CircleGeometry(4.95,48,Math.PI/2,Math.PI),bm);surf.rotation.x=-Math.PI/2;surf.position.y=cupH-.7;g.add(surf);
   const topY=cupH-.7;
-  const ring=(d,col)=>{const r=new T.Mesh(new T.TorusGeometry(5.02,.06,8,48),new T.MeshBasicMaterial({color:col}));r.rotation.x=Math.PI/2;r.position.y=topY-d*sc*2;g.add(r)};
+  const ring=(d,col)=>{box(g,9.4,.07,.05,col,0,topY-d*sc*2,.06)};
   ring(G.pmin/10,0x2fd39a);ring(G.pmax/10,0x2fd39a);
   const okp=!c.bad.some(q=>q[0].indexOf("Penetratsiya")===0);
-  const tipY=topY-pen,nl=new T.Mesh(new T.CylinderGeometry(.12,.12,10,12),new T.MeshStandardMaterial({color:0xd5dae2,metalness:.8,roughness:.25}));nl.position.set(0,tipY+5,0);g.add(nl);
-  const tp=new T.Mesh(new T.ConeGeometry(.12,.5,12),new T.MeshStandardMaterial({color:0xd5dae2,metalness:.8}));tp.rotation.x=Math.PI;tp.position.set(0,tipY-.2,0);g.add(tp);
+  const tipY=topY-pen,nl=new T.Mesh(new T.CylinderGeometry(.12,.12,10,12),new T.MeshStandardMaterial({color:0xd5dae2,metalness:.8,roughness:.25}));nl.position.set(0,tipY+5,.12);g.add(nl);[.45,.8].forEach(q=>{const rp=new T.Mesh(new T.TorusGeometry(q,.04,8,32),new T.MeshBasicMaterial({color:0x4a4038}));rp.rotation.x=Math.PI/2;rp.position.set(0,topY+.02,0);g.add(rp)});
+  const tp=new T.Mesh(new T.ConeGeometry(.12,.5,12),new T.MeshStandardMaterial({color:0xd5dae2,metalness:.8}));tp.rotation.x=Math.PI;tp.position.set(0,tipY-.2,.12);g.add(tp);
   const wt=new T.Mesh(new T.CylinderGeometry(1.2,1.2,2.2,24),new T.MeshStandardMaterial({color:okp?0x5cc8ff:0xff5a5a,metalness:.5,roughness:.4}));wt.position.set(0,tipY+11,0);g.add(wt);
   const arm=box(g,.4,16,.4,0x7d848e,7,9,0);box(g,7,.4,.4,0x7d848e,3.5,17,0);
-  setLbl([["Bitum, 25 °C|Bitum",new T.Vector3(-5.2,cupH*.4,0),"L"],["Igna botishi "+fm(p.pen/10,1)+" mm|"+fm(p.pen/10,1)+" mm",new T.Vector3(.4,tipY,0),"R"],["Ruxsat oralig‘i "+fm(G.pmin/10,0)+"–"+fm(G.pmax/10,0)+" mm|Talab",new T.Vector3(5.3,topY-G.pmax/10*sc*2,0),"R"],["Yuk 100 g, 5 s|100 g",new T.Vector3(0,tipY+13.2,0),"B"]]);
+  setLbl([["Bitum, 25 °C|Bitum",new T.Vector3(-4.9,1.6,0),"L"],["Igna botishi "+fm(p.pen/10,1)+" mm|"+fm(p.pen/10,1)+" mm",new T.Vector3(.4,tipY,0),"R"],["Ruxsat "+fm(G.pmin/10,0)+"–"+fm(G.pmax/10,0)+" mm|Talab",new T.Vector3(-4.9,topY-(G.pmin+G.pmax)/20*sc*2,0),"L"],["Yuk 100 g, 5 s|100 g",new T.Vector3(0,tipY+13.2,0),"B"]]);
   O.t.set(0,7,0)}
 },
 road:{
@@ -609,9 +625,9 @@ road:{
   /* chiroqlar */
   if(["Ia","Ib","II"].includes(c.n)){for(let z=-Lr/2+4;z<Lr/2;z+=11){[-1,1].forEach(q=>{if(p.cat==="II"&&q>0)return;const X=q*(B/2-.3);box(g,.18,9,.18,0x9aa1ab,X,4.5,z);box(g,2.2,.14,.14,0x9aa1ab,X-q*1.1,9,z);const lm=new T.Mesh(new T.SphereGeometry(.28,10,8),new T.MeshBasicMaterial({color:0xfff0b0}));lm.position.set(X-q*2.1,8.9,z);g.add(lm)})}}
   /* avtomobillar */
-  const car=(x,z,dir,col)=>{const gr=new T.Group();const b=new T.Mesh(new T.BoxGeometry(1.8,.6,4.2),new T.MeshStandardMaterial({color:col,roughness:.35,metalness:.4}));b.position.y=.7;gr.add(b);const cb=new T.Mesh(new T.BoxGeometry(1.6,.55,2.2),new T.MeshStandardMaterial({color:0x1d2630,roughness:.2,metalness:.5}));cb.position.set(0,1.25,-.2);gr.add(cb);[[-.9,1.3],[.9,1.3],[-.9,-1.3],[.9,-1.3]].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.38,.38,.28,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.z=Math.PI/2;w.position.set(q[0],.38,q[1]);gr.add(w)});const hl=new T.Mesh(new T.BoxGeometry(1.4,.14,.1),new T.MeshBasicMaterial({color:0xfff6c8}));hl.position.set(0,.8,2.12);gr.add(hl);gr.position.set(x,0,z);gr.rotation.y=dir>0?0:Math.PI;g.add(gr)};
-  const truck=(x,z,dir)=>{const gr=new T.Group();const tr=new T.Mesh(new T.BoxGeometry(2.5,2.9,8.6),new T.MeshStandardMaterial({color:0xe9edf2,roughness:.5}));tr.position.set(0,2.1,-2);gr.add(tr);const cab=new T.Mesh(new T.BoxGeometry(2.4,2.3,2.2),new T.MeshStandardMaterial({color:0xcfd5dc,roughness:.4}));cab.position.set(0,1.75,3.4);gr.add(cab);const wi=new T.Mesh(new T.BoxGeometry(2.1,.8,.08),new T.MeshStandardMaterial({color:0x1d2630}));wi.position.set(0,2.3,4.52);gr.add(wi);[[1.1,3.2],[-1.1,3.2],[1.1,-1],[-1.1,-1],[1.1,-3],[-1.1,-3]].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.5,.5,.4,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.z=Math.PI/2;w.position.set(q[0],.5,q[1]);gr.add(w)});gr.position.set(x,0,z);gr.rotation.y=dir>0?0:Math.PI;g.add(gr)};
-  const cols=[0x6b7a8a,0xdde2e8,0x7a1f1f,0x2b3a55];lanes.forEach((ln,i)=>{if(i===0&&c.nl>1)truck(ln.x,-Lr/2+14,ln.dir);else if(rnd()<.8)car(ln.x,-Lr/2+8+rnd()*(Lr-24),ln.dir,cols[Math.floor(rnd()*4)]);if(i===1||c.nl>=4&&i===2)car(ln.x,Lr/2-14+rnd()*6,ln.dir,cols[Math.floor(rnd()*4)])});
+  const car=(x,z,dir,col)=>vehicle(g,"car",col,x,0,z,dir>0?-Math.PI/2:Math.PI/2,1);
+  const truck=(x,z,dir)=>vehicle(g,"truck","#d4d9e0",x,0,z,dir>0?-Math.PI/2:Math.PI/2,1);
+  const cols=["#6b7a8a","#e4e8ee","#8c2323","#2b3a55"];lanes.forEach((ln,i)=>{if(i===0&&c.nl>1)truck(ln.x,-Lr/2+14,ln.dir);else if(rnd()<.8)car(ln.x,-Lr/2+8+rnd()*(Lr-24),ln.dir,cols[Math.floor(rnd()*4)]);if(i===1||c.nl>=4&&i===2)car(ln.x,Lr/2-14+rnd()*6,ln.dir,cols[Math.floor(rnd()*4)])});
   /* o'lcham belgilari */
   const zf=Lr/2+.06,lab=[];
   const fv=v=>fm(v,Math.abs(v*100%10)>.01?2:(v%1?1:0));
@@ -657,7 +673,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
