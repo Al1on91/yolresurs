@@ -887,6 +887,53 @@ axl:{
   setLbl(L);O.t.set(0,5,0)}
 },
 
+noi:{
+ name:"Shovqin va to‘siq",
+ title:"Yo‘l shovqini va shovqin to‘sig‘i (ekran)",
+ desc:"Chiziqli manba (transport oqimi) shovqini masofa ortgan sari har ikki baravar uzoqlashganda taxminan 3 dB pasayadi. Yo‘l bilan qabul qiluvchi orasidagi to‘siq tovush nurini ayiradi: Maekawa bo‘yicha ta’sir 10·log₁₀(3 + 20·N).",
+ def:{L1:75,d1:15,d2:50,db:8,hb:3,lim:55},
+ ctl:[["L1","Manba darajasi (15 m da, namunaviy)","dB(A)",55,90,1,0],["d2","Qabul qiluvchigacha masofa","m",10,200,1,0],["db","To‘siq yo‘ldan masofasi","m",2,60,.5,1],["hb","To‘siq balandligi","m",0,8,.5,1],["lim","Ruxsat etilgan daraja (loyiha talabi)","dB(A)",40,75,1,0]],
+ calc(p){const hs=.5,hr=1.5,lam=343/500,d2=Math.max(p.d2,p.db+1),A=Math.hypot(p.db,p.hb-hs),B=Math.hypot(d2-p.db,p.hb-hr),D=Math.hypot(d2,hr-hs),del=Math.max(0,A+B-D),N=2*del/lam,IL=p.hb<=0||del<=0?0:Math.min(24,10*Math.log10(3+20*N)),Lw=p.L1+10*Math.log10(p.d1/d2),Lb=Lw-IL,att=r=>p.L1+10*Math.log10(p.d1/r);return{del,N,IL,Lw,Lb,att,d2}},
+ rows(c,p){return[["To‘siqsiz daraja",fm(c.Lw,1)+" dB(A)",c.Lw>p.lim?"r":"g"],["Yo‘l farqi δ / Fresnel N",fm(c.del,2)+" m / "+fm(c.N,1)],["To‘siq ta’siri (IL)",fm(c.IL,1)+" dB"],["To‘siq bilan daraja",fm(c.Lb,1)+" dB(A)",c.Lb>p.lim?"r":"g"]]},
+ msg(c,p){return c.Lb<=p.lim?["g","To‘siq bilan "+fm(c.Lb,1)+" dB(A) ≤ "+p.lim+" dB(A): talab bajarildi."]:["r","To‘siq bilan "+fm(c.Lb,1)+" dB(A) > "+p.lim+": to‘siqni balandroq qiling yoki yo‘lga yaqinlashtiring ("+fm(c.Lb-p.lim,1)+" dB yetmayapti)."]},
+ chart(x,w,h,c,p){const L=42,B=h-24,T0=12,Lo=30,Hi=Math.max(p.L1+3,80),X=d=>L+(w-L-10)*(d-10)/190,Y=v=>B-(B-T0)*(v-Lo)/(Hi-Lo);x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ffb020";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(p.lim));x.lineTo(w-10,Y(p.lim));x.stroke();x.setLineDash([]);x.fillStyle="#ffb020";x.font="11px system-ui";x.fillText("talab "+p.lim,L+4,Y(p.lim)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let d=10;d<=200;d+=5){const v=c.att(d);d>10?x.lineTo(X(d),Y(v)):x.moveTo(X(d),Y(v))}x.stroke();x.fillStyle="#fff";x.beginPath();x.arc(X(c.d2),Y(c.Lb),5,0,7);x.fill();x.fillStyle="#9fb0cc";x.textAlign="center";[10,50,100,150,200].forEach(d=>x.fillText(d+" m",X(d),B+14))},
+ fm:["Masofa bo‘yicha: L₂ = L₁ + 10·log₁₀(d₁/d₂) — chiziqli manba (silindrsimon tarqalish)","To‘siq: δ = A + B − D (nur to‘siq cho‘qqisidan o‘tgandagi qo‘shimcha yo‘l), N = 2δ/λ, IL = 10·log₁₀(3 + 20·N) (Maekawa); λ = 343/500 Hz = 0,69 m","IL ni 24 dB dan oshirmaymiz (amaliy yuqori chegara); manba 0,5 m, qabul qiluvchi 1,5 m balandlikda","Yer yutilishi, shamol, ikki tomonlama akslanish, yo‘l qoplamasi turi hisobga olinmagan","Ruxsat etilgan daraja — loyiha va sanitariya normasidan; manba darajasi namunaviy — o‘lchovdan kiriting"],
+ src:[["FHWA — Highway Traffic Noise: masofa bo‘yicha pasayish (L₂ = L₁ + 10·log(d₁/d₂))","https://www.fhwa.dot.gov/Environment/noise/noise_barriers/design_construction/design/design03.cfm"],["Maekawa formulasi — to‘siq ta’siri (Guarnaccia va boshq., 2014)","https://core.ac.uk/download/53749871.pdf"]],
+ hud(c,p){return["to‘siqsiz "+fm(c.Lw,0)+" dB","to‘siq bilan "+fm(c.Lb,0)+" dB"]},
+ cam:[.6,1.05,62],
+ build(g,p,c){ensureK3();const W=44;box(g,W,.2,8,0x44474d,0,-.1,0);box(g,W,.1,30,0x3c5a34,0,-.15,19);
+  vehicle(g,"truck","#c8161a",-3,0,1,0,.9);
+  const xb=4+p.db*.25,xr=Math.max(xb+3,4+c.d2*.2),hbv=Math.max(.05,p.hb*.9);
+  if(p.hb>0)box(g,32,hbv,.5,0xb0b4ba,0,hbv/2,xb);
+  const hs=new T.Mesh(new T.BoxGeometry(3,2.6,3),new T.MeshStandardMaterial({color:0xd8cfc0,roughness:.9}));hs.position.set(2,1.3,xr);g.add(hs);const rf=new T.Mesh(new T.ConeGeometry(2.6,1.4,4),new T.MeshStandardMaterial({color:0xa14a3a}));rf.position.set(2,3.3,xr);rf.rotation.y=Math.PI/4;g.add(rf);
+  [1,2,3].forEach(i=>{const m=new T.Mesh(new T.TorusGeometry(2+i*2.2,.06,6,40,Math.PI),new T.MeshBasicMaterial({color:0xffb020,transparent:true,opacity:.6/i}));m.rotation.x=Math.PI/2;m.position.set(-3,.8,1);m.rotation.z=-Math.PI/2;m.rotation.y=Math.PI/2;g.add(m)});
+  setLbl([["Manba (transport)|Manba",new T.Vector3(-3,3,1),"Y"],["To‘siq "+fm(p.hb,1)+" m|To‘siq",new T.Vector3(-10,hbv+.8,xb),"B"],["Qabul qiluvchi: "+fm(c.Lb,0)+" dB(A)|"+fm(c.Lb,0)+" dB",new T.Vector3(2,5,xr),c.Lb<=p.lim?"G":"R"]]);O.t.set(0,0,6)}
+},
+tun:{
+ name:"Tunnel ventilyatsiyasi",
+ title:"Tunnel ventilyatsiyasi: CO ni suyultirish uchun havo hajmi",
+ desc:"Tunnelda avtomobillar chiqargan CO uzunlik bo‘ylab to‘planadi. Konsentratsiya chiqish tomon ortadi. Zarur toza havo hajmi: Q = E / (C_ruxsat − C_tashqi), bu yerda E — CO chiqish jami hajmi.",
+ def:{q:1500,Lt:1.5,e:1.2,A:50,Ca:70,C0:3,u:4},
+ ctl:[["q","Transport oqimi (bitta yo‘nalish)","avt/soat",200,4000,50,0],["Lt","Tunnel uzunligi","km",.2,5,.1,1],["e","Bitta avtomobilning CO chiqishi (namunaviy)","L/km",.2,4,.1,1],["A","Ko‘ndalang kesim yuzasi","m²",20,120,1,0],["Ca","Ruxsat etilgan CO konsentratsiyasi","ppm",20,150,5,0],["C0","Kirish havosidagi CO","ppm",0,20,1,0],["u","Havoning haqiqiy tezligi (bo‘ylama)","m/s",0,10,.1,1]],
+ calc(p){const E=p.q*p.Lt*p.e/1000/3600,Qn=E/((p.Ca-p.C0)*1e-6),un=Qn/p.A,Qa=p.u*p.A,Ce=p.C0+(Qa>0?E/Qa*1e6:1e6),Cx=f=>p.C0+(Qa>0?E*f/Qa*1e6:1e6);return{E,Qn,un,Qa,Ce,Cx,ok:Ce<=p.Ca}},
+ rows(c,p){return[["CO chiqishi E",fm(c.E*1000,2)+" L/s"],["Zarur havo hajmi Q",fm(c.Qn,0)+" m³/s"],["Zarur havo tezligi",fm(c.un,1)+" m/s"],["Haqiqiy tezlikda chiqishdagi CO",fm(c.Ce,0)+" ppm",c.ok?"g":"r"]]},
+ msg(c,p){return c.ok?["g","Chiqishda CO ≈ "+fm(c.Ce,0)+" ppm ≤ "+p.Ca+" ppm: havo almashinuvi yetarli."]:["r","Chiqishda CO ≈ "+fm(c.Ce,0)+" ppm > "+p.Ca+" ppm: havo tezligini ≥ "+fm(c.un,1)+" m/s ga yetkazish (ventilyatorlar) kerak."]},
+ chart(x,w,h,c,p){const L=42,B=h-24,T0=12,mx=Math.max(p.Ca*1.3,Math.min(c.Ce,400)*1.1),X=f=>L+(w-L-10)*f,Y=v=>B-(B-T0)*Math.min(v,mx)/mx;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();x.strokeStyle="#ff5a5a";x.setLineDash([6,4]);x.beginPath();x.moveTo(L,Y(p.Ca));x.lineTo(w-10,Y(p.Ca));x.stroke();x.setLineDash([]);x.fillStyle="#ff5a5a";x.font="11px system-ui";x.fillText("ruxsat "+p.Ca+" ppm",L+4,Y(p.Ca)-4);x.strokeStyle="#6cb8ff";x.lineWidth=2.5;x.beginPath();for(let i=0;i<=20;i++){const f=i/20;i?x.lineTo(X(f),Y(c.Cx(f))):x.moveTo(X(f),Y(c.Cx(f)))}x.stroke();x.fillStyle="#9fb0cc";x.textAlign="center";x.fillText("kirish",X(0),B+14);x.fillText("chiqish",X(1)-6,B+14)},
+ fm:["E = q·L·e — CO chiqishi: oqim (avt/soat) × uzunlik (km) × bitta avtomobilning chiqishi (L/km) → L/soat","Q = E / (C_ruxsat − C_kirish) — suyultirish uchun toza havo hajmi (C ppm → ×10⁻⁶)","Bo‘ylama tezlik u = Q/A","Konsentratsiya uzunlik bo‘ylab chiziqli o‘sadi: C(x) = C₀ + E·(x/L)/Q_haqiqiy","Avtomobil chiqishi (e) namunaviy: yil, yoqilg‘i, tezlik va nishablikka bog‘liq — PIARC hisobotidagi qiymatlar bilan almashtiring","Yong‘in tutuni, NO₂ va ko‘rinish hisobga olinmagan"],
+ src:[["PIARC — Road tunnels: vehicle emissions and air demand for ventilation (CO, ruxsat etilgan konsentratsiya)","https://tunnelsmanual.piarc.org/"],["NSW Chief Scientist — Road tunnel ventilation systems (TP04)","https://www.chiefscientist.nsw.gov.au/__data/assets/pdf_file/0013/1237/TP04_Road-Tunnel-Ventilation-Systems.pdf"]],
+ hud(c,p){return["Q = "+fm(c.Qn,0)+" m³/s","CO chiqish "+fm(c.Ce,0)+" ppm"]},
+ cam:[.5,1.1,60],
+ build(g,p,c){ensureK3();const Ln=40,R=5;
+  const cv=document.createElement("canvas");cv.width=256;cv.height=8;const x=cv.getContext("2d");for(let i=0;i<256;i++){const f=Math.min(1,(c.Cx(i/255)-p.C0)/Math.max(1,(p.Ca-p.C0)*1.5));x.fillStyle="rgb("+Math.round(60+195*f)+","+Math.round(140-80*f)+","+Math.round(180-150*f)+")";x.fillRect(i,0,1,8)}
+  const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;
+  const tube=new T.Mesh(new T.CylinderGeometry(R,R,Ln,32,1,true,Math.PI*.5,Math.PI*1.2),new T.MeshStandardMaterial({map:tx,side:2,transparent:true,opacity:.85,roughness:.9}));tube.rotation.z=Math.PI/2;tube.position.y=R;g.add(tube);
+  const sx=T.MathUtils?1:1;tube.material.map.wrapS=T.ClampToEdgeWrapping;
+  box(g,Ln,.3,8,0x44474d,0,.05,0);[-2,2].forEach(z=>box(g,Ln,.03,.1,0xffffff,0,.22,z*1));
+  const car=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a"];for(let i=0;i<5;i++)vehicle(g,"car",car[i%4],-16+i*7,.2,i%2?-1.8:1.8,0,1);
+  for(let i=0;i<4;i++)g.add(new T.ArrowHelper(new T.Vector3(1,0,0),new T.Vector3(-16+i*9,R*1.6,0),4,0x6cb8ff,.9,.6));
+  setLbl([["Kirish: "+p.C0+" ppm|Kirish",new T.Vector3(-Ln/2,R*1.2,4),"B"],["Chiqish: "+fm(c.Ce,0)+" ppm|"+fm(c.Ce,0)+" ppm",new T.Vector3(Ln/2,R*1.2,4),c.ok?"G":"R"],["Havo "+fm(p.u,1)+" m/s|"+fm(p.u,1)+" m/s",new T.Vector3(0,R*1.9,0),"Y"]]);O.t.set(0,R*.6,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -1050,7 +1097,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap","stp","aqu","sgt","flow","sig","axl"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap","stp","aqu","sgt","flow","sig","axl"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc","cool","rut","crk","rap","stp","aqu","sgt","flow","sig","axl","noi","tun"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc","cool","rut","crk","rap","stp","aqu","sgt","flow","sig","axl","noi","tun"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
