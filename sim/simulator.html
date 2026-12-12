@@ -153,10 +153,7 @@ const BIT={
  g70100:{n:'BND 70/100',std:'GOST 33133-2014',pen:'71–100',rb:47,fr:-18,fl:230,t:[145,155],p:6.9,d0:3.7,d25:62,dm:0.6,drb:7,fra:-15,p0:21},
  g100130:{n:'BND 100/130',std:'GOST 33133-2014',pen:'101–130',rb:45,fr:-20,fl:230,t:[140,150],p:6.8,d0:4.0,d25:70,dm:0.7,drb:7,fra:-17,p0:30},
  g130200:{n:'BND 130/200',std:'GOST 33133-2014',pen:'131–200',rb:42,fr:-21,fl:220,t:[130,140],p:6.6,d0:6.0,d25:80,dm:0.8,drb:7,fra:-18,p0:40},
- b4060:{n:'BND 40/60 (GOST 22245)',std:'GOST 22245-90',pen:'40–60',rb:51,fr:-12,fl:230,t:[150,160],p:7.2},
- b6090:{n:'BND 60/90 (GOST 22245)',std:'GOST 22245-90',pen:'61–90',rb:47,fr:-15,fl:230,t:[145,155],p:7.0},
- b90130:{n:'BND 90/130 (GOST 22245)',std:'GOST 22245-90',pen:'91–130',rb:43,fr:-17,fl:230,t:[140,150],p:6.8},
- b130200:{n:'BND 130/200 (GOST 22245)',std:'GOST 22245-90',pen:'131–200',rb:39,fr:-18,fl:220,t:[130,140],p:6.6},
+ b6090:{n:'BND 60/90 (GOST 22245, eskirgan — taqqoslash uchun)',std:'GOST 22245-90',pen:'61–90',rb:47,fr:-15,fl:230,t:[145,155],p:7.0},
  pbv:{n:'PBV 60 (polimer-bitum)',std:'GOST R 52056-2003',pen:'≥ 60',rb:54,fr:-20,fl:230,t:[155,170],p:11.5,pol:1}
 };
 /* GOST 33133-2014, A ilova (tavsiya etiladigan), A.1-jadval: eng sovuq davrning o‘rtacha oylik harorati bo‘yicha markalar */
@@ -245,7 +242,7 @@ const ev={
    else if(B.fr>Z.fr){st='y';m.push(`moʻrtlik harorati (Fraas) ${String(B.fr).replace('-','−')} °C — bu iqlim uchun GOST 33133-2014 A.1-jadvalidagi markalar darajasida ≤${String(Z.fr).replace('-','−')} °C kerak, qishda sovuq yoriqlari xavfi bor`)}
    if(S.proj==='mag'&&!B.pol){st='y';m.push('ishlaydi, lekin ogʻir yuk harakatida polimer-bitum uzoqroq xizmat qiladi')}
    if(S.proj==='mfy'&&B.pol){st='y';m.push('yaxshi, lekin bu loyiha uchun shart emas — narx ancha yuqori')}
-   if(B.std==='GOST 22245-90'){m.push('eski standart markasi; GOST 33133-2014 dagi yaqin analogi — '+({b4060:'BND 50/70 yoki BND 35/50',b6090:'BND 70/100 yoki BND 50/70',b90130:'BND 100/130',b130200:'BND 130/200'}[S.bit]||''))}
+   if(B.std==='GOST 22245-90'){m.push('eski standart (GOST 22245-90) muomiladan chiqqan, faqat taqqoslash uchun; amaldagi GOST 33133-2014 dagi muqobili — '+'BND 50/70')}
    if(st==='g'&&!m.length)return['g',`Iqlim va harakat yukiga mos marka ${props}.${tab}`,src];
    return[st,(st==='g'?'Iqlim va harakat yukiga mos; ':'')+m.join('; ')+' '+props+'.'+tab,src]},
  agg:S=>({granit:['g','Mustahkam chaqiqtosh. Granit nordon jins — bitum yaxshi yopishishi uchun adgeziya qoʻshimchasi tavsiya etiladi.'],bazalt:['g','Eng mustahkam va bitum bilan yaxshi ilashadi.'],ohak:S.proj==='mag'?['r','Ohaktosh yuqori qatlamda tez yeyiladi va silliqlanadi — ogʻir harakat uchun yaramaydi.']:['y','Arzon, lekin yuqori qatlamda tezroq yeyiladi.'],shagal:['r','Dumaloq donalar bir-biriga ilashmaydi — qoplama siljiydi, koleya boʻladi.']})[S.agg],
