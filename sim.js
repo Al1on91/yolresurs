@@ -71,7 +71,7 @@ window.renderSim=function(){
  </svg><span class="pchip r">${E(tt("sim_c1"))}</span><span class="pchip g">${E(tt("sim_c2"))}</span><span class="pplay">${E(tt("sim_play"))}</span></a></div></div>
  <div class="sim-mods"><a class="sim-mod" href="${SIM}"><b>${E(tt("sim_m1h"))}</b><span>${E(tt("sim_m1p"))}</span><em>${E(tt("sim_b2"))} →</em></a>
  <a class="sim-mod" href="${LAY}"><b>${E(tt("sim_m2h"))}</b><span>${E(tt("sim_m2p"))}</span><em>${E(tt("sim_b1"))} →</em></a>
- <a class="sim-mod wide" href="sim/lab.html?v=20261212j"><b>${E(tt("sim_m3h"))}</b><span>${E(tt("sim_m3p"))}</span><em>${E(tt("sim_b3"))} →</em></a></div>
+ <a class="sim-mod wide" href="sim/lab.html?v=20261212k"><b>${E(tt("sim_m3h"))}</b><span>${E(tt("sim_m3p"))}</span><em>${E(tt("sim_b3"))} →</em></a></div>
  <p class="sim-note">${E(tt("sim_note"))}</p>`;
  started=false;
  loadThree().then(()=>{if(started)return;started=true;try{preview3D()}catch(e){console.error(e)}}).catch(()=>{});

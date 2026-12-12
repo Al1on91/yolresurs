@@ -30,6 +30,12 @@ a{color:#7fb0ff}
 .hud{position:absolute;left:12px;top:10px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
 .hud span{font-size:12px;font-weight:700;padding:5px 9px;border-radius:9px;background:rgba(7,13,26,.8);border:1px solid var(--line)}
 .lbls{position:absolute;inset:0;pointer-events:none;overflow:hidden}.pill{position:absolute;left:0;top:0;white-space:nowrap;font:800 12.5px system-ui,sans-serif;padding:5px 10px;border-radius:9px;will-change:transform}.pill.S{background:rgba(8,16,34,.82);color:#fff;border:1px solid rgba(255,255,255,.45);font-size:10.5px;padding:1px 5px;border-radius:5px}.pill.Y{background:#ffe066;color:#12203a;border:2px solid #b89a1c}.pill.L{background:#f1f3f6;color:#12203a;border:2px solid #8a94a3}.pill.B{background:#0d3fa0;color:#fff}.pill.R{background:#d11a1a;color:#fff}@media(max-width:600px){.pill{font-size:10px;padding:2px 6px;border-width:1px;border-radius:7px}.leg{font-size:10px;padding:3px 7px;bottom:58px;left:8px}.leg i{width:110px;height:6px}}.leg{position:absolute;left:12px;bottom:44px;font-size:11.5px;color:#12203a;background:rgba(255,255,255,.82);padding:5px 9px;border-radius:8px;pointer-events:none;display:none}.leg i{display:block;height:8px;width:150px;border-radius:4px;margin:3px 0;background:linear-gradient(90deg,#1a2cff,#18c8ff,#2fe06a,#ffe51a,#ff2a1a)}.leg div{display:flex;justify-content:space-between}
+.subtabs{display:none;gap:8px;margin-bottom:12px}.subtabs.on{display:flex}
+.subtabs button{flex:1;min-height:48px;border-radius:14px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 17px inherit;cursor:pointer}
+.subtabs button.on{border-color:var(--cyan);background:rgba(59,123,255,.28);box-shadow:0 0 14px rgba(56,214,255,.4)}
+.hud.road{right:12px;top:10px;justify-content:center;gap:6px}.stage.road #cv{height:clamp(460px,76vh,680px)}.hud.road span{flex:1 1 calc(50% - 6px);min-width:130px;font-size:12px;padding:7px 10px;white-space:nowrap;border-radius:14px;border:1px solid rgba(56,214,255,.4);background:linear-gradient(160deg,rgba(14,32,66,.88),rgba(8,16,34,.86))}.hud.road span:last-child{flex:0 1 auto}
+.pill.C{white-space:normal;max-width:132px;text-align:center;background:rgba(7,13,26,.9);border:1px solid rgba(255,255,255,.4);color:#fff;font:600 12.5px/1.25 system-ui;padding:6px 11px;border-radius:11px}.pill.C b{display:block;font-size:16px;font-weight:800}
+.pill.D{background:rgba(7,13,26,.78);color:#fff;font:800 20px system-ui;padding:2px 10px;border-radius:10px}
 .hint{position:absolute;right:12px;bottom:10px;font-size:11.5px;color:var(--mut);background:rgba(7,13,26,.7);padding:4px 9px;border-radius:8px;pointer-events:none}
 .card{border:1px solid var(--line);border-radius:18px;padding:16px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));margin-bottom:12px}
 h1{font-size:clamp(20px,2.2vw,26px);line-height:1.2;margin:0 0 4px}
@@ -62,6 +68,7 @@ canvas#ch{width:100%;height:auto;display:block;margin-top:8px}
 <div class="wrap">
   <div class="docb" id="docb"></div>
   <div class="tabs" id="tabs" role="tablist"></div>
+  <div class="subtabs" id="subtabs"></div>
   <div class="grid">
     <div class="stage">
       <canvas id="cv" aria-label="3D sahna"></canvas>
@@ -135,7 +142,7 @@ const VS=.04,BW=16,BD=16,SUBH=1.2,XT=4.2,XC=-3.8,ZF=BD/2-1.2;
 const U=5;
 const MAT={conc:["Beton quvur (n = 0,012)",.012],pvc:["Silliq plastmassa quvur (n = 0,012)",.012],cmp:["Gofrirovka metall quvur (n = 0,021, oraliq 0,015–0,027)",.021]};
 function barCh(x,w,h,items,foot){const mx=Math.max(...items.map(i=>i[1]),1e-9),L=Math.min(150,w*.38),R=w-24,bh=Math.min(34,(h-44)/items.length-10);items.forEach((it,i)=>{const y=12+i*(bh+12);x.fillStyle="rgba(255,255,255,.08)";x.fillRect(L,y,R-L,bh);x.fillStyle=it[2];x.fillRect(L,y,(R-L)*Math.max(0,it[1])/mx,bh);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="right";x.fillText(it[0],L-8,y+bh*.66);x.textAlign="left";x.font="bold 12px system-ui";x.fillText(it[3],L+5,y+bh*.66)});x.fillStyle="#93a3bd";x.font="12px system-ui";x.textAlign="left";x.fillText(foot,L,h-6)}
-function setLbl(a){LB=a.map(l=>({t:l[0],v:l[1],c:l[2]||"B",ax:l[3]==null?-.5:l[3],ay:l[4]==null?-1.2:l[4]}));$("lbls").innerHTML=LB.map(l=>'<div class="pill '+l.c+'">'+E(l.t.split("|")[0])+"</div>").join("");LBe=[...$("lbls").children]}
+function setLbl(a){LB=a.map(l=>({t:l[0],v:l[1],c:l[2]||"B",ax:l[3]==null?-.5:l[3],ay:l[4]==null?-1.2:l[4]}));$("lbls").innerHTML=LB.map(l=>{const tx=l.t.split("|")[0];return'<div class="pill '+l.c+'">'+(l.c==="C"&&tx.includes("~")?E(tx.split("~")[0])+"<b>"+E(tx.split("~")[1])+"</b>":E(tx))+"</div>"}).join("");LBe=[...$("lbls").children]}
 let K3=null,VEH=null,ENV=null;
 const RNG=sd=>{let s=sd;return()=>{s=(s*16807)%2147483647;return s/2147483647}};
 const mkTex=c=>{const t=new T.CanvasTexture(c);t.minFilter=T.LinearFilter;t.generateMipmaps=false;t.anisotropy=4;return t};
@@ -174,12 +181,12 @@ function loadScene(g,p,c){ensureVeh();const Hm=(p.h1+p.h2+p.h3)*VS+SUBH,fc=docum
  const lb=[["Asfalt qatlami ("+fm(p.h1,0)+" sm)|Asfalt",-BW/2+.25,-ah/2,"L"],["Asos qatlami ("+fm(p.h2,0)+" sm)|Asos",-BW/2+.25,-(ah+p.h2*VS/2),"L"],["Chaqiq tosh (shag‘al) ("+fm(p.h3,0)+" sm)|Shag‘al",-BW/2+.25,-(ah+p.h2*VS+p.h3*VS/2),"L"],["Tuproq (subgrade)|Tuproq",-BW/2+.25,-(Hm-SUBH/2),"L"]];
  LB=lb.map(l=>({t:l[0],v:new T.Vector3(l[1],l[2],BD/2),c:l[3],ax:-1.04,ay:-.5,sp:1}));
  LB.push({t:"Yengil avtomobil|Avtomobil",v:new T.Vector3(XC,2.0,ZF-1.5),c:"B",ax:-.5,ay:-1.2},{t:"Yuk mashinasi|Yuk mashinasi",v:new T.Vector3(XT,4.6,ZF-3),c:"B",ax:-.5,ay:-1.2},{t:"Og‘irlik bosimi|Bosim",v:new T.Vector3(XT+2.2,1.2,ZF+1.0),c:"R",ax:0,ay:-.5});
- $("lbls").innerHTML=LB.map(l=>'<div class="pill '+l.c+'">'+E(l.t.split("|")[0])+"</div>").join("");LBe=[...$("lbls").children];
+ $("lbls").innerHTML=LB.map(l=>{const tx=l.t.split("|")[0];return'<div class="pill '+l.c+'">'+(l.c==="C"&&tx.includes("~")?E(tx.split("~")[0])+"<b>"+E(tx.split("~")[1])+"</b>":E(tx))+"</div>"}).join("");LBe=[...$("lbls").children];
  O.t.set(cv.clientWidth<600?-2.4:-.6,.4,2)}
 let LB=[],LBe=[];const pv=new T.Vector3();
 function updLabels(){if(!LB.length)return;const w=cv.clientWidth,h=cv.clientHeight,gap=w<600?22:27,P=LB.map(l=>{pv.copy(l.v).project(cam);return{x:(pv.x*.5+.5)*w,y:(-pv.y*.5+.5)*h,z:pv.z}});
  for(let i=1;i<Math.min(4,LB.length);i++)if(LB[i].sp&&LB[i-1].sp&&P[i].y<P[i-1].y+gap)P[i].y=P[i-1].y+gap;
- const sm=w<600;LB.forEach((l,i)=>{const e=LBe[i];if(!e)return;const nm=l.t.split("|")[sm?1:0]||l.t.split("|")[0];if(e.textContent!==nm)e.textContent=nm;if(P[i].z>1){e.style.display="none";return}e.style.display="";e.style.transform="translate("+P[i].x.toFixed(1)+"px,"+P[i].y.toFixed(1)+"px) translate("+(l.ax*100)+"%,"+(l.ay*100)+"%)"})}
+ const sm=w<600;LB.forEach((l,i)=>{const e=LBe[i];if(!e)return;const nm=l.t.split("|")[sm?1:0]||l.t.split("|")[0];if(l.c!=="C"&&e.textContent!==nm)e.textContent=nm;if(P[i].z>1){e.style.display="none";return}e.style.display="";e.style.transform="translate("+P[i].x.toFixed(1)+"px,"+P[i].y.toFixed(1)+"px) translate("+(l.ax*100)+"%,"+(l.ay*100)+"%)"})}
 const TPL={
 load:{
  name:"Yuklama",
@@ -561,9 +568,9 @@ road:{
   x.textAlign="center"},
  fm:["Yo‘l poyi = yoqalar + harakat tasmalari + (bo‘lsa) markaziy ajratuvchi tasma. Masalan, Ia: 4 × 3,75 + 2 × 3,75 + 6 = 28,5 m","Yoqa: chetki tasma + mustahkamlangan qism + o‘tkazilmaydigan (maysazor) qism","Hisobiy o‘q yuki: I–II toifa 130 kN (13 tf), III–V toifa 100 kN (10 tf) — SHNQ 2.05.02-23, 57-band","Rasmdagi daraxt, avtomobil va to‘siqlar ko‘rgazma uchun; o‘lchamlar jadval bo‘yicha."],
  src:[["SHNQ 2.05.02-23: 6-jadval (yo‘l ko‘ndalang kesimining asosiy o‘lchamlari), 5-jadval (hisobiy tezliklar), 57-band","https://lex.uz/docs/-7205692"]],
- hud(c,p){return[c.n+" toifa","Yo‘l poyi "+fm(c.bed,1)+" m"]},
- build(g,p,c){const R=TPL.road;if(R._last!==p.cat){R._last=p.cat;O.ph=1.2;O.r=34+c.bed*1.3;O.th=.2}
-  const B=c.bed,Lr=40,Pt=.9,Hh=3.4,run=(Hh-Pt)*1.5,half=c.md?c.nl/2:c.nl,shw=(B-c.nl*c.lw-c.md)/2,cw=half*c.lw,rnd=RNG(11+c.nl*7+Math.round(B));
+ hud(c,p){return["⏱ "+c.v.replace(" dan yuqori","+"),"🛣 "+(c.nl>=4&&p.cat!=="Ia6"?"4+ tasma":c.nl+" tasma"),"↔ Yo‘l poyi "+fm(c.bed,1)+" m",c.md?"🌿 Ajratuvchi tasma "+fm(c.md,0)+" m":"🌿 Yoqa "+fm(c.sh,2)+" m","🚚 Yakka o‘q: "+c.ax+" t"]},
+ build(g,p,c){const R=TPL.road;if(R._last!==p.cat){R._last=p.cat;O.ph=1.17;O.r=58+c.bed*1.35;O.th=.5}
+  const B=c.bed,Lr=56,Pt=.9,Hh=3.4,run=(Hh-Pt)*1.5,half=c.md?c.nl/2:c.nl,shw=(B-c.nl*c.lw-c.md)/2,cw=half*c.lw,rnd=RNG(11+c.nl*7+Math.round(B));
   const gc=(w,h)=>{const q=document.createElement("canvas");q.width=w;q.height=h;return q};
   const grass=(x,w,h,x0)=>{x.fillStyle="#2e6125";x.fillRect(x0,0,w,h);const R2=RNG(77+x0);for(let i=0;i<w*h/14;i++){x.strokeStyle=R2()<.5?"#3f7d30":"#234d1c";x.lineWidth=1;const px=x0+R2()*w,py=R2()*h;x.beginPath();x.moveTo(px,py);x.lineTo(px+R2()*4-2,py-3-R2()*5);x.stroke()}for(let i=0;i<w*h/9000;i++){x.fillStyle=["#e8d860","#e89cc4","#f0f0f0"][i%3];x.fillRect(x0+R2()*w,R2()*h,2,2)}};
   const pp=24,cwp=Math.round(B*pp),chp=Lr*pp,top=gc(cwp,chp),tx=top.getContext("2d");
@@ -591,7 +598,7 @@ road:{
    if(pop){for(let i=0;i<9;i++){const k=i/8;bl((rnd()-.5)*.35*s,th*.55+k*th*1.15,(rnd()-.5)*.35*s,(.85-.35*k)*s,1,1.35,1)}}
    else{const n=11;for(let i=0;i<n;i++){const a=rnd()*6.28,rr=rnd()*1.15*s,hh=th*.8+rnd()*1.7*s;bl(Math.cos(a)*rr,hh,Math.sin(a)*rr,(.7+rnd()*.5)*s,1,.85,1)}bl(0,th+1.2*s,0,1*s,1,.9,1)}
    const sh=new T.Mesh(new T.CircleGeometry(1.5*s,16),new T.MeshBasicMaterial({color:0x000000,transparent:true,opacity:.22}));sh.rotation.x=-Math.PI/2;sh.position.set(x,y+.03,z);g.add(sh)};
-  for(let i=0;i<9;i++){const z=-Lr/2+3+i*(Lr-6)/8+(rnd()-.5)*2,d=1.4+rnd()*(run-2.4),sc=.8+rnd()*.7;if(i%2||c.nl>3){tree(-(B/2+d),-Pt-d/1.5,z,sc)}if(i%2===0||c.nl>3){tree(B/2+d,-Pt-d/1.5,z+1.5,sc*.9)}}
+  for(let i=0;i<13;i++){const z=-Lr/2+3+i*(Lr-6)/12+(rnd()-.5)*2,d=1.4+rnd()*(run-2.4),sc=.8+rnd()*.7;if(i%2||c.nl>3){tree(-(B/2+d),-Pt-d/1.5,z,sc)}if(i%2===0||c.nl>3){tree(B/2+d,-Pt-d/1.5,z+1.5,sc*.9)}}
   /* ajratuvchi tasma butalari */
   if(c.md){for(let z=-Lr/2+2;z<Lr/2;z+=3.2){const b=new T.Mesh(new T.IcosahedronGeometry(.55+rnd()*.25,1),new T.MeshStandardMaterial({color:0x2f8a3a,flatShading:true,roughness:1}));b.position.set((rnd()-.5)*c.md*.35,.45,z);g.add(b)}}
   /* to'siqlar */
@@ -604,21 +611,23 @@ road:{
   /* avtomobillar */
   const car=(x,z,dir,col)=>{const gr=new T.Group();const b=new T.Mesh(new T.BoxGeometry(1.8,.6,4.2),new T.MeshStandardMaterial({color:col,roughness:.35,metalness:.4}));b.position.y=.7;gr.add(b);const cb=new T.Mesh(new T.BoxGeometry(1.6,.55,2.2),new T.MeshStandardMaterial({color:0x1d2630,roughness:.2,metalness:.5}));cb.position.set(0,1.25,-.2);gr.add(cb);[[-.9,1.3],[.9,1.3],[-.9,-1.3],[.9,-1.3]].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.38,.38,.28,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.z=Math.PI/2;w.position.set(q[0],.38,q[1]);gr.add(w)});const hl=new T.Mesh(new T.BoxGeometry(1.4,.14,.1),new T.MeshBasicMaterial({color:0xfff6c8}));hl.position.set(0,.8,2.12);gr.add(hl);gr.position.set(x,0,z);gr.rotation.y=dir>0?0:Math.PI;g.add(gr)};
   const truck=(x,z,dir)=>{const gr=new T.Group();const tr=new T.Mesh(new T.BoxGeometry(2.5,2.9,8.6),new T.MeshStandardMaterial({color:0xe9edf2,roughness:.5}));tr.position.set(0,2.1,-2);gr.add(tr);const cab=new T.Mesh(new T.BoxGeometry(2.4,2.3,2.2),new T.MeshStandardMaterial({color:0xcfd5dc,roughness:.4}));cab.position.set(0,1.75,3.4);gr.add(cab);const wi=new T.Mesh(new T.BoxGeometry(2.1,.8,.08),new T.MeshStandardMaterial({color:0x1d2630}));wi.position.set(0,2.3,4.52);gr.add(wi);[[1.1,3.2],[-1.1,3.2],[1.1,-1],[-1.1,-1],[1.1,-3],[-1.1,-3]].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.5,.5,.4,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.z=Math.PI/2;w.position.set(q[0],.5,q[1]);gr.add(w)});gr.position.set(x,0,z);gr.rotation.y=dir>0?0:Math.PI;g.add(gr)};
-  const cols=[0x6b7a8a,0xdde2e8,0x7a1f1f,0x2b3a55];lanes.forEach((ln,i)=>{if(i===0&&c.nl>1)truck(ln.x,-6,ln.dir);else if(rnd()<.8)car(ln.x,-12+rnd()*30,ln.dir,cols[Math.floor(rnd()*4)]);if(i===1||c.nl>=4&&i===2)car(ln.x,4+rnd()*8,ln.dir,cols[Math.floor(rnd()*4)])});
-  /* o'lcham chiziqlari */
-  const zf=Lr/2+.45,lab=[];
+  const cols=[0x6b7a8a,0xdde2e8,0x7a1f1f,0x2b3a55];lanes.forEach((ln,i)=>{if(i===0&&c.nl>1)truck(ln.x,-Lr/2+14,ln.dir);else if(rnd()<.8)car(ln.x,-Lr/2+8+rnd()*(Lr-24),ln.dir,cols[Math.floor(rnd()*4)]);if(i===1||c.nl>=4&&i===2)car(ln.x,Lr/2-14+rnd()*6,ln.dir,cols[Math.floor(rnd()*4)])});
+  /* o'lcham belgilari */
+  const zf=Lr/2+.06,lab=[];
   const fv=v=>fm(v,Math.abs(v*100%10)>.01?2:(v%1?1:0));
-  const ext=(x,y)=>{const m=new T.Mesh(new T.BoxGeometry(.04,y,.04),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.45}));m.position.set(x,y/2,zf);g.add(m)};
-  const row=(parts,y,col,cls,tag)=>{parts.forEach((q,qi)=>{const x0=q[0],x1=q[0]+q[1];if(q[1]<.01)return;const m=new T.Mesh(new T.BoxGeometry(q[1],.14,.14),new T.MeshBasicMaterial({color:col}));m.position.set((x0+x1)/2,y,zf);g.add(m);[x0,x1].forEach(xx=>{const t=new T.Mesh(new T.BoxGeometry(.14,.8,.14),new T.MeshBasicMaterial({color:col}));t.position.set(xx,y,zf);t.rotation.z=.7;g.add(t);ext(xx,y)});
-    lab.push([(q[2]||fv(q[1])),new T.Vector3((x0+x1)/2,y+.05,zf),cls,-.5,(q[1]<1.2&&qi%2)?-1.9:-.35])})};
-  const L0=-B/2,sd=(side,x)=>{};
-  /* D qator: umumiy */
-  row([[L0,B,"Yo‘l poyi "+fv(B)+" m"]],5,0xffe066,"Y");
-  /* ko'ndalang nishab o'qlari */
-  const slp=(x0,x1,txt)=>{const m=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.0}));};
-  const arr=(xc,dirx,len)=>{const m=new T.MeshBasicMaterial({color:0xffffff});const sh=new T.Mesh(new T.BoxGeometry(len,.03,.12),m);sh.position.set(xc,.04,Lr/2-3);g.add(sh);const cn=new T.Mesh(new T.ConeGeometry(.3,.7,3),m);cn.rotation.z=-dirx*Math.PI/2;cn.rotation.x=Math.PI/2;cn.rotation.y=0;cn.position.set(xc+dirx*len/2,.04,Lr/2-3);cn.rotation.set(-Math.PI/2,0,-dirx*Math.PI/2);g.add(cn)};
-  let xl=L0+shw;lanes.forEach((ln,i)=>{const outward=ln.x<0?-1:1;arr(ln.x,outward,c.lw*.55)});
-  setLbl(lab);O.t.set(0,-1.2,-2)}
+  const lnc=(a,b,col,dash)=>{const gm=new T.BufferGeometry().setFromPoints([a,b]);const ln=new T.Line(gm,dash?new T.LineDashedMaterial({color:col||0xffffff,dashSize:.35,gapSize:.25}):new T.LineBasicMaterial({color:col||0xffffff}));if(dash)ln.computeLineDistances();g.add(ln)};
+  const dArrow=(x0,x1,y,z,th)=>{th=th||.12;const m=new T.MeshBasicMaterial({color:0xffffff});const sh=new T.Mesh(new T.BoxGeometry(x1-x0,th,th),m);sh.position.set((x0+x1)/2,y,z);g.add(sh);[[x0,-1],[x1,1]].forEach(q=>{const cn=new T.Mesh(new T.ConeGeometry(th*2.4,th*6,10),m);cn.rotation.z=-q[1]*Math.PI/2;cn.position.set(q[0]-q[1]*th*3,y,z);g.add(cn)})};
+  const call=(txt,x0,x1,z,top)=>{dArrow(x0,x1,.14,z);const xc=(x0+x1)/2,tp=new T.Vector3(top[0],top[1],top[2]);lnc(new T.Vector3(xc,.14,z),tp);lab.push([txt,tp,"C",-.5,-1.04])};
+  const lx=lanes[0].x;
+  call("Harakat tasmasi~"+fv(c.lw)+" m",lx-c.lw/2+.1,lx+c.lw/2-.1,Lr/2-11,[lx-5,6.4,Lr/2-13]);
+  if(c.md){call("Ajratuvchi tasma~"+fv(c.md)+" m",-c.md/2+.1,c.md/2-.1,Lr/2-6,[0,4.4,Lr/2-6]);const xr=B/2-shw;call("Yoqa~"+fv(c.sh)+" m",xr+.1,B/2-.1,Lr/2-17,[xr+shw/2+1,5.4,Lr/2-17])}
+  else if(c.st){const xr=B/2-shw+c.ed;call((c.n==="II"?"Yoqaning mustahkamlangan qismi":"Mustahkamlangan qism")+"~"+fv(c.st)+" m",xr+.05,xr+c.st-.05,Lr/2-17,[xr+c.st/2-.5,5.4,Lr/2-17])}
+  const yb=-Hh+1;dArrow(-B/2,B/2,yb,zf,.1);[-1,1].forEach(q=>lnc(new T.Vector3(q*B/2,-Hh+.3,zf),new T.Vector3(q*B/2,-Pt,zf),0xffffff,true));
+  lab.push([fv(B)+" m",new T.Vector3(0,yb,zf),"D",-.5,-.5]);
+  if(["Ia","Ib","III"].includes(c.n)){const t=(Hh-1.2-Pt)/(Hh-Pt),px=B/2+run*t+.2,cy=-Hh+1.2;const hw=new T.Mesh(new T.BoxGeometry(2.4,2.2,1.2),new T.MeshStandardMaterial({map:TM("base",1,1,9),color:0xd8d8d4,roughness:.9}));hw.position.set(px,cy,Lr/2-.6);g.add(hw);const pip=new T.Mesh(new T.CylinderGeometry(.7,.7,1.4,20),new T.MeshStandardMaterial({color:0xc8c8c4,roughness:.8}));pip.rotation.x=Math.PI/2;pip.position.set(px,cy,Lr/2+.1);g.add(pip);const hole=new T.Mesh(new T.CircleGeometry(.55,20),new T.MeshBasicMaterial({color:0x07090d}));hole.position.set(px,cy,Lr/2+.82);g.add(hole)}
+  if(c.n==="V"){const sx=B/2+1.4,sy=-Pt-.95,sz=Lr/2-9;box(g,.12,3.4,.12,0x9aa1ab,sx,sy+1.7,sz);const q=document.createElement("canvas");q.width=q.height=128;const x=q.getContext("2d");x.fillStyle="#fff";x.strokeStyle="#d21f1f";x.lineWidth=12;x.lineJoin="round";x.beginPath();x.moveTo(64,10);x.lineTo(118,108);x.lineTo(10,108);x.closePath();x.fill();x.stroke();x.strokeStyle="#111";x.lineWidth=10;x.beginPath();x.moveTo(52,98);x.lineTo(52,62);x.quadraticCurveTo(52,44,74,44);x.stroke();x.fillStyle="#111";x.beginPath();x.moveTo(74,30);x.lineTo(92,44);x.lineTo(74,58);x.fill();const sg=new T.Mesh(new T.PlaneGeometry(1.7,1.7),new T.MeshBasicMaterial({map:new T.CanvasTexture(q),transparent:true,side:T.DoubleSide}));sg.position.set(sx,sy+3.4,sz+.08);g.add(sg)}
+  const hm=new T.MeshStandardMaterial({color:0x2f6e3c,roughness:1});[[-95,-Lr/2-120,70,3,40],[0,-Lr/2-140,120,4,42],[100,-Lr/2-125,70,3,40]].forEach(q=>{const h=new T.Mesh(new T.SphereGeometry(1,28,14),hm);h.scale.set(q[2],q[3],q[4]);h.position.set(q[0],-Hh,q[1]);g.add(h)});
+  setLbl(lab);O.t.set(0,1.5,Lr/2-16)}
 }
 };
 
@@ -645,8 +654,12 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("res").innerHTML=t.rows(c,P).map(r=>'<tr><td><span class="dot '+(r[2]||"")+'"></span>'+E(r[0])+"</td><td>"+E(r[1])+"</td></tr>").join("");
   const m=t.msg(c,P);$("msg").innerHTML='<div class="msg '+m[0]+'">'+E(m[1])+"</div>";
   const ch=$("ch");ch.width=t.chW||560;ch.height=t.chH||190;const x=ch.getContext("2d");x.clearRect(0,0,ch.width,ch.height);t.chart(x,ch.width,ch.height,c,P);
+  $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
+  if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
   disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+$("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
+let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
 $("tabs").innerHTML=Object.keys(TPL).map(k=>'<button class="tab" role="tab" data-t="'+k+'" type="button">'+E(TPL[k].name)+"</button>").join("");
 $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)setTpl(b.dataset.t,true)});
