@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-12",
  "items": [
   {
    "id": "cement-concrete",
@@ -319,6 +319,146 @@
     {
      "t": "Daryo — STiM yo‘l belgilash ishlab chiqarishi muhokamasi, 16.02.2026",
      "u": "https://daryo.uz/en/2026/02/16/uzbekistan-belarus-discuss-stim-road-marking-facility-in-fez/"
+    }
+   ]
+  },
+  {
+   "id": "wma",
+   "st": "foreign",
+   "cat": "pave",
+   "year": "Yevropa, 2000-yillar; AQShda keng qo‘llanadi",
+   "title": "Iliq asfaltbeton aralashmasi (Warm Mix Asphalt, WMA)",
+   "what": "Tayyorlash va yotqizish harorati odatdagi issiq asfaltbetonga nisbatan pastroq bo‘lgan texnologiyalar guruhi. Bitum ko‘pik yoki kimyoviy/organik qo‘shimcha bilan yopishqoqligi kamaytiriladi, shuning uchun mineral material past haroratda ham to‘liq qoplanadi.",
+   "where": [
+    "AQSh Federal avtomobil yo‘llari ma’muriyati (FHWA) ma’lumotiga ko‘ra, WMA odatdagi issiq aralashmadan taxminan 20–55 °C past haroratda tayyorlanadi; texnologiya Yevropadan keltirilgan.",
+    "FHWA ta’kidlaydiki, yoqilg‘i sarfi odatda 20–35 % kamayadi, yo‘l qurish mavsumi uzayadi, aralashmani uzoqroq masofaga tashish va zichlashtirish osonlashadi.",
+    "AQSh asfalt tarmog‘i so‘rovnomasi (2022): shu yili taxminan 175 mln tonna asfalt WMA texnologiyalari bilan tayyorlangan, shundan taxminan 59 % pasaytirilgan haroratda."
+   ],
+   "try": [
+    "Zavoddan uzoq (15 km dan ortiq) obyektlarda yoki sovuq mavsum chegarasida (erta bahor, kech kuz) bitta sinov uchastkasi qurib, odatdagi aralashma bilan zichlik va haroratni solishtirish.",
+    "Yoqilg‘i sarfi va yotqizish haroratini qayd etish; mahalliy bitum va ShMA/polimer-asfalt bilan mosligini laboratoriyada tekshirish.",
+    "Bu — xorijiy tajriba asosidagi taklif: O‘zbekiston sharoitidagi natija sinovdan keyingina ma’lum bo‘ladi."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "FHWA — Warm Mix Asphalt Technologies and Research",
+     "u": "https://www.fhwa.dot.gov/pavement/asphalt/wma.cfm"
+    },
+    {
+     "t": "FHWA — Warm-Mix Asphalt: European Practice (PL-08-007), 1-bob",
+     "u": "https://international.fhwa.dot.gov/pubs/pl08007/wma_08_01.cfm"
+    },
+    {
+     "t": "FHWA — EDC-1: Warm Mix Asphalt",
+     "u": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/wma.cfm"
+    },
+    {
+     "t": "NAPA — Recycled Materials and Warm-Mix Asphalt: 2022 Survey (IS 138)",
+     "u": "https://www.asphaltpavement.org/uploads/documents/IS138-2022_RAP-RAS-WMA_Survey__WITH_APPENDICES_508.pdf"
+    }
+   ]
+  },
+  {
+   "id": "intelligent-compaction",
+   "st": "foreign",
+   "cat": "digital",
+   "year": "AQSh, Yevropa, Osiyo (FHWA 2010-yillar)",
+   "title": "Aqlli zichlash (Intelligent Compaction): GPS va datchikli katoklar",
+   "what": "Vibratsion katok GPS, tezlanish datchiklari, bortdagi kompyuter va infraqizil termometr bilan jihozlanadi. Tizim qatlam qattiqligini va har bir nuqtada necha marta o‘tilganini real vaqtda ko‘rsatadi, harorat xaritasini yuritadi.",
+   "where": [
+    "FHWA tavsifiga ko‘ra, tizim zichlash samaradorligini oshirish, bir tekis bo‘lmagan zichlashni kamaytirish va zichlanmaydigan yoki kuchsiz joylarni aniqlash uchun mo‘ljallangan.",
+    "FHWA «Every Day Counts» dasturida ommalashtirilgan: ortiqcha yoki yetarli bo‘lmagan zichlash ehtimoli kamayadi, muammoli joylar aniqlanadi.",
+    "FHWA ma’lumotiga ko‘ra, aqlli zichlash Yevropa va Osiyoda ham qo‘llanadi (2008-yil nashri)."
+   ],
+   "try": [
+    "Bitta tajriba uchastkasida (asfalt yoki grunt asosi) GPS va haroratli katok bilan o‘tishlar xaritasini yuritib, an’anaviy nazorat (yadro, zichlik o‘lchagich) natijalari bilan solishtirish.",
+    "Maqsad — «Asfalt sovishi» va «Zichlash» simulyatorlaridagi zichlash oynasini real o‘lchovlar bilan tekshirish.",
+    "Bu taklif; uskunaning mahalliy mosligi va narxi alohida baholanishi kerak."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "FHWA — Intelligent Compaction (TechBrief HIF-13-051)",
+     "u": "https://www.fhwa.dot.gov/construction/pubs/hif13051.pdf"
+    },
+    {
+     "t": "FHWA — EDC-2: Intelligent Compaction",
+     "u": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-2/compaction.cfm"
+    },
+    {
+     "t": "FHWA Focus (2008) — The Era of Intelligent Compaction Has Arrived",
+     "u": "https://www.fhwa.dot.gov/publications/focus/08apr/02.cfm"
+    }
+   ]
+  },
+  {
+   "id": "cool-pavement",
+   "st": "foreign",
+   "cat": "pave",
+   "year": "AQSh (EPA, 2012)",
+   "title": "«Sovuq» yo‘l qoplamalari: qaytaruvchi va suv o‘tkazuvchan qoplamalar",
+   "what": "Issiq kunlarda qoplama sirtining qizishini kamaytiradigan yechimlar: quyosh nurini ko‘proq qaytaradigan (yorug‘ rangli, maxsus bo‘yoq yoki to‘ldiruvchi) va suvning bug‘lanishi hisobiga soviydigan (g‘ovak, suv o‘tkazuvchan) qoplamalar.",
+   "where": [
+    "AQSh Atrof-muhitni muhofaza qilish agentligi (EPA) ma’lumotiga ko‘ra, issiq quyoshli kunda ochiq shahar yuzalari havodan 27–50 °C issiqroq bo‘lishi mumkin.",
+    "EPA ta’kidlaydiki, «sovuq qoplama»ning rasmiy standart ta’rifi yo‘q; texnologiya rivojlanmoqda va ko‘p narsa hali noma’lum. Yangi beton yuqori qaytarish qobiliyatiga ega, ammo vaqt o‘tishi bilan u pasayadi.",
+    "Qaytaruvchi qoplama tunda ko‘rinishni yaxshilashi mumkin (EPA)."
+   ],
+   "try": [
+    "Shahar ichki yo‘llari yoki avtoturargohda yonma-yon ikkita kichik maydonchani (oddiy va yorug‘ rangli/qaytaruvchi qoplama) qurib, yoz kunida sirt va havo haroratini o‘lchash.",
+    "Qaytaruvchi qatlam eskirishi (changlanish, ifloslanish) va ishqalanish koeffitsientiga ta’sirini ko‘rish.",
+    "Bu taklif; magistral yo‘llar uchun alohida xavfsizlik va chidamlilik tekshiruvi kerak."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "EPA — Reducing Urban Heat Islands: Cool Pavements (2012)",
+     "u": "https://www.epa.gov/sites/default/files/2014-08/documents/coolpavescompendium_ch5.pdf"
+    },
+    {
+     "t": "EPA — Urban Heat Island Basics",
+     "u": "https://www.epa.gov/sites/default/files/2014-06/documents/basicscompendium.pdf"
+    },
+    {
+     "t": "EPA — Heat Island Cooling Strategies",
+     "u": "https://www.epa.gov/heat-islands/heat-island-cooling-strategies"
+    }
+   ]
+  },
+  {
+   "id": "eme2",
+   "st": "foreign",
+   "cat": "material",
+   "year": "Fransiya (1980-yillar); Yevropa, Avstraliya",
+   "title": "Yuqori modulli asfaltbeton (EME / EME2)",
+   "what": "Fransiyada (LCPC) 1980-yillarda ishlab chiqilgan yuqori qattiqlikka ega asfaltbeton: yuqori mustahkamlik, iz hosil bo‘lishiga va charchoq yoriqlariga qarshilik. Asosan og‘ir yuk oqimi bo‘lgan yo‘llarning asos qatlamida ishlatiladi.",
+   "where": [
+    "Auburn universiteti (NCAT) ma’lumotiga ko‘ra, 1990-yillar oxirida aralashma Fransiyada katta harakat intensivligi (20 mln ekvivalent o‘q yuklamasi va undan ortiq) uchun mo‘ljallangan namunaviy konstruksiyalar katalogiga kiritilgan.",
+    "Avstraliyaning Austroads tashkiloti EME2 texnologiyasini o‘z mamlakatiga ko‘chirish loyihasini o‘tkazgan (2014–2017). Hisobot: oddiy bog‘lovchili asos asfaltiga nisbatan EME2 yuqori qattiqlik va chidamlilikka ega, xalqaro va Avstraliya tajribasida qoplama qalinligini sezilarli kamaytirish mumkin.",
+    "Buyuk Britaniyada TRL ham EME’ni yo‘l qoplamalarida qo‘llash bo‘yicha hisobot tayyorlagan (TRL636)."
+   ],
+   "try": [
+    "Og‘ir yuk oqimli yo‘lda (ESAL yuqori) bitta uchastkada asos qatlamini EME2 bilan, ikkinchisini odatdagi asfaltbeton bilan qurib, iz va qoplama chuqurligi bo‘yicha kuzatish.",
+    "Mahalliy bitum va mineral materiallar bilan aralashma loyihasini laboratoriyada tekshirish (qattiqlik moduli, charchoq, iz).",
+    "Bu taklif: qalinlik kamayishining O‘zbekiston sharoitidagi qiymati faqat sinovdan keyin aniqlanadi."
+   ],
+   "norms": [],
+   "src": [
+    {
+     "t": "Austroads AP-T323-17 — EME2 Technology Transfer: Final Report",
+     "u": "https://austroads.gov.au/publications/pavement/ap-t323-17"
+    },
+    {
+     "t": "Austroads AP-T283-14 — EME2 Technology Transfer",
+     "u": "https://austroads.gov.au/publications/pavement/ap-t283-14"
+    },
+    {
+     "t": "NCAT (Auburn) — High-Modulus Asphalt Concrete Mixtures",
+     "u": "https://eng.auburn.edu/research/centers/ncat/newsroom/2018-spring/hmac"
+    },
+    {
+     "t": "TRL636 — The application of EME in flexible pavements",
+     "u": "https://www.trl.co.uk/Uploads/TRL/Documents/TRL636(7).pdf"
     }
    ]
   }
