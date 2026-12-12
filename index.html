@@ -119,6 +119,18 @@ main.wrap{padding-top:32px;padding-bottom:80px}
 .kpi:hover{background:color-mix(in srgb,var(--ka,var(--brand-2)) 6%,var(--surface))}.kpi:focus-visible{outline:2px solid var(--accent,#0b5d3b);outline-offset:-2px}
 .kpis .kpi:first-child{border-radius:12px 0 0 12px}.kpis .kpi:last-child{border-radius:0 12px 12px 0}
 .kpi:first-child{border-left:0}
+.kpi{position:relative}.kic{position:absolute;top:14px;right:16px;width:30px;height:30px;fill:none;stroke:var(--ka,var(--brand-2));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.kic .kd{stroke-dasharray:60;animation:kDraw 4s ease-in-out infinite}.kic .kl{stroke-dasharray:20;animation:kDraw 4s ease-in-out .5s infinite}
+.kic .kb{animation:kBob 2.4s ease-in-out infinite;transform-origin:12px 20px}
+.kic .kg{animation:kSpin 4s ease-in-out infinite;transform-origin:12px 12px}
+.kic .kw{animation:kBlink 2.6s steps(1) infinite}
+.kic .kc{stroke-dasharray:16;animation:kDraw 3s ease-in-out infinite}
+@keyframes kDraw{0%{stroke-dashoffset:60}45%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-60}}
+@keyframes kBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes kSpin{0%{transform:scaleX(1)}50%{transform:scaleX(.15)}100%{transform:scaleX(1)}}
+@keyframes kBlink{0%,100%{opacity:1}35%{opacity:.2}65%{opacity:.7}}
+@media(prefers-reduced-motion:reduce){.kic *{animation:none!important}}
+
 .kpi b{display:block;font:700 26px/1.1 var(--display);font-variant-numeric:tabular-nums;color:var(--ka,var(--ink))}
 .kpi span{color:var(--muted);font-size:14px}
 
@@ -1447,8 +1459,9 @@ if(!window.__recTechP)window.__recTechP=fetch("data/tech.json?v="+Math.floor(Dat
 function renderHome(){
   const hn=newsSorted().slice(0,3); $("homeNews").innerHTML=hn.length?hn.map(newsCard).join(""):`<div class="empty" style="grid-column:1/-1">${t("no_news")}</div>`;
   const all=allDocs(), authors=new Set(all.flatMap(d=>d.a)), tv=all.reduce((s,d)=>s+d.V,0), td=all.reduce((s,d)=>s+d.DL,0);
+  const KIC={"t_docs": "<path class=\"kd\" d=\"M7 3h7l4 4v14H7z\"/><path d=\"M14 3v4h4\"/><path class=\"kl\" d=\"M9.5 12h6M9.5 15h6M9.5 18h4\"/>", "t_authors": "<g class=\"kb\"><circle cx=\"12\" cy=\"8\" r=\"3.2\"/><path d=\"M5.5 20c.6-4 3.2-6 6.5-6s5.9 2 6.5 6\"/></g>", "k_intl": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><ellipse class=\"kg\" cx=\"12\" cy=\"12\" rx=\"3.6\" ry=\"8.5\"/><path d=\"M3.5 12h17\"/>", "k_orgs": "<path d=\"M5 21V8l7-4 7 4v13z\"/><path d=\"M3 21h18\"/><path class=\"kw\" d=\"M9 11h1.5M13.5 11H15M9 15h1.5M13.5 15H15\"/>", "k_norms": "<path d=\"M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z\"/><path class=\"kc\" d=\"M8.8 12.2l2.2 2.2 4.2-4.6\"/>"};
   const kpiRows=[[all.length,"t_docs"],[authors.size,"t_authors"],[all.filter(d=>d.intl).length,"k_intl"],[new Set(all.map(d=>d.org)).size,"k_orgs"],[norms.length,"k_norms"]];
-  const kpiHtml=kpiRows.map(([n,k])=>`<button type="button" class="kpi" data-kpi="${k}" title="${esc(t("kpi_go"))}"><b data-n="${n}">${fmt(n)}</b><span>${t(k)}</span></button>`).join("");
+  const kpiHtml=kpiRows.map(([n,k])=>`<button type="button" class="kpi" data-kpi="${k}" title="${esc(t("kpi_go"))}"><svg class="kic" viewBox="0 0 24 24" aria-hidden="true">${KIC[k]||""}</svg><b data-n="${n}">${fmt(n)}</b><span>${t(k)}</span></button>`).join("");
   if($("kpis").__h!==kpiHtml){$("kpis").innerHTML=kpiHtml;$("kpis").__h=kpiHtml;animNum($("kpis"))}
   $("homeCats").innerHTML=Object.keys(CATS).map(c=>`<button class="cat cc-${c}" data-cat="${c}"><span class="ci">${CICON[c]}</span><span class="ct"><b>${esc(catName(c))}</b><em class="cnt">${fmt(all.filter(d=>d.cat===c).length)} ${t("t_docs")}</em></span><span class="go" aria-hidden="true">→</span></button>`).join("");
   renderRecHome(all);
@@ -2619,8 +2632,8 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="stage4.js?v=20261129m"></script>
 <script src="journal.js?v=20261129n"></script>
 <script src="defenses.js?v=20261207c"></script>
-<script src="sim.js?v=20261214c"></script>
-<script src="lab.js?v=20261214c"></script>
+<script src="sim.js?v=20261214d"></script>
+<script src="lab.js?v=20261214d"></script>
 <script src="harmon.js?v=20261130a"></script>
 <script src="roadcat.js?v=20261213a"></script>
 <script src="navgroups.js?v=20261213a"></script>
