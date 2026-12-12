@@ -20,7 +20,7 @@ a{color:#7fb0ff}
 .wrap{max-width:1360px;margin:0 auto;padding:14px max(3vw,14px) 40px}
 .docb{display:none;margin:0 0 12px;padding:12px 14px;border:1px solid rgba(56,214,255,.35);background:rgba(56,214,255,.07);border-radius:14px;font-size:14px}
 .docb.on{display:block}.docb b{display:block;color:var(--cyan);font-size:12px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:2px}
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-bottom:6px;margin-bottom:10px}.tabs .tab{flex:none;white-space:nowrap}
 .tab{min-height:44px;padding:8px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 14px inherit;cursor:pointer}
 .tab.on{border-color:var(--blue);background:rgba(59,123,255,.18)}
 .grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;align-items:start}
@@ -1075,7 +1075,7 @@ let cur="load",P={},def=null,preset=null;
 const qs=new URLSearchParams(location.search);
 function setTpl(id,keepPreset){cur=id;const t=TPL[id];P=Object.assign({},t.def);if(keepPreset&&preset&&preset.tpl===id)Object.assign(P,preset.p||{});
   O.th=.65;O.ph=1.12;O.r=id==="water"?82:id==="temp"?40:78;if(t.cam){O.th=t.cam[0];O.ph=t.cam[1];O.r=t.cam[2]}if(id==="load"){O.th=.35;O.ph=1.2;O.r=23*Math.max(1,1.45/Math.max(.4,cv.clientWidth/Math.max(1,cv.clientHeight)))}
-  [...document.querySelectorAll(".tab")].forEach(b=>b.classList.toggle("on",b.dataset.t===id));
+  [...document.querySelectorAll(".tab")].forEach(b=>b.classList.toggle("on",b.dataset.t===id));{const on=document.querySelector(".tab.on");if(on&&on.scrollIntoView)try{on.scrollIntoView({inline:"center",block:"nearest"})}catch(e){}}
   $("tt").textContent=t.title;$("td").textContent=t.desc;
   $("fm").innerHTML=t.fm.map(s=>'<div class="fm">'+E(s)+"</div>").join("");
   $("src").innerHTML=t.src.map(s=>'<li><a href="'+E(s[1])+'" target="_blank" rel="noopener">'+E(s[0])+"</a></li>").join("");
