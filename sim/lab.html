@@ -765,7 +765,7 @@ rut:{
  hud(c,p){return["iz "+fm(c.d,1)+" mm","chegara "+p.lim+" mm"]},
  cam:[.55,1.0,52],
  build(g,p,c){ensureK3();const Ln=36,dm=Math.min(.4,c.d*p.hv*.012),RD=RDK(g,p.cat,Ln,{dm});
-  const ln=RD.lane(1),v=K3.v.truck("#c8161a",{bed:"#8a9099"});v.scale.setScalar(.45);v.position.set(-Ln/2+3,0,ln.z);g.add(v);ANIMS.push(dt=>{v.position.x+=4*dt;if(v.position.x>Ln/2-2)v.position.x=-Ln/2+3});
+  const ln=RD.lane(1),v=K3.v.truck("#c8161a",{bed:"#8a9099"});v.scale.setScalar(.95);v.position.set(-Ln/2+3,0,ln.z);g.add(v);ANIMS.push(dt=>{v.position.x+=4*dt;if(v.position.x>Ln/2-2)v.position.x=-Ln/2+3});
   setLbl([["Iz: "+fm(c.d,1)+" mm|"+fm(c.d,1)+" mm",new T.Vector3(2,.7,ln.z+.9),"R"],["Ko‘rinish "+p.hv+"× kattalashtirilgan|×"+p.hv,new T.Vector3(-8,1.2,RD.B/2+1),"S"]]);
   O.t.set(0,0,0)}
 },
