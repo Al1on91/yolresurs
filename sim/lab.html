@@ -622,6 +622,39 @@ proc:{
   O.t.set(0,8,0)}
 },
 
+conc:{
+ name:"Beton siqilishi",
+ title:"Betonning siqilishga mustahkamligi: kub namunani pressda sinash",
+ desc:"Beton namuna press plitalari orasida siqiladi, buzilish yuki o‘lchanadi. Mustahkamlik R = α · F / A: yuk namuna kesim yuziga bo‘linadi va namuna o‘lchamiga qarab masshtab koeffitsienti α ga ko‘paytiriladi (bazaviy kub 150 mm uchun α = 1).",
+ def:{sh:"c150",f1:520,f2:540,f3:505,req:20,sp:.6,ld:100},
+ SH:{c70:["Kub 70 mm",70,.85,0],c100:["Kub 100 mm",100,.95,0],c150:["Kub 150 mm (bazaviy)",150,1,0],c200:["Kub 200 mm",200,1.05,0],c300:["Kub 300 mm",300,1.1,0],y100:["Silindr 100×200 mm",100,1.16,1],y150:["Silindr 150×300 mm",150,1.2,1]},
+ ctl:[["sh","Namuna shakli va o‘lchami","select",[["c70","Kub 70 mm"],["c100","Kub 100 mm"],["c150","Kub 150 mm (bazaviy)"],["c200","Kub 200 mm"],["c300","Kub 300 mm"],["y100","Silindr 100×200 mm"],["y150","Silindr 150×300 mm"]]],["f1","Buzilish yuki, 1-namuna","kN",20,3500,5,0],["f2","Buzilish yuki, 2-namuna","kN",20,3500,5,0],["f3","Buzilish yuki, 3-namuna","kN",20,3500,5,0],["req","Talab etilgan mustahkamlik","MPa",5,80,.5,1],["sp","Yuklash tezligi (animatsiya)","MPa/s",.2,1,.05,2],["ld","Yuklash bosqichi (animatsiya)","%",0,100,1,0]],
+ calc(p){const S=TPL.conc.SH[p.sh],A=S[3]?Math.PI*S[1]*S[1]/4:S[1]*S[1];const R=[p.f1,p.f2,p.f3].map(f=>S[2]*f*1000/A);const m=(R[0]+R[1]+R[2])/3,mx=Math.max(...R),mn=Math.min(...R);return{S,A,R,m,sp:(mx-mn)/m*100,ok:m>=p.req,t:m/p.sp}},
+ rows(c,p){return[["Kesim yuzasi A",fm(c.A/100,0)+" sm²"],["Masshtab koeffitsienti α",fm(c.S[2],2)],["R₁ / R₂ / R₃ = α·F/A",c.R.map(r=>fm(r,1)).join(" / ")+" MPa"],["O‘rtacha mustahkamlik",fm(c.m,1)+" MPa",c.ok?"g":"r"],["Natijalar tarqoqligi",fm(c.sp,1)+" %"],["Yuklash davomiyligi (R / tezlik)",fm(c.t,0)+" s"]]},
+ msg(c,p){return c.ok?["g","O‘rtacha R = "+fm(c.m,1)+" MPa ≥ "+fm(p.req,1)+" MPa: talab bajarilgan."]:["r","O‘rtacha R = "+fm(c.m,1)+" MPa < "+fm(p.req,1)+" MPa: mustahkamlik yetarli emas."+(c.sp>15?" Natijalar orasida katta farq bor — sinovni tekshiring.":"")]},
+ chart(x,w,h,c,p){const L=40,B=h-26,T0=14,mx=Math.max(p.req,...c.R,c.m)*1.2;const bw=(w-L-20)/3-14;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();c.R.forEach((r,i)=>{const X=L+14+i*(bw+14),y=B-(B-T0)*r/mx;x.fillStyle=r>=p.req?"#2fd39a":"#ff5a5a";x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(r,1),X+bw/2,y-5);x.fillText((i+1)+"-nam.",X+bw/2,B+15)});const yr=B-(B-T0)*p.req/mx;x.strokeStyle="#ffb020";x.setLineDash([6,4]);x.lineWidth=2;x.beginPath();x.moveTo(L,yr);x.lineTo(w-10,yr);x.stroke();x.setLineDash([]);x.fillStyle="#ffb020";x.textAlign="left";x.fillText("talab "+fm(p.req,1)+" MPa",L+4,yr-5)},
+ fm:["Mustahkamlik R = α · F / A, MPa (F — buzilish yuki, N; A — ishchi kesim yuzasi, mm²)","Masshtab koeffitsienti α (siqilish): kub 70 mm — 0,85; 100 mm — 0,95; 150 mm — 1,00 (bazaviy); 200 mm — 1,05; 300 mm — 1,10; silindr 100×200 mm — 1,16; 150×300 mm — 1,20","Bazaviy namuna — ishchi kesimi 150×150 mm bo‘lgan kub","Natija bir seriyadagi bir necha namuna bo‘yicha o‘rtacha olinadi; talab etilgan qiymat beton klassi va loyiha hujjatidan olinadi (maydonga kiriting)","Yuklash tezligi va seriyadagi namunalar soni bo‘yicha aniq talablar amaldagi standart matnidan tekshirilsin — bu yerda tezlik faqat animatsiya uchun","Namuna yuzalari tekis va parallel bo‘lishi, kub qirrasi bilan siqilishi (quyilgan yuzaga perpendikulyar) kerak"],
+ src:[["GOST 10180 «Betonlar. Nazorat namunalari bo‘yicha mustahkamlikni aniqlash usullari» (masshtab koeffitsientlari jadvali)","https://dnaop.com/html/63144_3.html"],["GOST 10180-2012 (matn va joriy tahrir)","https://meganorm.ru/mega_doc/norm/gost_gosudarstvennyj-standart/3/gost_10180-2012_mezhgosudarstvennyy_standart_betony_metody.html"]],
+ hud(c,p){return["R = "+fm(c.m,1)+" MPa","talab "+fm(p.req,1)+" MPa"]},
+ cam:[.5,1.1,78],
+ build(g,p,c){const S=c.S,e=S[1]/12,hh=S[3]?e*2:e,k=p.ld/100;
+  const M=(geo,mat,x,y,z)=>{const m=new T.Mesh(geo,mat);m.position.set(x,y,z);g.add(m);return m};
+  const blue=new T.MeshStandardMaterial({color:0x1f5fbf,roughness:.45,metalness:.25}),chrome=new T.MeshStandardMaterial({color:0xdfe4ea,roughness:.2,metalness:.9}),steel=new T.MeshStandardMaterial({color:0x8a929c,roughness:.35,metalness:.7});
+  M(new T.BoxGeometry(34,6,18),blue,0,3,0);[-14,14].forEach(x=>M(new T.CylinderGeometry(1,1,36,20),chrome,x,24,-5));
+  M(new T.BoxGeometry(34,3,8),blue,0,43.5,-5);
+  const base=6.4,top=base+hh+.4;M(new T.CylinderGeometry(7,7,.8,32),steel,0,6.4,0);
+  const cv=document.createElement("canvas");cv.width=256;cv.height=256;const x=cv.getContext("2d");const rnd=RNG(3);x.fillStyle="#9a9a96";x.fillRect(0,0,256,256);for(let i=0;i<900;i++){const v=110+Math.floor(rnd()*90);x.fillStyle="rgb("+v+","+v+","+(v-4)+")";x.beginPath();x.arc(rnd()*256,rnd()*256,1+rnd()*4,0,7);x.fill()}for(let i=0;i<60;i++){x.fillStyle="rgba(40,40,40,.5)";x.beginPath();x.arc(rnd()*256,rnd()*256,1+rnd()*2,0,7);x.fill()}
+  const cr=k>.8?(k-.8)/.2:0;if(cr>0){x.strokeStyle="rgba(20,20,20,.9)";x.lineWidth=2;[[40,0],[110,0],[190,0],[256,60]].forEach((q,i)=>{x.beginPath();x.moveTo(q[0],q[1]);let X=q[0],Y=q[1];const n=Math.floor(8*cr);for(let j=0;j<n;j++){X+=(i%2?-1:1)*(8+rnd()*14);Y+=20+rnd()*14;x.lineTo(X,Y)}x.stroke()})}
+  const tx=new T.CanvasTexture(cv);tx.encoding=T.sRGBEncoding;const cm=new T.MeshStandardMaterial({map:tx,roughness:.95});
+  const sq=Math.max(.9,1-.02*k);
+  if(S[3]){const m=M(new T.CylinderGeometry(e/2,e/2,hh*sq,40),cm,0,6.8+hh*sq/2,0)}else M(new T.BoxGeometry(e,hh*sq,e),cm,0,6.8+hh*sq/2,0);
+  const ty=6.8+hh*sq+.5;M(new T.CylinderGeometry(7,7,1,32),steel,0,ty,0);M(new T.CylinderGeometry(2.4,2.4,43-ty-1.5,20),chrome,0,(ty+43-1.5)/2+.5,-5>0?0:0);
+  if(k>.95){for(let i=0;i<10;i++){const a=i*.63,r=Math.min(e/2+1,6);M(new T.BoxGeometry(.25,.25,.25),new T.MeshStandardMaterial({color:0x8a8a86}),Math.cos(a)*r,6.6+((i*7)%5)*.3,Math.sin(a)*r)}}
+  g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,ty+11,0),Math.min(8,1+k*7),0xc8161a,1.4,1));
+  setLbl([["Beton namuna|Namuna",new T.Vector3(e/2+.6,6.8+hh/2,0),"R"],["Press plitasi|Plita",new T.Vector3(-7.2,ty,0),"L"],["F = "+fm((p.f1+p.f2+p.f3)/3*k,0)+" kN|"+fm((p.f1+p.f2+p.f3)/3*k,0)+" kN",new T.Vector3(0,ty+12.5,0),"B"]]);
+  O.t.set(0,17,0)}
+},
+
 bit:{
  name:"Bitum",
  title:"Yo‘l bitumining sifat ko‘rsatkichlari: talabga javob beradimi?",
@@ -785,7 +818,7 @@ function update(){const t=TPL[cur];outs();const c=t.calc(P);const isL=cur==="loa
   $("hud").className="hud"+(cur==="road"?" road":"");const stg=cv.parentElement;if(stg.classList.contains("road")!==(cur==="road")){stg.classList.toggle("road",cur==="road");resize()}const stb=$("subtabs");stb.className="subtabs"+(cur==="road"?" on":"");if(cur==="road"){stb.innerHTML=["Ia","Ib","II","III","IV","V"].map(b=>'<button type="button" data-c="'+b+'" class="'+(c.n===b?"on":"")+'">'+b+"</button>").join("")}
   if(cur==="road"){scene.background=skyTex();scene.fog=new T.Fog(0x2a4570,120,420);skyOn=true}else if(skyOn){scene.background=null;scene.fog=null;skyOn=false}
   $("hud").innerHTML=t.hud(c,P).map(s=>"<span>"+E(s)+"</span>").join("");
-  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
+  disposeG();G=new T.Group();scene.add(G);t.build(G,P,c);if(!isL){if(["cbr","mar","bit","comp","proc","conc"].includes(cur))ensureK3()}if(!isL)scene.environment=(ENV&&["road","cap","fric","bridge","bit","comp","cbr","mar","proc","conc"].includes(cur))?ENV:null;placeCam();window.__labState={tpl:cur,P:Object.assign({},P),c:Object.assign({},c,{k:undefined,g:undefined})}}
 $("subtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b&&cur==="road"){P.cat=b.dataset.c;buildCtl();update()}});
 let skyOn=false,SKYT=null;function skyTex(){if(SKYT)return SKYT;const q=document.createElement("canvas");q.width=4;q.height=256;const x=q.getContext("2d"),gr=x.createLinearGradient(0,0,0,256);gr.addColorStop(0,"#0a1530");gr.addColorStop(.55,"#1c3560");gr.addColorStop(1,"#3a5d92");x.fillStyle=gr;x.fillRect(0,0,4,256);SKYT=new T.CanvasTexture(q);return SKYT}
 $("reset").onclick=()=>setTpl(cur,false);
