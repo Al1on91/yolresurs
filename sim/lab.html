@@ -29,7 +29,7 @@ a{color:#7fb0ff}
 #cv{display:block;width:100%;height:clamp(300px,52vh,560px);cursor:grab;touch-action:none}
 .hud{position:absolute;left:12px;top:10px;display:flex;gap:8px;flex-wrap:wrap;pointer-events:none}
 .hud span{font-size:12px;font-weight:700;padding:5px 9px;border-radius:9px;background:rgba(7,13,26,.8);border:1px solid var(--line)}
-.lbls{position:absolute;inset:0;pointer-events:none;overflow:hidden}.pill{position:absolute;left:0;top:0;white-space:nowrap;font:800 12.5px system-ui,sans-serif;padding:5px 10px;border-radius:9px;will-change:transform}.pill.L{background:#f1f3f6;color:#12203a;border:2px solid #8a94a3}.pill.B{background:#0d3fa0;color:#fff}.pill.R{background:#d11a1a;color:#fff}@media(max-width:600px){.pill{font-size:10px;padding:2px 6px;border-width:1px;border-radius:7px}.leg{font-size:10px;padding:3px 7px;bottom:58px;left:8px}.leg i{width:110px;height:6px}}.leg{position:absolute;left:12px;bottom:44px;font-size:11.5px;color:#12203a;background:rgba(255,255,255,.82);padding:5px 9px;border-radius:8px;pointer-events:none;display:none}.leg i{display:block;height:8px;width:150px;border-radius:4px;margin:3px 0;background:linear-gradient(90deg,#1a2cff,#18c8ff,#2fe06a,#ffe51a,#ff2a1a)}.leg div{display:flex;justify-content:space-between}
+.lbls{position:absolute;inset:0;pointer-events:none;overflow:hidden}.pill{position:absolute;left:0;top:0;white-space:nowrap;font:800 12.5px system-ui,sans-serif;padding:5px 10px;border-radius:9px;will-change:transform}.pill.S{background:rgba(8,16,34,.82);color:#fff;border:1px solid rgba(255,255,255,.45);font-size:10.5px;padding:1px 5px;border-radius:5px}.pill.Y{background:#ffe066;color:#12203a;border:2px solid #b89a1c}.pill.L{background:#f1f3f6;color:#12203a;border:2px solid #8a94a3}.pill.B{background:#0d3fa0;color:#fff}.pill.R{background:#d11a1a;color:#fff}@media(max-width:600px){.pill{font-size:10px;padding:2px 6px;border-width:1px;border-radius:7px}.leg{font-size:10px;padding:3px 7px;bottom:58px;left:8px}.leg i{width:110px;height:6px}}.leg{position:absolute;left:12px;bottom:44px;font-size:11.5px;color:#12203a;background:rgba(255,255,255,.82);padding:5px 9px;border-radius:8px;pointer-events:none;display:none}.leg i{display:block;height:8px;width:150px;border-radius:4px;margin:3px 0;background:linear-gradient(90deg,#1a2cff,#18c8ff,#2fe06a,#ffe51a,#ff2a1a)}.leg div{display:flex;justify-content:space-between}
 .hint{position:absolute;right:12px;bottom:10px;font-size:11.5px;color:var(--mut);background:rgba(7,13,26,.7);padding:4px 9px;border-radius:8px;pointer-events:none}
 .card{border:1px solid var(--line);border-radius:18px;padding:16px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));margin-bottom:12px}
 h1{font-size:clamp(20px,2.2vw,26px);line-height:1.2;margin:0 0 4px}
@@ -529,9 +529,9 @@ road:{
  name:"Yo‘l toifasi",
  title:"Avtomobil yo‘llari toifalari: ko‘ndalang kesim va parametrlar",
  desc:"Ia dan V gacha yo‘l toifalarining ko‘ndalang kesimini ko‘ring: tasmalar soni va kengligi, yo‘l yoqasi, ajratuvchi tasma, yo‘l poyi kengligi, tezlik va hisobiy o‘q yuki. Kesimni aylantirib ko‘rishingiz mumkin.",
- R:{Ia:{n:"Ia",v:"150 km/h dan yuqori",nl:4,lw:3.75,sh:3.75,ed:.75,st:2.5,md:6,sf:1,bed:28.5,sl:15,aadt:"14000 dona dan ortiq",ax:13},Ib:{n:"Ib",v:"120 km/h dan yuqori",nl:4,lw:3.75,sh:3.75,ed:.75,st:2.5,md:5,sf:1,bed:27.5,sl:15,aadt:"14000 dona dan ortiq",ax:13},II:{n:"II",v:"120 km/h dan yuqori",nl:2,lw:3.75,sh:3.75,ed:.75,st:2.5,md:0,sf:0,bed:15,sl:15,aadt:"6000–14000 dona",ax:13},III:{n:"III",v:"100 km/h dan yuqori",nl:2,lw:3.5,sh:2.5,ed:.5,st:1.5,md:0,sf:0,bed:12,sl:15,aadt:"2000–6000 dona",ax:10},IV:{n:"IV",v:"80 km/h dan yuqori",nl:2,lw:3,sh:2,ed:.5,st:1,md:0,sf:0,bed:10,sl:15,aadt:"200–2000 dona",ax:10},V:{n:"V",v:"60 km/h dan yuqori",nl:1,lw:4.5,sh:1.75,ed:0,st:0,md:0,sf:0,bed:8,sl:15,aadt:"200 dona gacha",ax:10}},
+ R:{Ia:{n:"Ia",v:"150 km/h dan yuqori",nl:4,lw:3.75,sh:3.75,ed:.75,st:2.5,md:6,sf:1,bed:28.5,sl:15,aadt:"14000 dona dan ortiq",ax:13},Ia6:{n:"Ia",v:"150 km/h dan yuqori",nl:6,lw:3.75,sh:3.75,ed:.75,st:2.5,md:6,sf:1,bed:36,sl:15,aadt:"14000 dona dan ortiq",ax:13},Ib:{n:"Ib",v:"120 km/h dan yuqori",nl:4,lw:3.75,sh:3.75,ed:.75,st:2.5,md:5,sf:1,bed:27.5,sl:15,aadt:"14000 dona dan ortiq",ax:13},II:{n:"II",v:"120 km/h dan yuqori",nl:2,lw:3.75,sh:3.75,ed:.75,st:2.5,md:0,sf:0,bed:15,sl:15,aadt:"6000–14000 dona",ax:13},III:{n:"III",v:"100 km/h dan yuqori",nl:2,lw:3.5,sh:2.5,ed:.5,st:1.5,md:0,sf:0,bed:12,sl:15,aadt:"2000–6000 dona",ax:10},IV:{n:"IV",v:"80 km/h dan yuqori",nl:2,lw:3,sh:2,ed:.5,st:1,md:0,sf:0,bed:10,sl:15,aadt:"200–2000 dona",ax:10},V:{n:"V",v:"60 km/h dan yuqori",nl:1,lw:4.5,sh:1.75,ed:0,st:0,md:0,sf:0,bed:8,sl:15,aadt:"200 dona gacha",ax:10}},
  def:{cat:"II"},
- ctl:[["cat","Yo‘l toifasi","select",[["Ia","Ia — avtomagistral"],["Ib","Ib — tezkor yo‘l"],["II","II toifa"],["III","III toifa"],["IV","IV toifa"],["V","V toifa"]]]],
+ ctl:[["cat","Yo‘l toifasi","select",[["Ia","Ia — 4 tasmali (28,5 m)"],["Ia6","Ia — 6 tasmali (36 m, chizma)"],["Ib","Ib — tezkor yo‘l"],["II","II toifa"],["III","III toifa"],["IV","IV toifa"],["V","V toifa"]]]],
  calc(p){return Object.assign({},TPL.road.R[p.cat])},
  rows(c,p){const r=[["Harakat tezligi",c.v],["Harakat tasmalari soni",c.nl>=4?"4 va undan ortiq":String(c.nl)],["Harakat tasmasi kengligi",fm(c.lw,2)+" m"],["Yo‘l yoqasi kengligi",fm(c.sh,2)+" m"]];if(c.ed)r.push(["Yo‘l yoqasidagi chetki tasma",fm(c.ed,2)+" m"],["Yoqaning mustahkamlangan qismi",fm(c.st,1)+" m"]);if(c.md)r.push(["Markaziy ajratuvchi tasma (eng kam)",fm(c.md,0)+" m"],["Ajratuvchi tasma chetidagi xavfsizlik tasmasi","1 m"]);r.push(["Yo‘l poyi kengligi",fm(c.bed,1)+" m"],["Qatnov qismi ko‘ndalang nishabi",c.sl+" ‰"],["Harakat jadalligi (kun)",c.aadt],["Eng ko‘p yuklangan yakka o‘q",c.ax+" tonna"]);return r},
  msg(c,p){return["g",c.n+" toifali yo‘l: "+(c.nl>=4?"4 va undan ortiq":c.nl)+" harakat tasmasi (har biri "+fm(c.lw,2)+" m), yo‘l poyi "+fm(c.bed,1)+" m, hisobiy o‘q yuki "+c.ax+" t."+(c.md?" Markaziy ajratuvchi tasma "+fm(c.md,0)+" m.":"")]},
@@ -539,7 +539,7 @@ road:{
  fm:["Yo‘l poyi = yoqalar + harakat tasmalari + (bo‘lsa) markaziy ajratuvchi tasma. Masalan, Ia: 4 × 3,75 + 2 × 3,75 + 6 = 28,5 m","Yoqa: chetki tasma + mustahkamlangan qism + o‘tkazilmaydigan (maysazor) qism","Hisobiy o‘q yuki: I–II toifa 130 kN (13 tf), III–V toifa 100 kN (10 tf) — SHNQ 2.05.02-23, 57-band","Rasmdagi daraxt, avtomobil va to‘siqlar ko‘rgazma uchun; o‘lchamlar jadval bo‘yicha."],
  src:[["SHNQ 2.05.02-23: 6-jadval (yo‘l ko‘ndalang kesimining asosiy o‘lchamlari), 5-jadval (hisobiy tezliklar), 57-band","https://lex.uz/docs/-7205692"]],
  hud(c,p){return[c.n+" toifa","Yo‘l poyi "+fm(c.bed,1)+" m"]},
- build(g,p,c){const R=TPL.road;if(R._last!==p.cat){R._last=p.cat;O.th=.32;O.ph=1.2;O.r=40+c.bed*1.25}
+ build(g,p,c){const R=TPL.road;if(R._last!==p.cat){R._last=p.cat;O.ph=1.2;O.r=34+c.bed*1.3;O.th=.2}
   const B=c.bed,Lr=40,Pt=.9,Hh=3.4,run=(Hh-Pt)*1.5,half=c.md?c.nl/2:c.nl,shw=(B-c.nl*c.lw-c.md)/2,cw=half*c.lw,rnd=RNG(11+c.nl*7+Math.round(B));
   const gc=(w,h)=>{const q=document.createElement("canvas");q.width=w;q.height=h;return q};
   const grass=(x,w,h,x0)=>{x.fillStyle="#2e6125";x.fillRect(x0,0,w,h);const R2=RNG(77+x0);for(let i=0;i<w*h/14;i++){x.strokeStyle=R2()<.5?"#3f7d30":"#234d1c";x.lineWidth=1;const px=x0+R2()*w,py=R2()*h;x.beginPath();x.moveTo(px,py);x.lineTo(px+R2()*4-2,py-3-R2()*5);x.stroke()}for(let i=0;i<w*h/9000;i++){x.fillStyle=["#e8d860","#e89cc4","#f0f0f0"][i%3];x.fillRect(x0+R2()*w,R2()*h,2,2)}};
@@ -548,7 +548,7 @@ road:{
   const dims=[];segs.forEach((sg,si)=>{const w=Math.round(sg[1]*pp),x0=px(xm);if(sg[0]==="rd"){for(let q=0;q<half;q++)dims.push(["rd",xm+q*c.lw,c.lw])}else dims.push([sg[0],xm,sg[1]]);
    if(sg[0]==="rd"){paintLayer(tx,"asph",x0,0,w,chp,31+si);const nn=half;for(let i=1;i<nn;i++){tx.fillStyle="#f2f2f2";for(let y=0;y<chp;y+=pp*9)tx.fillRect(x0+i*c.lw*pp-3,y,6,pp*4.5)}for(let i=0;i<nn;i++)lanes.push({x:xm+(i+.5)*c.lw,dir:c.md?(xm<0?1:-1):(i<nn/2?1:-1)});
      tx.fillStyle="#f4f4f4";tx.fillRect(x0,0,7,chp);tx.fillRect(x0+w-7,0,7,chp)}
-   else if(sg[0]==="md")grass(tx,w,chp,x0);
+   else if(sg[0]==="md"){grass(tx,w,chp,x0);if(c.sf){const sw=Math.round(c.sf*pp);paintLayer(tx,"base",x0,0,sw,chp,12);paintLayer(tx,"base",x0+w-sw,0,sw,chp,13)}}
    else{const left=xm<0,ed=c.ed*pp,st=Math.round((c.st||Math.min(1,sg[1]*.6))*pp),gw=w-ed-st;
     if(left){grass(tx,Math.max(0,gw),chp,x0);paintLayer(tx,"base",x0+gw,0,st,chp,5);paintLayer(tx,"asph",x0+gw+st,0,w-gw-st,chp,9)}else{paintLayer(tx,"asph",x0,0,ed,chp,9);paintLayer(tx,"base",x0+ed,0,st,chp,5);grass(tx,Math.max(0,gw),chp,x0+ed+st)}}
    xm+=sg[1]});
@@ -573,23 +573,41 @@ road:{
   if(c.md){for(let z=-Lr/2+2;z<Lr/2;z+=3.2){const b=new T.Mesh(new T.IcosahedronGeometry(.55+rnd()*.25,1),new T.MeshStandardMaterial({color:0x2f8a3a,flatShading:true,roughness:1}));b.position.set((rnd()-.5)*c.md*.35,.45,z);g.add(b)}}
   /* to'siqlar */
   const rail=x=>{box(g,.14,.3,Lr,0xb8bfc8,x,.78,0,{metalness:.7,roughness:.4});for(let z=-Lr/2+1;z<Lr/2;z+=4)box(g,.12,.8,.12,0x8a9099,x,.4,z)};
-  if(["Ia","Ib","III"].includes(p.cat)){rail(-B/2+.4);rail(B/2-.4);if(c.md){rail(-c.md/2+.3);rail(c.md/2-.3)}}
-  if(p.cat==="V"){[-1,1].forEach(q=>{for(let z=-Lr/2+1;z<Lr/2;z+=3){box(g,.14,1,.14,0x7a5a36,q*(B/2+.5),.5,z);box(g,.08,.1,3,0x7a5a36,q*(B/2+.5),.85,z+1.5);box(g,.08,.1,3,0x7a5a36,q*(B/2+.5),.55,z+1.5)}})}
+  if(["Ia","Ib","III"].includes(c.n)){rail(-B/2+.4);rail(B/2-.4);if(c.md){rail(-c.md/2+.3);rail(c.md/2-.3)}}
+  if(c.n==="V"){[-1,1].forEach(q=>{for(let z=-Lr/2+1;z<Lr/2;z+=3){box(g,.14,1,.14,0x7a5a36,q*(B/2+.5),.5,z);box(g,.08,.1,3,0x7a5a36,q*(B/2+.5),.85,z+1.5);box(g,.08,.1,3,0x7a5a36,q*(B/2+.5),.55,z+1.5)}})}
   for(let z=-Lr/2+3;z<Lr/2;z+=10)[-1,1].forEach(q=>{box(g,.16,1,.16,0xf2f2f2,q*(B/2-.2),.5,z);box(g,.17,.25,.17,0xd33,q*(B/2-.2),.7,z)});
   /* chiroqlar */
-  if(["Ia","Ib","II"].includes(p.cat)){for(let z=-Lr/2+4;z<Lr/2;z+=11){[-1,1].forEach(q=>{if(p.cat==="II"&&q>0)return;const X=q*(B/2-.3);box(g,.18,9,.18,0x9aa1ab,X,4.5,z);box(g,2.2,.14,.14,0x9aa1ab,X-q*1.1,9,z);const lm=new T.Mesh(new T.SphereGeometry(.28,10,8),new T.MeshBasicMaterial({color:0xfff0b0}));lm.position.set(X-q*2.1,8.9,z);g.add(lm)})}}
+  if(["Ia","Ib","II"].includes(c.n)){for(let z=-Lr/2+4;z<Lr/2;z+=11){[-1,1].forEach(q=>{if(p.cat==="II"&&q>0)return;const X=q*(B/2-.3);box(g,.18,9,.18,0x9aa1ab,X,4.5,z);box(g,2.2,.14,.14,0x9aa1ab,X-q*1.1,9,z);const lm=new T.Mesh(new T.SphereGeometry(.28,10,8),new T.MeshBasicMaterial({color:0xfff0b0}));lm.position.set(X-q*2.1,8.9,z);g.add(lm)})}}
   /* avtomobillar */
   const car=(x,z,dir,col)=>{const gr=new T.Group();const b=new T.Mesh(new T.BoxGeometry(1.8,.6,4.2),new T.MeshStandardMaterial({color:col,roughness:.35,metalness:.4}));b.position.y=.7;gr.add(b);const cb=new T.Mesh(new T.BoxGeometry(1.6,.55,2.2),new T.MeshStandardMaterial({color:0x1d2630,roughness:.2,metalness:.5}));cb.position.set(0,1.25,-.2);gr.add(cb);[[-.9,1.3],[.9,1.3],[-.9,-1.3],[.9,-1.3]].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.38,.38,.28,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.z=Math.PI/2;w.position.set(q[0],.38,q[1]);gr.add(w)});const hl=new T.Mesh(new T.BoxGeometry(1.4,.14,.1),new T.MeshBasicMaterial({color:0xfff6c8}));hl.position.set(0,.8,2.12);gr.add(hl);gr.position.set(x,0,z);gr.rotation.y=dir>0?0:Math.PI;g.add(gr)};
   const truck=(x,z,dir)=>{const gr=new T.Group();const tr=new T.Mesh(new T.BoxGeometry(2.5,2.9,8.6),new T.MeshStandardMaterial({color:0xe9edf2,roughness:.5}));tr.position.set(0,2.1,-2);gr.add(tr);const cab=new T.Mesh(new T.BoxGeometry(2.4,2.3,2.2),new T.MeshStandardMaterial({color:0xcfd5dc,roughness:.4}));cab.position.set(0,1.75,3.4);gr.add(cab);const wi=new T.Mesh(new T.BoxGeometry(2.1,.8,.08),new T.MeshStandardMaterial({color:0x1d2630}));wi.position.set(0,2.3,4.52);gr.add(wi);[[1.1,3.2],[-1.1,3.2],[1.1,-1],[-1.1,-1],[1.1,-3],[-1.1,-3]].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.5,.5,.4,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.z=Math.PI/2;w.position.set(q[0],.5,q[1]);gr.add(w)});gr.position.set(x,0,z);gr.rotation.y=dir>0?0:Math.PI;g.add(gr)};
   const cols=[0x6b7a8a,0xdde2e8,0x7a1f1f,0x2b3a55];lanes.forEach((ln,i)=>{if(i===0&&c.nl>1)truck(ln.x,-6,ln.dir);else if(rnd()<.8)car(ln.x,-12+rnd()*30,ln.dir,cols[Math.floor(rnd()*4)]);if(i===1||c.nl>=4&&i===2)car(ln.x,4+rnd()*8,ln.dir,cols[Math.floor(rnd()*4)])});
   /* o'lcham chiziqlari */
-  const zf=Lr/2+.05;
-  const dim=(x0,x1,z,col)=>{col=col||0xffffff;const ym=.07;box(g,x1-x0,.04,.1,col,(x0+x1)/2,ym,z);[x0,x1].forEach(xx=>box(g,.1,.04,.9,col,xx,ym,z))};
-  const lab=[];const z1=Lr/2-1.6;
-  dims.forEach((d,di)=>{dim(d[1],d[1]+d[2],z1);const nm={rd:"",sh:"",md:""}[d[0]];lab.push([fm(d[2],d[2]%1?2:0)+" m",new T.Vector3(d[1]+d[2]/2,.1,z1),d[0]==="rd"?"B":"R",-.5,di%2?-.5:1.7])});
-  const z2=Lr/2-6.4;dim(-B/2,B/2,z2,0xffe066);lab.push(["Yo‘l poyi "+fm(B,1)+" m",new T.Vector3(0,.1,z2),"B",-.5,-.5]);
-  /* yoqa bo'laklari (o'ng tomon) */
-  if(c.ed){const z3=Lr/2-11,xr=B/2-shw,ed=c.ed,st=c.st,gr=Math.max(0,shw-ed-st);const parts=[[xr,ed,"Chetki"],[xr+ed,st,"Mustahkam"],[xr+ed+st,gr,"Maysa"]];parts.forEach((q,qi)=>{if(q[1]>.05){const zz=z3-(qi%2)*2.8;dim(q[0],q[0]+q[1],zz,0x9fe8ff);lab.push([fm(q[1],q[1]%1?2:0)+" m",new T.Vector3(q[0]+q[1]/2,.1,zz),"L",-.5,-.5])}})}
+  const zf=Lr/2+.45,lab=[];
+  const fv=v=>fm(v,Math.abs(v*100%10)>.01?2:(v%1?1:0));
+  const ext=(x,y)=>{const m=new T.Mesh(new T.BoxGeometry(.04,y,.04),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.45}));m.position.set(x,y/2,zf);g.add(m)};
+  const row=(parts,y,col,cls,tag)=>{parts.forEach((q,qi)=>{const x0=q[0],x1=q[0]+q[1];if(q[1]<.01)return;const m=new T.Mesh(new T.BoxGeometry(q[1],.14,.14),new T.MeshBasicMaterial({color:col}));m.position.set((x0+x1)/2,y,zf);g.add(m);[x0,x1].forEach(xx=>{const t=new T.Mesh(new T.BoxGeometry(.14,.8,.14),new T.MeshBasicMaterial({color:col}));t.position.set(xx,y,zf);t.rotation.z=.7;g.add(t);ext(xx,y)});
+    lab.push([(q[2]||fv(q[1])),new T.Vector3((x0+x1)/2,y+.05,zf),cls,-.5,(q[1]<1.2&&qi%2)?-1.9:-.35])})};
+  const L0=-B/2,sd=(side,x)=>{};
+  /* A qator: yoqa bo'laklari, tasmalar, xavfsizlik tasmasi */
+  const out=Math.max(0,shw-c.ed-c.st),A=[];let xx=L0;
+  const addA=(w)=>{if(w>.01){A.push([xx,w]);xx+=w}};
+  addA(out);addA(c.st);addA(c.ed);
+  if(c.md){for(let i=0;i<half;i++)addA(c.lw);addA(c.sf);xx+=c.md-2*c.sf;addA(c.sf);for(let i=0;i<half;i++)addA(c.lw)}else{for(let i=0;i<c.nl;i++)addA(c.lw)}
+  addA(c.ed);addA(c.st);addA(out);
+  row(A,2.2,0xffffff,"S");
+  /* B qator: yoqa va qatnov qismi */
+  if(c.ed){const Bp=[[L0,shw],[L0+shw,cw]];if(c.md){Bp.push([L0+shw+cw+c.md,cw])}else{}Bp.push([B/2-shw,shw]);row(Bp,5,0xffffff,"S")}
+  /* C qator: yarim yo'l poyi / ajratuvchi tasma */
+  if(c.md){const hb=shw+cw;row([[L0,hb],[L0+hb,c.md],[B/2-hb,hb]],7.8,0xffffff,"S")}
+  /* D qator: umumiy */
+  row([[L0,B,"Yo‘l poyi "+fv(B)+" m"]],c.md?10.6:7.8,0xffe066,"Y");
+  /* ko'ndalang nishab o'qlari */
+  const slp=(x0,x1,txt)=>{const m=new T.Mesh(new T.PlaneGeometry(1,1),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.0}));};
+  const arr=(xc,dirx,len)=>{const m=new T.MeshBasicMaterial({color:0xffffff});const sh=new T.Mesh(new T.BoxGeometry(len,.03,.12),m);sh.position.set(xc,.04,Lr/2-3);g.add(sh);const cn=new T.Mesh(new T.ConeGeometry(.3,.7,3),m);cn.rotation.z=-dirx*Math.PI/2;cn.rotation.x=Math.PI/2;cn.rotation.y=0;cn.position.set(xc+dirx*len/2,.04,Lr/2-3);cn.rotation.set(-Math.PI/2,0,-dirx*Math.PI/2);g.add(cn)};
+  let xl=L0+shw;lanes.forEach((ln,i)=>{const outward=ln.x<0?-1:1;arr(ln.x,outward,c.lw*.55)});
+  lab.push(["15–25 ‰|nishab",new T.Vector3(lanes[0].x,.08,Lr/2-3),"S",-.5,-.4]);
+  if(c.st)lab.push(["40 ‰",new T.Vector3(L0+out+c.st/2,.08,Lr/2-3),"S",-.5,-.4]);
   setLbl(lab);O.t.set(0,-1.2,-2)}
 }
 };
