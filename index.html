@@ -473,6 +473,15 @@ table.tbl td.act .btn{margin-left:4px}
 .nm-tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;cursor:pointer;text-align:left;font:inherit;color:inherit;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,background .2s}
 .nm-tile::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--ta,var(--brand-2))}
 .nm-tile[data-nmst=""]{--ta:#0d5aa7}.nm-tile[data-nmst="fund"]{--ta:#64748b}.nm-tile[data-nmst="ok"]{--ta:#1a7f4e}.nm-tile[data-nmst="upd"]{--ta:#b5731a}.nm-tile[data-nmst="old"]{--ta:#b23b3b}
+.nm-tile .kic{position:absolute;top:16px;right:14px;width:28px;height:28px;fill:none;stroke:var(--ta,var(--brand-2));stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;opacity:.85}
+.nm-tile .kd{stroke-dasharray:60;animation:kDraw 4s ease-in-out infinite}.nm-tile .kl{stroke-dasharray:20;animation:kDraw 4s ease-in-out .5s infinite}.nm-tile .kc{stroke-dasharray:16;animation:kDraw 3s ease-in-out infinite}
+.nm-tile .nlid{animation:nLid 2.6s ease-in-out infinite;transform-origin:4px 7px}
+.nm-tile .nspin{animation:kSpinZ 3.2s linear infinite;transform-origin:12px 12px}
+.nm-tile .nshake{animation:nShake 2.8s ease-in-out infinite;transform-origin:12px 20px}
+@keyframes nLid{0%,100%{transform:rotate(0)}40%{transform:rotate(-12deg)}}
+@keyframes kSpinZ{to{transform:rotate(360deg)}}
+@keyframes nShake{0%,70%,100%{transform:rotate(0)}78%{transform:rotate(-5deg)}86%{transform:rotate(5deg)}94%{transform:rotate(-3deg)}}
+@media(prefers-reduced-motion:reduce){.nm-tile .kic *{animation:none!important}}
 .nm-tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,40,80,.12)}
 .nm-tile b{display:block;font-size:24px;font-family:var(--serif,inherit);color:var(--ta,var(--ink));font-variant-numeric:tabular-nums}
 .nm-tile span{font-size:13.5px;color:var(--muted)}
@@ -2298,7 +2307,8 @@ function renderNorms(){
   nmBuildFilters();
   const c=k=>norms.filter(n=>k.includes(n.status)).length;
   const tiles=[["","nm_t_all",norms.length],["fund","nm_t_fund",c(["fund"])],["ok","nm_t_ok",c(["active","amended"])],["upd","nm_t_upd",c(["updating","draft"])],["old","nm_t_old",c(["replaced","cancelled"])]];
-  const tilesHtml=tiles.map(([k,l,v])=>`<button type="button" class="nm-tile ${nmStatus===k?"on":""}" data-nmst="${k}"><b data-n="${v}">${fmt(v)}</b><span>${t(l)}</span></button>`).join("");
+  const NIC={"": "<path class=\"kd\" d=\"M8 3h7l4 4v12H8z\"/><path d=\"M5 7v14h11\" opacity=\".6\"/><path class=\"kl\" d=\"M11 12h5M11 15h5\"/>", "fund": "<g class=\"nlid\"><path d=\"M3.5 5h17v4h-17z\"/></g><path d=\"M5 9v10h14V9\"/><path class=\"kl\" d=\"M10 13h4\"/>", "ok": "<circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path class=\"kc\" d=\"M8 12.3l2.8 2.8 5.2-5.6\"/>", "upd": "<g class=\"nspin\"><path d=\"M20 12a8 8 0 0 1-13.7 5.6M4 12a8 8 0 0 1 13.7-5.6\"/><path d=\"M18 3v4h-4M6 21v-4h4\"/></g>", "old": "<g class=\"nshake\"><path d=\"M8 3h7l4 4v14H8z\"/></g><path class=\"kc\" d=\"M10.5 11.5l5 5M15.5 11.5l-5 5\"/>"};
+  const tilesHtml=tiles.map(([k,l,v])=>`<button type="button" class="nm-tile ${nmStatus===k?"on":""}" data-nmst="${k}"><svg class="kic" viewBox="0 0 24 24" aria-hidden="true">${NIC[k]||""}</svg><b data-n="${v}">${fmt(v)}</b><span>${t(l)}</span></button>`).join("");
   if($("nmTiles").__h!==tilesHtml){const first=!$("nmTiles").__h;$("nmTiles").innerHTML=tilesHtml;$("nmTiles").__h=tilesHtml;if(first)animNum($("nmTiles"))}
   $("nmStatus").innerHTML="";
   $("nmLegend").innerHTML=`<dl>${NM_ST.map(s=>`<dt>${nst(s)}</dt><dd>${esc(t("lg_"+s))}</dd>`).join("")}</dl>`;
@@ -2648,8 +2658,8 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="stage4.js?v=20261129m"></script>
 <script src="journal.js?v=20261129n"></script>
 <script src="defenses.js?v=20261207c"></script>
-<script src="sim.js?v=20261214e"></script>
-<script src="lab.js?v=20261214e"></script>
+<script src="sim.js?v=20261214f"></script>
+<script src="lab.js?v=20261214f"></script>
 <script src="harmon.js?v=20261130a"></script>
 <script src="roadcat.js?v=20261213a"></script>
 <script src="navgroups.js?v=20261213a"></script>
