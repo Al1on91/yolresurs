@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AvtoyulResurs.uz — 3D laboratoriya</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
 <script src="kit3d.js?v=20261210c"></script>
 <style>
 :root{color-scheme:dark;--bg:#070d1a;--bg2:#0b1426;--panel:rgba(255,255,255,.05);--line:rgba(255,255,255,.12);--ink:#eef3fb;--mut:#93a3bd;--blue:#3b7bff;--cyan:#38d6ff;--g:#2fd39a;--y:#ffb020;--r:#ff5a5a}
@@ -968,11 +969,16 @@ axl:{
  fm:["Ekvivalent koeffitsient: f = (W / 80)^m, W — o‘q yuki, kN; m ≈ 4 (AASHO yo‘l sinovi bo‘yicha taxminiy qoida)","ESAL = Σ n_i · f_i — bir sutkadagi ekvivalent standart o‘qlar soni","Hisobiy muddatda: ESAL · 365 · yillar (o‘sish koeffitsienti kiritilmagan)","To‘rtinchi daraja qoidasining aniqligi tortishuvli: qoplama qalinligi, iqlim va o‘q turi ta’sir qiladi; ba’zi tadqiqotlar uchinchi darajaga yaqinroq natija beradi","Aniq ekvivalent koeffitsientlar uchun amaldagi yo‘l qoplamasi hisob usulidan foydalaning"],
  src:[["Fourth power law (to‘rtinchi daraja qoidasi)","https://en.wikipedia.org/wiki/Fourth_power_law"],["FHWA — Load equivalence factors (ESAL tushunchasi)","https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf"]],
  hud(c,p){return["ESAL/sutka "+fm(c.d,0),fm(c.tot/1e6,1)+" mln"]},
- cam:[.5,1.1,50],
- build(g,p,c){ensureK3();const mx=Math.max(...c.e,1);box(g,30,.3,10,0x44474d,0,-.15,0);
-  const cols=[0x2fd39a,0xffb020,0xd42a2a],ws=[p.w1,p.w2,p.w3],L=[];
-  for(let i=0;i<3;i++){const h=Math.max(.2,c.e[i]/mx*11),x=-9+i*9;box(g,4,h,4,cols[i],x,h/2,0);const tr=K3.v.truck("#c8161a",{bed:"#8a9099"});tr.scale.setScalar(.38);tr.rotation.y=Math.PI/2;tr.position.set(x,h+.1,0);g.add(tr);L.push([ws[i]+" kN: "+fm(c.share[i],0)+" %|"+ws[i]+" kN",new T.Vector3(x,h+3,0),["G","Y","R"][i]])}
-  setLbl(L);O.t.set(0,5,0)}
+ cam:[.55,.9,34],
+ build(g,p,c){ensureK3();const cols=[0x3ddbc5,0xffcb55,0xff676e],ws=[p.w1,p.w2,p.w3],XS=[-4.05,0,4.05],ZS=[-1.65,-2.08,-2.18],L=[],arr=[],rings=[];
+  for(let i=0;i<3;i++){const x=XS[i],z=ZS[i];
+   const ar=new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(x,3.35+ws[i]/150,z),.7+ws[i]/90,cols[i],.35,.25);g.add(ar);arr.push(ar);
+   const dep=Math.min(.98,.25+ws[i]/180*.7);for(let k=1;k<=3;k++){const pts=[];for(let q=0;q<=40;q++){const th=Math.PI*q/40;pts.push(new T.Vector3(x+1.83,-dep*(k/3)*Math.sin(th),z+(.32+.28*k)*Math.cos(th)))}const ln=new T.Line(new T.BufferGeometry().setFromPoints(pts),new T.LineBasicMaterial({color:cols[i],transparent:true,opacity:.8}));g.add(ln);rings.push(ln)}
+   L.push([ws[i]+" kN: "+fm(c.share[i],0)+" %|"+ws[i]+" kN",new T.Vector3(x,3.6+ws[i]/150,z),["G","Y","R"][i]])}
+  let tt=0;ANIMS.push(dt=>{tt+=dt;arr.forEach((a,i)=>{a.position.y=Math.sin(tt*3+i)*.12});rings.forEach((r,i)=>{r.material.opacity=.45+.4*Math.sin(tt*2.2-(i%3)*.8)})});
+  const done=m=>{if(G!==g)return;const mm=m.clone(true);g.add(mm)};
+  if(window.__ESAL)done(window.__ESAL);else if(T.GLTFLoader){new T.GLTFLoader().load("esal.glb?v=20261213u",gl=>{window.__ESAL=gl.scene;done(gl.scene)},undefined,()=>{})}else{box(g,30,.3,10,0x44474d,0,-.15,0)}
+  setLbl(L);O.t.set(0,.45,0)}
 },
 
 noi:{
