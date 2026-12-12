@@ -560,18 +560,28 @@ mar:{
  fm:["Barqarorlik S — namunani yon tomondan siqishda maksimal yuk, kN","Oqish F — maksimal yukdagi deformatsiya, mm","Marshall nisbati Q = S / F, kN/mm (qattiqlik ko‘rsatkichi)","Havo bo‘shlig‘i Va = (1 − Gmb / Gmm) · 100 %","Talab chegaralari yo‘l toifasi, aralashma turi va amaldagi hujjatga bog‘liq — maydonlarga loyiha hujjatidagi qiymatni kiriting (ko‘rsatilgan sonlar namunaviy)","Egri chiziq sxematik: haqiqiy sinovda yuk–deformatsiya yozuvi asbobdan olinadi"],
  src:[["ASTM D6927: Standard Test Method for Marshall Stability and Flow of Asphalt Mixtures","https://store.astm.org/d6927-22.html"],["O‘zbekiston asfaltbeton standartlari (O‘z DSt) va Milliy qurilish spetsifikatsiyasi — talab chegaralari uchun","https://avtoyulnorma.uz/uz"]],
  hud(c,p){return["S = "+fm(p.st,1)+" kN","F = "+fm(p.fl,1)+" mm","Va = "+fm(c.va,1)+" %"]},
- cam:[.5,1.1,36],
- build(g,p,c){box(g,16,.6,16,0x20242c,0,-.3,0);const k=p.sh/100,d=p.fl*k*.35;const H=6.35-d;
-  const cy=5.4,sp=new T.Mesh(new T.CylinderGeometry(5.08,5.08,6.35,48),new T.MeshStandardMaterial({map:TM('asph',3,1,5),roughness:.9}));sp.rotation.x=Math.PI/2;sp.scale.set(1,1,1);sp.scale.x=1;sp.scale.z=1;sp.position.set(0,cy,0);sp.scale.y=1;g.add(sp);
-  sp.scale.set(1,1,Math.max(.8,H/6.35));
-  const jm=new T.MeshStandardMaterial({color:0xd8dee6,metalness:.5,roughness:.45,side:T.DoubleSide});
-  const jawLo=new T.Mesh(new T.CylinderGeometry(5.5,5.5,6.9,48,1,true,-Math.PI/2,Math.PI),jm);jawLo.rotation.x=Math.PI/2;jawLo.position.set(0,cy-d*.5,0);g.add(jawLo);
-  const jawUp=new T.Mesh(new T.CylinderGeometry(5.5,5.5,6.9,48,1,true,Math.PI/2,Math.PI),jm);jawUp.rotation.x=Math.PI/2;jawUp.position.set(0,cy+d*.5,0);g.add(jawUp);
-  box(g,12,.8,9,0x2c5ca8,0,cy-5.7-d*.5,0);box(g,2,.8,2,0x8a929c,0,cy+5.9+d*.5,0);
-  box(g,1.5,6,1.5,0x8a929c,0,cy+9.2+d*.5,0);
-  g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,cy+16,0),Math.min(5,1+p.st*.25*Math.max(.15,k)),0xc8161a,1,.8));
-  setLbl([["Asfaltbeton namuna Ø 101,6 mm|Namuna",new T.Vector3(-5.6,cy,3),"L"],["Siquvchi plita|Plita",new T.Vector3(5.6,cy+3,3),"R"],["S = "+fm(p.st*k,1)+" kN|"+fm(p.st*k,1)+" kN",new T.Vector3(0,cy+17,0),"B"]]);
-  O.t.set(0,7,0)}
+ cam:[.45,1.15,64],
+ build(g,p,c){const k=p.sh/100,d=p.fl*k*.5,cy=17;
+  const blue=new T.MeshStandardMaterial({color:0x1f5fbf,roughness:.45,metalness:.25}),chrome=new T.MeshStandardMaterial({color:0xdfe4ea,roughness:.2,metalness:.9}),grey=new T.MeshStandardMaterial({color:0xb7bec6,roughness:.35,metalness:.7});
+  const M=(geo,mat,x,y,z)=>{const m=new T.Mesh(geo,mat);m.position.set(x,y,z);g.add(m);return m};
+  M(new T.BoxGeometry(22,8,13),blue,0,4,0);
+  const pc=document.createElement("canvas");pc.width=256;pc.height=128;const px=pc.getContext("2d");px.fillStyle="#c9ced4";px.fillRect(0,0,256,128);px.fillStyle="#c0262d";px.font="bold 20px system-ui";px.textAlign="center";px.fillText("MARSHALL TESTER",128,24);px.fillStyle="#1b2a2a";px.fillRect(20,36,110,70);px.fillStyle="#9fe0c0";px.font="bold 15px monospace";px.fillText(fm(p.st*k,1)+" kN",75,64);px.fillText(fm(p.fl*k,1)+" mm",75,90);px.fillStyle="#555";for(let i=0;i<3;i++)for(let j=0;j<4;j++)px.fillRect(140+j*17,40+i*17,13,13);px.fillStyle="#d42a2a";px.beginPath();px.arc(232,70,12,0,7);px.fill();
+  const pt=new T.CanvasTexture(pc);pt.encoding=T.sRGBEncoding;M(new T.PlaneGeometry(18,7),new T.MeshStandardMaterial({map:pt,roughness:.5}),0,4,6.52);
+  [-9,9].forEach(x=>{M(new T.CylinderGeometry(.8,.8,27,20),chrome,x,8+13.5,-1);M(new T.CylinderGeometry(1.2,1.2,.8,20),grey,x,8.4,-1)});
+  M(new T.BoxGeometry(23,2.6,5),blue,0,35.3,-1);
+  M(new T.BoxGeometry(3,5,3),grey,0,31,-1);M(new T.CylinderGeometry(1,1,2.4,20),chrome,0,27.5,-1);
+  M(new T.CylinderGeometry(2.4,2.4,.8,24),grey,0,8.4,0);M(new T.CylinderGeometry(1.6,1.6,.6+(cy-8.2-8.8)*0+0.1,20),grey,0,8.9,0);
+  const jaw=(up)=>{const sh=new T.Shape();const w=7,h=8.2;if(up){sh.moveTo(-w,0);sh.lineTo(w,0);sh.lineTo(w,h);sh.lineTo(-w,h)}else{sh.moveTo(-w,0);sh.lineTo(w,0);sh.lineTo(w,-h);sh.lineTo(-w,-h)}sh.closePath();const hole=new T.Path();if(up)hole.absarc(0,0,5.25,Math.PI,0,false);else hole.absarc(0,0,5.25,0,Math.PI,false);hole.lineTo(-5.25,0);
+   const s2=new T.Shape();if(up){s2.moveTo(-w,h);s2.lineTo(-w,0);s2.lineTo(-5.25,0);s2.absarc(0,0,5.25,Math.PI,0,true);s2.lineTo(w,0);s2.lineTo(w,h);s2.closePath()}else{s2.moveTo(-w,-h);s2.lineTo(-w,0);s2.lineTo(-5.25,0);s2.absarc(0,0,5.25,Math.PI,2*Math.PI,false);s2.lineTo(w,0);s2.lineTo(w,-h);s2.closePath()}
+   const gm=new T.ExtrudeGeometry(s2,{depth:7.2,bevelEnabled:false,curveSegments:32});gm.translate(0,0,-3.6);return gm};
+  M(jaw(false),blue,0,cy-d*.5,0);M(jaw(true),blue,0,cy+d*.5,0);
+  M(new T.CylinderGeometry(.35,.35,6,12),chrome,-5.8,cy-d*.5-4,-3.8);M(new T.CylinderGeometry(.35,.35,6,12),chrome,5.8,cy-d*.5-4,-3.8);
+  const spm=new T.MeshStandardMaterial({map:TM('asph',3,1,5),roughness:.95});const sp=M(new T.CylinderGeometry(5.08,5.08,6.35,48),spm,0,cy,0);sp.rotation.x=Math.PI/2;sp.scale.set(1,1,1);sp.scale.y=1;sp.scale.z=Math.max(.8,1-d/10.16*1);sp.scale.x=1+d/10.16*.6;
+  // indikator (soat) o'ng tomonda
+  M(new T.CylinderGeometry(2.2,2.2,1.2,28),grey,11,cy+6,-1).rotation.x=Math.PI/2;M(new T.CylinderGeometry(.25,.25,10,10),chrome,11,cy+1,-1);
+  g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(0,cy+25,-1),Math.min(5,1+p.st*.25*Math.max(.15,k)),0xc8161a,1,.8));
+  setLbl([["Asfaltbeton namuna Ø 101,6 mm|Namuna",new T.Vector3(-5.5,cy,4),"L"],["Egri plitalar (jag‘lar)|Plita",new T.Vector3(7.5,cy+6,3),"R"],["Yuk datchigi|Datchik",new T.Vector3(1.7,31,0.5),"R"],["S = "+fm(p.st*k,1)+" kN|"+fm(p.st*k,1)+" kN",new T.Vector3(0,cy+27,-1),"B"]]);
+  O.t.set(0,18,0)}
 },
 
 bit:{
