@@ -369,6 +369,83 @@ mix:{
   const pl=box(g,W*3+gap*2+3,.3,W+3,0x2b2d31,0,-.15,0);
   setLbl([["Mineral material "+fm(c.agg,1)+" %|Mineral",new T.Vector3(X[0],H[0]+.6,0),"L",-.5,-1],["Bitum "+fm(c.bin,1)+" %|Bitum",new T.Vector3(X[1],H[1]+.6,0),"B",-.5,-1],["Havo "+fm(c.Va,1)+" %|Havo",new T.Vector3(X[2],H[2]+.6,0),"B",-.5,-1]]);
   O.t.set(0,Hh/2.4,0)}
+},
+cap:{
+ name:"Ko‘prik yuk ko‘tarish",
+ title:"Ko‘prik to‘sinining yuk ko‘tarish qobiliyati (ruxsat etilgan massa)",
+ desc:"Uch o‘qli avtomobil ko‘prikdan o‘tganda to‘sinda qancha eguvchi moment hosil bo‘ladi va u to‘sinning ruxsat etilgan momentidan oshadimi? Natijada ruxsat etilgan eng katta massa chiqadi — yo‘l belgisi (3.11) shunga qarab qo‘yiladi.",
+ def:{L:20,Mlim:1500,m:44,a:1.4,kq:.6,dyn:"1"},
+ ctl:[["L","Oraliq uzunligi L","m",6,40,1,0],["Mlim","To‘sinning vaqtinchalik yukka ruxsat etilgan momenti [M]","kN·m",300,8000,50,0],["m","Avtomobil massasi","t",10,80,1,0],["a","O‘qlar orasidagi masofa","m",1,6,.1,1],["kq","Ko‘ndalang taqsimlanish koeffitsienti kq","",.2,1,.01,2],["dyn","Qoplama holati — dinamik koeffitsient 1+μ (IQN 32-04, 1.19–1.20)","select",[["1","Qoplama silliq: 1+μ = 1,0 (namunaviy)"],["1.4","Alohida nuqsonlar ≤100 mm: 1,4"],["1.7","Davriy nuqsonlar ≥50 mm, tezlik ≥60 km/s: 1,7"],["1.15","Davriy nuqsonlar, tezlik ≤30 km/s: 1,15"]]]],
+ calc(p){const g=9.81,P=p.m*g/3,N=100;let best=0,bs=0,bn=3;
+  for(let s=-2*p.a;s<=p.L;s+=.1){const on=[s,s+p.a,s+2*p.a].filter(x=>x>=0&&x<=p.L);if(!on.length)continue;
+   for(let i=0;i<=N;i++){const x=p.L*i/N;let M=0;for(const xj of on)M+=P*(xj<=x?xj*(p.L-x)/p.L:x*(p.L-xj)/p.L);if(M>best){best=M;bs=s;bn=on.length}}}
+  const m0=bn>2?1:bn===2?1.05:1.15,dy=parseFloat(p.dyn),M=best*m0*p.kq*dy,k=M/p.Mlim;return{P,best,bs,bn,m0,dy,M,k,mal:p.m/k}},
+ rows(c,p){return [["Bir qator avtomobildan eng katta moment M₀",fm(c.best,0)+" kN·m"],["Hisobiy moment M = M₀·kq·m₀·(1+μ)",fm(c.M,0)+" kN·m"],["Ruxsat etilgan moment [M]",fm(p.Mlim,0)+" kN·m"],["To‘sin zo‘riqish darajasi",fm(c.k*100,0)+" %",c.k>1?"r":c.k>.9?"y":"g"],["Ruxsat etilgan massa (taxminiy)",fm(c.mal,0)+" t",c.k>1?"r":"g"]]},
+ msg(c,p){if(c.k>1)return["r","Avtomobil massasi ("+fm(p.m,0)+" t) to‘sinning ruxsat etilgan momentidan oshadi. Shu to‘sin uchun eng ko‘pi bilan taxminan "+fm(c.mal,0)+" t ga ruxsat berish mumkin — massa cheklash belgisi (3.11) qo‘yiladi."];if(c.k>.9)return["y","Zo‘riqish "+fm(c.k*100,0)+" %: chegaraga yaqin. Taxminiy ruxsat etilgan massa "+fm(c.mal,0)+" t."];return["g","To‘sin bu yukni ko‘taradi (zo‘riqish "+fm(c.k*100,0)+" %); taxminiy ruxsat etilgan massa "+fm(c.mal,0)+" t."]},
+ chart(x,w,h,c,p){barCh(x,w,h,[["Avtomobil momenti",c.M,c.k>1?"#ff5a5a":c.k>.9?"#ffb020":"#5cc8ff",fm(c.M,0)+" kN·m"],["Ruxsat [M]",p.Mlim,"#2fd39a",fm(p.Mlim,0)+" kN·m"]],"Eguvchi moment, kN·m")},
+ fm:["Hisobiy moment: M = M₀ · kq · m₀ (IQN 32-04*, 5.3-band, (11)-formula); M₀ — bir qator avtomobil yukidan eng noqulay holatdagi moment","m₀ = 1,0 (oraliqda 2 tadan ko‘p o‘q), 1,05 (2 ta o‘q), 1,15 (1 ta o‘q) — 5.3-band","Dinamik koeffitsient 1+μ: alohida nuqsonlarda (≤100 mm) 1,4; davriy nuqsonlarda (≥50 mm) 60 km/s va undan yuqori tezlikda 1,7, 30 km/s gacha 1,15 — 1.19, 1.20-bandlar","Shart: S(vaqtinchalik) ≤ [S] (1.13-band). Ruxsat etilgan massa m·[M]/M ko‘rinishida taxmin qilingan (moment massaga chiziqli bog‘liq)","Soddalashtirish: uch o‘qli avtomobil massasi o‘qlarga teng taqsimlangan, to‘sin oddiy tayanchli; [M] va kq real to‘sin uchun tekshiruv/sinov va hisob natijasidan olinadi — bu yerdagi boshlang‘ich qiymatlar namunaviy."],
+ src:[["IQN 32-04*: Foydalanishdagi avtomobil yo‘l ko‘priklari temirbeton to‘sinli oraliq qurilmalarining yuk ko‘tarish qobiliyatini aniqlash yo‘riqnomasi (2024) — avtoyulnorma.uz","https://avtoyulnorma.uz/uz"],["SHNQ 2.05.03-22 «Ko‘priklar va quvurlar» (AK yuklamasi, dinamik koeffitsient)","https://lex.uz/docs/6130301"]],
+ hud(c,p){return["Zo‘riqish "+fm(c.k*100,0)+" %","Ruxsat "+fm(c.mal,0)+" t"]},
+ cam:[.5,1.05,38],
+ build(g,p,c){const N=40,L=p.L,dx=L/N,P=c.P,hs=c.k;
+  box(g,L,1.1,5,0x9aa1ab,0,0,0);edges(g,box(g,L,1.1,5,0x9aa1ab,0,0,0));
+  box(g,2.2,5,5.6,0x8a8f98,-L/2-1.1,-3.3,0);box(g,2.2,5,5.6,0x8a8f98,L/2+1.1,-3.3,0);
+  const Mx=(x)=>{let M=0;[c.bs,c.bs+p.a,c.bs+2*p.a].filter(q=>q>=0&&q<=L).forEach(xj=>{M+=P*(xj<=x?xj*(L-x)/L:x*(L-xj)/L)});return M};
+  const Mm=Math.max(1,c.best);
+  for(let i=0;i<N;i++){const x=(i+.5)*dx,f=Math.min(1,hs*Mx(x)/Mm),h=Math.max(.05,4*Mx(x)/Mm),col=new T.Color().setHSL(.34*(1-f),.8,.5);box(g,dx*.92,h,4.2,col.getHex(),-L/2+x,-.55-h/2,0)}
+  [c.bs,c.bs+p.a,c.bs+2*p.a].forEach(xj=>{if(xj<0||xj>L)return;const X=-L/2+xj;box(g,1,1,2.2,0x2b2d31,X,1.6,0);g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(X,5.2,0),3.2,0xc8161a,.9,.7))});
+  const x0=-L/2+Math.max(0,c.bs),x1=-L/2+Math.min(L,c.bs+2*p.a);box(g,Math.max(1,x1-x0)+1.4,.9,2.4,0xc8161a,(x0+x1)/2,2.5,0);
+  setLbl([["Ko‘prik to‘sini|To‘sin",new T.Vector3(-L/2+3,.6,2.6),"L"],["Avtomobil "+fm(p.m,0)+" t|"+fm(p.m,0)+" t",new T.Vector3((x0+x1)/2,5.8,0),"B"],["Moment diagrammasi|Moment",new T.Vector3(0,-5.2,2.2),"B"],["Zo‘riqish "+fm(c.k*100,0)+" %|"+fm(c.k*100,0)+" %",new T.Vector3(L/2-3,-2.4,2.2),"R",-.5,0]]);
+  O.t.set(0,-1.5,0)}
+},
+fric:{
+ name:"Ishqalanish",
+ title:"G‘ildirakning qoplama bilan tishlashishi va to‘xtash masofasi",
+ desc:"Nam qoplamada g‘ildirak qanchalik ilashadi? Tishlashish koeffitsienti pasaysa, avtomobilning to‘xtash masofasi qanchaga uzayishini ko‘ring va SHNQ 58-jadvalidagi talab bilan solishtiring.",
+ def:{cond:"0.45",phi:.45,v:60,i:0,tr:1},
+ ctl:[["cond","Harakat sharoiti (SHNQ 2.05.02-23, 58-jadval)","select",[["0.45","Yengil sharoit: talab φ ≥ 0,45"],["0.5","Qiyinlashgan sharoit: talab φ ≥ 0,50"],["0.6","Xavfli sharoit: talab φ ≥ 0,60"]]],["phi","O‘lchangan tishlashish koeffitsienti φ","",.15,.8,.01,2],["v","Tezlik","km/soat",20,120,5,0],["i","Bo‘ylama nishab (+ ko‘tarilish, − tushish)","%",-8,8,1,0],["tr","Haydovchining reaksiya vaqti","s",.5,2.5,.1,1]],
+ calc(p){const v=p.v/3.6,g=9.81,req=parseFloat(p.cond),i=p.i/100,br=f=>{const d=f+i;return d>.02?v*v/(2*g*d):250},Sr=v*p.tr,Sb=Math.min(250,br(p.phi)),Sq=Math.min(250,br(req));return{req,Sr,Sb,Sq,tot:Sr+Sb,totq:Sr+Sq,ok:p.phi>=req}},
+ rows(c,p){return [["Talab qilingan φ (58-jadval)",fm(c.req,2)],["O‘lchangan φ",fm(p.phi,2),c.ok?"g":"r"],["Reaksiya masofasi",fm(c.Sr,1)+" m"],["Tormozlanish masofasi",fm(c.Sb,1)+" m"],["Umumiy to‘xtash masofasi",fm(c.tot,1)+" m",c.ok?"g":"r"]]},
+ msg(c,p){if(!c.ok)return["r","φ = "+fm(p.phi,2)+" talab qilingan "+fm(c.req,2)+" dan past: "+fm(p.v,0)+" km/soat tezlikda to‘xtash masofasi talab darajasidagiga nisbatan taxminan "+fm(c.tot-c.totq,1)+" m uzayadi. Qoplamaning g‘adir-budurligi va ilashish xususiyatini tiklash kerak."];return["g","Tishlashish koeffitsienti talabga javob beradi (φ ≥ "+fm(c.req,2)+"). SHNQ 54-bandi: nam qoplamada 60 km/soat tezlikda kamida 0,45 bo‘lishi lozim."]},
+ chart(x,w,h,c,p){barCh(x,w,h,[["Talab bo‘yicha",c.totq,"#2fd39a",fm(c.totq,1)+" m"],["O‘lchangan φ bilan",c.tot,c.ok?"#5cc8ff":"#ff5a5a",fm(c.tot,1)+" m"]],"To‘xtash masofasi, m")},
+ fm:["Reaksiya masofasi: S₁ = v · t  (v — m/s, t — reaksiya vaqti)","Tormozlanish masofasi: S₂ = v² / (2 · g · (φ ± i))  (i — nishab; ko‘tarilishda +, tushishda −)","To‘xtash masofasi: S = S₁ + S₂","SHNQ 2.05.02-23, 54-band: nam toza qoplamada 60 km/soat tezlikda φ ≥ 0,45 (quruq 0,6); 383-band, 58-jadval: yengil sharoit 0,45, qiyinlashgan 0,50, xavfli 0,60 (I–III toifa yo‘llar)","To‘liq blokirovka bilan tormozlash taxmin qilingan; haqiqiy avtomobilda ABS, shina va yuk ta’sir qiladi."],
+ src:[["SHNQ 2.05.02-23 «Avtomobil yo‘llari. Loyihalash talablari»: 54-band, 383-band, 58-jadval","https://lex.uz/docs/-7205692"]],
+ hud(c,p){return["φ = "+fm(p.phi,2),"S = "+fm(c.tot,0)+" m"]},
+ cam:[.5,1.05,46],
+ build(g,p,c){const tm=Math.max(40,c.tot,c.totq),k=38/tm,x0=-19;
+  box(g,42,.3,7,0x2b2d31,0,-.15,0);
+  const seg=(a,b,col,h)=>{const w=Math.max(.05,(b-a)*k);box(g,w,.12,2,col,x0+a*k+w/2,h,0)};
+  seg(0,c.Sr,0xffb020,.1);seg(c.Sr,c.Sr+c.Sb,c.ok?0x5cc8ff:0xd9483b,.1);
+  const xe=x0+(c.Sr+c.Sq)*k;box(g,.3,3,.3,0x2fd39a,xe,1.5,2.8);box(g,.3,.12,5.6,0x2fd39a,xe,.1,0);
+  const xr=x0+c.tot*k;box(g,.3,3,.3,c.ok?0x5cc8ff:0xd9483b,xr,1.5,-2.8);
+  box(g,3.4,1,2,0xc8161a,x0,.8,0);box(g,1.8,.8,1.8,0x7d848e,x0-.2,1.6,0);
+  setLbl([["Reaksiya "+fm(c.Sr,1)+" m|"+fm(c.Sr,0)+" m",new T.Vector3(x0+c.Sr*k/2,.4,1.6),"B"],["Tormozlanish "+fm(c.Sb,1)+" m|"+fm(c.Sb,0)+" m",new T.Vector3(x0+(c.Sr+c.Sb/2)*k,.4,-1.6),"B"],["Talab bo‘yicha to‘xtash nuqtasi|Talab",new T.Vector3(xe,3.4,2.8),"B"],["Avtomobil|Avto",new T.Vector3(x0,2.6,0),"L"]]);
+  O.t.set(0,0,0)}
+},
+comp:{
+ name:"Zichlash",
+ title:"Grunt zichlash darajasi (zichlanish koeffitsienti)",
+ desc:"Yo‘l poyi grunti yetarlicha zichlanganmi? Dalada o‘lchangan zichlikni laboratoriyadagi eng yuqori zichlik bilan solishtirib, zichlanish koeffitsientini toping va SHNQ 36-jadvalidagi talab bilan taqqoslang.",
+ def:{rmax:1.95,rf:1.88,rs:2.7,zone:"c",clim:"2",type:"k"},
+ TB:{a:{k:[[.95,.96],[1,1.02],[.98,1]],l:[[.95,.96],[.98,1],[.96,.98]]},b:{k:[[.95,.96],[.98,1],[.96,.98]],l:[[.95,.98],[.96,.98],[.96,.96]]},c:{k:[[.95,.95],[.96,.96],[.94,.94]],l:[[.95,.95],[.94,.94],[.94,.94]]},d:{k:[[.95,.95],[.98,1],[.97,.97]],l:[[.95,.95],[.98,.98],[.98,.98]]},e:{k:[null,[.95,.95],[.95,.95]],l:[null,[.95,.95],[.95,.95]]}},
+ ctl:[["rmax","Standart zichlashdagi eng katta quruq zichlik ρd,max","g/sm³",1.5,2.3,.01,2],["rf","Dalada o‘lchangan quruq zichlik ρd","g/sm³",1.4,2.3,.01,2],["rs","Grunt zarralari zichligi ρs","g/sm³",2.6,2.8,.01,2],["zone","Yo‘l poyi elementi (36-jadval)","select",[["a","Ishchi qatlam, qoplamadan Hyt+0,4 m gacha"],["b","Ishchi qatlam, Hyt+0,4 … 1,5 m"],["c","Ko‘tarmaning suv bosmaydigan qismi, 1,5–6 m"],["d","Ko‘tarmaning suv bosadigan qismi, 1,5–6 m"],["e","O‘ymaning mavsumiy muzlashdan pastdagi qatlami, 1,2 m gacha"]]],["clim","Yo‘l-iqlim mintaqasi","select",[["1","I"],["2","II, IV"],["3","III"]]],["type","Yo‘l to‘shamasi turi","select",[["k","Mukammal"],["l","Yengillashtirilgan va o‘tuvchi"]]]],
+ calc(p){const K=p.rf/p.rmax,r=TPL.comp.TB[p.zone][p.type][parseInt(p.clim)-1];return{K,r,req:r?r[0]:0,ok:r?K>=r[0]:true,n:1-p.rf/p.rs,need:r?r[0]*p.rmax:0}},
+ rows(c,p){const rr=c.r?(c.r[0]===c.r[1]?fm(c.r[0],2):fm(c.r[0],2)+"–"+fm(c.r[1],2)):"talab yo‘q";return [["Zichlanish koeffitsienti K = ρd / ρd,max",fm(c.K,3),c.r?(c.ok?"g":"r"):"y"],["Talab (36-jadval, eng kichik)",rr],["Talab uchun kerakli zichlik",c.r?fm(c.need,2)+" g/sm³":"—"],["Grunt g‘ovakligi",fm(c.n*100,1)+" %"]]},
+ msg(c,p){if(!c.r)return["y","Tanlangan yo‘l-iqlim mintaqasi va yo‘l poyi elementi uchun 36-jadvalda talab belgilanmagan."];if(c.K>1.03)return["y","K > 1: dala zichligi laboratoriya maksimumidan yuqori — ρd,max qiymatini qayta tekshiring."];if(!c.ok)return["r","K = "+fm(c.K,3)+" talab qilingan "+fm(c.req,2)+" dan past: grunt yetarli zichlanmagan. Zichlikni kamida "+fm(c.need,2)+" g/sm³ ga yetkazing (qo‘shimcha katok o‘tishlari, namlikni tekshirish)."];return["g","Zichlash talabga javob beradi: K = "+fm(c.K,3)+" ≥ "+fm(c.req,2)+"."]},
+ chart(x,w,h,c,p){const L=26,R=w-26,y=62,a=.85,b=1.05,X=v=>L+(R-L)*(Math.min(b,Math.max(a,v))-a)/(b-a);x.strokeStyle="#4a5a78";x.lineWidth=2;x.beginPath();x.moveTo(L,y);x.lineTo(R,y);x.stroke();x.fillStyle="#93a3bd";x.font="12px system-ui";x.textAlign="center";[.85,.9,.95,1,1.05].forEach(v=>{x.fillRect(X(v)-1,y-5,2,10);x.fillText(fm(v,2),X(v),y+22)});
+  if(c.r){x.fillStyle="rgba(47,211,154,.28)";x.fillRect(X(c.r[0]),y-18,Math.max(3,X(Math.max(c.r[1],c.r[0]+.005))-X(c.r[0])),36);x.fillStyle="#2fd39a";x.fillRect(X(c.req)-2,y-24,4,48)}
+  x.fillStyle=c.ok?"#5cc8ff":"#ff5a5a";x.beginPath();x.arc(X(c.K),y,9,0,7);x.fill();x.fillStyle="#eef3fb";x.font="bold 12px system-ui";x.fillText("K = "+fm(c.K,3),X(c.K),y-30)},
+ fm:["Zichlanish koeffitsienti: K = ρd / ρd,max  (ρd — dalada, ρd,max — laboratoriyada standart zichlashda)","G‘ovaklik: n = 1 − ρd / ρs","Talab: SHNQ 2.05.02-23, 233-band, 36-jadval — yo‘l poyi elementi, yo‘l-iqlim mintaqasi va to‘shama turiga qarab grunt zichlanish koeffitsientining eng kichik qiymati (oraliq berilgan bo‘lsa, pastki chegara talab hisoblanadi)","Zarra zichligi ρs odatda 2,65–2,75 g/sm³ (namunaviy); ρd,max va ρd — laboratoriya va dala o‘lchovlaridan olinadi."],
+ src:[["SHNQ 2.05.02-23: 233-band, 36-jadval (zichlanish koeffitsienti)","https://lex.uz/docs/-7205692"]],
+ hud(c,p){return["K = "+fm(c.K,3),c.r?"talab ≥ "+fm(c.req,2):"talab yo‘q"]},
+ cam:[.55,1,34],
+ build(g,p,c){const W=6,H=20,sh=Math.min(H,H*p.rf/p.rs),vh=Math.max(.05,H-sh);
+  const a=box(g,W,sh,W,0x8a6a4a,0,sh/2,0);edges(g,a);
+  const b=box(g,W,vh,W,0x7fd8ff,0,sh+vh/2,0,{transparent:true,opacity:.35});edges(g,b);
+  if(c.r){const ny=Math.min(H,H*c.need/p.rs);box(g,W+3,.25,W+3,0x2fd39a,0,ny,0)}
+  box(g,W+5,.3,W+5,0x2b2d31,0,-.15,0);
+  setLbl([["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarralar",new T.Vector3(-W/2-.3,sh/2,0),"L"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(W/2+.3,sh+vh/2,0),"R"],c.r?["Talab qilingan zichlik chizig‘i|Talab",new T.Vector3(W/2+1.6,Math.min(H,H*c.need/p.rs),0),"R"]:["Talab yo‘q|—",new T.Vector3(0,H+1,0),"B"]]);
+  O.t.set(0,H/2.2,0)}
 }
 };
 
