@@ -292,13 +292,22 @@ slope:{
  src:[["SHNQ 2.05.02-23: ko‘tarma yon bag‘ri qiyaliklari (244-band, 37-jadval; 245-band)","https://lex.uz/docs/-7205692"],["Infinite slope stability with slope-parallel seepage (PDX Earth Surface)","https://pdx.pressbooks.pub/earthsurface/?p=27"],["Tawfiq: Slope stability — infinite slope, c–φ soil with seepage (FSU)","https://web1.eng.famu.fsu.edu/~tawfiq/Geotech%8D%20Spring%202020/Module-5%20Slope%20Stability/Slope%20stability.pdf"]],
  hud(c,p){return["β = "+fm(p.b,0)+"°","FS = "+fm(c.FS,2)]},
  cam:[.55,1.15,46],
- build(g,p,c){const b=p.b*Math.PI/180,Lx=26,th=Math.max(.6,p.H*Math.cos(b)),bt=3.2,gr=new T.Group();gr.rotation.z=-b;g.add(gr);
-  const rock=box(gr,Lx,bt,7,0x5d6168,0,-bt/2,0),col=c.FS<1?0xd9483b:c.FS<1.5?0xd9a53b:0x4f9d5a,soil=box(gr,Lx,th,7,col,0,th/2,0);edges(gr,rock);edges(gr,soil);
-  if(p.m>0){box(gr,Lx+.03,th*p.m,7.03,0x2d5f9a,0,th*p.m/2,0,{transparent:true,opacity:.55,roughness:.4})}
+ build(g,p,c){const b=p.b*Math.PI/180,Lx=26,th=Math.max(.6,p.H*Math.cos(b)),bt=3.2,gr=new T.Group(),fs=c.FS,rnd=RNG(5);gr.rotation.z=-b;g.add(gr);
+  const MT=(k,rx,ry,sd,col,ex)=>new T.MeshStandardMaterial(Object.assign({map:TM(k,rx,ry,sd),color:col,roughness:.95},ex||{}));
+  const gcv=document.createElement("canvas");gcv.width=gcv.height=256;{const x=gcv.getContext("2d");x.fillStyle="#2e6125";x.fillRect(0,0,256,256);for(let i=0;i<3000;i++){x.strokeStyle=rnd()<.5?"#3f7d30":"#234d1c";x.beginPath();const a=rnd()*256,d=rnd()*256;x.moveTo(a,d);x.lineTo(a+rnd()*4-2,d-3-rnd()*5);x.stroke()}}
+  const gt=new T.CanvasTexture(gcv);gt.wrapS=gt.wrapT=T.RepeatWrapping;gt.repeat.set(4,2);
+  const rock=new T.Mesh(new T.BoxGeometry(Lx,bt,7),[MT("stone",2,.6,3),MT("stone",2,.6,3),MT("stone",4,2,4),MT("stone",2,.6,3),MT("stone",4,.7,5),MT("stone",4,.7,5)]);rock.position.y=-bt/2;gr.add(rock);
+  const tint=fs<1?0xff9a8a:fs<1.5?0xffe0a0:0xffffff,sl=fs<1?2.2:0;
+  const soil=new T.Mesh(new T.BoxGeometry(Lx,th,7),[MT("soil",1.5,.5,6,tint),MT("soil",1.5,.5,6,tint),new T.MeshStandardMaterial({map:gt,color:tint,roughness:1}),MT("soil",1,1,6,tint),MT("soil",5,th/3,6,tint),MT("soil",5,th/3,6,tint)]);soil.position.set(sl,th/2,0);gr.add(soil);
+  if(fs<1){const cr=box(gr,.12,.05,7.02,0x120c08,sl-Lx/2-.05,th+.02,0);const st=box(gr,.3,th*.9,7.02,0x2a1d12,sl-Lx/2,th/2,0)}
+  if(p.m>0){box(gr,Lx+.03,th*p.m,7.03,0x2d6fb5,sl,th*p.m/2,0,{transparent:true,opacity:.5,roughness:.3});for(let i=0;i<14;i++){const dr=new T.Mesh(new T.SphereGeometry(.1,6,5),new T.MeshBasicMaterial({color:0x8fd0ff}));dr.position.set(-Lx/2+1+rnd()*(Lx-2),th*p.m*rnd(),3.6);gr.add(dr)}}
+  for(let i=0;i<5;i++){const tx=-9+i*4.6+rnd()*2,tz=(rnd()-.5)*4.6,tr=new T.Mesh(new T.CylinderGeometry(.08,.12,.9,6),new T.MeshStandardMaterial({color:0x5a3b22}));tr.position.set(tx+sl,th+.45,tz);gr.add(tr);const cr=new T.Mesh(new T.IcosahedronGeometry(.6,1),new T.MeshStandardMaterial({color:0x2f7a2c,flatShading:true,roughness:1}));cr.position.set(tx+sl,th+1.1,tz);gr.add(cr)}
+  /* yo'l poyi chizig'i */
+  box(gr,Lx*.5,.05,2.4,0x3a3d44,-3+sl,th+.03,0);
   gr.add(new T.ArrowHelper(new T.Vector3(1,0,0),new T.Vector3(-4,th+.9,0),5,0xff7a5a,1.4,.9));
-  gr.add(new T.ArrowHelper(new T.Vector3(-1,0,0),new T.Vector3(4,th+.9,0),Math.min(14,5*c.FS),0x2fd39a,1.4,.9));
+  gr.add(new T.ArrowHelper(new T.Vector3(-1,0,0),new T.Vector3(4,th+.9,0),Math.min(14,5*fs),0x2fd39a,1.4,.9));
   const R=(x,y)=>new T.Vector3(x*Math.cos(b)+y*Math.sin(b),-x*Math.sin(b)+y*Math.cos(b),3.6);
-  setLbl([["Nishab tuprog‘i (siljish qatlami)|Tuproq",R(-8,th+.6),"B"],["Mustahkam asos|Asos",R(-8,-1.8),"L"],["Siljituvchi kuch|Siljish",R(-1.5,th+2.4),"R"],["Qarshilik|Qarshilik",R(7.5,th+2.4),"B"]].concat(p.m>0?[["Suv|Suv",R(8,th*p.m/2),"B"]]:[]));
+  setLbl([["Nishab tuprog‘i (siljish qatlami)|Tuproq",R(-8,th+.6),"B"],["Mustahkam asos|Asos",R(-8,-1.8),"L"],["Siljituvchi kuch|Siljish",R(-1.5,th+2.4),"R"],["Qarshilik|Qarshilik",R(7.5,th+2.4),"B"]].concat(p.m>0?[["Suv|Suv",R(8,th*p.m/2),"B"]]:[]).concat(fs<1?[["Sirpanish yorig‘i|Yoriq",R(-Lx/2+1,th+1.6),"L"]]:[]));
   O.t.set(0,0,0)}
 },
 settle:{
@@ -315,12 +324,20 @@ settle:{
  src:[["Primary consolidation settlement under 1-D loading (Fundamentals of Foundation Engineering)","https://oercollective.caul.edu.au/fundamentals-of-foundation-engineering/?p=1007"],["Compressibility of soil: consolidation settlement (CE 481, KSU)","https://faculty.ksu.edu.sa/sites/default/files/CE%20481%20Compressibility%20of%20Soil%20%282%29.pdf"]],
  hud(c,p){return["Δσ = "+fm(c.ds,0)+" kPa","s = "+fm(c.s*1000,0)+" mm"]},
  cam:[.6,1.1,44],
- build(g,p,c){const W=34,ex=c.s<.5?Math.min(15,.6/Math.max(c.s,.005)):1,sk=c.s*ex,Hs=1.5;
-  box(g,W,Hs,9,0xc8b27a,0,-Hs/2,0);box(g,W,p.H,9,0x6f7f88,0,-Hs-p.H/2,0,{});box(g,W,2,9,0x5d6168,0,-Hs-p.H-1,0);
+ build(g,p,c){const W=34,ex=c.s<.5?Math.min(15,.6/Math.max(c.s,.005)):1,sk=c.s*ex,Hs=1.5,D=9;
+  const MT=(k,rx,ry,sd,col)=>new T.MeshStandardMaterial({map:TM(k,rx,ry,sd),color:col||0xffffff,roughness:.95});
+  const blk=(h,y,k,sd,col)=>{const m=new T.Mesh(new T.BoxGeometry(W,h,D),[MT(k,2,h/4,sd,col),MT(k,2,h/4,sd,col),MT(k,6,2,sd,col),MT(k,1,1,sd,col),MT(k,6,h/4,sd,col),MT(k,6,h/4,sd,col)]);m.position.y=y;g.add(m)};
+  blk(Hs,-Hs/2,"soil",3,0xe6c88a);blk(p.H,-Hs-p.H/2,"soil",9,0x7fa0b8);blk(2,-Hs-p.H-1,"stone",4);
+  /* nam gil: zich nuqtalar (siqilish) */
+  const r2=RNG(4);for(let i=0;i<60;i++){const d=new T.Mesh(new T.SphereGeometry(.07,5,4),new T.MeshBasicMaterial({color:0x5cc8ff}));d.position.set((r2()-.5)*W*.9,-Hs-.2-r2()*(p.H-.4),D/2+.02);g.add(d)}
   const sh=new T.Shape();sh.moveTo(-11,0);sh.lineTo(11,0);sh.lineTo(11-p.hf*1.5,p.hf);sh.lineTo(-11+p.hf*1.5,p.hf);sh.closePath();
-  const em=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:8,bevelEnabled:false}),new T.MeshStandardMaterial({color:0xb09a72,roughness:.9}));em.position.set(0,-sk,-4);g.add(em);
-  const gl=new T.Mesh(new T.PlaneGeometry(W,.12),new T.MeshBasicMaterial({color:0xff5a5a}));gl.position.set(0,.02,4.6);g.add(gl);
-  g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(13,Math.max(.8,sk)+.5,4.6),Math.max(.8,sk),0xff5a5a,.8,.6));
+  const gcv=document.createElement("canvas");gcv.width=gcv.height=128;{const x=gcv.getContext("2d");paintLayer(x,"asph",0,0,128,128,3)}const at=new T.CanvasTexture(gcv);at.wrapS=at.wrapT=T.RepeatWrapping;
+  const em=new T.Mesh(new T.ExtrudeGeometry(sh,{depth:8,bevelEnabled:false}),[new T.MeshStandardMaterial({map:TM("soil",.14,.14,5),color:0xe0c08a,roughness:1}),new T.MeshStandardMaterial({map:TM("soil",.14,.14,5),color:0xe0c08a,roughness:1})]);em.position.set(0,-sk,-4);g.add(em);
+  const pv=box(g,22-p.hf*3,.22,8.02,0x3a3d44,0,p.hf+.11-sk,0);pv.material.map=TM("asph",3,1,7);pv.material.color.set(0xffffff);
+  const cn=Math.min(6,Math.round(c.s*1000/60));for(let i=0;i<cn;i++){box(g,.08,.03,3+i%3,0x120c08,-5+i*2.1,p.hf+.24-sk,(i%2?1:-1)*1.2)}
+  box(g,W,.04,D+.1,0xff5a5a,0,.02,0,{transparent:true,opacity:.35});
+  const gl=new T.Mesh(new T.PlaneGeometry(W,.12),new T.MeshBasicMaterial({color:0xff5a5a}));gl.position.set(0,.02,D/2+.1);g.add(gl);
+  g.add(new T.ArrowHelper(new T.Vector3(0,-1,0),new T.Vector3(13,Math.max(.8,sk)+.5,D/2+.1),Math.max(.8,sk),0xff5a5a,.8,.6));
   setLbl([["Yo‘l ko‘tarmasi|Ko‘tarma",new T.Vector3(0,p.hf-sk+1.2,4),"B"],["Yumshoq gil qatlami|Gil",new T.Vector3(-13,-Hs-p.H/2,4.6),"L"],["Dastlabki sath|Sath",new T.Vector3(-14,.6,4.6),"L"],["Cho‘kish "+fm(c.s*1000,0)+" mm"+(ex>1?" (×"+fm(ex,0)+")":"")+"|"+fm(c.s*1000,0)+" mm",new T.Vector3(13,-sk-.6,4.6),"R",0,0]]);
   O.t.set(0,-p.H/2,0)}
 },
@@ -340,11 +357,18 @@ bridge:{
  cam:[.55,1.1,38],
  build(g,p,c){const N=40,ex=Math.max(1,Math.min(400,1.6/Math.max(c.d,1e-4))),EI=c.EI,L=p.L,v=x=>{const xs=Math.min(x,L-x);return p.w*x*(L*L*L-2*L*x*x+x*x*x)/(24*EI)+c.P*xs*(3*L*L-4*xs*xs)/(48*EI)};
   const dx=L/N,ys=[];for(let i=0;i<=N;i++)ys.push(-v(i*dx)*ex);
-  for(let i=0;i<N;i++){const f=Math.min(1,(-(ys[i]+ys[i+1])/2)/(1.6)),col=new T.Color().setHSL(.58-.58*f,.8,.5),s=box(g,dx+.05,1.1,5,col.getHex(),-L/2+(i+.5)*dx,(ys[i]+ys[i+1])/2,0);s.rotation.z=Math.atan2(ys[i+1]-ys[i],dx)}
+  const MT=(k,rx,ry,sd,col)=>new T.MeshStandardMaterial({map:TM(k,rx,ry,sd),color:col||0xffffff,roughness:.9});
+  /* daryo */
+  const wat=new T.Mesh(new T.BoxGeometry(L+40,.2,16),new T.MeshStandardMaterial({color:0x2a6fa8,transparent:true,opacity:.8,roughness:.2,metalness:.2}));wat.position.set(0,-7.8,0);g.add(wat);
+  const bank=(sx)=>{const m=new T.Mesh(new T.BoxGeometry(8,6.2,16),[MT("soil",1,1,2),MT("soil",1,1,2),new T.MeshStandardMaterial({map:TM("soil",2,2,3),color:0x9ec07a,roughness:1}),MT("soil",1,1,2),MT("soil",2,1,2),MT("soil",2,1,2)]);m.position.set(sx*(L/2+6),-3.9,0);g.add(m)};bank(-1);bank(1);
+  for(let i=0;i<N;i++){const f=Math.min(1,(-(ys[i]+ys[i+1])/2)/(1.6)),col=new T.Color().setHSL(.1-.1*f,.15+.7*f,.78-.18*f),s=new T.Mesh(new T.BoxGeometry(dx+.05,1.1,5),[MT("base",.3,.3,3,col.getHex()),MT("base",.3,.3,3,col.getHex()),MT("asph",.5,1,8),MT("base",.3,.3,3,col.getHex()),MT("base",.5,.2,3,col.getHex()),MT("base",.5,.2,3,col.getHex())]);s.position.set(-L/2+(i+.5)*dx,(ys[i]+ys[i+1])/2,0);s.rotation.z=Math.atan2(ys[i+1]-ys[i],dx);g.add(s)}
+  for(let i=0;i<N;i+=4){[-1,1].forEach(q=>{const y=(ys[i]+ys[i+1])/2;box(g,.12,.9,.12,0xb8bfc8,-L/2+(i+.5)*dx,y+1.1,q*2.4);})}
   const lg=new T.Mesh(new T.PlaneGeometry(L,.08),new T.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:.5}));lg.position.set(0,.6,2.6);g.add(lg);
-  box(g,2.2,5,5.6,0x8a8f98,-L/2-1.1,-3.3,0);box(g,2.2,5,5.6,0x8a8f98,L/2+1.1,-3.3,0);
-  const ym=ys[N/2];box(g,5,1.6,2.4,0xc8161a,0,ym+1.35,0);box(g,2,1.2,2.2,0x7d848e,-1.6,ym+1.15,0);
-  setLbl([["Ko‘prik to‘sini|To‘sin",new T.Vector3(-L/2+3,.6,2.8),"L"],["Og‘ir yuk|Yuk",new T.Vector3(0,ym+3.4,0),"B"],["Egilish "+fm(c.d*1000,1)+" mm"+(ex>1.5?" (×"+fm(ex,0)+")":"")+"|"+fm(c.d*1000,1)+" mm",new T.Vector3(0,ym-1.6,2.8),"R",-.5,0],["Tayanch|Tayanch",new T.Vector3(-L/2-1.1,-6.2,2.8),"L"]]);
+  [-1,1].forEach(q=>{box(g,2.2,5,5.6,0x8a8f98,q*(L/2+1.1),-3.3,0).material.map=TM("stone",1,1,6)});
+  const ym=ys[N/2];
+  /* og'ir yuk mashinasi */
+  const tr=box(g,2.6,.5,2.2,0x23262b,0,ym+.8,0);box(g,5.6,1.7,2.3,0xe9edf2,.4,ym+1.9,0);box(g,2,1.6,2.2,0xc8161a,-3.2,ym+1.7,0);[[-3.2],[0],[1.8],[3.2]].forEach(a=>[-1,1].forEach(q=>{const w=new T.Mesh(new T.CylinderGeometry(.42,.42,.35,14),new T.MeshStandardMaterial({color:0x111}));w.rotation.x=Math.PI/2;w.position.set(a[0],ym+.7,q*1.1);g.add(w)}));
+  setLbl([["Ko‘prik to‘sini|To‘sin",new T.Vector3(-L/2+3,.6,2.8),"L"],["Og‘ir yuk|Yuk",new T.Vector3(0,ym+3.8,0),"B"],["Egilish "+fm(c.d*1000,1)+" mm"+(ex>1.5?" (×"+fm(ex,0)+")":"")+"|"+fm(c.d*1000,1)+" mm",new T.Vector3(0,ym-1.6,2.8),"R",-.5,0],["Tayanch|Tayanch",new T.Vector3(-L/2-1.1,-6.2,2.8),"L"]]);
   O.t.set(0,-1.5,0)}
 },
 drain:{
