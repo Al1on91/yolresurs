@@ -865,7 +865,7 @@ sig:{
   const n1=Math.max(1,Math.round(p.q1/300)),n2=Math.max(1,Math.round(p.q2/300));const col=["#b3201f","#2f6fdb","#d9d9d9","#2a8f4a"];
   for(let i=0;i<n1;i++)vehicle(g,"car",col[i%4],-7-i*4.2,0,1.8,0,1);
   for(let i=0;i<n2;i++)vehicle(g,"car",col[(i+1)%4],-1.8,0,-7-i*4.2,Math.PI/2,1);
-  setLbl([["1-faza: "+(inP1?"yashil":"qizil")+"|1-faza",new T.Vector3(-5,4.2,-5),inP1?"G":"R"],["2-faza: "+(inP2?"yashil":"qizil")+"|2-faza",new T.Vector3(5,4.2,-5),inP2?"G":"R"],["Sikl "+fm(cyc,0)+" s|"+fm(cyc,0)+" s",new T.Vector3(0,5.5,0),"Y"]]);O.t.set(0,0,0)}
+  setLbl([["1-faza: "+(inP1?"yashil":"qizil")+"|1-faza",new T.Vector3(-8,4.2,-5),inP1?"G":"R"],["2-faza: "+(inP2?"yashil":"qizil")+"|2-faza",new T.Vector3(8,4.2,-5),inP2?"G":"R"],["Sikl "+fm(cyc,0)+" s|"+fm(cyc,0)+" s",new T.Vector3(0,8,0),"Y"]]);O.t.set(0,0,0)}
 },
 axl:{
  name:"O‘q yuklari (ESAL)",
@@ -875,7 +875,7 @@ axl:{
  ctl:[["w1","1-guruh o‘q yuki","kN",20,200,5,0],["n1","1-guruh o‘tishlari (sutkada)","o‘tish",0,10000,50,0],["w2","2-guruh o‘q yuki","kN",20,200,5,0],["n2","2-guruh o‘tishlari (sutkada)","o‘tish",0,10000,10,0],["w3","3-guruh o‘q yuki","kN",20,200,5,0],["n3","3-guruh o‘tishlari (sutkada)","o‘tish",0,10000,10,0],["m","Daraja m (odatda 4; baxslashadi)","",3,5,.1,1],["y","Hisobiy muddat","yil",1,30,1,0]],
  calc(p){const f=w=>Math.pow(w/80,p.m),e=[p.n1*f(p.w1),p.n2*f(p.w2),p.n3*f(p.w3)],d=e[0]+e[1]+e[2],tot=d*365*p.y;return{f:[f(p.w1),f(p.w2),f(p.w3)],e,d,tot,share:e.map(v=>d>0?v/d*100:0)}},
  rows(c,p){return[["Ekvivalent koeffitsientlar (80 kN ga)",c.f.map(v=>fm(v,2)).join(" / ")],["Sutkada ESAL",fm(c.d,0)],["Hisobiy muddatda ESAL",fm(c.tot/1e6,2)+" mln"],["Eng ko‘p shikast beruvchi guruh",["1","2","3"][c.share.indexOf(Math.max(...c.share))]+" ("+fm(Math.max(...c.share),0)+" %)"]]},
- msg(c,p){const t=c.share[2];return["g","Eng og‘ir guruh jami shikastning "+fm(Math.max(...c.share),0)+" % ini beradi; 130 kN o‘q 80 kN o‘qdan "+fm(Math.pow(130/80,p.m),1)+" marta ko‘p zarar beradi."]},
+ msg(c,p){const W=Math.max(p.w1,p.w2,p.w3);return["g","Eng ko‘p shikast beruvchi guruh jami shikastning "+fm(Math.max(...c.share),0)+" % ini beradi; "+W+" kN o‘q 80 kN o‘qdan "+fm(Math.pow(W/80,p.m),1)+" marta ko‘p zarar beradi."]},
  chart(x,w,h,c,p){const L=40,B=h-24,T0=14,mx=Math.max(...c.e,1)*1.15,bw=(w-L-20)/3-14;x.strokeStyle="#4a5a78";x.lineWidth=1.5;x.beginPath();x.moveTo(L,T0);x.lineTo(L,B);x.lineTo(w-10,B);x.stroke();c.e.forEach((e,i)=>{const X=L+12+i*(bw+14),y=B-(B-T0)*e/mx;x.fillStyle=["#2fd39a","#ffb020","#ff5a5a"][i];x.fillRect(X,y,bw,B-y);x.fillStyle="#eef3fb";x.font="12px system-ui";x.textAlign="center";x.fillText(fm(e,0),X+bw/2,y-5);x.fillText([p.w1,p.w2,p.w3][i]+" kN",X+bw/2,B+15)})},
  fm:["Ekvivalent koeffitsient: f = (W / 80)^m, W — o‘q yuki, kN; m ≈ 4 (AASHO yo‘l sinovi bo‘yicha taxminiy qoida)","ESAL = Σ n_i · f_i — bir sutkadagi ekvivalent standart o‘qlar soni","Hisobiy muddatda: ESAL · 365 · yillar (o‘sish koeffitsienti kiritilmagan)","To‘rtinchi daraja qoidasining aniqligi tortishuvli: qoplama qalinligi, iqlim va o‘q turi ta’sir qiladi; ba’zi tadqiqotlar uchinchi darajaga yaqinroq natija beradi","Aniq ekvivalent koeffitsientlar uchun amaldagi yo‘l kiyimi hisob usulidan foydalaning"],
  src:[["Fourth power law (to‘rtinchi daraja qoidasi)","https://en.wikipedia.org/wiki/Fourth_power_law"],["FHWA — Load equivalence factors (ESAL tushunchasi)","https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf"]],
