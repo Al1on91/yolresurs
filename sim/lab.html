@@ -810,7 +810,18 @@ rap:{
  src:[["RAP — Reclaimed asphalt pavement (qayta ishlatiladigan asfalt)","https://en.wikipedia.org/wiki/Reclaimed_asphalt_pavement"],["Asfalt aralashmalari uchun milliy qurilish spetsifikatsiyasi (RAP bo‘limi bo‘yicha loyiha hujjatini tekshiring)","https://avtoyulnorma.uz/uz"]],
  hud(c,p){return["yangi bitum "+fm(c.nb,2)+" %","RAP "+p.r+" %"]},
  cam:[.6,1.0,40],
- build(g,p,c){const H=14,w=6,M=(h,col,y)=>{const m=new T.Mesh(new T.BoxGeometry(w,h,w),new T.MeshStandardMaterial({color:col,roughness:.85,envMapIntensity:.2}));m.position.y=y+h/2;g.add(m)};let y=0;const fs=[[c.nagg,0x8a8a86,"Yangi sheben va qum","Yangi tosh"],[c.agg_rap,0x6b5e4a,"RAP toshi","RAP tosh"],[p.r*p.pr/100,0xb8860b,"RAP bitumi","RAP bit."],[c.nb,0x111111,"Yangi bitum","Yangi bit."]];const L=[];fs.forEach((f,i)=>{const h=Math.max(.05,f[0]/100*H);M(h,f[1],y);const lf=i%2;L.push([f[2]+" "+fm(f[0],1)+" %|"+f[3]+" "+fm(f[0],1)+"%",new T.Vector3(lf?-w/2:w/2,y+h/2+(i>1?(lf?-.5:.9):0),0),lf?"L":"R"]);y+=h});setLbl(L);O.t.set(1,H/2,0)}
+ build(g,p,c){const H=14,w=6,rr=w/2;
+  const tex=(kind,seed)=>{const cv=document.createElement("canvas");cv.width=256;cv.height=256;const x=cv.getContext("2d"),r=RNG(seed);
+   if(kind==="bit"||kind==="rbit"){x.fillStyle=kind==="bit"?"#0d0c0b":"#2b1d10";x.fillRect(0,0,256,256);for(let q=0;q<400;q++){x.fillStyle="rgba(255,255,255,"+(r()*.05)+")";x.fillRect(r()*256,r()*256,20+r()*60,1+r()*2)}}
+   else{x.fillStyle=kind==="new"?"#4b4944":"#2a1f16";x.fillRect(0,0,256,256);const cols=kind==="new"?["#8d8b85","#a59f93","#77746d","#b3ab9a","#65635e","#9a9486"]:["#4a3a2c","#3a2e24","#5a4838","#2d231b","#6a5440"];
+    for(let q=0;q<520;q++){const cx=r()*256,cy=r()*256,R=3+r()*r()*16,n=5+Math.floor(r()*4),ph=r()*6.28;x.beginPath();for(let k=0;k<n;k++){const an=ph+k/n*6.283,rd=R*(.7+r()*.5);k?x.lineTo(cx+Math.cos(an)*rd,cy+Math.sin(an)*rd*.85):x.moveTo(cx+Math.cos(an)*rd,cy+Math.sin(an)*rd*.85)}x.closePath();x.fillStyle=cols[Math.floor(r()*cols.length)];x.fill();x.lineWidth=1.2;x.strokeStyle="rgba(10,8,6,.8)";x.stroke()}
+    for(let q=0;q<2500;q++){x.fillStyle="rgba("+(kind==="new"?"190,180,160":"80,60,40")+","+(.15+r()*.3)+")";x.fillRect(r()*256,r()*256,1.4,1.4)}}
+   const t=new T.CanvasTexture(cv);t.encoding=T.sRGBEncoding;t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(2,1);t.anisotropy=4;return t};
+  const M=(h,kind,y,seed)=>{const m=new T.Mesh(new T.CylinderGeometry(rr,rr,h,40),new T.MeshStandardMaterial({map:tex(kind,seed),roughness:kind==="bit"?.3:.85,envMapIntensity:.3}));m.position.y=y+h/2;g.add(m)};
+  const gt=new T.Mesh(new T.CylinderGeometry(rr+.15,rr+.15,H+.5,40,1,true),new T.MeshStandardMaterial({color:0xcfe8ff,transparent:true,opacity:.14,roughness:.05,side:T.DoubleSide,depthWrite:false}));gt.position.y=H/2+.1;g.add(gt);
+  let y=0;const fs=[[c.nagg,"new","Yangi sheben va qum","Yangi tosh"],[c.agg_rap,"rap","RAP toshi","RAP tosh"],[p.r*p.pr/100,"rbit","RAP bitumi","RAP bit."],[c.nb,"bit","Yangi bitum","Yangi bit."]];const L=[];
+  fs.forEach((f,i)=>{const h=Math.max(.05,f[0]/100*H);M(h,f[1],y,i+3);const lf=i%2;L.push([f[2]+" "+fm(f[0],1)+" %|"+f[3]+" "+fm(f[0],1)+"%",new T.Vector3(lf?-rr:rr,y+h/2,0),lf?"L":"R"]);y+=h});
+  setLbl(L);O.t.set(0,H/2,0)}
 },
 
 stp:{
