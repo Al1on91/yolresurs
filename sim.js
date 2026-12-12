@@ -45,7 +45,7 @@ const css=`#v-simulyator .sim-band{background:#0b1426;color:#eef3fb;border-radiu
 @keyframes simpv{from{transform:translateX(40px)}to{transform:translateX(640px)}}@keyframes simrl{from{transform:translateX(-60px)}to{transform:translateX(520px)}}@keyframes simlay{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .sim-mods{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}@media(max-width:700px){.sim-mods{grid-template-columns:1fr}}
 .sim-mod{display:block;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--ink)}
-.sim-mod:hover{border-color:var(--brand-2)}.sim-mod b{display:block;font-size:17px;margin-bottom:4px}.sim-mod span{color:var(--muted);font-size:14.5px;line-height:1.5}.sim-mod em{display:block;font-style:normal;color:var(--link);font-weight:700;margin-top:10px;font-size:14px}
+.sim-mod.wide{grid-column:1/-1}.sim-mod:hover{border-color:var(--brand-2)}.sim-mod b{display:block;font-size:17px;margin-bottom:4px}.sim-mod span{color:var(--muted);font-size:14.5px;line-height:1.5}.sim-mod em{display:block;font-style:normal;color:var(--link);font-weight:700;margin-top:10px;font-size:14px}
 .sim-note{color:var(--muted);font-size:13.5px;margin:14px 0 0}`;
 const st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
 const main=document.querySelector("main.wrap"),nav=document.querySelector("nav.main");
@@ -70,7 +70,8 @@ window.renderSim=function(){
  <g class="rl2"><rect x="-30" y="190" width="60" height="20" rx="6" fill="#ffcc33"/><rect x="-10" y="168" width="24" height="22" rx="4" fill="#ffcc33"/><circle cx="-20" cy="220" r="13" fill="#8d96a5"/><circle cx="22" cy="220" r="13" fill="#8d96a5"/></g>
  </svg><span class="pchip r">${E(tt("sim_c1"))}</span><span class="pchip g">${E(tt("sim_c2"))}</span><span class="pplay">${E(tt("sim_play"))}</span></a></div></div>
  <div class="sim-mods"><a class="sim-mod" href="${SIM}"><b>${E(tt("sim_m1h"))}</b><span>${E(tt("sim_m1p"))}</span><em>${E(tt("sim_b2"))} →</em></a>
- <a class="sim-mod" href="${LAY}"><b>${E(tt("sim_m2h"))}</b><span>${E(tt("sim_m2p"))}</span><em>${E(tt("sim_b1"))} →</em></a></div>
+ <a class="sim-mod" href="${LAY}"><b>${E(tt("sim_m2h"))}</b><span>${E(tt("sim_m2p"))}</span><em>${E(tt("sim_b1"))} →</em></a>
+ <a class="sim-mod wide" href="sim/lab.html"><b>${E(tt("sim_m3h"))}</b><span>${E(tt("sim_m3p"))}</span><em>${E(tt("sim_b3"))} →</em></a></div>
  <p class="sim-note">${E(tt("sim_note"))}</p>`;
  started=false;
  loadThree().then(()=>{if(started)return;started=true;try{preview3D()}catch(e){console.error(e)}}).catch(()=>{});

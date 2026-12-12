@@ -1,0 +1,64 @@
+{
+ "links": {
+  "YR-20261122-10": {
+   "tpl": "load",
+   "p": {
+    "Q": 13,
+    "p": 0.7
+   },
+   "why": "Maqola og‘ir transport yuki va harorat omillarini baholaydi. Model yuklama qatlamlar bo‘ylab qanday so‘nishini ko‘rsatadi."
+  },
+  "YR-20261122-06": {
+   "tpl": "load",
+   "p": {
+    "Q": 14,
+    "p": 0.8,
+    "h1": 10
+   },
+   "why": "Maqola og‘ir yuk mashinalarining qoplama tekisligiga ta’sirini o‘rganadi. Model o‘q yuki oshganda zarar qanchalik tez ortishini ko‘rsatadi."
+  },
+  "YR-20261122-20": {
+   "tpl": "temp",
+   "p": {
+    "grade": "g70100",
+    "Tp": 65
+   },
+   "why": "Maqola issiq yoz sharoitida asfaltbeton barqarorligini ko‘radi. Model issiq qoplamada bitum yumshash nuqtasini ko‘rsatadi."
+  },
+  "YR-20261122-08": {
+   "tpl": "temp",
+   "p": {
+    "grade": "g70100",
+    "Tp": -25
+   },
+   "why": "Maqola O‘zbekiston bitumlarining past haroratdagi yorilishga chidamliligini solishtiradi. Model sovuqda qisqarish va mo‘rtlik nuqtasini ko‘rsatadi."
+  },
+  "YR-20261101-08": {
+   "tpl": "temp",
+   "p": {
+    "grade": "g70100",
+    "Tp": 62
+   },
+   "why": "Maqola issiq iqlimda g‘ildirak izi paydo bo‘lishiga haroratning ta’sirini ko‘radi. Model yumshash nuqtasidan oshgan holatni ko‘rsatadi."
+  },
+  "YR-20261118-14": {
+   "tpl": "water",
+   "p": {
+    "soil": "loess",
+    "zw": 0.5
+   },
+   "why": "Qo‘llanma suvning qoplamaga zarar yetkazishini kamaytirish yo‘llarini beradi. Model suv sathi ko‘tarilganda tuproq mustahkamligi qanchalik kamayishini ko‘rsatadi."
+  },
+  "YR-20261203-68": {
+   "tpl": "water",
+   "p": {
+    "soil": "loess",
+    "c": 15,
+    "phi": 20,
+    "zw": 0.4,
+    "Kl": -9
+   },
+   "why": "Maqola bo‘kuvchi tuproq ustidagi qoplamani ko‘radi. Model namlik oshganda tuproq mustahkamligining pasayishini ko‘rsatadi (parametrlar taxminiy)."
+  }
+ }
+}
