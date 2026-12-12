@@ -680,10 +680,34 @@ $("reset").onclick=()=>setTpl(cur,false);
 $("tabs").innerHTML=Object.keys(TPL).map(k=>'<button class="tab" role="tab" data-t="'+k+'" type="button">'+E(TPL[k].name)+"</button>").join("");
 $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)setTpl(b.dataset.t,true)});
 
+
+/* ---------- Umumiy asboblar: animatsiya, eksport, saqlash, A/B ---------- */
+let SPD=1,PAUSED=false,AUTO=false,SNAP=null;
+(function(){const card=document.createElement("div");card.className="card";card.id="tools";
+ card.innerHTML='<h2>Asboblar</h2><div class="tl"><button class="btn" id="tPlay" type="button">⏸ Pauza</button><button class="btn" id="tAuto" type="button">⟳ Aylanish</button><label class="tsp">Tezlik <select id="tSpd"><option>0.5</option><option selected>1</option><option>2</option><option>5</option><option>10</option></select>×</label></div><div class="tl"><button class="btn" id="tPng" type="button">PNG</button><button class="btn" id="tJson" type="button">JSON</button><button class="btn" id="tCsv" type="button">CSV</button><button class="btn" id="tPdf" type="button">PDF</button></div><div class="tl"><button class="btn" id="tSave" type="button">💾 Saqlash</button><button class="btn" id="tLoad" type="button">Yuklash</button><button class="btn" id="tA" type="button">A variantni belgilash</button></div><div id="tCmp"></div>';
+ const st=document.createElement("style");st.textContent=".tl{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0;align-items:center}.tl .btn{min-height:36px;padding:6px 12px;font-size:13px}.tsp{font-size:13px;color:var(--mute,#9fb0c8)}.tsp select{background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px}#tCmp table{width:100%;font-size:13px;border-collapse:collapse;margin-top:6px}#tCmp td,#tCmp th{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}@media print{.top,.tabs,.subtabs,#tools,.stage .hint{display:none}}";document.head.appendChild(st);
+ const ref=$("reset").closest(".card");ref.parentNode.insertBefore(card,ref.nextSibling);
+ const rows=()=>{const t=TPL[cur];const c=t.calc(P);return t.rows(c,P).map(r=>[r[0],r[1]])};
+ const dl=(name,blob)=>{const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)};
+ $("tPlay").onclick=()=>{PAUSED=!PAUSED;$("tPlay").textContent=PAUSED?"▶ Davom":"⏸ Pauza"};
+ $("tAuto").onclick=()=>{AUTO=!AUTO;$("tAuto").style.outline=AUTO?"2px solid #4aa8ff":""};
+ $("tSpd").onchange=e=>{SPD=parseFloat(e.target.value)};
+ $("tPng").onclick=()=>{rd.render(scene,cam);cv.toBlob(b=>b&&dl("avtoyulresurs-"+cur+".png",b))};
+ $("tJson").onclick=()=>dl("avtoyulresurs-"+cur+".json",new Blob([JSON.stringify({sayt:"avtoyulresurs.uz",shablon:cur,nomi:TPL[cur].name,sana:new Date().toISOString().slice(0,10),parametrlar:P,natijalar:rows()},null,1)],{type:"application/json"}));
+ $("tCsv").onclick=()=>{const q=v=>'"'+String(v).replace(/"/g,'""')+'"';const t=TPL[cur];const l=[["Parametr","Qiymat"]].concat(t.ctl.map(c=>[c[1],P[c[0]]]),[["",""],["Natija","Qiymat"]],rows());dl("avtoyulresurs-"+cur+".csv",new Blob(["\ufeff"+l.map(r=>r.map(q).join(",")).join("\n")],{type:"text/csv"}))};
+ $("tPdf").onclick=()=>{rd.render(scene,cam);window.print()};
+ const KEY=()=>"avr_lab_"+cur;
+ $("tSave").onclick=()=>{try{localStorage.setItem(KEY(),JSON.stringify(P));$("tSave").textContent="✓ Saqlandi";setTimeout(()=>$("tSave").textContent="💾 Saqlash",1500)}catch(e){}};
+ $("tLoad").onclick=()=>{try{const v=JSON.parse(localStorage.getItem(KEY())||"null");if(v){Object.assign(P,v);buildCtl();update();cmp()}}catch(e){}};
+ const cmp=()=>{if(!SNAP||SNAP.tpl!==cur){$("tCmp").innerHTML="";return}const B=rows();$("tCmp").innerHTML="<table><tr><th>Ko‘rsatkich</th><th>A</th><th>B (hozir)</th></tr>"+B.map((r,i)=>"<tr><td>"+E(r[0])+"</td><td>"+E(SNAP.rows[i]?SNAP.rows[i][1]:"")+"</td><td>"+E(r[1])+"</td></tr>").join("")+"</table>"};
+ $("tA").onclick=()=>{SNAP={tpl:cur,rows:rows()};$("tA").textContent="A belgilandi ✓";cmp()};
+ $("ctls").addEventListener("input",cmp);$("tabs").addEventListener("click",()=>{SNAP&&SNAP.tpl!==cur&&($("tA").textContent="A variantni belgilash");setTimeout(cmp,50)});
+})();
+
 /* ---------- Hujjatga bog‘lash (data/simlinks.json) ---------- */
 const docId=(qs.get("doc")||"").replace(/[^A-Za-z0-9_\-.]/g,"");
 let start=qs.get("t");if(!TPL[start])start="load";
-function boot(){setTpl(start,true);resize();let last=0;(function loop(t){requestAnimationFrame(loop);updLabels();rainP.forEach(rp=>{const a=rp.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-(rp.userData.v||.25);if(y<-.5)y=rp.userData.top||22;a.setY(i,y)}a.needsUpdate=true});rd.render(scene,cam)})(0)}
+function boot(){setTpl(start,true);resize();let last=0;(function loop(t){requestAnimationFrame(loop);if(AUTO&&!PAUSED){O.th+=.004*SPD;placeCam()}updLabels();rainP.forEach(rp=>{const a=rp.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-(rp.userData.v||.25)*SPD*(PAUSED?0:1);if(y<-.5)y=rp.userData.top||22;a.setY(i,y)}a.needsUpdate=true});rd.render(scene,cam)})(0)}
 if(docId){$("back").href="../#doc-"+docId;$("back").textContent="← Hujjatga qaytish";
   Promise.all([fetch("../data/simlinks.json?v="+Math.floor(Date.now()/300000)).then(r=>r.json()).catch(()=>({})),fetch("../data/docs.json").then(r=>r.json()).catch(()=>[])]).then(([L,D])=>{
     const l=(L.links||L)[docId];if(l&&l.tpl&&TPL[l.tpl]){preset=l;start=l.tpl}
