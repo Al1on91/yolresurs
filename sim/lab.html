@@ -118,6 +118,16 @@ function edges(g,me){const l=new T.LineSegments(new T.EdgesGeometry(me.geometry)
 function disposeG(){if(!G)return;scene.remove(G);G.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material){[].concat(o.material).forEach(m=>{if(m.userData&&m.userData.keep)return;if(m.map&&!(m.map===TOPT))m.map.dispose();m.dispose()})}});G=null;rainP.length=0;LB=[];LBe=[];$('lbls').innerHTML=''}
 function tire(g,x,r,wd,col){const t=new T.Mesh(new T.CylinderGeometry(r,r,wd,28),new T.MeshStandardMaterial({color:col||0x151618,roughness:.9}));t.rotation.z=Math.PI/2;t.position.set(x,r,0);g.add(t);const rim=new T.Mesh(new T.CylinderGeometry(r*.55,r*.55,wd+.1,20),new T.MeshStandardMaterial({color:0xaab2bd,metalness:.7,roughness:.35}));rim.rotation.z=Math.PI/2;rim.position.set(x,r,0);g.add(rim)}
 
+function TM(kind,rx,ry,seed){const c=document.createElement("canvas");c.width=c.height=256;paintLayer(c.getContext("2d"),kind,0,0,256,256,seed||7);const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(rx,ry);t.anisotropy=4;return t}
+function layerBlock(g,W,D,L,o){o=o||{};const ppm=o.ppm||34,H=L.reduce((a,l)=>a+l.h,0),cw=Math.round(W*ppm),sw=Math.round(D*ppm),ch=Math.round(H*ppm);
+ const face=(w,side)=>{const c=document.createElement("canvas");c.width=w;c.height=ch;const x=c.getContext("2d");let y=0;L.forEach((l,i)=>{const hh=Math.round(l.h*ppm);paintLayer(x,l.kind,0,y,w,hh,l.seed+(side?50:0));if(i){x.fillStyle="rgba(0,0,0,.55)";x.fillRect(0,y-1,w,3);x.fillStyle="rgba(255,255,255,.18)";x.fillRect(0,y+2,w,1)}y+=hh});if(o.side)o.side(x,w,ch,ppm,side);return c};
+ const top=document.createElement("canvas");top.width=cw;top.height=sw;const tx=top.getContext("2d");paintLayer(tx,"asph",0,0,cw,sw,o.seed||21);if(o.top)o.top(tx,cw,sw,ppm);
+ const M=(c,ex)=>new T.MeshStandardMaterial(Object.assign({map:mkTex(c),roughness:.92,metalness:0},ex||{}));
+ const f=M(face(cw,0)),sd=M(face(sw,1)),tp=M(top,o.topMat||{roughness:.8}),bt=new T.MeshStandardMaterial({color:0x14100c});
+ if(o.noTop)tp.visible=false;
+ const m=new T.Mesh(new T.BoxGeometry(W,H,D),[sd,sd,tp,bt,f,f]);m.position.y=-H/2;g.add(m);return{H,m,topTex:tp.map}}
+function arrow3(g,x,y0,len,z,col){col=col||0x2fd0ff;const mt=new T.MeshBasicMaterial({color:col});const sh=new T.Mesh(new T.CylinderGeometry(.16,.16,Math.max(.1,len-1),10),mt);sh.position.set(x,y0-(len-1)/2,z);g.add(sh);const cn=new T.Mesh(new T.ConeGeometry(.5,1,12),mt);cn.position.set(x,y0-len+.5,z);cn.rotation.x=Math.PI;g.add(cn)}
+
 /* ---------- Shablonlar ---------- */
 
 /* ---------- «Yuklama» sahnasi: kesim bloki, mashinalar, bosim maydoni ---------- */
@@ -216,16 +226,24 @@ temp:{
  fm:["Erkin uzunlik o‘zgarishi: ΔL = α · L · (T − T₀)","Qoplama o‘z uzunligini o‘zgartira olmasa (ishqalanish, uzluksizlik), ΔL o‘rniga cho‘zuvchi kuchlanish paydo bo‘ladi va yoriq hosil bo‘ladi.","Bitum holati: T ≤ Fraass nuqtasi → mo‘rt;  T ≥ yumshash harorati → oquvchan"],
  src:[["Asfaltbetonning termik qisqarish koeffitsienti 1,33–2,97·10⁻⁵ /°C (SHRP A-005, 44 namuna)","https://pure.psu.edu/en/publications/determination-of-the-coefficient-of-thermal-contraction-of-asphal/"],["Bitum ko‘rsatkichlari: GOST 33133-2014 (platformadagi me’yoriy hujjat)","../#norms"]],
  hud(c,p){return [c.g.n,"T = "+fm(p.Tp,0)+" °C"]},
- build(g,p,c){const N=6,Lv=24,seg=Lv/N,hh=Math.max(1.4,p.Tp>-99?12/U:0),cold=p.Tp<=c.g.fr,hot=p.Tp>=c.g.rb-5;
-  const exag=120,gapF=clamp(-c.eps*exag,0,.35),gap=seg*gapF,sl=seg-gap;
-  const base=box(g,Lv+2,3,9,0x9a9a92,0,-hh-1.5,0);edges(g,base);const sub=box(g,Lv+2,5,9,0x7a5c40,0,-hh-5.5,0);
-  const col=tcol(p.Tp);let rs=7;
-  for(let i=0;i<N;i++){const x=-Lv/2+seg*(i+.5)+(i-(N-1)/2)*0;const m=box(g,sl,hh,8,col.clone().multiplyScalar(.55),x,-hh/2,0);const top=box(g,sl,.12,8,col,x,.06,0);edges(g,m)}
-  if(cold){for(let i=0;i<N-1;i++){const x=-Lv/2+seg*(i+1);box(g,Math.max(.18,gap),.2,8.2,0x0a0b0d,x,.08,0)}[-.6,.2,.75].forEach((f,i)=>box(g,.07,.14,8.1,0x0a0b0d,Lv*f*.5+i*.6,.14,0))}
-  if(hot){const ex=clamp((p.Tp-(c.g.rb-5))/25,0,1),dep=.15+ex*.55;for(const z of[-1.9,1.9]){box(g,Lv,.05,1.5,0x14110a,0,.15,z,{emissive:0x000000});const e2=box(g,Lv,.04,.12,0xff5a5a,0,.18,z-.8);const e3=box(g,Lv,.04,.12,0xff5a5a,0,.18,z+.8);e2.material.opacity=e3.material.opacity=Math.min(1,dep+.2)}}
-  const lab=document.createElement("canvas");lab.width=512;lab.height=64;const lx=lab.getContext("2d");lx.fillStyle="rgba(7,13,26,.85)";lx.fillRect(0,0,512,64);lx.fillStyle="#ffb020";lx.font="bold 24px system-ui";lx.textAlign="center";lx.fillText(cold?"Termik yoriqlar (sxematik)":hot?"G‘ildirak izi (sxematik)":"Me’yoriy holat",256,40);
-  const sp=new T.Sprite(new T.SpriteMaterial({map:new T.CanvasTexture(lab)}));sp.scale.set(14,1.75,1);sp.position.set(0,5.5,0);g.add(sp);
-  O.t.set(0,-1.5,0)}
+ cam:[.55,1.1,46],
+ build(g,p,c){const W=22,Dp=10,ppm=34,cold=p.Tp<=c.g.fr,hot=p.Tp>=c.g.rb-5,sev=clamp((c.g.fr+12-p.Tp)/25,0,1),frost=clamp((2-p.Tp)/30,0,1),hA=2.4;
+  const CX=[.14,.31,.5,.67,.86,.4,.75].slice(0,sev>0?3+Math.round(sev*4):0);
+  const crack=(x,xp,y0,y1,wd,seed)=>{const R=RNG(seed);x.save();x.strokeStyle="#050607";x.lineWidth=wd;x.lineJoin="round";x.beginPath();let px=xp;for(let y=y0;y<=y1;y+=6){px=xp+(R()-.5)*wd*3;y===y0?x.moveTo(px,y):x.lineTo(px,y)}x.stroke();x.strokeStyle="rgba(0,0,0,.5)";x.lineWidth=wd*2.2;x.globalAlpha=.25;x.stroke();x.restore()};
+  const star=(x,cx,cy,r)=>{x.strokeStyle="rgba(225,242,255,.85)";x.lineWidth=1.3;for(let k=0;k<6;k++){const a=k*Math.PI/3;x.beginPath();x.moveTo(cx,cy);x.lineTo(cx+Math.cos(a)*r,cy+Math.sin(a)*r);x.stroke();const bx=cx+Math.cos(a)*r*.6,by=cy+Math.sin(a)*r*.6;x.beginPath();x.moveTo(bx,by);x.lineTo(bx+Math.cos(a+.7)*r*.3,by+Math.sin(a+.7)*r*.3);x.stroke()}};
+  const sideFx=(x,w,hp,pp,isSide)=>{if(!isSide)CX.forEach((f,i)=>crack(x,f*w,0,hA*pp,1+sev*2.5,40+i));if(frost>0){const gr=x.createLinearGradient(0,0,0,pp*1.1);gr.addColorStop(0,"rgba(235,248,255,"+(.85*frost)+")");gr.addColorStop(1,"rgba(235,248,255,0)");x.fillStyle=gr;x.fillRect(0,0,w,pp*1.1);const R=RNG(12);for(let i=0;i<w*hp/900*frost;i++){x.fillStyle="rgba(200,230,255,"+(.2+R()*.4)+")";x.fillRect(R()*w,R()*hp,2,2)}}
+   if(hot){x.fillStyle="rgba(255,120,40,.12)";x.fillRect(0,0,w,hA*pp)}};
+  const topFx=(x,w,h,pp)=>{CX.forEach((f,i)=>crack(x,f*w,0,h,1.5+sev*5,40+i));if(sev>.3)for(let i=0;i<3;i++){const R=RNG(70+i);x.strokeStyle="rgba(5,6,7,.8)";x.lineWidth=1.5;x.beginPath();let px=R()*w,py=R()*h;x.moveTo(px,py);for(let j=0;j<8;j++){px+=(R()-.3)*40;py+=(R()-.5)*30;x.lineTo(px,py)}x.stroke()}
+   if(frost>0){const R=RNG(5);for(let i=0;i<w*h/700*frost;i++){x.fillStyle="rgba(215,235,255,"+(.15+R()*.5)+")";x.fillRect(R()*w,R()*h,2,2)}for(let i=0;i<Math.round(14*frost);i++)star(x,R()*w,R()*h,6+R()*14);const gr=x.createLinearGradient(0,0,0,h);gr.addColorStop(0,"rgba(220,240,255,"+(.5*frost)+")");gr.addColorStop(.12,"rgba(220,240,255,0)");gr.addColorStop(.88,"rgba(220,240,255,0)");gr.addColorStop(1,"rgba(220,240,255,"+(.5*frost)+")");x.fillStyle=gr;x.fillRect(0,0,w,h)}
+   if(hot){x.fillStyle="rgba(255,150,60,.10)";x.fillRect(0,0,w,h);[.3,.7].forEach(f=>{x.fillStyle="rgba(0,0,0,.35)";x.fillRect(0,h*f-14,w,28)})}};
+  const B=layerBlock(g,W,Dp,[{h:hA,kind:"asph",seed:3},{h:2,kind:"base",seed:6},{h:3,kind:"stone",seed:9},{h:6,kind:"soil",seed:12}],{ppm,side:sideFx,top:topFx,noTop:hot,topMat:{roughness:hot?.35:.85}});
+  edges(g,B.m);
+  const tint=tcol(p.Tp).clone().lerp(new T.Color(0xffffff),.6);B.m.material.forEach(m=>{if(m.map&&m.visible!==false)m.color.copy(tint)});
+  if(hot){const ex=clamp((p.Tp-(c.g.rb-5))/25,0,1),dep=.2+ex*.7,pl=new T.PlaneGeometry(W,Dp,110,40);pl.rotateX(-Math.PI/2);const ps=pl.attributes.position;for(let i=0;i<ps.count;i++){const z=ps.getZ(i);let d=0;[-2.3,2.3].forEach(z0=>{const u=(z-z0)/1.1;d+=Math.exp(-u*u)*dep});ps.setY(i,ps.getY(i)-d)}pl.computeVertexNormals();
+   const mm=new T.Mesh(pl,new T.MeshStandardMaterial({map:B.topTex,color:tint,roughness:.3}));mm.position.y=0;g.add(mm)}
+  const nS=Math.round(210*frost);if(nS>0){const pts=[];for(let i=0;i<nS;i++)pts.push(new T.Vector3((Math.random()-.5)*(W+6),Math.random()*16,(Math.random()-.5)*(Dp+6)));const sn=new T.Points(new T.BufferGeometry().setFromPoints(pts),new T.PointsMaterial({color:0xeaf6ff,size:.38,transparent:true,opacity:.9}));sn.userData.v=.04;sn.userData.top=16;g.add(sn);rainP.push(sn)}
+  setLbl([[cold?"Termik yoriqlar (sxematik)|Yoriqlar":hot?"G‘ildirak izi (sxematik)|Iz":"Me’yoriy holat|Me’yor",new T.Vector3(0,3,0),"B"],["Asfaltbeton|Asfalt",new T.Vector3(-W/2-.2,-hA/2,Dp/2),"L"],["Asos|Asos",new T.Vector3(-W/2-.2,-hA-1,Dp/2),"L"],["Chaqiq tosh|Chaqiq",new T.Vector3(-W/2-.2,-hA-3.5,Dp/2),"L"],["Tuproq|Tuproq",new T.Vector3(-W/2-.2,-hA-8,Dp/2),"L"]]);
+  O.t.set(0,-5,0)}
 },
 water:{
  name:"Namlik",
@@ -242,17 +260,23 @@ water:{
  fm:["Terzaghi effektiv kuchlanish: σ′ = σ − u,   σ = γ·z (γ = 20 kN/m³),   u = γw·(z − zw)  (suv sathidan pastda)","Kesilishga qarshilik (Mor–Kulon): τf = c′ + σ′ · tg φ′","Darcy qonuni: v = K · i;  vaqt t = L / (K · i), gradient i ≈ 1"],
  src:[["To‘yingan filtratsiya koeffitsientlari: shag‘al 3·10⁻³, o‘rtacha qum 10⁻⁵, alevrit/lyoss 10⁻⁷ m/s (Minnesota Stormwater Manual)","https://stormwater.pca.state.mn.us/Aquifer_hydraulic_properties"],["FHWA-HIF: Limiting Damage to Flexible and Composite Pavements due to the Presence of Water (platformadagi hujjat)","../#doc-YR-20261118-14"]],
  hud(c,p){return ["Suv sathi "+fm(p.zw,1)+" m","−"+fm(c.red,0)+" % mustahkamlik"]},
- build(g,p,c){const k=10,h1=1.2,hb=p.hb/10,H=34,W=22,Dp=9,yb=-h1-hb;
-  const a=box(g,W,h1,Dp,0x2b2d31,0,-h1/2,0);const b=box(g,W,hb,Dp,0x9a9a92,0,-h1-hb/2,0);edges(g,a);edges(g,b);
-  const wy=-p.zw*k,subTop=yb,subBot=-H;
-  const sd=box(g,W,subTop-subBot,Dp,0x7a5c40,0,(subTop+subBot)/2,0);edges(g,sd);
-  if(wy<subTop){const wl=Math.min(wy,subTop);const wet=new T.Mesh(new T.BoxGeometry(W+.02,wl-subBot,Dp+.02),new T.MeshStandardMaterial({color:0x2d5f9a,transparent:true,opacity:.55,roughness:.4}));wet.position.y=(wl+subBot)/2;g.add(wet)}
-  const wp=new T.Mesh(new T.PlaneGeometry(W+1,Dp+1),new T.MeshBasicMaterial({color:0x5cc8ff,transparent:true,opacity:.35,side:T.DoubleSide}));wp.rotation.x=-Math.PI/2;wp.position.y=Math.min(wy,0)-.01;g.add(wp);
-  const ey=-p.ze*k,mk=new T.Mesh(new T.SphereGeometry(.9,20,14),new T.MeshStandardMaterial({color:c.red>50?0xff5a5a:c.red>25?0xffb020:0x2fd39a,emissive:c.red>50?0x6a1010:0x103a28}));mk.position.set(0,ey,Dp/2+.1);g.add(mk);
+ cam:[.62,1.1,50],
+ build(g,p,c){const k=5,W=22,Dp=12,h1=1.3,hb=Math.max(1.6,p.hb/10),H=24,ppm=34,sub=H-h1-hb,yW=p.zw*k,yp=yW*ppm;
+  const fx=(x,w,hp)=>{if(yp<hp){const gr=x.createLinearGradient(0,yp,0,hp);gr.addColorStop(0,"rgba(50,160,255,.32)");gr.addColorStop(1,"rgba(10,60,150,.18)");x.fillStyle=gr;x.fillRect(0,yp,w,hp-yp);const R=RNG(9);for(let i=0;i<w*(hp-yp)/260;i++){x.fillStyle="rgba(150,225,255,"+(.25+R()*.5)+")";x.beginPath();x.arc(R()*w,yp+R()*(hp-yp),.8+R()*2.2,0,7);x.fill()}
+   x.save();x.shadowColor="#2fd0ff";x.shadowBlur=20;[[5,"#46d9ff"],[2,"#e8fbff"]].forEach(q=>{x.lineWidth=q[0];x.strokeStyle=q[1];x.beginPath();for(let i=0;i<=w;i+=4){const y=yp+Math.sin(i*.018+1)*6+Math.sin(i*.05)*2;i?x.lineTo(i,y):x.moveTo(i,y)}x.stroke()});x.restore()}};
+  const topFx=(x,w,h)=>{x.fillStyle="rgba(8,22,48,.42)";x.fillRect(0,0,w,h);x.fillStyle="rgba(236,242,250,.8)";for(let i=0;i<4;i++)x.fillRect(w*(.08+i*.24),h/2-3,w*.12,7);const R=RNG(4);for(let i=0;i<26;i++){const cx=R()*w,cy=R()*h;for(let j=1;j<=3;j++){x.strokeStyle="rgba(150,225,255,"+(.7-j*.18)+")";x.lineWidth=1.4;x.beginPath();x.ellipse(cx,cy,j*9,j*4.5,0,0,7);x.stroke()}}
+   x.fillStyle="rgba(120,200,255,.35)";for(let i=0;i<300;i++){x.fillRect(R()*w,R()*h,2,2)}};
+  const B=layerBlock(g,W,Dp,[{h:h1,kind:"asph",seed:3},{h:hb,kind:"stone",seed:5},{h:sub,kind:"soil",seed:8}],{ppm,side:fx,top:topFx,topMat:{roughness:.25,metalness:.1}});edges(g,B.m);
+  const zp=Dp/2+.12;[-6,0,6].forEach((ax,i)=>arrow3(g,ax,-(h1+hb)-.3,Math.max(2.5,Math.min(yW-h1-hb-.5,9)-i%2),zp));
+  const py=-Math.min(Math.max(yW,h1+hb+3.5),H-3.5),tm=new T.Mesh(new T.TorusGeometry(2.4,.4,16,40),new T.MeshStandardMaterial({color:0x9aa7b8,metalness:.6,roughness:.35}));tm.rotation.y=-Math.PI/2;tm.position.set(-W/2-.05,py,0);g.add(tm);
+  const dc=new T.Mesh(new T.CircleGeometry(2.05,32),new T.MeshBasicMaterial({color:0x2d8fe0}));dc.rotation.y=-Math.PI/2;dc.position.set(-W/2-.07,py,0);g.add(dc);
+  const ey=-p.ze*k,mk=new T.Mesh(new T.SphereGeometry(.9,20,14),new T.MeshStandardMaterial({color:c.red>50?0xff5a5a:c.red>25?0xffb020:0x2fd39a,emissive:c.red>50?0x6a1010:0x103a28}));mk.position.set(W/2+.4,ey,Dp/2-1);g.add(mk);
   const ring=new T.Mesh(new T.TorusGeometry(1.5,.12,10,28),new T.MeshBasicMaterial({color:0xffffff}));ring.position.copy(mk.position);g.add(ring);
-  const ma=new T.PointsMaterial({color:0x8fd0ff,size:.5,transparent:true,opacity:.85});const pts=[];for(let i=0;i<110;i++)pts.push(new T.Vector3((Math.random()-.5)*W,Math.random()*22,(Math.random()-.5)*Dp));
-  const geo=new T.BufferGeometry().setFromPoints(pts);const rp=new T.Points(geo,ma);g.add(rp);rainP.push(rp);
-  O.t.set(0,-14,0)}
+  const pts=[];for(let i=0;i<260;i++)pts.push(new T.Vector3((Math.random()-.5)*(W+4),Math.random()*24,(Math.random()-.5)*(Dp+4)));
+  const rp=new T.Points(new T.BufferGeometry().setFromPoints(pts),new T.PointsMaterial({color:0x8fdcff,size:.42,transparent:true,opacity:.9}));rp.userData.v=.3;rp.userData.top=24;g.add(rp);rainP.push(rp);
+  const wy2=Math.min(yW,H-1);
+  setLbl([["Asfalt qoplama|Asfalt",new T.Vector3(-W/2-.2,-h1/2,Dp/2),"L"],["Chaqiq tosh asos|Asos",new T.Vector3(-W/2-.2,-h1-hb/2,Dp/2),"L"],["Tuproq|Tuproq",new T.Vector3(-W/2-.2,-(h1+hb)-6,Dp/2),"L"],["Yer osti suvi sathi "+fm(p.zw,1)+" m|Suv "+fm(p.zw,1)+" m",new T.Vector3(W/2+.2,-wy2,Dp/2),"R"],["−"+fm(c.red,0)+" % mustahkamlik|−"+fm(c.red,0)+" %",new T.Vector3(W/2+.4,ey-2.2,Dp/2-1),"R"]]);
+  O.t.set(0,-H*.42,0)}
 },
 slope:{
  name:"Qiyalik",
@@ -413,7 +437,7 @@ fric:{
  hud(c,p){return["φ = "+fm(p.phi,2),"S = "+fm(c.tot,0)+" m"]},
  cam:[.5,1.05,46],
  build(g,p,c){const tm=Math.max(40,c.tot,c.totq),k=38/tm,x0=-19;
-  box(g,42,.3,7,0x2b2d31,0,-.15,0);
+  box(g,42,.3,7,0xffffff,0,-.15,0,{map:TM('asph',9,1.5,5)});[-1,1].forEach(q=>box(g,42,.31,.12,0xeeeeee,0,-.14,q*3.2));
   const seg=(a,b,col,h)=>{const w=Math.max(.05,(b-a)*k);box(g,w,.12,2,col,x0+a*k+w/2,h,0)};
   seg(0,c.Sr,0xffb020,.1);seg(c.Sr,c.Sr+c.Sb,c.ok?0x5cc8ff:0xd9483b,.1);
   const xe=x0+(c.Sr+c.Sq)*k;box(g,.3,3,.3,0x2fd39a,xe,1.5,2.8);box(g,.3,.12,5.6,0x2fd39a,xe,.1,0);
@@ -440,7 +464,7 @@ comp:{
  hud(c,p){return["K = "+fm(c.K,3),c.r?"talab ≥ "+fm(c.req,2):"talab yo‘q"]},
  cam:[.55,1,34],
  build(g,p,c){const W=6,H=20,sh=Math.min(H,H*p.rf/p.rs),vh=Math.max(.05,H-sh);
-  const a=box(g,W,sh,W,0x8a6a4a,0,sh/2,0);edges(g,a);
+  const a=box(g,W,sh,W,0xffffff,0,sh/2,0,{map:TM('soil',1.5,Math.max(1,sh/4),6)});edges(g,a);
   const b=box(g,W,vh,W,0x7fd8ff,0,sh+vh/2,0,{transparent:true,opacity:.35});edges(g,b);
   if(c.r){const ny=Math.min(H,H*c.need/p.rs);box(g,W+3,.25,W+3,0x2fd39a,0,ny,0)}
   box(g,W+5,.3,W+5,0x2b2d31,0,-.15,0);
@@ -481,7 +505,7 @@ $("tabs").addEventListener("click",e=>{const b=e.target.closest(".tab");if(b)set
 /* ---------- Hujjatga bog‘lash (data/simlinks.json) ---------- */
 const docId=(qs.get("doc")||"").replace(/[^A-Za-z0-9_\-.]/g,"");
 let start=qs.get("t");if(!TPL[start])start="load";
-function boot(){setTpl(start,true);resize();let last=0;(function loop(t){requestAnimationFrame(loop);updLabels();rainP.forEach(rp=>{const a=rp.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-.25;if(y<-.5)y=22;a.setY(i,y)}a.needsUpdate=true});rd.render(scene,cam)})(0)}
+function boot(){setTpl(start,true);resize();let last=0;(function loop(t){requestAnimationFrame(loop);updLabels();rainP.forEach(rp=>{const a=rp.geometry.attributes.position;for(let i=0;i<a.count;i++){let y=a.getY(i)-(rp.userData.v||.25);if(y<-.5)y=rp.userData.top||22;a.setY(i,y)}a.needsUpdate=true});rd.render(scene,cam)})(0)}
 if(docId){$("back").href="../#doc-"+docId;$("back").textContent="← Hujjatga qaytish";
   Promise.all([fetch("../data/simlinks.json?v="+Math.floor(Date.now()/300000)).then(r=>r.json()).catch(()=>({})),fetch("../data/docs.json").then(r=>r.json()).catch(()=>[])]).then(([L,D])=>{
     const l=(L.links||L)[docId];if(l&&l.tpl&&TPL[l.tpl]){preset=l;start=l.tpl}

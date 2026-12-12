@@ -12,7 +12,7 @@ function inject(){
   const id=decodeURIComponent(m[1]),l=links[id];if(!l)return;
   const act=document.querySelector("#docMain .actions");if(!act||act.querySelector("[data-lab]"))return;
   const a=document.createElement("a");a.className="btn";a.dataset.lab="1";a.target="_blank";a.rel="noopener";
-  a.href="sim/lab.html?v=20261212c&doc="+encodeURIComponent(id)+"&t="+encodeURIComponent(l.tpl);a.title=tt("lab_hint");
+  a.href="sim/lab.html?v=20261212d&doc="+encodeURIComponent(id)+"&t="+encodeURIComponent(l.tpl);a.title=tt("lab_hint");
   a.innerHTML='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="vertical-align:-3px;margin-right:6px"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg>'+E(tt("lab_btn"));
   act.insertBefore(a,act.firstChild);
 }
