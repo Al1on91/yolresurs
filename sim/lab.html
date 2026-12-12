@@ -546,7 +546,7 @@ fric:{
   const ob=[];const place=gl=>{if(G!==g)return;const m=gl.clone(true);g.add(m);m.traverse(o=>{const n=o.name||"";let sx=1,dx=0,car=false;
     if(n.startsWith("car_"))car=true;else if(n.startsWith("reaction_end_"))dx=r-R0;else if(n.startsWith("reaction_"))sx=r/R0;else if(n.startsWith("brake_")){sx=b/B0;dx=r-R0*sx}else if(n.startsWith("stop_"))dx=s-S0;else if(n.startsWith("required_"))dx=sq-S0;else if(n.startsWith("road")||n.startsWith("lane_")){sx=Lr/(S0+12);dx=6*(sx-1)}else return;
     o.scale.x=sx;o.position.x=dx;if(car)ob.push(o)})};
-  if(window.__TISH)place(window.__TISH);else new T.GLTFLoader().load("tishlashish.glb?v=20261214a",gl=>{window.__TISH=gl.scene;place(gl.scene)},undefined,()=>{});
+  if(window.__TISH)place(window.__TISH);else new T.GLTFLoader().load("tishlashish.glb?v=20261214b",gl=>{window.__TISH=gl.scene;place(gl.scene)},undefined,()=>{});
   const pos=t=>t<=tr?v*t:Math.min(s,r+v*Math.min(t-tr,tb)-aa*Math.min(t-tr,tb)*Math.min(t-tr,tb)/2);
   let tt=0;const Tend=tr+tb+2.5;const y=x=>x*ig;
   ANIMS.push(dt=>{tt+=dt;if(tt>Tend)tt=0;const x=pos(tt);ob.forEach(o=>o.position.x=x);if(LB[4]){LB[4].v.set(x-2,1.6+y(x-2),1.65);LB[4].t=(tt<tr?"Avtomobil":(tt-tr<tb?"Tormozlanmoqda":"To‘xtadi"))+"|Avto"}});
@@ -589,7 +589,7 @@ comp:{
   O.t.set(0,-1.5,0)},
  build(g,p,c){if(p.mat==="a"||!T.GLTFLoader)return this.build0(g,p,c);
   const mv=[];let tt=0;const place=gl=>{if(G!==g)return;const m=gl.clone(true);g.add(m);m.traverse(o=>{if(/^roller/.test(o.name)||(o.parent&&/^roller/.test(o.parent.name)))mv.push(o)});mv.forEach(o=>o.userData.x0=o.position.x)};
-  if(window.__ZICH)place(window.__ZICH);else new T.GLTFLoader().load("zichlash.glb?v=20261214a",gl=>{window.__ZICH=gl.scene;place(gl.scene)},undefined,()=>{});
+  if(window.__ZICH)place(window.__ZICH);else new T.GLTFLoader().load("zichlash.glb?v=20261214b",gl=>{window.__ZICH=gl.scene;place(gl.scene)},undefined,()=>{});
   const kx=1.05;ANIMS.push(dt=>{tt+=dt;const sh=2.8*Math.sin(tt*.65);mv.forEach(o=>{o.position.x=(o.userData.x0||0)+sh});if(LB[2])LB[2].v.x=sh+kx});
   setLbl([["Zichlanmagan zona|Bo‘sh",new T.Vector3(-2.7,-.3,2.41),"L"],["Zichlangan zona|Zich",new T.Vector3(2.7,-.3,2.41),"G"],["K = "+fm(c.K,3)+(c.r?" (talab ≥ "+fm(c.req,2)+")":"")+"|K "+fm(c.K,2),new T.Vector3(kx,1.05,0),c.ok?"G":"R"],["Qattiq zarralar "+fm((1-c.n)*100,1)+" %|Zarra",new T.Vector3(4.5,-1,2.41),"Y"],["G‘ovaklar "+fm(c.n*100,1)+" %|G‘ovak",new T.Vector3(-4.5,-1,2.41),"R"]]);O.t.set(0,.2,0)}
 },
@@ -925,7 +925,7 @@ sgt:{
      V[i*3]=x;V[i*3+1]=y;V[i*3+2]=z}
     ps.needsUpdate=true;ge.computeVertexNormals();ge.computeBoundingSphere();o.geometry=ge;
     if(mode===4||mode===6){const mt=o.material.clone();mt.color.setHex(mode===6?0xf5b533:okD?0x2fd39a:0xf54d47);o.material=mt}})};
-  if(window.__EGRI)place(window.__EGRI);else new T.GLTFLoader().load("egri.glb?v=20261214a",gl=>{window.__EGRI=gl.scene;place(gl.scene)},undefined,()=>{});
+  if(window.__EGRI)place(window.__EGRI);else new T.GLTFLoader().load("egri.glb?v=20261214b",gl=>{window.__EGRI=gl.scene;place(gl.scene)},undefined,()=>{});
   const pt=(an,d,y)=>new T.Vector3((R+d)*Math.sin(an),y,(R+d)*Math.cos(an)-R);
   setLbl([["Haydovchi|Haydovchi",pt(-a,0,1.4),"S"],["Qarshi to‘siq|Maqsad",pt(a,0,1.4),"Y"],["Ichki to‘siq · "+fm(M,1)+" m|To‘siq "+fm(M,0),pt(0,-M,2.3),"L"],["Zarur: "+fm(S,0)+" m|"+fm(S,0)+" m",pt(0,.55,.08),"Y"],[okD?"Ko‘rish chizig‘i ochiq|Ochiq":"Ko‘rish chizig‘i to‘silgan|To‘silgan",new T.Vector3(0,1.15,R*(Math.cos(a)-1)),okD?"G":"R"]]);
   const depth=R*(1-Math.cos(span))+M+20,ext=R*Math.sin(span),asp=cv.clientWidth/Math.max(1,cv.clientHeight),dist=Math.min(250,Math.max((ext+8)*1.78/asp,depth*1.2,35)*1.3),key=R+"/"+S+"/"+M;
@@ -1010,7 +1010,7 @@ axl:{
    L.push([ws[i]+" kN: "+fm(c.share[i],0)+" %|"+ws[i]+" kN",new T.Vector3(x,3.6+ws[i]/150,z),["G","Y","R"][i]])}
   let tt=0;ANIMS.push(dt=>{tt+=dt;arr.forEach((a,i)=>{a.position.y=Math.sin(tt*3+i)*.12});rings.forEach((r,i)=>{r.material.opacity=.45+.4*Math.sin(tt*2.2-(i%3)*.8)})});
   const done=m=>{if(G!==g)return;const mm=m.clone(true);g.add(mm)};
-  if(window.__ESAL)done(window.__ESAL);else if(T.GLTFLoader){new T.GLTFLoader().load("esal.glb?v=20261214a",gl=>{window.__ESAL=gl.scene;done(gl.scene)},undefined,()=>{})}else{box(g,30,.3,10,0x44474d,0,-.15,0)}
+  if(window.__ESAL)done(window.__ESAL);else if(T.GLTFLoader){new T.GLTFLoader().load("esal.glb?v=20261214b",gl=>{window.__ESAL=gl.scene;done(gl.scene)},undefined,()=>{})}else{box(g,30,.3,10,0x44474d,0,-.15,0)}
   setLbl(L);O.t.set(0,.45,0)}
 },
 
@@ -1139,7 +1139,7 @@ kor:{
     const ge=o.geometry.clone(),ps=ge.attributes.position,V=ps.array,y0=new Float32Array(ps.count);for(let i=0;i<ps.count;i++)y0[i]=V[i*3+1];
     o.geometry=ge;if(mode===4){const mt=o.material.clone();mt.userData.c0=mt.color.clone();o.material=mt;mats.push(mt)}
     items.push({o,mode,ps,V,y0,ge})});apply(anim?X(p.t):c.x,0)};
-  if(window.__KARB)place(window.__KARB);else new T.GLTFLoader().load("karbonizatsiya.glb?v=20261214a",gl=>{window.__KARB=gl.scene;place(gl.scene)},undefined,()=>{});
+  if(window.__KARB)place(window.__KARB);else new T.GLTFLoader().load("karbonizatsiya.glb?v=20261214b",gl=>{window.__KARB=gl.scene;place(gl.scene)},undefined,()=>{});
   let tt=0,clk=p.t;ANIMS.push(dt=>{tt+=dt;if(!items.length)return;if(anim){clk+=dt*6;if(clk>100)clk=0}apply(anim?X(clk):c.x,tt)});
   const P=(x,y,z)=>new T.Vector3(x*SC,y*SC,z*SC),dep=c.x/1000,hit=c.hit;
   setLbl([["CO₂ kirishi|CO₂",P(0,.052,0),"B"],["Front: "+fm(c.x,0)+" mm|"+fm(c.x,0)+" mm",P(.22,-dep,.141),hit?"R":"Y"],[hit?"Armatura: korroziya xavfi|Xavf":"Armatura: himoyalangan|Armatura",P(0,-cov-.006,.151),hit?"R":"G"],["c = "+p.c+" mm|c "+p.c,P(-.218,-cov/2,.149),"Y"]]);
@@ -1181,7 +1181,7 @@ prd:{
  src:[["Unumdorlik hisobi: hajm/massa va aylanish vaqti bo‘yicha (umumiy muhandislik hisobi)","https://en.wikipedia.org/wiki/Asphalt_concrete"],["Asfalt yotqizgich (paver)","https://en.wikipedia.org/wiki/Asphalt_paver"]],
  hud(c,p){return[fm(c.P,0)+" t/soat",c.n+" mashina"]},
  cam:[.5,1.05,70],
- build(g,p,c){ensureK3();const Ln=44,RD=RDK(g,p.cat,Ln),ln=RD.lane(1),tz=RD.lanes.length>1?RD.lane(-1).z:-RD.B/2+.8,X0=-19;
+ build0(g,p,c){ensureK3();const Ln=44,RD=RDK(g,p.cat,Ln),ln=RD.lane(1),tz=RD.lanes.length>1?RD.lane(-1).z:-RD.B/2+.8,X0=-19;
   const st=box(g,1,.05,ln.w,0x2a2d32,X0,.05,ln.z);
   const pv=K3.v.paver();pv.scale.setScalar(.6);pv.rotation.y=Math.PI/2;g.add(pv);
   const rl=K3.v.roller("tan");rl.scale.setScalar(.55);rl.rotation.y=Math.PI/2;g.add(rl);
@@ -1190,7 +1190,32 @@ prd:{
   let px=X0+6;const sp=1.1;
   const place=()=>{pv.position.set(px,0,ln.z);fd.position.set(px+4.6,0,ln.z);rl.position.set(Math.max(X0+1,px-7),0,ln.z);const len=Math.max(.1,px-3-X0);st.scale.x=len;st.position.x=X0+len/2};place();
   ANIMS.push(dt=>{px+=sp*dt;if(px>Ln/2-8)px=X0+6;place();tk.forEach(t=>{const d=RD.lanes.length>1?-1:1;t.position.x+=d*5*dt;if(t.position.x<-Ln/2)t.position.x=Ln/2;if(t.position.x>Ln/2)t.position.x=-Ln/2})});
-  setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(0,4.5,ln.z),"Y"],["Katok|Katok",new T.Vector3(-14,3.5,ln.z),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,tz),"R"]]);O.t.set(0,0,0)}
+  setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(0,4.5,ln.z),"Y"],["Katok|Katok",new T.Vector3(-14,3.5,ln.z),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,tz),"R"]]);O.t.set(0,0,0)},
+ build(g,p,c){if(!T.GLTFLoader)return this.build0(g,p,c);
+  const wide=p.b,thick=p.h/100,ctr=(wide-7)/2,nT=Math.min(7,c.n),items=[];let adv=0,roll=0;
+  const modeOf=n=>n==="fresh_mat"?1:n.startsWith("paver_")?2:n.startsWith("truck_01")?3:n.startsWith("roller_")?4:["terrain","grass_right","road_base","prepared_lane","trees_green","trees_soil"].includes(n)?5:0;
+  const upd=()=>{items.forEach(it=>{const{mode,ps,V,x0,y0,z0}=it;if(mode===5)return;
+    for(let i=0;i<ps.count;i++){let x=x0[i],y=y0[i],z=z0[i];
+      if(mode===1){x=-38+(x+38)*(35.6+adv)/35.6;z=(z-3.65)*wide/7+3.65+ctr;y=y*thick/.05}
+      else if(mode===2){const ox=x;x+=adv;z+=ctr;if(ox<-1.8)z=3.65+ctr+(z0[i]-3.65)*wide/7}
+      else if(mode===3){x+=adv;z+=ctr}
+      else if(mode===4){x+=roll;z+=ctr;y+=thick-.05}
+      V[i*3]=x;V[i*3+1]=y;V[i*3+2]=z}
+    ps.needsUpdate=true;it.ge.computeBoundingSphere()})};
+  const place=gl=>{if(G!==g)return;const m=gl.clone(true);g.add(m);m.traverse(o=>{if(!o.isMesh)return;const n=o.name||"",tr=n.match(/^truck_(\d+)/);
+    if(tr&&Number(tr[1])>nT){o.visible=false;return}
+    const mode=modeOf(n);if(!mode)return;
+    const ge=o.geometry.clone(),ps=ge.attributes.position,V=ps.array,k=ps.count,x0=new Float32Array(k),y0=new Float32Array(k),z0=new Float32Array(k);
+    for(let i=0;i<k;i++){x0[i]=V[i*3];y0[i]=V[i*3+1];z0[i]=V[i*3+2]}
+    if(mode===5)for(let i=0;i<k;i++)if(z0[i]>0)V[i*3+2]=z0[i]*(wide+.3)/7.3;
+    ps.needsUpdate=true;ge.computeBoundingSphere();ge.computeBoundingBox();o.geometry=ge;o.frustumCulled=false;
+    items.push({mode,ps,V,x0,y0,z0,ge})});upd()};
+  if(window.__ASF)place(window.__ASF);else new T.GLTFLoader().load("asfalt.glb?v=20261214b",gl=>{window.__ASF=gl.scene;place(gl.scene)},undefined,()=>{});
+  let clk=0;ANIMS.push(dt=>{clk+=dt*Math.max(.4,p.v/3);adv=(clk*.5)%12;roll=adv+Math.sin(clk*.6)*2;if(items.length)upd();
+    if(LB[0]){LB[0].v.set(1+adv,3.7,3.65+ctr)}if(LB[1]){LB[1].v.set(-13+roll,3,3.65+ctr)}if(LB[2]){LB[2].v.set(9+adv,4.7,3.65+ctr)}});
+  const z=3.65+ctr;
+  setLbl([["Yotqizgich · "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(1,3.7,z),"Y"],["Katok|Katok",new T.Vector3(-13,3,z),"B"],["Asfalt yetkazish · "+c.n+" ta|"+c.n+" ta",new T.Vector3(9,4.7,z),"R"],["Yangi asfalt|Yangi",new T.Vector3(-22,.6,z),"S"]]);
+  O.t.set(-6,0,3.65);if(!this._i){this._i=1;O.r=cv.clientWidth<600?60:88;O.th=.4;O.ph=1.06}}
 },
 
 prs:{
