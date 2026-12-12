@@ -159,10 +159,10 @@ function loadScene(g,p,c){ensureVeh();const Hm=(p.h1+p.h2+p.h3)*VS+SUBH,fc=docum
  const ah=p.h1*VS;
  arrow(g,XT-1.05,ZF+1.0,2.6,.2,0xffa000);arrow(g,XT+1.05,ZF+1.0,2.6,.2,0xffa000);arrow(g,XC-.8,ZF+.7,1.1,.1,0xffd000);arrow(g,XC+.8,ZF+.7,1.1,.1,0xffd000);
  const lb=[["Asfalt qatlami ("+fm(p.h1,0)+" sm)|Asfalt",-BW/2+.25,-ah/2,"L"],["Asos qatlami ("+fm(p.h2,0)+" sm)|Asos",-BW/2+.25,-(ah+p.h2*VS/2),"L"],["Chaqiq tosh (shag‘al) ("+fm(p.h3,0)+" sm)|Shag‘al",-BW/2+.25,-(ah+p.h2*VS+p.h3*VS/2),"L"],["Tuproq (subgrade)|Tuproq",-BW/2+.25,-(Hm-SUBH/2),"L"]];
- LB=lb.map(l=>({t:l[0],v:new T.Vector3(l[1],l[2],BD/2),c:l[3],ax:0,ay:-.5}));
+ LB=lb.map(l=>({t:l[0],v:new T.Vector3(l[1],l[2],BD/2),c:l[3],ax:-1.04,ay:-.5}));
  LB.push({t:"Yengil avtomobil|Avtomobil",v:new T.Vector3(XC,2.0,ZF-1.5),c:"B",ax:-.5,ay:-1.2},{t:"Yuk mashinasi|Yuk mashinasi",v:new T.Vector3(XT,4.6,ZF-3),c:"B",ax:-.5,ay:-1.2},{t:"Og‘irlik bosimi|Bosim",v:new T.Vector3(XT+2.2,1.2,ZF+1.0),c:"R",ax:0,ay:-.5});
  $("lbls").innerHTML=LB.map(l=>'<div class="pill '+l.c+'">'+E(l.t.split("|")[0])+"</div>").join("");LBe=[...$("lbls").children];
- O.t.set(0,.4,2)}
+ O.t.set(cv.clientWidth<600?-2.4:-.6,.4,2)}
 let LB=[],LBe=[];const pv=new T.Vector3();
 function updLabels(){if(!LB.length)return;const w=cv.clientWidth,h=cv.clientHeight,gap=w<600?22:27,P=LB.map(l=>{pv.copy(l.v).project(cam);return{x:(pv.x*.5+.5)*w,y:(-pv.y*.5+.5)*h,z:pv.z}});
  for(let i=1;i<4;i++)if(P[i].y<P[i-1].y+gap)P[i].y=P[i-1].y+gap;
