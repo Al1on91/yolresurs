@@ -1108,11 +1108,16 @@ prd:{
  src:[["Unumdorlik hisobi: hajm/massa va aylanish vaqti bo‘yicha (umumiy muhandislik hisobi)","https://en.wikipedia.org/wiki/Asphalt_concrete"],["Asfalt yotqizgich (paver)","https://en.wikipedia.org/wiki/Asphalt_paver"]],
  hud(c,p){return[fm(c.P,0)+" t/soat",c.n+" mashina"]},
  cam:[.5,1.05,70],
- build(g,p,c){ensureK3();const Ln=44,RD=RDK(g,p.cat,Ln),ln=RD.lane(1),tz=RD.lanes.length>1?RD.lane(-1).z:-RD.B/2+.8;box(g,Ln/2,.05,ln.w,0x2a2d32,-Ln/4-2,.04,ln.z);
-  const pv=K3.v.paver();pv.scale.setScalar(.6);pv.rotation.y=-Math.PI/2;pv.position.set(-8,0,ln.z);g.add(pv);
-  const rl=K3.v.roller("tan");rl.scale.setScalar(.55);rl.rotation.y=Math.PI/2;rl.position.set(-16,.0,ln.z);g.add(rl);
-  const n=Math.min(c.n,6);for(let i=0;i<n;i++){const tr=K3.v.truck("#c8161a",{bed:"#8a9099"});tr.scale.setScalar(.5);tr.rotation.y=-Math.PI/2;tr.position.set(i===0?-1:2+i*6,0,i===0?ln.z:tz);g.add(tr)}
-  setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(-8,4.5,0),"Y"],["Katok|Katok",new T.Vector3(-16,3.5,0),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,tz),"R"]]);O.t.set(-4,0,0)}
+ build(g,p,c){ensureK3();const Ln=44,RD=RDK(g,p.cat,Ln),ln=RD.lane(1),tz=RD.lanes.length>1?RD.lane(-1).z:-RD.B/2+.8,X0=-19;
+  const st=box(g,1,.05,ln.w,0x2a2d32,X0,.05,ln.z);
+  const pv=K3.v.paver();pv.scale.setScalar(.6);pv.rotation.y=Math.PI/2;g.add(pv);
+  const rl=K3.v.roller("tan");rl.scale.setScalar(.55);rl.rotation.y=Math.PI/2;g.add(rl);
+  const fd=K3.v.truck("#c8161a",{bed:"#8a9099"});fd.scale.setScalar(.5);fd.rotation.y=Math.PI/2;g.add(fd);
+  const n=Math.min(c.n,6),tk=[];for(let i=1;i<n;i++){const tr=K3.v.truck("#c8161a",{bed:"#8a9099"});tr.scale.setScalar(.5);tr.rotation.y=RD.lanes.length>1?-Math.PI/2:Math.PI/2;tr.position.set(-Ln/2+i*(Ln/n),0,tz);g.add(tr);tk.push(tr)}
+  let px=X0+6;const sp=1.1;
+  const place=()=>{pv.position.set(px,0,ln.z);fd.position.set(px+4.6,0,ln.z);rl.position.set(Math.max(X0+1,px-7),0,ln.z);const len=Math.max(.1,px-3-X0);st.scale.x=len;st.position.x=X0+len/2};place();
+  ANIMS.push(dt=>{px+=sp*dt;if(px>Ln/2-8)px=X0+6;place();tk.forEach(t=>{const d=RD.lanes.length>1?-1:1;t.position.x+=d*5*dt;if(t.position.x<-Ln/2)t.position.x=Ln/2;if(t.position.x>Ln/2)t.position.x=-Ln/2})});
+  setLbl([["Yotqizgich "+fm(c.P,0)+" t/soat|"+fm(c.P,0)+" t/s",new T.Vector3(0,4.5,ln.z),"Y"],["Katok|Katok",new T.Vector3(-14,3.5,ln.z),"B"],["Yuk mashinalari: "+c.n+" ta|"+c.n+" ta",new T.Vector3(8,3.5,tz),"R"]]);O.t.set(0,0,0)}
 },
 
 prs:{
