@@ -66215,5 +66215,533 @@
   "fileSize": 0,
   "createdAt": 1797101296322,
   "updatedAt": 1797101296322
+ },
+ {
+  "id": "a20261213-01",
+  "ident": "YR-20261213-01",
+  "title": "Asfalt ishlab chiqarish hajmi (2025-yil yanvar–iyun): o‘tgan yilga nisbatan 69 % ga oshdi",
+  "authors": [
+   "O‘zbekiston Respublikasi Prezidenti huzuridagi Statistika agentligi"
+  ],
+  "org": "Statistika agentligi (O‘zbekiston)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt ishlab chiqarish",
+   "statistika",
+   "asfaltbeton qorishma",
+   "производство асфальта",
+   "asphalt production",
+   "Uzbekistan"
+  ],
+  "abs": "Statistika agentligining axboroti: 2025-yil yanvar–iyun oylarida avtomobil yo‘llari qoplamasi uchun 760,3 ming tonna asfalt qorishmasi ishlab chiqarilgan, bu 2024-yilning shu davriga nisbatan 309,5 ming tonna (68,7 %) ko‘p. Taqqoslash uchun: 2023-yil yanvar–iyunda 249,6, 2024-yilda 450,8 ming tonna. Yo‘l qurilishi hajmining o‘sishini va asfalt zavodlari quvvatiga talabni baholash uchun foydali.",
+  "link": "https://stat.uz/en/press-center/news-of-committee/63247-asfal-t-ishlab-chi-arish-azhmi-arijb-69-ga-oshdi-4",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391062,
+  "updatedAt": 1797135391062
+ },
+ {
+  "id": "a20261213-02",
+  "ident": "YR-20261213-02",
+  "title": "Umumiy foydalanishdagi avtomobil yo‘llari uzunligi (2025-yil 1-yanvar holatiga)",
+  "authors": [
+   "O‘zbekiston Respublikasi Prezidenti huzuridagi Statistika agentligi"
+  ],
+  "org": "Statistika agentligi (O‘zbekiston)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtomobil yo‘llari uzunligi",
+   "statistika",
+   "qattiq qoplamali yo‘llar",
+   "протяжённость дорог",
+   "road network length",
+   "Uzbekistan"
+  ],
+  "abs": "Statistika agentligi ma’lumotiga ko‘ra, 2025-yil 1-yanvar holatiga umumiy foydalanishdagi avtomobil yo‘llari uzunligi 42,4 ming km, shundan qattiq qoplamali yo‘llar 41,9 ming km (98,9 %). Yo‘l tarmog‘i bo‘yicha rasmiy asosiy ko‘rsatkich sifatida ilmiy ishlar va dasturlarda iqtibos qilish uchun qulay.",
+  "link": "https://stat.uz/en/press-center/news-of-committee/61714-umumiy-foydalanishdagi-avtomobil-yo-llar-uzunligi-3",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391063,
+  "updatedAt": 1797135391063
+ },
+ {
+  "id": "a20261213-03",
+  "ident": "YR-20261213-03",
+  "title": "Invitation for Bids: Works for Rehabilitation and Performance-based Maintenance of Rural Roads in Fergana Region (Lots 1, 2 and 3) — Rural Roads Resilience Sector Project, Loan 4426-UZB",
+  "authors": [
+   "Committee for Roads, Ministry of Transport of Uzbekistan",
+   "Asian Development Bank"
+  ],
+  "org": "ADB / Avtomobil yo‘llari qo‘mitasi (O‘zbekiston)",
+  "cat": "project",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "Farg‘ona viloyati",
+   "natijaga asoslangan saqlash",
+   "ADB",
+   "сельские дороги",
+   "performance-based maintenance",
+   "rural roads"
+  ],
+  "abs": "ADB tender e’loni (19.08.2025): Qishloq yo‘llarining barqarorligi sektor loyihasi (qarz 4426-UZB, taxminan 700 km qishloq yo‘llarini tiklash) doirasida Farg‘ona viloyatidagi 40V… indeksli yo‘llarni rekonstruksiya qilish va natijaga asoslangan (performance-based) saqlash bo‘yicha RRRSP-W04 shartnomasi, 3 lot. Hujjatda lotlar bo‘yicha yo‘l uchastkalari ro‘yxati va pudratchilarga malaka talablari keltirilgan; takliflar muddati 2025-yil 8-oktyabr.",
+  "link": "https://www.adb.org/node/1077196",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391064,
+  "updatedAt": 1797135391064
+ },
+ {
+  "id": "a20261213-04",
+  "ident": "YR-20261213-04",
+  "title": "Invitation for Bids: Works for Rehabilitation and Performance-based Maintenance Services of Rural Roads in Tashkent Region (Lots 1, 2, 3 and 4) — Rural Roads Resilience Sector Project, Loan 4426-UZB",
+  "authors": [
+   "Committee for Roads, Ministry of Transport of Uzbekistan",
+   "Asian Development Bank"
+  ],
+  "org": "ADB / Avtomobil yo‘llari qo‘mitasi (O‘zbekiston)",
+  "cat": "project",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "Toshkent viloyati",
+   "natijaga asoslangan saqlash",
+   "ADB",
+   "сельские дороги",
+   "performance-based maintenance",
+   "rural roads"
+  ],
+  "abs": "ADB tender e’loni (10.07.2025): 4426-UZB qarzi bo‘yicha Toshkent viloyatidagi 10V… indeksli qishloq yo‘llarini rekonstruksiya qilish va natijaga asoslangan saqlash xizmatlari (RRRSP-CW3, 4 lot). E’londa har bir lot tarkibidagi yo‘llar va pudratchilarga moliyaviy va tajriba talablari ko‘rsatilgan; takliflar muddati 2025-yil 28-avgust. O‘zbekistonda performance-based shartnomalar amaliyotini o‘rganish uchun namuna.",
+  "link": "https://www.adb.org/node/1067201",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391065,
+  "updatedAt": 1797135391065
+ },
+ {
+  "id": "a20261213-05",
+  "ident": "YR-20261213-05",
+  "title": "Healing in Bitumen: Towards a pragmatic approach to quantify healing ability in asphalt binders",
+  "authors": [
+   "G.A. Leegwater"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "o‘z-o‘zini tiklash",
+   "charchoq",
+   "DSR",
+   "самовосстановление битума",
+   "bitumen healing",
+   "fatigue"
+  ],
+  "abs": "PhD dissertation, Delft University of Technology (Pavement Engineering), defended 23 April 2026; promotors S.M.J.G. Erkens and A. Varveri. A two-piece tensile healing test on a dynamic shear rheometer with artificial damage was developed, with rest periods from seconds to over a week. At least half of strength recovery comes from adhesion at the interface and most recovery occurs in the first minutes, while toughness recovers more slowly; the healing model was extended with normal force, roughness and surface energy.",
+  "link": "https://repository.tudelft.nl/record/uuid:1585dee0-464c-4c1b-a08e-7c178ba210d6",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitumda o‘z-o‘zini tiklanish (healing): asfalt bog‘lovchilarining tiklanish qobiliyatini baholashning amaliy yondashuvi",
+    "ab": "TU Delft doktorlik (PhD) dissertatsiyasi, 2026-yil 23-aprelda himoya qilingan. Muallif DSR asbobida sun’iy shikast berilgan ikki bo‘lakli namunani cho‘zish orqali bitumning “bitishi”ni o‘lchaydigan yangi sinovni ishlab chiqqan: dam olish vaqti bir necha soniyadan bir haftagacha. Asosiy natija — mustahkamlikning kamida yarmi sirtlar yopishishi hisobiga qaytadi va tiklanishning asosiy qismi dastlabki daqiqalarda ro‘y beradi, ammo qovushqoqlik-mustahkamlik (toughness) sekinroq tiklanadi. O‘zbekistonda turli NPZ bitumlarini charchoqqa chidamlilik bo‘yicha taqqoslash va modifikatorlarni tanlashda bunday sinov foydali bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391066,
+  "updatedAt": 1797135391066
+ },
+ {
+  "id": "a20261213-06",
+  "ident": "YR-20261213-06",
+  "title": "From Atoms to Asphalt: Structure-Property Relationships in Bituminous Hydrocarbons",
+  "authors": [
+   "Eli I. Assaf"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "molekulyar dinamika",
+   "neyron tarmoq",
+   "neft qoldiqlari",
+   "молекулярная динамика битума",
+   "molecular dynamics",
+   "bitumen"
+  ],
+  "abs": "PhD dissertation, Delft University of Technology, defended 3 March 2026; promotors S.M.J.G. Erkens and X. Liu. It couples molecular dynamics simulations with neural-network surrogate models to predict thermophysical and mechanical properties of crudes, residues and bitumen from molecular descriptors and temperature, giving a 'draw-and-predict' screening workflow. Abstract is open; the full text is embargoed until March 2027.",
+  "link": "https://repository.tudelft.nl/record/uuid:af0f590a-901d-45a2-9a50-d8bf76a2913f",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Atomdan asfaltgacha: bitumli uglevodorodlarda tuzilish va xossa bog‘liqligi",
+    "ab": "TU Delft doktorlik (PhD) dissertatsiyasi (2026). Molekulyar dinamika modellashtirishi va neyron tarmoq “surrogat” modellari birlashtirilib, xom neft, gudron va bitumning issiqlik-fizik va mexanik xossalarini molekulyar tarkib va haroratdan bashorat qilish usuli yaratilgan — “chiz va bashorat qil” tarzidagi tezkor saralash. Annotatsiya ochiq, to‘liq matn 2027-yil martigacha embargo ostida. O‘zbekistonda og‘ir neft qoldiqlari va gudronlardan yo‘l bitumi olish ishlari uchun xom ashyoni laboratoriyagacha baholashda istiqbolli yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391067,
+  "updatedAt": 1797135391067
+ },
+ {
+  "id": "a20261213-07",
+  "ident": "YR-20261213-07",
+  "title": "Structural design, degradation and condition assessment of cycle paths",
+  "authors": [
+   "Martin Larsson"
+  ],
+  "org": "Lund universiteti (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "velosiped yo‘llari",
+   "yo‘l to‘shamasi",
+   "FWD",
+   "holatni baholash",
+   "велодорожки",
+   "cycle paths",
+   "condition assessment"
+  ],
+  "abs": "Doctoral thesis (compilation of four papers, 123 pp., ISBN 978-91-8106-265-6), 2025; supervisors S. Erlingsson and A. Niska. It reviews cycle-path distress, develops a bicycle measurement trailer for comfort-based condition assessment, analyses FWD/LWD deflection bowls and full-scale tests on instrumented cycle paths. Main distresses are unevenness, longitudinal cracks and edge deformation (tree roots, frost heave, heavy vehicles); bearing capacity drops near edges and with moisture, so Swedish design rules need updating.",
+  "link": "https://lup.lub.lu.se/record/ceb6c4cd-1ced-4981-835e-02bea8fd0b15",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Velosiped yo‘llarining konstruktiv hisobi, yemirilishi va holatini baholash",
+    "ab": "Shvetsiyada himoya qilingan doktorlik dissertatsiyasi (2025, 4 maqola to‘plami). Velosiped yo‘llaridagi asosiy nuqsonlar — notekislik, bo‘ylama yoriqlar va chekka deformatsiyalari bo‘lib, sabablari daraxt ildizlari, muzlash va ularga chiqadigan og‘ir texnika ekani ko‘rsatilgan; chekka yaqinida va namlik oshganda yuk ko‘tarish qobiliyati keskin pasayadi. Holatni baholash uchun maxsus o‘lchov tirkamasi va FWD/LWD egilish kosasi tahlili taklif qilingan. Toshkent va boshqa shaharlarda velosiped yo‘llari tarmog‘i kengayayotgan sharoitda ularni loyihalash va nazorat qilish me’yorlarini ishlab chiqishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391068,
+  "updatedAt": 1797135391068
+ },
+ {
+  "id": "a20261213-08",
+  "ident": "YR-20261213-08",
+  "title": "Технология устройства напыляемой полимерной гидроизоляции мостовых сооружений при пониженных температурах",
+  "authors": [
+   "Каменских А.Н."
+  ],
+  "org": "MADI (Rossiya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik gidroizolyatsiyasi",
+   "poliurea",
+   "past harorat",
+   "гидроизоляция мостов",
+   "напыляемая полимерная",
+   "bridge deck waterproofing"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата технических наук по специальности 2.1.8, МАДИ, 2023 (165 с.). Исследована технология напыляемой полимерной (полимочевинной) гидроизоляции пролётных строений при температурах ниже +10 °C и причины образования пустот в покрытии, связанные с макрошероховатостью поверхности; предложены технологические решения для холодного периода.",
+  "link": "https://www.dissercat.com/content/tekhnologiya-ustroistva-napylyaemoi-polimernoi-gidroizolyatsii-mostovykh-sooruzhenii-pri-pon",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik inshootlarida past haroratda purkaladigan polimer gidroizolyatsiya qurilmasi texnologiyasi",
+    "ab": "MADI'da tayyorlangan texnika fanlari nomzodi dissertatsiyasi (2023, ixtisoslik 2.1.8). Ko‘prik oraliq qurilmalariga +10 °C dan past haroratda purkaladigan poliurea gidroizolyatsiyasini qo‘llash, qoplamada bo‘shliqlar hosil bo‘lishi sabablari (sirt makro-g‘adir-budirligi) o‘rganilgan va sovuq mavsum uchun texnologik yechimlar berilgan; muallif ta’mirlar sonining kamayishini ko‘rsatadi. O‘zbekistonda eskirgan temirbeton ko‘priklarni ta’mirlashda gidroizolyatsiya ishlarini kech kuz–qishda ham sifatli bajarish uchun amaliy ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391069,
+  "updatedAt": 1797135391069
+ },
+ {
+  "id": "a20261213-09",
+  "ident": "YR-20261213-09",
+  "title": "Технология ремонта дорожной одежды облегченного и переходного типа с использованием грунтобетонной смеси",
+  "authors": [
+   "Борисов А.Е."
+  ],
+  "org": "VGTU, Voronej (Rossiya)",
+  "cat": "thesis",
+  "year": 2022,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "grunt-beton",
+   "sovuq qayta ishlash",
+   "yengil yo‘l to‘shamasi",
+   "ta’mirlash",
+   "грунтобетон",
+   "ремонт дорожной одежды",
+   "cold recycling"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата технических наук (специальность 2.1.8), Воронежский государственный технический университет, 2022; научный руководитель В.А. Козлов. Предложена технология ремонта облегчённых и переходных дорожных одежд холодным ресайклингом старого асфальтобетона с местным грунтом и щебнем и устройством слоя из грунтобетона, укреплённого цементом и полимерами; выполнен опытный участок в Воронеже и технико-экономическое обоснование.",
+  "link": "https://cchgeu.ru/upload/staff/dissovety/d-212-037-11/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2/%D0%94%D0%B8%D1%81%D1%81%D0%B5%D1%80%D1%82%D0%B0%D1%86%D0%B8%D1%8F_%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%BE%D0%B2.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yengil va o‘tish turidagi yo‘l to‘shamalarini grunt-beton aralashmasi yordamida ta’mirlash texnologiyasi",
+    "ab": "Voronej davlat texnika universitetida himoya qilingan nomzodlik dissertatsiyasi (2022). Eski asfaltbetonni mahalliy grunt va chaqiq tosh bilan sovuq usulda qayta ishlab, sement va polimer bilan mustahkamlangan grunt-beton qatlam hosil qilish orqali yengil va o‘tish turidagi yo‘l to‘shamalarini ta’mirlash usuli ishlab chiqilgan, tajriba uchastkasi qurilgan va iqtisodiy samara asoslangan. O‘zbekistondagi qishloq va mahalliy yo‘llarni arzon ta’mirlashda mahalliy gruntlardan foydalanish uchun bevosita qo‘llanilishi mumkin bo‘lgan yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391070,
+  "updatedAt": 1797135391070
+ },
+ {
+  "id": "a20261213-10",
+  "ident": "YR-20261213-10",
+  "title": "Замедление процессов старения битумного вяжущего обработкой защитными газами при производстве асфальтобетонной смеси (автореферат)",
+  "authors": [
+   "Чудайкин А.Д."
+  ],
+  "org": "VGTU, Voronej (Rossiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bitum eskirishi",
+   "inert gaz",
+   "asfaltbeton ishlab chiqarish",
+   "azot",
+   "старение битума",
+   "защитные газы",
+   "bitumen ageing"
+  ],
+  "abs": "Автореферат диссертации на соискание учёной степени кандидата технических наук (специальность 2.1.8), ВГТУ; защита 18 декабря 2024 г., совет 24.2.286.02; научный руководитель О.В. Рябова. Исследована обработка инертными газами (азот, CO2) при перемешивании и хранении горячей асфальтобетонной смеси при 150–180 °C для замедления термоокислительного старения битума; по оценке автора межремонтный срок увеличивается примерно на 9,5 месяца за 5 лет, а затраты жизненного цикла снижаются на 16 %.",
+  "link": "https://cchgeu.ru/science/dissertatsionnye-sovety/dissertatsionnyy-sovet-d-212-037-11/%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B5%D1%84%D0%B5%D1%80%D0%B0%D1%82_%D0%A7%D1%83%D0%B4%D0%B0%D0%B9%D0%BA%D0%B8%D0%BD.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton aralashmasini ishlab chiqarishda bitum bog‘lovchining eskirishini himoya gazlari bilan sekinlashtirish (avtoreferat)",
+    "ab": "Voronej davlat texnika universitetida 2024-yil 18-dekabrda himoya qilingan nomzodlik dissertatsiyasi avtoreferati. Issiq asfaltbeton aralashmasini aralashtirish va saqlash bosqichida azot yoki CO2 bilan ishlov berib (150–180 °C), bitumning termooksidlanib eskirishini sekinlashtirish taklif etilgan; muallif hisobiga ko‘ra ta’mirlararo muddat 5 yilda ~9,5 oyga uzayadi va hayot sikli xarajatlari 16 % ga kamayadi. O‘zbekistonda yozgi yuqori haroratlar va bitum sifatining pastligi sababli tez eskirish muammosi dolzarb bo‘lgani uchun asfalt zavodlarida qo‘llashni o‘rganishga arziydigan g‘oya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391071,
+  "updatedAt": 1797135391071
+ },
+ {
+  "id": "a20261213-11",
+  "ident": "YR-20261213-11",
+  "title": "Analysis of Rutting Formation Mechanisms and Influencing Factors in Asphalt Pavements Under Slow-Moving Heavy Loads",
+  "authors": [
+   "Pu Li",
+   "Jiahao Fu",
+   "Jinchao Yue",
+   "Quansheng Zang",
+   "Linhao Sun"
+  ],
+  "org": "Zhengzhou universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "g‘ildirak izi",
+   "og‘ir yuk",
+   "sekin harakat",
+   "harorat",
+   "колееобразование",
+   "rutting",
+   "heavy loads",
+   "FEM"
+  ],
+  "abs": "Open-access article in Materials 18(17):4153 (2025), DOI 10.3390/ma18174153. A 3D thermo-mechanical ABAQUS model coupling solar heating with Bailey–Norton creep was validated against wheel-tracking tests (about 1% error). Raising surface temperature from 34 to 70 °C increased rut depth 4.83 times, raising axle load from 100 to 225 kN at 70 °C added 56.4% rutting, and gentle braking caused 30–40% more rutting than emergency braking.",
+  "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12430581/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sekin harakatlanuvchi og‘ir yuklar ostida asfalt qoplamalarida g‘ildirak izi hosil bo‘lish mexanizmlari va unga ta’sir etuvchi omillar tahlili",
+    "ab": "Xitoy olimlarining ochiq maqolasi (Materials, 2025): quyosh issiqligi va bitumning siljuvchanligi (creep) birgalikda hisobga olingan 3D modelda sirt harorati 34 °C dan 70 °C gacha ko‘tarilganda iz chuqurligi 4,83 marta oshgan, 70 °C da o‘q yuki 100 dan 225 kN ga oshganda — yana 56,4 % ko‘paygan; svetofor va chorrahalardagi sekin tormozlanish favqulodda tormozlashdan 30–40 % ko‘proq iz qoldiradi. SBS va yuqori modulli qatlamli konstruksiya izni sezilarli kamaytirgan. O‘zbekistonda yozda qoplama 65–70 °C gacha qiziydi va o‘ta og‘ir yuk mashinalari ko‘p — chorraha, bekat va ko‘tarilishlar uchun konstruksiya tanlashda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391072,
+  "updatedAt": 1797135391072
+ },
+ {
+  "id": "a20261213-12",
+  "ident": "YR-20261213-12",
+  "title": "A review on rutting in asphalt concrete in Saudi Arabia: mitigation strategies, innovations, and future directions",
+  "authors": [
+   "Mohammed Ibrahim Albuaymi",
+   "Auwal Alhassan Musa"
+  ],
+  "org": "Reviews on Advanced Materials Science (Germaniya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "g‘ildirak izi",
+   "issiq iqlim",
+   "asfaltbeton",
+   "Saudiya Arabistoni",
+   "колееобразование",
+   "жаркий климат",
+   "rutting",
+   "hot climate"
+  ],
+  "abs": "Open-access review in Reviews on Advanced Materials Science 65(1):20250173 (2026), DOI 10.1515/rams-2025-0173. Based on 1,626 Scopus-indexed papers, it summarises causes of rutting under Saudi conditions, where summer pavement surfaces reach 60–70 °C and sometimes exceed 75 °C, and reviews mitigation via binder modification, mix design and new materials, with directions for future research.",
+  "link": "https://www.degruyterbrill.com/document/doi/10.1515/rams-2025-0173/html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Saudiya Arabistonida asfaltbetonda g‘ildirak izi hosil bo‘lishi: oldini olish strategiyalari, innovatsiyalar va istiqbollar (sharh)",
+    "ab": "2026-yilgi ochiq sharh maqola: 1626 ta Scopus maqolasi asosida juda issiq iqlimdagi (qoplama harorati yozda 60–70 °C, ba’zan 75 °C dan yuqori) asfaltbetonda iz hosil bo‘lishi sabablari va unga qarshi choralar — bitumni modifikatsiyalash, aralashma tarkibini loyihalash va yangi materiallar umumlashtirilgan. Iz chuqurligi bo‘yicha AASHTO darajalari (6–13, 14–25, >25 mm) ham keltirilgan. Iqlimi o‘xshash O‘zbekiston (ayniqsa janubiy viloyatlar) uchun issiqqa chidamli asfaltbeton bo‘yicha xalqaro tajribani bir joyda ko‘rish imkonini beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391073,
+  "updatedAt": 1797135391073
+ },
+ {
+  "id": "a20261213-13",
+  "ident": "YR-20261213-13",
+  "title": "Rutting Behavior of Dual-Layer Asphalt Pavements Subjected to Variable Temperature",
+  "authors": [
+   "Ya Tan",
+   "Yingjun Jiang",
+   "Chenfan Bai",
+   "Hongjiang Zhang",
+   "Yingchao Liang",
+   "Wenhui Lou",
+   "Zhejiang Chen"
+  ],
+  "org": "Chang'an universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "g‘ildirak izi",
+   "o‘zgaruvchan harorat",
+   "ikki qatlamli qoplama",
+   "bashorat modeli",
+   "колееобразование",
+   "rutting",
+   "temperature"
+  ],
+  "abs": "Open article (Materials, DOI 10.3390/ma18112603, 2025). Dual-layer specimens (3 cm AC-16 over 7 cm AC-20) were tested in a loaded-wheel test with temperature stepped from 20 to 70 °C; a time-hardening power-law model (R² = 0.98) was calibrated and checked against three years of field data on the Nande Highway. Rut depth reached 9.6 mm at 60 °C and 16.8 mm at 70 °C, 92.3% of rutting accumulated at 70 °C, and the 15 mm limit is predicted at the 15-year design life.",
+  "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12156422/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "O‘zgaruvchan harorat ta’sirida ikki qatlamli asfalt qoplamalarida g‘ildirak izi hosil bo‘lishi",
+    "ab": "Xitoy olimlarining 2025-yilgi maqolasi: harorati 20 °C dan 70 °C gacha bosqichma-bosqich oshiriladigan g‘ildirak sinovida ikki qatlamli asfaltbeton namunalari sinalgan va dala ma’lumotlari bilan tekshirilgan bashorat modeli tuzilgan. 60 °C da iz 9,6 mm, 70 °C da 16,8 mm bo‘lgan, umumiy izning 92,3 % i eng issiq bosqichda yig‘ilgan. Xulosa: izni asosan eng issiq soatlar belgilaydi — O‘zbekistonda iz bo‘yicha hisob va bitum markasini tanlashda yozgi maksimal qoplama haroratini to‘g‘ri hisobga olish zarurligini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391074,
+  "updatedAt": 1797135391074
+ },
+ {
+  "id": "a20261213-14",
+  "ident": "YR-20261213-14",
+  "title": "Analysis of nonlinear responses of asphalt pavements under overloading and tropical climate temperature conditions",
+  "authors": [
+   "Abhinav Kumar",
+   "Ankit Gupta",
+   "Kumar Anupam",
+   "W.A.A.S. Premarathna"
+  ],
+  "org": "IIT (BHU) / TU Delft (Hindiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ortiqcha yuk",
+   "charchoq",
+   "yo‘l poyi izi",
+   "issiq iqlim",
+   "перегрузка",
+   "overloading",
+   "nonlinear",
+   "pavement response"
+  ],
+  "abs": "Open-access article (CC BY) in Case Studies in Construction Materials 22, e04760 (2025), DOI 10.1016/j.cscm.2025.e04760. A finite-element framework with viscoelastic asphalt properties from creep tests and stress-dependent unbound layers from repeated-load triaxial tests showed that a 25% overload cuts subgrade rutting life by 62.33%, and a 10 °C rise in the intermediate asphalt layer reduces fatigue life by 29.34% and subgrade rutting life by 42.03%.",
+  "link": "https://repository.tudelft.nl/record/uuid:fc0eb331-1fd1-47e5-80e0-d50107bca36f",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ortiqcha yuk va issiq iqlim harorati sharoitida asfalt qoplamalarining nochiziqli javob reaksiyasi tahlili",
+    "ab": "Hindiston va Niderlandiya olimlarining ochiq maqolasi (2025): chekli elementlar modelida asfaltning qovushqoq-elastik xossalari va asos qatlamlarining kuchlanishga bog‘liq xulqi hisobga olingan. Natijalar: 25 % ortiqcha yuk yo‘l poyida iz hosil bo‘lishigacha bo‘lgan muddatni 62,3 % ga qisqartiradi, oraliq asfalt qatlami harorati 10 °C ga oshsa charchoq muddati 29,3 %, poyi izi muddati 42 % kamayadi. O‘zbekistonda ortiqcha yuklangan yuk mashinalari nazorati (WIM, tarozilar) va jarimalar iqtisodiy asosini ko‘rsatish uchun aniq raqamlar beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797135391075,
+  "updatedAt": 1797135391075
  }
 ]
