@@ -103,6 +103,24 @@ main.wrap{padding-top:32px;padding-bottom:80px}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.82}
 .hero h1{font-size:clamp(26px,3.2vw,38px);margin:10px 0 12px}
 .hero p{margin:0;opacity:.9;max-width:62ch}
+.hero3{background:linear-gradient(110deg,#123a62 0%,#0d2a4a 42%,#0b1326 66%);padding:48px 56px 42px;min-height:470px;border-radius:18px}
+.hero3::after{display:none}
+.hero3>.hero-art{position:absolute;right:0;top:0;bottom:0;width:64%;max-width:none;background:url(img/hero-3d.jpg?v=20261214k) right 30% / auto 78% no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 38%),linear-gradient(180deg,transparent 0,#000 14%,#000 86%,transparent 100%);mask-composite:intersect;z-index:0;pointer-events:none}
+.hero3 .eyebrow{color:#7fe3d0;opacity:1;font-size:12px;letter-spacing:.18em}
+.hero3 h1{font-family:inherit;font-size:clamp(32px,5.2vw,60px);line-height:1.04;letter-spacing:-.025em;margin:16px 0 18px;font-weight:800}
+.hero3 h1 span{display:block}
+.hero3 p{font-size:clamp(15px,1.5vw,17.5px);max-width:52ch;opacity:.92}
+.htabs{display:flex;gap:4px;margin-top:26px}
+.htabs button{border:0;background:transparent;color:#fff;font:700 14px inherit;padding:8px 14px;border-radius:9px;cursor:pointer;opacity:.78;transition:background .15s,opacity .15s}
+.htabs button:hover{opacity:1}.htabs button.on{background:rgba(255,255,255,.16);opacity:1}
+.hero3 .bigsearch{margin-top:8px;border-radius:12px;max-width:710px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.hero3 .bigsearch button{background:#0b7f6c;margin:5px;border-radius:9px;padding:0 22px;min-height:44px}
+.hero3 .quick{margin-top:16px}
+.hero3>.h3d{position:absolute;right:26px;bottom:24px;max-width:none;z-index:2;display:inline-flex;gap:8px;align-items:center;color:#fff;text-decoration:none;font:700 11.5px inherit;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.3);background:rgba(10,20,40,.55);backdrop-filter:blur(6px);padding:10px 15px;border-radius:9px;transition:background .2s,transform .2s}
+.hero3>.h3d:hover{background:rgba(11,127,108,.85);transform:translateY(-2px)}
+@media (max-width:760px){.hero3{padding:30px 22px 26px;min-height:0}.hero3>.hero-art{width:100%;opacity:.28;-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent)}.hero3>.h3d{position:relative;right:auto;bottom:auto;margin-top:16px}}
+@media (prefers-reduced-motion:reduce){.hero3>.h3d,.htabs button{transition:none}}
+
 .bigsearch{display:flex;gap:0;margin-top:26px;background:var(--surface);border-radius:8px;overflow:hidden;max-width:720px;border:2px solid transparent}
 .bigsearch:focus-within{border-color:#f2b705}
 .bigsearch input{flex:1;min-width:0;border:0;padding:14px 16px;outline:none;background:none;color:var(--ink);font-size:16.5px}
@@ -807,16 +825,19 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
 
 <!-- HOME -->
 <section class="view" id="v-home">
-  <div class="hero">
-    <div class="eyebrow" data-i="hero_eyebrow"></div>
-    <h1 data-i="hero_h"></h1>
-    <p data-i="hero_p"></p>
+  <div class="hero hero3">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="eyebrow" data-i="hero2_eb"></div>
+    <h1><span data-i="hero2_a"></span><span data-i="hero2_b"></span><span data-i="hero2_c"></span></h1>
+    <p data-i="hero2_p"></p>
+    <div class="htabs" role="tablist"><button type="button" role="tab" class="on" data-ht="d" data-i="ht_d"></button><button type="button" role="tab" data-ht="a" data-i="ht_a"></button><button type="button" role="tab" data-ht="n" data-i="ht_n"></button></div>
     <form class="bigsearch" id="homeSearch" role="search">
       <label for="hq" class="sr" data-i="search_ph"></label>
       <input id="hq" type="search" autocomplete="off">
       <button type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span data-i="search_btn"></span></button>
     </form>
     <div class="quick" id="quick"></div>
+    <a class="h3d" href="sim/lab.html?v=20261214k"><span aria-hidden="true">◈</span> <span data-i="hero2_3d"></span></a>
   </div>
   <div class="kpis" id="kpis"></div>
 
@@ -1176,6 +1197,9 @@ dl_toast:"The prototype has no real file; the download counter was increased",re
 offline:"Storage is unavailable right now: submissions stay on this page only.",new:"New",file:"File",
 foot_l:"An initiative of the Road Research Institute · “Digital Transformation 2030”"}
 };
+Object.assign(T.uz,{hero2_eb:"Ilmiy-muhandislik platformasi",hero2_a:"Yo‘l ilmi.",hero2_b:"Raqamli texnologiyalar.",hero2_c:"Cheksiz imkoniyatlar.",hero2_p:"Ilmiy hujjatlarni izlang, manbalarni o‘rganing va muhandislik jarayonlarini 3D muhitda sinab ko‘ring.",ht_d:"Hujjatlar",ht_a:"AI yordamchi",ht_n:"Me’yorlar",hph_d:"Maqola, kalit so‘z yoki muallif…",hph_a:"Yo‘l sohasi bo‘yicha savolingizni yozing…",hph_n:"Me’yor nomi yoki raqami (ShNQ, KMK…)",hero2_3d:"Interaktiv 3D laboratoriya"});
+Object.assign(T.ru,{hero2_eb:"Научно-инженерная платформа",hero2_a:"Наука о дорогах.",hero2_b:"Цифровые технологии.",hero2_c:"Безграничные возможности.",hero2_p:"Ищите научные документы, изучайте источники и пробуйте инженерные процессы в 3D-среде.",ht_d:"Документы",ht_a:"ИИ-помощник",ht_n:"Нормы",hph_d:"Статья, ключевое слово или автор…",hph_a:"Напишите вопрос по дорожной отрасли…",hph_n:"Название или номер норматива (ШНК, КМК…)",hero2_3d:"Интерактивная 3D-лаборатория"});
+Object.assign(T.en,{hero2_eb:"Scientific & engineering platform",hero2_a:"Road science.",hero2_b:"Digital technologies.",hero2_c:"Endless possibilities.",hero2_p:"Search scientific documents, explore sources and try engineering processes in a 3D environment.",ht_d:"Documents",ht_a:"AI assistant",ht_n:"Standards",hph_d:"Article, keyword or author…",hph_a:"Ask a question about road engineering…",hph_n:"Standard name or number (ShNQ, KMK…)",hero2_3d:"Interactive 3D laboratory"});
 const CATS={
  article:{uz:"Ilmiy maqolalar",ru:"Научные статьи",en:"Research papers"},
  report:{uz:"Tadqiqot hisobotlari",ru:"Отчёты НИР",en:"Research reports"},
@@ -1418,7 +1442,7 @@ const byId=id=>allDocs().find(d=>d.id===id);
 function applyI18n(){
   document.documentElement.lang=lang;
   document.querySelectorAll("[data-i]").forEach(el=>{el.textContent=t(el.dataset.i)});
-  $("hq").placeholder=t("hq_ph"); $("haq").placeholder=t("ab_ph"); $("q").placeholder=t("hq_ph"); $("iq").placeholder=t("hq_ph");
+  hPh(); $("haq").placeholder=t("ab_ph"); $("q").placeholder=t("hq_ph"); $("iq").placeholder=t("hq_ph");
   document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===lang));
   $("quick").innerHTML=`<span>${t("quick_l")}</span>`+QUICK.map(q=>`<button type="button" data-kw="${esc(q)}">${esc(q)}</button>`).join("");
   paintTheme(); buildFilterChecks();
@@ -2567,7 +2591,14 @@ document.addEventListener("click",e=>{
   if(el=g("[data-lmove]")){const [id,d]=el.dataset.lmove.split(":");moveLink(id,+d);return}
 });
 $("homeAsk").addEventListener("submit",e=>{e.preventDefault();const q=$("haq").value.trim();if(!q){$("haq").focus();return}$("qaQ").value=q;go("qa");setTimeout(()=>qaRun(q),60)});
-$("homeSearch").addEventListener("submit",e=>{e.preventDefault();resetFilters();$("q").value=$("hq").value;go("catalog")});
+var hMode="d";
+function hPh(){$("hq").placeholder=t("hph_"+(hMode||"d"))}
+document.querySelector(".htabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;hMode=b.dataset.ht;document.querySelectorAll(".htabs button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-selected",x===b)});hPh();$("hq").focus()});
+$("homeSearch").addEventListener("submit",e=>{e.preventDefault();const q=$("hq").value.trim();
+  if(hMode==="a"){if(!q){$("hq").focus();return}$("qaQ").value=q;go("qa");setTimeout(()=>qaRun(q),60);return}
+  if(hMode==="n"){$("nmQ").value=q;go("norms");$("nmQ").dispatchEvent(new Event("input",{bubbles:true}));return}
+  resetFilters();$("q").value=q;go("catalog")});
+
 ["q","y1","y2","fLang","fAuthor","sort","fSrc","fOrg"].forEach(id=>$(id).addEventListener("input",renderCatalog));
 $("fCats").addEventListener("change",renderCatalog); $("fRec").addEventListener("change",renderCatalog); $("iq").addEventListener("input",renderIntl); $("iOrgs").addEventListener("change",renderIntl); $("iCats").addEventListener("change",renderIntl); $("iTags").addEventListener("change",renderIntl); $("fTypes").addEventListener("change",renderCatalog);
 $("resetF").onclick=()=>{resetFilters();renderCatalog()};
@@ -2654,12 +2685,12 @@ const rerender=()=>{buildFilterChecks();paintLinks();paintAnnounce();
 <script src="counter.js?v=20261129i"></script>
 <script src="stage2.js?v=20261129j"></script>
 <script src="stage3.js?v=20261129k"></script>
-<script src="stage3b.js?v=20261214j"></script>
+<script src="stage3b.js?v=20261214k"></script>
 <script src="stage4.js?v=20261129m"></script>
 <script src="journal.js?v=20261129n"></script>
 <script src="defenses.js?v=20261207c"></script>
-<script src="sim.js?v=20261214j"></script>
-<script src="lab.js?v=20261214j"></script>
+<script src="sim.js?v=20261214k"></script>
+<script src="lab.js?v=20261214k"></script>
 <script src="harmon.js?v=20261130a"></script>
 <script src="roadcat.js?v=20261213a"></script>
 <script src="navgroups.js?v=20261213a"></script>
