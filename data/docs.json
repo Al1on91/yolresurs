@@ -67207,5 +67207,702 @@
   "fileSize": 0,
   "createdAt": 1797135391075,
   "updatedAt": 1797135391075
+ },
+ {
+  "id": "a20261214-01",
+  "ident": "YR-20261214-01",
+  "title": "Transport vositalaridan foydalanishda aholiga qo‘shimcha qulayliklar yaratish chora-tadbirlari to‘g‘risida (VMQ-318, 15.05.2025)",
+  "authors": [
+   "Vazirlar Mahkamasi (O‘zbekiston)"
+  ],
+  "org": "Vazirlar Mahkamasi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l belgilari",
+   "radar",
+   "yo‘l ta’mirlash",
+   "yo‘l harakati",
+   "дорожные знаки",
+   "speed cameras"
+  ],
+  "abs": "Vazirlar Mahkamasining 318-son qarori (15.05.2025; 2026-yilgi VMQ-596 bilan o‘zgartirilgan, kuchda). 01.09.2025 dan statsionar radarlardan 250–500 m oldin «Radar» belgisi o‘rnatiladi, maktab va bolalar bog‘chalari yonida 30 km/soat belgilari qo‘yiladi; shaharlarda yo‘l ta’mirlash va chiziqlar chizish ishlari faqat 07:00–21:00 oralig‘ida o‘tkaziladi; tumanlarda jarimalar ulushidan yo‘l infratuzilmasini rivojlantirish jamg‘armalari tuziladi.",
+  "link": "https://lex.uz/uz/docs/-7528313",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821090,
+  "updatedAt": 1797221821090
+ },
+ {
+  "id": "a20261214-02",
+  "ident": "YR-20261214-02",
+  "title": "Yo‘l harakati qoidalari buzilganligini maxsus avtomatlashtirilgan foto va video qayd etish dasturiy-texnik vositalari orqali qayd etish tizimini takomillashtirish bo‘yicha qo‘shimcha chora-tadbirlar to‘g‘risida (VMQ-596, 29.10.2026)",
+  "authors": [
+   "Vazirlar Mahkamasi (O‘zbekiston)"
+  ],
+  "org": "Vazirlar Mahkamasi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtomatik qayd etish",
+   "video kuzatuv",
+   "yo‘l xavfsizligi",
+   "kamera",
+   "фотовидеофиксация",
+   "road safety cameras"
+  ],
+  "abs": "Vazirlar Mahkamasining 596-son qarori (29.10.2026, 30.10.2026 dan kuchda). 01.11.2026 dan xavfsizlik kamarini taqmaslik holatlarini avtomatik qayd etishga ruxsat beriladi; yo‘l bo‘yi uskunalari kamida ikki yo‘lak va chorrahalarda raqamlarni o‘qishi, raqamlarning kamida 95 % ini kecha-kunduz qayd etishi va kamida 8 soatlik zaxira quvvatga ega bo‘lishi shart.",
+  "link": "https://lex.uz/uz/docs/-8563549",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821091,
+  "updatedAt": 1797221821091
+ },
+ {
+  "id": "a20261214-03",
+  "ident": "YR-20261214-03",
+  "title": "2026–2028-yillarda O‘zbekiston Respublikasining ijtimoiy va ishlab chiqarish infratuzilmasini rivojlantirish chora-tadbirlari to‘g‘risida (PQ-393, 27.12.2025)",
+  "authors": [
+   "O‘zbekiston Respublikasi Prezidenti"
+  ],
+  "org": "Prezident (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l ta’miri",
+   "ko‘priklar",
+   "infratuzilma dasturi",
+   "Avtomobil yo‘llari qo‘mitasi",
+   "дорожная программа",
+   "road programme"
+  ],
+  "abs": "Prezident qarori (29.12.2025 dan kuchda, 01.09.2026 gacha o‘zgartirilgan). 2026-yil dasturida 284 km avtomobil yo‘li va 3 508 ta ko‘prik/o‘tish inshooti nazarda tutilgan, yo‘l va ko‘priklar uchun limit taxminan 2 717 mlrd so‘m; yo‘l va ko‘priklarni rekonstruksiya va ta’mirlash (~1 877 mlrd), piyodalar yer osti o‘tish joylari (100 mlrd), turizm hududlari yo‘llari (200 mlrd) va xalqaro moliya institutlari ishtirokidagi loyihalar (200 mlrd). Yo‘l loyihalari buyurtmachisi — Avtomobil yo‘llari qo‘mitasi. Umumiy infratuzilma hujjati, yo‘l va ko‘prik ilovalari katta.",
+  "link": "https://lex.uz/uz/docs/-7955865",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821092,
+  "updatedAt": 1797221821092
+ },
+ {
+  "id": "a20261214-04",
+  "ident": "YR-20261214-04",
+  "title": "Transport-logistika markazlari faoliyatini va tranzit transport yo‘laklarini rivojlantirish to‘g‘risida (VMQ-633, 08.10.2025)",
+  "authors": [
+   "Vazirlar Mahkamasi (O‘zbekiston)"
+  ],
+  "org": "Vazirlar Mahkamasi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "logistika markazlari",
+   "tranzit yo‘laklari",
+   "og‘ir yuk",
+   "yo‘l talablari",
+   "транзитные коридоры",
+   "logistics centres"
+  ],
+  "abs": "Vazirlar Mahkamasi qarori (10.01.2026 dan kuchda). Logistika markazlari xalqaro yoki davlat ahamiyatidagi yo‘llardan yoki temir yo‘l tugunlaridan 3 km ichida va aholi punktlaridan tashqarida joylashishi kerak; nazorat yo‘laklari kamida 3,5 m, katta o‘lchamli/og‘ir yuklar uchun alohida yo‘lak kamida 4,5 m; maydon xalqaro markazlar uchun kamida 4 ga, mintaqaviylari uchun 3 ga. Ilovalarda avtomobil va temir yo‘l tranzit yo‘laklari tasdiqlangan.",
+  "link": "https://lex.uz/uz/docs/-7761056",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821093,
+  "updatedAt": 1797221821093
+ },
+ {
+  "id": "a20261214-05",
+  "ident": "YR-20261214-05",
+  "title": "Avtomobil, temir yo‘l, suv, elektr transporti, metropoliten va yo‘l xo‘jaligi sohalaridagi qonunchilikka rioya etilishini nazorat qilish: «Risk tahlili» elektron tizimi to‘g‘risidagi nizom (Transport vazirligi buyrug‘i №7, 16.06.2026)",
+  "authors": [
+   "O‘zbekiston Respublikasi Transport vazirligi"
+  ],
+  "org": "Transport vazirligi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "risk tahlili",
+   "yo‘l qurilishi nazorati",
+   "sifat nazorati",
+   "Adliya ro‘yxati",
+   "оценка рисков",
+   "road construction inspection"
+  ],
+  "abs": "Vazirlik buyrug‘i (Adliyada 3873-son, 29.06.2026; 01.10.2026 dan kuchda). 7-ilovada yo‘l qurilishi obyektlari 100 ballik xavf shkalasi bo‘yicha baholanadi: qurilish-montaj talablarini buzish eng og‘ir (40 ball), materiallar va konstruksiyalar talablari (35 ball); 81–100 ball yuqori, 61–81 o‘rta xavf, past xavfli subyektlar tekshirilmaydi. Sarlavha qisqartirilgan.",
+  "link": "https://lex.uz/uz/docs/-8297360",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821094,
+  "updatedAt": 1797221821094
+ },
+ {
+  "id": "a20261214-06",
+  "ident": "YR-20261214-06",
+  "title": "Temir yo‘l kesishmalaridan foydalanish qoidalarini tasdiqlash to‘g‘risida (Transport vazirligi buyrug‘i №4, 10.03.2022)",
+  "authors": [
+   "O‘zbekiston Respublikasi Transport vazirligi"
+  ],
+  "org": "Transport vazirligi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "temir yo‘l kesishmasi",
+   "avtomobil yo‘li",
+   "kesishma toifalari",
+   "yo‘l belgilari",
+   "железнодорожные переезды",
+   "level crossings"
+  ],
+  "abs": "Qoidalar 20.07.2022 dan kuchda, oxirgi marta 19.10.2026 da o‘zgartirilgan. Avtomobil va temir yo‘l kesishmalari poezd va avtomobil harakati intensivligiga ko‘ra to‘rt toifaga bo‘linadi; I toifa va 140 km/soatdan yuqori liniyalardagi kesishmalar navbatchi bilan jihozlanadi; ogohlantiruvchi belgilar tezkor liniyalarda 500–1 500 m, navbatchisizlarida 100–300 m oldin o‘rnatiladi; kesishma yiliga kamida bir marta tekshiriladi; yopish haqida 15 kun oldin xabar beriladi; 200 km/soatdan yuqori liniyalarda yangi kesishma taqiqlanadi.",
+  "link": "https://lex.uz/uz/docs/-5969637",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821095,
+  "updatedAt": 1797221821095
+ },
+ {
+  "id": "a20261214-07",
+  "ident": "YR-20261214-07",
+  "title": "Yo‘l harakati sohasidagi qonunchilik takomillashtirilishi munosabati bilan Yo‘l harakati qoidalariga o‘zgartirishlar (VMQ-806, 30.11.2024)",
+  "authors": [
+   "Vazirlar Mahkamasi (O‘zbekiston)"
+  ],
+  "org": "Vazirlar Mahkamasi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati qoidalari",
+   "YHQ",
+   "majburiy sug‘urta",
+   "yo‘l qurilmalari",
+   "ПДД",
+   "traffic rules amendments"
+  ],
+  "abs": "Vazirlar Mahkamasi qarori (05.12.2024 dan kuchda; sarlavha qisqartirilgan). 172-son qaror bilan tasdiqlangan Yo‘l harakati qoidalarini Yo‘l harakati to‘g‘risidagi qonunga moslashtiradi, tashuvchilar uchun fuqarolik javobgarligi sug‘urtasini talab qiladi, yo‘l va yo‘l harakati texnik vositalariga ruxsatsiz o‘zgartirish kiritishni taqiqlaydi.",
+  "link": "https://lex.uz/uz/docs/-7247939",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821096,
+  "updatedAt": 1797221821096
+ },
+ {
+  "id": "a20261214-08",
+  "ident": "YR-20261214-08",
+  "title": "Application of high-frequency mechanical impact treatment for fatigue strength improvement of new and existing bridges",
+  "authors": [
+   "Hassan al-Karawi"
+  ],
+  "org": "Chalmers University of Technology (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik",
+   "charchoq",
+   "HFMI",
+   "payvand choklar",
+   "усталость мостов",
+   "fatigue",
+   "steel bridges"
+  ],
+  "abs": "PhD thesis, Chalmers University of Technology, 2023 (Doktorsavhandlingar no. 5263), open-access PDF. High-frequency mechanical impact (HFMI) treatment of welds is shown to work on existing bridge welds even after fatigue damage if surface cracks are shallower than 2.25 mm; a mean-stress correction factor is derived from traffic data, and TIG remelting plus HFMI outperforms either alone for shallow cracks.",
+  "link": "https://research.chalmers.se/en/publication/534392",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yangi va mavjud ko‘priklarda charchoq mustahkamligini oshirish uchun yuqori chastotali mexanik zarba bilan ishlov berish",
+    "ab": "Chalmers (Shvetsiya) 2023-yil PhD dissertatsiyasi, to‘liq matn ochiq. Payvand choklarni yuqori chastotali zarba (HFMI) bilan ishlash eskirgan po‘lat ko‘priklarda ham samara beradi, agar sirt yoriqlari 2,25 mm dan sayoz bo‘lsa; yangi ko‘priklar uchun transport oqimi ma’lumotlariga asoslangan tuzatish koeffitsienti taklif etilgan. O‘zbekistondagi qarigan po‘lat ko‘priklarni almashtirmasdan umrini uzaytirishning arzon usuli sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821097,
+  "updatedAt": 1797221821097
+ },
+ {
+  "id": "a20261214-09",
+  "ident": "YR-20261214-09",
+  "title": "Fatigue of existing steel bridges",
+  "authors": [
+   "Ruoqi Wang"
+  ],
+  "org": "KTH Royal Institute of Technology (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik",
+   "charchoq",
+   "xavf tahlili",
+   "inspeksiya",
+   "усталость",
+   "risk-based inspection"
+  ],
+  "abs": "PhD thesis, KTH, defended 28 August 2023 (DiVA urn:nbn:se:kth:diva-327381); abstract freely available, full text not confirmed. A risk-based framework extends the service life of ageing steel bridges on limited budgets: reliability analysis of fatigue details, probabilistic finite-element analysis of the whole bridge, cost-minimising selection of interventions and an optimised inspection plan with fewer inspections.",
+  "link": "https://www.kth.se/en/2.266/fatigue-of-existing-steel-bridges-1.1260143",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mavjud po‘lat ko‘priklarning charchoqi",
+    "ab": "KTH (Shvetsiya) 2023-yil PhD dissertatsiyasi; annotatsiya ochiq. Cheklangan byudjet sharoitida qarigan po‘lat ko‘priklar xizmat muddatini uzaytirish uchun xavfga asoslangan yondashuv: ishonchlilik tahlili, butun ko‘prik uchun ehtimoliy chekli elementlar modeli, xarajatni minimallashtiradigan tadbirlar tanlovi va inspeksiyalar soni kam, oralig‘i uzun bo‘lgan reja. O‘zbekistonda ko‘priklar monitoringi va ta’mir navbatini belgilashda qo‘l keladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821098,
+  "updatedAt": 1797221821098
+ },
+ {
+  "id": "a20261214-10",
+  "ident": "YR-20261214-10",
+  "title": "New insights in bond and tension stiffening of reinforced concrete under monotonic and high-cyclic loading",
+  "authors": [
+   "Yasmin Lemcherreq"
+  ],
+  "org": "ETH Zürich (Shveytsariya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "temirbeton",
+   "ko‘prik plitasi",
+   "takroriy yuk",
+   "yopishish",
+   "bond-slip",
+   "tension stiffening"
+  ],
+  "abs": "Doctoral thesis, ETH Zurich, 2023, open-access PDF. Fibre-optic sensors fixed on reinforcing bars were used in 31 pull-out tests and 28 reinforced-concrete ties under monotonic, cyclic and high-cyclic loading to quantify degradation of bond and tension stiffening; two methods (degraded bond-slip laws and an amended Tension Chord Model) are proposed for deformation analysis under repeated loading.",
+  "link": "https://www.research-collection.ethz.ch/handle/20.500.11850/610913",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Monoton va yuqori siklli yuk ostida temirbetonda yopishish va cho‘zilishdagi qotishni yangicha tushunish",
+    "ab": "ETH Zürich (Shveytsariya) 2023-yil doktorlik dissertatsiyasi, ochiq PDF. Armaturadagi optik tolali datchiklar yordamida 31 ta sug‘urib olish va 28 ta temirbeton namunada takroriy yuk armatura va beton yopishishini hamda yoriqlar orasidagi beton ishini qanchalik kamaytirishi o‘lchangan; deformatsiyani hisoblash uchun ikki usul taklif etilgan. Transport yuki ostidagi ko‘prik plitalari yoriqbardoshligini baholashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821099,
+  "updatedAt": 1797221821099
+ },
+ {
+  "id": "a20261214-11",
+  "ident": "YR-20261214-11",
+  "title": "Coupled oxidative ageing and mechanical multiphysics modelling of asphalt pavements",
+  "authors": [
+   "Hanyu Zhang"
+  ],
+  "org": "University of Nottingham (Buyuk Britaniya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt qarishi",
+   "oksidlanish",
+   "charchoq",
+   "issiq iqlim",
+   "старение битума",
+   "pavement ageing"
+  ],
+  "abs": "PhD thesis, University of Nottingham, 2025 (abstract free; full text on request). A finite-element framework couples field ageing, time-temperature-ageing shift, viscoelastic continuum damage and high-cycle fatigue; the fast fatigue model ran in 25 min vs 209 min; after 16 years of field ageing surface damage was >50% higher and top-down cracking more likely.",
+  "link": "https://repository.nottingham.ac.uk/entities/publication/8a6e4f22-4730-491a-a68e-64888c4892ad",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplamalarining oksidlanish bilan bog‘liq qarishi va mexanik ko‘p fizikali modellashtirish",
+    "ab": "Nottingham universiteti (Buyuk Britaniya) 2025-yil PhD dissertatsiyasi; annotatsiya ochiq, to‘liq matn so‘rov bo‘yicha. Qarish, vaqt-harorat siljishi, qovushqoq-elastik shikastlanish va charchoq bog‘langan chekli elementlar modeli: tez model 25 daqiqada (209 o‘rniga) hisoblaydi; 16 yillik qarishdan so‘ng sirt shikastlanishi 50 % dan ortiq, tepadan yoriqlar ehtimoli yuqori. Issiq iqlimda bitum tez oksidlanadigan O‘zbekiston uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821100,
+  "updatedAt": 1797221821100
+ },
+ {
+  "id": "a20261214-12",
+  "ident": "YR-20261214-12",
+  "title": "Materials and machine techniques for automated repair of bituminous pavements",
+  "authors": [
+   "Frank Kofi Asamoah Awuah"
+  ],
+  "org": "University of Nottingham (Buyuk Britaniya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtomatlashtirilgan ta’mir",
+   "chuqurcha",
+   "yoriq to‘ldirish",
+   "3D bosma",
+   "ямочный ремонт",
+   "pothole repair automation"
+  ],
+  "abs": "PhD thesis, University of Nottingham, 2025, PDF under CC BY 4.0. Lab-scale automation: a modified RepRap 3D printer for crack filling, a physics-engine mix design method from aggregate shape (78% prediction accuracy) and a screw-extrusion pothole-filling machine reaching 86% of the rutting resistance of manual repairs.",
+  "link": "https://repository.nottingham.ac.uk/entities/publication/4c80b716-148a-4977-b1d0-0bf66fdfcc50",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitumli qoplamalarni avtomatlashtirilgan ta’mirlash uchun materiallar va mashina texnikasi",
+    "ab": "Nottingham universiteti (Buyuk Britaniya) 2025-yil PhD dissertatsiyasi, CC BY 4.0. Yoriqlarni to‘ldirish uchun o‘zgartirilgan 3D printer, agregat shakli asosidagi aralashma loyihalash usuli (taxminan 78 % aniqlik) va chuqurchalarni to‘ldiruvchi shnek mashina (qo‘lda ta’mirning g‘ildirak izi chidamliligining 86 % iga erishdi). Yo‘l ta’mirini mexanizatsiyalash va sifatini barqarorlashtirish g‘oyalari uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821101,
+  "updatedAt": 1797221821101
+ },
+ {
+  "id": "a20261214-13",
+  "ident": "YR-20261214-13",
+  "title": "Мониторинг и прогнозирование физико-механических характеристик грунтов в зоне расположения водопропускных труб автомобильных дорог",
+  "authors": [
+   "Карелина Елена Леонидовна"
+  ],
+  "org": "СГУПС / СибАДИ (Rossiya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "suv o‘tkazuvchi quvurlar",
+   "grunt",
+   "monitoring",
+   "водопропускные трубы",
+   "грунты",
+   "culverts"
+  ],
+  "abs": "Диссертация на соискание степени кандидата технических наук (спец. 2.1.8), СГУПС, 2023; автореферат в открытом доступе. На региональной дороге К-17р у 14 из 15 обследованных труб выявлены просадки, трещины, выбоины; просвет под 3-м рейкой у труб до 35 % больше; динамическое сопротивление грунта около труб ≈2,5 МПа против 4,4 МПа вдали; регрессионные модели модуля деформации (R² 0,98–0,99); предложены этапный мониторинг и запатентованное нагнетание для укрепления грунта.",
+  "link": "https://sibadi.org/upload/disser/karelina/avtoreferat_karelina.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llarining suv o‘tkazuvchi quvurlari zonasida gruntlarning fizik-mexanik xarakteristikalarini monitoring qilish va prognozlash",
+    "ab": "Rossiya (SGUPS/SibADI) 2023-yil nomzodlik dissertatsiyasi, avtoreferat ochiq. 15 ta quvurdan 14 tasida cho‘kish, yoriq va chuqurchalar aniqlangan; quvur yonidagi grunt zichligi past (dinamik qarshilik ≈2,5 MPa, uzoqda 4,4 MPa). Deformatsiya moduli uchun regressiya modellari (R² 0,98–0,99) va qozilgan burg‘ilash sonini kamaytiruvchi monitoring usuli taklif etilgan. O‘zbekistonda quvur atrofidagi cho‘kishlarning oldini olishda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821102,
+  "updatedAt": 1797221821102
+ },
+ {
+  "id": "a20261214-14",
+  "ident": "YR-20261214-14",
+  "title": "Modification of Bitumen with Recycled PET Plastics from Waste Materials",
+  "authors": [
+   "Y. Imanbayev",
+   "A. Bussurmanova",
+   "Y. Ongarbayev",
+   "S. Sydykov",
+   "M. Tabylganov",
+   "A. Akkenzheyeva",
+   "N. Izteleu",
+   "Z. Mussabekova",
+   "A. Serikbayeva",
+   "Y. Tileuberdi"
+  ],
+  "org": "Yessenov University / Al-Farabi KazNU (Qozog‘iston)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "PET",
+   "plastik chiqindi",
+   "modifikatsiya",
+   "модифицированный битум",
+   "recycled plastic"
+  ],
+  "abs": "Open-access article, Polymers 14(21):4719 (2022), DOI 10.3390/polym14214719. Recycled PET at 2–10% in bitumen: 2–3 wt% PET met the softening-point requirement of Kazakh binder grade PBB 90; ductility was lowest at ~10 cm at 3%; motor oil plasticiser lowered softening point to ~53 °C at 6%; 3% PET with up to 3% SBS recommended.",
+  "link": "https://mdpi.com/2073-4360/14/21/4719",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitumni qayta ishlangan PET plastik chiqindilari bilan modifikatsiyalash",
+    "ab": "Qozog‘iston olimlarining ochiq maqolasi (Polymers, 2022). Bitumga 2–10 % qayta ishlangan PET qo‘shilgan: 2–3 % PET qozoq PBB 90 polimer-bitum markasi talabiga mos keldi, cho‘ziluvchanlik 3 % da eng past (~10 sm), 6 % motor moyi yumshash haroratini ~53 °C ga tushirdi; 3 % PET + 3 % gacha SBS tavsiya etiladi. Qo‘shni Qozog‘iston tajribasi O‘zbekistonda plastik chiqindilarni bitum modifikatori sifatida ishlatish imkonini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821103,
+  "updatedAt": 1797221821103
+ },
+ {
+  "id": "a20261214-15",
+  "ident": "YR-20261214-15",
+  "title": "Enhancing Bitumen Properties through the Utilization of Waste Polyethylene Terephthalate and Tyre Rubber",
+  "authors": [
+   "Omar R. Khaleel",
+   "Laila K. N. Al Gharbi",
+   "Moatasem M. Fayyadh"
+  ],
+  "org": "Al-Iraqia University (Iroq) / Middle East College (Ummon)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "shina kukuni",
+   "PET",
+   "yumshash harorati",
+   "резиновая крошка",
+   "tyre rubber"
+  ],
+  "abs": "Open-access article, Sustainability 15(12):9298 (2023), DOI 10.3390/su15129298. Waste PET and tyre rubber as bitumen modifiers: softening point rose from 48 °C (neat) to 79 °C with tyre rubber and 53 °C with PET; flow time from 1800 s to 2580 s and 2150 s; penetration at 6% additive 9% lower than at 4%.",
+  "link": "https://mdpi.com/2071-1050/15/12/9298",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chiqindi PET va shina rezinasi yordamida bitum xossalarini yaxshilash",
+    "ab": "Iroq, Ummon va Avstraliya mualliflarining ochiq maqolasi (Sustainability, 2023). Oddiy bitumning yumshash harorati 48 °C bo‘lsa, shina rezinasi bilan 79 °C, PET bilan 53 °C ga ko‘tarilgan; oqish vaqti 1800 s dan 2580 s va 2150 s gacha oshgan. Issiq iqlimli mamlakatlarga o‘xshash sharoit — O‘zbekistonda yo‘l qoplamasi izlanishini kamaytirish uchun eskirgan shinalarni ishlatish imkonini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821104,
+  "updatedAt": 1797221821104
+ },
+ {
+  "id": "a20261214-16",
+  "ident": "YR-20261214-16",
+  "title": "Study of Road Bitumen Operational Properties Modified with Phenol–Cresol–Formaldehyde Resin",
+  "authors": [
+   "Yuriy Demchuk",
+   "Volodymyr Gunka",
+   "Iurii Sidun",
+   "Bohdan Korchak",
+   "Myroslava Donchenko",
+   "Iryna Drapak",
+   "Ihor Poliuzhyn",
+   "Serhiy Pyshyev"
+  ],
+  "org": "Lviv Polytechnic (Ukraina)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "adgeziya",
+   "qatronli qo‘shimcha",
+   "fenol-kresol-formaldegid",
+   "адгезия битума",
+   "adhesion"
+  ],
+  "abs": "Open-access article, Resources 14(6):91 (2025), DOI 10.3390/resources14060091. Adding 1.0 wt% phenol–cresol–formaldehyde resin brings road bitumen to the standard for bitumens with adhesive additives, improves adhesion to mineral aggregate and water repellency.",
+  "link": "https://mdpi.com/2079-9276/14/6/91",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l bitumining ekspluatatsion xossalarini fenol-kresol-formaldegid smolasi bilan modifikatsiyalashni o‘rganish",
+    "ab": "Ukraina (Lvov politexnika) olimlarining ochiq maqolasi (2025). Bitumga 1,0 % fenol-kresol-formaldegid smolasi qo‘shilsa, u adgeziyali qo‘shimchali bitumlar standartiga javob beradi, mineral material bilan yopishishi va suvga chidamliligi yaxshilanadi. Mahalliy bitum sifati past bo‘lgan O‘zbekistonda arzon adgeziya oshiruvchi qo‘shimcha sifatida e’tiborga loyiq."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821105,
+  "updatedAt": 1797221821105
+ },
+ {
+  "id": "a20261214-17",
+  "ident": "YR-20261214-17",
+  "title": "Biomaterials and Their Potentialities as Additives in Bitumen Technology: A Review",
+  "authors": [
+   "Abraham A. Abe",
+   "Cesare Oliviero Rossi",
+   "Paolino Caputo"
+  ],
+  "org": "University of Calabria (Italiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bio-bitum",
+   "bio-moy",
+   "lignin",
+   "regeneratsiya",
+   "биомодификаторы",
+   "bio-additives review"
+  ],
+  "abs": "Open-access review, Molecules 27(24):8826 (2022), DOI 10.3390/molecules27248826. Surveys bio-based bitumen additives (bio-oils, lignin, bio-waste) for modification and rejuvenation of aged binders.",
+  "link": "https://mdpi.com/1420-3049/27/24/8826",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Biomateriallar va ularning bitum texnologiyasida qo‘shimcha sifatidagi imkoniyatlari: sharh",
+    "ab": "Italiya (Kalabriya universiteti) olimlarining ochiq sharh maqolasi (2022). Bitum uchun bio-moylar, lignin va bio-chiqindilar kabi o‘simlik asosidagi qo‘shimchalar va qarigan bitumni tiklash usullari ko‘rib chiqilgan. O‘zbekistonda qishloq xo‘jaligi va sanoat chiqindilaridan arzon bitum qo‘shimchalari olish yo‘nalishini tanlashga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821106,
+  "updatedAt": 1797221821106
+ },
+ {
+  "id": "a20261214-18",
+  "ident": "YR-20261214-18",
+  "title": "Potential Additives in Natural Rubber-Modified Bitumen: A Review",
+  "authors": [
+   "Nurul Farhana Rohayzi",
+   "Herda Yati Katman",
+   "Mohd Rasdan Ibrahim",
+   "Shuhairy Norhisham",
+   "Noorhazlinda Abd Rahman"
+  ],
+  "org": "Universiti Tenaga Nasional / Universiti Malaya (Malayziya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tabiiy kauchuk",
+   "bitum",
+   "polifosfat kislota",
+   "qo‘shimchalar",
+   "натуральный каучук",
+   "rubberised bitumen"
+  ],
+  "abs": "Open-access review, Polymers 15(8):1951 (2023), DOI 10.3390/polym15081951. Effective polyphosphoric acid doses: 0.5% (cup-lump rubber), 1.2–1.6% (crumb rubber), 2% (latex); toluene/xylene solvents at 1:2–1:3; 0.5% Evotherm and 0.3% sulphur also help.",
+  "link": "https://mdpi.com/2073-4360/15/8/1951",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tabiiy kauchuk bilan modifikatsiyalangan bitumdagi potensial qo‘shimchalar: sharh",
+    "ab": "Malayziya olimlarining ochiq sharh maqolasi (2023). Samarali polifosfat kislota dozalari: 0,5 % (tabiiy kauchuk bo‘laklari), 1,2–1,6 % (kukunli rezina), 2 % (lateks); erituvchilar nisbati 1:2–1:3; 0,5 % Evotherm va 0,3 % oltingugurt ham yaxshilaydi. Rezina-bitum retseptlarini tanlashda amaliy ko‘rsatma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821107,
+  "updatedAt": 1797221821107
+ },
+ {
+  "id": "a20261214-19",
+  "ident": "YR-20261214-19",
+  "title": "Modifying Bitumen with Recycled PET Plastics to Enhance Its Water Resistance and Strength Characteristics",
+  "authors": [
+   "Assel Jexembayeva",
+   "Marat Konkanov",
+   "Lyazat Aruova",
+   "Akpan Kirgizbayev",
+   "Lailya Zhaksylykova"
+  ],
+  "org": "L.N. Gumilyov Yevrosiyo milliy universiteti (Qozog‘iston)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum",
+   "PET",
+   "suv o‘tkazuvchanlik",
+   "mo‘rtlik harorati",
+   "водостойкость",
+   "PET bitumen"
+  ],
+  "abs": "Open-access article, Polymers 16(23):3300 (2024), DOI 10.3390/polym16233300. 1–12% PET tested; 8% optimal for softening point and tensile strength, tensile strength drops sharply at 10%; water absorption fell from 18.4% to 6% and brittle point from −15 °C to −35 °C between 0 and 12% PET.",
+  "link": "https://www.mdpi.com/2073-4360/16/23/3300",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitumning suvga chidamliligi va mustahkamligini oshirish uchun qayta ishlangan PET plastik bilan modifikatsiyalash",
+    "ab": "Qozog‘iston (Astana) olimlarining ochiq maqolasi (2024). 1–12 % PET sinalgan: 8 % yumshash harorati va cho‘zilish mustahkamligi uchun optimal, 10 % da mustahkamlik keskin tushadi; 0 dan 12 % gacha suv yutilishi 18,4 % dan 6 % gacha kamaygan, mo‘rtlik harorati −15 °C dan −35 °C gacha pasaygan. Ko‘chmas-qishloq yo‘llarida plastik chiqindilardan foydalanish uchun mintaqaviy ma’lumot."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797221821108,
+  "updatedAt": 1797221821108
  }
 ]
