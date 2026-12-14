@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "items": [
   {
    "id": "sg-sdre-revj",
@@ -139,6 +139,46 @@
    "yearOnly": true
   },
   {
+   "id": "cn-jtgt-3331-01-2026",
+   "date": "2026-11-01",
+   "kind": "replaced",
+   "ctry": "cn",
+   "newCode": "JTG/T 3331-01—2026",
+   "newTitle": "Cho‘l hududlarida avtomobil yo‘llarini loyihalash va qurish bo‘yicha texnik qoidalar",
+   "oldCode": "JTG/T D31—2008",
+   "what": [
+    "Xitoy Transport vazirligining 2026-yil 69-son e’loni bilan chiqarilgan (28.08.2026 da imzolangan) tavsiyaviy tarmoq standarti.",
+    "2026-yil 1-noyabrdan 2008-yilgi JTG/T D31 qo‘llanmasi o‘rniga amalda.",
+    "Asosiy muallif — Shinjon transport fanlari akademiyasi; qumli cho‘l hududlarida yo‘llarni loyihalash va qurishni qamrab oladi."
+   ],
+   "src": {
+    "t": "Xitoy Transport vazirligi (MOT) — JTG/T 3331-01—2026",
+    "u": "https://xxgk.mot.gov.cn/jigou/glj/202609/P020260924337815778120.pdf"
+   },
+   "doc": "a20261210-06",
+   "norm": ""
+  },
+  {
+   "id": "cn-jtgt-5230-2026",
+   "date": "2026-11-01",
+   "kind": "replaced",
+   "ctry": "cn",
+   "newCode": "JTG/T 5230—2026",
+   "newTitle": "Avtomobil yo‘llari ko‘priklarining texnik holatini baholash standarti",
+   "oldCode": "JTG/T H21—2011",
+   "what": [
+    "Xitoy Transport vazirligining 2026-yil 66-son e’loni bilan chiqarilgan (26.08.2026 da imzolangan) tavsiyaviy tarmoq standarti.",
+    "2026-yil 1-noyabrdan JTG/T H21—2011 o‘rniga amalda.",
+    "Asosiy muallif — Transport vazirligi Yo‘l ilmiy-tadqiqot instituti; ko‘priklarning texnik holatini baholash tartibini belgilaydi."
+   ],
+   "src": {
+    "t": "Xitoy Transport vazirligi (MOT) — JTG/T 5230—2026",
+    "u": "https://xxgk.mot.gov.cn/jigou/glj/202609/P020260930394191380059.pdf"
+   },
+   "doc": "a20261210-07",
+   "norm": ""
+  },
+  {
    "id": "uz-lab-nizom-3904",
    "date": "2026-10-22",
    "kind": "new",
@@ -155,6 +195,46 @@
     "t": "Lex.uz — nizom matni",
     "u": "https://www.lex.uz/uz/docs/-8340873"
    }
+  },
+  {
+   "id": "ru-59204-2026",
+   "date": "2026-10-01",
+   "kind": "replaced",
+   "ctry": "ru",
+   "newCode": "ГОСТ Р 59204-2026",
+   "newTitle": "Umumiy foydalanishdagi avtomobil yo‘llari. Muzlashga (gololedga) qarshi materiallar. Texnik shartlar",
+   "oldCode": "ГОСТ Р 59204-2022",
+   "what": [
+    "Rosstandartning 16.03.2026 dagi 230-st buyrug‘i bilan tasdiqlangan.",
+    "2026-yil 1-oktabrdan GOST R 59204-2022 o‘rniga amalga kiritilgan, muddatidan oldin qo‘llash huquqi bilan.",
+    "Ishlab chiquvchilar — ROSDORNII va Qishki saqlash milliy assotsiatsiyasi; muzlashga qarshi materiallarni ishlab chiqarish, xarid qilish va yo‘llarda qo‘llash talablarini belgilaydi."
+   ],
+   "src": {
+    "t": "Meganorm — ГОСТ Р 59204-2026",
+    "u": "https://meganorm.ru/mega_doc/norm_update_01062026/gost-r_gosudarstvennyj-standart/0/gost_r_59204-2026_natsionalnyy_standart_rossiyskoy.html"
+   },
+   "doc": "a20261210-03",
+   "norm": ""
+  },
+  {
+   "id": "cn-jtg-3340-2026",
+   "date": "2026-10-01",
+   "kind": "replaced",
+   "ctry": "cn",
+   "newCode": "JTG 3340—2026",
+   "newTitle": "Avtomobil yo‘llarining sement-beton qoplamalarini loyihalash qoidalari",
+   "oldCode": "JTG D40—2011",
+   "what": [
+    "Xitoy Transport vazirligining 2026-yil 43-son e’loni bilan chiqarilgan (24.06.2026 da imzolangan) majburiy tarmoq standarti.",
+    "2026-yil 1-oktabrdan JTG D40—2011 o‘rniga amalda.",
+    "Asosiy muallif — CCCC Highway Consultants; yo‘llardagi sement-beton qoplamalarning konstruktiv loyihalashini tartibga soladi."
+   ],
+   "src": {
+    "t": "Xitoy Transport vazirligi (MOT) — JTG 3340—2026",
+    "u": "https://xxgk.mot.gov.cn/jigou/glj/202608/P020260803627349601904.pdf"
+   },
+   "doc": "a20261210-08",
+   "norm": ""
   },
   {
    "id": "uz-law-1162",
@@ -233,6 +313,26 @@
     "u": "https://xxgk.mot.gov.cn/jigou/glj/202605/t20260514_4205443.html"
    },
    "doc": "a20261126-14",
+   "norm": ""
+  },
+  {
+   "id": "ru-72668-2026",
+   "date": "2026-07-01",
+   "kind": "replaced",
+   "ctry": "ru",
+   "newCode": "ГОСТ Р 72668-2026",
+   "newTitle": "Asfaltbeton uchun mineral materiallar. Chaqiq toshning tishli shinalar ta’sirida yeyilishga qarshiligini aniqlash usuli (Nordik test)",
+   "oldCode": "ПНСТ 510-2020",
+   "what": [
+    "Rosstandartning 20.05.2026 dagi 523-st buyrug‘i bilan tasdiqlangan.",
+    "2026-yil 1-iyuldan PNST 510-2020 dastlabki standarti o‘rniga amalga kiritilgan; ishlab chiquvchi — «NII TSK», TK 418 tomonidan kiritilgan.",
+    "Asfaltbeton va sement-beton qoplamalar uchun chaqiq toshning (shag‘al va shlakdan olinganlari ham) tishli shinalar ta’sirida yeyilishga chidamliligini aniqlash usulini belgilaydi."
+   ],
+   "src": {
+    "t": "Meganorm — ГОСТ Р 72668-2026",
+    "u": "https://meganorm.ru/mega_doc/norm_update_01082026/gost-r_gosudarstvennyj-standart/0/gost_r_72668-2026_natsionalnyy_standart_rossiyskoy.html"
+   },
+   "doc": "a20261210-02",
    "norm": ""
   },
   {
