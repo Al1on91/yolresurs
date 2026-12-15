@@ -68248,5 +68248,617 @@
   "fileSize": 0,
   "createdAt": 1797221821108,
   "updatedAt": 1797221821108
+ },
+ {
+  "id": "a20261215-01",
+  "ident": "YR-20261215-01",
+  "title": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik (RG 11.12.2026, sayı 33457)",
+  "authors": [
+   "Karayolları Genel Müdürlüğü"
+  ],
+  "org": "KGM (Turkiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi auditi",
+   "infratuzilma xavfsizligi",
+   "road safety audit",
+   "безопасность дорожной инфраструктуры",
+   "TEN-T",
+   "Turkiya"
+  ],
+  "abs": "New Turkish regulation on road infrastructure safety management issued by KGM and published in the Official Gazette of 11 December 2026 (No. 33457); it repeals the 2018 regulation (RG 30572) and takes Directive 2008/96/EC into account. It sets road safety impact assessment before project approval, four-stage safety audits by certified auditors, network-wide safety assessment (first by 2029, then at most every 5 years) with at least three safety classes, periodic and targeted inspections and protection of vulnerable road users.",
+  "link": "https://www.lexpera.com.tr/resmi-gazete/metin/karayolu-altyapi-guvenlik-yonetimi-hakkinda-yonetmelik-33457",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘llari infratuzilmasi xavfsizligini boshqarish to‘g‘risidagi yangi nizom (Turkiya, 2026)",
+    "ab": "Turkiya KGM tomonidan 2026-yil 11-dekabrda e’lon qilingan nizom 2018-yilgi hujjatni bekor qiladi va Yevropa 2008/96/EC direktivasiga moslashtirilgan. Unda loyiha tasdiqlanishidan oldin yo‘l xavfsizligiga ta’sirni baholash, sertifikatlangan auditorlar tomonidan 4 bosqichli audit (dastlabki loyiha, yakuniy loyiha, harakat ochilishidan oldin va dastlabki ekspluatatsiya), butun tarmoqni kamida 3 xavfsizlik toifasiga ajratib baholash (birinchisi 2029-yilgacha, keyin har 5 yilda), davriy va maqsadli tekshiruvlar hamda piyoda va velosipedchilar ehtiyojlarini hisobga olish belgilangan; yo‘l belgilari avtomatlashtirilgan haydovchi tizimlari ham o‘qiy oladigan bo‘lishi talab qilinadi. O‘zbekistonda yo‘l xavfsizligi auditi tizimini qonuniy mustahkamlash va auditorlarni sertifikatlashda tayyor namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185221,
+  "updatedAt": 1797308185221
+ },
+ {
+  "id": "a20261215-02",
+  "ident": "YR-20261215-02",
+  "title": "Ücretli Karayollarında Yabancı Plakalı Araçlara Ait Geçiş Ücretleri ve İdari Para Cezaları ile Cezaların Tahsiline İlişkin Yönetmelik (RG 29.07.2026, sayı 33324)",
+  "authors": [
+   "Ulaştırma ve Altyapı Bakanlığı"
+  ],
+  "org": "Ulaştırma ve Altyapı Bakanlığı (Turkiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "pullik yo‘llar",
+   "yo‘l haqi",
+   "xorijiy transport",
+   "toll roads",
+   "платные дороги",
+   "HGS",
+   "Turkiya"
+  ],
+  "abs": "Turkish regulation (Official Gazette 29 July 2026, No. 33324) on tolls and administrative fines for foreign-plated vehicles on toll motorways and bridges, based on Law No. 6001. Unpaid passages are fined at four times the toll unless paid within 15 days; unpaid debts can block exit at border gates, and on BOT roads 60% of collections go to the budget and 40% to the operator. It repeals the 2017 regulation.",
+  "link": "https://www.hukukihaber.net/ucretli-karayollarinda-yabanci-plakali-araclara-ait-gecis-ucretleri-ve-idari-para-cezalari-ile-cezalarin-tahsiline-iliskin-yonetmelik/amp",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Pullik avtomobil yo‘llarida xorijiy raqamli transport vositalari uchun yo‘l haqi va jarimalar to‘g‘risidagi nizom (Turkiya, 2026)",
+    "ab": "2026-yil 29-iyulda kuchga kirgan nizomga ko‘ra xorijiy avtomobillar HGS yoki shunga o‘xshash elektron tizim orqali to‘lashi kerak; to‘lanmagan o‘tish uchun yo‘l haqining 4 baravari miqdorida jarima solinadi, ammo 15 kun ichida to‘lansa jarima yo‘q, 16–45 kunda esa 1 baravar. Qarzdor transport chegara punktida mamlakatdan chiqarilmasligi mumkin, DXSh (BOT) yo‘llarida tushumning 60 foizi byudjetga, 40 foizi operatorga o‘tadi. O‘zbekistonda pullik yo‘llar va tranzit yuk mashinalari uchun elektron yo‘l haqi tizimini joriy etishda foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185222,
+  "updatedAt": 1797308185222
+ },
+ {
+  "id": "a20261215-03",
+  "ident": "YR-20261215-03",
+  "title": "Dubai Transit Oriented Development Manual",
+  "authors": [
+   "Dubai Municipality"
+  ],
+  "org": "Dubay munitsipaliteti (BAA)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tranzitga yo‘naltirilgan rivojlanish",
+   "shahar ko‘chalari",
+   "TOD",
+   "jamoat transporti",
+   "транзитно-ориентированное развитие",
+   "Dubai 2040"
+  ],
+  "abs": "Manual issued by Dubai Municipality in November 2025 as an extension of the Dubai 2040 Urban Master Plan, giving planning and design guidance for transit-oriented development around metro and public transport stations. The official page provides a free 22 MB PDF.",
+  "link": "https://www.dm.gov.ae/documents/dubai-transit-oriented-development-manual/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubay: tranzitga yo‘naltirilgan rivojlanish (TOD) qo‘llanmasi",
+    "ab": "Dubay munitsipaliteti 2025-yil noyabrida chiqargan qo‘llanma Dubay 2040 bosh rejasining davomi bo‘lib, metro va jamoat transporti bekatlari atrofida hududlarni, ko‘chalarni va piyoda yo‘laklarini rejalashtirish tamoyillarini beradi (rasmiy sahifada bepul 22 MB PDF). Toshkent metrosi va yangi BRT yo‘nalishlari atrofidagi ko‘cha-yo‘l tarmog‘ini loyihalashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185223,
+  "updatedAt": 1797308185223
+ },
+ {
+  "id": "a20261215-04",
+  "ident": "YR-20261215-04",
+  "title": "Abu Dhabi Guideline for Safe Use of Bicycles, Electric Bicycles and Scooters (ADG 28/2024, Second Edition)",
+  "authors": [
+   "Abu Dhabi Quality and Conformity Council",
+   "Integrated Transport Centre"
+  ],
+  "org": "QCC Abu-Dabi (BAA)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "mikromobillik",
+   "elektr samokat",
+   "velosiped",
+   "yo‘l xavfsizligi",
+   "e-scooter",
+   "электросамокаты"
+  ],
+  "abs": "Second edition (2024) of the Abu Dhabi guideline on safe use of bicycles, e-bikes and e-scooters, prepared by QCC at the request of the Integrated Transport Centre. It limits e-bikes and e-scooters to 20 km/h, sets vehicle specifications (unloaded mass up to 75 kg, e-bike motor up to 700 W), requires helmets and reflective clothing, and defines rider and operator obligations and fines.",
+  "link": "https://www.admobility.gov.ae/-/media/project/dot/itc/files/e-library/unnamed-item.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Abu-Dabi: velosiped, elektr velosiped va samokatlardan xavfsiz foydalanish bo‘yicha yo‘riqnoma (ADG 28/2024, 2-nashr)",
+    "ab": "Hujjatda elektr velosiped va samokatlar tezligi 20 km/soat bilan cheklanadi, yuksiz massasi 75 kg gacha, elektr velosiped motori 700 Vt gacha bo‘lishi, dubulg‘a va nur qaytaruvchi kiyim majburiyligi, to‘xtagan maktab avtobusidan kamida 5 m oldin to‘xtash, haydash paytida telefondan foydalanganlik uchun 200 dirham jarima va ijara operatorlari majburiyatlari belgilangan. O‘zbekiston shaharlarida tez ko‘payayotgan elektr samokatlar uchun yo‘l harakati qoidalari va infratuzilma talablarini ishlab chiqishda namunadir."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185224,
+  "updatedAt": 1797308185224
+ },
+ {
+  "id": "a20261215-05",
+  "ident": "YR-20261215-05",
+  "title": "Abu Dhabi Mobility: 2024 Transport Impact Studies Guidelines (launch announcement)",
+  "authors": [
+   "Integrated Transport Centre (Abu Dhabi Mobility)"
+  ],
+  "org": "AD Mobility (BAA)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "transportga ta’sirni baholash",
+   "transport modellashtirish",
+   "TIS",
+   "транспортное воздействие",
+   "yo‘l tarmog‘i",
+   "Abu-Dabi"
+  ],
+  "abs": "Announcement of the 2024 Transport Impact Studies Guidelines by Abu Dhabi Mobility (ITC, DMT), developed with the Abu Dhabi, Al Ain and Al Dhafra municipalities. The guidelines apply to developments of all sizes, add traffic simulation and strategic modelling (STEAM+) and pedestrian-, transit- and cycling-oriented urban design standards. The link leads to the official press release; no download link is given there.",
+  "link": "https://www.zawya.com/en/press-release/government-news/the-integrated-transport-centre-abu-dhabi-mobility-launches-the-2024-transport-impact-studies-guidelines-rh8frjfn",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Abu-Dabi: 2024-yilgi transportga ta’sirni o‘rganish (TIS) qo‘llanmasi — e’lon",
+    "ab": "Abu-Dabi transport markazi yangi qo‘llanmani har qanday hajmdagi qurilish loyihalarining yo‘l tarmog‘iga ta’sirini baholash uchun joriy qildi: unda harakat simulyatsiyasi, STEAM+ strategik modellashtirish va piyoda, jamoat transporti hamda velosipedni ustun qo‘yadigan shaharsozlik standartlari bor. Havola rasmiy press-relizga olib boradi. O‘zbekistonda yangi turar-joy va savdo majmualari qurilishida transportga ta’sirni baholashni majburiy qilish uchun foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185225,
+  "updatedAt": 1797308185225
+ },
+ {
+  "id": "a20261215-06",
+  "ident": "YR-20261215-06",
+  "title": "Правила формирования и ведения единой базы дорожно-строительных материалов и новых технологий (приказ и.о. Министра транспорта РК от 29 августа 2025 г.)",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Qozog‘iston Respublikasi",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qurilish materiallari",
+   "yangi texnologiyalar",
+   "дорожно-строительные материалы",
+   "база материалов",
+   "KazdorNII",
+   "Qozog‘iston"
+  ],
+  "abs": "Правила, утверждённые приказом и.о. Министра транспорта РК от 29.08.2025 и вступившие в силу 16.09.2025, определяют порядок ведения единой базы дорожно-строительных материалов и новых технологий. В базу включаются карьеры, битумные, асфальтобетонные и бетонные заводы со статусом «Действующий» и протоколами испытаний не старше года; продукты со статусом «Зелёный» нельзя заменять в проектах, а для отечественной продукции срок опытной эксплуатации сокращается вдвое. Ссылка ведёт на обзор zakon.kz со ссылкой на текст акта.",
+  "link": "https://www.zakon.kz/pravo/6490108-utverzhdeny-pravila-formirovaniya-edinoy-bazy-dorozhnostroitelnykh-materialov.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilish materiallari va yangi texnologiyalarning yagona bazasini shakllantirish qoidalari (Qozog‘iston, 2025)",
+    "ab": "2025-yil 16-sentabrdan kuchga kirgan qoidalarga ko‘ra loyihalarda faqat bazadagi «Amaldagi» maqomli karyer, bitum, asfaltbeton va beton zavodlari mahsuloti (sinov bayonnomalari 1 yildan eski bo‘lmagan) qo‘llanadi; «Yashil» maqomli mahsulotni loyihada almashtirish mumkin emas, mahalliy mahsulot uchun sinov muddati ikki baravar qisqartiriladi; yangi materiallar KazdorNII va sifat markazi ishtirokida sinaladi. O‘zbekistonda yo‘l materiallari sifatini nazorat qilish va mahalliy innovatsion materiallarni joriy etish uchun foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185226,
+  "updatedAt": 1797308185226
+ },
+ {
+  "id": "a20261215-07",
+  "ident": "YR-20261215-07",
+  "title": "Правила организации производства экспертизы качества работ и материалов Национальным центром качества дорожных активов (изменения, приказ и.о. Министра транспорта РК от 20 июня 2025 г.)",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Qozog‘iston Respublikasi",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sifat ekspertizasi",
+   "asfaltbeton nazorati",
+   "экспертиза качества",
+   "дорожные работы",
+   "NCKDA",
+   "Qozog‘iston"
+  ],
+  "abs": "Изменения в правила экспертизы качества дорожных работ и материалов, утверждённые приказом и.о. Министра транспорта РК от 20.06.2025 (в силе с 07.07.2025). Выборочная экспертиза охватывает не менее 20% материалов входного контроля, готовое асфальтобетонное покрытие контролируется сплошь (100%); заключения выдаются за 10 рабочих дней по краткосрочным и 35 — по длительным испытаниям. Ссылка ведёт на обзор zakon.kz.",
+  "link": "https://www.zakon.kz/pravo/6482343-ekspertiza-kachestva-dorozhnykh-rabot-obnovleny-pravila.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l ishlari va materiallari sifati ekspertizasini o‘tkazish qoidalari — o‘zgartirishlar (Qozog‘iston, 2025)",
+    "ab": "2025-yil 7-iyuldan kuchga kirgan o‘zgartirishlarga ko‘ra kiruvchi nazoratdagi materiallarning kamida 20 foizi tanlab tekshiriladi, tayyor asfaltbeton qoplama esa 100 foiz uzluksiz nazorat qilinadi; jadval 20 ish kunida tuziladi, xulosa qisqa sinovlar uchun 10, uzoq sinovlar uchun 35 ish kunida beriladi; salbiy xulosa yoki shikoyat bo‘lsa navbatdan tashqari ekspertiza o‘tkaziladi. O‘zbekistonda yo‘l ishlari sifatini mustaqil nazorat qilish tartibini takomillashtirish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185227,
+  "updatedAt": 1797308185227
+ },
+ {
+  "id": "a20261215-08",
+  "ident": "YR-20261215-08",
+  "title": "Нормативы финансирования на ремонт, содержание автомобильных дорог общего пользования международного и республиканского значения и управление дорожной деятельностью (приказ и.о. Министра транспорта РК от 4 августа 2025 г.)",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Qozog‘iston Respublikasi",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "moliyalashtirish normativlari",
+   "yo‘llarni saqlash",
+   "ta’mirlash",
+   "нормативы финансирования",
+   "содержание дорог",
+   "Qozog‘iston"
+  ],
+  "abs": "Новые нормативы финансирования ремонта и содержания республиканских дорог (в силе с 14.08.2025, тыс. тенге/км в ценах 2023 г. без НДС) выросли в 4–4,5 раза: например, в Акмолинской области ремонт с 229,45 до 1021,42, содержание с 535,95 до 2385,84. Введены коэффициенты 1,5 для дорог II категории при интенсивности свыше 7000 авт./сут и 1,7 для I категории свыше 14000, коэффициент 0,75 для гарантийных участков, диагностика раз в 3 года и паспортизация раз в 5 лет. Ссылка ведёт на обзор zakon.kz.",
+  "link": "https://www.zakon.kz/pravo/6487331-v-kazakhstane-znachitelno-vyrosli-normativy-finansirovaniya-na-remont-i-soderzhanie-dorog.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Xalqaro va respublika ahamiyatidagi yo‘llarni ta’mirlash va saqlashni moliyalashtirish normativlari (Qozog‘iston, 2025)",
+    "ab": "2025-yil 14-avgustdan amal qiladigan normativlar 1 km yo‘l uchun mablag‘ni 4–4,5 baravar oshirdi (masalan, Akmola viloyatida ta’mirlash 229 dan 1021 ming tengega, saqlash 536 dan 2386 ming tengega); harakat jadal bo‘lgan I–II toifali yo‘llar uchun 1,5–1,7 koeffitsiyent, kafolat muddatidagi uchastkalar uchun 0,75 koeffitsiyent, diagnostika har 3 yilda va pasportlash har 5 yilda belgilangan. O‘zbekistonda yo‘llarni saqlashni km bo‘yicha normativ asosda moliyalashtirishni hisoblashda bevosita taqqoslash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185228,
+  "updatedAt": 1797308185228
+ },
+ {
+  "id": "a20261215-09",
+  "ident": "YR-20261215-09",
+  "title": "Exploring the Feasibility of Innovative Integration of Phase Change Materials for Thermo-Adaptive Asphalt Pavements",
+  "authors": [
+   "Farshad Saberi Kerahroudi"
+  ],
+  "org": "Missouri University of Science and Technology (AQSh)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "fazaviy o‘tish materiallari",
+   "issiqqa chidamli asfalt",
+   "phase change materials",
+   "PCM",
+   "асфальтобетон",
+   "gilsonit"
+  ],
+  "abs": "Ph.D. dissertation in Civil Engineering, Missouri University of Science and Technology, 2025 (open access). It studies phase change material (PCM) composites in asphalt: PCM mixes were about 3.7 °C cooler than the control, PCM with Gilsonite improved high-temperature binder grade without harming low-temperature performance, and mixes passed Hamburg wheel-tracking with slightly lower cracking resistance.",
+  "link": "https://scholarsmine.mst.edu/doctoral_dissertations/3387",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Termoadaptiv asfalt qoplamalar uchun fazaviy o‘tish materiallarini qo‘llash imkoniyatlari (PhD dissertatsiya, AQSh, 2025)",
+    "ab": "Missuri fan va texnologiya universitetida himoya qilingan PhD dissertatsiyada asfaltga issiqlikni yutuvchi fazaviy o‘tish materiallari (PCM) qo‘shildi: qoplama nazoratdagidan taxminan 3,7 °C sovuqroq bo‘ldi, PCM va gilsonit birga bog‘lovchining yuqori haroratdagi ko‘rsatkichini past haroratdagi xususiyatlarni yomonlashtirmay yaxshiladi, Hamburg iz hosil bo‘lish sinovidan o‘tdi, yorilishga chidamlilik biroz pasaydi. Yozda qoplama harorati 60–70 °C ga yetadigan O‘zbekistonda iz (koleya) hosil bo‘lishini kamaytirishning yangi yo‘nalishi sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185229,
+  "updatedAt": 1797308185229
+ },
+ {
+  "id": "a20261215-10",
+  "ident": "YR-20261215-10",
+  "title": "Smart Pavement Materials with Integrated Functionalities: Sensing, Healing, Thermal Responsiveness, and Photocatalysis",
+  "authors": [
+   "Zhizhong Deng"
+  ],
+  "org": "University of Technology Sydney (Avstraliya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "aqlli qoplama",
+   "sensorli beton",
+   "o‘z-o‘zini tiklash",
+   "smart pavement",
+   "самовосстановление",
+   "fotokataliz"
+  ],
+  "abs": "PhD thesis, University of Technology Sydney, 2026 (open access). It develops multifunctional pavement materials: carbon-based additives giving reliable piezoresistive self-sensing, thermochromic coatings that cut moisture loss and lower surface temperature, multi-walled carbon nanotubes boosting photocatalytic activity, and seawater-enhanced chloride binding for healing-related performance.",
+  "link": "https://opus.lib.uts.edu.au/handle/10453/197219",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘p funksiyali «aqlli» yo‘l qoplama materiallari: sezish, o‘z-o‘zini tiklash, issiqlikka moslashish va fotokataliz (PhD dissertatsiya, Avstraliya, 2026)",
+    "ab": "Sidney texnologiya universitetidagi dissertatsiyada uglerodli qo‘shimchalar yordamida yuklamani o‘zi sezadigan (piezorezistiv) qoplama, sirt haroratini pasaytiruvchi va namlik yo‘qolishini kamaytiruvchi termoxrom qoplamalar, havoni tozalovchi fotokatalitik qatlam (ko‘p devorli uglerod nanotrubkalari bilan) hamda dengiz suvi bilan xloridni bog‘lash ishlab chiqilgan. O‘zbekistonda ko‘priklar va yo‘llar holatini sensorlarsiz monitoring qilish va issiq iqlimda qoplama haroratini kamaytirish uchun istiqbolli yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185230,
+  "updatedAt": 1797308185230
+ },
+ {
+  "id": "a20261215-11",
+  "ident": "YR-20261215-11",
+  "title": "Enhancing the Environmental, Social, and Economic Sustainability of Infrastructures: A Framework for Pavement Management",
+  "authors": [
+   "Rajab Ali Mehraban"
+  ],
+  "org": "Politecnico di Torino (Italiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "joyida sovuq qayta ishlash",
+   "CIR",
+   "hayot sikli tahlili",
+   "pavement management",
+   "холодный ресайклинг",
+   "barqarorlik"
+  ],
+  "abs": "Doctoral dissertation (PhD, 38th cycle), Politecnico di Torino, October 2025; the link is the official abstract PDF. It builds a sustainability framework for pavement management combining LCA, social and cost analyses: cold in-place recycling (CIR) without cement had 35% lower GWP than mill-and-overlay and 60% lower social-risk intensity, and CIR with foamed asphalt plus HMA overlay cost about USD 208,000 per lane-mile versus USD 355,000.",
+  "link": "https://iris.polito.it/retrieve/handle/11583/3006980/8ae06a4e-1792-4315-bd9f-fd32991c8006/Doctoral%20dissertation%20abstract_rajab%20ali%20mehraban_38%20cycle.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Infratuzilmaning ekologik, ijtimoiy va iqtisodiy barqarorligini oshirish: yo‘l qoplamalarini boshqarish tizimi (PhD dissertatsiya, Italiya, 2025)",
+    "ab": "Turin politexnika universitetidagi dissertatsiyada (havola rasmiy annotatsiya PDF ga) qoplamani ta’mirlash variantlari hayot sikli, ijtimoiy xavf va xarajat bo‘yicha taqqoslangan: sementsiz joyida sovuq qayta ishlash (CIR) frezalash va yangi qatlam yotqizishga nisbatan 35 foiz kam CO2 va 60 foiz kam ijtimoiy xavfga ega, ko‘pikli bitumli CIR + asfaltbeton qatlami 1 yo‘lak-mil uchun taxminan 208 ming dollar turadi (an’anaviy usul 355 ming). O‘zbekistonda cheklangan byudjet bilan respublika yo‘llarini ta’mirlashda sovuq qayta ishlashni iqtisodiy asoslash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185231,
+  "updatedAt": 1797308185231
+ },
+ {
+  "id": "a20261215-12",
+  "ident": "YR-20261215-12",
+  "title": "Development of pavement temperature estimation models and the impact of climate change on pavement temperatures in Estonia",
+  "authors": [
+   "Karli Kontson"
+  ],
+  "org": "TalTech (Estoniya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "qoplama harorati",
+   "iqlim o‘zgarishi",
+   "bitum markasini tanlash",
+   "pavement temperature",
+   "температура покрытия"
+  ],
+  "abs": "Doctoral thesis, Tallinn University of Technology (TalTech Press, series 27/2025, 132 pp., open access, DOI 10.23658/taltech.27/2025). It develops models to estimate asphalt pavement temperatures from weather data and assesses how climate change will shift pavement temperature ranges in Estonia, which affects binder grade selection and pavement design.",
+  "link": "https://ws.lib.ttu.ee/digibase/en/Publ/Item/9a73104c-d92a-4076-b22c-fd5a61d3a727",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplama haroratini baholash modellarini ishlab chiqish va iqlim o‘zgarishining Estoniya yo‘l qoplamalari haroratiga ta’siri (PhD dissertatsiya, 2025)",
+    "ab": "Tallin texnika universitetida himoya qilingan doktorlik ishi (ochiq kirish) ob-havo ma’lumotlari asosida asfalt qoplama haroratini hisoblash modellarini yaratadi va iqlim isishi qoplamaning eng yuqori va eng past haroratlarini qanday o‘zgartirishini baholaydi — bu bitum markasini tanlash va qoplamani loyihalashga bevosita ta’sir qiladi. Isib borayotgan O‘zbekiston uchun mintaqalar bo‘yicha qoplama harorati xaritasini yangilash va PG bitum markalarini to‘g‘ri tanlashda metodik namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185232,
+  "updatedAt": 1797308185232
+ },
+ {
+  "id": "a20261215-13",
+  "ident": "YR-20261215-13",
+  "title": "Stabilization of Sandy Subgrade Soils with Clay and Crushed Stone",
+  "authors": [
+   "Juan Carlos Fernández Mercedes",
+   "Lucio Ismael Fernández Mercedes",
+   "Sleyther Arturo De La Cruz Vega",
+   "Ccori Siello Vega Neyra",
+   "Doris Lina Huamán Baldeon",
+   "Juana Maribel Lavado Enriquez",
+   "Cristian Milton Mendoza Flores"
+  ],
+  "org": "Civil and Environmental Engineering (Slovakiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qumli grunt",
+   "yer to‘shamasi",
+   "grunt mustahkamlash",
+   "CBR",
+   "стабилизация грунта",
+   "subgrade"
+  ],
+  "abs": "Open-access article (CC BY 4.0, Civil and Environmental Engineering, 2026, DOI 10.2478/cee-2026-0113) from Universidad César Vallejo (Peru) on improving sandy subgrade soil from Lima with clay and crushed stone. The mix with 15% clay and 5% crushed stone raised CBR from 8.6% to 18.5% (+115%) and cut hydraulic conductivity by about 86%.",
+  "link": "https://reference-global.com/article/10.2478/cee-2026-0113",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qumli yer to‘shamasi gruntlarini gil va shag‘al bilan mustahkamlash (maqola, 2026)",
+    "ab": "Peru olimlarining ochiq maqolasida qumli gruntga gil va maydalangan tosh qo‘shilgan: 15% gil + 5% shag‘al aralashmasi CBR ni 8,6 dan 18,5 foizga (115 foizga) oshirdi, suv o‘tkazuvchanlikni taxminan 86 foiz kamaytirdi, 20% gilda maksimal zichlik 1,916 g/sm³ ga yetdi. Qumli cho‘l hududlaridan (Qizilqum, Buxoro, Xorazm) o‘tadigan yo‘llarda mahalliy arzon materiallar bilan yer to‘shamasini mustahkamlashda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185233,
+  "updatedAt": 1797308185233
+ },
+ {
+  "id": "a20261215-14",
+  "ident": "YR-20261215-14",
+  "title": "Application of Gum Arabic on the Geotechnical Properties of Subgrade Materials",
+  "authors": [
+   "Wasiu O. Ajagbe",
+   "Adebola S. Akolade",
+   "Oluwatosin D. Ogunlade",
+   "Precious A. Olaomotito",
+   "Itunu D. Odunewu",
+   "Oluwaseyi O. Alabi"
+  ],
+  "org": "Ibadan universiteti / Lead City universiteti (Nigeriya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bio-stabilizator",
+   "arab yelimi",
+   "yer to‘shamasi",
+   "CBR",
+   "биополимер",
+   "subgrade"
+  ],
+  "abs": "Open-access article in Acta Technica Jaurinensis 17(4), 2024 (DOI 10.14513/actatechjaur.00748) by researchers from the University of Ibadan and Lead City University, Nigeria. Gum Arabic (1.5–12%) was tested as a bio-stabiliser on three subgrade soils: unsoaked CBR reached 32.1%, 81.7% and 48.7%, soaked CBR 8.4%, 28.7% and 16.9%, and 3% Gum Arabic is recommended.",
+  "link": "https://acta.sze.hu/index.php/acta/article/download/748/636/3692",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Arab yelimini (gum arabic) yer to‘shamasi gruntlarining geotexnik xususiyatlariga qo‘llash (maqola, 2024)",
+    "ab": "Nigeriya olimlari tabiiy biopolimer — arab yelimini (1,5–12%) uch xil gruntda sinashgan: quruq holatda CBR 32,1; 81,7 va 48,7 foizga, suvga to‘yingan holatda 8,4; 28,7 va 16,9 foizga yetdi, optimal miqdor 3%; 1,5% qo‘shimcha zichlikni 8 foiz oshirdi. Sement va ohakka ekologik muqobil sifatida qishloq yo‘llarida grunt mustahkamlash uchun qiziqarli, ammo O‘zbekistonning sho‘r gruntlarida qo‘shimcha sinov talab etiladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185234,
+  "updatedAt": 1797308185234
+ },
+ {
+  "id": "a20261215-15",
+  "ident": "YR-20261215-15",
+  "title": "Enhancing Soil Stabilization: The Influence of Cement and Polymer Additives on the Strength and Performance of Soil-Cement Composites for Unpaved Roads",
+  "authors": [
+   "Thitibhorn Phantachang",
+   "Chusak Kererat",
+   "Sahalaph Homwouttiwong"
+  ],
+  "org": "Rajamangala texnologiya universiteti (Tailand)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "grunt-sement",
+   "polimer qo‘shimcha",
+   "qoplamasiz yo‘llar",
+   "SBR",
+   "грунтоцемент",
+   "soil stabilization"
+  ],
+  "abs": "Open-access article (CC BY 4.0) in RCMA – Journal of Composite and Advanced Materials 34(6), 2024 (DOI 10.18280/rcma.340606) by researchers from three Thai universities. Soil-cement for unpaved roads reached UCS 2340 kPa at 10% cement after 7 days, soaked CBR with 5–9% cement was 12–18.5 times that of untreated soil, and SBR polymer increased strength further (about +136% versus cement alone at 8% polymer).",
+  "link": "https://iieta.org/download/file/fid/153094",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplamasiz yo‘llar uchun grunt-sement kompozitlarini sement va polimer qo‘shimchalari bilan mustahkamlash (maqola, 2024)",
+    "ab": "Tailand olimlari qishloq yo‘llari uchun grunt-sementni o‘rgangan: 10% sementda 7 kunlik siqilishdagi mustahkamlik 2340 kPa, 5–9% sementda suvga to‘yingan CBR tabiiy gruntdan 12–18,5 baravar yuqori, SBR polimer qo‘shilganda mustahkamlik yana ortgan (8% polimerda sementli variantga nisbatan taxminan 136 foiz). O‘zbekistonning qishloq va ichki xo‘jalik yo‘llarini kam xarajat bilan mustahkamlashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185235,
+  "updatedAt": 1797308185235
+ },
+ {
+  "id": "a20261215-16",
+  "ident": "YR-20261215-16",
+  "title": "Effect of stabilizing subgrade layer using various additives on the flexible pavement design",
+  "authors": [
+   "Abdelzaher E. A. Mostafa",
+   "Mohamed Eisa",
+   "Mokhtar F. Ibrahim"
+  ],
+  "org": "Helwan universiteti / Suez universiteti (Misr)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yer to‘shamasini mustahkamlash",
+   "RoadCem",
+   "nobikr qoplama",
+   "CBR",
+   "стабилизация земполотна",
+   "flexible pavement"
+  ],
+  "abs": "Open-access article in Innovative Infrastructure Solutions 9, art. 147 (2024), DOI 10.1007/s41062-024-01430-8, by Helwan and Suez universities (Egypt). Weak clay subgrade (CBR 2.66%) was stabilised with cement, RoadCem, lime–fly ash and lime–rice husk ash: 6% RoadCem gave CBR 32.71%, 28-day UCS 549 psi and resilient modulus up 243%, allowing up to 52.4% thinner base layers for light traffic.",
+  "link": "https://link.springer.com/article/10.1007/s41062-024-01430-8",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli qo‘shimchalar bilan yer to‘shamasini mustahkamlashning nobikr qoplama loyihasiga ta’siri (maqola, Misr, 2024)",
+    "ab": "Misr olimlari zaif gilli gruntni (CBR 2,66%) sement, RoadCem, ohak+kul va ohak+guruch po‘chog‘i kuli bilan mustahkamlagan: 6% RoadCem CBR ni 32,71 foizga, 28 kunlik mustahkamlikni 549 psi ga ko‘tardi, elastiklik modulini 243 foiz oshirdi va yengil harakatda asos qatlamini 52,4 foizga yupqalashtirish imkonini berdi. Issiq quruq iqlimli O‘zbekistonda zaif va lyossli gruntlarda qoplama qalinligini kamaytirib, xarajatni tejash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797308185236,
+  "updatedAt": 1797308185236
  }
 ]
