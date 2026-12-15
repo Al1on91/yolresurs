@@ -68860,5 +68860,170 @@
   "fileSize": 0,
   "createdAt": 1797308185236,
   "updatedAt": 1797308185236
+ },
+ {
+  "id": "a20261215-17",
+  "ident": "YR-20261215-17",
+  "title": "Beurteilung von Asphaltschichten beim Einsatz kombinierter emissionsreduzierender Maßnahmen (BASt-Bericht S 241)",
+  "authors": [
+   "Sivapatham P.",
+   "Schrödter T.",
+   "Kahl A.",
+   "Bier M.",
+   "Süsselbeck K.",
+   "Bundesanstalt für Straßen- und Verkehrswesen (BASt)"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt qatlamlari",
+   "emissiyani kamaytirish",
+   "yo‘l qoplamasi",
+   "BASt",
+   "асфальтобетонные слои",
+   "asphalt layers",
+   "emission reduction"
+  ],
+  "abs": "BASt report S 241 (Straßenbau series, published 2026) deals with the assessment of asphalt layers where combined emission-reducing measures are applied. Free download from the official BASt publications page.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-s/2026-2025/s241.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chiqindi/emissiyani kamaytiruvchi birgalikdagi choralar qo‘llanganda asfalt qatlamlarini baholash",
+    "ab": "Germaniya yo‘l tadqiqot instituti BASt ning 2026 yilda chop etilgan Straßenbau seriyasidagi S 241-sonli hisoboti emissiyani kamaytirishga qaratilgan birgalikdagi choralar qo‘llangan sharoitda asfalt qatlamlarini baholash masalasini yoritadi. Hisobot rasmiy sahifada bepul yuklab olish uchun e’lon qilingan. O‘zbekiston yo‘llarida asfaltbeton ishlab chiqarish va yotqizishda ekologik talablarni joriy qilishda bunday baholash yondashuvlari foydali bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797329330515,
+  "updatedAt": 1797329330515
+ },
+ {
+  "id": "a20261215-18",
+  "ident": "YR-20261215-18",
+  "title": "Metastudie zu Ergebnissen des Monitorings von Querungshilfen für Tiere und zur Vernetzung von Lebensräumen (BASt-Bericht V 444)",
+  "authors": [
+   "Schlenz A.",
+   "Schmidtke J.",
+   "Schmidt K.",
+   "Peters-Ostenberg E.",
+   "Henneberg M.",
+   "Bundesanstalt für Straßen- und Verkehrswesen (BASt)"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "hayvonlar o‘tish joylari",
+   "yo‘l ekologiyasi",
+   "monitoring",
+   "BASt",
+   "переходы для животных",
+   "wildlife crossings",
+   "habitat connectivity"
+  ],
+  "abs": "BASt report V 444 (Verkehrstechnik series, published 2026) is a meta-study of monitoring results for wildlife crossing structures and the connection of habitats. Free download from the official BASt publications page.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-v/2026-2025/v444.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Hayvonlar uchun o‘tish inshootlari monitoringi natijalari va yashash joylarini bog‘lash bo‘yicha metatadqiqot",
+    "ab": "BASt ning 2026 yilgi V 444-sonli hisoboti yovvoyi hayvonlar uchun yo‘l ustidan va ostidan o‘tish inshootlari monitoringi natijalarini umumlashtiruvchi metatadqiqotdir. Hisobot bepul yuklab olinadi. O‘zbekistonda yangi magistral yo‘llar loyihalashda hayvonlar migratsiyasini hisobga olish uchun Yevropa tajribasi muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797329330516,
+  "updatedAt": 1797329330516
+ },
+ {
+  "id": "a20261215-19",
+  "ident": "YR-20261215-19",
+  "title": "Wirksamkeit der Nutzung von Fahrerassistenzsystemen/Navigationssystemen/Applikationen zur Wildunfallprävention (BASt-Bericht V 443)",
+  "authors": [
+   "Pohle M.",
+   "Schreiber D.",
+   "Trautmann T.",
+   "Bundesanstalt für Straßen- und Verkehrswesen (BASt)"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yovvoyi hayvonlar bilan YTH",
+   "haydovchiga yordam tizimlari",
+   "navigatsiya",
+   "BASt",
+   "дорожная безопасность",
+   "wildlife-vehicle collisions",
+   "driver assistance"
+  ],
+  "abs": "BASt report V 443 (Verkehrstechnik series, published 2026) examines how effective driver-assistance systems, navigation systems and apps are for preventing wildlife-vehicle collisions. Free download from the official BASt publications page.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-v/2026-2025/v443.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yovvoyi hayvonlar bilan to‘qnashuvlarning oldini olishda haydovchiga yordam va navigatsiya tizimlarining samaradorligi",
+    "ab": "BASt ning 2026 yilgi V 443-sonli hisoboti haydovchiga yordam tizimlari, navigatsiya va mobil ilovalarning yovvoyi hayvonlar bilan yo‘l-transport hodisalarini oldini olishdagi samaradorligini o‘rganadi. Hisobot bepul. O‘zbekistonda raqamli ogohlantirish xizmatlarini yo‘l xavfsizligi tizimiga qo‘shishda foydali yondashuv bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797329330517,
+  "updatedAt": 1797329330517
+ },
+ {
+  "id": "a20261215-20",
+  "ident": "YR-20261215-20",
+  "title": "Empfehlungen für Anlagen des ruhenden Verkehrs (EAR 23)",
+  "authors": [
+   "FGSV"
+  ],
+  "org": "FGSV (Germaniya)",
+  "cat": "norm",
+  "year": 2023,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "to‘xtash joylari",
+   "parkovka loyihalash",
+   "FGSV",
+   "EAR 23",
+   "стоянки",
+   "parking facilities",
+   "EV charging"
+  ],
+  "abs": "FGSV announced on 29 September 2023 the publication of the revised EAR 23, recommendations for parking facilities, replacing the 2005 edition. The news page reports multi-function strips, guidance on siting parking with EV charging and a changed design vehicle affecting bay widths. Full text is paid; the link leads to the official FGSV news page, from which the FGSV-Verlag shop is reached.",
+  "link": "https://www.fgsv.de/aktuelles/news-details/ear-23-veroeffentlicht",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Statsionar transport (to‘xtash joylari) inshootlari bo‘yicha tavsiyalar (EAR 23)",
+    "ab": "FGSV 2023 yil 29 sentabrda 2005 yilgi nashrni almashtiruvchi EAR 23 tavsiyalarini e’lon qildi. Yangilikda ko‘p funksiyali chiziqlar, elektromobil zaryadlash joylari bilan to‘xtash joylarini joylashtirish va hisobiy avtomobil o‘zgargani sababli joy kengliklarining o‘zgarishi qayd etilgan. To‘liq matn pullik — havola rasmiy sahifaga olib boradi. O‘zbekiston shaharlarida parkovka me’yorlarini yangilashda Germaniya tajribasi foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797329330518,
+  "updatedAt": 1797329330518
  }
 ]
