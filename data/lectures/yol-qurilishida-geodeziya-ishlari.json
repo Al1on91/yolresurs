@@ -5,8 +5,12 @@
  "date": "2026-12-05",
  "checked": "2026-12-05",
  "lang": "uz",
- "reqIds": [],
- "topics": [],
+ "reqIds": [
+  "lmxm3581lukky"
+ ],
+ "topics": [
+  "Muhandislik tarmoqlari va trassalarni rejalash"
+ ],
  "kw": [
   "geodezik rejalash asosi",
   "GIBL",

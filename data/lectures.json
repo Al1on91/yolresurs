@@ -1,5 +1,5 @@
 {
- "v": "2026-12-12",
+ "v": "2026-12-15",
  "items": [
   {
    "id": "aholi-punktlarida-transport-va-kocha-yol-tarmogi",
@@ -270,6 +270,36 @@
    }
   },
   {
+   "id": "temir-yol-kesishmalari",
+   "title": "Temir yo‘l kesishmalari: tasnifi, toifalari, jihozlanishi va foydalanish qoidalari",
+   "subject": "Yo‘l harakatini tashkil etish va harakat xavfsizligi",
+   "date": "2026-12-15",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "temir yo‘l kesishmasi",
+    "kesishma toifasi",
+    "shlagbaum",
+    "kesishma signalizatsiyasi",
+    "ko‘rinish masofasi",
+    "navbatchi xodim",
+    "kesishmani yopish",
+    "infratuzilma operatori"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 2051,
+    "15": 3459,
+    "20": 5128
+   }
+  },
+  {
    "id": "yol-harakati-qoidalari-yol-mutaxassislari-uchun",
    "title": "Yo‘l harakati qoidalari: yo‘l loyihachisi va yo‘l xo‘jaligi xodimlari uchun asosiy talablar",
    "subject": "Yo‘l harakatini tashkil etish va harakat xavfsizligi",
@@ -374,8 +404,12 @@
     "deformatsiyalarni kuzatish",
     "ShNQ 3.01.03-24"
    ],
-   "topics": [],
-   "reqIds": [],
+   "topics": [
+    "Muhandislik tarmoqlari va trassalarni rejalash"
+   ],
+   "reqIds": [
+    "lmxm3581lukky"
+   ],
    "pages": {
     "10": 10,
     "15": 15,

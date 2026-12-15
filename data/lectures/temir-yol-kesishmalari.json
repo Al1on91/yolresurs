@@ -1,0 +1,937 @@
+{
+ "id": "temir-yol-kesishmalari",
+ "title": "Temir yo‘l kesishmalari: tasnifi, toifalari, jihozlanishi va foydalanish qoidalari",
+ "subject": "Yo‘l harakatini tashkil etish va harakat xavfsizligi",
+ "date": "2026-12-15",
+ "checked": "2026-12-15",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [],
+ "kw": [
+  "temir yo‘l kesishmasi",
+  "kesishma toifasi",
+  "shlagbaum",
+  "kesishma signalizatsiyasi",
+  "ko‘rinish masofasi",
+  "navbatchi xodim",
+  "kesishmani yopish",
+  "infratuzilma operatori"
+ ],
+ "src": {
+  "q": {
+   "s": "Temir yo‘l kesishmalaridan foydalanish qoidalari",
+   "t": "Temir yo‘l kesishmalaridan foydalanish qoidalari (Transport vazirining 2022-yil 10-martdagi 4-son buyrug‘iga ilova; 2026-yil 19-oktabrgacha kiritilgan o‘zgartirishlar bilan)",
+   "u": "https://lex.uz/docs/5969637",
+   "st": "amended"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomobil yo‘li temir yo‘l bilan bir sathda kesishgan joy — **temir yo‘l kesishmasi** — yo‘l tarmog‘idagi eng xavfli nuqtalardan biri. Bu yerda ikki xil transport tizimi uchrashadi: tormozlanish yo‘li yuzlab metrga cho‘ziladigan, yo‘nalishini o‘zgartira olmaydigan poyezd va harakat yo‘nalishini haydovchi belgilaydigan avtomobil. Poyezd kesishma oldida to‘xtay olmaydi, shuning uchun xavfsizlikni deyarli to‘liq yo‘l tomoni — kesishma geometriyasi, ko‘rinish, belgilar, shlagbaum va signalizatsiya, navbatchi xodimning harakatlari ta’minlaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekistonda temir yo‘l kesishmalarini tasniflash, ochish va yopish, jihozlash, saqlash va ularda navbatchilik xizmatini tashkil etish tartibi **Temir yo‘l kesishmalaridan foydalanish qoidalari** bilan belgilangan. Qoidalar Transport vazirining buyrug‘iga ilova sifatida tasdiqlangan [[q|1-band]] va keyinchalik bir necha marta o‘zgartirilgan; ma’ruzada lex.uz milliy bazasidagi joriy tahrir (2026-yil oktyabrdagi o‘zgartirishlar bilan) ishlatiladi. Qoidalar kesishmalarning sinf va toifalarini, bir toifadan boshqasiga o‘tkazish, ochish va yopish, tuzilishi, jihozlanishi, saqlanishi va ta’mirlanishi hamda navbatchi xodimlar ishini tartibga soladi [[q|1-bob]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ushbu ma’ruza yo‘l loyihachisi, yo‘l xo‘jaligi va yo‘l harakati xavfsizligi mutaxassislari uchun mo‘ljallangan. Unda kesishmani loyihalash va rekonstruksiya qilishda, uning toifasini aniqlashda, yo‘l belgilari va chiziqlarini joylashtirishda, kesishmani vaqtincha yoki butunlay yopishda bilish zarur bo‘lgan talablar ko‘rib chiqiladi. Har bir son va chegaraviy qiymat Qoidalarning tegishli bandi yoki ilovasi ko‘rsatilgan holda beriladi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Shuni ham yodda tutish kerakki, Qoidalar temir yo‘l tomonining hujjati: majburiyatlarning katta qismi **infratuzilma operatori** yoki shoxobcha yo‘l egasi zimmasida. Lekin kesishmaga tutashgan avtomobil yo‘lida yo‘l harakatini tashkil etishning texnik vositalari yo‘l egalari tomonidan o‘rnatiladi [[q|35-band]], kesishmani ochish, yopish va qayta qurish esa yo‘l egasi bilan kelishib hal qilinadi [[q|9-band]]. Shuning uchun ikki soha mutaxassislari bir xil talablarni bilishi lozim.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Hujjatning vazifasi va asosiy tushunchalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qoidalarning 1-bobi atamalarni belgilaydi. Ularning ko‘pchiligi yo‘l loyihalari va Yo‘l harakati qoidalaridagi atamalar bilan bir xil, ammo temir yo‘lga oid ayrim tushunchalarni alohida bilish kerak [[q|1-band]]:",
+   "k": 2
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**temir yo‘l kesishmasi** — avtomobil yo‘lining temir yo‘l bilan bir sathda kesishgan joyi;",
+    "**infratuzilma operatori** — umumiy foydalanishdagi temir yo‘llardan foydalanadigan, ularni saqlaydigan, modernizatsiya qiladigan va quradigan yuridik shaxs;",
+    "**umumiy foydalanishda bo‘lmagan temir yo‘llar** — yuk jo‘natuvchi va oluvchilarga xizmat qiladigan shoxobcha yo‘llar hamda umumiy tarmoqqa ulanmagan yo‘llar;",
+    "**yaqinlashish uchastkasi** — kesishma oldidagi, poyezd yaqinlashayotgani haqida avtomatik xabar beradigan rels zanjirlari bilan jihozlangan temir yo‘l qismi; uning uzunligi poyezd tezligi va kesishmadagi yo‘l uzunligidan kelib chiqib hisoblanadi;",
+    "**to‘xtab turish** — yo‘lovchi yoki yuk tushirish-ortish bilan bog‘liq bo‘lmagan, 10 daqiqadan ortiq qasddan harakatni to‘xtatish;",
+    "**qatnov qismi** — yo‘lning relssiz transport vositalari harakatlanishi uchun mo‘ljallangan qismi."
+   ],
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kesishmadagi xavfsizlik qurilmalari ham 1-bobda tavsiflanadi [[q|2-band]]. **Shlagbaum** — qatnov qismini yopib, transport vositalari va yo‘l harakati qatnashchilarining temir yo‘ldan o‘tishini to‘xtatadigan qurilma. Ishlash usuliga ko‘ra shlagbaumlar avtomatlashgan, yarim avtomatlashgan, elektrlashtirilgan, mexanizatsiyalashgan va gorizontal buriladigan (zaxira) turlarga bo‘linadi. **To‘sish signalizatsiyasi** poyezdning kesishmaga kirishini taqiqlaydi, **kesishma signalizatsiyasi** esa yo‘l tomonidagi harakatni taqiqlaydi: uning chiroqlari va tovush signali yonganida avtomobil va piyodalar temir yo‘ldan o‘tmaydi. Bundan tashqari, qatnov qismida maxsus plitalarni ko‘tarib transport vositasining kesishmaga kirishiga to‘sqinlik qiladigan qurilma (**KTQ**) ham nazarda tutilgan [[q|2-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "1-jadval. Shlagbaumlarning ishlash usuli bo‘yicha turlari",
+   "head": [
+    "Turi",
+    "Qanday tushiriladi",
+    "Qanday ko‘tariladi"
+   ],
+   "rows": [
+    [
+     "Avtomatlashgan",
+     "Poyezd yaqinlashish uchastkasiga kirganda avtomatik, svetoforning qizil chiroqlari bilan birga",
+     "Poyezd kesishmadan o‘tgach avtomatik"
+    ],
+    [
+     "Yarim avtomatlashgan",
+     "Avtomatik yoki stansiya navbatchisi tomonidan",
+     "Navbatchi qo‘lda (tugma orqali)"
+    ],
+    [
+     "Elektrlashtirilgan",
+     "Ogohlantirish signali olingach navbatchi tugmani bosadi",
+     "Poyezd o‘tgach navbatchi tugma orqali"
+    ],
+    [
+     "Mexanizatsiyalashgan",
+     "Navbatchi mexanik yuritma bilan qo‘lda",
+     "Navbatchi qo‘lda"
+    ],
+    [
+     "Gorizontal buriladigan (zaxira)",
+     "Navbatchi qo‘lda buradi",
+     "Navbatchi qo‘lda buradi"
+    ]
+   ],
+   "src": "q|2-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kesishma signalizatsiyasining bir necha turi mavjud: qizil chiroqlari poyezd ma’lum masofaga yaqinlashganda avtomatik yonadigan avtomatlashgan svetofor signalizatsiyasi; poyezd yaqinlashmayotganini va uskuna sozligini bildiruvchi qo‘shimcha **miltillovchi oq chiroqli** turi; avtomatlashgan shlagbaumlar bilan birga ishlaydigan turi; poyezd o‘tgach navbatchi tugma bosib o‘chiradigan yarim avtomatlashgan turi; hamda navbatchi optik va akustik ogohlantirish beradigan **xabarlash signalizatsiyasi** [[q|2-band]]. Loyihachi uchun bu farq muhim: kesishma toifasi va navbatchining bor-yo‘qligi qaysi signalizatsiya turini qo‘llash mumkinligini belgilaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Kesishmalarning tasnifi va toifalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Joylashuviga ko‘ra kesishmalar ikki guruhga bo‘linadi [[q|15-band]]. **Umumiy foydalanishdagi kesishmalar** — umumiy yoki umumiy foydalanishda bo‘lmagan temir yo‘llar umumiy foydalanishdagi avtomobil yo‘llari bilan kesishgan joylar. **Umumiy foydalanishda bo‘lmagan kesishmalar** — temir yo‘llar shahar va boshqa aholi punktlari ko‘chalari yoki xo‘jalik avtomobil yo‘llari bilan kesishgan joylar. Korxonalar hududida (omborlar, depolar, elevatorlar va hokazo) ichki temir yo‘l izlari shu korxonaning ichki yo‘llari bilan kesishgan joy esa **texnologik o‘tish joyi** hisoblanadi va temir yo‘l kesishmasi deb qaralmaydi [[q|15-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Boshqaruv usuliga ko‘ra kesishmalar **tartibga solinadigan** va **tartibga solinmaydigan** turlarga bo‘linadi [[q|20-band]]. Poyezd yaqinlashayotgani haqida ogohlantiruvchi kesishma signalizatsiyasi bilan jihozlangan yoki poyezd va transport harakatini tartibga soluvchi navbatchi xodim xizmat ko‘rsatadigan kesishma tartibga solinadigan hisoblanadi; ikkalasi ham bo‘lmasa — tartibga solinmaydigan.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Har bir kesishma **to‘rt toifadan** biriga kiritiladi; mezon — poyezdlar va avtomobillar harakatining sutkalik jadalligi [[q|16-band]]. Poyezdlar jadalligi poyezdlar harakati jadvalidan olinadi, avtomobillar jadalligi esa infratuzilma operatori yoki shoxobcha yo‘l egasi o‘tkazadigan xronometrajli kuzatuvlar bilan aniqlanadi [[q|17-band]]. Toifalar jadallik asosida qayta ko‘rib chiqiladi: infratuzilma operatori buni kamida yiliga bir marta, shoxobcha yo‘l egalari esa kamida 5 yilda bir marta bajaradi [[q|18-band]]. Qayta ko‘rib chiqish Komissiya ko‘rigi davomida amalga oshiriladi va navbatchi xizmat ko‘rsatadigan hamda ko‘rsatmaydigan kesishmalar ro‘yxati tuziladi [[q|19-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "2-jadval. Umumiy foydalanishdagi temir yo‘llardagi kesishmalar toifasi (ikki yo‘nalishda, sutkasiga)",
+   "head": [
+    "Poyezdlar soni",
+    "200 tagacha avtomobil",
+    "201–1000",
+    "1001–3000",
+    "3001–7000",
+    "7000 dan ortiq"
+   ],
+   "rows": [
+    [
+     "16 tagacha (shuningdek stansiya va umumiy foydalanishda bo‘lmagan yo‘llar)",
+     "IV",
+     "IV",
+     "IV",
+     "III",
+     "II"
+    ],
+    [
+     "17–100",
+     "IV",
+     "IV",
+     "III",
+     "II",
+     "I"
+    ],
+    [
+     "101–200",
+     "IV",
+     "III",
+     "II",
+     "I",
+     "I"
+    ],
+    [
+     "200 dan ortiq",
+     "III",
+     "II",
+     "II",
+     "I",
+     "I"
+    ]
+   ],
+   "src": "q|1-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvalga muhim izoh bor: poyezdlar soatiga 140 km va undan yuqori tezlikda harakatlanadigan temir yo‘llardagi kesishmalar avtomobillar sonidan qat’i nazar **I toifaga** kiritiladi [[q|1-ilova]]. Demak, tezyurar liniyalarda kesishma toifasini jadallik bilan emas, tezlik bilan aniqlash kerak.",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "3-jadval. Umumiy foydalanishda bo‘lmagan temir yo‘llardagi kesishmalar toifasi (ikki yo‘nalishda, sutkasiga)",
+   "head": [
+    "Poyezdlar soni",
+    "100 tagacha avtomobil",
+    "101–500",
+    "501–1000",
+    "1001 dan ortiq"
+   ],
+   "rows": [
+    [
+     "8 tagacha",
+     "IV",
+     "IV",
+     "IV",
+     "III"
+    ],
+    [
+     "9–24",
+     "IV",
+     "IV",
+     "III",
+     "II"
+    ],
+    [
+     "25–38",
+     "IV",
+     "III",
+     "II",
+     "I"
+    ],
+    [
+     "38 dan ortiq",
+     "III",
+     "II",
+     "I",
+     "I"
+    ]
+   ],
+   "src": "q|1-ilova",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Avtomobillar jadalligini hisoblashda turli transport vositalari yengil avtomobilga keltiriladi. Buning uchun 1-ilovada hisoblash koeffitsiyentlari berilgan [[q|1-ilova]]. Avtobus va maxsus transport vositalari uchun koeffitsiyent tegishli yuk ko‘tarish quvvatiga ega transport vositasiniki bilan teng olinadi; notekis va tog‘li joylarda yuk avtomobillari va avtopoyezdlar koeffitsiyentlari 1,2 ga ko‘paytiriladi [[q|1-ilova]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "4-jadval. Avtomobillar jadalligini hisoblash koeffitsiyentlari",
+   "head": [
+    "Transport vositasi",
+    "Koeffitsiyent"
+   ],
+   "rows": [
+    [
+     "Yengil avtomobil",
+     "1,0"
+    ],
+    [
+     "Yon aravachali mototsikl",
+     "0,75"
+    ],
+    [
+     "Mototsikl va moped",
+     "0,5"
+    ],
+    [
+     "Yuk avtomobili, yuk ko‘tarish quvvati ustunida: 2 / 6 / 8 / 14 / 14 t dan ortiq",
+     "1,5 / 2,0 / 2,5 / 3,0 / 3,5"
+    ],
+    [
+     "Avtopoyezd, yuk ko‘tarish quvvati ustunida: 12 / 20 / 30 / 30 t dan ortiq",
+     "3,5 / 4,0 / 5,0 / 6,0"
+    ],
+    [
+     "Traktor 1 / 2 / 3 / 4 tirkama bilan",
+     "3,0 / 3,5 / 5,5 / 9,0"
+    ]
+   ],
+   "src": "q|1-ilova",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: kesishma toifasini aniqlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Umumiy foydalanishdagi temir yo‘lda sutkasiga ikki yo‘nalishda 120 ta poyezd o‘tadi, poyezdlarning eng katta tezligi 140 km/soatdan kam. Xronometraj sutkasiga 900 ta yengil avtomobil, 60 ta mototsikl va 40 ta bitta tirkamali traktor qayd etgan. Keltirilgan jadallik: 900 × 1,0 + 60 × 0,5 + 40 × 3,0 = 900 + 30 + 120 = 1050 avt./sutka [[q|1-ilova]]. Bu qiymat «1001–3000» ustuniga, 120 ta poyezd esa «101–200» qatoriga to‘g‘ri keladi — kesishma **II toifali** [[q|1-ilova]]. Agar shu kesishmada sutkasiga 16 tadan ortiq poyezd o‘tishini hisobga olsak, unga navbatchi xodim qo‘yilishi shart bo‘ladi (keyingi bo‘limga qarang) [[q|21-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Agar liniyada poyezdlar soatiga 140 km tezlikda yursa, xuddi shu kesishma jadallikdan qat’i nazar I toifaga o‘tadi [[q|1-ilova]]. Shu misoldan ko‘rinadiki, yo‘l loyihasida kelajakdagi avtomobil jadalligini to‘g‘ri prognoz qilish kesishma toifasini, demak uning jihozlanishi va saqlash xarajatlarini bevosita belgilaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Navbatchi xodim qo‘yiladigan kesishmalar va ko‘rinish sharoitlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qoidalarning 21-bandi kesishmada navbatchi xodim bo‘lishi majburiy bo‘lgan holatlarni sanab o‘tadi [[q|21-band]]:",
+   "k": 1
+  },
+  {
+   "t": "ol",
+   "x": [
+    "poyezdlar soatiga 140 km dan ortiq tezlikda harakatlanadigan uchastkalardagi kesishmalar — jadallikdan qat’i nazar;",
+    "barcha I toifali kesishmalar;",
+    "stansiya navbatchisiga (poyezd dispetcheriga) kesishma signalizatsiyasini nazorat qilish imkonini beradigan qurilma yoki avtomatlashgan svetofor signalizatsiyasi bilan jihozlanmagan II toifali kesishmalar;",
+    "avtomobil yo‘li uch va undan ortiq asosiy temir yo‘l bilan kesishgan joylar;",
+    "stansiya ichidagi qabul qilish-jo‘natish yo‘llaridagi kesishmalar;",
+    "ko‘rinish sharoiti qoniqarsiz bo‘lgan II toifali kesishmalar, shuningdek sutkasiga 16 tadan ortiq poyezd o‘tadigan kesishmalar — ko‘rinishdan qat’i nazar;",
+    "ko‘rinish sharoiti qoniqarsiz va sutkasiga 16 tadan ortiq poyezd o‘tadigan III toifali kesishmalar, hamda sutkasiga 200 tadan ortiq poyezd o‘tadigan kesishmalar — ko‘rinishdan qat’i nazar."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "**Ko‘rinish sharoiti qoniqarsiz** deb, agar avtomobil haydovchisi yaqinlashayotgan poyezdni kesishmadan 400 m masofadan, poyezd mashinisti esa kesishmani 1000 m masofadan ko‘ra olmasa, hisoblanadi [[q|21-band]]. Mashinist kesishmani ko‘rishi kerak bo‘lgan eng kichik masofa va to‘xtash uchun yaqinlashayotgan avtomobil haydovchisiga kesishma ko‘rinishi kerak bo‘lgan eng kichik masofa Qoidalarning 2- va 3-ilovalaridagi me’yorlarga mos bo‘lishi shart [[q|22-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "5-jadval. Kesishmadan 50 m va undan kam masofadagi avtomobil haydovchisiga yaqinlashayotgan poyezd ko‘rinishi kerak bo‘lgan eng kichik masofa",
+   "head": [
+    "Poyezd tezligi, km/soat",
+    "Eng kichik ko‘rinish masofasi, m"
+   ],
+   "rows": [
+    [
+     "141–200",
+     "600"
+    ],
+    [
+     "121–140",
+     "500"
+    ],
+    [
+     "81–120",
+     "400"
+    ],
+    [
+     "41–80",
+     "250"
+    ],
+    [
+     "26–40",
+     "150"
+    ],
+    [
+     "25 va undan kam",
+     "100"
+    ]
+   ],
+   "src": "q|2-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘rinish talabi ta’minlanmagan tartibga solinmaydigan kesishmalarda alohida chora ko‘riladi: agar haydovchi eng yaqin relsdan 50 m gacha masofada poyezdni 2- va 3-ilovalar bo‘yicha hisoblangan masofada ko‘ra olmasa, eng yaqin relsdan 10 m masofada **2.5 «To‘xtamasdan harakatlanish taqiqlangan»** belgisi o‘rnatiladi; rekonstruksiya qilinguncha infratuzilma operatori bunday kesishma oldida poyezdlar tezligini doimiy cheklaydi [[q|42-band]]. Umumiy foydalanishda bo‘lmagan temir yo‘l bilan kesishgan yo‘lda to‘xtash uchun zarur ko‘rinish masofasi ta’minlanmasa, yashirin qism ko‘zguda ko‘rinadigan qilib **yo‘l ko‘zgulari** o‘rnatiladi [[q|26-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ko‘rinish uchburchagini tekshirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kesishmadagi poyezdlarning eng katta tezligi 100 km/soat. 5-jadvalga ko‘ra kesishmadan 50 m masofadagi haydovchi poyezdni kamida 400 m dan ko‘rishi kerak [[q|2-ilova]]. Agar joyda mavjud bino yoki daraxtzor ko‘rinishni 300 m gacha cheklasa, me’yor bajarilmaydi. Loyihachi ikki yo‘ldan birini tanlaydi: ko‘rinish zonasini to‘siqlardan tozalash yoki kesishmani tartibga solinadigan qilib jihozlash. Tartibga solinmaydigan holatda esa 2.5 belgisi va poyezd tezligini cheklash talab qilinadi [[q|42-band]]. Shu bilan birga, 400 m dan kam ko‘rinish 21-band bo‘yicha qoniqarsiz ko‘rinish sharoiti hisoblanadi [[q|21-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Navbatchi xodimni olib tashlash va kesishmani navbatchisiz rejimga o‘tkazish faqat ikki holatda mumkin: kesishma toifasi pasaytirilganda (21-banddagi holatlar bundan mustasno) yoki II, III va IV toifali kesishmalar stansiya navbatchisiga signalizatsiyani nazorat qilish imkonini beruvchi qurilma va avtomatlashgan svetofor signalizatsiyasi bilan jihozlanganda [[q|23-band]]. Bundan oldin infratuzilma operatori nazorat qurilmasini o‘rnatadi, navbatchi foydalanadigan shlagbaum va KTQ qurilmalarini demontaj qiladi va kesishmadagi yo‘l harakatini tashkil etish vositalarini almashtiradi [[q|24-band]]. Kesishma navbatchisiz rejimga o‘tishidan kamida o‘n besh kun oldin, yo‘l egasi bilan kelishilgan joylarda o‘tish sanasi ko‘rsatilgan axborot-ogohlantiruvchi belgilar o‘rnatiladi va ular bir oy davomida saqlanadi [[q|25-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Kesishmalarni ko‘rikdan o‘tkazish, ochish va yopish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishmalarning texnik holatini **Komissiya** tekshiradi. Komissiya infratuzilma operatori yoki shoxobcha yo‘l egasi tomonidan o‘z mutaxassislaridan tuziladi va kesishmalarni har yili kamida bir marta ko‘rikdan o‘tkazadi [[q|3-band]]. Navbatdagi ko‘rik haqida YHXX, Favqulodda vaziyatlar vazirligi, Transport vazirligi huzuridagi Transport nazorati inspeksiyasi, Avtomobil yo‘llari qo‘mitasi, mahalliy ijro etuvchi hokimiyat organi, temir yo‘lni kesib o‘tuvchi yo‘l uchastkasi egasi va yo‘lovchi tashish tashkilotiga yozma xabar yuboriladi [[q|4-band]]. Ko‘rik natijasida dalolatnoma tuziladi, unda bartaraf etiladigan kamchiliklar va muddatlar ko‘rsatiladi [[q|5-band]]; muddatlar bajarilishini Transport nazorati inspeksiyasi, Avtomobil yo‘llari qo‘mitasi va YHXX nazorat qiladi [[q|6-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yangi kesishmalarni ochishga cheklovlar bor. Poyezdlar soatiga 200 km dan ortiq tezlikda harakatlanadigan tezyurar liniyalarda yangi kesishmalarni loyihalash va ochish **taqiqlanadi** [[q|7-band]]. Temir yo‘lni kesib o‘tuvchi yangi yo‘llar, shuningdek mavjud kesishmalarni rekonstruksiya va kapital ta’mirlash yo‘l ishlari uchun shaharsozlik normalari va qoidalari asosida loyihalanadi [[q|8-band]]. Mavjud kesishmalarni saqlab qolish, yangilarini ochish yoki yopish to‘g‘risidagi qarorni infratuzilma operatori yoki shoxobcha yo‘l egasi Komissiya ko‘rigi natijalari asosida qabul qiladi; yo‘l o‘tkazgichdan 5 km va undan kam masofada joylashgan kesishmalar uchun bu YHXX bilan birgalikda va yo‘l uchastkasi egasi bilan kelishib hal qilinadi [[q|9-band]]. Loyihalar YHXX bilan maxsus elektron tizim orqali ruxsatnomalar berish tartibida kelishiladi [[q|9-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Istisno holat ham ko‘zda tutilgan: yo‘l o‘tkazgich ta’mirlanayotganda aylanma harakatni tashkil etib bo‘lmasa, transport, yo‘l harakati qatnashchilari va qurilish texnikasining uzluksiz va xavfsiz o‘tishi uchun o‘tkazgichdan 5 km dan kam masofada ham kesishma ochilishi mumkin; bunda 7-band talabi hisobga olinadi [[q|10-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma yopilganda infratuzilma operatori kesishma chegarasidagi yo‘l qoplamasini olib tashlaydi, tutashgan yo‘llar esa eng yaqin rels chetidan kamida 10 m masofada butun kengligi bo‘yicha to‘siladi; to‘siq balandligi kamida 0,5 m bo‘ladi [[q|11-band]]. Zarur hollarda to‘siqlardan temir yo‘l tomonga 2 m masofada chuqurligi 0,6 m va kengligi 0,4 m bo‘lgan ariq qaziladi [[q|11-band]]. Tutashgan yo‘llardagi kesishma haqida ogohlantiruvchi belgilar olib tashlanib, aylanma yo‘lni ko‘rsatuvchi yo‘nalish belgilari bilan almashtiriladi [[q|11-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "6-jadval. Kesishmani yopishdagi asosiy talablar",
+   "head": [
+    "Talab",
+    "Qiymat",
+    "Manba"
+   ],
+   "rows": [
+    [
+     "Tutashgan yo‘lni to‘sish masofasi (eng yaqin rels chetidan)",
+     "kamida 10 m",
+     "11-band"
+    ],
+    [
+     "To‘siq balandligi",
+     "kamida 0,5 m",
+     "11-band"
+    ],
+    [
+     "Ariq: to‘siqdan masofa / chuqurligi / kengligi",
+     "2 m / 0,6 m / 0,4 m",
+     "11-band"
+    ],
+    [
+     "Yopilish haqida ommaviy axborot vositalarida e’lon",
+     "kamida o‘n besh kun oldin",
+     "14-band"
+    ],
+    [
+     "Butunlay yopishda uskunalar",
+     "to‘liq demontaj qilinadi",
+     "12-band"
+    ],
+    [
+     "Vaqtincha yopishda",
+     "avtomatik signalizatsiya o‘chiriladi, zaxira shlagbaumlar yopilib qulflanadi",
+     "12-band"
+    ]
+   ],
+   "src": "q|11-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yopilgan kesishmaga olib boruvchi yo‘lda transport vositalari burilib olishi uchun **burilish maydonchalari** yo‘l uchastkasi egasi bilan kelishib quriladi [[q|13-band]]. Kesishma yopilishi haqida mahalliy ommaviy axborot vositalarida kamida o‘n besh kun oldin e’lon qilinadi [[q|14-band]]. Ta’mirlash yoki rekonstruksiya tufayli kesishmadagi harakat yo‘nalishi o‘zgaradigan bo‘lsa, ishlar boshlanishidan kamida besh kun oldin YHXX bilan birgalikda o‘tish tartibi va aylanma yo‘l belgilanadi, yo‘l egasi bilan kelishib yo‘nalish belgilari o‘rnatiladi [[q|105-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Kesishmaning joylashuvi, geometriyasi va qatnov qismi",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishmalar temir yo‘l va avtomobil yo‘li to‘g‘ri burchak ostida kesishadigan, to‘g‘ri chiziqli va gorizontal uchastkalarda, ko‘rinish me’yorlari ta’minlangan joylarda joylashtiriladi [[q|28-band]]. Bu talabni bajarib bo‘lmasa, kesishuvchi yo‘llar orasidagi o‘tkir burchak **kamida 60 daraja** bo‘lishi kerak [[q|28-band]]. Qiya kesishmada avtomobilning relslar ustidagi yo‘li uzayadi, haydovchiga esa poyezdni ko‘rish uchun boshini ko‘proq burishga to‘g‘ri keladi — shuning uchun burchak cheklangan.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bo‘ylama profil bo‘yicha: avtomobil yo‘li chetki relsdan kamida 10 m masofada gorizontal tekislikda bo‘lishi kerak; chetki relsdan kamida 50 m masofagacha kesishmaga tutashgan yo‘llarning bo‘ylama nishabligi 30 promilledan oshmasligi lozim [[q|29-band]]. Bu talablar og‘ir yuk avtomobilining kesishma oldida to‘xtab, qaytadan harakatlanishini osonlashtiradi va uzun bazali transportning relslarga «osilib qolishi»ning oldini oladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishmadagi qatnov qismi kengligi tutashgan yo‘l qatnov qismi kengligiga teng olinadi, ammo **kamida 6 m** bo‘ladi; chorva haydaladigan joylarda to‘shama kengligi kamida 4 m [[q|30-band]]. To‘shama chegarasida g‘ildirak juftlari bir tekis o‘tishi uchun kontrrelslar o‘rnatiladi: ularning uchlari 50 sm uzunlikda bo‘lib, relslar oralig‘i tomonga 25 sm egiladi; g‘ildirak gardishi uchun tarnov kengligi 75–110 mm, chuqurligi kamida 45 mm [[q|31-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "7-jadval. Kesishma geometriyasiga oid asosiy talablar",
+   "head": [
+    "Parametr",
+    "Qiymat",
+    "Manba"
+   ],
+   "rows": [
+    [
+     "Yo‘l va temir yo‘l orasidagi o‘tkir burchak (to‘g‘ri burchakni ta’minlab bo‘lmasa)",
+     "kamida 60°",
+     "28-band"
+    ],
+    [
+     "Chetki relsdan gorizontal uchastka",
+     "kamida 10 m",
+     "29-band"
+    ],
+    [
+     "Tutashgan yo‘lning bo‘ylama nishabligi (chetki relsdan kamida 50 m masofagacha)",
+     "30 ‰ dan oshmasligi",
+     "29-band"
+    ],
+    [
+     "Kesishmadagi qatnov qismi kengligi",
+     "yo‘l kengligiga teng, kamida 6 m",
+     "30-band"
+    ],
+    [
+     "Chorva haydaladigan joyda to‘shama kengligi",
+     "kamida 4 m",
+     "30-band"
+    ],
+    [
+     "Kontrrels uchi uzunligi / egilishi",
+     "50 sm / 25 sm",
+     "31-band"
+    ],
+    [
+     "Tarnov kengligi / chuqurligi",
+     "75–110 mm / kamida 45 mm",
+     "31-band"
+    ]
+   ],
+   "src": "q|29-band",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "1-rasm. Kesishma oldidagi avtomobil yo‘li profili va tutash uchastkalar",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 680 230\" width=\"680\" height=\"230\" font-family=\"Arial, sans-serif\"><rect width=\"680\" height=\"230\" fill=\"#fff\"/><polyline points=\"20,170 150,130 260,110 330,110\" fill=\"none\" stroke=\"#555\" stroke-width=\"5\"/><polyline points=\"350,110 420,110 530,130 660,170\" fill=\"none\" stroke=\"#555\" stroke-width=\"5\"/><rect x=\"330\" y=\"98\" width=\"20\" height=\"14\" fill=\"#8b4513\"/><text x=\"340\" y=\"88\" font-size=\"12\" text-anchor=\"middle\">Rels</text><line x1=\"260\" y1=\"140\" x2=\"330\" y2=\"140\" stroke=\"#c00\" stroke-width=\"2\"/><line x1=\"260\" y1=\"134\" x2=\"260\" y2=\"146\" stroke=\"#c00\"/><line x1=\"330\" y1=\"134\" x2=\"330\" y2=\"146\" stroke=\"#c00\"/><text x=\"295\" y=\"160\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c00\">≥ 10 m</text><text x=\"295\" y=\"174\" font-size=\"11\" text-anchor=\"middle\" fill=\"#c00\">gorizontal</text><line x1=\"70\" y1=\"200\" x2=\"330\" y2=\"200\" stroke=\"#036\" stroke-width=\"2\"/><line x1=\"70\" y1=\"194\" x2=\"70\" y2=\"206\" stroke=\"#036\"/><line x1=\"330\" y1=\"194\" x2=\"330\" y2=\"206\" stroke=\"#036\"/><text x=\"200\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#036\">kamida 50 m gacha: nishablik ≤ 30 ‰</text><text x=\"120\" y=\"120\" font-size=\"12\" text-anchor=\"middle\">tutashgan yo‘l</text><text x=\"560\" y=\"120\" font-size=\"12\" text-anchor=\"middle\">tutashgan yo‘l</text><text x=\"340\" y=\"30\" font-size=\"13\" text-anchor=\"middle\">Kesishma qatnov qismi kengligi ≥ 6 m; burchak ≥ 60°</text></svg>",
+   "src": "q|29-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shlagbaum ustunlari, signal machtalari, to‘siqlar, panjaralar va yo‘naltiruvchi ustunchalar qatnov qismi chetidan **kamida 0,75 m** masofada joylashtiriladi [[q|33-band]]. Yo‘naltiruvchi ustunchalar kesishmaning ikki tomonida eng yaqin relsdan 2,5–16 m oraliqda har 1,5 m da o‘rnatiladi [[q|33-band]]. Chorva haydaladigan joylarda temir-beton, yog‘och yoki po‘latdan 1,2 m balandlikdagi devor-to‘siq yoki panjara quriladi [[q|34-band]]. Navbatchi xizmat ko‘rsatadigan kesishmalarda har bir temir yo‘l izining relslari orasida, yo‘l to‘shamasidan 0,75–1,0 m masofada, ko‘chma to‘xtatish signallari uchun quvursimon moslama joylashtiriladi [[q|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma aholi punktida joylashgan va tutashgan yo‘lda piyoda yo‘lkalari bo‘lsa, infratuzilma operatori kesishmani ham piyoda yo‘lkalari va tovushli signalizatsiya bilan jihozlaydi [[q|36-band]]. KTQ bilan jihozlangan kesishmalarda piyoda yo‘lkalari bo‘lishi shart, tutashgan yo‘llarda esa haydovchilarni bunday qurilma borligi haqida ogohlantiruvchi axborot belgilari o‘rnatiladi [[q|37-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Shlagbaumlar va kirishni to‘suvchi qurilmalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Avtomatlashgan, yarim avtomatlashgan va elektrlashtirilgan shlagbaumlar qatnov qismining harakat yo‘nalishi bo‘yicha o‘ng tomondagi **kamida yarmini** yopishi kerak; butun qatnov qismini yopadigan shlagbaumlar ham o‘rnatilishi mumkin [[q|51-band]]. Ularning bruslari qizil nur qaytargich yoki nur qaytaruvchi bo‘yoq bilan jihozlanadi va uzunligi 4, 6 yoki 8 m bo‘ladi [[q|50-band]]. Mexanizatsiyalashgan shlagbaumlar esa qatnov qismini to‘liq yopishi va kechasi hamda kunduzi yomon ko‘rinishda (tuman, bo‘ron va hokazo) ishlatiladigan signal chiroqlariga ega bo‘lishi kerak [[q|53-band]]. Bu chiroqlar yo‘l tomonga shlagbaum yopiq bo‘lsa qizil, ochiq bo‘lsa shaffof-oq, temir yo‘l tomonga esa ikkala holatda ham shaffof-oq nazorat signalini beradi [[q|54-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Shlagbaumlar yo‘l yelkasining o‘ng tomonida, kesishmaning ikkala tomonida o‘rnatiladi; yopiq holatda brus qatnov qismidan 1–1,25 m balandlikda bo‘ladi [[q|55-band]]. Mexanizatsiyalashgan shlagbaumlar chetki relsdan kamida 8,5 m va ko‘pi bilan 14 m masofada joylashadi [[q|55-band]]. Avtomatlashgan, yarim avtomatlashgan va elektrlashtirilgan shlagbaumlarning chetki relsdan masofasi brus uzunligiga bog‘liq [[q|56-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "8-jadval. Shlagbaumlarni joylashtirish",
+   "head": [
+    "Shlagbaum turi",
+    "Brus uzunligi",
+    "Chetki relsdan masofa"
+   ],
+   "rows": [
+    [
+     "Avtomatlashgan, yarim avtomatlashgan, elektrlashtirilgan",
+     "4 m",
+     "kamida 6 m"
+    ],
+    [
+     "Avtomatlashgan, yarim avtomatlashgan, elektrlashtirilgan",
+     "6 m",
+     "kamida 8 m"
+    ],
+    [
+     "Avtomatlashgan, yarim avtomatlashgan, elektrlashtirilgan",
+     "8 m",
+     "kamida 10 m"
+    ],
+    [
+     "Mexanizatsiyalashgan",
+     "—",
+     "8,5 m dan 14 m gacha"
+    ],
+    [
+     "Gorizontal buriladigan (zaxira)",
+     "—",
+     "asosiy shlagbaumdan yo‘l tomonga kamida 1 m"
+    ]
+   ],
+   "src": "q|56-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l infratuzilmasi ta’mirlanayotganda gorizontal buriladigan (zaxira) shlagbaumlar qatnov qismini to‘liq yopadi; ular asosiy shlagbaumlardan yo‘l tomonga kamida 1 m masofada joylashadi va ochiq hamda yopiq holatda mahkamlash moslamalari, signal chiroqlari uchun ilgaklarga ega bo‘ladi [[q|57-band]]. Asosiy va zaxira bruslar yo‘l tomondan qaraganda o‘ngga 45–50 daraja qiyalikdagi qizil va oq yo‘llar bilan navbatma-navbat bo‘yaladi; yo‘l kengligi 500–600 mm, brus uchidagi qizil yo‘l kengligi 250–300 mm [[q|58-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Shlagbaumlarning **odatiy holati** turiga bog‘liq: avtomatlashgan va yarim avtomatlashgan shlagbaumlar odatda ochiq, elektrlashtirilgan va mexanizatsiyalashganlari esa yopiq turadi. Odatiy holatda bo‘lmagan shlagbaum transport uchun faqat poyezd yaqinlashmayotgan bo‘lsa ochilishi mumkin [[q|59-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "**KTQ** (kirishni to‘suvchi qurilma) qatnov qismi sathi bilan bir tekisda o‘rnatiladi. Shlagbaumlar tushirilgach, uning plitalari yaqinlashayotgan transport tomonga 0,45 m (±0,05 m) balandlikka ko‘tariladi va qatnov qismini to‘liq to‘sishi kerak; qurilma ustida transport vositasi turgan paytda plitalar ko‘tarilmasligi lozim [[q|38-band]]. KTQ harakat jadalligi yuqori, navbatchi xizmat ko‘rsatadigan va tezyurar yo‘lovchi poyezdlari o‘tadigan kesishmalarda qo‘llanishi mumkin [[q|52-band]]. Navbatchidan boshqa hech kim boshqaruv pultidan avtomatlashgan signalizatsiya yoki KTQdan foydalana olmaydi [[q|46-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "2-rasm. Brus uzunligiga qarab shlagbaumning chetki relsdan eng kichik masofasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 220\" width=\"640\" height=\"220\" font-family=\"Arial, sans-serif\"><rect width=\"640\" height=\"220\" fill=\"#fff\"/><line x1=\"80\" y1=\"20\" x2=\"80\" y2=\"190\" stroke=\"#8b4513\" stroke-width=\"6\"/><text x=\"80\" y=\"210\" font-size=\"12\" text-anchor=\"middle\">chetki rels</text><rect x=\"80\" y=\"40\" width=\"180\" height=\"26\" fill=\"#cfe2f3\" stroke=\"#036\"/><text x=\"270\" y=\"58\" font-size=\"13\">brus 4 m → kamida 6 m</text><rect x=\"80\" y=\"90\" width=\"240\" height=\"26\" fill=\"#9fc5e8\" stroke=\"#036\"/><text x=\"330\" y=\"108\" font-size=\"13\">brus 6 m → kamida 8 m</text><rect x=\"80\" y=\"140\" width=\"300\" height=\"26\" fill=\"#6fa8dc\" stroke=\"#036\"/><text x=\"390\" y=\"158\" font-size=\"13\">brus 8 m → kamida 10 m</text></svg>",
+   "src": "q|56-band",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘l belgilari, chiziqlar va temir yo‘l tomonidagi ogohlantirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kesishma oldidagi yo‘l belgilari va chiziqlari Yo‘l harakati qoidalari asosida yo‘l egalari tomonidan o‘rnatiladi [[q|35-band]], ammo ularning masofalari Qoidalarda aniq belgilangan. Kesishmaga tutashgan yo‘llarda shlagbaumdan oldin 150–300 m masofada **1.1 «Shlagbaumli temir yo‘l kesishmasi»** yoki **1.2 «Shlagbaumsiz temir yo‘l kesishmasi»** ogohlantiruvchi belgilari o‘rnatiladi; shlagbaum bo‘lmasa — 1.3.1/1.3.2 belgilaridan oldin xuddi shu masofada; aholi punktlarida va umumiy foydalanishda bo‘lmagan kesishmalarda esa chetki relsdan 50–100 m masofada [[q|44-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bir yo‘nalishda ikki va undan ortiq harakatlanish tasmasi bo‘lgan yo‘llarda, shuningdek kesishmagacha ko‘rinish aholi punktidan tashqarida 300 m dan, aholi punktida 100 m dan kam bo‘lgan bir tasmali yo‘llarda 1.1 va 1.2 belgilari takrorlanadi [[q|45-band]]. Signalizatsiyali kesishmalarda 1.3.1 «Bir izli temir yo‘l» yoki 1.3.2 «Ko‘p izli temir yo‘l» belgilari svetofor bilan bitta ustunga, ustun bo‘lmasa eng yaqin relsdan kamida 20 m masofaga o‘rnatiladi [[q|41-band]]. Elektrlashtirilgan temir yo‘llarda kesishmaning ikkala tomonida «4,5 m» raqamli **3.13 «Balandlik cheklangan»** belgisi shlagbaumdan kamida 5 m, shlagbaum bo‘lmasa chetki relsdan kamida 14 m masofada o‘rnatiladi [[q|43-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "9-jadval. Avtomobil yo‘lidagi belgilar va chiziqlarning joylashuvi",
+   "head": [
+    "Element",
+    "Masofa",
+    "Manba"
+   ],
+   "rows": [
+    [
+     "1.1 yoki 1.2 belgisi (umumiy hol)",
+     "shlagbaumdan oldin 150–300 m",
+     "44-band"
+    ],
+    [
+     "1.1 yoki 1.2 belgisi (aholi punkti, umumiy foydalanishda bo‘lmagan kesishma)",
+     "chetki relsdan 50–100 m",
+     "44-band"
+    ],
+    [
+     "1.3.1 / 1.3.2 belgisi (alohida ustunda)",
+     "eng yaqin relsdan kamida 20 m",
+     "41-band"
+    ],
+    [
+     "3.13 «4,5 m» belgisi",
+     "shlagbaumdan kamida 5 m; shlagbaum bo‘lmasa chetki relsdan kamida 14 m",
+     "43-band"
+    ],
+    [
+     "2.5 belgisi (tartibga solinmaydigan, ko‘rinish yetarli emas)",
+     "eng yaqin relsdan 10 m",
+     "42-band"
+    ],
+    [
+     "1.12 to‘xtash chizig‘i",
+     "shlagbaum yoki svetofordan kamida 5 m; ular bo‘lmasa eng yaqin relsdan kamida 10 m",
+     "61-band"
+    ],
+    [
+     "1.1 yaxlit chiziq (uch tasmali ikki tomonlama yo‘l)",
+     "chetki relsdan 100 m",
+     "60-band"
+    ],
+    [
+     "1.3 chiziq (bir yo‘nalishda 2 va undan ortiq tasma)",
+     "1.12 chiziqdan: 60 km/soatgacha kamida 20 m, 60 km/soatdan ortiq kamida 40 m",
+     "62-band"
+    ]
+   ],
+   "src": "q|44-band",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "3-rasm. Kesishmaga yaqinlashishdagi belgilar va chiziqlar (sxema, masofalar Qoidalar bo‘yicha)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 700 210\" width=\"700\" height=\"210\" font-family=\"Arial, sans-serif\"><rect width=\"700\" height=\"210\" fill=\"#fff\"/><rect x=\"10\" y=\"90\" width=\"620\" height=\"44\" fill=\"#d9d9d9\"/><line x1=\"10\" y1=\"112\" x2=\"630\" y2=\"112\" stroke=\"#fff\" stroke-width=\"2\" stroke-dasharray=\"12 8\"/><rect x=\"630\" y=\"70\" width=\"10\" height=\"84\" fill=\"#8b4513\"/><rect x=\"655\" y=\"70\" width=\"10\" height=\"84\" fill=\"#8b4513\"/><text x=\"650\" y=\"62\" font-size=\"11\" text-anchor=\"middle\">temir yo‘l</text><line x1=\"585\" y1=\"112\" x2=\"585\" y2=\"134\" stroke=\"#c00\" stroke-width=\"4\"/><text x=\"585\" y=\"150\" font-size=\"11\" text-anchor=\"middle\">shlagbaum</text><line x1=\"560\" y1=\"112\" x2=\"560\" y2=\"134\" stroke=\"#fff\" stroke-width=\"4\"/><text x=\"548\" y=\"168\" font-size=\"11\" text-anchor=\"middle\">1.12: shlagbaumdan ≥ 5 m</text><polygon points=\"140,40 160,75 120,75\" fill=\"#fff\" stroke=\"#c00\" stroke-width=\"3\"/><text x=\"140\" y=\"70\" font-size=\"10\" text-anchor=\"middle\">1.1</text><line x1=\"140\" y1=\"75\" x2=\"140\" y2=\"90\" stroke=\"#333\"/><line x1=\"140\" y1=\"190\" x2=\"585\" y2=\"190\" stroke=\"#036\"/><line x1=\"140\" y1=\"184\" x2=\"140\" y2=\"196\" stroke=\"#036\"/><line x1=\"585\" y1=\"184\" x2=\"585\" y2=\"196\" stroke=\"#036\"/><text x=\"360\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" fill=\"#036\">150–300 m (1.1 yoki 1.2 belgisidan shlagbaumgacha)</text><text x=\"420\" y=\"40\" font-size=\"12\" text-anchor=\"middle\">3.13 «4,5 m»: shlagbaumdan ≥ 5 m</text></svg>",
+   "src": "q|44-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l tomonida ham ogohlantirish nazarda tutilgan. Kesishmaga yaqinlashishda poyezd harakati yo‘nalishi bo‘yicha o‘ng tomonda, kesishmadan 500–1500 m masofada mashinist tovush signali berishi kerakligini bildiruvchi doimiy **«S» belgilari** o‘rnatiladi; poyezdlar soatiga 120 km dan ortiq tezlikda yuradigan peregonlarda bu masofa 800–1500 m, umumiy foydalanishda bo‘lmagan kesishmalarda esa mahalliy sharoitga qarab 100–300 m [[q|39-band]]. Navbatchisiz va mashinist uchun ko‘rinish yomon bo‘lgan kesishmalarda qo‘shimcha «S» belgilari kesishmadan 250 m, poyezdlar 120 km/soatdan tez yuradigan uchastkalarda 400 m masofada qo‘yiladi [[q|40-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: belgilarni joylashtirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Aholi punktidan tashqaridagi ikki tasmali (har yo‘nalishda bittadan) yo‘l elektrlashtirilgan temir yo‘lni kesib o‘tadi, kesishmada mexanizatsiyalashgan shlagbaum bor, ruxsat etilgan tezlik 70 km/soat. Talablar: shlagbaum chetki relsdan 8,5–14 m oralig‘ida [[q|55-band]]; 1.12 to‘xtash chizig‘i shlagbaumdan kamida 5 m oldin [[q|61-band]]; 3.13 «4,5 m» belgisi shlagbaumdan kamida 5 m [[q|43-band]]; 1.1 belgisi shlagbaumdan 150–300 m oldin [[q|44-band]]. Agar yo‘l egri uchastkada bo‘lib, kesishma 300 m dan kam masofadan ko‘rinsa, 1.1 belgisi takrorlanadi [[q|45-band]]. Shlagbaum relsdan 10 m da bo‘lsa, to‘xtash chizig‘i relsdan kamida 15 m da bo‘ladi.",
+   "k": 2
+  },
+  {
+   "t": "h2",
+   "x": "Signalizatsiya, yoritish, elektr ta’minoti va aloqa",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma svetoforlari transport harakati yo‘nalishi bo‘yicha o‘ng tomonga o‘rnatiladi; ko‘rinish va jadallikka qarab qo‘shimcha svetofor boshlari yoki takrorlagichlar qo‘yilishi mumkin [[q|71-band]]. Navbatchisiz avtoblokirovkali peregonlarda svetoforlar qo‘shimcha tovush signali bilan, ikkita qizil va bitta oq chiroq bilan o‘rnatiladi [[q|69-band]]; stansiyalarda va ulardan chiqish uchastkalarida navbatchisiz kesishmalarda ikkita qizil chiroq navbatma-navbat miltillaydi [[q|70-band]]. Avtomatlashgan signalizatsiya **I va II toifali** kesishmalarda majburiy bo‘lib, ularda video qayd etish uskunalari ham o‘rnatiladi [[q|81-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Avtomatlashgan svetofor signalizatsiyasida yo‘l tomonga to‘xtash signali poyezd kesishmaga yetib kelishidan oldin, transport vositalari kesishmani bo‘shatib ulgurishi uchun beriladi va faqat poyezd kesishmadan o‘tgach to‘xtatiladi [[q|74-band]]. Poyezd o‘tgach avtomatlashgan shlagbaum bruslari vertikal holatga ko‘tariladi, so‘ngra svetoforning qizil chiroqlari o‘chadi [[q|75-band]]. Katta o‘lchamli transport kesishmada turganida brus shikastlanmasligi uchun boshqaruv pultida «Tutib turish» tugmasi bor; navbatchi bruslarni ushlab turish vaqti 10 soniyadan oshmasligi kerak [[q|76-band]]. Signalizatsiya o‘chsa yoki nosoz bo‘lsa, eng yaqin stansiya navbatchisi yoki poyezd dispetcheriga avtomatik xabar boradi, infratuzilma operatori esa signalizatsiyani **shu kunning o‘zida** tiklashi shart [[q|73-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "10-jadval. Kesishmaning eng kichik yoritilganligi",
+   "head": [
+    "Toifa",
+    "Yoritilganlik, lk, kamida"
+   ],
+   "rows": [
+    [
+     "I",
+     "5"
+    ],
+    [
+     "II",
+     "3"
+    ],
+    [
+     "III",
+     "2"
+    ],
+    [
+     "IV",
+     "1"
+    ]
+   ],
+   "src": "q|64-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma signalizatsiyasi I ishonchlilik toifasidagi ikki mustaqil manbadan ta’minlanadi [[q|66-band]]. Bitta manba bo‘lib, zaxira ta’minot bo‘lmasa, kesishma va shlagbaum svetoforlarini ta’minlash uchun kamida 8 soat uzluksiz ishlaydigan akkumulyator zaxirasi o‘rnatiladi [[q|67-band]]. Kesishmalar o‘tayotgan poyezdlarni kuzatish uchun projektor qurilmalari bilan jihozlanadi [[q|65-band]]. Navbatchi xizmat ko‘rsatadigan kesishmada stansiya navbatchisi va markazlashtirilgan dispetcherlik uchastkasining poyezd dispetcherlari bilan to‘g‘ridan-to‘g‘ri telefon aloqasi va poyezd radioaloqasi bo‘ladi [[q|68-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma signalizatsiyasi infratuzilma operatori Qoidalarning 4-ilovasiga muvofiq tayyorlagan mahalliy yo‘riqnoma asosida boshqariladi; yo‘riqnoma har besh yilda bir marta qayta ko‘rib chiqiladi [[q|80-band]]. 4-ilovaga ko‘ra unda shlagbaumlar holati, zaxira shlagbaumlar, aloqa vositalari, kesishma va to‘sish signalizatsiyasidan foydalanish, to‘siq yuzaga kelganda navbatchining vazifalari, KTQdan foydalanish, projektorlar, mehnat muhofazasi va boshqa jami 12 ta masala aks ettiriladi [[q|4-ilova]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Navbatchi xodim xizmatini tashkil etish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Navbatchi xizmat ko‘rsatadigan kesishmalar sutka davomida uzluksiz navbatchilik rejimida ishlaydi; umumiy foydalanishda bo‘lmagan va jadalligi past liniyalardagi kesishmalar bundan ozod qilinishi mumkin [[q|46-band]]. Kecha-kunduz navbatchilik bo‘lmagan kesishmalar va ularning ish vaqti haqida infratuzilma operatori yo‘l egasi va YHXXga yozma xabar beradi [[q|48-band]]. Navbatchi lavozimiga poyezdlar harakati sohasida kamida 3 oylik ish stajiga ega shaxslar qabul qilinadi [[q|82-band]]. Navbatchi uchun xona temir yo‘l bo‘ylab, kirish-chiqish yo‘li bilan quriladi, uning temir yo‘l tomoni panjara bilan to‘siladi [[q|63-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma binosida zarur jihozlar ro‘yxati belgilangan: navbatchilik jadvali, Qoidalar va mahalliy yo‘riqnoma matni, 5-ilova bo‘yicha **kesishma kartasi**, yo‘lovchi poyezdlari jadvali, navbat topshirish daftari, 6 ta petarda (3 va undan ortiq izli uchastkalarda 12 ta), devor soati, harakatni boshqarish tayoqchasi va qizil bilakuzuk, tiqilib qolgan transportni tortish uchun 4–6 m uzunlikdagi po‘lat tros, ko‘chma qizil qalqon va signal chiroqlari [[q|84-band]]. Qishda yer muzlaganda kesishma chegarasidagi qatnov qismi va yo‘lkalarga sepish uchun qum zaxirasi saqlanadi [[q|85-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "11-jadval. Navbatchi harakatlaridagi vaqt va masofa talablari",
+   "head": [
+    "Vaziyat",
+    "Talab",
+    "Manba"
+   ],
+   "rows": [
+    [
+     "Soatiga 140 km dan tez yo‘lovchi poyezdi oldidan yo‘l harakatini to‘xtatish",
+     "10 daqiqa oldin",
+     "90-band"
+    ],
+    [
+     "Chorvani haydashni to‘xtatish",
+     "poyezddan kamida 5 daqiqa oldin; 140 km/soatdan tez yo‘lovchi poyezdidan kamida 20 daqiqa oldin",
+     "90-band"
+    ],
+    [
+     "Navbat boshida izlarni tekshirish",
+     "kesishmaning ikki tomonida 50 m",
+     "86-band"
+    ],
+    [
+     "Poyezd yaqinlashganda temir yo‘ldan chiqish",
+     "poyezd kesishmadan kamida 400 m uzoqlikda bo‘lganda",
+     "92-band"
+    ],
+    [
+     "Poyezdni kuzatishda chetki relsdan masofa",
+     "kamida 2 m; 140 km/soatdan tez — kamida 4 m; 160 km/soatdan tez — kamida 5 m",
+     "93-band"
+    ],
+    [
+     "Uzilgan simlarga yaqinlashmaslik",
+     "8 m dan yaqin emas; to‘siq signallari uzilish joyidan kamida 50 m",
+     "101-band"
+    ]
+   ],
+   "src": "q|90-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Navbatchi kesishma hududini doimiy kuzatadi, postni tark etish yoki navbatchilikni vaqtincha boshqalarga topshirish taqiqlanadi [[q|91-band]]. U kesishmada transport, texnika, piyoda va chorva to‘xtab turishiga yo‘l qo‘ymaydi, kontrrels tarnovini toza saqlaydi, yoritish va projektorlarni o‘z vaqtida yoqadi va o‘chiradi [[q|90-band]]. Harakatdagi poyezdda xavfsizlikka tahdid soluvchi nosozlik (g‘ildirak sirpanishi, yong‘in, buksaning qizishi va hokazo) yoki yo‘lda xavfli vaziyat aniqlansa, navbatchi mashinistga to‘xtash signalini beradi [[q|94-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishma yoki uning yaqinida yo‘l-transport hodisasi sodir bo‘lsa, navbatchi stansiya navbatchisi (poyezd dispetcheri), YHXX va infratuzilma operatoriga xabar beradi, jabrlanganlarga birinchi yordam ko‘rsatadi va zarur bo‘lsa tez tibbiy yordam chaqiradi [[q|102-band]]. To‘sish signalizatsiyasi bo‘lmasa yoki nosoz bo‘lsa, navbatchi to‘siq hosil bo‘lgan har bir izga ko‘chma to‘xtatish signalini qo‘yadi, shlagbaumlarni yopadi va stansiya navbatchisiga xabar beradi; poyezd jo‘natilgan bo‘lsa, unga qarab to‘xtatish signali bilan boradi va petardalar qo‘yadi [[q|100-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Saqlash, ta’mirlash va javobgarlik",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kesishmalar va ularning chegarasidagi avtomobil yo‘li uchastkalarini saqlash va ta’mirlashni infratuzilma operatori yoki shoxobcha yo‘l egasi ta’minlaydi; u shlagbaumlar, kesishma va to‘sish signalizatsiyasi, telefon va radioaloqa uskunalarining sozligini hamda uzluksiz elektr ta’minotini ta’minlaydi [[q|103-band]]. Temir yo‘l kapital ta’mirlanganda undagi kesishmalar ham kapital ta’mirlanadi [[q|104-band]]. Bu yo‘l tashkilotlari uchun muhim: temir yo‘l ta’miri rejasi kesishmaga tutashgan yo‘lni rekonstruksiya qilish rejasi bilan muvofiqlashtirilishi kerak.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ta’mirlash yoki rekonstruksiya davrida kesishmadagi harakat xavfsizligini navbatchi xodim ta’minlaydi [[q|106-band]]. Kesishmadagi harakatni tartibga soluvchi texnik vositalar va yo‘l jihozlari infratuzilma operatori belgilagan tartib va muddatlarda davriy tekshiriladi [[q|107-band]]. Vaqtincha uzilish paytida avtomatlashgan (yarim avtomatlashgan, elektrlashtirilgan) shlagbaumlar gorizontal holatga yopiladi, qatnov qismini to‘liq to‘suvchi zaxira shlagbaumlar esa yopilib qulflanadi [[q|47-band]].",
+   "k": 3
+  },
+  {
+   "t": "tbl",
+   "cap": "12-jadval. Kesishmalar bo‘yicha davriy va muddatli talablar",
+   "head": [
+    "Tadbir",
+    "Muddat",
+    "Manba"
+   ],
+   "rows": [
+    [
+     "Komissiya ko‘rigi",
+     "har yili kamida bir marta",
+     "3-band"
+    ],
+    [
+     "Toifani qayta ko‘rib chiqish (infratuzilma operatori)",
+     "kamida yiliga bir marta",
+     "18-band"
+    ],
+    [
+     "Toifani qayta ko‘rib chiqish (shoxobcha yo‘l egasi)",
+     "kamida 5 yilda bir marta",
+     "18-band"
+    ],
+    [
+     "Mahalliy yo‘riqnomani qayta ko‘rib chiqish",
+     "har besh yilda bir marta",
+     "80-band"
+    ],
+    [
+     "Nosoz signalizatsiyani tiklash",
+     "shu kunning o‘zida",
+     "73-band"
+    ],
+    [
+     "Yopilish haqida e’lon",
+     "kamida o‘n besh kun oldin",
+     "14-band"
+    ],
+    [
+     "Navbatchisiz rejimga o‘tish haqida belgilar",
+     "kamida o‘n besh kun oldin, bir oy saqlanadi",
+     "25-band"
+    ],
+    [
+     "Harakat yo‘nalishi o‘zgaradigan ta’mir",
+     "ishlardan kamida besh kun oldin",
+     "105-band"
+    ]
+   ],
+   "src": "q|3-band",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qoidalarni buzishda aybdor shaxslar qonunchilikda belgilangan tartibda javobgar bo‘ladi, ularga rioya etilishi ustidan nazorat qonunchilikka muvofiq amalga oshiriladi [[q|108-band]]. Qoidalar Ichki ishlar, Favqulodda vaziyatlar, Qurilish vazirliklari, «O‘zbekiston temir yo‘llari» AJ va boshqa idoralar bilan kelishilgan [[q|110-band]] — bu ularning ko‘p tarmoqli xarakterini ko‘rsatadi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘l kesishmasi — yo‘l va temir yo‘l mutaxassislarining umumiy mas’uliyat hududi. Temir yo‘l kesishmalaridan foydalanish qoidalari kesishmani to‘rt toifaga ajratadi: toifa poyezdlar va keltirilgan avtomobillar jadalligi bo‘yicha 1-ilova jadvallaridan aniqlanadi, poyezd tezligi 140 km/soat va undan yuqori bo‘lsa kesishma I toifali hisoblanadi [[q|1-ilova]]. Toifa, ko‘rinish sharoiti va poyezd tezligi navbatchi xodim zarurligini [[q|21-band]], signalizatsiya va yoritish talablarini belgilaydi [[q|64-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘l loyihachisi uchun asosiy raqamlar: kesishish burchagi kamida 60° [[q|28-band]], chetki relsdan kamida 10 m gorizontal uchastka va 50 m gacha 30 ‰ dan oshmaydigan nishablik [[q|29-band]], kamida 6 m qatnov qismi [[q|30-band]], 150–300 m masofadagi ogohlantiruvchi belgilar [[q|44-band]], shlagbaumdan kamida 5 m oldingi to‘xtash chizig‘i [[q|61-band]]. Tezligi 200 km/soatdan ortiq liniyalarda yangi kesishma ochish taqiqlangan [[q|7-band]], kesishmani yopish esa o‘n besh kunlik e’lon, yo‘lni to‘sish va aylanma yo‘lni belgilash bilan amalga oshiriladi [[q|14-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Amaliy xulosa shundan iboratki, kesishmaga tutashgan yo‘lni loyihalash yoki rekonstruksiya qilishda yo‘l tashkiloti infratuzilma operatori bilan erta bosqichda kelishishi, jadallik prognozi asosida kesishmaning kelajakdagi toifasini baholashi va ko‘rinish masofalarini 2-ilova bo‘yicha tekshirishi kerak. Shunda kesishma xavfsiz bo‘ladi va qayta qurishga ortiqcha xarajat talab qilinmaydi.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "Temir yo‘l kesishmasi va texnologik o‘tish joyi qanday farqlanadi?",
+  "Kesishmalar joylashuviga va boshqaruv usuliga ko‘ra qanday turlarga bo‘linadi?",
+  "Kesishma toifasi qaysi ko‘rsatkichlar asosida aniqlanadi va jadallik qanday o‘lchanadi?",
+  "Poyezd tezligi kesishma toifasiga qanday ta’sir qiladi?",
+  "Avtomobillar jadalligini hisoblashda koeffitsiyentlar nima uchun kerak va tog‘li joyda ular qanday o‘zgaradi?",
+  "Qaysi kesishmalarda navbatchi xodim bo‘lishi majburiy?",
+  "Qanday ko‘rinish sharoiti qoniqarsiz hisoblanadi?",
+  "Poyezd tezligi 100 km/soat bo‘lganda haydovchiga poyezd qancha masofadan ko‘rinishi kerak?",
+  "Kesishish burchagi, gorizontal uchastka va tutash yo‘l nishabligiga qanday talablar qo‘yiladi?",
+  "Shlagbaumning chetki relsdan masofasi brus uzunligiga qarab qanday belgilanadi?",
+  "1.1/1.2 belgilari va 1.12 to‘xtash chizig‘i qayerda joylashtiriladi?",
+  "Qaysi liniyalarda yangi kesishma ochish taqiqlangan?",
+  "Kesishmani yopishda tutash yo‘l qanday to‘siladi va aholi qachon xabardor qilinadi?",
+  "Kesishmani navbatchisiz rejimga o‘tkazish uchun qanday shartlar bajarilishi kerak?",
+  "Kesishmalarni saqlash va ta’mirlash uchun kim javobgar?"
+ ]
+}
