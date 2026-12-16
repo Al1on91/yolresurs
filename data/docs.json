@@ -69791,5 +69791,249 @@
   "fileSize": 0,
   "createdAt": 1765850100007,
   "updatedAt": 1765850100007
+ },
+ {
+  "id": "a20261216-08",
+  "ident": "YR-20261216-08",
+  "title": "Influence of Freeze–Thaw Cycles on the Mechanical Properties of Highly Rubberised Asphalt Mixtures Made with Warm and Cold Asphalt Binders",
+  "authors": [
+   "Christina Makoundou",
+   "Cesare Sangiorgi"
+  ],
+  "org": "Bolonya universiteti (Italiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "rezina kukuni",
+   "asfalt",
+   "muzlash-erish",
+   "shinalarni qayta ishlash",
+   "crumb rubber",
+   "freeze-thaw",
+   "SBS",
+   "Materials"
+  ],
+  "abs": "Open-access article, Materials 15(7), 2701 (2022), DOI 10.3390/ma15072701. Highly rubberised asphalt mixes with two 0-4 mm crumb rubbers were made with a warm SBS-modified bitumen and a cold SBS-polymer emulsion and subjected to 10 freeze-thaw cycles (-18 to +4 C), tested at 0, 1, 5 and 10 cycles. Freeze-thaw had limited influence on deterioration, while warm and cold mixes behaved differently and some particle loss to thaw water was observed.",
+  "link": "https://www.mdpi.com/1996-1944/15/7/2701",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori rezinali asfalt aralashmalarining muzlash-erish tsikllariga chidamliligi",
+    "ab": "Materials (2022) ochiq maqolasi: ikki xil 0–4 mm rezina kukuni bilan issiq SBS-bitum va sovuq polimer emulsiyada tayyorlangan yuqori rezinali asfalt namunalari −18 dan +4 °C gacha 10 ta muzlash-erish tsikliga duchor qilingan va 0, 1, 5, 10 tsiklda sinalgan. Muzlash-erish ta’siri cheklangan bo‘lgan, issiq va sovuq aralashmalar xossalari farq qilgan, erigan suvga ozgina zarrachalar chiqqan. O‘zbekiston uchun foydasi: eski shinalarni asfaltga qo‘shish va qishki sovuq/yozgi issiq harorat o‘zgarishi kuchli hududlarda qoplama chidamliligini baholash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850200008,
+  "updatedAt": 1765850200008
+ },
+ {
+  "id": "a20261216-09",
+  "ident": "YR-20261216-09",
+  "title": "Mechanical Properties of Pervious Recycled Aggregate Concrete Reinforced with Sackcloth Fibers (SF)",
+  "authors": [
+   "Arissaman Sangthongtong",
+   "Noppawan Semvimol",
+   "Thitima Rungratanaubon",
+   "Kittichai Duangmal",
+   "Panuwat Joyklad"
+  ],
+  "org": "Kasetsart universiteti (Tailand)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "suv o‘tkazuvchan beton",
+   "qayta ishlangan agregat",
+   "tola",
+   "pervious concrete",
+   "recycled aggregate",
+   "sackcloth fibre",
+   "permeability"
+  ],
+  "abs": "Open-access article, Infrastructures 8(2), 38 (2023), DOI 10.3390/infrastructures8020038. 45 pervious concrete samples with 10-30% air voids were made with natural or recycled coarse aggregate, with and without sackcloth fibres at 3% of cement weight. Compressive strength fell 40-60% as air voids rose from 10% to 30%, aggregate type did not change permeability, and permeability at 10% voids with small aggregate was 0.705 cm/s.",
+  "link": "https://mdpi.com/2412-3811/8/2/38",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan agregatli suv o‘tkazuvchan betonning mexanik xossalari (jut tolasi bilan)",
+    "ab": "Infrastructures (2023) ochiq maqolasi: 10–30% bo‘shliqli 45 ta suv o‘tkazuvchan beton namunasi tabiiy va qayta ishlangan shag‘al bilan, sement og‘irligining 3% miqdoridagi jut tolasi bilan va tolasiz tayyorlangan. Bo‘shliq 10% dan 30% gacha oshganda siqilish mustahkamligi 40–60% pasaygan, agregat turi o‘tkazuvchanlikka ta’sir qilmagan, 10% bo‘shliqda mayda agregat bilan o‘tkazuvchanlik 0,705 sm/s. O‘zbekiston uchun foydasi: yomg‘ir suvini chiqarib yuboruvchi trotuar, turargoh va yengil yuklangan yo‘llarda qurilish chiqindisidan foydalanish imkonini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850200009,
+  "updatedAt": 1765850200009
+ },
+ {
+  "id": "a20261216-10",
+  "ident": "YR-20261216-10",
+  "title": "Improvement of permeable asphalt pavement by adding crumb rubber waste",
+  "authors": [
+   "Safa A. Hussein",
+   "Zainab Al-Khafaji",
+   "Thair J. M. Alfatlawi",
+   "Abdul-Kareem N. Abbood"
+  ],
+  "org": "Universiti Kebangsaan Malaysia (Malayziya), Bobil universiteti (Iroq)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "suv o‘tkazuvchan asfalt",
+   "rezina kukuni",
+   "drenaj",
+   "permeable asphalt",
+   "crumb rubber",
+   "Cantabro",
+   "Open Engineering"
+  ],
+  "abs": "Open-access article, Open Engineering 12(1), 1030-1037 (2022), DOI 10.1515/eng-2022-0345, CC BY 4.0. Porous asphalt mixes with 10, 15 and 20% crumb rubber were tested with drain-down, Cantabro, air-void, indirect tensile and permeability tests; optimum asphalt content was 6.3%. Crumb rubber reduces permeability, so 10-15% is recommended.",
+  "link": "https://doi.org/10.1515/eng-2022-0345",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Rezina chiqindisi qo‘shib suv o‘tkazuvchan asfaltni yaxshilash",
+    "ab": "Open Engineering (2022) ochiq maqolasi: 10, 15 va 20% rezina kukuni qo‘shilgan g‘ovak asfalt aralashmalari oqib ketish, Kantabro, bo‘shliq, bilvosita cho‘zilish va o‘tkazuvchanlik sinovlaridan o‘tkazilgan; optimal bitum miqdori 6,3%. Rezina o‘tkazuvchanlikni kamaytiradi, shuning uchun 10–15% tavsiya etilgan. O‘zbekiston uchun foydasi: eski shinalarni utilizatsiya qilish va yomg‘ir suvini chiqaruvchi, shovqinni kamaytiruvchi qoplamalar loyihalashda ma’lumot beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850200010,
+  "updatedAt": 1765850200010
+ },
+ {
+  "id": "a20261216-11",
+  "ident": "YR-20261216-11",
+  "title": "Evaluation of Fatigue Behavior of Asphalt Layers Containing Nanosilica Modified Tack Coat",
+  "authors": [
+   "Behrang Rohani",
+   "Mahdi Akbari",
+   "Sayyed Ali Hosseini"
+  ],
+  "org": "Advances in Materials Science and Engineering (xalqaro)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nanokremnezem",
+   "yopishtiruvchi qatlam",
+   "charchoq",
+   "tack coat",
+   "nanosilica",
+   "fatigue",
+   "four-point bending"
+  ],
+  "abs": "Article in Advances in Materials Science and Engineering (2022), indexed in DOAJ (open-access journal). Four-point bending fatigue tests at 20 C and 10 Hz on asphalt beams with a nanosilica-modified tack coat showed fatigue life gains of 18%, 15% and 57% at strains of 400, 550 and 700 microstrain compared with ordinary tack coat; cumulative dissipated energy rose by 37%, 42% and 60%.",
+  "link": "https://doaj.org/article/324e94778c3c49fc8600a041da963461",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nanokremnezem bilan modifikatsiyalangan yopishtiruvchi qatlamli asfalt qatlamlarining charchoq xulq-atvori",
+    "ab": "Advances in Materials Science and Engineering (2022) maqolasi: 20 °C va 10 Hz da to‘rt nuqtali egilish sinovlarida nanokremnezem qo‘shilgan yopishtiruvchi qatlam (tack coat) oddiy qatlamga nisbatan charchoq umrini 400, 550 va 700 mikrodeformatsiyada mos ravishda 18%, 15% va 57% oshirgan; to‘plangan sarflangan energiya 37%, 42% va 60% ga ko‘paygan. O‘zbekiston uchun foydasi: asfalt qatlamlari orasidagi bog‘lanishni yaxshilab, og‘ir yuk ostida yoriqlar va qatlam siljishini kamaytirish yo‘lini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850200011,
+  "updatedAt": 1765850200011
+ },
+ {
+  "id": "a20261216-12",
+  "ident": "YR-20261216-12",
+  "title": "Viscoelastic and Fatigue Performance of Modified Bitumen Using Polymer and Bio-Based Additives: A Comparative Study",
+  "authors": [
+   "Ali Almusawi",
+   "Shvan Tahir Nasraldeen",
+   "Mustafa Albdairi",
+   "Hussein H. Norri"
+  ],
+  "org": "Çankaya universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "modifikatsiyalangan bitum",
+   "SBS",
+   "bio-qo‘shimcha",
+   "charchoq",
+   "modified bitumen",
+   "bone powder",
+   "waste cooking oil",
+   "Buildings"
+  ],
+  "abs": "Article in Buildings (MDPI) 15(3), 306 (2025), DOI 10.3390/buildings15030306. 40/50 penetration bitumen was modified with SBS (4-5%), animal bone powder (4-6%) and waste cooking oil (3-5%) and tested by Performance Grading, frequency sweep and Linear Amplitude Sweep. SBS gave the highest stiffness and fatigue resistance, bone powder also improved them, while waste cooking oil softened the binder and lowered fatigue resistance.",
+  "link": "https://mdpi.com/2075-5309/15/3/306",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Polimer va bio-qo‘shimchalar bilan modifikatsiyalangan bitumning qovushoq-elastik va charchoq xossalari",
+    "ab": "Buildings (2025) maqolasi: 40/50 penetratsiyali bitum SBS (4–5%), hayvon suyagi kukuni (4–6%) va ishlatilgan o‘simlik moyi (3–5%) bilan modifikatsiyalanib, PG, chastota va LAS sinovlaridan o‘tkazilgan. SBS eng yuqori bikrlik va charchoq chidamliligini bergan, suyak kukuni ham yaxshilagan, ishlatilgan moy esa bog‘lovchini yumshatib charchoq chidamliligini pasaytirgan. O‘zbekiston uchun foydasi: 40/50 markali bitum keng qo‘llanadigan sharoitda arzon bio-qo‘shimchalar va SBS ni solishtirib tanlashga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850200012,
+  "updatedAt": 1765850200012
+ },
+ {
+  "id": "a20261216-13",
+  "ident": "YR-20261216-13",
+  "title": "Designing and Building an Intelligent Pavement Management System for Urban Road Networks",
+  "authors": [
+   "Maryam Moradi",
+   "Gabriel J. Assaf"
+  ],
+  "org": "ETS Monreal (Kanada)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoplamani boshqarish tizimi",
+   "LiDAR",
+   "shahar yo‘llari",
+   "pavement management",
+   "3D point cloud",
+   "crack detection",
+   "Sustainability"
+  ],
+  "abs": "Open-access article, Sustainability 15(2), 1157 (2023), DOI 10.3390/su15021157, CC BY. The paper builds a pointwise-labelled urban outdoor point-cloud dataset of pavements, links 3D LiDAR crack positions with RGB image attributes and proposes a 3D pavement management system aligned with city stakeholder preferences. The fetched copy had no abstract text, so this summary follows the introduction.",
+  "link": "https://mdpi.com/2071-1050/15/2/1157",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shahar yo‘l tarmoqlari uchun intellektual qoplamani boshqarish tizimini loyihalash",
+    "ab": "Sustainability (2023) ochiq maqolasi: shahar qoplamalarining nuqtama-nuqta belgilangan 3D LiDAR ma’lumotlar to‘plami yaratilib, yoriq joylashuvi RGB tasvir atributlari bilan bog‘langan va manfaatdor tomonlar ustuvorliklarini hisobga oluvchi 3D qoplama boshqaruv tizimi taklif etilgan. Muhim: nashr sahifasida annotatsiya matni ko‘rinmadi, shuning uchun xulosa kirish qismiga asoslangan. O‘zbekiston uchun foydasi: shahar ko‘chalarini LiDAR va kamera bilan ro‘yxatga olish va ta’mir navbatini ma’lumotlar asosida belgilashda namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850200013,
+  "updatedAt": 1765850200013
  }
 ]
