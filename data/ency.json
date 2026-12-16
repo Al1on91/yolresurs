@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-16",
  "items": [
   {
    "id": "asphalt-rubber",
@@ -743,6 +743,236 @@
     "ko‘priklar"
    ],
    "updated": "2026-12-02"
+  },
+  {
+   "id": "kict-korea",
+   "title": "KICT — Koreya qurilish texnologiyalari instituti",
+   "cat": "org",
+   "ctry": "kr",
+   "lead": "KICT (Korea Institute of Civil Engineering and Building Technology) — Janubiy Koreyaning qurilish sohasidagi yagona davlat ilmiy-tadqiqot instituti bo‘lib, yo‘llar, ko‘priklar, suv xo‘jaligi va qurilish siyosati bo‘yicha tadqiqotlar olib boradi.",
+   "body": [
+    "KICT 1983-yil iyunda tashkil topgan. Uning ildizlari 1948-yilda tuzilgan Fuqarolik ishlari laboratoriyasiga (CWL) borib taqaladi; 1983-yilda u Koreya qurilish laboratoriyasi bilan birlashtirilgan. Institut ilgari «Korea Institute of Construction Technology» nomi bilan ham tanilgan.",
+    "Institut Gyeonggi viloyatining Goyang shahrida (Ilsan) joylashgan va Fan va texnologiyalar milliy tadqiqot kengashi (NST) tizimiga kiradi. AQSh armiyasi muhandislar korpusi uni Koreya hukumati moliyalashtiradigan yagona qurilish texnologiyalari instituti deb ta’riflaydi.",
+    "Yo‘l sohasida KICT avtomagistral va transport tadqiqot instituti orqali ishlaydi. 2000-yillar o‘rtasida u Qurilish va transport vazirligi bilan hamkorlikda HMS — avtomagistrallarni boshqarish tizimini yaratgan; uning tarkibida qoplamalarni boshqarish, ko‘priklarni boshqarish va transport oqimini kuzatish quyi tizimlari bor edi. Shu davrda yo‘l xavfsizligini tahlil qilish tizimi (RoSAS), haydash simulyatori va yo‘l xavfsizligini o‘rganuvchi maxsus avtomobil ham ishlatilgan.",
+    "Institutda daryo eksperiment markazi va yong‘in xavfsizligi tadqiqot markazi ham faoliyat yuritadi. KICT xalqaro hamkorlikka faol: 2021-yil 27-avgustda u AQSh armiyasi muhandislar korpusi bilan qurilish texnologiyalari, standartlar va infratuzilmani boshqarish bo‘yicha hamkorlik kelishuvini imzolagan, Kuvaytga esa yo‘l va ko‘prik qurilishi texnologiyalari paketini eksport qilgan."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "1983-yil iyun"
+    ],
+    [
+     "Ildizi",
+     "CWL laboratoriyasi, 1948"
+    ],
+    [
+     "Joylashuvi",
+     "Goyang (Gyeonggi), Koreya"
+    ],
+    [
+     "Tizimi",
+     "NST — milliy tadqiqot kengashi"
+    ],
+    [
+     "Sayt",
+     "kict.re.kr"
+    ]
+   ],
+   "src": [
+    {
+     "t": "ROR — Korea Institute of Civil Engineering and Building Technology",
+     "u": "https://api.ror.org/v2/organizations/https://ror.org/035enhp47"
+    },
+    {
+     "t": "U.S. Army — USACE va KICT hamkorlik kelishuvi (2021)",
+     "u": "https://www.army.mil/article/249888/u_s_army_corps_of_engineers_and_korea_institute_of_civil_engineering_and_building_technology_kict_sign_implementing_arrangement_to_further_develop_technical_cooperation"
+    },
+    {
+     "t": "FORUM8 — User Introduction: KICT",
+     "u": "https://forum8.co.jp/user/user58-e.htm"
+    },
+    {
+     "t": "The Korea Post — KICT haqida maqola",
+     "u": "https://www.koreapost.com/news/articleView.html?idxno=1327"
+    }
+   ],
+   "tags": [
+    "KICT",
+    "Koreya",
+    "ilmiy institut",
+    "ko‘priklar",
+    "yo‘l tadqiqotlari"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "lta-singapur",
+   "title": "LTA — Singapur Quruqlik transporti boshqarmasi",
+   "cat": "org",
+   "ctry": "sg",
+   "lead": "LTA (Land Transport Authority) — Singapur Transport vazirligi tarkibidagi davlat organi (statutory board) bo‘lib, mamlakatdagi barcha jamoat va xususiy transport infratuzilmasi hamda siyosatini rejalashtiradi, quradi va boshqaradi.",
+   "body": [
+    "LTA 1995-yil 1-sentabrda to‘rt davlat tuzilmasi birlashtirilib tashkil etilgan: Transport vositalari reyestri, Metropoliten korporatsiyasi (MRTC), Jamoat ishlari departamentining yo‘llar va transport bo‘limi hamda Aloqa vazirligining quruqlik transporti bo‘limi. Uning huquqiy asosi — 1995-yilgi «Singapur Quruqlik transporti boshqarmasi to‘g‘risida»gi qonun.",
+    "Boshqarma vazifalariga yo‘llarni rivojlantirish, metro tarmog‘i, to‘xtash joylari, transport vositalarini ro‘yxatga olish va litsenziyalash kiradi. U transport vositalarining shovqin va chiqindi gazlari bo‘yicha standartlarini belgilaydi hamda qurilish nazoratini ham amalga oshiradi.",
+    "Singapurning yo‘l tarmog‘i uzoq muddatli rejalashtirishga tayangan: 1971-yilgi davlat va shahar rejalashtirish loyihasi birinchi kontseptual rejani yaratib, unda tezyurar yo‘llar va metro ko‘zda tutilgan. 1996-yil 2-yanvarda e’lon qilingan quruqlik transporti «Oq kitobi» elektron yo‘l narxlash (ERP) tizimini ham o‘z ichiga olgan.",
+    "Jamoat transportida LTA 2012-yilda avtobus xizmatlarini yaxshilash dasturini, 2016-yil 1-sentabrdan esa avtobuslarni shartnoma asosida boshqarish modelini joriy etgan. 2010-yildan metro va avtobusda masofaga qarab to‘lov tizimi amal qiladi; boshqarma temir yo‘l tarmog‘ini 2030-yilgacha ikki baravar kengaytirishni maqsad qilgan."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "1995-yil 1-sentabr"
+    ],
+    [
+     "Qonun",
+     "LTA of Singapore Act 1995"
+    ],
+    [
+     "Vazirlik",
+     "Transport vazirligi (Singapur)"
+    ],
+    [
+     "Birlashtirilgan tuzilmalar",
+     "4 ta"
+    ],
+    [
+     "Avtobus shartnoma modeli",
+     "2016-yil 1-sentabr"
+    ]
+   ],
+   "src": [
+    {
+     "t": "LTA — The LTA Story",
+     "u": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_organisation/the_lta_story.html"
+    },
+    {
+     "t": "Singapore Statutes Online — Land Transport Authority of Singapore Act 1995",
+     "u": "https://sso.agc.gov.sg/Act/LTASA1995"
+    },
+    {
+     "t": "NLB Infopedia — Land Transport Authority",
+     "u": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_862_2005-01-22.html"
+    },
+    {
+     "t": "Wikipedia — Land Transport Authority",
+     "u": "https://en.wikipedia.org/wiki/Land_Transport_Authority"
+    }
+   ],
+   "tags": [
+    "LTA",
+    "Singapur",
+    "transport boshqaruvi",
+    "ERP",
+    "jamoat transporti"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "cedr",
+   "title": "CEDR — Yevropa yo‘l direktorlari konferensiyasi",
+   "cat": "org",
+   "ctry": "eu",
+   "lead": "CEDR (Conference of European Directors of Roads) — Yevropa davlatlarining milliy yo‘l boshqarmalarini birlashtiruvchi tashkilot bo‘lib, yo‘llarni boshqarishda ilg‘or tajriba almashish va qo‘shma tadqiqotlarni tashkil qiladi.",
+   "body": [
+    "CEDR ning salafi — G‘arbiy Yevropa yo‘l direktorlari (WERD) guruhi bo‘lib, uning birinchi yig‘ilishi 1988-yilda Italiyada o‘tgan va o‘sha paytdagi Yevropa iqtisodiy hamjamiyati a’zolarini birlashtirgan. 2003-yilda tashkilot qayta nomlanib, Parijda doimiy kotibiyatga ega CEDR ga aylantirilgan.",
+    "Tashkilotni Boshqaruv kengashi (Governing Board) va Ijroiya kengashi (Executive Board) boshqaradi, kotibiyatga Bosh kotib rahbarlik qiladi. CEDR ning missiyasi — yo‘llarni boshqarishda yuqori sifatni rag‘batlantirish; strategik maqsadlari orasida resurslardan samarali foydalanish, xavfsizroq va kam uglerodli yo‘llar bor.",
+    "CEDR da to‘qqizta ishchi guruh bor: Yevropa yo‘l tarmog‘i ko‘rsatkichlari, yuk koridorlarini boshqarish, barqarorlik, xavfsiz tizimlar, ta’minot zanjiri, infratuzilmani hamkorlikda boshqarish, raqamli yo‘l boshqaruvi, innovatsiya va tadqiqot, Yevropa Ittifoqi qonunchiligi va moliyalashtirish.",
+    "2008-yildan CEDR transmilliy tadqiqot dasturi (TRP) har yili e’lon qilinadigan qo‘shma tanlovlar orqali ishlaydi; u Yevropa Komissiyasi ko‘magidagi ERA-NET ROAD loyihasi sifatida boshlangan va a’zolar ixtiyoriy moliyalashtiradi. Transport tadqiqotlari arenasi (TRA) konferensiyasi ham WERD ning yo‘l tadqiqotlari konferensiyasi g‘oyasidan o‘sib chiqqan; CEDR TRA savdo belgisiga egalik qiladi."
+   ],
+   "facts": [
+    [
+     "Salafi",
+     "WERD (1988-yildan)"
+    ],
+    [
+     "CEDR nomi",
+     "2003-yildan"
+    ],
+    [
+     "Kotibiyat",
+     "Parij"
+    ],
+    [
+     "Ishchi guruhlar",
+     "9 ta"
+    ],
+    [
+     "Tadqiqot dasturi",
+     "TRP, 2008-yildan"
+    ]
+   ],
+   "src": [
+    {
+     "t": "CEDR — History",
+     "u": "https://www.cedr.eu/history"
+    },
+    {
+     "t": "CEDR — FAQ",
+     "u": "https://www.cedr.eu/faq"
+    },
+    {
+     "t": "CEDR — Origins of TRA",
+     "u": "https://cedr.eu/origins-of-tra"
+    },
+    {
+     "t": "Wikipedia — Conference of European Directors of Roads",
+     "u": "https://en.wikipedia.org/wiki/Conference_of_European_Directors_of_Roads"
+    }
+   ],
+   "tags": [
+    "CEDR",
+    "Yevropa",
+    "yo‘l boshqarmalari",
+    "tadqiqot dasturi",
+    "TRA"
+   ],
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "rosavtodor",
+   "title": "Rosavtodor — Rossiya Federal yo‘l agentligi",
+   "cat": "org",
+   "ctry": "ru",
+   "lead": "Rosavtodor (Federalnoye dorojnoye agentstvo) — Rossiya Transport vazirligi tarkibidagi federal ijroiya organi bo‘lib, federal avtomobil yo‘llarini boshqarish va yo‘l xo‘jaligidagi davlat mulkini boshqarish bo‘yicha davlat xizmatlarini ko‘rsatadi.",
+   "body": [
+    "Agentlik 2004-yil 9-martda tuzilgan va qarorgohi Moskvada joylashgan. Uning tarixiy salaflari orasida Federal yo‘l qurilishi boshqarmasi (FDSU), Rossiya federal avtomagistrallar departamenti va Federal yo‘l xizmati nomlari tilga olinadi.",
+    "Rosavtodor federal yo‘llarni bevosita va o‘ziga bo‘ysunuvchi federal davlat muassasalari orqali boshqaradi, federal dasturlar bo‘yicha davlat buyurtmachisi vazifasini bajaradi. Agentlik Konstitutsiya, federal qonunlar, Prezident va Hukumat qarorlari hamda Transport vazirligi buyruqlari asosida ishlaydi.",
+    "Agentlik rahbarini Transport vaziri taklifiga binoan Rossiya Hukumati tayinlaydi va lavozimidan ozod qiladi. Vikipediya ma’lumotiga ko‘ra, agentlik boshqaruvida 50,7 ming km federal yo‘llar hamda 5,5 mingdan ortiq ko‘prik va yo‘l o‘tkazgichlar bor."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "2004-yil 9-mart"
+    ],
+    [
+     "Vazirlik",
+     "Rossiya Transport vazirligi"
+    ],
+    [
+     "Qarorgoh",
+     "Moskva"
+    ],
+    [
+     "Federal yo‘llar",
+     "~50,7 ming km (Vikipediya)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Wikipedia — Federal Road Agency",
+     "u": "https://en.wikipedia.org/wiki/Federal_Road_Agency"
+    },
+    {
+     "t": "GlobalSecurity — Rosavtodor",
+     "u": "https://www.globalsecurity.org/military/world/russia/rosavtodor.htm"
+    }
+   ],
+   "tags": [
+    "Rosavtodor",
+    "Rossiya",
+    "federal yo‘llar",
+    "yo‘l boshqarmasi"
+   ],
+   "updated": "2026-12-16"
   }
  ]
 }
