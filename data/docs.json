@@ -69505,5 +69505,208 @@
   "fileSize": 0,
   "createdAt": 1797329330518,
   "updatedAt": 1797329330518
+ },
+ {
+  "id": "a20261216-01",
+  "ident": "YR-20261216-01",
+  "title": "Chemo-mechanics of epoxy-asphalt",
+  "authors": [
+   "P. Apostolidis"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "epoksi-asfalt",
+   "bitum",
+   "uzoq xizmat qiladigan qoplama",
+   "epoxy asphalt",
+   "chemo-mechanics",
+   "PhD",
+   "TU Delft"
+  ],
+  "abs": "PhD thesis (TU Delft, 2022). Epoxy-modified asphalt is a promising long-life binder, but epoxy resins tend to phase-separate in bitumen and make the binder brittle. The thesis studies the chemical and physical processes governing miscibility, models and measures curing and rheology, and tests oxidation resistance and mechanical durability of an asphalt concrete mix made with epoxy-asphalt. Abstract is free on the repository page; a PDF is listed for download.",
+  "link": "https://repository.tudelft.nl/record/uuid:ec7eedb6-97a1-43a0-b7d9-46e78d0cd046",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Epoksi-asfaltning kimyoviy-mexanik xossalari",
+    "ab": "TU Delft (2022) PhD dissertatsiyasi epoksi bilan modifikatsiyalangan asfalt bog‘lovchisini o‘rganadi: epoksi smolasi bitumda ajralib ketishi va bog‘lovchini mo‘rt qilib qo‘yishi mumkin, shuning uchun ishda aralashuvchanlikni belgilovchi kimyoviy va fizik jarayonlar, qotish kinetikasi va reologiya modellashtirilgan hamda o‘lchangan. Shuningdek oksidlanishga chidamlilik va epoksi-asfaltbetonning mexanik chidamliligi sinalgan. O‘zbekiston uchun foydasi: issiq iqlimda va og‘ir yuk ostida o‘ta chidamli (ko‘prik qoplamasi, og‘ir yuklangan yo‘l) qoplamalar uchun bog‘lovchi tanlashda amaliy asos bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850000001,
+  "updatedAt": 1765850000001
+ },
+ {
+  "id": "a20261216-02",
+  "ident": "YR-20261216-02",
+  "title": "Mitigate Buckling and Patch Blowups in Composite Pavement, Phase I: Evaluation of Current Practices and Identification of Feasible Solutions [Project Capsule]",
+  "authors": [
+   "Qiming Chen"
+  ],
+  "org": "Louisiana Transportation Research Center (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "kompozit qoplama",
+   "betonning bo‘rtishi",
+   "ta’mirlash",
+   "composite pavement",
+   "buckling",
+   "blowup",
+   "patching",
+   "LTRC"
+  ],
+  "abs": "Louisiana Transportation Research Center project capsule 26-1P (Oct 2026). Describes blowups and buckling of PCC slabs at joints and cracks, which persist after asphalt overlays on composite pavements. Notes that water infiltration causes PCC deterioration and loss of subgrade support, and that timely permanent patching can extend service life before major rehabilitation. The capsule gives background and project framing, no numerical results. Free PDF on ROSA P.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94718",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kompozit qoplamada bo‘rtish va yamoqlar uchishining oldini olish, I bosqich",
+    "ab": "Louisiana transport tadqiqot markazining 26-1P loyiha qisqacha bayoni: sement-beton plitalarning choklar va yoriqlar yonida yuqoriga bo‘rtishi (blowup) va asfalt qatlami yotqizilgan kompozit qoplamalarda ham saqlanib qolishi tavsiflanadi. Suv singishi beton buzilishi va tagqatlam tayanchi yo‘qolishiga olib kelishi, o‘z vaqtida doimiy yamoq qilish esa kapital ta’mirgacha xizmat muddatini uzaytirishi aytilgan. Raqamli natijalar keltirilmagan. O‘zbekistonda yozgi issiqda beton plitalarning bo‘rtishi uchun bu tadqiqot yo‘nalishi dolzarb: harorat deformatsiyalari va chok ta’mirini rejalashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850000002,
+  "updatedAt": 1765850000002
+ },
+ {
+  "id": "a20261216-03",
+  "ident": "YR-20261216-03",
+  "title": "Improving Compatibility of Truck Platooning With Existing Infrastructure via Development of Dynamic Operational Rules on Highway Networks [Brief]",
+  "authors": [
+   "Yu (Fred) Song",
+   "Raul Freyre",
+   "Zaw Than Soe"
+  ],
+  "org": "North Dakota State University / CTIPS UTC (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yuk avtomobillari kolonnasi",
+   "ikki polosali yo‘l",
+   "platooning",
+   "truck platoon",
+   "two-lane highway",
+   "dynamic rules",
+   "CTIPS"
+  ],
+  "abs": "Research brief from the CTIPS Region 8 University Transportation Center (Jan 2026). Long automated truck platoons on two-lane undivided highways form moving bottlenecks, restrict passing and raise collision risk for human-driven vehicles. Static regulations do not address these mixed-autonomy conflicts; the work proposes dynamic platoon sizing and cooperative gap-opening control. No numerical results in the abstract. Free PDF on ROSA P.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94732",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuk avtomobillari kolonnasini mavjud yo‘l infratuzilmasiga moslashtirish: dinamik qoidalar",
+    "ab": "CTIPS UTC (2026) qisqacha hisoboti: ikki polosali bo‘linmagan yo‘llarda avtomatlashtirilgan yuk mashinalari uzun kolonnasi harakatlanuvchi to‘siq hosil qiladi, quvib o‘tishni cheklaydi va oddiy haydovchilar uchun to‘qnashuv xavfini oshiradi. Statik qoidalar yetarli emas, shuning uchun kolonna uzunligini dinamik belgilash va hamkorlikdagi masofa ochish boshqaruvi taklif etilgan. O‘zbekistonda yuk tashish ko‘p bo‘lgan ikki polosali yo‘llar uchun kelajakdagi avtomatlashgan transportga tayyorlanishda g‘oya sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850000003,
+  "updatedAt": 1765850000003
+ },
+ {
+  "id": "a20261216-04",
+  "ident": "YR-20261216-04",
+  "title": "Development of Diagnostic Analytics Tool for Causal Effect Analysis From 511 Database [Summary]",
+  "authors": [
+   "Yaobin Chen",
+   "Stanley Yung-Ping Chien",
+   "Tianyi Li",
+   "Chengcheng Tao"
+  ],
+  "org": "Purdue University / JTRP (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "511 ma’lumotlar bazasi",
+   "tahliliy vosita",
+   "intellektual transport tizimlari",
+   "traffic data",
+   "511",
+   "diagnostic analytics",
+   "INDOT",
+   "JTRP"
+  ],
+  "abs": "Purdue JTRP summary (Nov 2026, SPR-5022, with INDOT and FHWA). The project extends a multisource 511 traveler-information platform with diagnostic analytics linking traffic, weather, roadway and social-event data. Two Indiana demonstrations: population-level correlation analysis and event-level attribution against historical baselines. The outputs are statistical associations, not definitive causal evidence. Free PDF on ROSA P.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94715",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "511 ma’lumotlar bazasi asosida sabab-oqibat tahlili uchun diagnostik vosita",
+    "ab": "Purdue universiteti JTRP (2026) xulosasi: 511 yo‘l axborot platformasi transport, ob-havo, yo‘l va ommaviy tadbirlar ma’lumotlarini bog‘lab, diagnostik tahlil vositasi bilan kengaytirilgan. Indiana ma’lumotlarida ikki ilova sinalgan: umumiy korrelyatsiya tahlili va tadbirlar ta’sirini tarixiy ko‘rsatkichlarga solishtirish. Natijalar statistik bog‘liqlik bo‘lib, qat’iy sabab isboti emas. O‘zbekiston uchun foydasi: yo‘l harakati va ob-havo ma’lumotlarini yagona platformada tahlil qilib, yo‘l boshqaruvi markazlarini rejalashtirishda namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850000004,
+  "updatedAt": 1765850000004
+ },
+ {
+  "id": "a20261216-05",
+  "ident": "YR-20261216-05",
+  "title": "A Surface Quality Inspection Method for Newly Constructed Bridge Piers Based on 3D Gaussian Splatting Reconstruction Projection and a Subpixel Segmentation Network",
+  "authors": [
+   "Weibiao Wen",
+   "Guangya Cai",
+   "Wei Zhao",
+   "Haiyong Wu",
+   "Hao Feng",
+   "Shang Jiang"
+  ],
+  "org": "Nantong universiteti, Southeast universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik tayanchlari",
+   "yoriqlarni aniqlash",
+   "dron",
+   "sun’iy intellekt",
+   "bridge pier",
+   "crack detection",
+   "3D Gaussian splatting",
+   "Swin-UNet"
+  ],
+  "abs": "Open-access article in Buildings (MDPI), vol. 16, issue 23, art. 4790, 2026, DOI 10.3390/buildings16234790. A framework combining 3D Gaussian splatting reconstruction, orthographic panoramas and an enhanced Swin-UNet with subpixel convolution segments cracks and voids on new bridge piers and computes crack length, maximum width and void area. In a field test, pier reconstruction took under 30 minutes and mIoU reached 85.95%, with measurements agreeing with manual checks.",
+  "link": "https://www.mdpi.com/2075-5309/16/23/4790",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yangi qurilgan ko‘prik tayanchlari sirt sifatini 3D Gaussian splatting va segmentatsiya tarmog‘i asosida nazorat qilish",
+    "ab": "Buildings (MDPI, 2026) ochiq maqolasi: dron suratlaridan 3D qayta tiklash, ortografik panorama va takomillashtirilgan Swin-UNet tarmog‘i yordamida yangi ko‘prik tayanchlaridagi yoriq va bo‘shliqlar ajratiladi, ularning uzunligi, eng katta kengligi va maydoni hisoblanadi. Dala sinovida tayanchni qayta tiklash 30 daqiqadan kam vaqt oldi, mIoU 85,95% ga yetdi, o‘lchamlar qo‘lda o‘lchovga mos keldi. O‘zbekiston uchun foydasi: ko‘priklarni qabul qilish va ekspluatatsiya nazoratini dron va sun’iy intellekt bilan tezlashtirish, inspektor mehnatini kamaytirish imkonini beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850000005,
+  "updatedAt": 1765850000005
  }
 ]
