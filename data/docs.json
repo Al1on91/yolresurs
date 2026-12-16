@@ -69708,5 +69708,88 @@
   "fileSize": 0,
   "createdAt": 1765850000005,
   "updatedAt": 1765850000005
+ },
+ {
+  "id": "a20261216-06",
+  "ident": "YR-20261216-06",
+  "title": "Nanotechnology Applications towards Sustainable Road Surface Maintenance and Effective Asset Protection, Generating Rapid Employment Opportunities in a Post COVID-19 Era",
+  "authors": [
+   "Gerrit J. Jordaan",
+   "Wynand J. vdM. Steyn"
+  ],
+  "org": "Pretoriya universiteti (Janubiy Afrika)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nanotexnologiya",
+   "yo‘l ta’miri",
+   "nano-silan",
+   "emulsiya",
+   "nanotechnology",
+   "road maintenance",
+   "nano-silane",
+   "gravel roads"
+  ],
+  "abs": "Open-access article in Applied Sciences 12(5), 2628 (2022), DOI 10.3390/app12052628. Argues that nano-silane and nano-polymer clear-seals, nano-modified emulsion pothole kits and slurry seals can restore water resistance of worn road surfaces and be applied at ambient temperature. Reported field/lab results include roughly tenfold lower water penetration on a crushed-stone base and about 97% less water ingress on a cracked surface, with skid resistance essentially unchanged.",
+  "link": "https://www.mdpi.com/2076-3417/12/5/2628",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror yo‘l qoplamasi ta’mirlashda nanotexnologiyalar",
+    "ab": "Applied Sciences (2022) ochiq maqolasi: nano-silan va nano-polimer asosidagi himoya qatlamlari, nano-modifikatsiyalangan emulsiyali chuqurcha ta’mirlash to‘plamlari va shlam qatlamlar eskirgan yo‘l sirtining suv o‘tkazmasligini tiklashi va ularni oddiy haroratda qo‘llash mumkinligi ko‘rsatilgan. Natijalar: maydalangan tosh asosida suv kirishi taxminan 10 barobar, yoriqli sirtda taxminan 97% kamaygan, sirpanishga qarshilik deyarli o‘zgarmagan. O‘zbekiston uchun foydasi: shag‘al va tuproq yo‘llarni hamda yoriqli qoplamalarni arzon, issiq asfaltsiz ta’mirlash imkonini beradi, byudjet cheklangan hududlarda qo‘l keladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850100006,
+  "updatedAt": 1765850100006
+ },
+ {
+  "id": "a20261216-07",
+  "ident": "YR-20261216-07",
+  "title": "Investigation of the fractionalized polyethylene terephthalate (PET) on the properties of stone mastic asphalt (SMA) mixture as aggregate replacement",
+  "authors": [
+   "Mohamed Meftah Ben Zair",
+   "Fauzan Mohd Jakarni",
+   "Ratnasamy Muniandy",
+   "Salihudin Hassim",
+   "Anwaar Hazoor Ansari",
+   "Zafreen Elahi"
+  ],
+  "org": "Putra Malaysia universiteti (Malayziya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "PET plastik",
+   "shag‘al-mastikali asfalt",
+   "chiqindi plastik",
+   "SMA",
+   "polyethylene terephthalate",
+   "recycled plastic",
+   "fatigue"
+  ],
+  "abs": "Case Studies in Construction Materials, vol. 21, e03508 (Dec 2024), indexed in DOAJ. Waste PET was used as fine aggregate and filler at 0-30% by aggregate volume in SMA-20. At 10% resilient modulus rose 20-22%, tensile strength ratio stayed above the 80% requirement (85.9% and 83.9%), permanent strain fell to about 0.8-0.9% and fatigue life roughly doubled compared with the control (e.g. 23,231 vs 8,581 cycles).",
+  "link": "https://doaj.org/article/b14b224a69594d0da43d594d46a9eb93",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chiqindi PET zarrachalarining shag‘al-mastikali asfalt (SMA) xossalariga ta’siri",
+    "ab": "Case Studies in Construction Materials (2024): SMA-20 aralashmasida maydalangan PET plastik mayda to‘ldiruvchi va filler sifatida 0–30% hajmda ishlatilgan. 10% da elastiklik moduli 20–22% oshgan, namlikka chidamlilik koeffitsienti 80% talabdan yuqori (85,9% va 83,9%), qoldiq deformatsiya taxminan 0,8–0,9% gacha kamaygan, charchoq umri nazoratdagidan deyarli 2–3 barobar ortgan. O‘zbekiston uchun foydasi: issiq iqlimda o‘yiqlanishga chidamli SMA olish va plastik chiqindilarni yo‘l qurilishida ishlatish imkonini beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1765850100007,
+  "updatedAt": 1765850100007
  }
 ]
