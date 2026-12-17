@@ -70942,5 +70942,195 @@
   "fileSize": 0,
   "createdAt": 1797481057165,
   "updatedAt": 1797481057165
+ },
+ {
+  "id": "a20261217-24",
+  "ident": "YR-20261217-24",
+  "title": "Werken in en met verontreinigde bodem — Richtlijn voor veilig, zorgvuldig en risicogestuurd werken (CROW-publicatie 400)",
+  "authors": [
+   "CROW"
+  ],
+  "org": "CROW (Niderlandiya)",
+  "cat": "guide",
+  "year": 2023,
+  "lang": "nl",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ifloslangan tuproq",
+   "xavfsizlik",
+   "xavfni baholash",
+   "yer ishlari",
+   "CROW",
+   "загрязнённый грунт",
+   "contaminated soil"
+  ],
+  "abs": "CROW publication 400 (published 6 Nov 2023, erratum September 2024; 200 pages, ISBN 978-90-6628-706-8) sets out a method for determining safety and health risks when working in or with contaminated soil, together with protective measures. Its core idea is risk-driven working, with tailoring by an expert. Full text is paid (EUR 145 excl. VAT) — the link leads to the official CROW page.",
+  "link": "https://www.crow.nl/kennisproducten/werken-in-en-met-verontreinigde-bodem/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ifloslangan tuproqda va u bilan ishlash — xavfsiz, ehtiyotkor va xavfga asoslangan ishlash bo‘yicha yo‘riqnoma (CROW 400-nashr)",
+    "ab": "CROW 400-nashri (2023-yil 6-noyabr, 2024-yil sentyabr xatolar tuzatilgan; 200 bet) ifloslangan tuproqda ishlashda xavfsizlik va sog‘liq xavflarini aniqlash usulini hamda himoya choralarini bayon etadi. Asosiy g‘oya — xavfga asoslangan yondashuv: choralar xavfning oldini oladi yoki kamaytiradi, mutaxassis esa ularni muayyan obyektga moslaydi. O‘zbekistonda yo‘l qurilishi va rekonstruksiyasida texnogen ifloslangan yer uchastkalari bilan ishlashda bunday uslub ish xavfsizligini rejalashtirish uchun foydali. To‘liq matn pullik — havola rasmiy sahifaga olib boradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797501285976,
+  "updatedAt": 1797501285976
+ },
+ {
+  "id": "a20261217-25",
+  "ident": "YR-20261217-25",
+  "title": "BIM-Leistungskatalog V15 (Januar 2024) — Autobahn GmbH des Bundes",
+  "authors": [
+   "Autobahn GmbH des Bundes",
+   "DEGES"
+  ],
+  "org": "Autobahn GmbH (Germaniya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "de",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "BIM",
+   "axborot modellashtirish",
+   "avtomagistral",
+   "vazifalar katalogi",
+   "AIA",
+   "BIM Leistungskatalog",
+   "Autobahn"
+  ],
+  "abs": "The BIM service catalogue (version 15, January 2024) defines standard task and deliverable descriptions for selected BIM use cases on German federal motorway projects. It was developed by DEGES and coordinated with HDB, BVMB, ZDB and Autobahn GmbH, and is used alongside service descriptions and the client information requirements (AIA). It is available as a free PDF from the Autobahn GmbH BIM page.",
+  "link": "https://www.autobahn.de/planen-bauen/bim",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "BIM xizmatlar katalogi, V15 (2024-yil yanvar) — Germaniya Autobahn GmbH",
+    "ab": "Katalog (15-versiya, 2024-yil yanvar) federal avtomagistral loyihalarida tanlangan BIM qo‘llanish holatlari uchun standart vazifa va natijalar tavsifini belgilaydi. U DEGES tomonidan ishlab chiqilgan, HDB, BVMB, ZDB va Autobahn GmbH bilan kelishilgan va buyurtmachining axborot talablari (AIA) bilan birga qo‘llanadi. O‘zbekiston yo‘l loyihalarida BIM bo‘yicha texnik topshiriq va shartnoma talablarini shakllantirishda tayyor namuna sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797501285977,
+  "updatedAt": 1797501285977
+ },
+ {
+  "id": "a20261217-26",
+  "ident": "YR-20261217-26",
+  "title": "Projekt ATLAS-L4 — Automatisierte Lkw auf der Autobahn (Autobahn GmbH des Bundes)",
+  "authors": [
+   "Autobahn GmbH des Bundes"
+  ],
+  "org": "Autobahn GmbH (Germaniya)",
+  "cat": "project",
+  "year": 2025,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avtonom harakat",
+   "yuk avtomobillari",
+   "L4",
+   "avtomagistral",
+   "tadqiqot loyihasi",
+   "автономные грузовики",
+   "autonomous trucks"
+  ],
+  "abs": "ATLAS-L4 was a federally funded research project on automated level-4 trucks on motorways, running from January 2022 to June 2025 with a budget of about EUR 59.1 million and twelve partners. Autobahn GmbH developed the BEA digital system for approving and managing operating areas for autonomous trucks. The page is free.",
+  "link": "https://www.autobahn.de/digitales-innovation/digitale-autobahn/autonomes-fahren",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ATLAS-L4 loyihasi — avtomagistralda avtomatlashtirilgan yuk avtomobillari",
+    "ab": "ATLAS-L4 — avtomagistrallarda 4-darajali avtomatlashtirilgan yuk mashinalari bo‘yicha federal moliyalashtirilgan tadqiqot loyihasi bo‘lib, 2022-yil yanvaridan 2025-yil iyunigacha davom etgan; byudjeti taxminan 59,1 mln yevro, 12 ta hamkor ishtirok etgan. Autobahn GmbH avtonom yuk mashinalari uchun ishlash hududlarini tasdiqlash va boshqarishning BEA raqamli tizimini ishlab chiqqan. O‘zbekiston uchun bu — yo‘l infratuzilmasini avtonom transportga tayyorlash va raqamli boshqaruv tajribasi sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797501285978,
+  "updatedAt": 1797501285978
+ },
+ {
+  "id": "a20261217-27",
+  "ident": "YR-20261217-27",
+  "title": "Applying IFC 4.3 for Rail Project (aIFC4Rail)",
+  "authors": [
+   "buildingSMART International"
+  ],
+  "org": "buildingSMART (xalqaro)",
+  "cat": "project",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "IFC 4.3",
+   "BIM",
+   "temir yo‘l infratuzilmasi",
+   "ma’lumot almashinuvi",
+   "openBIM",
+   "IFC Rail",
+   "инфраструктура"
+  ],
+  "abs": "The project follows IFC Rail Phase 2 and aims to speed up IFC 4.3 import/export in software so that appointing parties can require IFC 4.3 in railway BIM contracts. It has six work packages and three prioritised business cases: IFC model federation, stationing on alignment, and cabling for railway infrastructure. Page published 2022, modified 2023.",
+  "link": "https://www.buildingsmart.org/standards/domains/railway/applying-ifc-4-3-for-rail-project/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "IFC 4.3 ni temir yo‘l loyihalarida qo‘llash (aIFC4Rail)",
+    "ab": "Loyiha IFC Rail 2-bosqichini davom ettirib, dasturlarda IFC 4.3 import/eksportini tezlashtirishni va buyurtmachilar BIM shartnomalarida IFC 4.3 ni talab qila olishini maqsad qiladi. U oltita ish paketidan iborat; ustuvor holatlar: modellarni birlashtirish, trassa bo‘ylab piketaj va kabel infratuzilmasi. IFC 4.3 yo‘l va ko‘prik uchun ham umumiy infratuzilma sxemasi bo‘lgani uchun O‘zbekistonda infratuzilma BIM standartlarini tanlashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797501285979,
+  "updatedAt": 1797501285979
+ },
+ {
+  "id": "a20261217-28",
+  "ident": "YR-20261217-28",
+  "title": "Digital Roads 2025 — National Highways digital roads vision",
+  "authors": [
+   "National Highways"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "raqamli yo‘llar",
+   "aktivlarni boshqarish",
+   "loyihalash va qurilish",
+   "raqamli xizmatlar",
+   "digital roads",
+   "цифровые дороги"
+  ],
+  "abs": "The page sets out National Highways' Digital Roads vision for the Strategic Road Network, built around three themes: design and construction, digital operations, and digital services for customers. It lists 2025 ambitions for each theme and a 2020–2025 timeline, and links an interactive roadmap PDF. The page is free.",
+  "link": "https://nationalhighways.co.uk/our-contribution/innovation-and-technology/digital-data-and-technology/digital-roads/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Raqamli yo‘llar 2025 — National Highways raqamli yo‘llar konsepsiyasi",
+    "ab": "Sahifada Angliya strategik yo‘l tarmog‘i uchun raqamli yo‘llar konsepsiyasi uch yo‘nalishda bayon etilgan: loyihalash va qurilish, raqamli ekspluatatsiya hamda foydalanuvchilar uchun raqamli xizmatlar. Har bir yo‘nalish uchun 2025-yilgacha maqsadlar va 2020–2025 davr jadvali berilgan, interaktiv yo‘l xaritasi PDF ko‘rinishida ulangan. O‘zbekiston yo‘l tarmog‘ini raqamlashtirish dasturini tuzishda tayyor tuzilma sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797501285980,
+  "updatedAt": 1797501285980
  }
 ]
