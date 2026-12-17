@@ -70035,5 +70035,912 @@
   "fileSize": 0,
   "createdAt": 1765850200013,
   "updatedAt": 1765850200013
+ },
+ {
+  "id": "a20261217-01",
+  "ident": "YR-20261217-01",
+  "title": "Изменение № 1 ГОСТ 33136-2014 «Дороги автомобильные общего пользования. Битумы нефтяные дорожные вязкие. Метод определения глубины проникания иглы»",
+  "authors": [
+   "Межгосударственный совет по стандартизации, метрологии и сертификации (МГС)",
+   "Росстандарт",
+   "МТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "MGS / Rosstandart (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum penetratsiyasi",
+   "neft yo‘l bitumi",
+   "sinov usuli",
+   "пенетрация битума",
+   "битумы нефтяные дорожные вязкие",
+   "ГОСТ 33136"
+  ],
+  "abs": "Изменение № 1 к межгосударственному стандарту ГОСТ 33136-2014 принято протоколом МГС от 28.11.2025 № 191-П и введено в действие в России приказом Росстандарта от 24.12.2025 № 1783-ст с 01.02.2026 (изменение к действующему стандарту, разработчик на странице не указан; стандарт закреплён за МТК 418). Изменение вводит два метода определения глубины проникания иглы: базовый (А, арбитражный) и экспресс-метод (Б) для битумов с пенетрацией менее 130 (0,1 мм), уточняет оборудование, подготовку пробы (максимальная температура нагрева повышена со 160 до 165 °C) и требования к протоколу испытаний. За изменение голосовали в том числе национальные органы по стандартизации Армении, России, Таджикистана и Узбекистана.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01032026/prikaz/0/izmenenie_N_1_gost_33136-2014_dorogi_avtomobilnye_obshchego.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GOST 33136-2014 ga 1-sonli o‘zgartirish «Umumiy foydalanishdagi avtomobil yo‘llari. Qovushqoq neft yo‘l bitumlari. Igna botish chuqurligini aniqlash usuli»",
+    "ab": "O‘zgartirish MDH davlatlararo kengashining 28.11.2025 dagi 191-P bayonnomasi bilan qabul qilingan va Rossiyada 01.02.2026 dan (Rosstandart buyrug‘i 24.12.2025 № 1783-st) amalga kiritilgan. U bitum penetratsiyasini aniqlashning ikki usulini belgilaydi: asosiy (A, hakamlik) va tezkor (B) usul — penetratsiyasi 130 (0,1 mm) dan past bitumlar uchun; namunani qizdirish chegarasi 160 °C dan 165 °C ga oshirilgan, asbob-uskunalar va sinov bayonnomasiga talablar aniqlashtirilgan. O‘zbekiston standartlashtirish organi ham ushbu o‘zgartirish uchun ovoz bergan, shuning uchun u O‘zbekistonda qo‘llanadigan GOST 33136 ga bevosita taalluqli. Bu O‘zbekiston yo‘l laboratoriyalarida bitum sifatini tezroq va bir xil usulda nazorat qilish imkonini beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057143,
+  "updatedAt": 1797481057143
+ },
+ {
+  "id": "a20261217-02",
+  "ident": "YR-20261217-02",
+  "title": "Изменение № 1 ГОСТ 32817-2014 «Дороги автомобильные общего пользования. Щебень шлаковый. Определение дробимости»",
+  "authors": [
+   "Росстандарт",
+   "Межгосударственный совет по стандартизации, метрологии и сертификации (МГС)",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "MGS / Rosstandart (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shlak cheben",
+   "maydalanuvchanlik",
+   "yo‘l materiallari",
+   "щебень шлаковый",
+   "дробимость",
+   "ГОСТ 32817"
+  ],
+  "abs": "Изменение № 1 к межгосударственному стандарту ГОСТ 32817-2014 о методе определения дробимости шлакового щебня для автомобильных дорог общего пользования принято протоколом МГС от 31.01.2025 № 181-П и введено в действие в России приказом Росстандарта от 18.03.2025 № 167-ст с 01.05.2025. Документ закреплён за ТК 418 «Дорожное хозяйство»; разработчик изменения в приказе не указан. По ссылке — официальный текст приказа о введении изменения; сам текст изменения на странице не приводится.",
+  "link": "https://pravo.ppt.ru/prikaz/rosstandart/n-167-st-311594",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GOST 32817-2014 ga 1-sonli o‘zgartirish «Umumiy foydalanishdagi avtomobil yo‘llari. Shlak chebeni. Maydalanuvchanlikni aniqlash»",
+    "ab": "Hujjat yo‘l qurilishida ishlatiladigan shlak chebenining maydalanuvchanligini (mustahkamligini) aniqlash usuliga oid davlatlararo GOST 32817-2014 ga kiritilgan 1-sonli o‘zgartirishdir. U MDH davlatlararo kengashining 31.01.2025 dagi 181-P bayonnomasi bilan qabul qilingan va Rossiyada Rosstandartning 18.03.2025 dagi 167-st buyrug‘i bilan 01.05.2025 dan kuchga kirgan. Havola o‘zgartirishni joriy etish to‘g‘risidagi rasmiy buyruq matniga olib boradi, o‘zgartirish matnining o‘zi sahifada keltirilmagan. Metallurgiya shlaklaridan yo‘l qurilishida foydalanish O‘zbekiston uchun ham dolzarb bo‘lgani sababli, bu davlatlararo standartning yangilanishini kuzatib borish muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057144,
+  "updatedAt": 1797481057144
+ },
+ {
+  "id": "a20261217-03",
+  "ident": "YR-20261217-03",
+  "title": "ПНСТ 1003-2025 «Дороги автомобильные общего пользования. Материалы золошлаковые. Классификация»",
+  "authors": [
+   "ООО «Сибирская генерирующая компания»",
+   "Ассоциация «Р.О.С.АСФАЛЬТ»",
+   "ФГБОУ ВО «СибАДИ»",
+   "АНО «НИИ ТСК»",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / R.O.S.ASFALT / SibADI (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "kul-shlak materiallari",
+   "sanoat chiqindilari",
+   "yer to‘shamasi",
+   "золошлаковые материалы",
+   "классификация",
+   "ПНСТ 1003-2025",
+   "ash-slag materials"
+  ],
+  "abs": "Предварительный национальный стандарт ПНСТ 1003-2025 утверждён приказом Росстандарта от 21.05.2025 № 11-пнст, действует с 01.07.2025 до 01.07.2028; введён впервые, разработчики — ООО «Сибирская генерирующая компания», Ассоциация «Р.О.С.АСФАЛЬТ», СибАДИ и АНО «НИИ ТСК». Стандарт классифицирует золошлаковые материалы ТЭС по способу получения (неподготовленные, подготовленные, переработанные с химической или термической активацией) и по области применения в дорожном строительстве: земляное полотно, укреплённые грунты и смеси, компоненты минерального порошка, вяжущих и бетонов. Запрещается применение ЗШМ для засыпки труб и на подходах к мостам.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_02082025/klassifikaciya/0/pnst_1003-2025_predvaritelnyy_natsionalnyy_standart.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PNST 1003-2025 «Umumiy foydalanishdagi avtomobil yo‘llari. Kul-shlak materiallari. Tasnif»",
+    "ab": "Dastlabki milliy standart Rosstandartning 21.05.2025 dagi 11-pnst buyrug‘i bilan tasdiqlangan va 01.07.2025 dan 01.07.2028 gacha amal qiladi. U issiqlik elektr stansiyalarining kul-shlak chiqindilarini olinish usuli (qayta ishlanmagan, tayyorlangan, kimyoviy yoki termik faollashtirilgan) va yo‘l qurilishidagi qo‘llanish sohasi bo‘yicha tasniflaydi: yer to‘shamasi, mustahkamlangan gruntlar, mineral kukun, bog‘lovchi va beton tarkibiy qismlari. Quvurlarni ko‘mish va ko‘prik yondashuvlarida bunday materiallardan foydalanish taqiqlangan. O‘zbekistonda Angren, Yangi Angren va boshqa IES kul chiqindilari ko‘p to‘planganini hisobga olsak, hujjat ulardan yo‘l qurilishida xavfsiz foydalanish uchun foydali namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057145,
+  "updatedAt": 1797481057145
+ },
+ {
+  "id": "a20261217-04",
+  "ident": "YR-20261217-04",
+  "title": "ОДМ 218.8.7.003-2025 «Методические рекомендации по оценке технических характеристик асфальтобетонных заводов для обеспечения требуемого качества асфальтобетонных смесей»",
+  "authors": [
+   "Ассоциация «Р.О.С.АСФАЛЬТ»",
+   "ФАУ «РОСДОРНИИ»",
+   "ООО «Автодор-Инжиниринг»",
+   "Росавтодор"
+  ],
+  "org": "Rosavtodor / R.O.S.ASFALT / ROSDORNII (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton zavodi",
+   "asfaltbeton qorishmasi sifati",
+   "ishlab chiqarish nazorati",
+   "асфальтобетонный завод",
+   "качество асфальтобетонных смесей",
+   "ОДМ 218.8.7.003-2025",
+   "asphalt plant"
+  ],
+  "abs": "Отраслевой дорожный методический документ издан на основании распоряжения Росавтодора от 23.09.2025 № 1652-р, рекомендован к применению с 23.09.2025, введён впервые; разработчики — Ассоциация «Р.О.С.АСФАЛЬТ» совместно с ФАУ «РОСДОРНИИ» и ООО «Автодор-Инжиниринг». Документ даёт методику оценки готовности асфальтобетонного завода выпускать смеси заданных типов и качества: производительность, стабильность качества, экологические показатели и безопасность, состояние оборудования. Приложены формы чек-листов для первичной идентификации завода и детального анализа производства; документ носит рекомендательный характер.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01112025/list_forma/0/odm_218_8_7_003-2025_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.8.7.003-2025 «Asfaltbeton qorishmalarining talab etilgan sifatini ta’minlash uchun asfaltbeton zavodlarining texnik tavsiflarini baholash bo‘yicha uslubiy tavsiyalar»",
+    "ab": "Hujjat Rosavtodorning 23.09.2025 dagi 1652-r farmoyishi asosida chiqarilgan va shu kundan qo‘llashga tavsiya etilgan; uni «R.O.S.ASFALT» assotsiatsiyasi, ROSDORNII va «Avtodor-Injiniring» ishlab chiqqan. Unda asfaltbeton zavodining kerakli turdagi va sifatdagi qorishmalarni chiqarishga tayyorligini baholash tartibi berilgan: unumdorlik, sifat barqarorligi, ekologik va xavfsizlik ko‘rsatkichlari, uskunalar holati. Zavodni dastlabki aniqlash va ishlab chiqarishni batafsil tahlil qilish uchun chek-list shakllari ilova qilingan. O‘zbekistonda pudratchilarning asfaltbeton zavodlarini tender va sifat nazorati vaqtida tekshirish uchun tayyor amaliy vosita sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057146,
+  "updatedAt": 1797481057146
+ },
+ {
+  "id": "a20261217-05",
+  "ident": "YR-20261217-05",
+  "title": "ОДМ 218.3.2.003-2024 «Элементы металлические мостовых сооружений. Рекомендации по расчету с учетом пластических деформаций»",
+  "authors": [
+   "ООО «Транспортный инжиниринг и строительство» (ООО «ТИиС»)",
+   "Росавтодор"
+  ],
+  "org": "Rosavtodor (Rossiya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "po‘lat ko‘priklar",
+   "plastik deformatsiya",
+   "hisoblash",
+   "металлические мостовые сооружения",
+   "пластические деформации",
+   "ОДМ 218.3.2.003-2024",
+   "steel bridges"
+  ],
+  "abs": "Отраслевой дорожный методический документ издан на основании распоряжения Росавтодора от 28.10.2024 № 2668-р, применяется с 28.10.2024, введён впервые; разработчик — ООО «Транспортный инжиниринг и строительство». Он содержит рекомендации по учёту ограниченных пластических деформаций в стальных элементах мостов при нормальной эксплуатации, сейсмических и аварийных воздействиях и проверке на прогрессирующее обрушение (живучесть). Приведены коэффициенты редукции эффективной ширины поясов, билинейные диаграммы работы стали, критерии допустимости учёта пластичности; область применения — любые климатические зоны и сейсмичность до 9 баллов.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_04112024/odm_otraslevoj-dorozhnyj-metodicheskij-dokument/0/odm_218_3_2_003-2024_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.3.2.003-2024 «Ko‘prik inshootlarining metall elementlari. Plastik deformatsiyalarni hisobga olgan holda hisoblash bo‘yicha tavsiyalar»",
+    "ab": "Hujjat Rosavtodorning 28.10.2024 dagi 2668-r farmoyishi asosida chiqarilgan va birinchi marta joriy etilgan; ishlab chiquvchi — «Transport injiniringi va qurilish» MChJ. U po‘lat ko‘prik elementlarida cheklangan plastik deformatsiyalarni oddiy ekspluatatsiya, seysmik va favqulodda ta’sirlar hamda progressiv qulashga tekshirishda hisobga olish usullarini beradi. Belbog‘larning samarali kengligini kamaytirish koeffitsiyentlari, po‘latning bichiziqli diagrammalari va plastiklikni hisobga olish mezonlari keltirilgan; 9 ballgacha seysmik hududlarda qo‘llanadi. O‘zbekistonning katta qismi yuqori seysmik hududda joylashgani uchun bu tavsiyalar po‘lat ko‘priklarni loyihalash va mustahkamligini baholashda juda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057147,
+  "updatedAt": 1797481057147
+ },
+ {
+  "id": "a20261217-06",
+  "ident": "YR-20261217-06",
+  "title": "ОДМ 218.3.2.004-2024 «Элементы железобетонные мостовых сооружений. Рекомендации по расчету с использованием модели \"тяжи и распорки\"»",
+  "authors": [
+   "ООО «Транспортный инжиниринг и строительство» (ООО «ТИиС»)",
+   "Росавтодор"
+  ],
+  "org": "Rosavtodor (Rossiya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "temir-beton ko‘priklar",
+   "tirgak-tortqich modeli",
+   "armaturalash",
+   "железобетонные мостовые сооружения",
+   "модель тяжей и распорок",
+   "ОДМ 218.3.2.004-2024",
+   "strut-and-tie"
+  ],
+  "abs": "Отраслевой дорожный методический документ издан на основании распоряжения Росавтодора от 25.10.2024 № 2646-р, применяется с 25.10.2024, введён впервые; разработчик — ООО «Транспортный инжиниринг и строительство». Документ рекомендует применение модели «тяжи и распорки» для оценки усилий и подбора или проверки армирования железобетонных элементов мостов в зонах нарушения гипотезы плоских сечений (D-областях). Рассмотрены разграничение D- и B-областей, типы узлов, анкеровка тяжей, контроль трещин и примеры расчёта преднапряжённых балок, подферменников и ростверков.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_04112024/odm_otraslevoj-dorozhnyj-metodicheskij-dokument/0/odm_218_3_2_004-2024_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.3.2.004-2024 «Ko‘prik inshootlarining temir-beton elementlari. «Tortqich va tirgaklar» modeli yordamida hisoblash bo‘yicha tavsiyalar»",
+    "ab": "Hujjat Rosavtodorning 25.10.2024 dagi 2646-r farmoyishi asosida chiqarilgan va birinchi marta joriy etilgan; ishlab chiquvchi — «Transport injiniringi va qurilish» MChJ. Unda tekis kesimlar gipotezasi bajarilmaydigan murakkab zonalardagi (D-sohalar) temir-beton ko‘prik elementlarida kuchlanishlarni baholash va armaturani tanlash uchun «tortqich va tirgaklar» modelidan foydalanish tavsiya etiladi. D- va B-sohalarni ajratish, tugun turlari, tortqichlarni ankerlash, yoriqlarni nazorat qilish hamda oldindan zo‘riqtirilgan to‘sinlar, tayanch yostiqlari va rostverklar bo‘yicha hisob misollari berilgan; seysmikligi 9 ballgacha hududlarda qo‘llanadi. O‘zbekiston ko‘prik loyihachilari uchun Yevrokod yondashuviga yaqin zamonaviy hisoblash usulini rus tilida o‘zlashtirish imkonini beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057148,
+  "updatedAt": 1797481057148
+ },
+ {
+  "id": "a20261217-07",
+  "ident": "YR-20261217-07",
+  "title": "ОДМ 218.1.3.002-2024 «Разметка дорожная горизонтальная со структурной и профильной поверхностью. Рекомендации по применению»",
+  "authors": [
+   "ООО ЦИТИ «Дорконтроль»",
+   "Росавтодор"
+  ],
+  "org": "Rosavtodor (Rossiya)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l chiziqlari",
+   "profilli belgilash",
+   "yorug‘lik qaytarish",
+   "разметка дорожная",
+   "структурная и профильная разметка",
+   "ОДМ 218.1.3.002-2024",
+   "road marking"
+  ],
+  "abs": "Отраслевой дорожный методический документ издан на основании распоряжения Росавтодора от 14.06.2024 № 1453-р, рекомендован к применению с 14.06.2024, введён впервые; разработчик — ООО ЦИТИ «Дорконтроль». Документ содержит рекомендации по применению горизонтальной разметки со структурной и профильной поверхностью, обеспечивающей повышенную световозвращаемость в сухих и влажных условиях и вибро-шумовой эффект при наезде колеса. Приведены требования к коэффициенту световозвращения во влажном состоянии (для белой разметки RW4 — не менее 75 мкд·лк⁻¹·м⁻²), высота профильных элементов около 3–6 мм и расход термопластика 4,5–10 кг/м².",
+  "link": "https://meganorm.ru/mega_doc/norm/odm_otraslevoj-dorozhnyj-metodicheskij-dokument/0/odm_218_1_3_002-2024_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.1.3.002-2024 «Strukturali va profilli sirtga ega gorizontal yo‘l chiziqlari. Qo‘llash bo‘yicha tavsiyalar»",
+    "ab": "Hujjat Rosavtodorning 14.06.2024 dagi 1453-r farmoyishi asosida chiqarilgan va birinchi marta joriy etilgan; ishlab chiquvchi — «Dorkontrol» MChJ. U quruq va ho‘l sharoitda yorug‘likni yaxshi qaytaradigan hamda g‘ildirak bosib o‘tganda tebranish-shovqin effekti beradigan strukturali va profilli yo‘l chiziqlarini qo‘llash tartibini belgilaydi. Ho‘l holatda oq chiziq uchun yorug‘lik qaytarish koeffitsiyenti kamida 75 mkd·lk⁻¹·m⁻², profil elementlari balandligi taxminan 3–6 mm, termoplastik sarfi 4,5–10 kg/m² deb ko‘rsatilgan. O‘zbekistonning tungi va yomg‘irli sharoitdagi xavfli tashqi yo‘llarida haydovchilarni ogohlantiruvchi arzon xavfsizlik chorasi sifatida qo‘llash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057149,
+  "updatedAt": 1797481057149
+ },
+ {
+  "id": "a20261217-08",
+  "ident": "YR-20261217-08",
+  "title": "ОДМ 218.11.007-2023 «Методические рекомендации по организации инженерно-геокриологического мониторинга и оборудованию инженерно-геокриологических мониторинговых стационарных постов в полосе отвода автомобильных дорог в криолитозоне»",
+  "authors": [
+   "Институт геоэкологии им. Е.М. Сергеева РАН",
+   "АНО «НИИ ТСК»",
+   "Институт мерзлотоведения им. П.И. Мельникова СО РАН",
+   "Ассоциация «Р.О.С.АСФАЛЬТ»",
+   "Росавтодор"
+  ],
+  "org": "Rosavtodor / RAN (Rossiya)",
+  "cat": "norm",
+  "year": 2023,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "monitoring",
+   "yo‘l to‘shamasi",
+   "suv-issiqlik rejimi",
+   "инженерно-геокриологический мониторинг",
+   "мониторинговые посты",
+   "ОДМ 218.11.007-2023",
+   "pavement monitoring"
+  ],
+  "abs": "Отраслевой дорожный методический документ издан на основании распоряжения Росавтодора от 22.02.2023 № 366-р (в редакции распоряжения от 09.06.2025 № 997-р), введён впервые; разработчики — Институт геоэкологии им. Е.М. Сергеева РАН, АНО «НИИ ТСК», Институт мерзлотоведения СО РАН и Ассоциация «Р.О.С.АСФАЛЬТ». Документ даёт рекомендации по организации мониторинга и оснащению стационарных постов в полосе отвода дорог в зоне вечной мерзлоты. Положения о мониторинге напряжённо-деформированного состояния дорожной одежды и водно-теплового режима могут применяться в любых климатических зонах.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_02082025/zadanie_forma/0/odm_218_11_007-2023_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.11.007-2023 «Kriolitozonadagi avtomobil yo‘llari ajratilgan polosasida muhandislik-geokriologik monitoringni tashkil etish va statsionar monitoring postlarini jihozlash bo‘yicha uslubiy tavsiyalar»",
+    "ab": "Hujjat Rosavtodorning 22.02.2023 dagi 366-r farmoyishi asosida chiqarilgan, 09.06.2025 dagi 997-r farmoyishi bilan yangilangan; ishlab chiquvchilar — RFA Geoekologiya instituti, «NII TSK», Muzlik tadqiqot instituti va «R.O.S.ASFALT». U abadiy muzlik hududidagi yo‘llarda muhandislik-geokriologik monitoringni tashkil etish va statsionar postlarni jihozlash tartibini belgilaydi. Yo‘l to‘shamasining kuchlanish-deformatsiya holati va suv-issiqlik rejimini kuzatish bo‘yicha qoidalar har qanday iqlim zonasida qo‘llanishi mumkin. O‘zbekiston uchun abadiy muzlik dolzarb emas, ammo tog‘li yo‘llarda va sho‘rlangan gruntlarda yo‘l to‘shamasining harorat-namlik rejimini sensorlar bilan kuzatish postlarini tashkil etishda foydali namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057150,
+  "updatedAt": 1797481057150
+ },
+ {
+  "id": "a20261217-09",
+  "ident": "YR-20261217-09",
+  "title": "JTG 3361—2025 公路圬工桥涵设计规范 — Design Specification for Highway Masonry Bridges and Culverts",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China",
+   "CCCC Highway Consultants Co., Ltd. (chief editor)"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tosh-beton ko‘priklar",
+   "quvurlar (suv o‘tkazgichlar)",
+   "ko‘prik loyihalash",
+   "каменные и бетонные мосты",
+   "водопропускные трубы",
+   "masonry bridges",
+   "culverts",
+   "JTG 3361"
+  ],
+  "abs": "Mandatory Chinese highway industry standard for the design of masonry (stone and plain-concrete) bridges and culverts, released by MOT Announcement No. 44 of 2025 (signed 24 July 2025, published 28 September 2025) and in force since 1 October 2025. CCCC Highway Consultants Co., Ltd. is responsible for its management and interpretation; the full text is published as a free PDF attached to the announcement.",
+  "link": "https://xxgk.mot.gov.cn/2020/jigou/glj/202509/t20250928_4177434.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG 3361—2025 Avtomobil yo‘llaridagi tosh-beton (g‘isht-tosh) ko‘priklar va quvurlarni loyihalash normasi",
+    "ab": "Xitoy Transport vazirligining 2025-yil 44-son e’loni (2025-yil 24-iyulda imzolangan, 28-sentabrda e’lon qilingan) bilan tasdiqlangan majburiy tarmoq standarti tosh va armaturasiz betondan qurilgan ko‘priklar hamda suv o‘tkazuvchi quvurlarni loyihalash talablarini belgilaydi. Standart 2025-yil 1-oktabrdan amalda, uni yuritish va izohlash CCCC Highway Consultants kompaniyasiga yuklatilgan. To‘liq matn e’longa ilova qilingan PDF ko‘rinishida bepul joylashtirilgan. O‘zbekistonning mahalliy va qishloq yo‘llarida ko‘plab kichik ko‘priklar va quvurlar mahalliy tosh-beton materiallardan quriladi, shu sababli bu norma loyihalash amaliyotini taqqoslash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057151,
+  "updatedAt": 1797481057151
+ },
+ {
+  "id": "a20261217-10",
+  "ident": "YR-20261217-10",
+  "title": "JTG/T 3381-05—2025 公路避险车道设计规范 — Design Specification for Highway Escape Ramps",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China",
+   "Research Institute of Highway, Ministry of Transport (chief editor)"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "avariya to‘xtash yo‘lagi",
+   "tormozlovchi yo‘lak",
+   "yo‘l harakati xavfsizligi",
+   "аварийные съезды",
+   "улавливающие полосы",
+   "escape ramps",
+   "truck safety"
+  ],
+  "abs": "Recommended Chinese highway industry specification for the design of escape (runaway-truck) ramps on long steep downgrades, issued by MOT Announcement No. 40 of 2025 (signed 9 July 2025, published 23 July 2025) and effective from 1 October 2025. It belongs to the JTG/T 3381 traffic-safety-facility series; the Research Institute of Highway of the MOT is the chief editor, and the full text is attached to the announcement as a free PDF.",
+  "link": "https://xxgk.mot.gov.cn/jigou/glj/202507/t20250723_4173067.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG/T 3381-05—2025 Avtomobil yo‘llarida avariya (xavfdan qochish) yo‘laklarini loyihalash normasi",
+    "ab": "Xitoy Transport vazirligining 2025-yil 40-son e’loni bilan chiqarilgan tavsiyaviy standart uzun va tik nishabliklarda tormozi ishdan chiqqan yuk avtomobillarini to‘xtatish uchun avariya yo‘laklarini loyihalash qoidalarini belgilaydi. Hujjat JTG/T 3381 yo‘l harakati xavfsizligi inshootlari turkumiga kiradi va 2025-yil 1-oktabrdan amalda; asosiy muallif — Vazirlik qoshidagi Avtomobil yo‘llari ilmiy-tadqiqot instituti. To‘liq matn e’longa ilova sifatida bepul PDF shaklida berilgan. O‘zbekistonning tog‘li dovonlaridagi (masalan, Qamchiq, Taxtaqoracha) uzun nishabliklarda yuk mashinalari bilan bog‘liq avariyalarni kamaytirish uchun bu tajriba bevosita dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057152,
+  "updatedAt": 1797481057152
+ },
+ {
+  "id": "a20261217-11",
+  "ident": "YR-20261217-11",
+  "title": "JTG/T 6410—2025 公路交通应急抢通技术规程 — Technical Specifications for Emergency Clearance and Restoration of Highway Traffic",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China",
+   "Research Institute of Highway, Ministry of Transport (chief editor)"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "favqulodda vaziyatda yo‘lni tiklash",
+   "tabiiy ofatlar",
+   "yo‘l qatnovini tiklash",
+   "аварийно-восстановительные работы",
+   "экстренное восстановление движения",
+   "emergency clearance",
+   "disaster response"
+  ],
+  "abs": "Recommended Chinese highway technical specification on the rapid emergency clearance and temporary restoration of traffic on highways damaged by disasters or incidents, issued by MOT Announcement No. 18 of 2025 (signed 25 March 2025, published 11 April 2025) and effective from 1 June 2025. The Research Institute of Highway of the MOT is the chief editor; the full text is attached to the announcement as a free PDF.",
+  "link": "https://xxgk.mot.gov.cn/jigou/glj/202504/t20250411_4166759.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG/T 6410—2025 Avtomobil yo‘llarida harakatni favqulodda tiklash (shoshilinch ochish) bo‘yicha texnik qoidalar",
+    "ab": "Xitoy Transport vazirligining 2025-yil 18-son e’loni bilan tasdiqlangan ushbu tavsiyaviy hujjat tabiiy ofat yoki hodisalar natijasida shikastlangan avtomobil yo‘llarida transport qatnovini tezkor ochish va vaqtincha tiklash ishlarini tartibga soladi. Norma 2025-yil 1-iyundan amalda, asosiy ishlab chiquvchi — Vazirlik qoshidagi Avtomobil yo‘llari ilmiy-tadqiqot instituti; to‘liq matn e’longa ilova qilingan bepul PDF. U Xitoyda favqulodda vaziyatlarda yo‘l xizmatlari faoliyatini standartlashtirishning yangi bosqichi hisoblanadi. O‘zbekistonda sel, ko‘chki va qor ko‘chkisi xavfi yuqori tog‘ yo‘llarida avariya-tiklash xizmatlarini tashkil etish uchun foydali namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057153,
+  "updatedAt": 1797481057153
+ },
+ {
+  "id": "a20261217-12",
+  "ident": "YR-20261217-12",
+  "title": "Entwicklung einer Prüfsystematik für die Qualitätssicherung von temperaturreduzierten Asphalten (Berichte der BASt, Reihe S: Straßenbau, Heft S 233)",
+  "authors": [
+   "Stephan Büchler",
+   "Frederik Kollmus",
+   "Michael P. Wistuba",
+   "Konrad Mollenhauer",
+   "Jens Wetekam"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "past haroratli asfalt",
+   "asfaltni zichlash",
+   "sifat nazorati",
+   "тёплые асфальтобетонные смеси",
+   "уплотнение",
+   "warm mix asphalt",
+   "quality assurance"
+  ],
+  "abs": "BASt research report (published online April 2026, DOI 10.60850/bericht-s233) developing a laboratory test procedure to prove that temperature-reduced (warm-mix) asphalt can be compacted at lower temperatures without loss of quality, by compacting specimens at several temperatures and energy levels and fitting a compaction function to the bulk densities. Five warm-mix technologies were tested on an AC 11 D S surface course with the Marshall compactor proving most practical, and the method was then validated on difficult mixes including SMA and mixes with reclaimed asphalt; every additive worked, but each mix/additive combination needs individual optimisation.",
+  "link": "https://bast.opus.hbz-nrw.de/frontdoor/index/index/docId/3321",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Past haroratli asfaltbetonlar sifatini ta’minlash uchun sinov tizimini ishlab chiqish (BASt hisoboti S 233)",
+    "ab": "Germaniya Federal yo‘l tadqiqot instituti (BASt) 2026-yilgi hisobotida haroratni pasaytirilgan (iliq) asfaltbeton qorishmalarini past haroratda sifat yo‘qotmasdan zichlash mumkinligini tekshiruvchi laboratoriya usuli taklif qilingan: namunalar turli harorat va energiyada zichlanib, zichlik egri chizig‘i modellashtirildi. AC 11 D S qoplama qatlami qorishmasida beshta texnologiya sinaldi, Marshall zichlagichi eng amaliy deb topildi; usul SMA va qayta ishlangan asfalt qo‘shilgan murakkab qorishmalarda tasdiqlandi. Barcha qo‘shimchalar samara berdi, ammo har bir qorishma uchun alohida optimallashtirish zarur. O‘zbekistonda yoqilg‘i tejash va chiqindilarni kamaytirish maqsadida iliq asfalt texnologiyalarini joriy etishda bu sinov tizimi sifat nazorati uchun tayyor namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057154,
+  "updatedAt": 1797481057154
+ },
+ {
+  "id": "a20261217-13",
+  "ident": "YR-20261217-13",
+  "title": "Auswirkungen der Anforderungen des BBQ-Konzeptes (Beton Bau Qualitätsklassen) für Ingenieurbauwerke nach ZTV-ING (Berichte der BASt, Brücken- und Ingenieurbau, Heft B 213)",
+  "authors": [
+   "Wolfgang Breit",
+   "Robert Adams"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "de",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik betoni",
+   "beton sifati sinflari",
+   "sun’iy inshootlar",
+   "бетонные мосты",
+   "классы качества бетонных работ",
+   "ZTV-ING",
+   "DIN 1045:2023"
+  ],
+  "abs": "BASt report (October 2025, project 15.0690, RPTU Kaiserslautern-Landau) reviewing the changes introduced by DIN EN 206:2021 and DIN 1045-2:2023 compared with DIN Technical Report 100 and assessing how the new concrete construction quality classes (BBQ) of DIN 1045:2023 can be adopted in the ZTV-ING rules for bridges and other engineering structures. It concludes that the BBQ classification is technically transferable, that transport-infrastructure structures generally fall into class BBQ-S where deviating contractual rules are possible, and that DIN 1045:2023 already creates information, notification and documentation duties for acceptance.",
+  "link": "https://bast.opus.hbz-nrw.de/frontdoor/deliver/index/docId/3219/file/B213-Gesamtversion-BA.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ZTV-ING bo‘yicha sun’iy inshootlar uchun BBQ (beton ishlari sifat sinflari) konsepsiyasi talablarining ta’siri (BASt hisoboti B 213)",
+    "ab": "BASt tomonidan 2025-yil oktabrda nashr etilgan hisobot DIN EN 206:2021 va DIN 1045-2:2023 standartlari avvalgi DIN 100-texnik hisobotiga nisbatan kiritgan o‘zgarishlarni tahlil qiladi hamda DIN 1045:2023 dagi beton qurilish sifat sinflari (BBQ) ni ko‘priklar uchun ZTV-ING qoidalariga kiritish yo‘llarini baholaydi. Xulosaga ko‘ra BBQ tasnifini texnik jihatdan qabul qilish mumkin, transport inshootlari odatda BBQ-S sinfiga kiradi va shartnoma orqali moslashtirilishi mumkin, yangi DIN 1045 esa qabul qilishda axborot va hujjatlashtirish majburiyatlarini yuzaga keltiradi. O‘zbekistonda ko‘prik qurilishida beton ishlari sifatini loyihachi, beton ishlab chiqaruvchi va pudratchi o‘rtasida aniq taqsimlash tizimini yaratishda bu yondashuv foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057155,
+  "updatedAt": 1797481057155
+ },
+ {
+  "id": "a20261217-14",
+  "ident": "YR-20261217-14",
+  "title": "ZTV Beton-StB 26 — Zusätzliche Technische Vertragsbedingungen und Richtlinien für den Bau von Tragschichten mit hydraulischen Bindemitteln und Fahrbahndecken aus Beton, Ausgabe 2026 (FGSV 899)",
+  "authors": [
+   "Forschungsgesellschaft für Straßen- und Verkehrswesen (FGSV)"
+  ],
+  "org": "FGSV (Germaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sement-beton qoplama",
+   "gidravlik bog‘lovchili asos qatlamlari",
+   "texnik shartlar",
+   "цементобетонные покрытия",
+   "основания с гидравлическими вяжущими",
+   "concrete pavement",
+   "ZTV Beton-StB"
+  ],
+  "abs": "The 2026 edition of Germany's contract conditions and guidelines for constructing hydraulically bound base courses and concrete pavements (FGSV No. 899), published by FGSV Verlag on 1 June 2026 together with the companion TL Beton-StB 26 (FGSV 891) and replacing the 2007 edition. The linked official Berlin introduction decree (Amtsblatt für Berlin No. 30/2026) puts it into force from 17 July 2026 and adds local provisions on joint layout tolerances (max. 5 cm), texture grinding and payment for extra thickness. The full text is paid; the link leads to the official introduction document.",
+  "link": "https://www.berlin.de/sen/uvk/_assets/verkehr/service/rechtsvorschriften/bautechnik/einfuehrung_ztv_beton-stb_26_av-2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ZTV Beton-StB 26 — Gidravlik bog‘lovchili asos qatlamlari va sement-beton yo‘l qoplamalarini qurish bo‘yicha qo‘shimcha texnik shartnoma shartlari va yo‘riqnomalar, 2026-yil nashri",
+    "ab": "FGSV tomonidan 2026-yil 1-iyunda chiqarilgan yangi tahrir (FGSV 899) gidravlik bog‘lovchili asos qatlamlari va beton qoplamalarni qurish, qabul qilish va sifat nazorati bo‘yicha shartnoma talablarini belgilaydi hamda 2007-yilgi nashr o‘rnini bosadi; u materiallar bo‘yicha TL Beton-StB 26 (FGSV 891) bilan birga qo‘llaniladi. Berlin shahri uni 2026-yil 17-iyuldan joriy qilib, choklar joylashuvi (5 sm gacha og‘ish), tekstura silliqlash va ortiqcha qalinlik uchun to‘lov bo‘yicha qo‘shimcha qoidalar kiritdi. O‘zbekistonda sement-beton qoplamali avtomagistrallar ko‘payib borayotgan sharoitda bu nemis shartnoma-texnik me’yorlari qurilish sifati nazoratini takomillashtirish uchun muhim namuna. To‘liq matn pullik — havola rasmiy sahifaga olib boradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057156,
+  "updatedAt": 1797481057156
+ },
+ {
+  "id": "a20261217-15",
+  "ident": "YR-20261217-15",
+  "title": "Metallurgiya chiqindilari qo‘shilgan kompleks modifikatsiyalangan beton (texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi avtoreferati)",
+  "authors": [
+   "Okilov Zafar Omon o‘g‘li"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "beton",
+   "mis chiqindisi qumi",
+   "mikrokremnezem",
+   "transport inshootlari",
+   "бетон",
+   "металлургические отходы",
+   "microsilica",
+   "concrete durability"
+  ],
+  "abs": "Autoreferat of a PhD (technical sciences) dissertation in specialty 05.09.05 'Building materials and products', defended before Scientific Council DSc.10/2025.27.12.T.01.01 at Tashkent State Transport University on 28 November 2026 (supervisor S.S. Shaumarov). It develops a B20 concrete in which copper-mining waste sand and microsilica partly replace cement and natural sand, reporting about 13% higher compressive strength (21.72 vs 19.1 MPa), 10% less cement, 16% less natural sand, water tightness raised from W4 to W6, frost resistance from F100 to F150 and ~7% lower cost per m3. The mix was applied to pedestrian crossings and overpass walkway pavements on a high-speed railway section and adopted by Temiryo‘linfratuzilma maxsus qurilish LLC.",
+  "link": "https://api.ziyonet.uz/uploads/books/10012851/vnVRSrDrIScUjB3.pdf",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057157,
+  "updatedAt": 1797481057157
+ },
+ {
+  "id": "a20261217-16",
+  "ident": "YR-20261217-16",
+  "title": "Enabling Methods for Predictive Digital Twin in Pavement Performance Modelling",
+  "authors": [
+   "Kun Chen"
+  ],
+  "org": "University of Nottingham (Buyuk Britaniya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "raqamli egizak",
+   "yo‘l qoplamasi holatini prognozlash",
+   "mashinaviy o‘qitish",
+   "цифровой двойник",
+   "digital twin",
+   "pavement performance",
+   "road asset management"
+  ],
+  "abs": "PhD thesis completed at the University of Nottingham under the Universitas 21 joint scheme with the University of Birmingham (submitted 2024). It proposes a digital-twin decision-support framework across the road life cycle and tests it in two case studies on pavement performance prediction and data collection. Hybrid physics-based simulation plus machine learning cut one-year prediction RMSE by at least 25% versus conventional ML and narrowed the 90th-percentile range of multi-year predictions by over 30%, while about 95% of sensor data could be dropped with acceptable accuracy.",
+  "link": "https://eprints.nottingham.ac.uk/80800/1/UoN_PhD%20Thesis_K%20Chen_corrected%20version.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamasi ekspluatatsion holatini modellashtirishda prognozlovchi raqamli egizakni yaratish usullari",
+    "ab": "Nottingem universiteti (Birmingem universiteti bilan qo‘shma dastur) PhD dissertatsiyasi bo‘lib, yo‘l qoplamalarining yemirilishini oldindan ko‘ra oladigan raqamli egizak asosidagi qaror qabul qilish tizimini taklif etadi. Fizik modellashtirishni mashinaviy o‘qitish bilan birlashtirgan gibrid yondashuv bir yillik prognoz xatosini (RMSE) an’anaviy usullarga nisbatan kamida 25% ga, ko‘p yillik prognozlarning tarqoqligini esa 30% dan ko‘proq kamaytirgan. Datchik ma’lumotlarining qariyb 95% ini olib tashlab ham maqbul aniqlik saqlanishi ko‘rsatilgan, bu monitoring xarajatlarini keskin kamaytiradi. O‘zbekistonda yo‘l aktivlarini boshqarish va diagnostika ma’lumotlarini raqamlashtirish jarayonida ta’mir rejalashtirishni “reaktiv”dan prognozli yondashuvga o‘tkazish uchun foydali metodik asos bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057158,
+  "updatedAt": 1797481057158
+ },
+ {
+  "id": "a20261217-17",
+  "ident": "YR-20261217-17",
+  "title": "Pavement Structural Monitoring of CCPR and FDR Using Non-Destructive Testing Methods",
+  "authors": [
+   "Carolina Benavides Ruiz"
+  ],
+  "org": "Virginia Tech (AQSh)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sovuq qayta ishlash",
+   "yo‘l to‘shamasini to‘liq chuqurlikda qayta tiklash",
+   "buzmaydigan sinov",
+   "холодный ресайклинг",
+   "CCPR",
+   "full-depth reclamation",
+   "falling weight deflectometer"
+  ],
+  "abs": "PhD dissertation in Civil Engineering, Virginia Tech (Civil and Environmental Engineering), dated March 2026, with open full text. It monitors pavements built with cold central-plant recycling (CCPR) and full-depth reclamation (FDR) using embedded sensors, falling-weight and traffic-speed deflectometers and modelling, on the NCAT Test Track and two recycled Interstate 64 sections. The section combining CCPR and FDR showed the lowest and decreasing deflections, I-64 sensors recorded low strain, pressure and deflection and still worked after five years, and both recycled sections stayed in good functional and structural condition, which supports their long-term durability.",
+  "link": "https://vtechworks.lib.vt.edu/items/0c39fd8d-fce5-4815-8548-0a885a013105/full",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Buzmaydigan sinov usullari yordamida CCPR va FDR texnologiyalari bilan qurilgan yo‘l to‘shamalarining konstruktiv monitoringi",
+    "ab": "Virjiniya politexnika instituti (Virginia Tech) qurilish muhandisligi bo‘yicha PhD dissertatsiyasi (2026) markaziy zavodda sovuq qayta ishlash (CCPR) va to‘liq chuqurlikda qayta tiklash (FDR) texnologiyalari bilan qurilgan qoplamalarning ishlashini o‘rganadi. NCAT sinov treki va I-64 avtomagistralining ikki uchastkasida o‘rnatilgan datchiklar, FWD va tezlikdagi deflektometr (TSD) ma’lumotlari bo‘yicha CCPR va FDR birga qo‘llangan uchastkada egilish eng kam bo‘lib, vaqt o‘tishi bilan kamaygan; datchiklar besh yildan so‘ng ham ishlagan va qayta ishlangan uchastkalar yaxshi holatda qolgan. Bu eski asfaltbetonni qayta ishlatish orqali chidamli konstruksiya olish mumkinligini dalillaydi. O‘zbekistonda eskirgan yo‘llarni rekonstruksiya qilishda sovuq regeneratsiya texnologiyasini joriy etish va uni deflektometrlar bilan nazorat qilish uchun foydali tajriba hisoblanadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057159,
+  "updatedAt": 1797481057159
+ },
+ {
+  "id": "a20261217-18",
+  "ident": "YR-20261217-18",
+  "title": "Асфальтогранулобетон с применением зол-уноса (диссертация на соискание ученой степени кандидата технических наук)",
+  "authors": [
+   "Степаненко Маргарита Андреевна"
+  ],
+  "org": "BGTU im. V.G. Shuxova (Rossiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfalt granulyati",
+   "kul-uchqun (zola-unos)",
+   "sovuq regeneratsiya",
+   "асфальтогранулобетон",
+   "зола-унос",
+   "холодный ресайклинг",
+   "reclaimed asphalt"
+  ],
+  "abs": "Диссертация на соискание ученой степени кандидата технических наук по специальности 2.1.5 «Строительные материалы и изделия», выполненная в БГТУ им. В.Г. Шухова (Белгород, 2025; научный руководитель И.Ю. Маркова). Разработаны составы асфальтогранулобетона, где асфальтовый гранулят служит крупным заполнителем, а зола-унос — многофункциональным минеральным компонентом на минеральном и комбинированном вяжущем; предложена технология холодного ресайклинга с предварительным перемешиванием цемента и золы. Получены прочность при 20 °C 1,23–1,47 МПа в 28 сут и водостойкость 0,73–0,85, рассчитаны конструкции дорожных одежд для дорог III–IV категорий, выполнено опытно-промышленное внедрение (ООО «Герба», СТО 02066339-083-2025).",
+  "link": "https://gos_att.bstu.ru/shared/attachments/284244",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kul-uchqun (zola-unos) qo‘shilgan asfalt-granulyat beton",
+    "ab": "V.G. Shuxov nomidagi Belgorod davlat texnologiya universitetida bajarilgan texnika fanlari nomzodi dissertatsiyasi (2.1.5 ixtisosligi, 2025) eski qoplamadan olingan asfalt granulyatini yirik to‘ldiruvchi, issiqlik elektr stansiyalari kul-uchqunini esa ko‘p funksiyali mineral komponent sifatida qo‘llagan holda asfalt-granulyat beton tarkiblarini ishlab chiqadi. Sement va kulni oldindan quruq aralashtirib, so‘ng granulyat qo‘shiladigan sovuq regeneratsiya usuli taklif etilgan; 28 sutkalik mustahkamlik 1,23–1,47 MPa, suvga chidamlilik 0,73–0,85 ga yetgan. III–IV toifali yo‘llar uchun yo‘l to‘shamasi konstruksiyalari hisoblangan va ishlab chiqarishda sinovdan o‘tkazilib, korxona standarti tayyorlangan. O‘zbekistonda IES kullari va eski asfaltbeton qoldiqlarini mahalliy yo‘llar asoslarida qayta ishlatish hamda yo‘l qurilishi tannarxini kamaytirish uchun bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057160,
+  "updatedAt": 1797481057160
+ },
+ {
+  "id": "a20261217-19",
+  "ident": "YR-20261217-19",
+  "title": "A Comparative Assessment of Bridge Deck Wearing Surfaces: Performance, Deterioration, and Maintenance",
+  "authors": [
+   "Akshay Kale",
+   "Yonas Kassa",
+   "Brian Ricks",
+   "Robin Gandhi"
+  ],
+  "org": "Nebraska universiteti, Omaha (AQSh)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik qoplamasi",
+   "ko‘prik qatnov qismi yemirilishi",
+   "ko‘priklarni saqlash",
+   "покрытие мостового полотна",
+   "bridge deck wearing surface",
+   "machine learning",
+   "bridge maintenance"
+  ],
+  "abs": "Using Nebraska bridge inspection records, the study compares six types of bridge deck wearing surfaces in terms of condition performance, deterioration and maintenance history. Statistical tests are combined with machine-learning classifiers to predict maintenance needs; the best model reached about 0.86 accuracy and an AUC near 0.83, with deterioration rate, deck age, deck area and performance as the most influential factors. Relations between performance and maintenance differ by surface type, which argues for surface-specific bridge health assessment.",
+  "link": "https://mdpi.com/2076-3417/13/19/10883",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik qatnov qismi qoplamalarini qiyosiy baholash: ishlash ko‘rsatkichlari, yemirilish va texnik xizmat ko‘rsatish",
+    "ab": "Maqolada AQShning Nebraska shtatidagi ko‘priklarni tekshirish ma’lumotlari asosida oltita turdagi ko‘prik qatnov qismi qoplamalari holati, yemirilish sur’ati va ta’mirlash tarixi taqqoslanadi. Statistik testlar va mashinaviy o‘qitish modellari yordamida ta’mir ehtiyojini bashorat qilish sinab ko‘rilgan: eng yaxshi model taxminan 0,86 aniqlik va 0,83 AUC ko‘rsatgan, eng ta’sirli omillar yemirilish, qoplama yoshi, maydoni va holat ko‘rsatkichi bo‘lgan. Monolit beton va yog‘och qoplamalarda holat va ta’mir o‘rtasidagi bog‘liqlik kuchli ekanligi aniqlangan. O‘zbekistonda ko‘priklarni ShNQ 3.06.07-23 bo‘yicha tekshirish natijalarini raqamli bazaga yig‘ib, ta’mirni ustuvorlashtirishda shunday ma’lumotlarga asoslangan yondashuvdan foydalanish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057161,
+  "updatedAt": 1797481057161
+ },
+ {
+  "id": "a20261217-20",
+  "ident": "YR-20261217-20",
+  "title": "Performance Evaluation of Steel Slag Asphalt Mixtures for Sustainable Road Pavement Rehabilitation",
+  "authors": [
+   "José Neves",
+   "João Crucho"
+  ],
+  "org": "Lissabon universiteti, Instituto Superior Técnico (Portugaliya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "po‘lat shlak",
+   "asfaltbeton aralashmasi",
+   "yo‘l qoplamasini ta’mirlash",
+   "сталеплавильный шлак",
+   "асфальтобетон",
+   "steel slag aggregate",
+   "rutting",
+   "fatigue"
+  ],
+  "abs": "The paper evaluates asphalt mixtures in which steel slag aggregate replaces 20% and 35% of natural aggregate, compared with a reference mix. Slag did not impair performance and improved resistance to permanent deformation, Marshall stability (about 8.5 kN to 16.8 kN at 35% slag), flow and water sensitivity, with all mixes meeting the 80% ITSR requirement. Fatigue strain at one million cycles rose from 134 to 179 µm/m, supporting slag use in pavement rehabilitation layers.",
+  "link": "https://mdpi.com/2076-3417/13/9/5716",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror yo‘l qoplamasini ta’mirlash uchun po‘lat shlakli asfaltbeton aralashmalarining ishlash ko‘rsatkichlarini baholash",
+    "ab": "Tadqiqotda tabiiy chaqiq toshning 20% va 35% qismi po‘lat eritish shlaki bilan almashtirilgan asfaltbeton aralashmalari nazorat aralashmasi bilan solishtirilgan. 35% shlakda Marshall barqarorligi taxminan 8,5 kN dan 16,8 kN gacha oshgan, barcha aralashmalar suvga chidamlilik bo‘yicha 80% ITSR talabini bajargan, bir million siklda charchoq deformatsiyasi 134 dan 179 µm/m gacha ko‘tarilgan, g‘ildirak izi chuqurligi esa me’yor doirasida qolgan. Mualliflar shlakni qoplama qatlamlarida qo‘llash maqsadga muvofiq degan xulosaga kelgan. O‘zbekistonda Olmaliq va Bekobod metallurgiya korxonalari shlaklarini issiq iqlim va og‘ir yuk sharoitida izga chidamli asfaltbeton uchun mahalliy material sifatida ko‘rib chiqishda bu natijalar foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057162,
+  "updatedAt": 1797481057162
+ },
+ {
+  "id": "a20261217-21",
+  "ident": "YR-20261217-21",
+  "title": "The Effects of Truck Axle Loads and Tire Pressure on the Responses of Flexible Pavement",
+  "authors": [
+   "Saad Elhamrawy",
+   "Momen Moharram",
+   "Usama Heneash"
+  ],
+  "org": "Pharos universiteti, Kafrelsheyx universiteti (Misr)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘q yuklamasi",
+   "shina bosimi",
+   "nobikr yo‘l to‘shamasi",
+   "осевая нагрузка",
+   "нежёсткая дорожная одежда",
+   "axle load",
+   "tire pressure",
+   "3D-Move"
+  ],
+  "abs": "The study models how heavier truck axle loads and over-inflated tires change stresses and strains in typical Egyptian flexible pavement layers, using the 3D-Move v2.1 program. Pavement responses increase with both load and tire pressure, but axle load has the larger effect. Heavier wheel loads mainly accelerate rutting, while higher tire pressure mainly accelerates fatigue cracking.",
+  "link": "https://journals.ekb.eg/article_246976.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuk avtomobillari o‘q yuklamalari va shina bosimining nobikr yo‘l to‘shamasi reaksiyasiga ta’siri",
+    "ab": "Maqolada 3D-Move v2.1 dasturi yordamida Misrdagi odatiy nobikr yo‘l to‘shamasi qatlamlarida turli o‘q yuklamalari va shina bosimlari ostida kuchlanish va deformatsiyalar modellashtirilgan. Yuklama ham, shina bosimi ham oshgani sari qoplama reaksiyasi ortadi, biroq o‘q yuklamasining ta’siri kuchliroq. Og‘ir g‘ildirak yuklamasi asosan g‘ildirak izi (kolyeya) hosil bo‘lishini, yuqori shina bosimi esa charchoq yoriqlarini tezlashtiradi. O‘zbekistonda og‘ir vaznli transport harakatini tartibga solish (VMQ-710, 2024) va o‘ta yuklangan yuk mashinalari nazorati uchun bu natijalar texnik asos bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057163,
+  "updatedAt": 1797481057163
+ },
+ {
+  "id": "a20261217-22",
+  "ident": "YR-20261217-22",
+  "title": "Studying the Effect of Adding GGBS and Lime on the Engineering Properties of Subgrade Clay Soil",
+  "authors": [
+   "Ahmed Abdelghani Mahmoud",
+   "Mohamed Elsadek Ouf"
+  ],
+  "org": "Hilvan universiteti (Misr)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "gruntni mustahkamlash",
+   "yo‘l poyi gil grunti",
+   "domna shlaki",
+   "ohak",
+   "стабилизация грунта",
+   "земляное полотно",
+   "GGBS",
+   "lime stabilization"
+  ],
+  "abs": "The paper investigates ground granulated blast-furnace slag (GGBS), alone and activated with lime, as a stabiliser for a clay subgrade soil, with curing at 20 °C/90–100% humidity and at 35 °C/50–60% humidity. Lime-activated GGBS slightly lowered maximum dry density and raised optimum moisture content but markedly increased unconfined compressive strength and reduced free swell. Gains grew with binder content, lime/GGBS ratio, curing time and curing temperature.",
+  "link": "https://journals.ekb.eg/article_246978.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l poyi gil gruntining muhandislik xossalariga GGBS (maydalangan domna shlaki) va ohak qo‘shishning ta’sirini o‘rganish",
+    "ab": "Tadqiqotda yo‘l poyining gil grunti maydalangan domna shlaki (GGBS) bilan alohida va ohak bilan faollashtirilgan holda mustahkamlangan, namunalar 20 °C/90–100% namlik va 35 °C/50–60% namlik sharoitida qotirilgan. Ohak bilan faollashtirilgan GGBS maksimal zichlikni biroz kamaytirib, optimal namlikni oshirgan, ammo bir o‘qli siqilishdagi mustahkamlikni keskin oshirib, erkin bo‘kishni kamaytirgan. Natijalar bog‘lovchi miqdori, ohak/GGBS nisbati, qotish muddati va harorat ortishi bilan yaxshilangan. Issiq va quruq iqlimli O‘zbekistonda bo‘kuvchan va sho‘rlangan gil gruntlarda yo‘l poyini sanoat chiqindilari asosida mustahkamlash uchun bu yondashuv amaliy ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057164,
+  "updatedAt": 1797481057164
+ },
+ {
+  "id": "a20261217-23",
+  "ident": "YR-20261217-23",
+  "title": "Effects of HDPE Utilization and Addition of Wetfix-Be to Asphalt Pavement in Tropical Climates",
+  "authors": [
+   "Daud Nawir",
+   "Achmad Zultan Mansur"
+  ],
+  "org": "Borneo Tarakan universiteti (Indoneziya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "plastik chiqindi",
+   "asfaltbeton",
+   "adgeziya qo‘shimchasi",
+   "suvga chidamlilik",
+   "полиэтилен HDPE",
+   "адгезионная присадка",
+   "HDPE",
+   "anti-stripping"
+  ],
+  "abs": "The study tests waste high-density polyethylene (HDPE) together with the anti-stripping additive Wetfix-Be in an AC-WC wearing-course mixture intended for hot, flood-prone conditions. With HDPE at an optimum asphalt content of 5.75%, Marshall stability increased and met specification limits. Specimens soaked in fresh water and seawater for up to 96 hours remained stable, indicating improved moisture resistance.",
+  "link": "https://civilejournal.org/index.php/cej/article/view/3619",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "HDPE plastik chiqindisi va Wetfix-Be qo‘shimchasidan tropik iqlimdagi asfaltbeton qoplamada foydalanish samarasi",
+    "ab": "Maqolada yuqori zichlikdagi polietilen (HDPE) chiqindisi va Wetfix-Be adgeziya qo‘shimchasi issiq, suv bosadigan hududlar uchun mo‘ljallangan AC-WC ustki qatlam aralashmasida sinovdan o‘tkazilgan. 5,75% optimal bitum miqdorida HDPE qo‘shilganda Marshall barqarorligi oshib, me’yor talablariga javob bergan. Chuchuk va dengiz suvida 96 soatgacha ushlangan namunalar barqarorligini saqlagan, ya’ni namlikka chidamlilik yaxshilangan. O‘zbekistonda plastik chiqindilarni qayta ishlash va sho‘r grunt suvlari ta’siridagi yo‘llarda bitum-tosh adgeziyasini yaxshilash uchun bu tajriba qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797481057165,
+  "updatedAt": 1797481057165
  }
 ]
