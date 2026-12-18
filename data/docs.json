@@ -71612,5 +71612,572 @@
   "fileSize": 0,
   "createdAt": 1797501285980,
   "updatedAt": 1797501285980
+ },
+ {
+  "id": "a20261218-01",
+  "ident": "YR-20261218-01",
+  "title": "「車道及び側帯の舗装の構造の基準に関する省令」の改正及び「舗装の構造に関する技術基準」の改定について ～新技術導入促進による舗装の長寿命化に向けて～",
+  "authors": [
+   "国土交通省 道路局・都市局 (MLIT)"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasi me’yori",
+   "qoplama konstruksiyasi",
+   "hayotiy sikl qiymati",
+   "asfalt qayta ishlash",
+   "舗装の構造",
+   "pavement structure standard",
+   "дорожная одежда"
+  ],
+  "abs": "MLIT press release of 30 September 2026 with the full text of the amended Ministerial Ordinance on structural standards for carriageway and shoulder pavements and the revised Technical Standards for Pavement Structure — the first revision since 2001. It introduces a design 'performance-retention period' (minimum 10 years for load-distribution performance, 2 years for other performances), restoration thresholds (crack rate 40%, rut depth 40 mm, IRI 8 mm/m, deflection 0.3–1.3 mm by traffic class), new evaluation routes including laboratory material-property methods, and requirements to consider recycled asphalt and low-carbon materials. It enters into force on 1 April 2027.",
+  "link": "https://www.mlit.go.jp/report/press/content/002024716.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yaponiya: avtomobil yo‘llari va yo‘l yoqasi qoplamalari konstruksiyasi me’yorlari hamda «Qoplama konstruksiyasi texnik standarti» yangilandi (2026)",
+    "ab": "Yaponiya Yer, infratuzilma va transport vazirligi 2001-yildan beri birinchi marta yo‘l qoplamasi konstruksiyasi bo‘yicha vazirlik nizomi va texnik standartni qayta ko‘rib chiqdi (30.09.2026, kuchga kirishi 01.04.2027). Yangiliklar: loyihalashda «ishlash qobiliyatini saqlash davri» kiritildi (yuk taqsimlash bo‘yicha kamida 10 yil, boshqa ko‘rsatkichlar bo‘yicha 2 yil), ta’mir talab qilinadigan chegaralar belgilandi — yoriqlar 40%, iz chuqurligi 40 mm, IRI 8 mm/m, egilish trafik sinfiga qarab 0,3–1,3 mm; laboratoriya sinovlari asosida baholash, qayta ishlangan asfalt va kam uglerodli materiallarni hisobga olish talab qilinadi. O‘zbekiston yo‘llari uchun ahamiyati: qoplamalarni hayotiy sikl qiymati va aniq ta’mir chegaralari bo‘yicha loyihalash tajribasi ShNQ/QMQ me’yorlarini yangilashda, ayniqsa issiq iqlimdagi iz hosil bo‘lishini nazorat qilishda foydali namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623638,
+  "updatedAt": 1797567623638
+ },
+ {
+  "id": "a20261218-02",
+  "ident": "YR-20261218-02",
+  "title": "5. 技術基準一覧（R8.4.1現在）— 道路統計年報2026",
+  "authors": [
+   "国土交通省 道路局 (MLIT)"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l texnik me’yorlari ro‘yxati",
+   "Yaponiya standartlari",
+   "ko‘priklar",
+   "yer ishlari",
+   "技術基準",
+   "road technical standards",
+   "перечень норм"
+  ],
+  "abs": "Reference table from MLIT's road statistics yearbook 2026 listing Japan's road technical standards by field (geometry, pavement, bridges, earthworks, tunnels, signs, etc.) as of 1 April 2026, with the issuing date and office for each. It shows, for example, the latest bridge and elevated road technical standard dated 22 August 2025 and the road earthwork structures standard dated 26 June 2025.",
+  "link": "https://www.mlit.go.jp/road/toukei_chousa/road_db/pdf/2026/13-5.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yaponiya yo‘l texnik me’yorlari ro‘yxati (2026-yil 1-aprel holatiga)",
+    "ab": "Yaponiya yo‘l statistikasi yilnomasi (2026) tarkibidagi jadval: geometriya, qoplama, ko‘priklar, yer ishlari inshootlari, tunnellar, belgilar va boshqa sohalar bo‘yicha amaldagi barcha texnik me’yorlar, ularning qabul qilingan sanasi va mas’ul idorasi bilan. Masalan, ko‘priklar va estakadalar texnik standarti 2025-yil 22-avgust, yo‘l yer inshootlari standarti 2025-yil 26-iyun tahririda. O‘zbekiston uchun foydasi: mutaxassislar Yaponiya me’yorlari tizimining tuzilishini bir sahifada ko‘rib, kerakli hujjatni topishi va o‘z me’yoriy bazamiz bilan solishtirishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623639,
+  "updatedAt": 1797567623639
+ },
+ {
+  "id": "a20261218-03",
+  "ident": "YR-20261218-03",
+  "title": "道路舗装のライフサイクル評価に向けた全国調査の開始（国総研レポート2026）",
+  "authors": [
+   "桑原 正明",
+   "若林 由弥",
+   "工藤 竜二",
+   "山本 尚毅"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qoplama monitoringi",
+   "hayotiy sikl",
+   "georadar",
+   "IRI",
+   "舗装",
+   "pavement life-cycle survey",
+   "мониторинг покрытий"
+  ],
+  "abs": "NILIM Report 2026 article on a nationwide fixed-point survey launched to support life-cycle evaluation of road pavements under the revised pavement standards. Since FY2023, 69 sections on directly managed national roads in nine regions are surveyed on a 5-year cycle (asphalt and concrete pavements on earthworks, bridges and tunnels) using orthoimages, ground-penetrating radar, profile, crack maps, deflection, skid resistance and texture depth.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp070.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamalarining hayotiy siklini baholash uchun umummilliy kuzatuvning boshlanishi (NILIM, 2026)",
+    "ab": "Yaponiya NILIM instituti yangi qoplama me’yorlarini asoslash uchun 2023-yildan 9 mintaqadagi davlat yo‘llarining 69 ta uchastkasida 5 yillik sikl bilan doimiy kuzatuv boshlagan: tuproq ko‘tarmalari, ko‘priklar va tunnellardagi asfalt va sement-beton qoplamalar ortofoto, georadar (namlik), profil, yoriqlar xaritasi, egilish, ilashish va g‘adir-budurlik bo‘yicha o‘lchanadi. Hozircha uchastkalar yangi bo‘lgani uchun jiddiy shikast qayd etilmagan; tadqiqot 2025–2027 yillarga mo‘ljallangan. O‘zbekiston uchun: qoplama boshqaruv tizimini (PMS) yaratishda nazorat uchastkalari tarmog‘ini tashkil etish va o‘lchov to‘plamini tanlashda tayyor namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623640,
+  "updatedAt": 1797567623640
+ },
+ {
+  "id": "a20261218-04",
+  "ident": "YR-20261218-04",
+  "title": "ACR-PCR method for airport pavement applicable from 2024 (NILIM Annual Report 2024)",
+  "authors": [
+   "TSUBOKAWA Yukitomo"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "aerodrom qoplamasi",
+   "ACR-PCR",
+   "ko‘tarish qobiliyati",
+   "ICAO",
+   "airport pavement",
+   "несущая способность покрытия"
+  ],
+  "abs": "Short NILIM report on Japan's adoption of the ICAO ACR-PCR method for reporting airport pavement bearing strength, which replaced ACN-PCN on 28 November 2024. It explains the ACR definition and design criteria for flexible and rigid pavements and how Japan's PCR method modifies them (cap on base modulus for flexible pavements, fatigue-based design for rigid ones), as set out in the JCAB manual of October 2023.",
+  "link": "https://www.nilim.go.jp/english/annual/annual2024/pdf_file/ar2024_449.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Aerodrom qoplamalari uchun ACR-PCR usuli (2024-yildan) — NILIM",
+    "ab": "ICAO 2022-yilda ACN-PCN tizimini ACR-PCR bilan almashtirdi; Yaponiyada yangi usul 2024-yil 28-noyabrdan qo‘llanmoqda. Hujjatda ACR (1,50 MPa shinadagi bir g‘ildirakka keltirilgan yuk) ta’rifi, egiluvchan qoplamalar uchun asos deformatsiyasi, qattiq qoplamalar uchun 2,75 MPa plita kuchlanishi mezonlari va Yaponiya PCR usulidagi o‘zgartirishlar tushuntirilgan. O‘zbekiston uchun: aeroport va og‘ir yuk maydonchalari qoplamalarini xalqaro talablar asosida baholashda bevosita kerak bo‘ladigan yangi metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623641,
+  "updatedAt": 1797567623641
+ },
+ {
+  "id": "a20261218-05",
+  "ident": "YR-20261218-05",
+  "title": "「舗装材料の特性と評価」に関する報告会（2024年6月6日）",
+  "authors": [
+   "土木学会 舗装工学委員会 舗装材料小委員会"
+  ],
+  "org": "JSCE (Yaponiya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qoplama materiallari",
+   "CBR",
+   "rezilient modul",
+   "qayta ishlangan asfalt",
+   "舗装材料",
+   "pavement materials",
+   "материалы дорожной одежды"
+  ],
+  "abs": "Presentation report of the JSCE Pavement Materials Subcommittee (6 June 2024) summarising its 2018–2024 work on asphalt mixtures, subgrade/base materials and recycling. Highlights include an inter-laboratory CBR study showing large scatter, a proposal that resilient modulus be about 3.4–4.9 × CBR instead of a fixed 10 × CBR (which overestimates subgrade stiffness), small-FWD inter-lab variability, and recycled-additive tests reducing optimum binder content by about 0.4%.",
+  "link": "https://committees.jsce.or.jp/pavement/system/files/Pavement_Materials_Report_2024.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "«Qoplama materiallarining xossalari va baholanishi» bo‘yicha hisobot (Yaponiya qurilish muhandislari jamiyati, 2024)",
+    "ab": "JSCE qoplama materiallari quyi qo‘mitasining 2018–2024 yillardagi ishlari: asfalt aralashmalari (ko‘prik qoplamalari, rezilient modul va charchoq egri chiziqlari), yo‘l poyi va asos materiallari, qayta ishlash. Laboratoriyalararo CBR sinovida katta tarqoqlik aniqlangan (o‘rtacha 48,7, SD 15,5); rezilient modulni 10×CBR o‘rniga taxminan 3,4–4,9×CBR deb olish taklif etilgan, chunki eski formula grunt bikirligini oshirib yuborib qoplamani yupqa loyihalashga olib keladi; qayta ishlash qo‘shimchasi optimal bitum miqdorini ~0,4% kamaytirgan. O‘zbekiston uchun: yo‘l kiyimini hisoblashda CBR va modul o‘rtasidagi bog‘liqlikni qayta ko‘rib chiqish va laboratoriyalar aniqligini nazorat qilish bo‘yicha muhim dalil."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623642,
+  "updatedAt": 1797567623642
+ },
+ {
+  "id": "a20261218-06",
+  "ident": "YR-20261218-06",
+  "title": "ROAD 2026 — Asset Management: Development of road asset management (MLIT Road Bureau)",
+  "authors": [
+   "国土交通省 道路局 (MLIT)"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "aktivlarni boshqarish",
+   "ko‘priklarni boshqarish",
+   "profilaktik ta’mir",
+   "WIM",
+   "asset management",
+   "управление активами"
+  ],
+  "abs": "English chapter of MLIT's ROAD 2026 overview on road asset management in Japan: bridge and pavement management systems, preventive maintenance to cut life-cycle cost, the rising share of structures older than 50 years and inspection judgement categories, the shortage of engineers in small municipalities (as of May 2024, 23% of towns and 56% of villages had no civil engineers for bridge maintenance), and overweight-vehicle enforcement with WIM and plate recognition.",
+  "link": "https://www.mlit.go.jp/road/road_e/pdf/ROAD2026_05.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ROAD 2026: Yaponiyada yo‘l aktivlarini boshqarish (MLIT)",
+    "ab": "MLITning inglizcha «ROAD 2026» to‘plamidagi bo‘lim: ko‘prik va qoplamalarni boshqarish tizimlari, eskirishni bashorat qilish va profilaktik ta’mir orqali hayotiy sikl xarajatini kamaytirish, 50 yoshdan oshgan inshootlar ulushining tez o‘sishi, kichik munitsipalitetlarda mutaxassis yetishmasligi (2024-yil may holatiga shaharchalarning 23%, qishloqlarning 56%ida ko‘prik bo‘yicha muhandis yo‘q) va WIM hamda raqam tanish orqali ortiqcha yukli transportni nazorat qilish. O‘zbekiston uchun: eskirayotgan ko‘priklar va og‘ir yuk mashinalari muammosida aktivlarni boshqarish va yuk nazoratini tashkil etishning ixcham namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623643,
+  "updatedAt": 1797567623643
+ },
+ {
+  "id": "a20261218-07",
+  "ident": "YR-20261218-07",
+  "title": "LTA Public Street Lighting System Guidelines — Guidelines to the Submission of Design Drawings for Public Street Lighting, Cycling Path Lighting, Footpath Lighting and Zebra Crossing Flashing Beacon Lighting System (June 2025)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘cha yoritilishi",
+   "yoritilganlik me’yori",
+   "piyodalar o‘tish joyi",
+   "velo yo‘lak",
+   "street lighting",
+   "уличное освещение"
+  ],
+  "abs": "LTA guidelines (dated 1 June 2025) for designing and submitting public street, cycling path, footpath and zebra-crossing beacon lighting. Key criteria include a minimum uniformity of 0.3, minimum average illuminance of 20 lux on expressways and major roads (30 lux in conflict areas) and 10 lux on minor/residential roads (15 lux in conflict areas), luminaire power factor of at least 0.90, THD of 15% or less and a 10-year manufacturer warranty.",
+  "link": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/Driving/Road_Safety/LTA%20Street%20lighting%20Guidelines.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Singapur: ko‘chalar, velo yo‘laklar va piyoda yo‘llarini yoritish bo‘yicha LTA qo‘llanmasi (2025)",
+    "ab": "Singapur Quruqlik transporti boshqarmasining yo‘l yoritilishini loyihalash va chizmalarni topshirish qo‘llanmasi (2025-yil iyun). Asosiy me’yorlar: tekislik koeffitsiyenti kamida 0,3; tezyurar va magistral yo‘llarda o‘rtacha yoritilganlik kamida 20 lyuks (kesishuv zonalarida 30), kichik va turar-joy ko‘chalarida 10 lyuks (15); chiroqlar quvvat koeffitsiyenti ≥0,90, garmonik buzilish ≤15%, ishlab chiqaruvchi kafolati 10 yil. O‘zbekiston uchun: shahar ko‘chalari va piyoda o‘tish joylarida LED yoritishni joriy etishda yo‘l harakati xavfsizligi va energiya tejamkorligi bo‘yicha aniq raqamli mezonlar."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623644,
+  "updatedAt": 1797567623644
+ },
+ {
+  "id": "a20261218-08",
+  "ident": "YR-20261218-08",
+  "title": "Infrastructure Design Criteria (IDC), Volume D: Bus Infrastructure — Part I: Bus Interchange Requirements (Revision A1, June 2026)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtobus bekati",
+   "avtobus terminali",
+   "jamoat transporti infratuzilmasi",
+   "loyihalash mezonlari",
+   "bus interchange",
+   "автобусный терминал"
+  ],
+  "abs": "Revision A1 (June 2026) of LTA's Infrastructure Design Criteria Volume D, Part I, setting design requirements for bus interchanges in Singapore. The IDC series is to replace LTA's Architectural Design Criteria from March 2027.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/TransportInfrastructure/IDC_revA1_2023/IDC_VOLD1_BusInterchangeRequirements_RevA1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Singapur LTA infratuzilma loyihalash mezonlari, D jild: avtobus infratuzilmasi — avtobus terminallari talablari (2026)",
+    "ab": "LTA ning 2026-yil iyundagi A1 tahriri: avtobus almashinuv terminallarini (interchange) loyihalash talablari — joylashuv, platformalar, yo‘lovchi oqimi, qulaylik va xizmat ko‘rsatish talablari. IDC turkumi 2027-yil martdan eski Arxitektura loyihalash mezonlarini almashtiradi. O‘zbekiston uchun: Toshkent va viloyat markazlarida avtobus terminallari va BRT bekatlarini loyihalashda zamonaviy xalqaro talablar namunasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623645,
+  "updatedAt": 1797567623645
+ },
+ {
+  "id": "a20261218-09",
+  "ident": "YR-20261218-09",
+  "title": "Infrastructure Design Criteria (IDC), Volume A: Introduction & Objectives (Revision A1, November 2022)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "loyihalash mezonlari",
+   "transport infratuzilmasi",
+   "inklyuzivlik",
+   "barqarorlik",
+   "design criteria",
+   "критерии проектирования"
+  ],
+  "abs": "Introductory volume (Revision A1, November 2022) of LTA's Infrastructure Design Criteria, stating the scope, structure and design objectives that apply across the rail, commuter and bus infrastructure volumes. The IDC is to replace the Architectural Design Criteria from March 2027.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/TransportInfrastructure/IDC_revA1_2023/IDC_VolA_RevA1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Singapur LTA infratuzilma loyihalash mezonlari, A jild: kirish va maqsadlar (2022)",
+    "ab": "LTA infratuzilma loyihalash mezonlari turkumining kirish jildi (A1 tahriri, 2022-yil noyabr): rels, yo‘lovchi va avtobus infratuzilmasi jildlari uchun umumiy qamrov, tuzilma va loyihalash maqsadlari (xavfsizlik, qulaylik, inklyuzivlik, barqarorlik). O‘zbekiston uchun: transport infratuzilmasi me’yorlarini jildlarga ajratib, umumiy maqsadlardan aniq talablarga o‘tadigan tizim yaratishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623646,
+  "updatedAt": 1797567623646
+ },
+ {
+  "id": "a20261218-10",
+  "ident": "YR-20261218-10",
+  "title": "Street Works Proposals relating to Development Works: Submission Requirements for DG and CG Stage (September 2025)",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘cha ishlari loyihasi",
+   "ruxsatnoma",
+   "chizmalar talablari",
+   "harakatni tashkil etish",
+   "street works submission",
+   "проект уличных работ"
+  ],
+  "abs": "LTA checklist (September 2025) of what a qualified person must include in street-works proposals linked to development works at the Design Gateway and Construction Gateway stages, including drawing scales, general items A1–A13, detailed plans E1–E8 and traffic plans F1–F9. LTA may reject incomplete submissions.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/submission_requirements_for_dg_and_cg_stage.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Singapur: qurilish bilan bog‘liq ko‘cha ishlari loyihalarini topshirish talablari (2025)",
+    "ab": "LTA ning 2025-yil sentyabrdagi ro‘yxati: yangi qurilishlar sababli ko‘chalarda bajariladigan ishlar loyihasini loyiha (DG) va qurilish (CG) bosqichlarida topshirishda nimalar bo‘lishi kerakligi — chizma masshtablari (1:100–1:1000 rejalar, 1:5–1:20 detallar), umumiy bandlar A1–A13, batafsil rejalar E1–E8 va harakatni tashkil etish rejasi F1–F9; to‘liq bo‘lmagan hujjatlar rad etiladi. O‘zbekiston uchun: shahar ko‘chalarida qurilish ishlariga ruxsat berish jarayonini shaffof va standart qilishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623647,
+  "updatedAt": 1797567623647
+ },
+ {
+  "id": "a20261218-11",
+  "ident": "YR-20261218-11",
+  "title": "Warm Mix Asphalt Could Reshape Road Building Across Southeast Asia (KICT pilot on National Highway 1, Viet Nam)",
+  "authors": [
+   "Anthony Davis (Highways Today)"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iliq asfalt",
+   "WMA",
+   "CO2 kamaytirish",
+   "iz hosil bo‘lishi",
+   "warm mix asphalt",
+   "тёплый асфальтобетон"
+  ],
+  "abs": "Trade-press article (27 July 2026) on a KICT-led pilot in Viet Nam: a 150 m strip on National Highway 1 compares hot-mix with warm-mix asphalt produced 20–30 °C cooler using a diamine-based wax plus polymer additive. Laboratory tests on construction samples showed about 10% higher cracking resistance and 28% higher rutting resistance, both mixes passed the 80% retained-strength moisture criterion, and earlier study data indicate at least 15% lower energy use and 18% lower CO2; a 12-month field evaluation under traffic is planned.",
+  "link": "https://highways.today/2026/07/27/warm-mix-asphalt-southeast-asia/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Iliq asfalt aralashmasi: Koreya KICT instituti Vyetnamda tajriba uchastkasi qurdi (2026)",
+    "ab": "Koreya qurilish texnologiyalari instituti (KICT) Vyetnamning 1-milliy yo‘lida 150 m tajriba uchastkasida oddiy issiq asfalt bilan 20–30 °C pastroq haroratda tayyorlangan iliq asfaltni (diamin asosli mum + polimer qo‘shimcha) solishtirmoqda. Laboratoriyada iliq aralashma yoriqbardoshligi ~10%, izbardoshligi ~28% yuqori chiqqan, ikkalasi ham namlikka chidamlilik bo‘yicha 80% mezonidan o‘tgan; energiya sarfi kamida 15%, CO2 kamida 18% kamayadi; 12 oylik dala kuzatuvi rejalashtirilgan. O‘zbekiston uchun: issiq iqlim va og‘ir yuklarda iz hosil bo‘lishiga chidamli, yoqilg‘i tejaydigan iliq asfalt texnologiyasini sinab ko‘rish uchun yaqin mintaqaviy tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623648,
+  "updatedAt": 1797567623648
+ },
+ {
+  "id": "a20261218-12",
+  "ident": "YR-20261218-12",
+  "title": "Mechanical response and damage analysis of asphalt pavement subjected to wheel loads in seasonally cold region (輪荷重を受ける積雪寒冷地のアスファルト舗装の構造解析手法の提案)",
+  "authors": [
+   "SI Junling"
+  ],
+  "org": "Hokkaido universiteti (Yaponiya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "asfalt qoplama",
+   "sovuq iqlim",
+   "rezilient modul",
+   "iz hosil bo‘lishi",
+   "doctoral thesis",
+   "асфальтобетонное покрытие"
+  ],
+  "abs": "Doctoral dissertation (Doctor of Engineering), Hokkaido University, Graduate School of Engineering, conferred 25 December 2023 (No. 15678). The author develops a 3D thermo-hydro-mechanical finite element model with stress-dependent resilient modulus and a modified rutting criterion, covering environmental effects, rainfall infiltration and modulus evaluation, to improve Japan's theoretical pavement design method for cold regions, with field validation of moisture, temperature, fatigue life and modulus. Abstract (CC BY 4.0) and full text are listed in the open repository.",
+  "link": "https://eprints.lib.hokudai.ac.jp/dspace/handle/2115/91188",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mavsumiy sovuq hududda g‘ildirak yuki ostidagi asfalt qoplamaning mexanik javobi va shikastlanish tahlili (PhD, Xokkaydo universiteti, 2023)",
+    "ab": "Doktorlik dissertatsiyasi (Xokkaydo universiteti, 2023): muallif harorat, namlik va yuk ta’sirini birga hisoblaydigan 3D termo-gidro-mexanik chekli elementlar modelini, kuchlanishga bog‘liq rezilient modul va takomillashtirilgan iz hosil bo‘lish mezonini ishlab chiqib, Yaponiyaning sovuq hududlar uchun nazariy qoplama hisoblash usulini yaxshilagan; namlik, harorat, charchoq muddati va modul dala o‘lchovlari bilan tekshirilgan. O‘zbekiston uchun: tog‘li va sovuq qishli hududlarda (muzlash–erish, yomg‘ir suvining singishi) yo‘l kiyimini mexanik-empirik hisoblashga o‘tishda foydali metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623649,
+  "updatedAt": 1797567623649
+ },
+ {
+  "id": "a20261218-13",
+  "ident": "YR-20261218-13",
+  "title": "Laboratory-based study of viscoelastic, viscoplastic and fatigue damage of asphalt concrete",
+  "authors": [
+   "M. M. Alamnie"
+  ],
+  "org": "Agder universiteti (Norvegiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "asfaltbeton",
+   "charchoq",
+   "qovushqoq-elastiklik",
+   "iz hosil bo‘lishi",
+   "doctoral thesis",
+   "усталость асфальтобетона"
+  ],
+  "abs": "Doctoral thesis, University of Agder (Norway), 2024, consisting of a summary and six appended papers. Uniaxial and triaxial linear viscoelastic tests and axial versus indirect tensile stiffness tests were compared: LVE properties showed triaxiality at intermediate and high temperatures, IDT and axial stiffness correlated at low and intermediate but not at high temperatures, and the interaction of permanent deformation and fatigue damage was found to govern the damage mechanism.",
+  "link": "https://uia.brage.unit.no/uia-xmlui/handle/11250/3126749",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbetonning qovushqoq-elastik, qovushqoq-plastik va charchoq shikastlanishini laboratoriyada o‘rganish (PhD, Agder universiteti, 2024)",
+    "ab": "Norvegiyadagi doktorlik dissertatsiyasi (2024, 6 ta maqola asosida): bir o‘qli va uch o‘qli chiziqli qovushqoq-elastik sinovlar hamda o‘q bo‘ylab va bilvosita cho‘zilish (IDT) bikirligi taqqoslangan. O‘rta va yuqori haroratda xossalar uch o‘qli kuchlanish holatiga bog‘liq bo‘lishi, IDT va o‘q bikirligi past/o‘rta haroratda mos kelib, yuqori haroratda mos kelmasligi, shikastlanishda qoldiq deformatsiya va charchoq o‘zaro ta’siri hal qiluvchi ekani ko‘rsatilgan. O‘zbekiston uchun: yozda +60 °C gacha qiziydigan qoplamalarda IDT natijalariga tayanib bo‘lmasligi va iz hosil bo‘lishi bilan charchoqni birga baholash zarurligi haqida muhim xulosa."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623650,
+  "updatedAt": 1797567623650
+ },
+ {
+  "id": "a20261218-14",
+  "ident": "YR-20261218-14",
+  "title": "Fatigue behavior of steel reinforced resin connectors for fibre-polymer composite bridge decks",
+  "authors": [
+   "A. Christoforidou"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "kompozit ko‘prik plitasi",
+   "GFRP",
+   "charchoq",
+   "ulagichlar",
+   "ko‘prik rekonstruksiyasi",
+   "doctoral thesis",
+   "композитная плита моста"
+  ],
+  "abs": "Doctoral thesis, Delft University of Technology (Steel & Composite Structures), defended 4 July 2025 (DOI 10.4233/uuid:4aa40c38-d549-4386-8635-a425fffe4f36), full text listed in the open repository. It studies injected steel-reinforced resin (iSRR) shear connectors joining GFRP bridge decks to steel girders through cyclic shear fatigue tests at material and connector level, temperature and moisture tests and FE analysis, and proposes a fatigue detail category and a continuum-damage-based degradation model; the motivation is Rijkswaterstaat's need to renovate about 50 bridges per year over three decades.",
+  "link": "https://repository.tudelft.nl/record/uuid:4aa40c38-d549-4386-8635-a425fffe4f36",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shisha tolali polimer kompozit ko‘prik plitalari uchun po‘lat bilan armaturalangan smola ulagichlarining charchoq xatti-harakati (PhD, TU Delft, 2025)",
+    "ab": "TU Delft doktorlik dissertatsiyasi (2025): eski po‘lat ko‘priklarning og‘ir beton plitasini yengil GFRP kompozit plita bilan almashtirishda ishlatiladigan iSRR (injeksiya qilingan po‘lat-smola) ulagichlari siklik siljish yuklari, harorat va namlik ta’sirida sinalgan, chekli elementlar tahlili bajarilgan; ulagichlar uchun charchoq toifasi va shikastlanish modeli taklif etilgan. Niderlandiyada 30 yil davomida har yili ~50 ko‘prikni ta’mirlash zarurati asosiy sabab. O‘zbekiston uchun: eskirgan po‘lat ko‘priklarni yuk ko‘tarish qobiliyatini oshirib, tez rekonstruksiya qilishning istiqbolli yo‘nalishi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623651,
+  "updatedAt": 1797567623651
+ },
+ {
+  "id": "a20261218-15",
+  "ident": "YR-20261218-15",
+  "title": "Advancing FAA Asphalt Mix Design: Evaluation of Rutting Mechanical Tests for Balanced Mix Design",
+  "authors": [
+   "Nicole George Elias"
+  ],
+  "org": "Nevada universiteti, Reno (AQSh)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "muvozanatlashgan aralashma loyihasi",
+   "BMD",
+   "iz hosil bo‘lishi sinovi",
+   "aerodrom asfalti",
+   "balanced mix design",
+   "колееобразование"
+  ],
+  "abs": "Dissertation (2024) in the University of Nevada, Reno repository, abstract openly available. It develops preliminary rutting test criteria for FAA airfield asphalt mixtures within Balanced Mix Design using Asphalt Pavement Analyzer, high-temperature IDT and Hamburg wheel tracking data, recommends 62 mm gyratory specimens at 7±0.5% air voids (molded) or 5±0.5% (cut), anchors criteria to the FAA limit of 10 mm APA rut depth after 4,000 cycles at 250 psi, and notes HWTT results were affected by stripping.",
+  "link": "https://scholarwolf.unr.edu/items/6c1cc95b-c0a4-410b-aea4-53d0c59497e1",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "FAA asfalt aralashmasi loyihasini takomillashtirish: muvozanatlashgan loyihalash uchun iz hosil bo‘lish sinovlarini baholash (dissertatsiya, Nevada universiteti, 2024)",
+    "ab": "AQShdagi dissertatsiya (2024): aerodrom asfalt aralashmalari uchun «muvozanatlashgan aralashma loyihasi» (BMD) doirasida APA, yuqori haroratli IDT va Gamburg g‘ildirak izi sinovlari asosida iz hosil bo‘lish mezonlari ishlab chiqilgan; 62 mm namunalarni 7±0,5% (qoliplangan) yoki 5±0,5% (kesilgan) g‘ovaklikda sinash tavsiya etilgan, FAA chegarasi — 250 psi bosimda 4000 sikldan keyin APA izi 10 mm dan oshmasligi; Gamburg sinoviga namlikdan parchalanish ta’sir qilgani qayd etilgan. O‘zbekiston uchun: issiq iqlimda aralashmani faqat hajmiy usul emas, balki izbardoshlik sinovlari bilan tanlashga o‘tishda tayyor sinov rejimlari."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797567623652,
+  "updatedAt": 1797567623652
  }
 ]
