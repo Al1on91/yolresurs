@@ -72179,5 +72179,137 @@
   "fileSize": 0,
   "createdAt": 1797567623652,
   "updatedAt": 1797567623652
+ },
+ {
+  "id": "a20261218-16",
+  "ident": "YR-20261218-16",
+  "title": "Starkregen- und überflutungsbedingte Schäden an Bundesfernstraßen – Schadensanalyse und Aufstellung von Ursache-Wirkungs-Mechanismen (BASt-Bericht S 234)",
+  "authors": [
+   "Zeißler A.",
+   "Leischner S.",
+   "Blasl A.",
+   "Stamm J.",
+   "Zimmermann R.",
+   "Helbig U.",
+   "Roth M.",
+   "Nande G."
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "kw": [
+   "jala va suv toshqini",
+   "yo‘l zararlari",
+   "iqlimga moslashuv",
+   "sel / паводок",
+   "ливневые осадки",
+   "federal roads",
+   "climate-resilient roads"
+  ],
+  "abs": "After the July 2021 flood, the project analysed damage to federal trunk roads in North Rhine-Westphalia and Rhineland-Palatinate. Five damage cases were modelled with hydronumerical and structural calculations to derive cause-and-effect mechanisms and recommendations for climate-resilient road construction.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-s/2026-2025/s234.html",
+  "pages": 0,
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kuchli yomg‘ir va suv toshqinidan magistral yo‘llarning shikastlanishi — zarar tahlili va sabab-oqibat mexanizmlari",
+    "ab": "Hisobotda 2021-yil iyul toshqinidan keyin Germaniya federal yo‘llaridagi zararlar tahlil qilingan: beshta turli zarar holati tanlanib, gidravlik va konstruktiv hisob modellari orqali sabab-oqibat mexanizmlari aniqlangan. Natijada iqlimga moslashgan, chidamli yo‘l qurilishi bo‘yicha tavsiyalar berilgan (108 bet, bepul yuklab olinadi). O‘zbekiston uchun sel va yomg‘irdan yo‘l asosi va drenajini loyihalashda foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797587580200,
+  "updatedAt": 1797587580200
+ },
+ {
+  "id": "a20261218-17",
+  "ident": "YR-20261218-17",
+  "title": "Leitfaden – Strategischer Einsatz von Monitoring für Ingenieurbauwerke (BASt-Bericht B 210)",
+  "authors": [
+   "Wedel F.",
+   "Pitters S.",
+   "Hille F.",
+   "Herrmann R.",
+   "Schneider R."
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "de",
+  "ftype": "WEB",
+  "kw": [
+   "ko‘priklar monitoringi",
+   "muhandislik inshootlari",
+   "qo‘llanma",
+   "мониторинг мостов",
+   "Leitfaden",
+   "bridge monitoring",
+   "cost-benefit"
+  ],
+  "abs": "Guideline on the strategic use of monitoring for engineering structures, especially bridges, covering planning, execution, data management and cost-benefit analysis. Based on literature research, expert interviews, a survey and a workshop; defines eleven monitoring use cases and adds a brochure with checklists for tendering.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-b/2026-2025/b-210.html",
+  "pages": 0,
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Muhandislik inshootlari uchun monitoringdan strategik foydalanish bo‘yicha qo‘llanma",
+    "ab": "Qo‘llanma ko‘priklar va boshqa inshootlar monitoringini rejalashtirish, o‘tkazish, ma’lumotlarni boshqarish va xarajat-foyda tahlilini qamrab oladi; o‘n bitta monitoring holati belgilangan, tender uchun nazorat ro‘yxatlari berilgan (154 bet, bepul). O‘zbekiston ko‘priklarini holatiga qarab saqlashda monitoring tizimini tizimli joriy etish uchun amaliy asos bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797587580201,
+  "updatedAt": 1797587580201
+ },
+ {
+  "id": "a20261218-18",
+  "ident": "YR-20261218-18",
+  "title": "Konzeptionelle Untersuchung zur Zusammenführung von Komponenten des Digital Twins Brücke (BASt-Bericht B 211)",
+  "authors": [
+   "Zinke T.",
+   "Reymer S.",
+   "Schumann R.",
+   "Kosse S.",
+   "König M.",
+   "Wedel F.",
+   "Schneider S.",
+   "Marx S."
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "de",
+  "ftype": "WEB",
+  "kw": [
+   "raqamli egizak",
+   "ko‘priklar",
+   "BIM",
+   "цифровой двойник моста",
+   "Digital Twin",
+   "Linked Data",
+   "bridge life-cycle"
+  ],
+  "abs": "The project develops an overall concept for modular digital twins of bridges to move from reactive to predictive life-cycle management. Use cases integrate heterogeneous existing data sources in the operating phase; implementation builds on a Linked Data approach.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-b/2026-2025/b-211.html",
+  "pages": 0,
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik raqamli egizagi komponentlarini birlashtirish bo‘yicha konseptual tadqiqot",
+    "ab": "Hisobotda ko‘priklar uchun modulli raqamli egizak konsepsiyasi ishlab chiqilgan: past darajada holat, ishonchlilik va qolgan xizmat muddati, yuqori darajada bashorat beriladi; mavjud turli ma’lumot manbalari Linked Data yondashuvi asosida birlashtiriladi (167 bet, bepul). O‘zbekistonda ko‘priklarni reaktiv ta’mirdan bashoratli boshqaruvga o‘tkazishda raqamli egizak g‘oyasi uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797587580202,
+  "updatedAt": 1797587580202
  }
 ]
