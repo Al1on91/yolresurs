@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-12-18",
  "items": [
+  {
+   "id": "rrrsp-w07",
+   "kind": "tender",
+   "title": "Samarqand viloyati qishloq yo‘llarini tiklash va natijaga asoslangan saqlash (3 lot, qayta tender)",
+   "ref": "RRRSP-W07",
+   "org": "Avtomobil yo‘llari qo‘mitasi («Avtoyo‘linvest» agentligi)",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2027-01-20",
+   "issued": "2026-12-14",
+   "desc": "Bir bosqichli, bir konvertli qayta tender: Samarqand viloyatidagi 30V toifali qishloq yo‘llari (1-lot 16,31 km, 2-lot 15,63 km, 3-lot 27,40 km) tiklanadi va natijaga asoslangan saqlanadi. Takliflar 20.01.2027 soat 15:00 gacha (Toshkent vaqti), tender oldi uchrashuvi 07.01.2027.",
+   "u": "https://www.adb.org/node/1199291"
+  },
   {
    "id": "tubitak-2026",
    "kind": "grant",
