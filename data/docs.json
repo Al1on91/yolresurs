@@ -72791,5 +72791,752 @@
   "fileSize": 0,
   "createdAt": 1797587580202,
   "updatedAt": 1797587580202
+ },
+ {
+  "id": "a20261219-01",
+  "ident": "YR-20261219-01",
+  "title": "Integration and Operation of an Advanced Weigh-in-Motion (A-WIM) System for Autonomous Enforcement of Overweight Trucks",
+  "authors": [
+   "Hani Nassif",
+   "Kaan Ozbay",
+   "Chaekuk Na",
+   "Peng Lou"
+  ],
+  "org": "C2SMART / NYU Tandon / Rutgers (AQSh)",
+  "cat": "report",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "og‘ir yuk nazorati",
+   "harakatdagi tortish (WIM)",
+   "weigh-in-motion",
+   "контроль перегруза",
+   "ALPR",
+   "ko‘prik yuklamasi"
+  ],
+  "abs": "Final report of the C2SMART centre on a smart-roadway testbed on the Brooklyn-Queens Expressway, comparing quartz and piezopolymer weigh-in-motion sensors and linking WIM records with licence-plate recognition for automated enforcement of overweight trucks. Quartz WIM layouts achieved gross-weight errors below 5%, and site-specific live-load factors were derived for bridge load rating.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/68081/dot_68081_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ortiqcha yuklangan yuk mashinalarini avtomatik jazolash uchun ilg‘or harakatdagi tortish (A-WIM) tizimini joriy etish va ishlatish",
+    "ab": "Nyu-Yorkdagi BQE magistralida kvars (Kistler) va piezopolimer WIM datchiklari solishtirildi: kvars datchiklarining 2–3 qatorli joylashuvida umumiy vazn xatosi 5% dan kam bo‘ldi, WIM ma’lumotlari raqam taniydigan kameralar (ALPR) bilan birlashtirilib, yuk mashinalarining taxminan 71% i (raqami tushgani hisobga olinsa ~89%) aniqlandi. Hisobotda ko‘rsatilishicha, statsionar tarozilar yuk mashinalarining atigi 0,14% ini ushlagan, WIM esa haqiqiy ortiqcha yuklanganlar ulushini 6,4% deb ko‘rsatgan. O‘zbekiston yo‘llarida og‘ir yuk mashinalari qoplamani tez buzayotgani uchun to‘xtatmasdan tortish va avtomatik jarima tizimi yo‘l va ko‘priklarni asrashning samarali vositasi bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933389,
+  "updatedAt": 1797653933389
+ },
+ {
+  "id": "a20261219-02",
+  "ident": "YR-20261219-02",
+  "title": "Certification Approaches for Weigh-In-Motion Systems in Law Enforcement Applications (NIST SP 2200-05)",
+  "authors": [
+   "Jan Konijnenburg",
+   "Loren Minnich",
+   "Katrice A. Lippa",
+   "Tanvi Pandya",
+   "James Willis"
+  ],
+  "org": "NIST (AQSh)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "harakatdagi tortish",
+   "WIM sertifikatlash",
+   "weigh-in-motion",
+   "метрология",
+   "og‘ir yuk nazorati",
+   "OIML R 134"
+  ],
+  "abs": "NIST special publication reviewing how weigh-in-motion systems could be certified for direct legal enforcement, comparing ASTM E1318, COST 323 and OIML R 134 accuracy classes and reporting a certification test on the Brooklyn-Queens Expressway. It discusses tolerances, scale divisions and the requirement that legal use applies to all measurements, not 95%.",
+  "link": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2200-05.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Huquqni muhofaza qilishda harakatdagi tortish (WIM) tizimlarini sertifikatlash yondashuvlari",
+    "ab": "AQSh Milliy standartlar va texnologiyalar instituti hujjati WIM tizimlarini to‘g‘ridan-to‘g‘ri jarima solishda ishlatish uchun metrologik talablarni tahlil qiladi: BQE magistralida kuniga ~25 ming yuk mashinasi o‘tib, ularning 10% dan ortig‘i ortiqcha yuklangani qayd etilgan; COST 323 aniqlik sinflari 5% (A) dan 25% (D) gacha, OIML R 134 da 0,2–10%. Hujjat 2023-yil oktabrda o‘tkazilgan dala sertifikatlash sinovini ham bayon qiladi. O‘zbekistonda avtomatik o‘lchov-nazorat punktlarini joriy etishda WIM natijasini qonuniy dalil sifatida qabul qilish uchun qanday metrologik tartib kerakligini ko‘rsatib beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933390,
+  "updatedAt": 1797653933390
+ },
+ {
+  "id": "a20261219-03",
+  "ident": "YR-20261219-03",
+  "title": "Development and Verification of Test Procedures for Detecting Overloading and Improper Loading in Commercial Vehicles Using a High-Speed Weigh-in-Motion System: A Case Study in Republic of Korea",
+  "authors": [
+   "Ji-Won Jin",
+   "Chan-Woong Choi"
+  ],
+  "org": "Korea Testing Laboratory (Koreya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yuqori tezlikli WIM",
+   "ortiqcha yuklanish",
+   "HS-WIM",
+   "перегруз",
+   "yuk mashinalari",
+   "sinov tartibi"
+  ],
+  "abs": "Applied Sciences 15, 11928 (open access). Proposes and validates test procedures for high-speed WIM at the Saemangeum testbed using twelve scenarios of load, speed, driving pattern and weather; a 7-axle truck at 110% load was weighed with 98.8% total-weight accuracy and lane deviations and over-dimension loads were all detected without false positives.",
+  "link": "https://mdpi-res.com/d_attachment/applsci/applsci-15-11928/article_deploy/applsci-15-11928.pdf?version=1762769023",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori tezlikli WIM tizimi yordamida tijorat avtomobillarining ortiqcha va noto‘g‘ri yuklanishini aniqlash sinov tartiblarini ishlab chiqish va tekshirish: Koreya misoli",
+    "ab": "Koreyada 12 ta ssenariy (yuk 0–110%, tezlik 50/70/90 km/soat, harakat uslubi, ob-havo) bo‘yicha har biri 10 martadan sinov o‘tkazildi: 110% yuklangan 7 o‘qli yuk mashinasida o‘q yuklamalari 98,4–99,2%, umumiy vazn 98,8% aniqlikda o‘lchandi, chiziqdan chetga chiqish va gabaritdan oshgan yuklar xatosiz aniqlandi. Maqola WIM uskunasini qabul qilish sinovlari uchun tayyor metodika beradi. O‘zbekistonda xarid qilinadigan WIM tizimlarini o‘rnatishdan oldin shunday mustaqil sinov tartibini qo‘llash sifatsiz uskunadan himoya qiladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933391,
+  "updatedAt": 1797653933391
+ },
+ {
+  "id": "a20261219-04",
+  "ident": "YR-20261219-04",
+  "title": "Full-Scale Dynamic Wireless Power Transfer and Pilot Project Implementation (FHWA/IN/JTRP-2024/11)",
+  "authors": [
+   "Oscar Andrés Moncada",
+   "Zainab Imran",
+   "Connor Vickers",
+   "Konstantina Gkritza",
+   "Steven Pekarek",
+   "Dionysios Aliprantis",
+   "Aaron Brovont",
+   "Behnam Jahangiri",
+   "John E. Haddock"
+  ],
+  "org": "Purdue University / INDOT (AQSh)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "elektrlashtirilgan yo‘l",
+   "simsiz quvvat uzatish",
+   "dynamic wireless power transfer",
+   "электрифицированная дорога",
+   "elektromobil",
+   "qoplama"
+  ],
+  "abs": "Joint Transportation Research Program report describing a three-phase transmitter–receiver design for dynamic wireless charging of vehicles from the pavement, its structural, thermal and electromagnetic validation in flexible and rigid test sections at an accelerated pavement testing facility, and the plan for a quarter-mile pilot on US-231 for heavy-duty electric trucks at about 230 kW.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/76984",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "To‘liq miqyosli harakatdagi simsiz quvvat uzatish (DWPT) va pilot loyihani amalga oshirish",
+    "ab": "Purdue universiteti qoplama ichiga joylashtiriladigan uch fazali uzatgich–qabul qilgich tizimini ishlab chiqdi: u turli toifadagi avtomobillarga quvvat uzatadi va bir fazali tizimlardagi quvvat tebranishini kamaytiradi; egiluvchan va qattiq qoplama uchastkalarida tuzilmaviy, issiqlik va elektromagnit sinovlar o‘tkazildi hamda og‘ir elektr yuk mashinalari uchun ~230 kVt quvvatli 400 metrlik sinov uchastkasi loyihalandi. Bu yo‘l harakat paytida transportni zaryadlaydigan yangi infratuzilma yo‘nalishi. O‘zbekistonda elektr transport rivojlanayotgani sababli kelajakdagi magistral yo‘llarni loyihalashda bunday texnologiyaning qoplama konstruksiyasiga ta’sirini bilish foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933392,
+  "updatedAt": 1797653933392
+ },
+ {
+  "id": "a20261219-05",
+  "ident": "YR-20261219-05",
+  "title": "Molecular Dynamics-Based Study of Graphene/Asphalt Mechanism of Interaction",
+  "authors": [
+   "Yinghua Fan",
+   "Lijun Sun",
+   "Chenqi Zhang",
+   "Jinzhi Xu",
+   "Jingwen Liu",
+   "Chun Wang"
+  ],
+  "org": "Tongji University (Xitoy)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "grafen",
+   "bitum modifikatsiyasi",
+   "graphene",
+   "графен",
+   "molekulyar dinamika",
+   "SBS"
+  ],
+  "abs": "Applied Sciences 14, 6168 (open access). Molecular dynamics simulations (COMPASS force field) of graphene in base, SBS-modified and rubber-modified asphalts show that interfacial binding is strongest with rubber-modified asphalt and is governed mainly by van der Waals forces; multi-layer graphene benefits base asphalt, while small graphene sheets help low-temperature performance of polymer-modified binders.",
+  "link": "https://www.mdpi.com/2076-3417/14/14/6168",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Grafen va bitumning o‘zaro ta’sir mexanizmini molekulyar dinamika asosida o‘rganish",
+    "ab": "Tongji universiteti olimlari grafenning oddiy (70#), SBS va rezina kukuni bilan modifikatsiyalangan bitumlar bilan bog‘lanishini kompyuterda modellashtirdi: eng kuchli bog‘lanish rezina-modifikatsiyalangan bitumda, keyin SBS va oddiy bitumda kuzatildi; bog‘lanish asosan van-der-Vaals kuchlari hisobiga, ko‘p qatlamli grafen oddiy bitumni, kichik o‘lchamli grafen esa polimer-bitumning past haroratdagi xossasini yaxshilaydi. Bu nano-qo‘shimchalarni qaysi bitumga qanday qo‘shish kerakligini tushuntiradi. O‘zbekistonda bitum sifati muammo bo‘lgani va issiq iqlimda iz hosil bo‘lishi ko‘p uchragani uchun yangi modifikatorlarni tanlashda bu natijalar ilmiy asos bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933393,
+  "updatedAt": 1797653933393
+ },
+ {
+  "id": "a20261219-06",
+  "ident": "YR-20261219-06",
+  "title": "Research on the mechanical properties and microstructure of saline soil subgrade improved by steel slag powder and lime",
+  "authors": [
+   "Peirong Liu",
+   "Shiyu Long",
+   "Zhenping Huang",
+   "Xin Shen",
+   "Guodong Li",
+   "Jinghong Su",
+   "Jie Zhu"
+  ],
+  "org": "Guangxi Nanning Second Ring Expressway Co. (Xitoy)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sho‘rxok grunt",
+   "yo‘l poyi",
+   "po‘lat shlak",
+   "засолённый грунт",
+   "ohak",
+   "saline soil",
+   "grunt mustahkamlash"
+  ],
+  "abs": "Frontiers in Materials 13 (2026), open access. Saline subgrade soil was stabilised with steel slag powder and lime; the best mix (15% admixture, 75% slag and 25% lime, 28-day curing) raised unconfined compressive strength to about 403 kPa, roughly 3.8 times the untreated soil, and cohesion from 11.8 to 54.2 kPa, with C-S-H and calcium carbonate formation confirmed by SEM-EDS and XRD.",
+  "link": "https://www.frontiersin.org/articles/10.3389/fmats.2026.1751820/full",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Po‘lat shlak kukuni va ohak bilan yaxshilangan sho‘rxok grunt yo‘l poyining mexanik xossalari va mikrotuzilishi",
+    "ab": "Sho‘rxok grunt 15% qo‘shimcha (75% po‘lat shlak kukuni + 25% ohak), 4,48% namlik va 28 kunlik qotishda eng yaxshi natija berdi: bir o‘qli siqilishdagi mustahkamlik ~403 kPa ga (ishlov berilmagan gruntdan ~3,8 baravar ko‘p), ilashish kuchi 11,8 dan 54,2 kPa ga oshdi, ichki ishqalanish burchagi deyarli o‘zgarmadi; mikroskopiya kalsiy gidrosilikatlari hosil bo‘lib, g‘ovaklik kamayganini ko‘rsatdi. Metallurgiya chiqindisi qimmat sementni qisman almashtiradi. Qoraqalpog‘iston, Xorazm, Buxoro va Sirdaryodagi sho‘rxok gruntlarda yo‘l poyini mustahkamlash hamda Olmaliq va Bekoboddagi shlaklardan foydalanish uchun bevosita qiziqarli yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933394,
+  "updatedAt": 1797653933394
+ },
+ {
+  "id": "a20261219-07",
+  "ident": "YR-20261219-07",
+  "title": "Concrete bridge monitoring through spatially distributed fibre optic sensing",
+  "authors": [
+   "Numa Joy Bertola",
+   "Francesco Fabbricatore"
+  ],
+  "org": "University of Luxembourg (Lyuksemburg)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "optik tolali datchik",
+   "ko‘prik monitoringi",
+   "DFOS",
+   "мониторинг мостов",
+   "sinov yuklamasi",
+   "UHPFRC"
+  ],
+  "abs": "Peer-reviewed paper from the fib Symposium 2025 (pp. 3177–3184), open postprint. Distributed fibre optic sensing with about 2.6 mm resolution was used during static load tests with 26.5 t trucks on the 1958 Ferpècle bridge in Switzerland, revealing local strain peaks indicating cracks and cross-beam stiffening that point gauges would miss; extrapolated deflections matched LVDTs within about 0.1 mm.",
+  "link": "https://orbilu.uni.lu/handle/10993/65400",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Fazoviy taqsimlangan optik tolali sensorlar yordamida temir-beton ko‘prik monitoringi",
+    "ab": "Shveytsariyadagi 1958-yilda qurilgan 35 m oraliqli Ferpècle ko‘prigida (2023-yilda UHPFRC bilan kengaytirilgan) 26,5 tonnalik yuk mashinalari bilan 5 ta statik sinov o‘tkazilib, ~2,6 mm aniqlikdagi taqsimlangan optik tola datchiklari bilan deformatsiya o‘lchandi: tola yoriqlar joyini ko‘rsatuvchi mahalliy deformatsiya cho‘qqilarini va ko‘ndalang to‘sinlar ta’sirini aniqladi, hisoblangan egilishlar LVDT bilan o‘rtacha 0,1 mm farq qildi. Bitta tola yuzlab nuqtaviy datchik o‘rnini bosadi. O‘zbekistondagi eskirgan ko‘priklarni sinash va qayta tiklashdan keyin kuzatishda bunday arzon va zich o‘lchov usuli juda foydali bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933395,
+  "updatedAt": 1797653933395
+ },
+ {
+  "id": "a20261219-08",
+  "ident": "YR-20261219-08",
+  "title": "High-resolution distributed acoustic sensing for full-scale monitoring of an FRP–concrete composite bridge deck",
+  "authors": [
+   "Evangelia Georgantzia",
+   "Hammed Aminulai",
+   "William Powrie",
+   "Duncan Crump",
+   "David Milne",
+   "Ali Masoudi",
+   "Timothy Lee",
+   "Martynas Beresna",
+   "Gilberto Brambilla",
+   "Mehdi Kashani"
+  ],
+  "org": "University of Southampton (Buyuk Britaniya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "akustik datchik",
+   "FRP kompozit",
+   "ko‘prik plitasi",
+   "DAS",
+   "мониторинг",
+   "struktura holati"
+  ],
+  "abs": "Structures 86 (2026) 111392, open access (CC BY). A full-scale glass–carbon FRP girder with a cast-in-place concrete slab was tested in four-point bending and monitored with high-resolution distributed acoustic sensing on five fibres, validated against strain gauges, LVDTs and a 3D finite-element model; strain and deflection errors were within about 10% at 1 kHz sampling.",
+  "link": "https://eprints.soton.ac.uk/511192/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "FRP–beton kompozit ko‘prik plitasini to‘liq miqyosda kuzatish uchun yuqori aniqlikdagi taqsimlangan akustik sensorlar",
+    "ab": "Sautgempton universiteti shisha-uglerod tolali polimer (FRP) to‘sin va beton plitadan iborat ko‘prik elementini to‘rt nuqtali egilishda sinab, beshta optik tolada yuqori aniqlikdagi taqsimlangan akustik sensorlar (HR-DAS) ishlatdi: deformatsiya va egilish o‘lchovlari tenzodatchiklar va FE model bilan o‘rtacha 10% ichida mos keldi, o‘lchash chastotasi 1 kHz. Usul ham statik, ham dinamik holatni bitta tolada kuzatishga imkon beradi. O‘zbekistonda yangi engil kompozit ko‘priklar va ko‘prik monitoring tizimlarini rejalashtirishda istiqbolli texnologiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933396,
+  "updatedAt": 1797653933396
+ },
+ {
+  "id": "a20261219-09",
+  "ident": "YR-20261219-09",
+  "title": "Addressing Fly Ash Shortage with Limestone Calcined Clay Cement (VTRC 26-R52)",
+  "authors": [
+   "Amir Behravan",
+   "Zhangfan Jiang",
+   "Gabriel Arce",
+   "Lisa Colosi Peterson",
+   "Osman Ozbulut"
+  ],
+  "org": "VTRC / VDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "kam uglerodli sement",
+   "LC3",
+   "kalsinlangan gil",
+   "известняково-глиняный цемент",
+   "beton",
+   "kul o‘rnini bosuvchi"
+  ],
+  "abs": "Virginia Transportation Research Council final report testing limestone calcined clay cement (LC3) and calcined clays as replacements for fly ash and slag in VDOT concrete. Calcined clays proved more reactive than Class F fly ash, reduced workability, but at 30% dosage gave concrete comparable to or better than fly ash mixes; the report recommends permitting ASTM C618 Class N calcined clays.",
+  "link": "https://vtrc.virginia.gov/reports/all-reports/26-r52/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ohaktosh va kalsinlangan gil sementi (LC3) yordamida kul tanqisligini hal qilish",
+    "ab": "Virjiniya transport tadqiqot kengashi LC3 (50% klinker, 30% kalsinlangan gil, 15% ohaktosh, 5% gips) va kalsinlangan gillarni yo‘l betoni uchun sinadi: gil F sinfli kuldan faolroq, shlakka yaqin, lekin betonning harakatchanligini kamaytiradi (ko‘proq superplastifikator kerak); 30% miqdorda beton xossalari kulli betonga teng yoki undan yaxshi bo‘ldi va ASTM C618 N sinfli gillarni ruxsat etish tavsiya qilindi. LC3 sement ishlab chiqarishdagi CO₂ chiqindisini sezilarli kamaytiradi. O‘zbekistonda kaolin va gil zaxiralari ko‘p bo‘lgani uchun ko‘prik va sement-beton qoplamalarda kam uglerodli, arzonroq bog‘lovchini qo‘llash imkoniyatini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933397,
+  "updatedAt": 1797653933397
+ },
+ {
+  "id": "a20261219-10",
+  "ident": "YR-20261219-10",
+  "title": "Highway Readiness Assessment for SAE Levels of Automation and V2X Notification",
+  "authors": [
+   "Lorenzo Italiano",
+   "Federico Marino",
+   "Mattia Brambilla",
+   "Monica Nicoli",
+   "Giovanni Megna",
+   "Benedetto Carambia"
+  ],
+  "org": "Politecnico di Milano / Movyon (Italiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtonom transport",
+   "yo‘l tayyorligi",
+   "V2X",
+   "автономные автомобили",
+   "ISAD",
+   "raqamli yo‘l"
+  ],
+  "abs": "arXiv preprint 2605.25021 (May 2026). Proposes a Highway Readiness Index that scores static and semi-static road attributes, weighted by an expert survey, for each SAE automation level, and applies it to a 24 km A8/A26 motorway corridor in Italy in 100 m segments; levels scoring above 66% are broadcast to vehicles through V2X infrastructure messages, and roadworks or poor maintenance sharply reduce readiness.",
+  "link": "https://arxiv.org/pdf/2605.25021",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomagistralning SAE avtomatlashtirish darajalariga tayyorligini baholash va V2X orqali xabar berish",
+    "ab": "Milan politexnika universiteti va Autostrade per l’Italia guruhi yo‘l belgilari, chiziqlar, yo‘l holati kabi atributlarni 17 ekspert so‘rovi asosida baholovchi Avtomagistral tayyorlik indeksini (HRI) taklif qildi: 24 km uchastka 100 m lik bo‘laklarda baholanib, 66% dan yuqori ball olgan avtomatlashtirish darajalari avtomobillarga V2X (IVIM) xabari orqali uzatiladi; ta’mirlash ishlari va yomon saqlash ballni keskin pasaytiradi, HD xaritalar esa qisman qoplaydi. Bu yo‘lning “raqamli tayyorligini” o‘lchash usuli. O‘zbekistonda yangi tezyurar yo‘llar va pullik avtomagistrallarni loyihalashda kelajakdagi avtonom transportga mos belgilash va saqlash talablarini belgilashga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933398,
+  "updatedAt": 1797653933398
+ },
+ {
+  "id": "a20261219-11",
+  "ident": "YR-20261219-11",
+  "title": "Australian and New Zealand Roads Capability Analysis 2025-2035 (AP-R748-26)",
+  "authors": [
+   "Adrian Hart",
+   "Kristian Kolding",
+   "Ronal Kumar",
+   "Daniel Rahme",
+   "Thomas Westrup",
+   "Thomas Creevey",
+   "Chad Gardner",
+   "Sarah Ray"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "kadrlar salohiyati",
+   "yo‘l sohasi mutaxassislari",
+   "workforce",
+   "кадры дорожной отрасли",
+   "malaka",
+   "boshqaruv"
+  ],
+  "abs": "Austroads report (free PDF, January 2026) comparing the skills that member road agencies will need over 2025–2035 with the projected workforce, identifying capability gaps in several jurisdictions within 1–6 years and recommending higher productivity, lower attrition, attracting skills from other sectors, incentives for roads education and migration measures.",
+  "link": "https://austroads.gov.au/publications/agency-management/ap-r748-26",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avstraliya va Yangi Zelandiya yo‘l sohasi salohiyati tahlili 2025–2035",
+    "ab": "Austroads hisobotida yo‘l agentliklariga keyingi o‘n yilda kerak bo‘ladigan mutaxassislar soni mavjud va prognoz qilingan kadrlar bilan solishtirilib, Yangi Zelandiya, Kvinslend, Janubiy Avstraliya va ACT da 1–6 yil ichida kadrlar tanqisligi kutilishi ko‘rsatildi; mehnat unumdorligini oshirish, kadrlar ketishini kamaytirish, boshqa sohalardan mutaxassis jalb etish va yo‘l ta’limini rag‘batlantirish tavsiya qilinadi. Ma’lumotlar interaktiv dashbordlarda berilgan. O‘zbekistonda ham yo‘l muhandislari tayyorlashni rejalashtirishda bunday kadrlar ehtiyojini prognozlash metodikasi namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933399,
+  "updatedAt": 1797653933399
+ },
+ {
+  "id": "a20261219-12",
+  "ident": "YR-20261219-12",
+  "title": "Guide to Pavement Technology Part 4A: Granular Base and Subbase Materials (AGPT04A-26), Edition 2.0",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shag‘al asos",
+   "yo‘l asosi",
+   "granular base",
+   "щебёночное основание",
+   "qoplama texnologiyasi",
+   "material tanlash"
+  ],
+  "abs": "New Edition 2.0 (September 2026) of the Austroads guide giving advice on the selection, testing and specification of crushed rock and naturally occurring granular materials for pavement base and subbase. The link leads to the official Austroads materials publications list, where the guide is listed and can be opened.",
+  "link": "https://austroads.gov.au/publications/materials",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qoplama texnologiyasi bo‘yicha qo‘llanma, 4A-qism: Shag‘al-chaqiq asos va quyi asos materiallari (2.0-nashr)",
+    "ab": "Austroads 2026-yil sentabrda chiqargan yangi 2.0-nashrda yo‘l asosi va quyi asosi uchun maydalangan tosh va tabiiy shag‘al materiallarini tanlash, sinash va texnik talablarini belgilash bo‘yicha tavsiyalar berilgan. Havola Austroads materiallar ro‘yxatiga olib boradi, qo‘llanma o‘sha yerda joylashgan. O‘zbekistonda asos qatlamlari ko‘pincha mahalliy shag‘al-qum aralashmalaridan quriladi, shuning uchun bu qo‘llanma material sifatini baholash va talablarni zamonaviylashtirishda foydali manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933400,
+  "updatedAt": 1797653933400
+ },
+ {
+  "id": "a20261219-13",
+  "ident": "YR-20261219-13",
+  "title": "Austroads Technical Specification ATS 5115: Design of Reinforced Soil Structures, Edition 1.0",
+  "authors": [
+   "Austroads"
+  ],
+  "org": "Austroads (Avstraliya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "armogrunt",
+   "tayanch devor",
+   "reinforced soil",
+   "армогрунтовые сооружения",
+   "geosintetika",
+   "ko‘prik"
+  ],
+  "abs": "New Austroads Technical Specification (October 2026) setting requirements for the design of reinforced soil structures, including the reinforced fill material, soil reinforcement, facing elements and associated components. The link leads to the Austroads bridges publications list, where the specification is listed.",
+  "link": "https://austroads.gov.au/publications/bridges",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Austroads ATS 5115 texnik spetsifikatsiyasi: Armogrunt inshootlarini loyihalash (1.0-nashr)",
+    "ab": "2026-yil oktabrda chiqqan yangi spetsifikatsiya armogrunt inshootlari (tayanch devorlar, ko‘prik oldi ko‘tarmalari) uchun armaturalangan to‘ldiruvchi grunt, grunt armaturasi, qoplama panellari va bog‘liq elementlarga loyihaviy talablarni belgilaydi. Havola Austroads ko‘priklar bo‘limi ro‘yxatiga olib boradi. O‘zbekistonda yo‘l o‘tkazgichlar va tog‘li hududlardagi yo‘llarda armogrunt devorlar tobora ko‘p qo‘llanayotgani sababli loyihalash talablarini solishtirish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933401,
+  "updatedAt": 1797653933401
+ },
+ {
+  "id": "a20261219-14",
+  "ident": "YR-20261219-14",
+  "title": "Avtomobil yo‘llari yo‘l poyi ko‘tarmasining loyihalash me’yoriy ko‘rsatkichlarini takomillashtirish (Samarqand viloyati misolida)",
+  "authors": [
+   "Ravshanov Akbar Sattorkulovich"
+  ],
+  "org": "Toshkent davlat transport universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l poyi",
+   "ko‘tarma",
+   "loyihalash me’yorlari",
+   "земляное полотно",
+   "Samarqand viloyati",
+   "PhD dissertatsiya"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 05.09.02 – Geotexnika (yo‘llar, yo‘llarni raqamlashtirish va yo‘l harakati xavfsizligi). Himoya TDTU huzuridagi PhD.10/2025.27.12.T.01.05 raqamli Ilmiy kengashda 2026-yil 15-iyulda belgilangan. Havola UzA saytidagi rasmiy himoya e’loniga olib boradi; to‘liq matn ochiq joylanmagan.",
+  "link": "https://uza.uz/ar/posts/ravshanov-akbar-sattorkulovichning-texnika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida_879681",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933402,
+  "updatedAt": 1797653933402
+ },
+ {
+  "id": "a20261219-15",
+  "ident": "YR-20261219-15",
+  "title": "Beton va asfalt-beton yo‘llarini ta’mirlash va germetizatsiyalash uchun fizik-kimyoviy modifikatsiyalangan samarali kompozitsion materiallarni ishlab chiqish",
+  "authors": [
+   "Nurxonov Davronbek Xursand o‘g‘li"
+  ],
+  "org": "Islom Karimov nomidagi Toshkent davlat texnika universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l ta’miri",
+   "germetik",
+   "kompozitsion material",
+   "герметизация швов",
+   "asfaltbeton",
+   "PhD dissertatsiya"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 02.00.07 – Kompozitsion, lok-bo‘yoq va rezina materiallari kimyosi va texnologiyasi. Himoya Islom Karimov nomidagi TDTU “Fan va taraqqiyot” DM huzuridagi DSc.03/2025.27.12.T.02.06 raqamli Ilmiy kengashda 2026-yil 23-noyabrda belgilangan. Havola UzA saytidagi rasmiy himoya e’loniga olib boradi.",
+  "link": "https://uza.uz/ar/posts/nurxonov-davronbek-xursand-oglining-texnika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-tog-risida_933466",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933403,
+  "updatedAt": 1797653933403
+ },
+ {
+  "id": "a20261219-16",
+  "ident": "YR-20261219-16",
+  "title": "Замедление процессов старения битумного вяжущего обработкой защитными газами при производстве асфальтобетонной смеси",
+  "authors": [
+   "Чудайкин Анатолий Дмитриевич"
+  ],
+  "org": "VGTU (Rossiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bitum eskirishi",
+   "inert gaz",
+   "асфальтобетонная смесь",
+   "старение битума",
+   "azot",
+   "asfaltbeton zavodi"
+  ],
+  "abs": "Автореферат диссертации на соискание учёной степени кандидата технических наук по специальности 2.1.8, Воронежский государственный технический университет, 2024 (защита назначена на 18.12.2024). Исследовано замедление термоокислительного старения битума подачей инертных газов (азот, CO2) при приготовлении и хранении горячей смеси: при 160 °C старение замедлялось на 8–9%, при 180 °C — лишь на 1–2%; по оценке автора, срок службы покрытия увеличивается примерно на 9,5 месяца за 5 лет.",
+  "link": "https://cchgeu.ru/science/dissertatsionnye-sovety/dissertatsionnyy-sovet-d-212-037-11/Автореферат_Чудайкин.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton aralashmasini ishlab chiqarishda himoya gazlari bilan ishlov berib bitum bog‘lovchining eskirish jarayonlarini sekinlashtirish",
+    "ab": "Voronej davlat texnika universitetida (2024, t.f.n., ixtisoslik 2.1.8) bajarilgan dissertatsiyada aralashma tayyorlash va saqlashda azot yoki CO₂ berib, bitumning termooksidlanish eskirishini sekinlashtirish o‘rganildi: 160 °C da eskirish 8–9% ga, 180 °C da faqat 1–2% ga sekinlashdi; zavod sinovlari va iqtisodiy hisobga ko‘ra qoplama xizmat muddati har 5 yilga ~9,5 oyga uzayadi, hayot sikli xarajati ~16% ga kamayadi. Asosiy xulosa – aralashmani ortiqcha qizdirmaslik va kislorod bilan aloqani kamaytirish muhim. O‘zbekistonda bitum sifati past va yozgi harorat yuqori bo‘lgani uchun zavodda bitum eskirishini kamaytirish qoplama chidamliligini oshirishning arzon yo‘li bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933404,
+  "updatedAt": 1797653933404
+ },
+ {
+  "id": "a20261219-17",
+  "ident": "YR-20261219-17",
+  "title": "Развитие методологии идентификации геосинтетических материалов в дорожном строительстве",
+  "authors": [
+   "Медведев Дмитрий Викторович"
+  ],
+  "org": "VGTU (Rossiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "geosintetika",
+   "armirlash",
+   "геосинтетические материалы",
+   "asfaltbeton yoriqlari",
+   "идентификация",
+   "yo‘l qurilishi"
+  ],
+  "abs": "Автореферат диссертации на соискание учёной степени кандидата технических наук по специальности 2.1.8, Воронежский государственный технический университет, 2024 (защита назначена на 18.12.2024). Предложена методология идентификации геосинтетиков по выполняемой функции (армирование асфальтобетона и зернистых слоёв, разделение, противоэрозионная защита); расчёты МКЭ показали снижение пиковых растягивающих напряжений у вершины трещины на 25–35% при армировании стеклосеткой 120 кН/м, а двухлетние наблюдения — вдвое меньше трещин на армированных участках.",
+  "link": "https://cchgeu.ru/science/dissertatsionnye-sovety/dissertatsionnyy-sovet-d-212-037-11/Автореферат_Медведев.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilishida geosintetik materiallarni identifikatsiyalash metodologiyasini rivojlantirish",
+    "ab": "Voronej davlat texnika universitetida (2024, t.f.n.) geosintetiklarni bajaradigan vazifasi bo‘yicha (asfaltbetonni va shag‘al qatlamlarni armirlash, ajratish, eroziyadan himoya) aniqlash va sinash metodikasi taklif qilindi: chekli elementlar hisobida 120 kN/m shisha to‘r yoriq uchidagi cho‘zuvchi kuchlanishni 25–35% ga kamaytirdi, ikki yillik dala kuzatuvida armirlangan uchastkalarda yoriqlar ikki baravar kam bo‘ldi; ish 15 dan ortiq davlat standartlariga asos bo‘lgan. O‘zbekistonda geosintetiklar bozori o‘sayotgan va soxta yoki sifatsiz mahsulot xavfi bor ekan, ularni vazifasiga qarab tekshirish talablarini joriy etish uchun foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933405,
+  "updatedAt": 1797653933405
+ },
+ {
+  "id": "a20261219-18",
+  "ident": "YR-20261219-18",
+  "title": "Многокомпонентная полимерная добавка для улучшения прочностных характеристик асфальтобетонов дорожных покрытий",
+  "authors": [
+   "Яцевич Павел Петрович"
+  ],
+  "org": "BNTU / BrGTU (Belarus)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "polimer qo‘shimcha",
+   "asfaltbeton mustahkamligi",
+   "полимерная добавка",
+   "SBR",
+   "polietilen chiqindisi",
+   "Belarus"
+  ],
+  "abs": "Автореферат диссертации на соискание учёной степени кандидата технических наук по специальности 05.23.05, работа выполнена в БНТУ, защита в совете Д 02.09.01 при Брестском государственном техническом университете (рассылка 20.05.2026, защита назначена на 24.06.2026). Разработана многокомпонентная добавка из термопластов (ПЭВП/ПЭНП) и бутадиен-стирольного каучука в соотношении 30:20; прочность асфальтобетона при 50 °C составила 1,74–2,03 МПа при нормативе 0,9–1,1 МПа.",
+  "link": "https://tk.bstu.by/uploads/attachments/Avtoreferat_Yatsevich.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamalari asfaltbetonining mustahkamlik ko‘rsatkichlarini yaxshilash uchun ko‘p komponentli polimer qo‘shimcha",
+    "ab": "Belarus milliy texnika universitetida bajarilgan (2026, t.f.n., ixtisoslik 05.23.05) dissertatsiyada polietilen (HDPE/LDPE) va SBR kauchukdan iborat (30:20 nisbatda, Hildebrand eruvchanlik parametri asosida tanlangan) mahalliy modifikator yaratildi: 50 °C da siqilishdagi mustahkamlik pastki qatlam uchun 1,79–2,03 MPa, ustki qatlam uchun 1,74–1,79 MPa bo‘ldi (me’yor 1,1 va 0,9 MPa), ya’ni musbat haroratda 1,5–2,2 baravar oshdi. Qo‘shimcha aralashmaga quruq usulda kiritiladi va plastik chiqindilardan foydalanadi. O‘zbekistonning issiq yozida iz hosil bo‘lishiga qarshi arzon mahalliy polimer qo‘shimcha yaratishda bevosita namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933406,
+  "updatedAt": 1797653933406
+ },
+ {
+  "id": "a20261219-19",
+  "ident": "YR-20261219-19",
+  "title": "Materials and Machine Techniques for Automated Repair of Bituminous Pavements",
+  "authors": [
+   "Frank Kofi Asamoah Awuah"
+  ],
+  "org": "University of Nottingham (Buyuk Britaniya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtomatlashtirilgan ta’mir",
+   "3D bosma",
+   "yoriq to‘ldirish",
+   "автоматизированный ремонт",
+   "chuqurchalar",
+   "robot"
+  ],
+  "abs": "PhD thesis in Civil Engineering, Nottingham Transportation Engineering Centre, University of Nottingham, 2024 (open access). Develops a modified 3D-printer-based crack-filling machine, a physics-engine digital asphalt mix design method that predicted real mixture properties with about 78% accuracy, and a screw-extrusion pothole-filling prototype whose repairs reached 86% of the rutting resistance of manual repairs.",
+  "link": "https://eprints.nottingham.ac.uk/80265/2/Awuah_Frank_20109262_corrections.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitumli qoplamalarni avtomatlashtirilgan ta’mirlash uchun materiallar va mashina usullari",
+    "ab": "Nottingem universitetining PhD dissertatsiyasida (2024) 3D printer asosidagi yoriq to‘ldiruvchi mashina yaratildi va harorat hamda tezlikning to‘ldirish sifatiga ta’siri aniqlandi; fizika dvigateliga asoslangan raqamli asfalt aralashma loyihalash usuli real xossalarni ~78% aniqlikda bashorat qildi, shnekli ekstruziya bilan chuqurcha to‘ldiruvchi prototip qo‘lda ta’mirlashning iz hosil bo‘lishiga chidamliligining 86% iga erishdi. Bu yo‘l ta’mirini robotlashtirish yo‘nalishidagi dastlabki ishlardan biri. O‘zbekistonda chuqurchalar va yoriqlarni tez, xavfsiz va sifatli ta’mirlash muammosi dolzarb bo‘lgani uchun kelajakdagi mexanizatsiyalash g‘oyalari manbai."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797653933407,
+  "updatedAt": 1797653933407
  }
 ]
