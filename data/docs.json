@@ -73538,5 +73538,86 @@
   "fileSize": 0,
   "createdAt": 1797653933407,
   "updatedAt": 1797653933407
+ },
+ {
+  "id": "a20261219-20",
+  "ident": "YR-20261219-20",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797674214487,
+  "updatedAt": 1797674214487,
+  "title": "Lebenszyklusmanagement von Brücken mit Hilfe von Key Performance Indikatoren auf Basis unterschiedlicher Erfassungsquellen",
+  "authors": [
+   "Vazul Boros",
+   "Marian Ralbovsky",
+   "Andreas Hula",
+   "Petr Dohnalik"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "kw": [
+   "ko‘priklar",
+   "hayotiy sikl boshqaruvi",
+   "KPI",
+   "monitoring",
+   "sun’iy intellekt",
+   "мосты",
+   "управление жизненным циклом",
+   "bridge KPI"
+  ],
+  "abs": "Der Bericht (BASt B 217, AIT Wien) verknüpft Verfahren der Zustandserfassung wie zerstörungsfreie Prüfung und Monitoring mit Bauwerksinformationen anhand von 30 Fallstudien in Deutschland. Daraus werden drei Kennzahlen (Zuverlässigkeit, Verfügbarkeit, Sicherheit) abgeleitet, einschließlich KI-gestützter Prognose, und ein Softwarewerkzeug auf Basis von SIB-Bauwerke an sechs Demonstrator-Brücken erprobt.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-b/2026-2025/b-217.html?nn=472054",
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklarning hayotiy siklini turli ma’lumot manbalari asosida asosiy ko‘rsatkichlar (KPI) bilan boshqarish",
+    "ab": "BASt B 217 hisoboti (AIT, Vena) ko‘priklar holatini baholash usullarini (buzmasdan sinash, monitoring) Germaniyadagi 30 ta amaliy misol bo‘yicha ko‘prik ma’lumotlari bilan bog‘laydi. Ishonchlilik, foydalanishga yaroqlilik va xavfsizlik bo‘yicha uchta KPI shakllantirilgan, holatni sun’iy intellekt yordamida bashorat qilish ko‘zda tutilgan va SIB-Bauwerke ma’lumotlarini o‘qiydigan dastur oltita namunaviy ko‘prikda sinalgan. Cheklangan byudjetda ta’mirlash ustuvorligini aniqlash O‘zbekiston ko‘priklari aktivlarini boshqarish uchun foydali tajriba beradi. Hisobot BASt arxivida bepul."
+   }
+  }
+ },
+ {
+  "id": "a20261219-21",
+  "ident": "YR-20261219-21",
+  "pages": 0,
+  "intl": true,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797674214488,
+  "updatedAt": 1797674214488,
+  "title": "IFC 4.3 Formally Approved and Published as an ISO Standard",
+  "authors": [
+   "buildingSMART International"
+  ],
+  "org": "buildingSMART (xalqaro)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "kw": [
+   "IFC 4.3",
+   "BIM",
+   "ISO 16739",
+   "yo‘l infratuzilmasi",
+   "ko‘priklar",
+   "ma’lumotlar almashinuvi",
+   "инфраструктура BIM",
+   "IFC"
+  ],
+  "abs": "buildingSMART International announces that IFC 4.3 has been formally approved and published by ISO as the latest iteration of ISO 16739, following approval in January 2024. The release extends IFC to horizontal assets such as roads and railways, with scope covering roads, railways, ports and waterways, and bridges, plus shared common elements.",
+  "link": "https://www.buildingsmart.org/ifc-4-3-formally-approved-and-published-as-an-iso-standard/",
+  "tr": {
+   "uz": {
+    "t": "IFC 4.3 rasman tasdiqlandi va ISO standarti sifatida e’lon qilindi",
+    "ab": "buildingSMART International xabariga ko‘ra, IFC 4.3 ISO 16739 standartining yangi talqini sifatida 2024-yil aprelida rasman nashr etildi (tasdiqlash 2024-yil yanvarida bo‘lgan). Endi IFC yo‘llar va temir yo‘llar kabi gorizontal obyektlarni, shuningdek ko‘priklar, port va suv yo‘llarini ham qamraydi. O‘zbekiston yo‘l sohasida infratuzilma BIM modellarini ochiq xalqaro formatda almashish va loyiha ma’lumotlarini standartlashtirish uchun muhim asos bo‘ladi."
+   }
+  }
  }
 ]
