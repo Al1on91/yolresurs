@@ -74099,5 +74099,182 @@
     "ab": "buildingSMART International xabariga ko‘ra, IFC 4.3 ISO 16739 standartining yangi talqini sifatida 2024-yil aprelida rasman nashr etildi (tasdiqlash 2024-yil yanvarida bo‘lgan). Endi IFC yo‘llar va temir yo‘llar kabi gorizontal obyektlarni, shuningdek ko‘priklar, port va suv yo‘llarini ham qamraydi. O‘zbekiston yo‘l sohasida infratuzilma BIM modellarini ochiq xalqaro formatda almashish va loyiha ma’lumotlarini standartlashtirish uchun muhim asos bo‘ladi."
    }
   }
+ },
+ {
+  "id": "a20261220-01",
+  "ident": "YR-20261220-01",
+  "title": "Stainless Steel Corrugated Web I-Girders for Composite Road Bridges",
+  "authors": [
+   "Fatima Hlal"
+  ],
+  "org": "Chalmers (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "kw": [
+   "ko‘priklar",
+   "po‘lat-temirbeton ko‘prik",
+   "gofrirlangan devor",
+   "zanglamaydigan po‘lat",
+   "charchoq",
+   "сталежелезобетонный мост",
+   "corrugated web",
+   "fatigue"
+  ],
+  "abs": "Doctoral thesis (Chalmers University of Technology, 2025) on stainless-steel I-girders with corrugated webs for composite road bridges. Compared with carbon-steel flat-web girders, parametric studies show 1–11% higher investment cost but 18–43% lower life-cycle cost and 32–42% lower global warming potential; FE analysis of 410 girders yields a proposed flange-buckling curve and shows EN 1993-1-5 to be unsafe for corrugated webs. Fatigue tests on 15 duplex stainless beams showed strength comparable to carbon steel, and four fatigue detail categories are proposed.",
+  "link": "https://research.chalmers.se/en/publication/548188",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Po‘lat-temirbeton avtomobil ko‘priklari uchun gofrirlangan devorli zanglamaydigan po‘lat qo‘shtavr to‘sinlar (doktorlik dissertatsiyasi)",
+    "ab": "Chalmers texnologiya universitetida 2025-yilda himoya qilingan doktorlik dissertatsiyasi: gofrirlangan devorli zanglamaydigan po‘lat to‘sinlar oddiy uglerodli po‘lat to‘sinlar bilan solishtirilgan. Qurilish narxi 1–11 % qimmatroq bo‘lsa-da, butun xizmat muddatidagi xarajat 18–43 % ga, karbon izi esa 32–42 % ga kam; 410 ta to‘sin bo‘yicha hisob-kitob asosida tokcha bo‘rtishi egri chizig‘i taklif qilingan va EN 1993-1-5 gofrirlangan devorlar uchun xavfsiz emasligi ko‘rsatilgan, dupleks po‘lat to‘sinlarning charchoq mustahkamligi oddiy po‘latnikiga teng chiqqan. O‘zbekistonda eskirayotgan ko‘priklarni almashtirish va sho‘rlangan muhitda korroziyaga chidamli, ta’mirsiz uzoq xizmat qiladigan ko‘prik oraliq qurilmalarini tanlashda bu natijalar foydali. To‘liq matn ochiq (PDF)."
+   }
+  },
+  "pages": 0,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797740150185,
+  "updatedAt": 1797740150185
+ },
+ {
+  "id": "a20261220-02",
+  "ident": "YR-20261220-02",
+  "title": "Asfaltbetonning mustahkamligini oshirishda ohaktoshdan foydalanib yo‘lbop bitumlarning sifatini oshiradigan mineral kukun olish usullari",
+  "authors": [
+   "Maxkamov D.I."
+  ],
+  "org": "Namangan davlat texnika universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "PDF",
+  "kw": [
+   "mineral kukun",
+   "ohaktosh",
+   "yo‘l bitumi",
+   "asfaltbeton",
+   "минеральный порошок",
+   "известняк",
+   "mineral filler"
+  ],
+  "abs": "Maqola «Ilm, tadqiqot va taraqqiyot» ilmiy jurnalining 2025-yil 2(10)-sonida (6–8-betlar) chop etilgan. Unda mahalliy ohaktoshdan asfaltbeton uchun mineral kukun olish usullari va uning yo‘lbop bitum bilan o‘zaro ta’siri hisobiga asfaltbeton mustahkamligini oshirish masalasi ko‘rib chiqiladi. Havola jurnal sonining to‘liq PDF fayliga olib boradi.",
+  "link": "https://ittjournal.uz/uploads/issues/1760336684_2025210-son.pdf",
+  "intl": false,
+  "tr": {},
+  "pages": 0,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797740150186,
+  "updatedAt": 1797740150186
+ },
+ {
+  "id": "a20261220-03",
+  "ident": "YR-20261220-03",
+  "title": "Avtomobil yo‘llarida ko‘ndalang va bo‘ylama shovqin tasmalarining qo‘llanilishi",
+  "authors": [
+   "Ungarov J.Y.",
+   "Hamidov S.O."
+  ],
+  "org": "Jizzax politexnika instituti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "PDF",
+  "kw": [
+   "shovqin tasmalari",
+   "yo‘l harakati xavfsizligi",
+   "rumble strips",
+   "шумовые полосы",
+   "avtomobil yo‘llari",
+   "haydovchi charchog‘i"
+  ],
+  "abs": "Maqola «Ilm, tadqiqot va taraqqiyot» jurnalining 2025-yil 2(10)-sonida (9–13-betlar) e’lon qilingan. Mualliflar avtomobil yo‘llarida ko‘ndalang va bo‘ylama shovqin tasmalarini (rumble strips) qo‘llash orqali haydovchini ogohlantirish va yo‘ldan chiqib ketish hamda to‘qnashuvlarni kamaytirish imkoniyatlarini tahlil qiladi. Havola jurnal sonining to‘liq PDF fayliga olib boradi.",
+  "link": "https://ittjournal.uz/uploads/issues/1760336684_2025210-son.pdf?a=ungarov",
+  "intl": false,
+  "tr": {},
+  "pages": 0,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797740150187,
+  "updatedAt": 1797740150187
+ },
+ {
+  "id": "a20261220-04",
+  "ident": "YR-20261220-04",
+  "title": "Bitum tarkibiga mineral kukun qo‘shib asfaltbeton qoplamasining mustahkamligini oshirish texnologiyasi",
+  "authors": [
+   "Mutalibov I.Q."
+  ],
+  "org": "Namangan davlat texnika universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "PDF",
+  "kw": [
+   "asfaltbeton qoplama",
+   "bitum",
+   "mineral kukun",
+   "mustahkamlik",
+   "асфальтобетон",
+   "битум",
+   "asphalt concrete"
+  ],
+  "abs": "Maqola «Ilm, tadqiqot va taraqqiyot» jurnalining 2025-yil 2(10)-sonida chop etilgan (Namangan davlat texnika universiteti nashri). Unda bitumga mineral kukun qo‘shish texnologiyasi orqali asfaltbeton qoplamasining mustahkamligi va ekspluatatsion xossalarini oshirish yo‘llari bayon etiladi. Havola jurnal sonining to‘liq PDF fayliga olib boradi.",
+  "link": "https://ittjournal.uz/uploads/issues/1760336684_2025210-son.pdf?a=mutalibov",
+  "intl": false,
+  "tr": {},
+  "pages": 0,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797740150188,
+  "updatedAt": 1797740150188
+ },
+ {
+  "id": "a20261220-05",
+  "ident": "YR-20261220-05",
+  "title": "Optimisation of Weak Soil Stabilisation with a Hydraulic Binder for Road Construction Subgrade",
+  "authors": [
+   "Wojciech Sorociak",
+   "Marcin Dobrzyński"
+  ],
+  "org": "Architecture, Civil Engineering, Environment (Polsha)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "kw": [
+   "grunt barqarorlashtirish",
+   "yo‘l poyi",
+   "gidravlik bog‘lovchi",
+   "kuchsiz gruntlar",
+   "стабилизация грунта",
+   "subgrade",
+   "soil stabilisation"
+  ],
+  "abs": "Open-access case study in Architecture, Civil Engineering, Environment (vol. 16, no. 3, 2023, pp. 111–115) on stabilising weak subgrade soil with a hydraulic road binder. The authors optimise the thickness of the stabilised layer and compare chemical (binder) and non-chemical (aggregate replacement) soil improvement, confirming the design with field tests using heavy construction machinery and reporting economic and environmental benefits.",
+  "link": "https://doi.org/10.2478/acee-2023-0038",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘li poyi uchun kuchsiz gruntlarni gidravlik bog‘lovchi bilan barqarorlashtirishni optimallashtirish",
+    "ab": "Polshaning ACEE jurnalida (2023, 16-jild, 3-son) chop etilgan ochiq maqolada yo‘l poyidagi kuchsiz gruntni maxsus gidravlik bog‘lovchi bilan barqarorlashtirish bo‘yicha amaliy tajriba tahlil qilingan. Barqarorlashtirilgan qatlam qalinligi optimallashtirilib, kimyoviy usul (bog‘lovchi) va gruntni shag‘al bilan almashtirish usuli solishtirilgan, natijalar og‘ir texnika bilan dala sinovlarida tasdiqlangan hamda iqtisodiy va ekologik foyda ko‘rsatilgan. O‘zbekistonda lyoss va sho‘rlangan gruntlarda yo‘l poyini qurishda gruntni almashtirish o‘rniga joyida barqarorlashtirish xarajat va tashish hajmini kamaytirishi mumkin."
+   }
+  },
+  "pages": 0,
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797740150189,
+  "updatedAt": 1797740150189
  }
 ]
