@@ -59506,7 +59506,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Bitumli yo‘lni reabilitatsiya qilish muqobili sifatida «oq qoplama» (White Topping)",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-425",
@@ -59530,7 +59536,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Misrdagi mahalliy hokimiyat organlari uchun xavfsizlik va yo‘l to‘shamasini saqlashni boshqarishning integratsiyalashgan tizimi (SPMS)",
+    "ab": "Mavzu: Yo‘llarni saqlash va ta’mirlash. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-426",
@@ -59554,7 +59566,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplamalarning uzoq muddatli ishlash ko‘rsatkichlarini modellashtirish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-427",
@@ -59578,7 +59596,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yengil avtomobil va yuk avtomobili g‘ildirak izlarida yo‘l notekisligi tavsiflari",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-428",
@@ -59602,7 +59626,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "GIS muhitida EMU kampusi yo‘l qoplamasi uchun yo‘l to‘shamasini boshqarish tizimini (PMS) ishlab chiqish",
+    "ab": "Mavzu: Yo‘l holatini baholash va boshqarish. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-429",
@@ -59626,7 +59656,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan asfalt va PICP ning SWMM dagi gidravlik ko‘rsatkichlari, laboratoriya ma’lumotlari bilan tasdiqlangan",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-430",
@@ -59650,7 +59686,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "SuDS usullarida qo‘llaniladigan polimer bilan modifikatsiyalangan g‘ovakli beton va g‘ovakli asfalt qoplamalarining suv singdirish xususiyatlari",
+    "ab": "Mavzu: Modifikatsiyalangan asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-431",
@@ -59674,7 +59716,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yangi to‘liq masshtabli sinov usuli bilan aniqlangan suv o‘tkazuvchan qoplamaning uzoq muddatli suv singdirish qobiliyati",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-432",
@@ -59698,7 +59746,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplamaning gidravlik xatti-harakatini har tomonlama sonli tahlil qilish",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-433",
@@ -59722,7 +59776,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplamani qo‘llash: muvaffaqiyatli loyihalash, suv sifati uchun foydalar hamda bilim va ma’lumotlardagi bo‘shliqlarni aniqlashga alohida e’tibor bilan. National Center for Sustainable Transportation qisqacha hisoboti",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-434",
@@ -59746,7 +59806,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplamani qo‘llash: muvaffaqiyatli loyihalash, suv sifati uchun foydalar hamda bilim va ma’lumotlardagi bo‘shliqlarni aniqlashga alohida e’tibor bilan",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-435",
@@ -59770,7 +59836,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplama tizimlarining ekologik ko‘rsatkichlari sharhi: bilimlarning hozirgi holati",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-436",
@@ -59794,7 +59866,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplama yordamida avtoturargohdan yomg‘ir suvi oqimini kamaytirish",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-437",
@@ -59818,7 +59896,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yomg‘ir simulyatorlaridan foydalangan holda suv o‘tkazuvchan qoplamaning tiqilib qolishi bo‘yicha laboratoriya tajribalari",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-438",
@@ -59842,7 +59926,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Ekologik texnologiya: yo‘l to‘shamasini yomg‘ir suvini ushlab turish bilan birlashtirish imkoniyatlari",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-439",
@@ -59866,7 +59956,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplama tizimlarining sirtdan suv singdirish tezligini aniqroq aniqlash uchun yangi eksperimental sinov tartibini baholash",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-440",
@@ -59890,7 +59986,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Barqaror asfalt modifikatsiyasi uchun birlamchi va qayta ishlangan poliolefinlarning qiyosiy tavsifi",
+    "ab": "Mavzu: Qayta ishlangan asfalt (RAP). To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-441",
@@ -59914,7 +60016,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Aralashtirish sharoitlarini statistik optimallashtirish va bio-asfaltning optimal miqdori ko‘rsatkichlarini baholash",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-442",
@@ -59938,7 +60046,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Polietilentereftalat bilan qoplangan po‘lat shlakli asfaltbetonning ko‘rsatkichlarini Marshall barqarorligi, bilvosita cho‘zilishdagi mustahkamlik va namlikka sezgirlik sinovlari yordamida baholash",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-443",
@@ -59962,7 +60076,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplamalar xususiyatlarining rivojlanishi",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-444",
@@ -59986,7 +60106,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Past siljish qovushqoqligidan foydalanib asfalt aralashmalarining iz hosil bo‘lishiga chidamliligini tavsiflashni takomillashtirish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-445",
@@ -60010,7 +60136,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan yumshoq plastik bilan bitumni barqaror modifikatsiyalash",
+    "ab": "Mavzu: Qayta ishlangan asfalt (RAP). To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-446",
@@ -60034,7 +60166,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Rezina uvog‘i granulometrik tarkibining asfalt-rezina xususiyatlariga ta’siri",
+    "ab": "Mavzu: Modifikatsiyalangan asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-447",
@@ -60058,7 +60196,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Chiqindi plastikdan bitumda foydalanish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-448",
@@ -60082,7 +60226,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Qayiqda tashish va issiq asfalt aralashmasining sifati",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-449",
@@ -60106,7 +60256,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfaltni turli usullarda tozalash va modifikatsiyalash uchun diagnostika usullari",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-450",
@@ -60130,7 +60286,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Polimer va qattiq nanoo‘lchamli qo‘shimchalar bilan modifikatsiyalangan yo‘l bitumlarining reologik xususiyatlari",
+    "ab": "Mavzu: Modifikatsiyalangan asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-451",
@@ -60154,7 +60316,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmasining to‘liq masshtabdagi yong‘inga chidamliligi. PAVIREX loyihasi",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-452",
@@ -60178,7 +60346,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Plastik bilan qoplangan to‘ldiruvchidan (PCA) nobikr yo‘l to‘shamasini ekologik toza usulda qurishda foydalanish",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-453",
@@ -60202,7 +60376,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamalarining sirpanishga va silliqlanishga qarshiligini bashorat qilish uchun laboratoriya tartibi",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-454",
@@ -60226,7 +60406,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Buyuk Britaniyada patentlangan asfalt qoplamalarning sirpanishga qarshiligi o‘zgarishini baholash",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-455",
@@ -60250,7 +60436,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yog‘li diamid qo‘shilishining iliq asfalt aralashmasining reologik-mexanik xususiyatlariga ta’siri",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-456",
@@ -60274,7 +60466,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l muhandisligida innovatsiyalar zarurati to‘g‘risida – Niderlandiya misoli",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-457",
@@ -60298,7 +60496,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Trinidad ko‘li asfalti qo‘shilgan bitumning reologik xatti-harakati",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-458",
@@ -60322,7 +60526,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "To‘ldiruvchi va qo‘shimcha birikmalari hamda granulometrik tarkib xususiyatlarining asfalt aralashmasida bitum plyonkasining ajralishiga ta’siri",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-459",
@@ -60346,7 +60556,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Modifikatsiyalangan issiq asfalt va iliq asfalt aralashmasini aralashtirish va zichlash haroratlarini tadqiq qilish",
+    "ab": "Mavzu: Modifikatsiyalangan asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-460",
@@ -60370,7 +60586,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Nimani o‘lchasangiz, shuni olasizmi? – yo‘l qoplamalarining akustik sifatini belgilash va nazorat qilishga yangicha yondashuv",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-461",
@@ -60394,7 +60616,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Qatarda yo‘l to‘shamasining hayotiy sikli davomida xarajatlarni maksimal tejash uchun qayta ishlangan asfalt va polimer bilan modifikatsiyalangan asfaltdan (PMA) foydalanish",
+    "ab": "Mavzu: Qayta ishlangan asfalt (RAP). To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-462",
@@ -60418,7 +60646,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Oddiy va nanoo‘lchamli so‘ndirilgan ohak to‘ldirgichlarining asfalt mastikasining charchoqqa chidamliligi va yopishish mustahkamligiga ta’siri",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-463",
@@ -60442,7 +60676,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt mastikalari va asfalt bog‘lovchisida charchoq shikastlanishini miqdoriy baholash uchun yangi parametrni joriy etish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-464",
@@ -60466,7 +60706,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Germaniyada yo‘l holatini monitoring qilish va baholash – ma’lumotlardan yo‘l to‘shamasini tahlil qilishda qanday foydalanish kerak",
+    "ab": "Mavzu: Yo‘l holatini baholash va boshqarish. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-465",
@@ -60490,7 +60736,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Shahar yo‘llarini tekshirish va baholash kampaniyalari sifatini ta’minlashning yangi tartibi",
+    "ab": "Mavzu: Yo‘l holatini baholash va boshqarish. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-466",
@@ -60514,7 +60766,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Kern olingan teshiklarni tiklashni optimallashtirish – laboratoriya tadqiqoti va yo‘l to‘shamasini tezlashtirilgan sinash",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-467",
@@ -60538,7 +60796,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "To‘ldiruvchi granulometrik tarkibining yarim nobikr qoplamaning fizik xususiyatlariga ta’siri",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-468",
@@ -60562,7 +60826,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "O 5 EE-252 Buyuk Britaniyada patentlangan asfalt qoplamalarning sirpanishga qarshiligi o‘zgarishini baholash",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-469",
@@ -60586,7 +60856,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Sirpanishga qarshi asfalt qoplamalar uchun laboratoriya loyihalash usulini joriy etish – FAPLAB",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-470",
@@ -60610,7 +60886,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Kommunal tarmoqlar ishlaridan keyin tiklashda qo‘lda yotqizilgan, retsept bo‘yicha tayyorlangan bitumli materialning ishlash ko‘rsatkichlarini baholashda havo g‘ovaklari miqdoridan foydalanishning ishonchliligi",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-471",
@@ -60634,7 +60916,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Shovqinni yuqori darajada kamaytiradigan uzoq muddatga chidamli uchinchi avlod g‘ovakli asfaltini ishlab chiqish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-472",
@@ -60658,7 +60946,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yarim nobikr qoplamalar uchun issiq g‘ovakli asfalt aralashmasini loyihalash va uning xususiyatlari",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-473",
@@ -60682,7 +60976,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Poroelastik asfalt aralashmalarining akustik xususiyatlarini laboratoriya va dala sharoitida tadqiq qilish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-474",
@@ -60706,7 +61006,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt aralashmalarida natriy xlorid asosidagi muzlashga qarshi to‘ldirgichning samaradorligi",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-475",
@@ -60730,7 +61036,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "5-Eurasphalt & Eurobitume kongressi, 2012-yil 13–15-iyun, Istanbul. P5EE-238. Og‘ir harakat uchun shovqinni kamaytiruvchi uzoq muddatga chidamli yupqa qoplamani ishlab chiqish",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-476",
@@ -60754,7 +61066,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Mikroto‘lqinli isitish yordamida o‘tkazuvchan modifikatsiyalangan bitum saqlovchi asfalt aralashmalarining o‘z-o‘zini tiklashi",
+    "ab": "Mavzu: Modifikatsiyalangan asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-477",
@@ -60778,7 +61096,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplamalarni silliqlash va ularning sirpanishga qarshiligini bashorat qilish bo‘yicha laboratoriya sinov usullari",
+    "ab": "Mavzu: Asfalt va bitum. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-478",
@@ -60802,7 +61126,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "IMPACT: yo‘l to‘shamasining akustik chidamliligini tadqiq qilish mashinasi; past shovqinli yo‘lning chidamliligini sinash",
+    "ab": "Mavzu: Yo‘l qoplamasi shikastlanishi va chidamliligi. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-479",
@@ -60826,7 +61156,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Belgiyadagi poroelastik qoplamali LIFE NEREiDE sinov yo‘li",
+    "ab": "Mavzu: Yo‘l qoplamalari va qurilish materiallari. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-480",
@@ -60850,7 +61186,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan yo‘l plitalari: Belgiya tajribasi",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-481",
@@ -60874,7 +61216,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Shimoliy Amerikaning shimoliy shahar hududlarida suv o‘tkazuvchan qoplama: tadqiqotlar sharhi va bilimlardagi bo‘shliqlar",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-482",
@@ -60898,7 +61246,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplamani loyihalash va qurish: so‘nggi paytlarda nimalarni o‘rgandik?",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-483",
@@ -60922,7 +61276,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Shimoliy Amerikada suv o‘tkazuvchan qoplamani loyihalash va qurish bo‘yicha amaliy misollar",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-484",
@@ -60946,7 +61306,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l yoqalari uchun suv o‘tkazuvchan qoplamalar",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-485",
@@ -60970,7 +61336,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplamani ekologik loyihalash uchun yomg‘ir suvlarini boshqarish modeli",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-486",
@@ -60994,7 +61366,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yer osti yig‘ma mikro-ushlab turish havzasi bo‘lgan suv o‘tkazuvchan yo‘l to‘shamasiga gidrologik ta’sirni baholash",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-487",
@@ -61018,7 +61396,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "G‘ovakli beton qoplamaning dala sharoitidagi uzoq muddatli ishlash ko‘rsatkichlari",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-488",
@@ -61042,7 +61426,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Suv o‘tkazuvchan qoplamada suv ko‘chish jarayonlarini modellashtirishda gidrodinamik parametrlarning sezgirligi",
+    "ab": "Mavzu: Suv o‘tkazuvchan qoplamalar va drenaj. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-489",
@@ -61066,7 +61456,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Yig‘ma oldindan zo‘riqtirilgan temir-beton I-shaklidagi to‘sinli ko‘prik oraliqlarining statik va dinamik javoblarini shikastlanishlarni tekshirish bilan sonli konstruktiv tahlili",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-490",
@@ -61090,7 +61486,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Optimallashtirish algoritmidan foydalangan holda oldindan zo‘riqtirilgan temir-beton I-shaklidagi to‘sinli ko‘prik oraliq qurilmasini loyihalash",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-491",
@@ -61114,7 +61516,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Oldindan zo‘riqtirilgan temir-beton ko‘prik to‘sinlarining egilishdagi xavfsizlik tahlili",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-492",
@@ -61138,7 +61546,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘li ko‘prigi to‘sinlarining chidamliligi va oldindan zo‘riqtirish yo‘qotishlari",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-493",
@@ -61162,7 +61576,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "CFRP bilan oldindan zo‘riqtirilgan, plitali ikki bo‘lbali T-to‘sinli ko‘prik tizimining egilishdagi xatti-harakati",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-494",
@@ -61186,7 +61606,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "To‘liq masshtabli CFRP/CFCC qo‘sh T-shaklli ko‘prik to‘sinini eksperimental tadqiq qilish va tahlil",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-495",
@@ -61210,7 +61636,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Corso Grosseto yo‘l o‘tkazgichi oraliq qurilmalarini demontaj qilishdan oldin dinamik sinovlar va modal identifikatsiya",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-496",
@@ -61234,7 +61666,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Michigan shtatidagi St. Clair Road ko‘prigida qo‘llanilgan yig‘ma temir-beton yonma-yon qutisimon to‘sinlarning innovatsion tizimi",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-497",
@@ -61258,7 +61696,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Qishloq hududlari uchun teskari T-shaklli past balandlikdagi ko‘prik tizimi",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-498",
@@ -61282,7 +61726,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Gibrid evolyutsion algoritm yordamida po‘lat fibra bilan armaturalangan yig‘ma oldindan zo‘riqtirilgan temir-beton avtomobil yo‘li ko‘priklarini loyihaviy optimallashtirish",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-499",
@@ -61306,7 +61756,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Oldindan zo‘riqtirilgan to‘sin uzunligining o‘zgarishining ko‘prik qurilishi amaliyotiga iqtisodiy ta’siri sharhi",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-500",
@@ -61330,7 +61786,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Qiya integral tayanchli oldindan zo‘riqtirilgan temir-beton ko‘prikning qisqa va uzoq muddatli ishlash ko‘rsatkichlari",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-501",
@@ -61354,7 +61816,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Uzluksiz oldindan zo‘riqtirilgan temir-beton ko‘prik konstruksiyasini minimal xarajat bilan loyihalashda evolyutsion operatsiya usulini qo‘llash",
+    "ab": "Mavzu: Ko‘priklar va sun’iy inshootlar. To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-502",
@@ -61378,7 +61846,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Dastlabki shikastlanishning qayta ishlangan asfalt materiali (RAP) saqlovchi bitumli aralashmalarning o‘z-o‘zini tiklash xususiyatlariga ta’siri",
+    "ab": "Mavzu: Qayta ishlangan asfalt (RAP). To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-503",
@@ -61402,7 +61876,13 @@
   "fileName": "",
   "fileSize": 0,
   "createdAt": 1797101296322,
-  "updatedAt": 1797101296322
+  "updatedAt": 1797101296322,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplamalarni qayta ishlashda sifat va aralashma tarkibini loyihalash. Qualität und Eignungsprüfungen bei der Wiederverwendung von Asphaltdeckschichten. Kálmán Adorjányi, Civ",
+    "ab": "Mavzu: Qayta ishlangan asfalt (RAP). To‘liq matn academia.edu saytida (havola orqali). Muallif va annotatsiya platformada tekshirilmagan."
+   }
+  }
  },
  {
   "id": "a20261212-504",
