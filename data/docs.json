@@ -74276,5 +74276,273 @@
   "fileSize": 0,
   "createdAt": 1797740150189,
   "updatedAt": 1797740150189
+ },
+ {
+  "id": "a20261220-06",
+  "ident": "YR-20261220-06",
+  "title": "Getting Started with Digital As-Builts: A How-to Guide (FHWA-HIF-24-098)",
+  "authors": [
+   "FHWA",
+   "WSP USA"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "raqamli as-built",
+   "3D model",
+   "aktivlarni boshqarish",
+   "BIM",
+   "digital as-builts",
+   "state DOT",
+   "asset management"
+  ],
+  "abs": "A practical primer for state DOTs adopting model-based digital as-builts that connect project data to asset management. It presents the state of practice, data requirements and two implementation paths (a simplified workflow and an integrated lifecycle workflow), illustrated with state DOT examples. Published by FHWA in November 2024.",
+  "link": "https://www.fhwa.dot.gov/construction/dabs/library_hif24098.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Raqamli as-built hujjatlar bo‘yicha boshlang‘ich qo‘llanma (FHWA-HIF-24-098)",
+    "ab": "Qo‘llanma AQSh shtat yo‘l idoralari uchun 3D model asosidagi raqamli as-built (bajarilgan holat) hujjatlarini joriy etishni tushuntiradi: amaliyot holati, ma’lumotlarga talablar va ikki yo‘l — soddalashtirilgan va butun hayot sikli bo‘yicha integratsiyalashgan ish jarayoni. Shtatlar tajribasidan misollar keltirilgan; hozircha idoralarning yarmidan ko‘pi PDF belgilashlarga tayanishi, model asosidagi usul esa ancha kam tarqalgani ta’kidlanadi. O‘zbekiston yo‘l tarmog‘ida qurilishdan so‘ng aktivlar reyestrini raqamli yuritishga o‘tishda bu qo‘llanma amaliy andoza bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302024,
+  "updatedAt": 1797760302024
+ },
+ {
+  "id": "a20261220-07",
+  "ident": "YR-20261220-07",
+  "title": "Organizing the Enterprise to Deliver Digital As-Builts Efficiently—Connecticut DOT's Story (FHWA-HIF-24-046)",
+  "authors": [
+   "FHWA"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "raqamli as-built",
+   "umumiy ma’lumotlar muhiti",
+   "GIS",
+   "Connecticut",
+   "digital as-builts",
+   "CDE",
+   "TechBrief"
+  ],
+  "abs": "A TechBrief describing how Connecticut DOT collects project and asset data during design and construction and loads it into an enterprise GIS for later use. The workflow links a SharePoint-based common data environment with an Esri-based asset GIS. Published by FHWA in June 2024.",
+  "link": "https://www.fhwa.dot.gov/construction/dabs/library_hif24046.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Raqamli as-built hujjatlarni samarali yetkazish uchun tashkilotni qayta qurish — Konnektikut yo‘l idorasi tajribasi",
+    "ab": "Texnik qisqacha ma’lumotnoma Konnektikut shtati yo‘l idorasi loyihalash va qurilish davrida to‘plangan loyiha va aktiv ma’lumotlarini korporativ GIS ga qanday joylashini ko‘rsatadi. Jarayon SharePoint asosidagi umumiy ma’lumotlar muhiti va Esri asosidagi aktivlar GIS ni bog‘laydi; idora 4137 mil yo‘l va 8183 ta ko‘prik/inshootni boshqaradi. O‘zbekiston yo‘l tashkilotlari uchun qurilishdan ekspluatatsiyaga ma’lumot uzatishni tashkil etishning amaliy namunasi sifatida muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302025,
+  "updatedAt": 1797760302025
+ },
+ {
+  "id": "a20261220-08",
+  "ident": "YR-20261220-08",
+  "title": "The Roads Research Alliance Annual Report (September 2024)",
+  "authors": [
+   "National Highways",
+   "University of Cambridge"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tadqiqot hamkorligi",
+   "raqamli egizak",
+   "avtomatlashtirish",
+   "Future Roads",
+   "digital twins",
+   "smart materials",
+   "Cambridge"
+  ],
+  "abs": "Annual report of the Roads Research Alliance, a partnership of National Highways, the University of Cambridge and industry partners running the Future Roads Fellowship Programme. It describes the programme budget, industry challenges and fellows' research themes such as sustainability, smart materials, robotics, digital twins and data science. Dated September 2024.",
+  "link": "https://nationalhighways.co.uk/media/bhwhd4i1/rra-annual-report-2024.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘llar bo‘yicha tadqiqot alyansining yillik hisoboti (2024)",
+    "ab": "Hisobot National Highways, Kembrij universiteti va sanoat hamkorlari alyansining «Future Roads» stipendiya dasturi natijalarini yoritadi: 6,4 mln funt byudjet, 26 tadqiqotchi va sanoat tomonidan qo‘yilgan 84 ta muammo, ulardan 23 tasi ustida ish olib borilgan. Tadqiqotlar barqarorlik, aqlli materiallar, robototexnika, raqamli egizaklar va ma’lumotlar fani yo‘nalishlarida. Bu model O‘zbekiston yo‘l ilmiy institutlari uchun universitet–sanoat hamkorligini tashkil etishda namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302026,
+  "updatedAt": 1797760302026
+ },
+ {
+  "id": "a20261220-09",
+  "ident": "YR-20261220-09",
+  "title": "Roads Research Alliance Progress Report 2025/26",
+  "authors": [
+   "National Highways",
+   "University of Cambridge"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tadqiqot hamkorligi",
+   "innovatsiya",
+   "yo‘l tadqiqotlari",
+   "Future Roads",
+   "research alliance",
+   "progress report",
+   "Cambridge"
+  ],
+  "abs": "Progress report of the Roads Research Alliance for 2025/26, covering the Future Roads research fellows, industry partners and programme funding. It reports research output, publications and alignment with National Highways' long-term strategic plan, and the shift to an impact-focused alliance in the final year of the current phase.",
+  "link": "https://nationalhighways.co.uk/media/5z2oziko/roads-research-alliance-annual-report-2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘llar bo‘yicha tadqiqot alyansi: 2025/26 taraqqiyot hisoboti",
+    "ab": "Hisobotda 26 ta «Future Roads» tadqiqotchisi, 22 ta sanoat hamkori, 6,4 mln funtlik dastur byudjeti, 80 dan ortiq ilmiy nashr va tadqiqotlarning National Highways uzoq muddatli strategiyasi bilan bog‘liqligi keltirilgan. Joriy bosqichning yakuniy yilida alyans amaliy samaraga yo‘naltirilgan tuzilmaga o‘tishi aytiladi. O‘zbekiston uchun tadqiqot natijalarini amaliy yo‘l boshqaruviga bog‘lash tajribasi sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302027,
+  "updatedAt": 1797760302027
+ },
+ {
+  "id": "a20261220-10",
+  "ident": "YR-20261220-10",
+  "title": "De digitale tunnelinspectie: snel én betrouwbaar",
+  "authors": [
+   "Rijkswaterstaat"
+  ],
+  "org": "Rijkswaterstaat (Niderlandiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "nl",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tunnel inspeksiyasi",
+   "3D lazer skanerlash",
+   "termografiya",
+   "raqamli inspeksiya",
+   "tunnelinspectie",
+   "3D laserscan",
+   "thermografie"
+  ],
+  "abs": "Rijkswaterstaat describes replacing a physical inspection of the Tweede Beneluxtunnel with a digital one because only a short night window was available. A rail trolley with 3D laser scanning, cameras and thermography passed through the tunnel and produced a large dataset; flagged spots still need on-site checks. Published 18 December 2025.",
+  "link": "https://www.rijkswaterstaat.nl/nieuws/archief/2025/12/de-digitale-tunnelinspectie-snel-en-betrouwbaar",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Raqamli tunnel inspeksiyasi: tez va ishonchli",
+    "ab": "Ikkinchi Beneluks tunnelida tungi 3 soatlik oyna sabab jismoniy ko‘rik o‘rniga raqamli inspeksiya o‘tkazildi: 3D lazer skaner, kameralar va termografiya o‘rnatilgan relsli aravacha soatiga 1,5 km tezlikda yurib, har bir metro quvuri uchun taxminan 250 GB ma’lumot to‘pladi. Usul sifat va tezlikni oshirgan, biroq belgilangan joylar baribir joyida tekshiriladi. O‘zbekistondagi tunnel va ko‘priklarni harakatni to‘xtatmay tekshirish uchun bu yondashuv qimmatli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302028,
+  "updatedAt": 1797760302028
+ },
+ {
+  "id": "a20261220-11",
+  "ident": "YR-20261220-11",
+  "title": "Nederlandse infrastructuur bereikt kritieke grens",
+  "authors": [
+   "Rijkswaterstaat"
+  ],
+  "org": "Rijkswaterstaat (Niderlandiya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "nl",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "infratuzilma holati",
+   "texnik xizmat qarzi",
+   "aktivlarni boshqarish",
+   "Staat van de Infrastructuur",
+   "onderhoudsachterstand",
+   "asset management"
+  ],
+  "abs": "News item on the 2024 Staat van de Infrastructuur report: Rijkswaterstaat networks are rated average to good, but more assets are reaching or passing their expected service life and deferred maintenance is growing. It cites the Court of Audit's estimate of the maintenance backlog and calls for substantial investment. Published 8 December 2025.",
+  "link": "https://www.rijkswaterstaat.nl/nieuws/archief/2025/12/nederlandse-infrastructuur-bereikt-kritieke-grens",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Niderlandiya infratuzilmasi tanqidiy chegaraga yetdi",
+    "ab": "«Infratuzilma holati» 2024 hisobotiga ko‘ra Rijkswaterstaat tarmoqlari o‘rtacha–yaxshi baholanadi, ammo aktivlarning ortib borayotgan qismi xizmat muddati chegarasida yoki undan o‘tgan, kechiktirilgan ta’mir esa o‘sib bormoqda. Hisob palatasi Rijkswaterstaat uchun ta’mir qarzini 34,5 mlrd evro deb baholagan. O‘zbekiston uchun bu — yo‘l aktivlarini o‘z vaqtida ta’mirlash va uzoq muddatli moliyalashtirishni rejalashtirish zarurligining ogohlantiruvchi misoli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302029,
+  "updatedAt": 1797760302029
+ },
+ {
+  "id": "a20261220-12",
+  "ident": "YR-20261220-12",
+  "title": "Digital Twin helpt Ramspolkering efficiënter testen en beter opleiden",
+  "authors": [
+   "Rijkswaterstaat"
+  ],
+  "org": "Rijkswaterstaat (Niderlandiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "nl",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "raqamli egizak",
+   "to‘siq inshooti",
+   "boshqaruv tizimi",
+   "kadrlar tayyorlash",
+   "digital twin",
+   "Ramspolkering",
+   "stormvloedkering"
+  ],
+  "abs": "Rijkswaterstaat reports a digital twin of the control system of the Ramspolkering inflatable storm surge barrier, used to test software updates safely and to train operators, including failure scenarios. Its generic components are shared with other Dutch barriers. Published 17 June 2025.",
+  "link": "https://www.rijkswaterstaat.nl/nieuws/archief/2025/06/digital-twin-helpt-ramspolkering-efficienter-testen-en-beter-opleiden",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Raqamli egizak Ramspolkering to‘sig‘ini samarali sinash va xodimlarni o‘qitishga yordam beradi",
+    "ab": "Niderlandiyadagi yagona shishiriladigan bo‘ron to‘sig‘ining boshqaruv tizimi raqamli egizagi dasturiy yangilanishlarni xavfsiz sinash va nosozliklarni (masalan, nasos ishdan chiqishi) mashq qilish imkonini beradi. Tizim komponentlari boshqa Niderlandiya to‘siqlari bilan umumiy. O‘zbekiston gidrotexnik va transport inshootlarini boshqarish tizimlarini xavfsiz sinash va operatorlarni tayyorlashda shu yondashuvdan foydalanish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797760302030,
+  "updatedAt": 1797760302030
  }
 ]
