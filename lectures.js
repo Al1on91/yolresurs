@@ -66,6 +66,40 @@ const css=`
 .lec-card{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
 .lec-card:hover{border-color:var(--brand-2);transform:translateY(-1px)}
 .lec-ic{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#0d5aa7,#0e8a5c);color:#fff;font-size:22px}
+.lec-ic .li{display:block;overflow:visible}
+.li .a{animation:liTun 1.8s ease-in infinite;transform-box:fill-box;transform-origin:center}
+.li .beam{animation:liBeam 2.8s ease-in-out infinite;transform-origin:12px 8px}
+.li .arm{animation:liArm 3s ease-in-out infinite;transform-origin:6px 8px}
+.li .bl{animation:liBlink 1s steps(2,jump-none) infinite}
+.li .w{animation:liWave 2.4s linear infinite}
+.li .pp{animation:liBob .7s ease-in-out infinite}
+.li .bs{animation:liBob 1.1s ease-in-out infinite}
+.li .h{animation:liH 2.2s ease-in-out infinite}.li .v{animation:liV 2.2s ease-in-out infinite .5s}
+.li .wn{animation:liBlink 2.2s ease-in-out infinite alternate;stroke-dasharray:none}
+.li .sg{animation:liPulse 1.6s ease-in-out infinite;transform-origin:12px 13px}
+.li .r1,.li .r2,.li .r3{opacity:.25;animation:liTl 3s infinite}.li .r2{animation-delay:1s}.li .r3{animation-delay:2s}
+.li .rl{animation:liRoll 2.4s ease-in-out infinite alternate}
+.li .l2{animation:liL2 2.6s ease-in-out infinite}.li .l3{animation:liL3 2.6s ease-in-out infinite}
+.li .ds{animation:liDash 1s linear infinite}
+.li .ray{animation:liRay 2.6s ease-in-out infinite alternate;transform-origin:12px 7.5px}
+.li .fl{animation:liFill 2.6s ease-in-out infinite;transform-origin:9.5px 19px}
+@keyframes liTun{0%{transform:translateY(2px) scale(1.3);opacity:0}30%{opacity:1}100%{transform:translateY(-8px) scale(.35);opacity:0}}
+@keyframes liBeam{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+@keyframes liArm{0%,25%{transform:rotate(-65deg)}60%,100%{transform:rotate(0)}}
+@keyframes liBlink{0%,100%{opacity:1}50%{opacity:.2}}
+@keyframes liWave{from{transform:translateX(0)}to{transform:translateX(-6px)}}
+@keyframes liBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.3px)}}
+@keyframes liH{0%,100%{transform:translateX(-8px)}50%{transform:translateX(8px)}}
+@keyframes liV{0%,100%{transform:translateY(-8px)}50%{transform:translateY(8px)}}
+@keyframes liPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+@keyframes liTl{0%,30%{opacity:.25}10%,25%{opacity:1}}
+@keyframes liRoll{from{transform:translateX(-3.5px)}to{transform:translateX(3.5px)}}
+@keyframes liL2{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6px)}}
+@keyframes liL3{0%,100%{transform:translateY(0)}50%{transform:translateY(1.6px)}}
+@keyframes liDash{to{stroke-dashoffset:-6.5}}
+@keyframes liRay{from{transform:rotate(-25deg)}to{transform:rotate(25deg)}}
+@keyframes liFill{0%{transform:scaleY(.15)}70%,100%{transform:scaleY(1)}}
+@media(prefers-reduced-motion:reduce){.lec-ic .li *{animation:none!important}}
 .lec-card h3{margin:0 0 4px;font-size:16.5px;line-height:1.3}
 .lec-card .meta{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--muted)}
 .lec-mine{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
@@ -176,7 +210,34 @@ function renderList(){
 function paintSim(v){const box=$("lecSim");if(!box)return;if(!IDX||nrm(v).length<10){box.innerHTML="";return}
   const hits=IDX.map(x=>({x,s:sim(v,x.title+" "+(x.topics||[]).join(" "))})).filter(h=>h.s>=.6).sort((a,b)=>b.s-a.s).slice(0,3);
   box.innerHTML=hits.length?`<div class="note" style="margin-top:12px">${esc(t("lec_have"))} ${hits.map(h=>`<a href="#lec-${esc(h.x.id)}">«${esc(h.x.title)}»</a>`).join(", ")}</div>`:""}
-function card(x){const pg=x.pages||{};return `<a class="lec-card" href="#lec-${esc(x.id)}"><span class="lec-ic" aria-hidden="true">📘</span><span><h3>${esc(x.title)}</h3><span class="meta">${x.subject?`<span>${esc(x.subject)}</span>`:""}<span>${esc(fmtD(x.date))}</span><span>10 / 15 / 20 ${esc(t("lec_pg"))}</span>${x.intl?`<span>🌐 ${esc(t("lec_intl_badge"))}</span>`:""}</span></span><span class="btn sec sm">${esc(t("lec_open"))} →</span></a>`}
+
+/* ---------- mavzuga mos animatsion ikonkalar ---------- */
+const LI={
+tun:'<path d="M3 21V11a9 9 0 0 1 18 0v10"/><path d="M7 21v-9a5 5 0 0 1 10 0v9"/><circle class="a" cx="12" cy="18" r="1.5" fill="currentColor" stroke="none"/>',
+law:'<path d="M12 4v16M8 20h8"/><g class="beam"><path d="M5 8h14"/><path d="M5 8l-2.5 5a2.5 2.5 0 0 0 5 0z"/><path d="M19 8l-2.5 5a2.5 2.5 0 0 0 5 0z"/></g>',
+rail:'<path d="M3 21h18"/><path d="M6 21V8"/><g class="arm"><path d="M6 8h15" stroke-width="2.8"/></g><circle class="bl" cx="6" cy="5" r="1.7" fill="currentColor" stroke="none"/>',
+bridge:'<path d="M4 14a8 6 0 0 1 16 0"/><path d="M2 14h20"/><path d="M8 14v-3M12 14V9M16 14v-3"/><path class="w" d="M2 19c2-2 4 2 6 0s4 2 6 0 4 2 6 0 4 2 6 0"/>',
+ped:'<g class="pp"><circle cx="12" cy="5" r="2"/><path d="M12 8v6M12 10l-3 2M12 10l3 2M12 14l-2.5 4M12 14l2.5 4"/></g><path d="M3 21h4M10 21h4M17 21h4" stroke-width="2.6"/>',
+bus:'<g class="bs"><rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M3 11h18"/><path d="M7 5v6M12 5v6M17 5v6"/></g><circle cx="7.5" cy="19" r="1.7"/><circle cx="16.5" cy="19" r="1.7"/>',
+cross:'<path d="M12 2v20M2 12h20"/><circle class="h" cy="12" cx="12" r="1.7" fill="currentColor" stroke="none"/><circle class="v" cx="12" cy="12" r="1.7" fill="currentColor" stroke="none"/>',
+city:'<path d="M4 21V9h6v12M10 21V4h7v17M17 21v-8h3v8M2 21h20"/><path class="wn" d="M12.5 8h2M12.5 12h2M12.5 16h2"/>',
+sign:'<g class="sg"><path d="M12 3 22 20H2z"/><path d="M12 10v4"/><path d="M12 17h.01" stroke-width="2.4"/></g>',
+light:'<rect x="8" y="2" width="8" height="20" rx="3"/><circle class="r1" cx="12" cy="7" r="1.8" fill="currentColor" stroke="none"/><circle class="r2" cx="12" cy="12" r="1.8" fill="currentColor" stroke="none"/><circle class="r3" cx="12" cy="17" r="1.8" fill="currentColor" stroke="none"/>',
+fill:'<path d="M2 20h20M5 20l3-9h8l3 9"/><path d="M6.4 15.5h11.2"/><rect class="rl" x="9" y="6.5" width="6" height="2.6" rx="1.2"/>',
+lay:'<path d="M12 3 3 7.5l9 4.5 9-4.5z"/><path class="l2" d="m3 12 9 4.5 9-4.5"/><path class="l3" d="m3 16.5 9 4.5 9-4.5"/>',
+plan:'<path d="M5 22c-3-6 12-6 10-12S8 7 10 2" opacity=".4"/><path class="ds" d="M8 22c-3-6 12-6 10-12S11 7 13 2" stroke-dasharray="3 3"/>',
+geo:'<path d="M12 12 7 22M12 12l5 10M12 12v10"/><rect x="9" y="4" width="6" height="7" rx="1.2"/><path class="ray" d="M12 7.5h9"/>',
+srv:'<rect x="5" y="3" width="9" height="18" rx="1.5"/><path d="M3 21h13M14 8h3l2 2v7a1.5 1.5 0 0 1-3 0v-3"/><rect class="fl" x="7.5" y="11" width="4" height="8" rx=".6" fill="currentColor" stroke="none"/>',
+road:'<path d="M8 22 10.5 2M16 22 13.5 2"/><path class="ds" d="M12 22V2" stroke-dasharray="3 3.5"/>'
+};
+function licon(x){const k=((x.id||"")+" "+(x.title||"")).toLowerCase();let c="road";
+ if(/tunnel/.test(k))c="tun";else if(/qonun|javobgarlik|huquq|xabarnoma/.test(k))c="law";else if(/temir/.test(k))c="rail";
+ else if(/ko.?prik|koprik/.test(k))c="bridge";else if(/piyoda/.test(k))c="ped";else if(/servis/.test(k))c="srv";
+ else if(/jamoat|bekat|turargoh/.test(k))c="bus";else if(/kesishma|tutashma/.test(k))c="cross";else if(/shahar|aholi/.test(k))c="city";
+ else if(/jihoz|xavfsizlik/.test(k))c="sign";else if(/harakati-qoidalari|harakati qoidalari/.test(k))c="light";else if(/poyi/.test(k))c="fill";
+ else if(/to.?shama|toshama/.test(k))c="lay";else if(/rejasi|kesim/.test(k))c="plan";else if(/geodez/.test(k))c="geo";
+ return `<svg class="li li-${c}" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LI[c]}</svg>`}
+function card(x){const pg=x.pages||{};return `<a class="lec-card" href="#lec-${esc(x.id)}"><span class="lec-ic" aria-hidden="true">${licon(x)}</span><span><h3>${esc(x.title)}</h3><span class="meta">${x.subject?`<span>${esc(x.subject)}</span>`:""}<span>${esc(fmtD(x.date))}</span><span>10 / 15 / 20 ${esc(t("lec_pg"))}</span>${x.intl?`<span>🌐 ${esc(t("lec_intl_badge"))}</span>`:""}</span></span><span class="btn sec sm">${esc(t("lec_open"))} →</span></a>`}
 function fmtD(d){const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||"");return m?`${m[3]}.${m[2]}.${m[1]}`:(d||"")}
 function paintList(){const box=$("lecList");if(!box||!IDX)return;
   let items=[...IDX].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
