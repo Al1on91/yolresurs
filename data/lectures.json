@@ -1,5 +1,5 @@
 {
- "v": "2026-12-15",
+ "v": "2026-12-21",
  "items": [
   {
    "id": "aholi-punktlarida-transport-va-kocha-yol-tarmogi",
@@ -297,6 +297,35 @@
     "10": 2051,
     "15": 3459,
     "20": 5128
+   }
+  },
+  {
+   "id": "transport-vositasini-boshqarish-huquqi-xabarnomasi",
+   "title": "Yo‘l harakati qoidalari buzilganda javobgarlik: transport vositasini boshqarish huquqi haqida xabarnoma tartibi",
+   "subject": "Yo‘l harakati xavfsizligi va qonunchilik",
+   "date": "2026-12-21",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "boshqarish huquqi",
+    "xabarnoma",
+    "YIDXP",
+    "foto-video qayd etish",
+    "ma’muriy javobgarlik",
+    "kichik hajmli motorli transport vositasi",
+    "A1 toifasi"
+   ],
+   "topics": [],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 19
+   },
+   "words": {
+    "10": 1980,
+    "15": 3591,
+    "20": 4786
    }
   },
   {
