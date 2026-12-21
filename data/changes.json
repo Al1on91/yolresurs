@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "items": [
   {
    "id": "sg-sdre-revj",
@@ -18,6 +18,26 @@
     "u": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/Street_Work_Proposals/Standards_and_Specifications/SDRE/Content_Page_September_2026.pdf"
    },
    "doc": "a20261204-23",
+   "norm": ""
+  },
+  {
+   "id": "tr-kgm-ygy-2026",
+   "date": "2026-12-11",
+   "kind": "replaced",
+   "ctry": "tr",
+   "newCode": "Karayolu Altyapı Güvenlik Yönetimi Hakkında Yönetmelik (RG 33457)",
+   "newTitle": "Yo‘l infratuzilmasi xavfsizligini boshqarish to‘g‘risidagi nizom",
+   "oldCode": "2018-yilgi nizom (RG 30572)",
+   "what": [
+    "Nizom Rasmiy gazetaning 11.12.2026 dagi 33457-sonida e’lon qilingan va 2018-yilgi nizomni bekor qiladi; Yevropa 2008/96/EC direktivasi hisobga olingan.",
+    "Loyiha tasdiqlanishidan oldin xavfsizlikka ta’sirni baholash va sertifikatlangan auditorlar o‘tkazadigan 4 bosqichli audit joriy etiladi.",
+    "Butun tarmoq kamida uchta xavfsizlik toifasiga ajratib baholanadi: birinchisi 2029-yilgacha, keyin har 5 yilda."
+   ],
+   "src": {
+    "t": "Resmî Gazete 33457 (Lexpera)",
+    "u": "https://www.lexpera.com.tr/resmi-gazete/metin/karayolu-altyapi-guvenlik-yonetimi-hakkinda-yonetmelik-33457"
+   },
+   "doc": "a20261215-01",
    "norm": ""
   },
   {
@@ -237,6 +257,45 @@
    "norm": ""
   },
   {
+   "id": "jp-hoso-kijun-2026",
+   "date": "2026-09-30",
+   "kind": "amended",
+   "ctry": "jp",
+   "newCode": "Yo‘l qoplamasi konstruksiyasi texnik standarti (2026-yil tahriri)",
+   "newTitle": "Qatnov qismi va yo‘l yoqasi qoplamasi konstruksiyasi standarti to‘g‘risidagi vazirlik nizomi va texnik standart",
+   "oldCode": "2001-yilgi tahrir",
+   "what": [
+    "MLIT 30.09.2026 da vazirlik nizomiga o‘zgartirish va texnik standartning yangi tahririni e’lon qildi — 2001-yildan beri birinchi qayta ko‘rib chiqish; 01.04.2027 dan kuchga kiradi.",
+    "Loyihalashda ishlash qobiliyatini saqlash davri kiritildi: yuk taqsimlash bo‘yicha kamida 10 yil, boshqa ko‘rsatkichlar bo‘yicha 2 yil.",
+    "Ta’mir chegaralari belgilandi: yoriqlar 40%, iz chuqurligi 40 mm, IRI 8 mm/m; qayta ishlangan asfalt va kam uglerodli materiallarni hisobga olish talab qilinadi."
+   ],
+   "src": {
+    "t": "MLIT (Yaponiya)",
+    "u": "https://www.mlit.go.jp/report/press/content/002024716.pdf"
+   },
+   "doc": "a20261218-01",
+   "norm": ""
+  },
+  {
+   "id": "au-agpt04a-20",
+   "date": "2026-09-01",
+   "kind": "replaced",
+   "ctry": "au",
+   "newCode": "Austroads AGPT04A-26 (2.0-nashr)",
+   "newTitle": "Qoplamalar texnologiyasi qo‘llanmasi, 4A-qism: donador asos va quyi asos materiallari",
+   "oldCode": "",
+   "what": [
+    "Austroads 2026-yil sentabrda qo‘llanmaning yangi 2.0-nashrini chiqardi.",
+    "Unda asos va quyi asos uchun maydalangan tosh va tabiiy donador materiallarni tanlash, sinash va texnik talablarini belgilash bo‘yicha tavsiyalar berilgan."
+   ],
+   "src": {
+    "t": "Austroads",
+    "u": "https://austroads.gov.au/publications/materials"
+   },
+   "doc": "a20261219-12",
+   "norm": ""
+  },
+  {
    "id": "uz-law-1162",
    "date": "2026-08-05",
    "kind": "replaced",
@@ -355,6 +414,25 @@
    "norm": ""
   },
   {
+   "id": "sg-idc-vold-a1",
+   "date": "2026-06-01",
+   "kind": "replaced",
+   "ctry": "sg",
+   "newCode": "LTA IDC Vol. D, Part I (Revision A1)",
+   "newTitle": "Infratuzilmani loyihalash mezonlari: avtobus almashinuv terminallariga talablar",
+   "oldCode": "LTA Architectural Design Criteria",
+   "what": [
+    "LTA 2026-yil iyunda IDC D jildi I qismining A1 tahririni chiqardi — avtobus almashinuv terminallarini loyihalash talablari.",
+    "IDC turkumi 2027-yil martdan LTA ning Arxitektura loyihalash mezonlari (ADC) o‘rnini bosadi."
+   ],
+   "src": {
+    "t": "LTA (Singapur)",
+    "u": "https://www.lta.gov.sg/content/dam/ltagov/industry_innovations/industry_matters/development_construction_resources/pdf/TransportInfrastructure/IDC_revA1_2023/IDC_VOLD1_BusInterchangeRequirements_RevA1.pdf"
+   },
+   "doc": "a20261218-08",
+   "norm": ""
+  },
+  {
    "id": "de-tl-ag-26",
    "date": "2026-05-27",
    "kind": "replaced",
@@ -450,6 +528,26 @@
    "norm": ""
   },
   {
+   "id": "ru-33136-izm1",
+   "date": "2026-02-01",
+   "kind": "amended",
+   "ctry": "ru",
+   "newCode": "ГОСТ 33136-2014 (1-o‘zgartirish)",
+   "newTitle": "Neft yo‘l bitumlari. Igna botish chuqurligini (penetratsiya) aniqlash usuli",
+   "oldCode": "",
+   "what": [
+    "1-o‘zgartirish MGS ning 28.11.2025 dagi 191-P bayonnomasi bilan qabul qilingan, Rossiyada Rosstandartning 24.12.2025 dagi 1783-st buyrug‘i bilan 01.02.2026 dan amalda.",
+    "Ikki usul belgilangan: asosiy (A, hakamlik) va penetratsiyasi 130 dan past bitumlar uchun tezkor (B) usul.",
+    "Namunani qizdirishning eng yuqori harorati 160 °C dan 165 °C ga ko‘tarilgan, asbob va sinov bayonnomasiga talablar aniqlashtirilgan."
+   ],
+   "src": {
+    "t": "Meganorm — Rosstandart buyrug‘i",
+    "u": "https://meganorm.ru/mega_doc/norm_update_01032026/prikaz/0/izmenenie_N_1_gost_33136-2014_dorogi_avtomobilnye_obshchego.html"
+   },
+   "doc": "a20261217-01",
+   "norm": ""
+  },
+  {
    "id": "de-ztv-beton-26",
    "date": "2026-01-01",
    "yearOnly": true,
@@ -459,13 +557,14 @@
    "newTitle": "Sement-beton qoplamalar va gidravlik bog‘lovchili asoslar qurilishi",
    "oldCode": "ZTV Beton-StB 07; TL Beton-StB 07",
    "what": [
-    "2026-yilda federal yerlarda joriy etildi; 07 nashri o‘rnini bosdi."
+    "2026-yilda federal yerlarda joriy etildi; 07 nashri o‘rnini bosdi.",
+    "Berlin uni 17.07.2026 dan joriy qildi va choklar joylashuvi (5 sm gacha og‘ish), tekstura silliqlash hamda ortiqcha qalinlik uchun to‘lov bo‘yicha mahalliy qoidalar qo‘shdi."
    ],
    "src": {
     "t": "Shlezvig-Golshteyn — ZTV/TL Beton-StB 26 kiritilishi",
     "u": "https://transparenz.schleswig-holstein.de/dataset/fbb851c2-a8da-4300-8bb7-667e5bd31866/resource/f992057c-e557-45d5-898e-90bbe3d7c69f/download/erlass-13_2026.pdf"
    },
-   "doc": "",
+   "doc": "a20261217-14",
    "norm": ""
   },
   {
@@ -565,6 +664,26 @@
    "norm": ""
   },
   {
+   "id": "kz-ekspertiza-2025",
+   "date": "2025-07-07",
+   "kind": "amended",
+   "ctry": "kz",
+   "newCode": "Yo‘l aktivlari sifati milliy markazi ekspertizasi qoidalari (2025-yil o‘zgartirishlari)",
+   "newTitle": "Yo‘l ishlari va materiallari sifatini ekspertiza qilish qoidalariga o‘zgartirishlar",
+   "oldCode": "",
+   "what": [
+    "O‘zgartirishlar QR transport vaziri v.b. ning 20.06.2025 dagi buyrug‘i bilan tasdiqlangan, 07.07.2025 dan kuchda.",
+    "Kiruvchi nazoratdagi materiallarning kamida 20 foizi tanlab tekshiriladi, tayyor asfaltbeton qoplama 100 foiz nazorat qilinadi.",
+    "Xulosa qisqa sinovlar uchun 10, uzoq sinovlar uchun 35 ish kunida beriladi."
+   ],
+   "src": {
+    "t": "zakon.kz",
+    "u": "https://www.zakon.kz/pravo/6482343-ekspertiza-kachestva-dorozhnykh-rabot-obnovleny-pravila.html"
+   },
+   "doc": "a20261215-07",
+   "norm": ""
+  },
+  {
    "id": "ae-ecr46-2025",
    "date": "2025-07-04",
    "kind": "amended",
@@ -620,6 +739,25 @@
     "u": "https://base.garant.ru/411824866/"
    },
    "doc": "a20261126-07",
+   "norm": ""
+  },
+  {
+   "id": "ru-32817-izm1",
+   "date": "2025-05-01",
+   "kind": "amended",
+   "ctry": "ru",
+   "newCode": "ГОСТ 32817-2014 (1-o‘zgartirish)",
+   "newTitle": "Shlak cheben. Maydalanuvchanlikni aniqlash",
+   "oldCode": "",
+   "what": [
+    "1-o‘zgartirish MGS ning 31.01.2025 dagi 181-P bayonnomasi bilan qabul qilingan.",
+    "Rossiyada Rosstandartning 18.03.2025 dagi 167-st buyrug‘i bilan 01.05.2025 dan amalga kiritilgan; o‘zgartirish matni sahifada keltirilmagan."
+   ],
+   "src": {
+    "t": "Rosstandart buyrug‘i № 167-st",
+    "u": "https://pravo.ppt.ru/prikaz/rosstandart/n-167-st-311594"
+   },
+   "doc": "a20261217-02",
    "norm": ""
   },
   {
@@ -722,6 +860,26 @@
    "norm": ""
   },
   {
+   "id": "uz-vmq806-yhq",
+   "date": "2024-12-05",
+   "kind": "amended",
+   "ctry": "uz",
+   "newCode": "VMQ-806 (30.11.2024)",
+   "newTitle": "Yo‘l harakati qoidalariga o‘zgartirishlar",
+   "oldCode": "",
+   "what": [
+    "Vazirlar Mahkamasining 30.11.2024 dagi 806-son qarori 05.12.2024 dan kuchda.",
+    "172-son qaror bilan tasdiqlangan Yo‘l harakati qoidalari Yo‘l harakati to‘g‘risidagi qonunga moslashtirildi.",
+    "Tashuvchilar uchun fuqarolik javobgarligi sug‘urtasi talab qilinadi, yo‘l va harakatni tashkil etish texnik vositalariga ruxsatsiz o‘zgartirish kiritish taqiqlanadi."
+   ],
+   "src": {
+    "t": "lex.uz",
+    "u": "https://lex.uz/uz/docs/-7247939"
+   },
+   "doc": "a20261214-07",
+   "norm": ""
+  },
+  {
    "id": "uz-shnq-20502-23",
    "date": "2024-10-14",
    "kind": "replaced",
@@ -758,6 +916,25 @@
    },
    "doc": "",
    "norm": "shnq-3-06-04-19"
+  },
+  {
+   "id": "xx-iso16739-ifc43",
+   "date": "2024-04-01",
+   "kind": "replaced",
+   "ctry": "xx",
+   "newCode": "ISO 16739 (IFC 4.3)",
+   "newTitle": "IFC 4.3 — qurilish va infratuzilma ma’lumotlarini almashish formati",
+   "oldCode": "ISO 16739 (avvalgi IFC tahriri)",
+   "what": [
+    "IFC 4.3 2024-yil yanvarida tasdiqlanib, ISO 16739 ning yangi tahriri sifatida nashr etildi.",
+    "Yangi tahrir IFC ni yo‘llar, temir yo‘llar, ko‘priklar, port va suv yo‘llari kabi gorizontal obyektlarga kengaytiradi."
+   ],
+   "src": {
+    "t": "buildingSMART International",
+    "u": "https://www.buildingsmart.org/ifc-4-3-formally-approved-and-published-as-an-iso-standard/"
+   },
+   "doc": "a20261219-21",
+   "norm": ""
   },
   {
    "id": "de-rsto-12-24",
@@ -857,6 +1034,27 @@
    "yearOnly": true
   },
   {
+   "id": "ae-adg28-2024",
+   "date": "2024-01-01",
+   "yearOnly": true,
+   "kind": "replaced",
+   "ctry": "ae",
+   "newCode": "ADG 28/2024 (2-nashr)",
+   "newTitle": "Abu-Dabi: velosiped, elektr velosiped va samokatlardan xavfsiz foydalanish bo‘yicha qo‘llanma",
+   "oldCode": "",
+   "what": [
+    "QCC Abu-Dabi 2024-yilda qo‘llanmaning ikkinchi nashrini chiqardi.",
+    "Elektr velosiped va samokatlar tezligi 20 km/soat bilan cheklanadi, yuksiz massa 75 kg gacha, elektr velosiped motori 700 Vt gacha.",
+    "Dubulg‘a va nur qaytaruvchi kiyim majburiy; haydovchi va ijara operatorlari majburiyatlari hamda jarimalar belgilangan."
+   ],
+   "src": {
+    "t": "Abu Dhabi Mobility",
+    "u": "https://www.admobility.gov.ae/-/media/project/dot/itc/files/e-library/unnamed-item.pdf"
+   },
+   "doc": "a20261215-04",
+   "norm": ""
+  },
+  {
    "id": "uz-qr-0607-23",
    "date": "2023-12-22",
    "kind": "replaced",
@@ -913,6 +1111,25 @@
    },
    "doc": "",
    "norm": "shnq-3-06-06-07"
+  },
+  {
+   "id": "de-ear-23",
+   "date": "2023-09-29",
+   "kind": "replaced",
+   "ctry": "de",
+   "newCode": "EAR 23",
+   "newTitle": "To‘xtab turgan transport inshootlari (avtoturargohlar) bo‘yicha tavsiyalar",
+   "oldCode": "EAR 05",
+   "what": [
+    "FGSV 29.09.2023 da EAR 23 ni e’lon qildi; u 2005-yilgi nashr o‘rnini bosadi.",
+    "Ko‘p funksiyali chiziqlar, elektromobil zaryadlash joylarini joylashtirish bo‘yicha ko‘rsatmalar qo‘shilgan, hisobiy avtomobil o‘zgargani uchun joy kengliklari qayta ko‘rilgan."
+   ],
+   "src": {
+    "t": "FGSV",
+    "u": "https://www.fgsv.de/aktuelles/news-details/ear-23-veroeffentlicht"
+   },
+   "doc": "a20261215-20",
+   "norm": ""
   },
   {
    "id": "de-tl-gestein-04-23",
