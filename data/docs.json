@@ -75301,5 +75301,89 @@
   "fileSize": 0,
   "createdAt": 1797826649518,
   "updatedAt": 1797826649518
+ },
+ {
+  "id": "a20261221-01",
+  "ident": "YR-20261221-01",
+  "title": "Akustische Optimierung von Fahrbahndecken aus Beton durch Oberflächentexturierung (BASt-Bericht S 240)",
+  "authors": [
+   "Frank Weise",
+   "Alena Kühnel",
+   "Ludwig Stelzner",
+   "BAM / BASt"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "beton qoplama",
+   "shovqin",
+   "sirt teksturasi",
+   "akustik optimallashtirish",
+   "Betonfahrbahn",
+   "Oberflächentextur",
+   "MPD",
+   "concrete pavement noise"
+  ],
+  "abs": "Die Studie untersucht Schleifen und Rillen von Betonfahrbahndecken. Mit einem 3D-Handlaserscanner wurde die Texturänderung in sechs Messkampagnen (2020–2023) auf drei sanierten Autobahnabschnitten verfolgt; Laborversuche bildeten nur den Anfangszustand nach. Die Autoren schlagen die Texturänderung als zusätzliches Kriterium für die Dauerhaftigkeit vor.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-s/2026-2025/s240.html?nn=475912",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Beton yo‘l qoplamasining sirt teksturasi orqali akustik optimallashtirilishi (BASt S 240 hisoboti)",
+    "ab": "Hisobotda beton qoplamani silliqlash va ariqchalar ochish usullari o‘rganilgan: 2020–2023 yillarda uchta ta’mirlangan avtobahn uchastkasida qo‘lda ushlanadigan 3D lazer skaner yordamida tekstura o‘zgarishi olti marta o‘lchangan. Laboratoriya silliqlashi faqat boshlang‘ich holatni takrorlagan, keyingi eskirish holatlarini emas; mualliflar tekstura o‘zgarishini chidamlilikning qo‘shimcha mezoni sifatida taklif qiladi. O‘zbekiston uchun muhimligi: sement-beton yo‘l qoplamalarida shovqin va tekstura sifatini o‘lchash uslubi yangi magistrallarda sifat nazoratini takomillashtirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797846847165,
+  "updatedAt": 1797846847165
+ },
+ {
+  "id": "a20261221-02",
+  "ident": "YR-20261221-02",
+  "title": "Analyse rechnerischer Defizite bei Brückennachrechnungen gemäß Nachrechnungsrichtlinie (1. Ergänzung) (BASt-Bericht B 225)",
+  "authors": [
+   "Malay Mishra",
+   "Lydia Puttkamer",
+   "Matthias Müller",
+   "BASt"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "qayta hisoblash",
+   "temir-beton",
+   "prestress",
+   "Brückennachrechnung",
+   "Nachrechnungsrichtlinie",
+   "bridge recalculation",
+   "bridge assessment"
+  ],
+  "abs": "Der Bericht wertet statistisch die rechnerischen Defizite aus, die bei Nachrechnungen von Spann- und Stahlbetonbrücken auf Stufe 2 nach der 1. Ergänzung der Nachrechnungsrichtlinie auftraten. Betrachtet werden u. a. Querkraft, Gurtanschluss, Torsionslängsbewehrung, Ermüdung der Koppelfuge, Spannungsrisskorrosion und Biegetragfähigkeit; die Ergebnisse werden mit einer Studie von 2016 verglichen. Die Ergänzung brachte erste Verbesserungen, aber keine grundlegend neuen Erkenntnisse zum Zusammenhang von Defizithäufigkeit, Baujahr und Querschnittsform.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-b/2026-2025/b-225.html?nn=472054",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta hisoblash yo‘riqnomasining 1-qo‘shimchasi bo‘yicha ko‘priklarni qayta hisoblashdagi hisobiy kamchiliklar tahlili (BASt B 225)",
+    "ab": "Hisobotda prestressli va oddiy temir-beton ko‘priklarni 2-bosqich bo‘yicha qayta hisoblashda aniqlangan kamchiliklar statistik tahlil qilingan: ko‘ndalang kuch, flanets ulanishi, burovchi bo‘ylama armatura, charchash, kuchlanishli korroziya va egilish bardoshliligi ko‘rilgan, natijalar 2016 yilgi tadqiqot bilan solishtirilgan. Xulosa: qo‘shimcha dastlabki yaxshilanishlar bergan, ammo qurilgan yil va kesim shakli bilan kamchilik chastotasi o‘rtasida tubdan yangi bog‘liqlik topilmagan. O‘zbekiston uchun muhimligi: eski ko‘priklarni baholash va qayta hisoblash metodikasini ishlab chiqishda Germaniya tajribasi namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797846847166,
+  "updatedAt": 1797846847166
  }
 ]
