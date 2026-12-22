@@ -75865,5 +75865,768 @@
   "fileSize": 0,
   "createdAt": 1797846847166,
   "updatedAt": 1797846847166
+ },
+ {
+  "id": "a20261222-01",
+  "ident": "YR-20261222-01",
+  "title": "Abu Dhabi Guidelines for Road Speed Management",
+  "authors": [
+   "Abu Dhabi Quality and Conformity Council (QCC)",
+   "Joint Committee for Traffic Safety"
+  ],
+  "org": "QCC Abu-Dabi (BAA)",
+  "cat": "guide",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tezlikni boshqarish",
+   "yo‘l harakati xavfsizligi",
+   "xavfsiz tezlik",
+   "управление скоростью",
+   "speed management",
+   "Vision Zero"
+  ],
+  "abs": "Guideline issued in August 2022 by QCC's Permanent Technical Committee together with the Joint Committee for Traffic Safety (DMT, Abu Dhabi Police, ITC, Department of Health). It sets procedures to assess, review and standardise speed limits on existing and new roads, a methodology for determining safe speeds for all road users, and engineering measures for speed control. The link leads to the official announcement.",
+  "link": "https://www.mediaoffice.abudhabi/en/security/qcc-issues-abu-dhabi-guidelines-for-road-speed-management/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Abu-Dabi yo‘llarida tezlikni boshqarish bo‘yicha qo‘llanma",
+    "ab": "QCC va Yo‘l harakati xavfsizligi qo‘shma qo‘mitasi 2022-yil avgustda chiqargan qo‘llanma mavjud va yangi yo‘llarda tezlik chegaralarini baholash, qayta ko‘rib chiqish va bir xillashtirish tartibini, barcha yo‘l foydalanuvchilari uchun xavfsiz tezlikni aniqlash metodikasini hamda tezlikni pasaytiruvchi muhandislik choralarini belgilaydi. Hujjat «nol o‘lim» strategiyasiga tayanadi. O‘zbekiston yo‘llarida tezlik chegaralarini ilmiy asosda belgilash va xavfli uchastkalarda muhandislik choralarini tanlashda namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056665,
+  "updatedAt": 1797913056665
+ },
+ {
+  "id": "a20261222-02",
+  "ident": "YR-20261222-02",
+  "title": "В Казахстане внедрены новые подходы к ремонту автомобильных дорог (изменения в нормативы среднего ремонта, 2026)",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Transport vazirligi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘rta ta’mir",
+   "sovuq ressayklash",
+   "shag‘al qoplama",
+   "средний ремонт",
+   "холодный ресайклинг",
+   "малоинтенсивные дороги"
+  ],
+  "abs": "Сообщение Минтранса РК от 25 июня 2026 г. о приказе, изменяющем нормативы среднего ремонта автодорог общего пользования. На дорогах с интенсивностью менее 200 авт./сут разрешены гравийные, щебёночные и другие альтернативные конструкции без изменения технической категории (кроме международных коридоров и подъездов к социальным объектам), расширено применение холодного ресайклинга (до 100% повторного использования материалов, снижение стоимости на 20–40%) и стабилизации грунтов. Приказ вводится через 10 календарных дней после опубликования.",
+  "link": "https://www.gov.kz/memleket/entities/transport/press/news/details/1247483?lang=ru",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘istonda avtomobil yo‘llarini ta’mirlashga yangi yondashuvlar (o‘rta ta’mir normativlariga o‘zgartirishlar, 2026)",
+    "ab": "Qozog‘iston Transport vazirligi 2026-yil iyunda o‘rta ta’mir normativlariga o‘zgartirish kiritdi: sutkasiga 200 tadan kam avtomobil o‘tadigan yo‘llarda texnik toifani o‘zgartirmasdan shag‘al, chaqiq tosh va boshqa muqobil qoplamalarni qo‘llashga ruxsat berildi (xalqaro koridorlar va ijtimoiy obyektlarga olib boruvchi yo‘llar bundan mustasno). Sovuq ressayklash kengaytirildi — mavjud materiallarning 100% gacha qayta ishlatilishi va ta’mir narxining 20–40% ga arzonlashuvi qayd etilgan, grunt stabilizatsiyasiga ham ruxsat berildi. O‘zbekistonning kam harakatli mahalliy yo‘llarida cheklangan byudjet bilan ko‘proq kilometrni ta’mirlash uchun bevosita foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056666,
+  "updatedAt": 1797913056666
+ },
+ {
+  "id": "a20261222-03",
+  "ident": "YR-20261222-03",
+  "title": "Приказ Министра транспорта РК от 5 января 2024 года о внесении изменений в Правила реализации и финансирования работ по строительству, реконструкции, ремонту, содержанию, диагностике, паспортизации и инструментальному обследованию автомобильных дорог общего пользования",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Transport vazirligi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qurilishi qoidalari",
+   "kafolat muddati",
+   "oraliq to‘lov",
+   "правила реализации работ",
+   "гарантийный срок",
+   "дорожный контракт"
+  ],
+  "abs": "Приказ от 5 января 2024 г. (вступил в силу 22 января 2024 г.) обновил правила реализации и финансирования дорожных работ: введены понятия общего графика работ, ведомости объёмов, сертификата промежуточной оплаты и декларации о соответствии. Аванс — до 30% стоимости договора, промежуточные сертификаты выдаются в течение 28 дней, мобилизация техники — до 3 месяцев; минимальные гарантийные сроки: земполотно, основание и мосты — 5 лет, знаки — 3 года, разметка — 6 месяцев. Ссылка ведёт на обзор zakon.kz с указанием на текст приказа.",
+  "link": "https://www.zakon.kz/pravo/6420462-stroit-i-remontirovat-dorogi-v-kazakhstane-budut-po-novym-pravilam.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston: avtomobil yo‘llarini qurish, ta’mirlash va saqlash ishlarini amalga oshirish va moliyalashtirish qoidalariga o‘zgartirishlar (2024)",
+    "ab": "2024-yil 22-yanvardan kuchga kirgan buyruq yo‘l ishlari shartnomalarida avans (shartnoma qiymatining 30% gacha), oraliq to‘lov sertifikatlari (28 kun ichida), texnikani safarbar qilish (3 oygacha) va minimal kafolat muddatlarini belgiladi: yer polotnosi, asos va ko‘priklar — 5 yil, belgilar — 3 yil, chiziqlar — 6 oy. Bu FIDIC uslubidagi shartnoma tartibini milliy qoidaga aylantirish namunasidir. O‘zbekistonda yo‘l pudratchilarining javobgarligi va kafolat muddatlarini qat’iylashtirishda qiyosiy manba bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056667,
+  "updatedAt": 1797913056667
+ },
+ {
+  "id": "a20261222-04",
+  "ident": "YR-20261222-04",
+  "title": "Казахстанские дороги переходят на стандарты PG-битума",
+  "authors": [
+   "МИА «Казинформ»",
+   "КаздорНИИ"
+  ],
+  "org": "Kazinform / KazdorNII (Qozog‘iston)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "PG bitum",
+   "Superpave",
+   "asfaltbeton loyihalash",
+   "PG-битум",
+   "Superpave",
+   "опытные участки"
+  ],
+  "abs": "Материал Казинформа (18.09.2025) по данным КаздорНИИ о переходе Казахстана на систему Superpave и классификацию битумов по PG. С 2024 г. по июнь 2025 г. проведено более 300 лабораторных испытаний, срок подбора смеси сокращён с 15 до 4 дней; годом ранее утверждены три национальных стандарта, уложены опытные участки (Алматы–Хоргос, Отар–Узынагаш, Кызылорда–Жезказган, Астана и др.) с мониторингом до конца 2027 г. и ожидаемым сроком службы около 15 лет.",
+  "link": "https://www.inform.kz/ru/kazahstanskie-dorogi-perehodyat-na-standarti-pg-bituma-f8d811",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston yo‘llari PG-bitum standartlariga o‘tmoqda",
+    "ab": "KazdorNII ma’lumotiga ko‘ra, Qozog‘iston Superpave tizimi va bitumni PG (ishlash harorati) bo‘yicha tasniflashga o‘tmoqda: 2024-yildan 2025-yil iyungacha 300 dan ortiq laboratoriya sinovi o‘tkazilgan, aralashma tarkibini tanlash muddati 15 kundan 4 kunga qisqargan, uchta milliy standart tasdiqlangan va bir nechta trassada tajriba uchastkalari qurilib, 2027-yil oxirigacha kuzatiladi (kutilayotgan xizmat muddati ~15 yil). +50 °C dan −40 °C gacha iqlim sharoiti O‘zbekistonga juda yaqin. O‘zbekistonda PG bitum va Superpave joriy etish bo‘yicha qo‘shni davlat tajribasini o‘rganish uchun muhim manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056668,
+  "updatedAt": 1797913056668
+ },
+ {
+  "id": "a20261222-05",
+  "ident": "YR-20261222-05",
+  "title": "Приказ Министра транспорта РК от 7 апреля 2026 года № 85 «О внесении изменений и дополнений в приказ … от 31 октября 2005 года № 337-I „Об утверждении Правил ведомственной экспертизы технической документации для среднего ремонта автомобильных дорог Республики Казахстан“»",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Transport vazirligi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "idoraviy ekspertiza",
+   "o‘rta ta’mir",
+   "texnik hujjatlar",
+   "ведомственная экспертиза",
+   "средний ремонт",
+   "проектная документация"
+  ],
+  "abs": "Приказ № 85 от 7.04.2026 (рег. № 38379 от 9.04.2026, действующий) изменяет Правила ведомственной экспертизы техдокументации на средний ремонт дорог. Срок экспертизы — не более 36 календарных дней, на устранение замечаний — 10 рабочих дней; запрещено менять утверждённые проектные решения, материалы и конструкцию одежды в ходе реализации; при непоступлении работ или договора в течение года после положительного заключения требуется повторное согласование.",
+  "link": "https://zakon.uchet.kz/rus/docs/V2600038379",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston Transport vazirining 2026-yil 7-apreldagi 85-son buyrug‘i: o‘rta ta’mir texnik hujjatlarining idoraviy ekspertizasi qoidalariga o‘zgartirishlar",
+    "ab": "Buyruq o‘rta ta’mir loyihalarini ekspertizadan o‘tkazish muddatini 36 kalendar kun bilan cheklaydi, ekspert e’tirozlarini bartaraf etishga 10 ish kuni beradi, ish jarayonida tasdiqlangan loyiha yechimlari, materiallar va yo‘l to‘shamasi konstruksiyasini o‘zgartirishni taqiqlaydi hamda ijobiy xulosadan keyin bir yil ichida ish boshlanmasa qayta kelishuvni talab qiladi. Hujjat amalda (2026). O‘zbekistonda ta’mir loyihalarining sifat nazorati va ekspertiza tartibini takomillashtirishda foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056669,
+  "updatedAt": 1797913056669
+ },
+ {
+  "id": "a20261222-06",
+  "ident": "YR-20261222-06",
+  "title": "Приказ Министра транспорта РК от 18 июня 2026 года № 152 «О внесении изменения в приказ … от 24 января 2014 года № 56 „Об утверждении классификации видов работ, выполняемых при содержании, текущем, среднем и капитальном ремонтах автомобильных дорог и управлении дорожными активами“»",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Transport vazirligi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ta’mir turlari tasnifi",
+   "bitum rejuvenatori",
+   "asfalt qatlamlari",
+   "классификация работ",
+   "омолаживатели битума",
+   "управление дорожными активами"
+  ],
+  "abs": "Приказ № 152 от 18.06.2026 (рег. № 39017, действующий) обновляет перечень работ по дорожным одеждам в классификации видов работ при содержании и ремонтах. В него включены опытные участки с новыми материалами, применение омолаживателей битума, переходные покрытия из местных материалов, перевод гравийных дорог в асфальтобетонные без смены категории и требование не менее двух слоёв асфальтобетона при интенсивности свыше 200 авт./сут и доле тяжёлых осей (>100 кН) более 60%.",
+  "link": "https://zakon.uchet.kz/rus/docs/V2600039017",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston Transport vazirining 2026-yil 18-iyundagi 152-son buyrug‘i: yo‘llarni saqlash va ta’mirlash ishlari tasnifiga o‘zgartirish",
+    "ab": "Buyruq yo‘l to‘shamasi ishlari ro‘yxatini yangilaydi: yangi materiallar bilan tajriba uchastkalari, bitum rejuvenatorlari (yoshartiruvchilar), mahalliy materiallardan o‘tish tipidagi qoplamalar, shag‘al yo‘llarni toifani o‘zgartirmasdan asfaltga o‘tkazish va sutkasiga 200 dan ortiq avtomobil hamda 100 kN dan og‘ir o‘qlar ulushi 60% dan yuqori bo‘lganda kamida ikki qatlamli asfaltbeton talabi kiritilgan. O‘zbekistonning og‘ir yuk tashuvchi yo‘llari uchun ta’mir turlarini tasniflash va materiallarni tanlashda qiyosiy me’yor."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056670,
+  "updatedAt": 1797913056670
+ },
+ {
+  "id": "a20261222-07",
+  "ident": "YR-20261222-07",
+  "title": "Executive Council Resolution No. (3) of 2026 Amending Executive Council Resolution No. (3) of 2009 Concerning the Unified Fare for Public Transport in the Emirate of Dubai",
+  "authors": [
+   "Executive Council of the Emirate of Dubai"
+  ],
+  "org": "RTA Dubay (BAA)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "jamoat transporti",
+   "jarimalar",
+   "haydovchini chalg‘itish",
+   "общественный транспорт",
+   "штрафы",
+   "public transport fines"
+  ],
+  "abs": "Resolution issued on 17 February 2026 and effective on the day of issue; it replaces the violations-and-fines schedule of the 2009 unified public transport fare resolution. The new schedule lists 30 violations on RTA public transport and facilities, e.g. fare evasion AED 200, damaging equipment AED 2,000, distracting a public transport driver AED 400 and misuse of emergency or safety devices AED 4,000. English translation on the Dubai Legislation Portal (Arabic text prevails).",
+  "link": "https://dlp.dubai.gov.ae/Legislation%20Reference/2026/Executive%20Council%20Resolution%20No.%20(3)%20of%202026%20Concerning%20for%20Public%20Transport.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dubay Ijroiya kengashining 2026-yildagi 3-son qarori: jamoat transportida yagona tarif va qoidabuzarliklar uchun jarimalar jadvali",
+    "ab": "2026-yil 17-fevralda qabul qilingan va shu kuni kuchga kirgan qaror RTA jamoat transporti va uning inshootlaridagi 30 turdagi qoidabuzarlik uchun yangi jarimalar jadvalini belgiladi: yo‘l haqini to‘lamaslik — 200 dirham, uskunani buzish — 2000, haydovchini chalg‘itish — 400, favqulodda chiqish va xavfsizlik qurilmalaridan noto‘g‘ri foydalanish — 4000 dirham. O‘zbekiston shaharlarida avtobus va metro tizimida xavfsizlik va intizomni huquqiy ta’minlashda qiyosiy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056671,
+  "updatedAt": 1797913056671
+ },
+ {
+  "id": "a20261222-08",
+  "ident": "YR-20261222-08",
+  "title": "Clarivate and CAS 2026 Research Fronts Report: AI Emerges as Defining Theme Across Science",
+  "authors": [
+   "Clarivate",
+   "Chinese Academy of Sciences (CAS)"
+  ],
+  "org": "Clarivate / CAS (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tadqiqot frontlari",
+   "ilmiy tendensiyalar",
+   "ilg‘or materiallar",
+   "исследовательские фронты",
+   "Research Fronts",
+   "bibliometrics"
+  ],
+  "abs": "Announcement (9 December 2026) of the 13th annual Research Fronts report by Clarivate and the Chinese Academy of Sciences, identifying 123 research fronts (110 hot, 13 emerging) selected from 14,337 ESI fronts across 11 broad fields, plus a companion report on leading countries/regions. The report highlights AI as a cross-cutting driver, including in advanced materials and environmental science. Download conditions for the full report are given on Clarivate's site.",
+  "link": "https://clarivate.com/news/clarivate-and-cas-2026-research-fronts-report-ai-emerges-as-defining-theme-across-science/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Clarivate va XFA (Xitoy) 2026 «Research Fronts» hisoboti: sun’iy intellekt fanning yetakchi yo‘nalishi",
+    "ab": "Clarivate va Xitoy Fanlar akademiyasining 13-yillik hisoboti 11 ta keng fan sohasidan 123 ta faol tadqiqot frontini (110 ta «issiq», 13 ta yangi paydo bo‘layotgan) aniqlaydi; ular ESI bazasidagi 14 337 ta frontdan saralangan. Asosiy xulosa — sun’iy intellekt ilg‘or materiallar, ekologiya va boshqa sohalarda ilmiy kashfiyotlarni harakatga keltirmoqda. O‘zbek yo‘l olimlari xalqaro jurnallarda dolzarb mavzu tanlash va tadqiqot rejalarini dunyo tendensiyalari bilan moslashtirishda foydalanishi mumkin (to‘liq hisobotni yuklab olish shartlari Clarivate sahifasida)."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056672,
+  "updatedAt": 1797913056672
+ },
+ {
+  "id": "a20261222-09",
+  "ident": "YR-20261222-09",
+  "title": "Atık PVC ile modifiye edilmiş bitümün asfalt karışımların mekanik ve fiziksel özelliklerine etkisi",
+  "authors": [
+   "Bekir Tuna Kayaalp",
+   "Gaye Aydoğdu",
+   "Kader Yıldırım",
+   "Salih Serkan Artagan",
+   "İsmail Çağrı Görkem"
+  ],
+  "org": "Eskişehir texnika universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "chiqindi PVX",
+   "modifikatsiyalangan bitum",
+   "Marshall barqarorligi",
+   "отходы ПВХ",
+   "модифицированный битум",
+   "waste PVC"
+  ],
+  "abs": "Open-access article in Gazi Üniversitesi Mühendislik Mimarlık Fakültesi Dergisi 40(4), 2025 (DOI 10.17341/gazimmfd.1606998), in Turkish. Waste PVC was added to bitumen at 1%, 3% and 5%; PVC raised viscosity and softening point and reduced temperature susceptibility. Mixtures with 1% and 3% PVC gave the highest Marshall stability and indirect tensile strength, and 3% gave the best moisture and freeze–thaw resistance.",
+  "link": "https://dergipark.org.tr/tr/pub/gazimmfd/article/1606998",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chiqindi PVX bilan modifikatsiyalangan bitumning asfalt aralashmalarining mexanik va fizik xossalariga ta’siri",
+    "ab": "Turk olimlari chiqindi PVX (polivinilxlorid)ni bitumga 1, 3 va 5% miqdorda qo‘shib sinashdi: PVX qovushqoqlik va yumshash haroratini oshirib, bitumning haroratga sezgirligini kamaytirdi. Eng yuqori Marshall barqarorligi va bilvosita cho‘zilishdagi mustahkamlik 1–3% da, namlik va muzlash-erishga eng yaxshi chidamlilik 3% PVX da olindi. O‘zbekistonda plastmassa chiqindilarini yo‘l qurilishida utilizatsiya qilish va issiq iqlimda bitumning termik barqarorligini oshirish uchun arzon yo‘l."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056673,
+  "updatedAt": 1797913056673
+ },
+ {
+  "id": "a20261222-10",
+  "ident": "YR-20261222-10",
+  "title": "Performance Evaluation of Bitumen Modified with Thermo-Elastic Polymer",
+  "authors": [
+   "İslam Gökalp"
+  ],
+  "org": "Batman universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "Elvaloy",
+   "reaktiv elastomer",
+   "bitum reologiyasi",
+   "реактивный терполимер",
+   "Elvaloy",
+   "rutting"
+  ],
+  "abs": "Open-access article in Gazi University Journal of Science Part A 12(3), 2025 (DOI 10.54287/gujsa.1633786). Elvaloy reactive elastomeric terpolymer was added to penetration-grade bitumens at up to 2% in 0.5% steps and evaluated with physical and rheological tests at high and intermediate temperatures. Rutting and fatigue resistance change with polymer content, and each bitumen grade responds at a different rate.",
+  "link": "https://dergipark.org.tr/en/pub/gujsa/article/1633786",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Termoelastik polimer bilan modifikatsiyalangan bitumning ishlash ko‘rsatkichlarini baholash",
+    "ab": "Tadqiqotda reaktiv elastomer terpolimer (Elvaloy) turli markali bitumlarga 0,5% qadam bilan 2% gacha qo‘shilib, yuqori va o‘rta haroratlardagi reologik xossalari o‘rganildi: g‘ildirak izi (rutting) va charchoqqa chidamlilik polimer miqdoriga qarab o‘zgaradi, har bir bitum markasi turlicha javob beradi. Kichik dozadagi (≤2%) reaktiv polimer SBSga muqobil bo‘lishi mumkin. O‘zbekistonda mahalliy bitum markalari uchun polimer dozasini alohida tanlash zarurligini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056674,
+  "updatedAt": 1797913056674
+ },
+ {
+  "id": "a20261222-11",
+  "ident": "YR-20261222-11",
+  "title": "Investigation of the effect of boric acid additive on bitumen modification by DSR and FT-IR test methods",
+  "authors": [
+   "Emre Uyar",
+   "Hüseyin Akbulut"
+  ],
+  "org": "Afyon Kocatepe universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bor kislotasi",
+   "bitum modifikatsiyasi",
+   "DSR",
+   "борная кислота",
+   "FT-IR",
+   "boric acid"
+  ],
+  "abs": "Open-access (CC BY 4.0) article in Journal of Innovative Transportation 6(1), 2025 (DOI 10.53635/jit.1587147). Boric acid was added to bitumen at 0.05%, 0.10% and 0.15% by weight; DSR tests showed improved viscoelastic behaviour, and FT-IR spectra indicated chemical interaction between boric acid and bitumen.",
+  "link": "https://dergipark.org.tr/tr/pub/jit/article/1587147",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bor kislotasi qo‘shimchasining bitum modifikatsiyasiga ta’sirini DSR va FT-IR usullari bilan tadqiq etish",
+    "ab": "Bitumga juda kichik miqdorda (0,05–0,15%) bor kislotasi qo‘shilganda dinamik siljish reometri (DSR) sinovlarida viskoelastik xossalar yaxshilangan, FT-IR spektrlari esa qo‘shimcha bilan bitum o‘rtasida kimyoviy o‘zaro ta’sirni ko‘rsatgan. Bu arzon mineral qo‘shimchadan foydalanish g‘oyasi. O‘zbekistonda bor va boshqa mahalliy kimyoviy xomashyolardan bitum modifikatorlari olish bo‘yicha izlanishlar uchun asos bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056675,
+  "updatedAt": 1797913056675
+ },
+ {
+  "id": "a20261222-12",
+  "ident": "YR-20261222-12",
+  "title": "Enhancing sustainable pavement materials: Assessing modifying additives in bitumen for improved environmental performance",
+  "authors": [
+   "Arman Alibayeva",
+   "Yerik Amirbayev",
+   "Kairat Mukhambetkaliyev",
+   "Mariya Smagulova",
+   "Manarbek Zhumamuratov"
+  ],
+  "org": "KazdorNII (Qozog‘iston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bitum qarishi",
+   "modifikatsiyalovchi qo‘shimcha",
+   "penetratsiya",
+   "старение битума",
+   "KazdorNII",
+   "bitumen aging"
+  ],
+  "abs": "Open-access (CC BY 4.0) paper by KazdorNII researchers in E3S Web of Conferences 614, 04012 (ICAW 2024, published 2025; DOI 10.1051/e3sconf/202561404012). It evaluates how a modifying additive affects bitumen properties after artificial ageing using the penetration test. The paper notes that Kazakhstan uses 70/100 or harder grades in the hot south and 100/130 in the colder north.",
+  "link": "https://www.e3s-conferences.org/articles/e3sconf/pdf/2025/14/e3sconf_icaw2024_04012.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror yo‘l materiallarini takomillashtirish: bitumdagi modifikatsiyalovchi qo‘shimchalarni baholash",
+    "ab": "KazdorNII mutaxassislari modifikatsiyalovchi qo‘shimchaning sun’iy qaritilgan bitum xossalariga ta’sirini penetratsiya sinovi orqali baholagan. Maqolada Qozog‘istonning issiq janubida 70/100 va undan qattiq, sovuq shimolida esa 100/130 markali bitum qo‘llanilishi qayd etilgan. Iqlim va bitum markalari bo‘yicha O‘zbekistonga juda yaqin qo‘shni tajriba — qarishga chidamli bitum tanlashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056676,
+  "updatedAt": 1797913056676
+ },
+ {
+  "id": "a20261222-13",
+  "ident": "YR-20261222-13",
+  "title": "Effect of ethylene-vinyl acetate and rubber waste on asphalt concrete performance",
+  "authors": [
+   "Saltanat Ashimova",
+   "Nesipkhan Bektenov",
+   "Gulzat Aitkaliyeva",
+   "Ilyas Baidullayev",
+   "Dinmukhambet Alizhanov",
+   "Gulnara Abdyrakhmanova",
+   "Nurman Sarybayev",
+   "Pietro Calandra",
+   "Cesare Oliviero Rossi"
+  ],
+  "org": "Satbayev universiteti / KazdorNII (Qozog‘iston)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "EVA polimer",
+   "rezina chiqindisi",
+   "g‘ildirak izi",
+   "этиленвинилацетат",
+   "резиновая крошка",
+   "crumb rubber"
+  ],
+  "abs": "Open-access article in Frontiers in Chemistry 13:1701958 (published January 2026; DOI 10.3389/fchem.2025.1701958; a correction has been issued) by Kazakh researchers with Italian partners. EVA granules and crumb rubber were added to the binder; EVA raised crack resistance at 0 °C from 3.0 to 6.9 MPa, compressive strength from 0.9 to 2.2 MPa and cut rut depth from 4.9 to 0.77 mm (−85%), while crumb rubber lowered water saturation from 2.7% to 2.4%.",
+  "link": "https://www.frontiersin.org/journals/chemistry/articles/10.3389/fchem.2025.1701958/full",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Etilen-vinilatsetat va rezina chiqindilarining asfaltbeton ko‘rsatkichlariga ta’siri",
+    "ab": "Qozog‘iston (Satbayev universiteti, KazdorNII, KADI) va Italiya olimlari bog‘lovchiga EVA granulalari va rezina maydasini qo‘shib sinashdi: EVA 0 °C da yoriqbardoshlikni 3,0 dan 6,9 MPa ga, siqilishdagi mustahkamlikni 0,9 dan 2,2 MPa ga oshirdi va g‘ildirak izi chuqurligini 4,9 mm dan 0,77 mm ga (85%) kamaytirdi; rezina maydasi suvga to‘yinishni 2,7% dan 2,4% ga tushirdi. Issiq yozda g‘ildirak izi muammosi kuchli bo‘lgan O‘zbekiston yo‘llari uchun EVA modifikatsiyasi va eski shinalarni qayta ishlash istiqbolli yechim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056677,
+  "updatedAt": 1797913056677
+ },
+ {
+  "id": "a20261222-14",
+  "ident": "YR-20261222-14",
+  "title": "A Simplified Gaussian Approach for Asphalt Crack Detection based on Deep Learning and RGB images",
+  "authors": [
+   "Walid Darwish",
+   "Wael Ahmed"
+  ],
+  "org": "Qohira universiteti (Misr)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yoriqlarni aniqlash",
+   "chuqur o‘qitish",
+   "YOLOv9",
+   "обнаружение трещин",
+   "глубокое обучение",
+   "crack detection"
+  ],
+  "abs": "Open-access (CC BY 4.0) paper in ISPRS Archives XLVIII-G-2025, 345–349, presented at ISPRS Geospatial Week 2025 in Dubai (DOI 10.5194/isprs-archives-XLVIII-G-2025-345-2025). The workflow combines YOLOv9 detection with PCA and Gaussian statistics and camera calibration to measure asphalt crack width in metric units from ordinary RGB images. Compared with a Laser Crack Measurement System, accuracy was about ±1.0 mm (standard deviation).",
+  "link": "https://isprs-archives.copernicus.org/articles/XLVIII-G-2025/345/2025/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chuqur o‘qitish va RGB tasvirlar asosida asfalt yoriqlarini aniqlashning soddalashtirilgan Gauss usuli",
+    "ab": "Misr olimlari oddiy kamera tasvirlaridan YOLOv9 neyron tarmog‘i, bosh komponentlar tahlili va Gauss taqsimoti yordamida asfalt yoriqlarini aniqlash va ularning kengligini millimetrlarda o‘lchash usulini taklif qilishdi; lazerli LCMS tizimiga nisbatan aniqlik ±1,0 mm. Qimmat lazer laboratoriyalari o‘rniga arzon kamera bilan yo‘l holatini baholash imkonini beradi — O‘zbekistonda yo‘l diagnostikasini kam xarajat bilan raqamlashtirish uchun mos."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056678,
+  "updatedAt": 1797913056678
+ },
+ {
+  "id": "a20261222-15",
+  "ident": "YR-20261222-15",
+  "title": "Enhanced YOLOv8-based pavement crack detection: A high-precision approach",
+  "authors": [
+   "ZuXuan Zhang",
+   "HongLi Zhang",
+   "TongJia Zhang"
+  ],
+  "org": "Shandong Jiaotong universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yoriqlarni aniqlash",
+   "YOLOv8",
+   "kompyuter ko‘rishi",
+   "трещины покрытия",
+   "компьютерное зрение",
+   "pavement crack detection"
+  ],
+  "abs": "Open-access (CC BY 4.0) article in PLoS One 20(5): e0324512, 2025 (DOI 10.1371/journal.pone.0324512). The proposed YOLOv8-DGS adds depthwise separable convolution to the backbone and GSConv to the neck; trained on 4,878 crack images (RDD2022 plus own photos, augmented to 19,512). Reported results: precision 91.6%, recall 90%, F1 90.8%, mAP50 92.4% at 85 FPS.",
+  "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097708/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "YOLOv8 asosida takomillashtirilgan yo‘l qoplamasi yoriqlarini aniqlash: yuqori aniqlikdagi yondashuv",
+    "ab": "Xitoy olimlari YOLOv8 modelini yengillashtirilgan svyortkalar (DWConv, GSConv) bilan takomillashtirib, 4878 ta yoriq tasviri (kengaytirilgandan keyin 19 512 ta) asosida o‘qitishdi: aniqlik 91,6%, to‘liqlik 90%, F1 90,8%, mAP50 92,4%, tezlik sekundiga 85 kadr. Model avtomobilga o‘rnatilgan kamera bilan real vaqtda ishlashga yaroqli. O‘zbekistonda yo‘llarni ommaviy ko‘rikdan o‘tkazish va ta’mir rejasini tuzishni avtomatlashtirish uchun ochiq va tayyor yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056679,
+  "updatedAt": 1797913056679
+ },
+ {
+  "id": "a20261222-16",
+  "ident": "YR-20261222-16",
+  "title": "Micromechanical Finite Element Simulation of Asphalt Pavements Skid Resistance Under UAE Temperature Conditions",
+  "authors": [
+   "Yasmeen Karim"
+  ],
+  "org": "Xalifa universiteti (BAA)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "ishqalanish koeffitsienti",
+   "issiq iqlim",
+   "сцепление покрытия",
+   "высокие температуры",
+   "skid resistance"
+  ],
+  "abs": "Doctoral thesis (PhD), Khalifa University, awarded 5 December 2024 (supervisor Tae Yeon Kim); abstract freely available. A coupled thermomechanical finite element model with a micromechanical asphalt surface layer and temperature-dependent viscoelastic tyre and binder properties was developed. Skid resistance is lowest in summer heat, and braking distance increases in summer versus winter and spring, depending on slip ratio, speed, load and tyre pressure.",
+  "link": "https://khazna.ku.ac.ae/en/studentTheses/micromechanical-finite-element-simulation-of-asphalt-pavements-sk/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "BAA harorat sharoitida asfalt qoplamalarining ishqalanishga chidamliligini mikromexanik chekli elementlar usulida modellashtirish",
+    "ab": "Xalifa universitetida 2024-yilda himoya qilingan PhD dissertatsiyasida asfalt sirt qatlami mikrotuzilmasi va shina hamda bog‘lovchining haroratga bog‘liq viskoelastik xossalari hisobga olingan termomexanik chekli elementlar modeli yaratildi. Natijalar issiq yozda ishqalanish koeffitsienti eng past bo‘lishini va tormozlash yo‘li uzayishini ko‘rsatdi; ta’sir sirpanish, tezlik, yuk va shina bosimiga bog‘liq. O‘zbekistonning jazirama yozida yo‘l xavfsizligi va sirt qatlami aralashmasini tanlashda bevosita ahamiyatli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056680,
+  "updatedAt": 1797913056680
+ },
+ {
+  "id": "a20261222-17",
+  "ident": "YR-20261222-17",
+  "title": "Waste Plastics as Alternative Paving Material",
+  "authors": [
+   "Haider Ibrahim"
+  ],
+  "org": "Xalifa universiteti (BAA)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "plastik chiqindilar",
+   "devulkanizatsiyalangan rezina",
+   "пластиковые отходы",
+   "резина",
+   "waste plastics"
+  ],
+  "abs": "Doctoral thesis (PhD), Khalifa University, awarded 12 December 2024 (supervisor Ahmed Mahmoud); full text PDF available. LDPE, PP and devulcanized tyre rubber were tested as binder modifiers at 8–24%; the optimum 20% DVR-LDPE gave about 2.5 times the fatigue life of PMB at 2.5% strain and comparable rutting (MSCR grade E). LCA showed GHG reductions of 14.4% versus neat bitumen and 51.6% versus PMB.",
+  "link": "https://khazna.ku.ac.ae/en/studentTheses/waste-plastics-as-alternative-paving-material/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Plastik chiqindilar — muqobil yo‘l qoplamasi materiali",
+    "ab": "Xalifa universitetidagi PhD dissertatsiyasida LDPE, PP plastiklari va eski shinalardan olingan devulkanizatsiyalangan rezina bitum modifikatori sifatida 8–24% miqdorda sinaldi: eng yaxshi tarkib — 20% DVR-LDPE, u 2,5% deformatsiyada polimer-bitumga (PMB) nisbatan ~2,5 marta ko‘p charchoq siklini berdi, g‘ildirak iziga chidamliligi PMB darajasida. Hayot sikli tahlili issiqxona gazlarini oddiy bitumga nisbatan 14,4%, PMBga nisbatan 51,6% kamaytirishni ko‘rsatdi. Issiq iqlimli O‘zbekistonda qimmat SBS o‘rniga mahalliy chiqindilardan arzon modifikator olish uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056681,
+  "updatedAt": 1797913056681
+ },
+ {
+  "id": "a20261222-18",
+  "ident": "YR-20261222-18",
+  "title": "Improvement of pavement monitoring for more sustainable management of road pavements",
+  "authors": [
+   "Usman Ghani"
+  ],
+  "org": "Palermo universiteti (Italiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "sifat nazorati",
+   "rezinali asfalt",
+   "контроль качества",
+   "альтернативные материалы",
+   "pavement monitoring"
+  ],
+  "abs": "PhD thesis (XXXVII cycle, Roads, Railways and Airports), Università degli Studi di Palermo, 2025, supervisor Prof. Davide Lo Presti. It tests whether ANAS-type QA/QC laboratory methods can distinguish conventional bituminous mixtures from alternative paving materials (rubberised and reclaimed), using IDEAL-CT, ITSR and HT-IDT at a basic level and AMPT with S-VECD damage models at an advanced level, to build a reference database for pavement management.",
+  "link": "https://iris.unipa.it/bitstream/10447/685824/2/Usman%20Ghani%20Final%20PhD%20thesis%20with%20PON%20logos%20and%20Codes%20%2818.07.2025%29%28firmato%29.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamalarini barqaror boshqarish uchun monitoringni takomillashtirish",
+    "ab": "Palermo universitetidagi PhD dissertatsiyasi Italiya ANAS agentligi qo‘llaydigan sifat nazorati laboratoriya usullari an’anaviy asfaltni muqobil materiallardan (rezinali va qayta ishlangan asfalt) ajrata oladimi, degan savolni tekshiradi: oddiy darajada IDEAL-CT, ITSR va HT-IDT, ilg‘or darajada AMPT va S-VECD charchoq modellari qo‘llanilgan. Maqsad — qoplamalarni boshqarish tizimi uchun mos yozuvlar bazasi. O‘zbekistonda qayta ishlangan va modifikatsiyalangan asfaltni qabul qilishda zamonaviy sinov usullarini joriy etish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056682,
+  "updatedAt": 1797913056682
+ },
+ {
+  "id": "a20261222-19",
+  "ident": "YR-20261222-19",
+  "title": "Predictive Modelling of Road Deterioration Using an Artificially Intelligent Bayesian Belief Networks Approach",
+  "authors": [
+   "Babitha Elizabeth Philip"
+  ],
+  "org": "BAA universiteti (BAA)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "yo‘l yemirilishi",
+   "Bayes tarmoqlari",
+   "деградация дорог",
+   "байесовские сети",
+   "road deterioration"
+  ],
+  "abs": "Doctoral dissertation listed in the UAE University Civil and Environmental Engineering dissertations collection, 2023, with a full-text PDF in the repository. It develops an artificial-intelligence Bayesian belief network approach to predict road deterioration for pavement management.",
+  "link": "https://scholarworks.uaeu.ac.ae/all_dissertations/355",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sun’iy intellektli Bayes ishonch tarmoqlari yordamida yo‘llar yemirilishini prognoz modellashtirish",
+    "ab": "BAA universitetining qurilish va atrof-muhit muhandisligi bo‘yicha dissertatsiyalar to‘plamidagi 2023-yilgi ishda yo‘l qoplamasining yemirilishini Bayes ishonch tarmoqlari (sun’iy intellekt) asosida prognoz qilish usuli ishlab chiqilgan; to‘liq matn repozitoriyda ochiq. Bunday ehtimoliy modellar ma’lumot kam yoki noaniq bo‘lganda ham ta’mir muddatini rejalashtirishga yordam beradi. O‘zbekistonda yo‘l aktivlarini boshqarish tizimini yaratishda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056683,
+  "updatedAt": 1797913056683
+ },
+ {
+  "id": "a20261222-20",
+  "ident": "YR-20261222-20",
+  "title": "End-to-end Framework for Pavement Crack Severity Classification",
+  "authors": [
+   "Muhammad Gulfam"
+  ],
+  "org": "Auburn universiteti (AQSh)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "yoriq og‘irligi",
+   "segmentatsiya",
+   "классификация трещин",
+   "сегментация",
+   "crack severity"
+  ],
+  "abs": "PhD dissertation, Auburn University (Computer Science and Software Engineering), 2025, advisor Cheryl Seals; abstract public, full text embargoed until August 2027. It builds an end-to-end pipeline for crack recognition, segmentation and severity classification; the LiteCrackNet segmentation model (U-Net-style with atrous convolution and multi-scale supervision, only 0.043 million parameters) outperforms lightweight baselines on three public benchmarks. Severity is classed by crack width: low (<3 mm), medium (3–6 mm), high (≥6 mm).",
+  "link": "https://etd.auburn.edu/handle/10415/9966",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamasi yoriqlarining og‘irlik darajasini tasniflash uchun to‘liq avtomatlashtirilgan tizim",
+    "ab": "Auburn universitetida 2025-yilda himoya qilingan PhD dissertatsiyasida yoriqlarni aniqlash, segmentatsiya qilish va kengligiga ko‘ra og‘irlik darajasini (3 mm gacha — past, 3–6 mm — o‘rta, 6 mm dan ortiq — yuqori) tasniflovchi yagona tizim yaratildi; LiteCrackNet modeli atigi 0,043 mln parametrga ega bo‘lib, uchta ochiq ma’lumotlar to‘plamida yengil modellardan yaxshi natija bergan. Kichik model smartfon yoki arzon qurilmalarda ishlay oladi (annotatsiya ochiq, to‘liq matn 2027-yilgacha cheklangan). O‘zbekistonda yo‘l diagnostikasini arzon raqamlashtirish uchun foydali g‘oya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797913056684,
+  "updatedAt": 1797913056684
  }
 ]
