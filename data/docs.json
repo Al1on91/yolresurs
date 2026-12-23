@@ -77371,5 +77371,847 @@
   "fileSize": 0,
   "createdAt": 1798000000027,
   "updatedAt": 1798000000027
+ },
+ {
+  "id": "a20261223-01",
+  "ident": "YR-20261223-01",
+  "title": "FWD Deflection Basin Indices as Early Indicators of Surface Cracking: An Accelerated Pavement Testing Evaluation",
+  "authors": [
+   "Ashith Marath",
+   "Kangjin Caleb Lee",
+   "Regis L. Carvalho",
+   "David J. Mensching",
+   "Jack Youtcheff"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "FWD",
+   "egilish chashasi indekslari",
+   "yoriqlar",
+   "прогибомер FWD",
+   "deflection basin",
+   "accelerated pavement testing"
+  ],
+  "abs": "FHWA Turner-Fairbank report FHWA-HRT-27-030 on accelerated loading (96,500 passes, April 2025–June 2026) of an inverted pavement section with FWD testing every 5,000 passes. Centre deflection and SCI departed from baseline about 7,500 passes before crack initiation but also changed in uncracked controls, while the base damage index (BDI) matched cracking in 5 of 5 cracked and 0 of 3 uncracked regions.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-030.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "FWD egilish chashasi indekslari sirt yoriqlarining erta belgisi sifatida: tezlashtirilgan sinov baholashi",
+    "ab": "FHWA Turner-Fairbank markazida teskari konstruksiyali qoplama 96 500 marta yuklanib, har 5 000 o‘tishda FWD bilan o‘lchandi. Markaziy egilish (d0) va SCI yoriq paydo bo‘lishidan o‘rtacha ~7 500 o‘tish oldin o‘zgargan, lekin yoriqsiz uchastkalarda ham o‘zgargan; BDI esa faqat shikastlangan joylarni aniq ko‘rsatgan (5/5 va 0/3), shuning uchun BDI ni d0 yoki SCI bilan birga ishlatish tavsiya etiladi. O‘zbekistonda FWD o‘lchovlari asosida ta’mirni oldindan rejalashtirish va yoriqlarni ko‘rinmasdan oldin aniqlash uchun foydali uslub."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812255,
+  "updatedAt": 1797999812255
+ },
+ {
+  "id": "a20261223-02",
+  "ident": "YR-20261223-02",
+  "title": "Behavioral Analysis and Impact Assessment of Advanced Driver Assistance Systems' (ADAS) Interaction With Traffic Signs",
+  "authors": [
+   "Qianyi Wu",
+   "Handong Yao",
+   "Qianwen Li",
+   "John Hourdos",
+   "Gene McHale"
+  ],
+  "org": "FHWA / University of Georgia (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ADAS",
+   "yo‘l belgilari",
+   "harakat xavfsizligi",
+   "системы помощи водителю",
+   "traffic signs",
+   "simulation"
+  ],
+  "abs": "FHWA report FHWA-HRT-27-022 builds behaviour models of ADAS-equipped vehicles at five types of sign-controlled scenarios, calibrated with field data from Athens, Georgia. Simulations show delay and time-to-collision conflicts peak near 50% market penetration, and stop-controlled entries with complex left turns are the most sensitive locations.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-022.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Haydovchiga yordam tizimlari (ADAS) va yo‘l belgilari o‘zaro ta’sirini xulq-atvor tahlili va baholash",
+    "ab": "Hisobotda belgilar bilan boshqariladigan besh xil vaziyatda ADAS o‘rnatilgan avtomobillar xulqi modellashtirilgan va Jorjiya shtatidagi dala ma’lumotlari bilan kalibrlangan. Kechikish va to‘qnashuvgacha vaqt (TTC) bo‘yicha xavfli holatlar ADAS ulushi ~50% bo‘lganda eng ko‘p bo‘ladi; murakkab chapga burilishli STOP-chorrahalar eng sezgir joylar. O‘zbekistonda ADAS li avtomobillar ko‘payib borayotgan sharoitda belgilar va chorrahalarni loyihalashda hisobga olish kerak bo‘lgan omillarni ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812256,
+  "updatedAt": 1797999812256
+ },
+ {
+  "id": "a20261223-03",
+  "ident": "YR-20261223-03",
+  "title": "Behavioral Analysis and Impact Assessment of Automated Driving Systems' Interaction With Traffic Lights",
+  "authors": [
+   "Zheng Li",
+   "Yang Li",
+   "Qianwen Li",
+   "Handong Yao",
+   "Xiaopeng Li",
+   "John Hourdos",
+   "Gene McHale"
+  ],
+  "org": "FHWA / University of Wisconsin-Madison (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtonom haydash",
+   "svetofor",
+   "chorraha",
+   "автоматизированное вождение",
+   "traffic signals",
+   "Waymo"
+  ],
+  "abs": "FHWA report FHWA-HRT-26-034 presents seven behaviour models for automated driving systems interacting with traffic lights in five scenarios, calibrated on the Waymo Open dataset and tested on a Madison, Wisconsin network. At high ADS penetration speeds improved by about 80%, while the number of conflicts roughly tripled.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-034.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomatlashtirilgan haydash tizimlarining svetoforlar bilan o‘zaro ta’siri: xulq-atvor tahlili va ta’sirini baholash",
+    "ab": "Svetoforli chorrahalarda avtonom avtomobillar xulqining yettita modeli Waymo ochiq ma’lumotlari asosida ishlab chiqilib, Medison shahri tarmog‘ida sinalgan. Avtonom avtomobillar ulushi yuqori bo‘lganda tezlik ~80% oshgan, ammo konfliktlar soni taxminan uch barobar ko‘paygan. Toshkent kabi shaharlarda kelajakdagi aralash oqim uchun svetofor boshqaruvini rejalashtirishda e’tiborga olinadigan natija."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812257,
+  "updatedAt": 1797999812257
+ },
+ {
+  "id": "a20261223-04",
+  "ident": "YR-20261223-04",
+  "title": "Opportunities for Traffic Management Systems (TMSs) To Use Super Intelligence (SI) and Machine Learning (ML) To Perform TMS Functions or Actions",
+  "authors": [
+   "Federal Highway Administration (TMC Pooled-Fund Study)"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "mashinaviy o‘qitish",
+   "harakatni boshqarish markazi",
+   "искусственный интеллект",
+   "traffic management",
+   "ITS"
+  ],
+  "abs": "FHWA planning guide FHWA-HRT-27-013 (TMC Pooled-Fund Study) explains how AI and machine learning can support traffic management system functions and gives a 10-step roadmap for building capability. Case examples include Tennessee DOT's I-24 AI-driven variable speed limits, credited with 14% fewer incidents and 50% fewer secondary crashes.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-013.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Harakatni boshqarish tizimlarida sun’iy intellekt va mashinaviy o‘qitishdan foydalanish imkoniyatlari",
+    "ab": "Qo‘llanmada AI/ML harakatni boshqarish markazlari ishini qanday qo‘llab-quvvatlashi, 10 bosqichli yo‘l xaritasi, ma’lumot va hisoblash talablari ko‘rib chiqiladi. Tennessi shtatidagi I-24 yo‘lida AI asosidagi o‘zgaruvchan tezlik chegarasi hodisalarni 14% ga, ikkilamchi avariyalarni 50% ga kamaytirgan, ogohlantirishlarni operatorlardan ~9 daqiqa oldin bergan. O‘zbekistonda yo‘l harakatini boshqarish markazlari va “aqlli yo‘llar” loyihalari uchun amaliy yo‘riqnoma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812258,
+  "updatedAt": 1797999812258
+ },
+ {
+  "id": "a20261223-05",
+  "ident": "YR-20261223-05",
+  "title": "Saxton Transportation Operations Laboratory Web-Based and Open-Source Tools for Connected and Automated Vehicle (CAV) Research and Deployment",
+  "authors": [
+   "FHWA Saxton Transportation Operations Laboratory"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ulangan avtomobillar",
+   "V2X",
+   "ochiq dasturiy ta’minot",
+   "подключённые автомобили",
+   "CAV",
+   "CARMA"
+  ],
+  "abs": "FHWA fact sheet FHWA-HRT-27-024 summarises open-source tools from the Saxton laboratory for connected and automated vehicle research and deployment, including CARMA Cloud, CARMA Streets, V2X Hub, CAVe-in-a-box, the MAP/RGA and TIM message creators and the Message Validator. The MAP/RGA tool is stated to give about 75 cm positional accuracy.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-024.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Saxton laboratoriyasining ulangan va avtomatlashtirilgan avtomobillar (CAV) uchun ochiq dasturiy vositalari",
+    "ab": "Ma’lumotnomada FHWA tomonidan bepul tarqatiladigan CAV vositalari — CARMA Cloud, CARMA Streets, V2X Hub, CAVe-in-a-box, MAP/RGA va TIM xabar yaratuvchilari, xabar tekshiruvchisi tavsiflangan; MAP/RGA vositasi ~75 sm aniqlik beradi. O‘zbekistonda V2X va aqlli chorrahalar bo‘yicha tajriba loyihalarini litsenziya xarajatisiz boshlash uchun tayyor ochiq platformalar."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812259,
+  "updatedAt": 1797999812259
+ },
+ {
+  "id": "a20261223-06",
+  "ident": "YR-20261223-06",
+  "title": "Learning From Real-World Trajectories: A Hybrid Genetic Algorithm and Reinforcement Learning Approach for Vulnerable Road User Model Calibration",
+  "authors": [
+   "Shayan Bafandkar",
+   "Pedram Beigi",
+   "Nachuan Li",
+   "John Hourdos",
+   "Samer H. Hamdar",
+   "Hani Mahmassani",
+   "Alireza Talebpour"
+  ],
+  "org": "FHWA / UIUC (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "piyodalar",
+   "velosipedchilar",
+   "modelni kalibrlash",
+   "пешеходы",
+   "vulnerable road users",
+   "reinforcement learning"
+  ],
+  "abs": "FHWA report FHWA-HRT-26-033 proposes a two-step calibration for pedestrian and bicycle simulation models: a genetic algorithm matches observed speeds and reinforcement learning fine-tunes parameters using expert ratings, using TGSIM trajectory data from Washington, DC. The social force model performed better for pedestrians and the prospect theory model for cyclists.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-26-033.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Real traektoriyalardan o‘rganish: zaif yo‘l harakati ishtirokchilari modellarini kalibrlashning gibrid genetik algoritm va mustahkamlovchi o‘qitish usuli",
+    "ab": "Piyoda va velosipedchilarning simulyatsiya modellarini ikki bosqichda kalibrlash usuli taklif etilgan: genetik algoritm tezliklarni moslaydi, so‘ng mustahkamlovchi o‘qitish ekspert baholari asosida parametrlarni aniqlashtiradi (Vashington shahridagi TGSIM ma’lumotlari). Piyodalar uchun “ijtimoiy kuch”, velosipedchilar uchun “prospekt nazariyasi” modeli yaxshiroq ishlagan. O‘zbekiston shaharlarida piyodalar xavfsizligini simulyatsiya orqali baholashda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812260,
+  "updatedAt": 1797999812260
+ },
+ {
+  "id": "a20261223-07",
+  "ident": "YR-20261223-07",
+  "title": "Transferability and Exposure Sensitivity of HSM2 Network-Screening Segment SPFs",
+  "authors": [
+   "Seyedehsan Dadvar",
+   "Michael Dimaiuta",
+   "In-Kyu Lim",
+   "Hongjae Jeon"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "xavfsizlik samaradorligi funksiyalari",
+   "HSM",
+   "avariyalar tahlili",
+   "функции безопасности",
+   "safety performance functions",
+   "network screening"
+  ],
+  "abs": "FHWA brief FHWA-HRT-27-017 (December 2026) compares local approaches to the network-screening safety performance functions of Part B Chapter 6 in the draft second edition of the Highway Safety Manual, including calibration factors versus state-specific SPFs. It addresses a gap, since most literature covers Part C predictive methods.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94763",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "HSM2 tarmoqni skrining qilish SPF modellarining boshqa hududlarga ko‘chirilishi va harakat hajmiga sezgirligi",
+    "ab": "Qisqa hisobotda Yo‘l harakati xavfsizligi qo‘llanmasining (HSM) 2-nashri loyihasidagi xavfli uchastkalarni aniqlash (network screening) modellarini mahalliy sharoitga moslash usullari — kalibrlash koeffitsiyentlari va shtatga xos modellar taqqoslangan. O‘zbekistonda avariya o‘choqlarini aniqlashda xorijiy SPF modellarini mahalliy ma’lumotlarga moslash masalasida bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812261,
+  "updatedAt": 1797999812261
+ },
+ {
+  "id": "a20261223-08",
+  "ident": "YR-20261223-08",
+  "title": "Predicting Critical Shear Stress of Cohesive Sediments/Soils in Riverbeds",
+  "authors": [
+   "Stacey Kulesza",
+   "Weston Koehn",
+   "Soheil Ghadr",
+   "Muhammad Tasnim Alam"
+  ],
+  "org": "Kansas State University / KDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik tayanchi yuvilishi",
+   "bog‘lanishli gruntlar",
+   "kritik siljish kuchlanishi",
+   "размыв опор моста",
+   "bridge scour",
+   "cohesive soils"
+  ],
+  "abs": "Kansas DOT report K-TRAN: KSU-22-4 (December 2026) tests 10 plastic riverbed soils and combines them with 70 overbank samples from 26 bridge sites to re-check KDOT's model for critical shear stress. Liquid limit, fines content and electrical resistivity were significant; KDOT should keep the original model with a design factor of 0.38 (10% chance of overprediction).",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94787/dot_94787_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Daryo tubidagi bog‘lanishli gruntlarning kritik siljish kuchlanishini bashorat qilish",
+    "ab": "Kanzas shtatida 26 ta ko‘prik joyidan olingan 70 ta va qo‘shimcha 10 ta plastik grunt namunasi asosida ko‘prik tayanchlari yuvilishini hisoblashda ishlatiladigan kritik siljish kuchlanishi modeli tekshirilgan. Oquvchanlik chegarasi, mayda zarrachalar ulushi va elektr qarshiligi muhim omil ekani aniqlangan, 0,38 loyiha koeffitsiyenti tavsiya etilgan. O‘zbekistondagi daryolar ustidagi ko‘priklar tayanchlarining yuvilish xavfini baholash uchun qo‘llanishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812262,
+  "updatedAt": 1797999812262
+ },
+ {
+  "id": "a20261223-09",
+  "ident": "YR-20261223-09",
+  "title": "Safety Evaluation of Converting Exclusive to Concurrent Pedestrian Signal Phasing",
+  "authors": [
+   "John N. Ivan",
+   "Fatemeh Fakhrmoosavi",
+   "Kai Wang",
+   "Marisa Auguste",
+   "Sandesh Lamsal",
+   "Sepehr Golrokh-Amin",
+   "Olin Green",
+   "Christo Jamo"
+  ],
+  "org": "University of Connecticut / CTDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "piyodalar fazasi",
+   "svetofor",
+   "chorraha xavfsizligi",
+   "пешеходная фаза",
+   "pedestrian signal phasing",
+   "crash analysis"
+  ],
+  "abs": "Connecticut report CT-2344-F-2026-1 compares intersections converted from exclusive to concurrent pedestrian phasing with matched controls. Crossing on the Walk phase against a vehicle red reduced conflict odds by 88%, and exclusive-phase intersections had 164% more crashes; conversion is suggested where speed limits are 30 mph or less and crossings 40 ft or less.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94774/dot_94774_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Piyodalar uchun alohida svetofor fazasini parallel fazaga o‘tkazishning xavfsizlik bahosi",
+    "ab": "Konnektikut shtatida piyodalar alohida (barcha yo‘nalish to‘xtatiladigan) fazadan transport bilan parallel fazaga o‘tkazilgan chorrahalar nazorat guruhi bilan taqqoslangan. Parallel fazada konflikt ehtimoli 88% kamaygan, alohida fazali chorrahalarda avariyalar 164% ko‘p bo‘lgan; o‘tkazish tezlik ≤48 km/soat va o‘tish uzunligi ≤12 m bo‘lgan joylarda tavsiya etiladi. O‘zbekiston shaharlarida svetofor rejimlarini tanlashda dalillarga asoslangan mezon."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812263,
+  "updatedAt": 1797999812263
+ },
+ {
+  "id": "a20261223-10",
+  "ident": "YR-20261223-10",
+  "title": "Evaluating the Effectiveness of Dynamic Speed Feedback Sign (DSFS) at Safety Critical Locations in Connecticut",
+  "authors": [
+   "Manmohan Joshi",
+   "Niloufar Shirani",
+   "Anshu Bamney",
+   "Vandana Gupta"
+  ],
+  "org": "University of Connecticut / CTDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tezlikni ko‘rsatuvchi tablo",
+   "egri uchastkalar",
+   "tezlik rejimi",
+   "табло обратной связи скорости",
+   "speed feedback sign",
+   "horizontal curves"
+  ],
+  "abs": "Connecticut report CT-2342-F-2026-2 uses radar speed data to test where dynamic speed feedback signs work best at curves and speed transition zones. Placement at the point of curvature significantly improved compliance on curves, placement at the new posted limit improved compliance in transition zones, and signs closer to the critical location reduced speeds more.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94772/dot_94772_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Xavfli uchastkalarda dinamik tezlik ko‘rsatkich tablolari (DSFS) samaradorligini baholash",
+    "ab": "Radar o‘lchovlari asosida tezlikni ko‘rsatuvchi tablolar egri uchastkalar va tezlik o‘zgaradigan zonalarda qayerga o‘rnatilganda eng samarali ekani o‘rganilgan. Tablo egri boshlanish nuqtasida o‘rnatilganda tezlik rejimiga rioya sezilarli oshgan, ogohlantiruvchi belgi yonida esa samarasiz bo‘lgan; xavfli joyga qanchalik yaqin bo‘lsa, ta’sir shunchalik kuchli. O‘zbekiston magistral yo‘llarida aholi punktlariga kirishda va tog‘ yo‘llarida bunday tablolarni joylashtirish uchun amaliy tavsiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812264,
+  "updatedAt": 1797999812264
+ },
+ {
+  "id": "a20261223-11",
+  "ident": "YR-20261223-11",
+  "title": "CTDOT Pavement Marking Inventory and Retro Reflectivity Compliance",
+  "authors": [
+   "Niloufar Shirani",
+   "Deepa Kalauni"
+  ],
+  "org": "University of Connecticut / CTDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l chiziqlari",
+   "yorug‘lik qaytarish",
+   "yo‘l belgilash",
+   "дорожная разметка",
+   "retroreflectivity",
+   "pavement markings"
+  ],
+  "abs": "Connecticut report CT-2343-F-2026-4 develops retroreflectivity degradation models for pavement markings on five state routes using mobile retroreflectometer data collected 2022–2026. Separate models for white edge lines and yellow centrelines support maintenance planning and compliance with the FHWA minimum retroreflectivity rule.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94771/dot_94771_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Konnektikut yo‘llarida yo‘l chiziqlari inventarizatsiyasi va yorug‘lik qaytarish talablariga muvofiqligi",
+    "ab": "2022–2026 yillarda mobil retroreflektometr bilan yig‘ilgan ma’lumotlar asosida beshta yo‘nalishda oq chekka va sariq o‘q chiziqlarining yorug‘lik qaytarish xususiyati pasayish modellari tuzilgan. Modellar chiziqlarni qachon yangilash kerakligini rejalashtirish va FHWA minimal talablariga rioya qilish uchun mo‘ljallangan. O‘zbekistonda kechasi xavfsizlikni oshirish uchun yo‘l chiziqlarini o‘lchash va yangilash rejasini tuzishda namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812265,
+  "updatedAt": 1797999812265
+ },
+ {
+  "id": "a20261223-12",
+  "ident": "YR-20261223-12",
+  "title": "Proof of Concept Study for the Applicability of 3D Imaging for the Inspection of Dry-Stone Masonry Retaining Walls",
+  "authors": [
+   "Maxwell Wondolowski",
+   "Alexandra Hain"
+  ],
+  "org": "University of Connecticut / CTDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tirgak devorlar",
+   "lazerli skanerlash",
+   "fotogrammetriya",
+   "подпорные стены",
+   "retaining walls",
+   "3D imaging"
+  ],
+  "abs": "Connecticut report CT-2327-F-2026-5 compares terrestrial laser scanning, structure-from-motion photogrammetry, drone lidar and a GNSS-enabled handheld device for inspecting dry-stone retaining walls. Laser scanning was most accurate and is recommended for baseline and deformation surveys, photogrammetry for routine inspections, and drone lidar mainly at corridor scale.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94769/dot_94769_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Quruq tosh terimli tirgak devorlarni 3D tasvirlash bilan tekshirish imkoniyatini sinash",
+    "ab": "Yo‘l bo‘yidagi tosh tirgak devorlarni tekshirish uchun yer usti lazer skaneri, fotogrammetriya (SfM), dron-lidar va qo‘l qurilmasi taqqoslangan. Lazer skaneri eng aniq bo‘lib, deformatsiyalarni kuzatish uchun, fotogrammetriya esa arzonroq muntazam tekshiruvlar uchun tavsiya etilgan; o‘simliklar va kirish imkoni barcha usullarga kuchli ta’sir qiladi. O‘zbekistonning tog‘li yo‘llaridagi tirgak devorlar holatini raqamli kuzatishda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812266,
+  "updatedAt": 1797999812266
+ },
+ {
+  "id": "a20261223-13",
+  "ident": "YR-20261223-13",
+  "title": "Synthesis: Outline of Treatment Implementation Plan to Prevent or Mitigate Illegal Highway Crossings",
+  "authors": [
+   "Michael Murphy",
+   "Zhe Han",
+   "Randy Machemehl",
+   "Jingran Sun",
+   "Bunny Neible"
+  ],
+  "org": "UT Austin CTR / TxDOT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "noqonuniy kesib o‘tish",
+   "magistral yo‘l",
+   "yon yo‘llar",
+   "незаконные пересечения",
+   "illegal crossings",
+   "frontage roads"
+  ],
+  "abs": "Texas report FHWA/TX-26/0-7204-1 (August 2025) studies illegal vehicle crossings between freeway main lanes and frontage roads on IH-10, IH-20 and IH-35 using map inventories, a survey of DOTs and field visits. Seventeen treatment types were scored with weighted criteria, with costs and maintenance documented, giving a first ranked list of countermeasures.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94795/dot_94795_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Magistral yo‘llarda noqonuniy kesib o‘tishlarning oldini olish choralari rejasi: sintez",
+    "ab": "Texasdagi tezyurar yo‘llarda asosiy qatnov qismi va yon yo‘llar orasidan noqonuniy o‘tishlar xaritalar, shtatlar so‘rovi va dala ko‘riklari asosida o‘rganilgan. 17 turdagi choralar (to‘siqlar, bordyurlar, belgilash va h.k.) narxi va ta’miri bilan birga baholanib, ustuvorlik ro‘yxati tuzilgan. O‘zbekiston yo‘llarida ajratuvchi bo‘lakdan noqonuniy burilish va kesib o‘tish muammosini hal qilishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812267,
+  "updatedAt": 1797999812267
+ },
+ {
+  "id": "a20261223-14",
+  "ident": "YR-20261223-14",
+  "title": "Human Factors in Road Design: A Review of Italian Design Standards",
+  "authors": [
+   "Andrea Paliotto",
+   "Monica Meocci",
+   "Valentina Branzi"
+  ],
+  "org": "Florensiya universiteti (Italiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "inson omili",
+   "yo‘l loyihalash",
+   "me’yorlar",
+   "человеческий фактор",
+   "human factors",
+   "road design standards"
+  ],
+  "abs": "Future Transportation 2(4):902–922 (2022), DOI 10.3390/futuretransp2040050. The authors propose a checklist method that maps which human-factors aspects apply to each road design feature and apply it to Italian road design standards against PIARC's three human-factors rules.",
+  "link": "https://www.mdpi.com/2673-7590/2/4/50",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l loyihalashda inson omili: Italiya loyihalash me’yorlari tahlili",
+    "ab": "Maqolada yo‘l loyihalash me’yorlarini inson omili nuqtai nazaridan tekshirish uchun nazorat ro‘yxati usuli taklif etilib, Italiya me’yorlari PIARCning uchta asosiy qoidasi (o‘tish zonalari, o‘qiladigan yo‘l va h.k.) bo‘yicha baholangan. Usul me’yorning qaysi talablari haydovchi idrokini hisobga olmasligini ko‘rsatadi. O‘zbekistonda ShNQ yo‘l me’yorlarini qayta ko‘rib chiqishda xuddi shunday tahlil o‘tkazish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812268,
+  "updatedAt": 1797999812268
+ },
+ {
+  "id": "a20261223-15",
+  "ident": "YR-20261223-15",
+  "title": "Bitumen-Based Poroelastic Pavements: Successful Improvements and Remaining Issues",
+  "authors": [
+   "Piotr Jaskula",
+   "Jerzy A. Ejsmont",
+   "Wladyslaw Gardziejczyk",
+   "Piotr Mioduszewski",
+   "Marcin Stienss",
+   "Marek Motylewicz",
+   "Cezary Szydlowski",
+   "Pawel Gierasimiuk",
+   "Dawid Rys",
+   "Marta Wasilewska"
+  ],
+  "org": "Gdansk va Belostok texnologiya universitetlari (Polsha)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "poroelastik qoplama",
+   "shovqinni kamaytirish",
+   "polimer-bitum",
+   "пороэластичное покрытие",
+   "poroelastic pavement",
+   "noise reduction"
+  ],
+  "abs": "Materials 16(3):983 (2023), DOI 10.3390/ma16030983. The authors developed a poroelastic wearing course bound with highly polymer-modified bitumen instead of polyurethane and tested it in the laboratory and on field sections. Acoustic performance was good and premature debonding was largely solved, but durability remained insufficient.",
+  "link": "https://www.mdpi.com/1996-1944/16/3/983",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Bitum asosidagi poroelastik qoplamalar: erishilgan yutuqlar va hal qilinmagan muammolar",
+    "ab": "Polshalik olimlar poliuretan o‘rniga yuqori polimer bilan modifikatsiyalangan bitumda bog‘langan, rezina granulali g‘ovak-elastik ustki qatlamni ishlab chiqib, laboratoriya va tajriba uchastkalarida sinashgan. Qoplama shovqinni sezilarli kamaytirgan va asosdan ko‘chib ketish muammosi asosan hal qilingan, ammo uzoq muddatli chidamlilik hali yetarli emas. O‘zbekiston shaharlarida turar joylar yonidagi yo‘llarda shovqinni kamaytirish va eski shinalarni qayta ishlash bo‘yicha istiqbolli yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812269,
+  "updatedAt": 1797999812269
+ },
+ {
+  "id": "a20261223-16",
+  "ident": "YR-20261223-16",
+  "title": "Rheological characterisation of bituminous binder blends for the design of asphalt mixes containing high recycled asphalt content",
+  "authors": [
+   "Csaba Toth",
+   "Laszlo Petho",
+   "Szabolcs Rosta"
+  ],
+  "org": "Budapesht texnologiya va iqtisodiyot universiteti (Vengriya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "RAP",
+   "qayta ishlangan asfalt",
+   "bitum reologiyasi",
+   "регенерированный асфальт",
+   "DSR",
+   "binder blends"
+  ],
+  "abs": "Acta Technica Jaurinensis 16(2):62–74 (2023), DOI 10.14513/actatechjaur.00694. DSR tests on base bitumen, binder recovered from reclaimed asphalt and their blends indicate that RA can reach 40% with paving-grade bitumen, 20% with polymer-modified and 30% with rubber-modified bitumen, whereas Hungarian practice is only 10–15%.",
+  "link": "https://acta.sze.hu/index.php/acta/article/view/694",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta ishlangan asfalt ulushi yuqori bo‘lgan aralashmalarni loyihalash uchun bitum aralashmalarining reologik tavsifi",
+    "ab": "Dinamik siljish reometrida (DSR) toza bitum, eski asfaltdan ajratilgan bitum va ularning aralashmalari sinalgan. Natijaga ko‘ra, oddiy yo‘l bitumi bilan RAP ulushini 40% gacha, polimer-bitum bilan 20%, rezina-bitum bilan 30% gacha oshirish mumkin (Vengriyada amalda atigi 10–15%). O‘zbekistonda frezalangan asfaltni ko‘proq qayta ishlatib, bitum tanqisligi va xarajatlarni kamaytirish uchun asos bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812270,
+  "updatedAt": 1797999812270
+ },
+ {
+  "id": "a20261223-17",
+  "ident": "YR-20261223-17",
+  "title": "Prediction of Soil-Water Characteristic Curves of Four Subgrade Materials using a Modified Perera Model",
+  "authors": [
+   "Rokhaya Gueye",
+   "Makhaly Ba",
+   "Ibrahima Mbaye",
+   "Ida Bibalo Josiane Ki"
+  ],
+  "org": "Iba Der Thiam universiteti (Senegal)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "grunt-suv tavsifi egri chizig‘i",
+   "yo‘l asosi gruntlari",
+   "to‘yinmagan gruntlar",
+   "кривая водоудерживания",
+   "SWCC",
+   "subgrade"
+  ],
+  "abs": "Civil Engineering Journal 9(6):1329– (2023), DOI 10.28991/CEJ-2023-09-06-03. The original Perera model fitted soil-water characteristic curves of four subgrade materials poorly (R² = 58%); after modifying its parameters the fits for two sands, a marl and a clay from Diamniadio (Senegal) reached R² of about 98.7–99.98%.",
+  "link": "https://www.civilejournal.org/index.php/cej/article/view/4113",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "To‘rtta yo‘l asosi materiali uchun grunt-suv tavsifi egri chiziqlarini modifikatsiyalangan Perera modeli bilan bashorat qilish",
+    "ab": "Senegallik tadqiqotchilar issiq iqlimdagi ikki xil qum, mergel va gil uchun grunt namligi va so‘rilish kuchi bog‘liqligini (SWCC) bashorat qiluvchi Perera modelini takomillashtirgan: dastlabki aniqlik R²=58% bo‘lsa, yangi parametrlar bilan 98,7–99,98% ga yetgan. O‘zbekistonning quruq-issiq iqlimidagi lyossimon va sho‘rlangan gruntlarda yo‘l asosining namlikka bog‘liq mustahkamligini baholashda foydali yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812271,
+  "updatedAt": 1797999812271
+ },
+ {
+  "id": "a20261223-18",
+  "ident": "YR-20261223-18",
+  "title": "Co-valorization of Tuff and Sandy Residues in Roads Construction",
+  "authors": [
+   "Hassan Moulay Omar",
+   "Rachid Zentar",
+   "Mustapha Akacem",
+   "Belkacem Mekerta",
+   "Mohamed Mouli"
+  ],
+  "org": "Ahmed Draia universiteti (Jazoir), IMT Nord Europe (Fransiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tuf",
+   "qumli chiqindilar",
+   "yo‘l asosi",
+   "Sahroi yo‘llar",
+   "туф",
+   "road base"
+  ],
+  "abs": "Civil Engineering Journal 8(5):1029– (2022), DOI 10.28991/CEJ-2022-08-05-013. Mixes of local tuff with 0–50% sandy residues were tested for road bases and subbases in the Adrar region of Algeria; the optimum 70/30 mix gave unconfined compressive strength of 5.16 MPa and CBR of 42.6%, meeting Algerian and Saharan road recommendations.",
+  "link": "https://civilejournal.org/index.php/cej/article/view/3339",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilishida tuf va qumli chiqindilardan birgalikda foydalanish",
+    "ab": "Jazoirning Sahroi Adrar viloyatida mahalliy tuf va qumli chiqindilar aralashmasi yo‘l asosi va pastki asos uchun sinalgan. Eng maqbul tarkib 70% tuf + 30% qumli chiqindi bo‘lib, siqilishdagi mustahkamlik 5,16 MPa va CBR 42,6% ni ko‘rsatgan, Sahroi yo‘llar talablariga javob bergan. O‘zbekistonning cho‘l hududlarida (Qoraqalpog‘iston, Buxoro, Navoiy) mahalliy materiallardan arzon yo‘l asosi qurish uchun bevosita o‘xshash tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812272,
+  "updatedAt": 1797999812272
+ },
+ {
+  "id": "a20261223-19",
+  "ident": "YR-20261223-19",
+  "title": "Smart Surveillance of Structural Health: A Systematic Review of Deep Learning-Based Visual Inspection of Concrete Bridges Using 2D Images",
+  "authors": [
+   "Nasrin Lotfi Karkan",
+   "Eghbal Shakeri",
+   "Naimeh Sadeghi",
+   "Saeed Banihashemi"
+  ],
+  "org": "Amirkabir texnologiya universiteti (Eron), UTS (Avstraliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik tekshiruvi",
+   "chuqur o‘qitish",
+   "beton nuqsonlari",
+   "обследование мостов",
+   "deep learning",
+   "bridge inspection"
+  ],
+  "abs": "Infrastructures 10(12):338 (2025), DOI 10.3390/infrastructures10120338. This PRISMA-based review of 77 studies compares classification, object-detection and segmentation models for detecting surface defects in concrete bridges from 2D images, highlighting transfer learning, data augmentation and dataset composition, with BIM and edge-computing integration as future directions.",
+  "link": "https://www.mdpi.com/2412-3811/10/12/338",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Inshootlar holatini aqlli kuzatish: beton ko‘priklarni 2D tasvirlar asosida chuqur o‘qitish bilan vizual tekshirish bo‘yicha tizimli sharh",
+    "ab": "Sharhda beton ko‘priklardagi yoriq, sinish, korroziya kabi sirt nuqsonlarini fotosuratlardan aniqlovchi 77 ta chuqur o‘qitish tadqiqoti tasniflash, obyekt aniqlash va segmentatsiya modellari bo‘yicha aniqlik, hisoblash narxi va real vaqtda ishlash jihatidan taqqoslangan. Transfer o‘qitish va ma’lumotlarni ko‘paytirish asosiy omil, BIM va edge-hisoblash bilan integratsiya kelajak yo‘nalishi sifatida ko‘rsatilgan. O‘zbekistondagi qariyotgan ko‘priklarni dron va AI bilan arzon tekshirish tizimini yaratishda yo‘l xarita."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812273,
+  "updatedAt": 1797999812273
+ },
+ {
+  "id": "a20261223-20",
+  "ident": "YR-20261223-20",
+  "title": "Tyre wear particles in the near-road environment of a Swedish highway: Characterisation of concentrations and transport dynamics across snow, soil and through a stormwater system",
+  "authors": [
+   "Elly Lucia Gaggini"
+  ],
+  "org": "Chalmers texnologiya universiteti (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shina yeyilish zarralari",
+   "yo‘l bo‘yi ekologiyasi",
+   "yomg‘ir suvlari",
+   "частицы износа шин",
+   "tyre wear particles",
+   "stormwater"
+  ],
+  "abs": "Doctoral thesis, Chalmers University of Technology, 2025 (Ny serie 5715, ISBN 978-91-8103-257-4), full text open. Tyre wear particles were found in roadside snow, soil, stormwater, sediments and receiving waters along a Swedish highway, highest in roadside snow and in stormwater during rain; fine particles of 1.6–20 µm formed a large share and concentrations fell with distance from the road.",
+  "link": "https://research.chalmers.se/en/publication/547630",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shvetsiya magistral yo‘li bo‘yida shina yeyilish zarralari: qor, tuproq va yomg‘ir kanalizatsiyasidagi konsentratsiyalar va tarqalish dinamikasi",
+    "ab": "Chalmers universitetida himoya qilingan doktorlik dissertatsiyasi (2025). Shina yeyilishidan hosil bo‘ladigan mikrozarralar yo‘l bo‘yidagi qor, tuproq, yomg‘ir suvlari, cho‘kindilar va suv havzalarining barchasida aniqlangan; eng yuqori miqdor yo‘l chetidagi qorda va yomg‘ir paytidagi oqova suvda, 1,6–20 mkm li mayda zarralar katta ulushni tashkil etgan va yo‘ldan uzoqlashgan sari kamaygan. O‘zbekistonda og‘ir yuk oqimi ko‘p magistrallar bo‘yida suv va tuproq ifloslanishini baholash, yo‘l drenajini loyihalashda hisobga olinadigan yangi ekologik omil."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812274,
+  "updatedAt": 1797999812274
+ },
+ {
+  "id": "a20261223-21",
+  "ident": "YR-20261223-21",
+  "title": "Microwave healing and deicing of asphalt pavements containing industrial slags: Towards intelligent and sustainable road winter maintenance",
+  "authors": [
+   "Fan Zhang"
+  ],
+  "org": "Aalto universiteti (Finlandiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "mikroto‘lqinli isitish",
+   "asfaltning o‘z-o‘zini tiklashi",
+   "po‘lat shlak",
+   "микроволновый нагрев",
+   "self-healing asphalt",
+   "steel slag"
+  ],
+  "abs": "Doctoral thesis (article-based), Aalto University, Doctoral Theses 55/2025, defended 11 April 2025 (supervisors W. Lin and A. Cannone Falchetto). Steel slag showed the best microwave absorption at 2.45 GHz; suitable heating gave healing efficiency above 80% though healed samples re-cracked, and steel-slag asphalt deiced much more efficiently than conventional asphalt with comparable carbon emissions.",
+  "link": "https://aaltodoc.aalto.fi/items/32d2d6db-2079-4114-bf97-bde0063c581a",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sanoat shlaklari qo‘shilgan asfalt qoplamalarni mikroto‘lqin bilan tiklash va muzdan tozalash: yo‘llarni aqlli va barqaror qishki saqlash sari",
+    "ab": "Aalto universitetida himoya qilingan doktorlik dissertatsiyasi (2025). Po‘lat eritish shlaki 2,45 GGs mikroto‘lqinni eng yaxshi yutgan; to‘g‘ri tanlangan quvvat va vaqtda asfaltdagi mikroyoriqlar 80% dan yuqori samaradorlik bilan “bitgan”, shlakli asfalt esa oddiy qoplamaga nisbatan muzni ancha tez eritgan, uglerod chiqindisi taqqoslanadigan darajada. O‘zbekistonda metallurgiya shlaklarini (Bekobod, Olmaliq) yo‘l qurilishida ishlatish va tog‘ dovonlarida qishki saqlashni yaxshilash uchun qiziqarli yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1797999812275,
+  "updatedAt": 1797999812275
  }
 ]
