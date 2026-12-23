@@ -78213,5 +78213,81 @@
   "fileSize": 0,
   "createdAt": 1797999812275,
   "updatedAt": 1797999812275
+ },
+ {
+  "id": "a20261223-22",
+  "ident": "YR-20261223-22",
+  "title": "IFC 4.4 Integration Plan for ISO voting results",
+  "authors": [
+   "buildingSMART International"
+  ],
+  "org": "buildingSMART (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "IFC 4.4",
+   "ISO",
+   "ovoz berish",
+   "infratuzilma BIM",
+   "IFC",
+   "openBIM",
+   "voting"
+  ],
+  "abs": "buildingSMART International reports the outcome of the vote on the project plan for integrating IFC 4.4 into the ISO process. The vote closed on 21 August 2026 with 50 yes and 4 no (93% in favour against a 65% threshold), so the project is approved to proceed.",
+  "link": "https://www.buildingsmart.org/ifc-4-4-integration-plan-for-iso-voting-results/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "IFC 4.4 ni ISO ga integratsiya qilish loyiha rejasi bo‘yicha ovoz berish natijalari",
+    "ab": "buildingSMART International IFC 4.4 ni ISO standartiga kiritish loyiha rejasi ovoz berishi natijalarini e’lon qildi. Ovoz berish 2026-yil 21-avgustda yakunlandi: 50 ta ma’qul va 4 ta qarshi (93%, talab qilingan chegara 65%), shu sababli loyiha davom ettirishga tasdiqlandi. Infratuzilma (yo‘l, ko‘prik) ma’lumotlar almashuvi xalqaro standartlashuvi qaysi yo‘nalishda ketayotganini bilish O‘zbekiston yo‘l loyihalarida BIM/IFC talablarini belgilashda muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798019526953,
+  "updatedAt": 1798019526953
+ },
+ {
+  "id": "a20261223-23",
+  "ident": "YR-20261223-23",
+  "title": "IFC X Core & Modularisation Final Project Plan voting results",
+  "authors": [
+   "buildingSMART International"
+  ],
+  "org": "buildingSMART (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "IFC X",
+   "modullashtirish",
+   "ovoz berish",
+   "BIM",
+   "buildingSMART",
+   "IFC",
+   "modularisation"
+  ],
+  "abs": "buildingSMART International publishes the voting results on the final project plan for IFC X Core and Modularisation. The vote closed on 7 August 2026 with 40 yes and 16 no (71.4% against a required 65%), and the plan was approved to move into the development phase.",
+  "link": "https://www.buildingsmart.org/ifc-x-core-modularisation-final-project-plan-voting-results/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "IFC X Core va modullashtirish yakuniy loyiha rejasi bo‘yicha ovoz berish natijalari",
+    "ab": "buildingSMART International IFC X (yadro va modullashtirish) yakuniy loyiha rejasi bo‘yicha ovoz berish natijalarini e’lon qildi. Ovoz berish 2026-yil 7-avgustda yopildi: 40 ta ma’qul va 16 ta qarshi (71,4%, talab 65%), reja ishlab chiqish bosqichiga o‘tishga tasdiqlandi. Bu IFC ning kelgusi avlodi infratuzilma ma’lumotlari modelini qanday shakllantirishini ko‘rsatadi va O‘zbekistondagi raqamli yo‘l loyihalash standartlarini rejalashtirishda e’tiborga olinadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798019526954,
+  "updatedAt": 1798019526954
  }
 ]
