@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-23",
  "items": [
   {
    "id": "asphalt-rubber",
@@ -973,6 +973,216 @@
     "yo‘l boshqarmasi"
    ],
    "updated": "2026-12-16"
+  },
+  {
+   "id": "austroads",
+   "title": "Austroads — Avstraliya va Yangi Zelandiya transport agentliklari assotsiatsiyasi",
+   "cat": "org",
+   "ctry": "au",
+   "lead": "Austroads — Avstraliya va Yangi Zelandiyaning yo‘l va transport agentliklarini birlashtirgan, hukumatning barcha darajalarini vakil qiluvchi notijorat va partiyalarga bog‘liq bo‘lmagan assotsiatsiya.",
+   "body": [
+    "Austroads yo‘l tarmoqlarini loyihalash, saqlash va ekspluatatsiya qilishda yagona milliy yondashuvni ta’minlash uchun strategik tadqiqotlar olib boradi, texnik qo‘llanmalar va vositalar ishlab chiqadi. Tashkilot, shuningdek, bilim almashinuvi va xalqaro hamkorlik bilan shug‘ullanadi.",
+    "Rasmiy saytga ko‘ra, a’zolar qatoriga Avstraliyaning barcha shtat va hududlaridagi transport idoralari, Hamdo‘stlik infratuzilma vazirligi, Avstraliya mahalliy boshqaruvlar assotsiatsiyasi hamda Yangi Zelandiya transport agentligi (Waka Kotahi) kiradi. Tashkilot faoliyati Avstraliya va Yangi Zelandiya hukumat transport idoralari mablag‘lari hisobidan moliyalashtiriladi.",
+    "Austroads tarixi 1934-yilda Melburnda birinchi yig‘ilishini o‘tkazgan Shtat yo‘l idoralari konferensiyasi (COSRA) dan boshlanadi. 1959-yilda u NAASRA deb qayta nomlangan, NAASRA esa 1960-yilda Avstraliya yo‘l tadqiqot kengashi (ARRB) ni tashkil etgan. 1989-yilda NAASRA tarqatilib, o‘rniga Austroads tuzilgan.",
+    "Austroads qo‘llanmalari (jumladan, yo‘l loyihalash va qoplamalar texnologiyasi bo‘yicha seriyalar) mintaqada keng qo‘llaniladi va doimiy yangilanib boriladi. Platformada Austroads qoplamalar texnologiyasi qo‘llanmasi haqida alohida maqola mavjud."
+   ],
+   "facts": [
+    [
+     "Tuzilgan",
+     "1989-yil (NAASRA o‘rniga)"
+    ],
+    [
+     "Xodimlar",
+     "taxminan 100 kishi"
+    ],
+    [
+     "Ofislar",
+     "Sidney va Melburn"
+    ],
+    [
+     "A’zolar",
+     "11 ta transport idorasi va tashkilot"
+    ],
+    [
+     "Maqomi",
+     "notijorat assotsiatsiya"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Austroads — About Austroads",
+     "u": "https://austroads.gov.au/about-austroads"
+    },
+    {
+     "t": "Wikipedia — Austroads",
+     "u": "https://en.wikipedia.org/wiki/Austroads"
+    }
+   ],
+   "tags": [
+    "Austroads",
+    "Avstraliya",
+    "Yangi Zelandiya",
+    "yo‘l qo‘llanmalari",
+    "yo‘l agentliklari"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "trafikverket",
+   "title": "Trafikverket — Shvetsiya transport boshqarmasi",
+   "cat": "org",
+   "ctry": "se",
+   "lead": "Trafikverket — Shvetsiyaning davlat yo‘llari va temir yo‘llarini qurish, ekspluatatsiya qilish va saqlash hamda barcha transport turlari infratuzilmasini uzoq muddatli rejalashtirish uchun mas’ul davlat agentligi.",
+   "body": [
+    "Agentlik 2010-yil 1-aprelda ish boshlagan. U ikki avvalgi idora — Shvetsiya yo‘l boshqarmasi (Vägverket) va temir yo‘l boshqarmasi (Banverket) o‘rniga, ayniqsa infratuzilma sohasida sinergiyaga erishish maqsadida tuzilgan; unga dengiz va aviatsiya idoralarining ayrim vazifalari ham o‘tgan.",
+    "Trafikverket avtomobil, temir yo‘l, dengiz va havo transporti infratuzilmasini uzoq muddatli rejalashtiradi. Davlatga qarashli barcha avtomobil va temir yo‘llar unga tegishli bo‘lib, u ularni quradi, ekspluatatsiya qiladi va saqlaydi, shuningdek ko‘plab avtoparom xizmatlarini boshqaradi.",
+    "Amaliy qurilish va ta’mirlash ishlari alohida kompaniyalarga (masalan, Svevia va Infranord) pudrat asosida topshiriladi. Agentlik qarorgohi Borlänge shahrida joylashgan; u Shimoliy yo‘l assotsiatsiyasi a’zosi hisoblanadi."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "2010-yil 1-aprel"
+    ],
+    [
+     "Salaflari",
+     "Vägverket va Banverket"
+    ],
+    [
+     "Qarorgoh",
+     "Borlänge, Shvetsiya"
+    ],
+    [
+     "Xodimlar",
+     "9 864 kishi (2023, Vikipediya)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Wikipedia — Swedish Transport Administration",
+     "u": "https://en.wikipedia.org/wiki/Swedish_Transport_Administration"
+    },
+    {
+     "t": "Järnvägsmuseet — 2010: Transport Administration is formed",
+     "u": "https://www.jarnvagsmuseet.se/en/explore/timeline/21st-century/2010--transport-administration-is-formed"
+    }
+   ],
+   "tags": [
+    "Trafikverket",
+    "Shvetsiya",
+    "yo‘l boshqarmasi",
+    "temir yo‘l",
+    "infratuzilma"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "crow",
+   "title": "CROW — Niderlandiya infratuzilma va transport bilim platformasi",
+   "cat": "org",
+   "ctry": "nl",
+   "lead": "CROW — davlat va biznes yo‘llar hamda transport inshootlari bo‘yicha birgalikda ishlaydigan Niderlandiyaning notijorat bilim tashkiloti.",
+   "body": [
+    "CROW jismoniy yashash muhitidagi infratuzilma va transport haqida bilim ishlab chiqadi va hamkorlar bilan xavfsiz hamda barqaror muhit yaratishga intiladi. Uning asosiy vazifalari — transport va infratuzilma bo‘yicha tadqiqotlar, soha standartlashtirishi hamda bilimlarni uzatish va boshqarish.",
+    "Tashkilot qo‘llanmalar, ma’lumotnomalar va bepul yuklab olinadigan materiallar, masalan yo‘l harakati xavfsizligi va velosiped harakati bo‘yicha nashrlar chiqaradi. Nashrlar asosan golland tilida, ayrimlari ingliz yoki nemis tillarida.",
+    "Bosh ofisi Ede shahrida, filiali Utrextda joylashgan. 2019-yildan xalqaro ahamiyatga ega nashrlar (velosiped harakati, yo‘llar, rejalashtirish va xavfsizlik) ingliz tilidagi CROW Platform saytida jamlanmoqda."
+   ],
+   "facts": [
+    [
+     "Maqomi",
+     "notijorat tashkilot"
+    ],
+    [
+     "Bosh ofis",
+     "Ede, Niderlandiya"
+    ],
+    [
+     "Filial",
+     "Utrext"
+    ],
+    [
+     "Asosiy yo‘nalishlar",
+     "tadqiqot, standartlashtirish, bilim uzatish"
+    ],
+    [
+     "CROW Platform",
+     "2019-yildan (ingliz tilida)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "CROW — About CROW",
+     "u": "https://www.crow.nl/over-crow/about-crow/"
+    },
+    {
+     "t": "CROW Platform — About CROW",
+     "u": "https://crowplatform.com/about-crow"
+    }
+   ],
+   "tags": [
+    "CROW",
+    "Niderlandiya",
+    "yo‘l me’yorlari",
+    "velosiped infratuzilmasi",
+    "standartlashtirish"
+   ],
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "superpave",
+   "title": "Superpave — asfaltbeton qorishmalarini loyihalash tizimi",
+   "cat": "tech",
+   "ctry": "us",
+   "lead": "Superpave (Superior Performing Asphalt Pavements) — AQShning Strategik avtomagistral tadqiqot dasturi (SHRP) doirasida yaratilgan bitum tanlash, sinash va asfaltbeton qorishmasini loyihalash tizimi.",
+   "body": [
+    "SHRP yo‘l qoplamalari xizmat muddatini uzaytirish va hayotiy sikl xarajatlarini kamaytirish maqsadida boshlangan. FHWA materialiga ko‘ra, besh yillik intensiv tadqiqotlardan so‘ng SHRP Superpave tizimini 1992-yilda taqdim etgan.",
+    "Tizim uch elementdan iborat: bitum (asfalt bog‘lovchi) spetsifikatsiyasi, hajmiy (volumetrik) qorishma loyihalash va tahlil tizimi hamda qorishma xossalarini sinash va ishlashini bashorat qilish usullari. Sinov namunalarini tayyorlash uchun ko‘chma Superpave giratsion zichlagichi qo‘llaniladi.",
+    "Superpave bitum spetsifikatsiyasi ishlash ko‘rsatkichlariga asoslangani uchun bog‘lovchilar PG (performance-graded) markali deb ataladi va ilgarigi qovushqoqlik bo‘yicha (AC) markalarning o‘rnini egallagan. Marka joyning iqlimiga qarab tanlanadi: masalan, PG 58-28 dagi birinchi son yuqori haroratni (58 °C), ikkinchisi past haroratni (−28 °C) bildiradi.",
+    "AQShda bitum spetsifikatsiyasini 1997-yilgacha, hajmiy loyihalashni 2000-yilgacha joriy etish maqsadi qo‘yilgan. FHWA ma’lumotiga ko‘ra, 1997-yil may holatida shtatlarning uchdan ikki qismidan ko‘prog‘i Superpave bitum spetsifikatsiyasini qo‘llayotgan edi."
+   ],
+   "facts": [
+    [
+     "Ishlab chiqilgan dastur",
+     "SHRP (AQSh)"
+    ],
+    [
+     "Taqdim etilgan",
+     "1992-yil"
+    ],
+    [
+     "Bog‘lovchi markasi",
+     "PG (masalan, PG 58-28)"
+    ],
+    [
+     "Asosiy uskuna",
+     "giratsion zichlagich"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FHWA (UNT arxivi) — The SUPERPAVE System",
+     "u": "https://library.unt.edu/gpo/OTA/featproj/fp_super.html"
+    },
+    {
+     "t": "FHWA Focus — Superpave software (1997)",
+     "u": "https://www.fhwa.dot.gov/publications/focus/97may/57spave.cfm"
+    },
+    {
+     "t": "TxDOT Pavement Manual — Performance Graded Binders",
+     "u": "https://www.txdot.gov/manuals/mnt/pdm/materials_investigation_and_selection_information/perform_graded_binders-i1013823/_general-i1013829.html"
+    },
+    {
+     "t": "FHWA-HRT-11-045 — Performance Testing for Superpave",
+     "u": "https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/11045/001.cfm"
+    }
+   ],
+   "tags": [
+    "Superpave",
+    "asfaltbeton",
+    "PG bitum",
+    "SHRP",
+    "qorishma loyihalash"
+   ],
+   "updated": "2026-12-23"
   }
  ]
 }
