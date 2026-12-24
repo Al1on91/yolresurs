@@ -79596,5 +79596,120 @@
   "fileSize": 0,
   "createdAt": 1798086304260,
   "updatedAt": 1798086304260
+ },
+ {
+  "id": "a20261224-23",
+  "ident": "YR-20261224-23",
+  "title": "Geburtszertifikat für Brückenbauwerke - Die Nullmessung als Bewertungsgrundlage des Bauwerkszustands im Lebenszyklus (BASt-Bericht B 212)",
+  "authors": [
+   "BASt"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik",
+   "nol o‘lchov",
+   "monitoring",
+   "raqamli egizak",
+   "Brücke",
+   "Nullmessung",
+   "Digital Twin"
+  ],
+  "abs": "The report proposes a 'birth certificate' for bridges based on a baseline measurement taken before opening to traffic, combining sensors, chemical tests and a georeferenced 3D model. This reference state is meant to support later condition assessment, monitoring and digital twins over the structure's life cycle.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-b/2026-2025/b-212.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklar uchun «tug‘ilganlik guvohnomasi»: nol o‘lchov hayotiy sikl davomida holatni baholash asosi sifatida (BASt B 212)",
+    "ab": "Hisobotda ko‘prik transportga ochilishidan oldin o‘tkaziladigan nol o‘lchov taklif etilgan: datchiklar, kimyoviy sinovlar va georeferensli 3D model yordamida ko‘prikning boshlang‘ich holati qayd etiladi. Bu holat keyingi monitoring, texnik holatni baholash va raqamli egizak uchun taqqoslash asosi bo‘ladi. O‘zbekiston yo‘llari uchun foydali: yangi qurilayotgan ko‘priklarda boshlang‘ich ma’lumotlarni yig‘ish ekspluatatsiya xarajatlarini kamaytirishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086305261,
+  "updatedAt": 1798086305261
+ },
+ {
+  "id": "a20261224-24",
+  "ident": "YR-20261224-24",
+  "title": "Entwicklung eines Safety Performance Indicators (SPI) für das Monitoring der Straßeninfrastruktursicherheit (BASt-Bericht V 422)",
+  "authors": [
+   "BASt"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi",
+   "xavfsizlik ko‘rsatkichi",
+   "monitoring",
+   "infratuzilma",
+   "Safety Performance Indicator",
+   "Straßeninfrastruktur",
+   "безопасность дорог"
+  ],
+  "abs": "The report develops a region-level Safety Performance Indicator for monitoring road infrastructure safety over time. It uses penalty-point scoring of sub-indicators, based on on-site surveys or aerial-photo evaluation of a stratified sample.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-v/2026-2025/v422.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l infratuzilmasi xavfsizligini monitoring qilish uchun xavfsizlik ko‘rsatkichini (SPI) ishlab chiqish (BASt V 422)",
+    "ab": "Hisobotda hudud darajasida yo‘l infratuzilmasi xavfsizligini vaqt davomida kuzatish uchun xavfsizlik ko‘rsatkichi (SPI) ishlab chiqilgan. U quyi ko‘rsatkichlarni jarima ballari bo‘yicha baholaydi va tanlanma bo‘yicha joyida ko‘rik yoki aerofotosuratlar tahliliga tayanadi. O‘zbekiston uchun muhim: avariya statistikasini kutmasdan, yo‘l xavfsizligini oldindan baholash usuli sifatida qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086305262,
+  "updatedAt": 1798086305262
+ },
+ {
+  "id": "a20261224-25",
+  "ident": "YR-20261224-25",
+  "title": "Arbeitspapier zur Berücksichtigung von Pedelecs in der Radverkehrsplanung",
+  "authors": [
+   "FGSV",
+   "Arbeitskreis Pedelectaugliche Infrastruktur"
+  ],
+  "org": "FGSV (Germaniya)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "pedelek",
+   "velosiped harakati",
+   "shahar rejalashtirish",
+   "Radverkehr",
+   "Pedelec",
+   "Arbeitspapier",
+   "велодвижение"
+  ],
+  "abs": "A FGSV working paper for municipal cycling planning covering pedelecs, S-pedelecs and cargo bikes. It addresses infrastructure, safety, charging and parking needs in a practitioner-oriented overview. The paper is distributed via the FGSV Verlag product page linked from the official news item.",
+  "link": "https://www.fgsv.de/aktuelles/news-details/arbeitspapier-zur-beruecksichtigung-von-pedelecs-in-der-radverkehrsplanung",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Velosiped harakatini rejalashtirishda pedelek (elektr velosiped)larni hisobga olish bo‘yicha ishchi qo‘llanma",
+    "ab": "FGSV ishchi hujjati shahar velosiped infratuzilmasini rejalashtirishda pedelek, S-pedelek va yuk velosipedlarini hisobga olishni ko‘rib chiqadi: infratuzilma, xavfsizlik, zaryadlash va to‘xtash joylari. To‘liq matn FGSV Verlag orqali tarqatiladi, havola rasmiy e’lon sahifasiga olib boradi. O‘zbekiston shaharlarida elektr velosipedlar ko‘payayotgani sababli, bunday me’yoriy yondashuv velosiped yo‘laklarini loyihalashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086305263,
+  "updatedAt": 1798086305263
  }
 ]
