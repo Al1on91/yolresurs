@@ -38,7 +38,7 @@ nav.main .ng-menu a.on{background:var(--surface2)}
   const lib=group("lib","ng_lib",[["catalog"],["intl"],["journal","nav_jr"],["ency","nav_ency"]]);
   {const th=document.createElement("a");th.href="#catalog";th.dataset.cat="thesis";th.dataset.i="nav_thesis";const m=lib.querySelector(".ng-menu"),c=m.querySelector('a[data-nav="catalog"]');m.insertBefore(th,c?c.nextSibling:null)}
   const norm=group("norm","ng_norm",[["norms","nav_norms2"],["changes","nav_chg"],["harmon","nav_hm"],["glossary","nav_gl"]]);
-  const sec=group("sec","ng_sec",[["projects","nav_prj"],["tenders","nav_tnd"],["tech","nav_tech"],["labs","nav_labs"],["tools","nav_tools"],["builder","nav_builder"],["opendata","nav_od"]]);
+  const sec=group("sec","ng_sec",[["projects","nav_prj"],["tenders","nav_tnd"],["tech","nav_tech"],["labs","nav_labs"],["tools","nav_tools"],["builder","nav_builder"],["compare","nav_compare"],["opendata","nav_od"]]);
   const edu=group("edu","ng_edu",[["lectures","nav_lec"],["quiz","qz_h"],["simulyator","nav_sim"]]);
   const com=group("com","ng_com",[["experts"],["qa"],["upload"]]);
   const more=group("more","ng_more",[["news"],["experts"],["qa"],["upload"]]);
