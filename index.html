@@ -119,6 +119,19 @@ main.wrap{padding-top:32px;padding-bottom:80px}
 .hero3 .quick{margin-top:16px}
 .hero3>.h3d{position:absolute;right:26px;bottom:24px;max-width:none;z-index:2;display:inline-flex;gap:8px;align-items:center;color:#fff;text-decoration:none;font:700 11.5px inherit;letter-spacing:.08em;text-transform:uppercase;border:1px solid rgba(255,255,255,.3);background:rgba(10,20,40,.55);backdrop-filter:blur(6px);padding:10px 15px;border-radius:9px;transition:background .2s,transform .2s}
 .hero3>.h3d:hover{background:rgba(11,127,108,.85);transform:translateY(-2px)}
+.tb-tg{text-decoration:none}
+.hero3>.h3d{overflow:hidden;animation:h3dGlow 3.2s ease-in-out infinite}
+.hero3>.h3d::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-18deg);animation:h3dShine 3.6s ease-in-out infinite}
+.hero3>.h3d>span[aria-hidden]{display:inline-block;animation:h3dSpin 6s linear infinite}
+.hero3>.h3d.htg{bottom:72px;background:rgba(34,158,217,.82);border-color:rgba(255,255,255,.4)}
+.hero3>.h3d.htg:hover{background:rgba(34,158,217,1)}
+.hero3>.h3d.htg>span[aria-hidden]{animation:h3dFly 2.4s ease-in-out infinite}
+@keyframes h3dGlow{0%,100%{box-shadow:0 0 0 0 rgba(11,127,108,.0)}50%{box-shadow:0 0 16px 3px rgba(60,200,170,.45)}}
+@keyframes h3dShine{0%,55%{left:-60%}100%{left:130%}}
+@keyframes h3dSpin{to{transform:rotate(360deg)}}
+@keyframes h3dFly{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-3px)}}
+@media (max-width:760px){.hero3>.h3d.htg{bottom:auto}}
+@media (prefers-reduced-motion:reduce){.hero3>.h3d,.hero3>.h3d::after,.hero3>.h3d>span[aria-hidden]{animation:none!important}}
 @media (max-width:760px){.hero3{padding:30px 22px 26px;min-height:0}.hero3>.hero-art{width:100%;opacity:.28;-webkit-mask-image:linear-gradient(180deg,#000,transparent);mask-image:linear-gradient(180deg,#000,transparent)}.hero3>.h3d{position:relative;right:auto;bottom:auto;margin-top:16px}}
 @media (prefers-reduced-motion:reduce){.hero3>.h3d,.htabs button{transition:none}}
 
@@ -799,6 +812,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
   <div class="ticker" role="status"><span class="sr" id="tkSr"></span><div class="tk-track" id="tkTrack" aria-hidden="true"></div></div>
   <div class="tools">
     <span id="adminPill" class="admin-pill" hidden data-i="admin_badge"></span>
+    <a class="tb-btn tb-tg" href="https://t.me/AvtoyulResursBot" target="_blank" rel="noopener" title="Telegram xabarnomalari">✈ AvtoyulResursBot</a>
     <button class="tb-btn" id="themeBtn" type="button"></button>
     <div class="langs" role="group" aria-label="Til / Язык / Language"><button data-lang="uz">O‘zb</button><button data-lang="ru">Рус</button><button data-lang="en">Eng</button></div>
   </div>
@@ -838,6 +852,7 @@ nav.main a.adm-entry:hover{background:#0c6a5d}
       <button type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span data-i="search_btn"></span></button>
     </form>
     <div class="quick" id="quick"></div>
+    <a class="h3d htg" href="https://t.me/AvtoyulResursBot" target="_blank" rel="noopener"><span aria-hidden="true">✈</span> AvtoyulResursBot</a>
     <a class="h3d" href="sim/lab.html?v=20261214l"><span aria-hidden="true">◈</span> <span data-i="hero2_3d"></span></a>
   </div>
   <div class="kpis" id="kpis"></div>
