@@ -1,0 +1,52 @@
+{
+ "version":"0.1-qoralama",
+ "updated":"2026-12-25",
+ "status":"Qoralama: mutaxassis tasdiqlashi kutilmoqda",
+ "src":{
+  "ikn171":"IKN 171-22 — Avtomobil yo‘llarini joriy ta’mirlash ishlarini loyihalash hamda kafolatlangan xizmat qilish normalari (VIII bo‘lim; I–II bo‘limlar, joriy ta’mir ishlari ro‘yxati)",
+  "draft":"Manba kiritilmagan: tasdiqlanishi kerak (qoralama)"},
+ "defects":[
+ {"id":"rut","t":"G‘ildirak izi","lab":"rut","labs":["load","temp"],"tech":["recycling","sma"],
+  "q":[
+   {"id":"depth","t":"Iz chuqurligi (taxminiy guruh; me’yor chegarasi emas)","o":[["s","Sayoz, ko‘zga zo‘rg‘a tashlanadi"],["m","O‘rtacha, suv to‘planadi"],["d","Chuqur, boshqaruvga ta’sir qiladi"]]},
+   {"id":"loc","t":"Joylashuvi","o":[["wp","G‘ildirak yo‘llari bo‘ylab (ikki iz)"],["st","To‘xtash joylari, chorraha va tepalik oldida"],["ed","Qoplama chetida"]]},
+   {"id":"per","t":"Qachon paydo bo‘lgan","o":[["hot","Issiq yoz oylarida kuchaydi"],["new","Qurilish yoki ta’mirdan 1–2 yil ichida"],["old","Uzoq yil foydalanishdan keyin"]]},
+   {"id":"load","t":"Transport yuklamasi","o":[["hv","Og‘ir yuk oqimi ko‘p"],["nm","Odatiy"]]},
+   {"id":"base","t":"Qatlam yoki asos holati","o":[["wave","Qoplama to‘lqinsimon, ko‘tarilgan chetlar bor"],["sub","Qoplama ostidan cho‘kish; qatlam yumshoq"],["dry","Asos quruq va mustahkam ko‘rinadi"]]}],
+  "c":[
+   {"t":"Asfaltbeton qatlamida plastik deformatsiya (yuqori haroratda yumshash, siljish)","w":{"per":["hot","new"],"base":["wave"],"load":["hv"]},"chk":"Iz chuqurligini 2 m tekis reyka bilan ko‘ndalang o‘lchang; chetlardagi ko‘tarilishni tekshiring; aralashma va bitum xossalarini laboratoriyada baholang.","s":"draft"},
+   {"t":"Ostki qatlam yoki asosning cho‘kishi (mustahkamlik yetishmovchiligi)","w":{"base":["sub"],"per":["old"],"loc":["wp"]},"chk":"Qoplama kesimini oching yoki o‘zak oling; ostki qatlam zichligi va namligini hamda moduli (masalan, egilishni) tekshiring.","s":"draft"},
+   {"t":"Og‘ir yuk oqimining haqiqiy yuklamasi qoplama hisobiy yuklamasidan oshishi","w":{"load":["hv"],"loc":["wp","st"]},"chk":"Haqiqiy transport tarkibi va o‘q yuklamasini hisoblab, hisobiy yuklama bilan solishtiring.","s":"draft"}],
+  "m":["IKN 171-22: izlarni qora chaqir tosh yoki asfaltbeton bilan to‘ldirish; emulsion-mineral aralashmadan himoya qatlami yotqizish; ustki ishlov, qisman frezalash yoki qirra tekislash orqali iz notekisligini yo‘qotish (joriy ta’mir ishlari ro‘yxatidan)."],
+  "ms":["ikn171"]},
+ {"id":"crk","t":"Yoriqlar","lab":"crk","labs":["temp","frz"],"tech":["sma","recycling"],
+  "q":[
+   {"id":"type","t":"Yoriq turi","o":[["lon","Bo‘ylama"],["tr","Ko‘ndalang"],["net","To‘rsimon (timsoh terisi)"]]},
+   {"id":"wid","t":"Kengligi (taxminiy guruh)","o":[["thin","Ingichka (soch tolasidek)"],["wide","Keng, qirralari uvalangan"]]},
+   {"id":"loc","t":"Joylashuvi","o":[["wp","G‘ildirak yo‘lida"],["cl","Qoplama o‘rtasida / choklar bo‘ylab"],["ed","Chetda"]]},
+   {"id":"temp","t":"Harorat ta’siri","o":[["cold","Qishda yoki keskin sovuqda paydo bo‘ldi"],["any","Faslga bog‘liq emas"]]},
+   {"id":"base","t":"Qatlam yoki asos holati","o":[["wet","Suv to‘planadi, asos nam"],["dry","Quruq"]]}],
+  "c":[
+   {"t":"Qoplama va yo‘l to‘shamasi mustahkamligi yetarli emas (haqiqiy yuklarga mos kelmaydi; egilish-cho‘zilish kuchlanishi)","w":{"type":["net"],"loc":["wp"],"wid":["wide"]},"chk":"Qoplama egilishini o‘lchang; haqiqiy yuklamani hisobiy yuklama bilan solishtiring.","s":"ikn171"},
+   {"t":"Havoning keskin o‘zgarishi: issiqdan sovuqqa o‘tishda harorat kuchlanishi","w":{"type":["tr"],"temp":["cold"]},"chk":"Yoriq oralig‘ini va paydo bo‘lgan davrni qayd eting; bitum deformatsion xossalarini haqiqiy harorat sharoitiga solishtiring.","s":"ikn171"},
+   {"t":"Asfaltbetonning yorilishga chidamliligi yetarli emas (bitum xususiyatlari haqiqiy harorat bilan nomuvofiq)","w":{"temp":["cold"],"type":["tr","lon"]},"chk":"Bitum va aralashma ko‘rsatkichlarini laboratoriyada tekshiring.","s":"ikn171"},
+   {"t":"Yo‘l poyi va qoplama qatlamlarining notekis yoki yetarli zichlanmaganligi","w":{"base":["wet"],"loc":["cl","ed"]},"chk":"Qatlamlar zichlik koeffitsiyentini o‘zak yoki zichlik o‘lchagich bilan tekshiring.","s":"ikn171"},
+   {"t":"Qo‘shni qatlamlar materiallarining termofizik xususiyatlari farqi (qatlamlar chegarasida qo‘shimcha kuchlanish)","w":{"temp":["cold"]},"chk":"Qatlamlar tarkibi va chegaralaridagi ilashishni o‘zak orqali baholang.","s":"ikn171"}],
+  "m":["IKN 171-22: yoriqlarni ta’mirlash va yoriq/yeyilgan joylarni emulsion-mineral aralashmadan himoya qatlami bilan yopish (joriy ta’mir ishlari ro‘yxatidan)."],
+  "ms":["ikn171"]},
+ {"id":"pot","t":"Chuqurchalar","lab":"drain","labs":["water","frz"],"tech":["recycling","wma"],
+  "q":[
+   {"id":"area","t":"Zararlangan maydon (taxminiy guruh)","o":[["sm","Yakka chuqurchalar"],["gr","Guruh bo‘lib, bir necha m²"],["mass","Katta uchastka"]]},
+   {"id":"depth","t":"Chuqurlik","o":[["sh","Faqat ustki qatlam"],["dp","Ostki qatlamgacha"]]},
+   {"id":"mois","t":"Namlik","o":[["wet","Bahorda yoki yomg‘irdan keyin ko‘paydi, suv to‘planadi"],["dry","Namlikka bog‘liq emas"]]},
+   {"id":"cr","t":"Chuqurcha oldidan yoriqlar bo‘lganmi","o":[["y","Ha, keng yoki to‘rsimon yoriqlar bor edi"],["n","Yo‘q"]]},
+   {"id":"age","t":"Qoplama yoshi","o":[["over","Ta’mirlashlararo muddatdan o‘tgan, uzoq yil ishlagan"],["ok","Nisbatan yangi"]]}],
+  "c":[
+   {"t":"Qoplama va yo‘l to‘shamasi mustahkamligi yetarli emas (keng yoki to‘rsimon yoriqlar mavjudligidan dalolat beradi)","w":{"cr":["y"],"depth":["dp"],"area":["gr","mass"]},"chk":"Oldingi yoriqlar xaritasini va qoplama egilishini tekshiring.","s":"ikn171"},
+   {"t":"Noqulay ob-havo (ayniqsa bahorda): yo‘l poyi va qatlamlarning haddan tashqari namlanishi; suv yoriqlarga kirib, muzlaganda kengaytiradi","w":{"mois":["wet"]},"chk":"Drenaj holati, qatlamlar namligi va yer osti suvi sathini tekshiring.","s":"ikn171"},
+   {"t":"Transport yuklarining dinamik ta’siri (yoriq joylarida sinish va buzilish boshlanib, yoriq chuqurga aylanadi)","w":{"cr":["y"],"area":["sm","gr"]},"chk":"Transport tarkibi va tezligini hisobga oling; yoriq joylaridagi uvalanishni qayd eting.","s":"ikn171"},
+   {"t":"Qoplama yuzasining notekisligi va past markali aralashmalar ishlatilishi","w":{"age":["ok"],"area":["sm"]},"chk":"Qoplama qurilish hujjatlari va aralashma markasini tekshiring.","s":"ikn171"},
+   {"t":"Ta’mirlashlararo muddatlar o‘tgan, qoplama ko‘p yillar foydalanilgan","w":{"age":["over"],"area":["mass"]},"chk":"Qoplamaning oxirgi ta’mir yilini aniqlang va IKN 171-22 (9-jadval) muddatlari bilan solishtiring.","s":"ikn171"}],
+  "m":["IKN 171-22 (chuqurchalar ta’mirida muhim shartlar): yuza toza va quruq bo‘lishi; chuqurcha yonlarini kesib, singan va uvalangan bo‘laklarni olib tashlash; to‘g‘ri shaklga keltirish, tubini tekislash; yuzani bog‘lovchi (bitum, emulsiya) bilan ishlash; aralashmani optimal haroratda yotqizish; zichlanish koeffitsiyentini hisobga olib qatlamni biroz qalinroq qilish; yuza bilan tekis zichlash."],
+  "ms":["ikn171"]}
+ ]}
