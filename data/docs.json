@@ -80173,5 +80173,911 @@
   "fileSize": 0,
   "createdAt": 1798086305263,
   "updatedAt": 1798086305263
+ },
+ {
+  "id": "a20261225-01",
+  "ident": "YR-20261225-01",
+  "title": "道路メンテナンス年報（令和7年度）",
+  "authors": [
+   "国土交通省 道路局"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar inspeksiyasi",
+   "yo‘l ta’miri",
+   "tunnellar",
+   "bridge inspection",
+   "road maintenance annual report",
+   "обследование мостов"
+  ],
+  "abs": "MLIT Road Bureau's annual report on periodic inspection, diagnosis and repair of road bridges, tunnels and road appurtenances in Japan through FY2025 (third inspection cycle, year two). It reports soundness ratings in four categories (I-IV), repair progress by road manager, pavement, earthwork, underground cavity surveys and road collapses, and local government maintenance efforts.",
+  "link": "https://www.mlit.go.jp/road/sisaku/yobohozen/pdf/r07/r07_08maint.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘llarga texnik xizmat ko‘rsatish yillik hisoboti (2025-moliya yili)",
+    "ab": "Yaponiya Yer, infratuzilma, transport va turizm vazirligi (MLIT) Yo‘llar byurosi tomonidan 2026-yil avgustda nashr etilgan ushbu hisobot ko‘priklar, tunnellar va yo‘l jihozlarining davriy inspeksiyasi, holat bahosi (I–IV toifalar) va ta’mirlash jarayonini umumlashtiradi. Uchinchi inspeksiya siklida ko‘priklarning 7 foizi III toifaga kiritilgan, jami 725 mingdan ortiq ko‘prikdan 51 mingga yaqini III yoki IV toifada; 50 yoshdan oshgan ko‘priklar ulushi 44 foizdan 10 yilda taxminan 67 foizga yetishi kutilmoqda. Hisobotda shuningdek yer osti bo‘shliqlari tekshiruvi, yo‘l cho‘kishlari statistikasi va mahalliy hokimiyatlarning ob’ektlarni birlashtirish/tugatish choralari keltirilgan. Eskirib borayotgan ko‘priklar va cheklangan byudjet sharoitida O‘zbekiston uchun profilaktik ta’mirga asoslangan inspeksiya tizimi va hisobot shaklining namunasi sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306264,
+  "updatedAt": 1798086306264
+ },
+ {
+  "id": "a20261225-02",
+  "ident": "YR-20261225-02",
+  "title": "自動運転トラック向け路車協調システムの開発（国総研レポート2026）",
+  "authors": [
+   "中川 敏正",
+   "山本 大貴",
+   "松原 朋弘",
+   "鈴木 大健"
+  ],
+  "org": "NILIM (Yaponiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtonom yuk mashinalari",
+   "yo‘l–avtomobil hamkorligi",
+   "ITS",
+   "automated trucks",
+   "road-vehicle cooperation",
+   "автономные грузовики"
+  ],
+  "abs": "Describes NILIM's adaptation of a roadside-to-vehicle information system for automated heavy trucks, which accelerate slowly and need longer distances to change lanes. Merge-support information (using deceleration adjustment on short ramps) and advance obstacle warnings were field-tested at three merge sections of the Shin-Tomei Expressway; merging trucks showed smoother acceleration and following mainline vehicles made far fewer avoidance lane changes (about 4%).",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp039.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtonom yuk mashinalari uchun yo‘l–avtomobil hamkorlik tizimini ishlab chiqish (NILIM hisoboti 2026)",
+    "ab": "Maqola NILIM Ilg‘or yo‘l harakati tizimlari laboratoriyasi tomonidan yengil avtomobillar uchun yaratilgan yo‘l bo‘yi axborot tizimini og‘ir avtonom yuk mashinalariga moslashtirishni bayon qiladi. Qisqa ulanish rampalarida tezlikni tezlatish o‘rniga sekinlatish orqali moslash va to‘siq haqida oldindan ogohlantirish nuqtasini voqea joyiga bog‘lash taklif etilgan. Shin-Tomei avtomagistralining uchta qo‘shilish uchastkasida sinovlarda ma’lumot har 0,1 soniyada uzatilgan; yuk mashinasining tezlanishi barqarorlashgan, asosiy oqimdagi avtomobillarning chetlab o‘tish uchun qator almashtirishi 4 foizgacha kamaygan. Og‘ir yuk tashish ko‘p bo‘lgan O‘zbekiston magistrallarida kelajakda ITS va avtonom logistikani joriy etishda bu tajriba muhim yo‘riqnoma bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306265,
+  "updatedAt": 1798086306265
+ },
+ {
+  "id": "a20261225-03",
+  "ident": "YR-20261225-03",
+  "title": "道路トンネル坑口部における斜面災害の特徴に関する調査（国総研レポート2026）",
+  "authors": [
+   "藤田 智弘",
+   "大﨑 義保",
+   "藤原 茜",
+   "久保田 海帆"
+  ],
+  "org": "NILIM (Yaponiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tunnel portali",
+   "yonbag‘ir falokatlari",
+   "sel oqimi",
+   "tunnel portal",
+   "slope disaster",
+   "debris flow",
+   "оползни у порталов тоннелей"
+  ],
+  "abs": "NILIM survey of slope disasters at road tunnel portals aimed at screening high-risk existing portals and guiding siting of new ones. Of 1,538 NATM national road tunnels, about 40% have approach types prone to natural hazards, and about 60% of portals with slope disasters in the past decade were of those types; combining approach-type classification, disaster-prevention records and micro-topography (alluvial fans) is proposed for risk assessment.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp069.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘li tunnellari portallaridagi yonbag‘ir falokatlarining xususiyatlarini o‘rganish (NILIM hisoboti 2026)",
+    "ab": "NILIM Yo‘l inshootlari bo‘limi tunnel portallarida sodir bo‘lgan yonbag‘ir falokatlarini tahlil qilib, mavjud xavfli portallarni aniqlash va yangi tunnellar joyini tanlash mezonlarini ishlab chiqdi. NATM usulida qurilgan 1538 ta milliy yo‘l tunnelining qariyb 40 foizi tabiiy xavfga moyil kirish turiga ega, so‘nggi 10 yilda falokat bo‘lgan 16 portalning 60 foizi aynan shu turlarga to‘g‘ri kelgan. Sel oqimi ta’sirlangan 10 portaldan 6 tasida xavf qayd kartasida hisobga olinmagan, mikrorelyef xaritalari esa 3 tasida allyuvial konuslarni aniqlagan. O‘zbekistonning tog‘li yo‘llari (Qamchiq, Toshkent–O‘sh) tunnellari uchun sel va ko‘chki xavfini baholashda ushbu yondashuv qo‘llanilishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306266,
+  "updatedAt": 1798086306266
+ },
+ {
+  "id": "a20261225-04",
+  "ident": "YR-20261225-04",
+  "title": "道路橋の変位を抑制するためのコンクリート構造物の衝撃載荷実験（国総研レポート2026）",
+  "authors": [
+   "白戸 真大",
+   "今城 由貴",
+   "西森 聖人"
+  ],
+  "org": "NILIM (Yaponiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik",
+   "seysmik to‘xtatgich",
+   "zarba sinovi",
+   "road bridge",
+   "impact loading test",
+   "seismic restrainer",
+   "сейсмостойкость мостов"
+  ],
+  "abs": "Reports a large-scale drop-weight impact test (5.6 t weight, about 3 m/s) on reinforced-concrete protrusions that restrain bridge girder displacement in earthquakes, motivated by damage observed in the 2024 Noto Peninsula earthquake. Edge and centre protrusion cases reproduced different failure modes (anchorage failure spreading at about 60 degrees vs. body damage), and 3D nonlinear analysis captured the general progression, supporting development of a standard performance test.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp024.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomobil yo‘li ko‘priklarining siljishini cheklovchi beton konstruksiyalarni zarbali yuklash sinovi (NILIM hisoboti 2026)",
+    "ab": "NILIM Ko‘priklar laboratoriyasi zilzilada ko‘prik to‘sinlarining siljishi va qulashini oldini oluvchi beton chiqiqlar (to‘xtatgichlar) ishlashini baholash uchun keng ko‘lamli zarba sinovini o‘tkazdi; 2024-yil Noto zilzilasida bunday chiqiqlar shikastlangan bo‘lsa-da to‘sinlarni ushlab qolgan. 5,6 t yuk 0,46 m balandlikdan tushirilib (taxminan 3 m/s, 10 000 J dan ortiq energiya), plita chetida va markazida joylashgan chiqiqlar uchun turli buzilish shakllari olingan, yoriq yuzasi nazariy 45° o‘rniga taxminan 60° gacha tarqalgan. Uch o‘lchamli nochiziqli tahlil umumiy buzilish jarayonini takrorlagan va natijalar standart sinov usuliga asos bo‘lishi mumkin. Seysmik faol O‘zbekistonda eskirgan ko‘priklarning zilzilaga chidamliligini oshirish va to‘xtatgichlarni loyihalashda bu ma’lumotlar foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306267,
+  "updatedAt": 1798086306267
+ },
+ {
+  "id": "a20261225-05",
+  "ident": "YR-20261225-05",
+  "title": "『道路データプラットフォーム』の公開と今後の展望（国総研レポート2026）",
+  "authors": [
+   "伊原 岳宏",
+   "尾崎 悠太",
+   "瀧本 真理",
+   "土肥 学",
+   "関谷 浩孝"
+  ],
+  "org": "NILIM (Yaponiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l ma’lumotlari platformasi",
+   "raqamlashtirish",
+   "transport oqimi",
+   "road data platform",
+   "xROAD",
+   "DX",
+   "цифровизация дорог"
+  ],
+  "abs": "Introduces Japan's Road Data Platform (part of the xROAD road DX initiative), publicly released in May 2025 with a data catalogue portal and a map-based Road Data Viewer linked via APIs to a digital road map. Released datasets include 5-minute traffic volumes available about 25 minutes after observation, ETC2.0 probe travel speeds, OD survey results and bridge/tunnel inspection data; planned additions include congestion points and accident statistics.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp038.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "«Yo‘l ma’lumotlari platformasi»ning ochilishi va istiqbollari (NILIM hisoboti 2026)",
+    "ab": "Maqola Yaponiya yo‘l sohasini raqamlashtirish (xROAD) doirasida 2025-yil may oyida ochilgan Yo‘l ma’lumotlari platformasini tavsiflaydi: u ma’lumotlar katalogi portali va xaritada qatlamlarni ko‘rsatuvchi «Road Data Viewer»dan iborat bo‘lib, API orqali raqamli yo‘l xaritasiga bog‘langan. Platformada 5 daqiqalik transport oqimi (kuzatuvdan ~25 daqiqa keyin), ETC2.0 zondlari asosidagi tezlik, 2021-yil OD tadqiqoti, ko‘prik va tunnel inspeksiyasi bazasi hamda logistika yo‘llari ma’lumotlari mavjud. Kelajakda tirbandlik nuqtalari, YTH statistikasi va API spetsifikatsiyalarini e’lon qilish rejalashtirilgan. O‘zbekistonda yo‘l aktivlarini boshqarish va transport ma’lumotlarini yagona ochiq platformada birlashtirish uchun amaliy namuna hisoblanadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306268,
+  "updatedAt": 1798086306268
+ },
+ {
+  "id": "a20261225-06",
+  "ident": "YR-20261225-06",
+  "title": "画像から簡易に三次元データを生成するAI技術の検証（国総研レポート2026）",
+  "authors": [
+   "堀口 和希",
+   "山口 知記",
+   "池田 武司"
+  ],
+  "org": "NILIM (Yaponiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "3D model",
+   "BIM/CIM",
+   "Gaussian Splatting",
+   "AI 3D reconstruction",
+   "трёхмерное моделирование"
+  ],
+  "abs": "NILIM's Information Platform Division tested 3D Gaussian Splatting (with SpotLessSplats) for generating 3D models of roads, rivers and structures from smartphone or dashcam video, and built a prototype web system using FFmpeg and COLMAP. Compared with conventional SfM-MVS, which took about a day for ~1,000 images and showed distortion, 3DGS processed ~1,000 frames in 3-4 hours with cleaner results, though single-direction footage left haze artefacts.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp044.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tasvirlardan oddiy usulda uch o‘lchamli ma’lumot yaratuvchi AI texnologiyasini tekshirish (NILIM hisoboti 2026)",
+    "ab": "NILIM Ijtimoiy infratuzilma axborot bazasi laboratoriyasi smartfon va videoregistrator yozuvlaridan milliy yo‘llar, daryolar va inshootlarning 3D modelini yaratish uchun 3D Gaussian Splatting (3DGS) va SpotLessSplats usullarini sinab ko‘rdi hamda video yuklab ishlov beruvchi veb-tizim prototipini yaratdi. An’anaviy SfM-MVS usuli ~1000 ta tasvirga taxminan bir kun sarflab, sezilarli buzilishlar bergan bo‘lsa, 3DGS ~1000 kadrni 3–4 soatda tozaroq natija bilan qayta ishlagan. Bir yo‘nalishda olingan videoda tuman ko‘rinishidagi artefaktlar qolgani sababli suratga olish usullari va miqdoriy baholash keyingi bosqichda o‘rganiladi. O‘zbekistonda qimmat lazer skanerlarsiz yo‘l va ko‘priklarni arzon raqamlashtirish, BIM/CIM va inspeksiyani rivojlantirish uchun istiqbolli yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306269,
+  "updatedAt": 1798086306269
+ },
+ {
+  "id": "a20261225-07",
+  "ident": "YR-20261225-07",
+  "title": "レーダ雨量情報を活用した降雨時の道路管理手法の開発（国総研レポート2026）",
+  "authors": [
+   "岡田 太賀雄",
+   "長屋 和宏"
+  ],
+  "org": "NILIM (Yaponiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yomg‘ir radari",
+   "harakatni cheklash",
+   "yo‘l xavfsizligi",
+   "radar rainfall XRAIN",
+   "road closure management",
+   "управление дорогами при ливнях"
+  ],
+  "abs": "Proposes using MLIT's XRAIN radar rainfall network to supplement point rain gauges for precautionary road closures, taking the maximum radar value over a 5x5 mesh (about 1.25 km square) around each road point with gauge-based correction. Trials with three regional bureaus issued three-level email alerts every 0.1 km and a dashboard; radar detected threshold exceedance hours before gauges in one case, but thresholds need recalibration before replacing gauges.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp025.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yomg‘ir radari ma’lumotlaridan foydalanib jala paytida yo‘llarni boshqarish usulini ishlab chiqish (NILIM hisoboti 2026)",
+    "ab": "NILIM Yo‘l seysmik va falokatlardan himoya laboratoriyasi nuqtaviy yomg‘ir o‘lchagichlar mahalliy kuchli jalani o‘tkazib yuborishi mumkinligi sababli MLITning XRAIN radar tarmog‘idan foydalanishni taklif qildi. Har bir yo‘l nuqtasi uchun 5×5 to‘r (taxminan 1250×1250 m) bo‘yicha maksimal radar qiymati olinib, yaqin o‘lchagichlar ma’lumoti bilan tuzatiladi. Xokkaydo, Xokuriku va Kinki byurolarida 0,1 km oralig‘ida uch bosqichli elektron pochta ogohlantirishlari sinovdan o‘tkazilgan; bir holatda radar chegaraviy qiymat oshishini o‘lchagichdan taxminan 3 soat oldin aniqlagan, ammo mavjud chegaralarni qayta belgilash zarur. O‘zbekistonning tog‘ yo‘llarida sel va ko‘chki xavfi yuqori bo‘lgan jala paytlarida harakatni oldindan cheklash tizimini yaratish uchun foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306270,
+  "updatedAt": 1798086306270
+ },
+ {
+  "id": "a20261225-08",
+  "ident": "YR-20261225-08",
+  "title": "大型放射光施設SPring-8を用いたX線CT像によるアスファルト混合物の微視的計測および損傷メカニズムの考察",
+  "authors": [
+   "Akira Seo",
+   "Kentaro Uesugi",
+   "Naoki Takesue",
+   "Kiyoshi Kobayashi"
+  ],
+  "org": "JSCE / Kioto universiteti (Yaponiya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "ja",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt-beton aralashmasi",
+   "rentgen tomografiyasi",
+   "qoplama yemirilishi",
+   "asphalt mixture",
+   "X-ray CT",
+   "damage mechanism",
+   "асфальтобетон"
+  ],
+  "abs": "Open-access paper in the Japanese Journal of JSCE (Vol. 80, No. 21, 2024) using synchrotron X-ray CT at SPring-8 to non-destructively image the asphalt-aggregate interface in asphalt mixtures. It identifies three possible damage initiation points (binder debonding from aggregate, cohesive failure within the binder, direct aggregate contact) and discusses ways to control debonding and limit pavement deterioration.",
+  "link": "https://www.jstage.jst.go.jp/article/jscejj/80/21/80_24-21002/_article/-char/en",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SPring-8 sinxrotron qurilmasida rentgen-KT tasvirlari yordamida asfalt-beton aralashmasini mikroskopik o‘lchash va shikastlanish mexanizmini tahlil qilish",
+    "ab": "Yaponiya qurilish muhandislari jamiyati (JSCE) jurnalida (80-jild, 21-son, 2024) chop etilgan ochiq maqolada SPring-8 sinxrotron rentgen kompyuter tomografiyasi yordamida asfalt-beton aralashmasidagi bitum va tosh zarralari chegarasi buzmasdan o‘rganilgan. Mualliflar shikastlanishning uchta boshlang‘ich nuqtasini aniqlagan: bitumning zarradan ajralishi, bitum ichidagi kogeziv yemirilish va zarralarning bevosita bir-biriga tegishi. Ajralishni nazorat qilish usullari va qoplama yemirilishini sekinlashtirish yo‘llari taklif etilgan. Issiq quruq iqlim va og‘ir yuk mashinalari ta’sirida bitum sifati muammosi dolzarb bo‘lgan O‘zbekistonda asfalt aralashmalari chidamliligini oshirish uchun ilmiy asos beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306271,
+  "updatedAt": 1798086306271
+ },
+ {
+  "id": "a20261225-09",
+  "ident": "YR-20261225-09",
+  "title": "Toll Road Act (English translation)",
+  "authors": [
+   "Ministry of Land, Infrastructure and Transport (MOLIT)",
+   "Korea Legislation Research Institute (KLRI)"
+  ],
+  "org": "KLRI / MOLIT (Koreya)",
+  "cat": "norm",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "pullik yo‘llar",
+   "yo‘l haqi",
+   "davlat-xususiy sheriklik",
+   "avtomagistral",
+   "toll road",
+   "toll collection",
+   "PPP roads",
+   "платные дороги"
+  ],
+  "abs": "Official English translation of Korea's Toll Road Act as amended by Act No. 19684 (16 Aug 2023). It sets conditions for building or upgrading toll roads (substantial user benefit, availability of a free alternative), grants registrable toll-collection management rights, regulates toll setting by vehicle type, exemptions and holiday reductions, and imposes surcharges of up to ten times the evaded toll. A chapter on privately financed roads covers maintenance standards, annual operator reviews and renegotiation when traffic or revenue stays below 70% of forecast for three years.",
+  "link": "https://elaw.klri.re.kr/kor_service/lawViewMultiContent.do?hseq=70528",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Pullik yo‘llar to‘g‘risidagi qonun (Koreya Respublikasi, inglizcha tarjima)",
+    "ab": "Hujjat Koreyaning Pullik yo‘llar to‘g‘risidagi qonunining 2023-yil 16-avgustdagi 19684-son o‘zgartirishlar bilan rasmiy inglizcha tarjimasi. Unda pullik yo‘l qurish shartlari (foydalanuvchiga sezilarli foyda va yaqinda bepul muqobil yo‘l mavjudligi), yo‘l haqi undirish huquqini ro‘yxatdan o‘tkaziladigan mulkiy huquq sifatida berish, transport turiga qarab tarif belgilash, harbiy va favqulodda transport uchun imtiyozlar hamda yo‘l haqidan qochganlik uchun 10 baravargacha qo‘shimcha to‘lov belgilangan. Xususiy investitsiya hisobiga qurilgan yo‘llar uchun alohida bob bor: saqlash standartlari, operatorlarni yillik baholash va tirbandlik yoki daromad uch yil ketma-ket prognozning 70 foizidan past bo‘lsa konsessiya shartnomasini qayta ko‘rib chiqish talabi. O‘zbekistonda pullik avtomagistrallar va DXSh asosida yo‘l qurish loyihalari rivojlanayotgan bir paytda bu qonun tarif siyosati, operator javobgarligi va daromad xavfini taqsimlash bo‘yicha tayyor huquqiy namunadir."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306272,
+  "updatedAt": 1798086306272
+ },
+ {
+  "id": "a20261225-10",
+  "ident": "YR-20261225-10",
+  "title": "Building Lower-Carbon Roads: Testing Warm Mix Asphalt in Viet Nam",
+  "authors": [
+   "Asian Development Bank – Development Asia",
+   "Byung-Sik Ohm (KICT)",
+   "Carlo Elipse (KICT)"
+  ],
+  "org": "KICT / ADB (Koreya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "iliq aralashma asfalt",
+   "past uglerodli yo‘llar",
+   "asfalt-beton",
+   "sinov uchastkasi",
+   "warm mix asphalt",
+   "low-carbon pavement",
+   "теплые асфальтобетонные смеси"
+  ],
+  "abs": "ADB Development Asia knowledge piece describing KICT's warm mix asphalt pilot on a 150 m one-lane section of National Highway 1 in Viet Nam, done with Yoonsung Industrial Development and Vietnamese partners. WMA is produced 20–30°C cooler than hot mix; per a 2024 study it cuts energy by at least 15% and CO2 by at least 18%. In tests the warm mix showed 10% higher cracking resistance and 28% higher rutting resistance and slightly better moisture resistance than conventional mix.",
+  "link": "https://www.development.asia/insight/building-lower-carbon-roads-testing-warm-mix-asphalt-viet-nam",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Past uglerodli yo‘llar qurish: Vyetnamda iliq aralashma asfaltni sinash",
+    "ab": "Maqola Osiyo taraqqiyot banki platformasida chop etilgan bo‘lib, KICT tomonidan Vyetnamning 1-milliy avtomagistralidagi 150 metrlik bir bo‘lakli uchastkada iliq aralashma asfalt (WMA) sinovini yoritadi. WMA an’anaviy issiq aralashmaga qaraganda 20–30°C past haroratda tayyorlanadi va yotqiziladi, energiya sarfini kamida 15 foiz, CO2 chiqindilarini kamida 18 foiz kamaytiradi. Sinovlarda iliq aralashma yoriqlarga 10 foiz, plastik deformatsiyaga (iz hosil bo‘lishiga) 28 foiz yuqori qarshilik ko‘rsatgan, namlikka chidamlilik me’yori ham bajarilgan; uchastka bir yillik harakatdan so‘ng qayta baholanadi. Issiq iqlimli va og‘ir yuk mashinalari ko‘p bo‘lgan O‘zbekiston yo‘llari uchun iz hosil bo‘lishiga chidamli va yoqilg‘ini tejaydigan WMA texnologiyasi bitum sifati va byudjet cheklovlari sharoitida dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306273,
+  "updatedAt": 1798086306273
+ },
+ {
+  "id": "a20261225-11",
+  "ident": "YR-20261225-11",
+  "title": "Paving Farm Roads with Rapid Hardening Concrete Composite Mat",
+  "authors": [
+   "Asian Development Bank – Development Asia",
+   "Dae-Young Lee (KICT)"
+  ],
+  "org": "KICT / ADB (Koreya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "tez qotuvchi beton",
+   "kompozit mat",
+   "qoplama",
+   "farm roads",
+   "rapid hardening concrete",
+   "composite mat",
+   "сельские дороги"
+  ],
+  "abs": "ADB Development Asia explainer on KICT's factory-made rapid-hardening concrete composite mat (non-woven fabric with rapid-hardening mortar plus woven fabric) for paving unpaved farm roads. Roads can open to traffic within 4–6 hours versus 12–24 hours for asphalt, installation needs four steps and mainly an excavator, and accredited lab and field tests showed faster curing and higher strength than conventional concrete. The mat also limits rainwater infiltration and erosion and can be used on slopes, embankments and channels.",
+  "link": "https://www.development.asia/explainer/paving-farm-roads-rapid-hardening-concrete-composite-mat",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qishloq xo‘jaligi yo‘llarini tez qotuvchi beton kompozit mat bilan qoplash",
+    "ab": "Maqolada KICT ishlab chiqqan, zavodda tayyorlanadigan tez qotuvchi beton kompozit mat (tez qotuvchi qorishma solingan noto‘qima mato va to‘qima mato qatlami) yordamida qoplamasiz qishloq yo‘llarini qoplash texnologiyasi tushuntiriladi. Bunday yo‘l 4–6 soatda harakatga ochiladi (asfaltda 12–24 soat), o‘rnatish to‘rt bosqichdan iborat va asosan bitta ekskavator talab qiladi. Akkreditatsiyalangan laboratoriya va dala sinovlari mat an’anaviy betondan tezroq qotishi va mustahkamroq ekanini ko‘rsatgan; u yomg‘ir suvi singishini va eroziyani kamaytiradi, qiyaliklar, ko‘tarmalar va ariqlarda ham qo‘llanadi. O‘zbekistonda minglab kilometr qishloq va fermer yo‘llari tuproqli bo‘lgani sababli kam texnika bilan tez qoplash usuli mahalliy yo‘llarni arzon yaxshilash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306274,
+  "updatedAt": 1798086306274
+ },
+ {
+  "id": "a20261225-12",
+  "ident": "YR-20261225-12",
+  "title": "A Gamer's Guide to Potholes: There's More to Road Maintenance than Just Patching!",
+  "authors": [
+   "Land Transport Authority (LTA)"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "chuqurchalar",
+   "yo‘llarni saqlash",
+   "sun’iy intellekt",
+   "qayta qoplash",
+   "potholes",
+   "road maintenance",
+   "AI inspection",
+   "ямочный ремонт"
+  ],
+  "abs": "LTA CONNECT article explaining Singapore's road maintenance regime: potholes are patched within 24 hours (weather permitting) with permanent repair later, and inspections run weekly on expressways, fortnightly on major roads and every eight weeks elsewhere. A new Road Maintenance Management System uses vehicle-mounted cameras and AI (over 90% accuracy, 60% productivity gain) to detect cracks, potholes and ponding. Pothole counts fell almost 40% in three years, resurfacing effort has quadrupled since 2022, and resurfacing cycles are 7–10, 10–15 and 15–25 years for expressways, major and minor roads.",
+  "link": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/Connect/potholes.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chuqurchalar bo‘yicha qo‘llanma: yo‘l saqlash faqat yamoq solishdan iborat emas (LTA, Singapur)",
+    "ab": "LTA CONNECT maqolasi Singapurda yo‘l chuqurchalari ob-havo imkon bersa 24 soat ichida vaqtincha yamalishi, keyin quruq kunda to‘liq ta’mirlanishini, tekshiruvlar esa tezyurar yo‘llarda har hafta, asosiy yo‘llarda ikki haftada bir, qolganlarida sakkiz haftada bir o‘tkazilishini tushuntiradi. Yangi Yo‘l saqlashni boshqarish tizimi avtomobilga o‘rnatilgan kameralar va sun’iy intellekt yordamida yoriq, chuqurcha va ko‘lmaklarni 90 foizdan yuqori aniqlikda topadi, tekshiruv unumdorligi 60 foizga oshgan. Uch yilda chuqurchalar soni qariyb 40 foizga kamaygan, 2022-yildan beri qayta qoplash hajmi to‘rt baravar oshgan; qayta qoplash davri tezyurar yo‘llarda 7–10, asosiy yo‘llarda 10–15, kichik yo‘llarda 15–25 yil. O‘zbekistonda yo‘l holatini monitoring qilish va cheklangan byudjetni ta’mirga to‘g‘ri taqsimlash uchun AI asosidagi tekshiruv va aniq qayta qoplash davrlari foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306275,
+  "updatedAt": 1798086306275
+ },
+ {
+  "id": "a20261225-13",
+  "ident": "YR-20261225-13",
+  "title": "Managing Services Affected by Road & Commuter Infrastructure Works (Quick Guides for Development Proposals, Issue 13)",
+  "authors": [
+   "Land Transport Authority (LTA)"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "guide",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yer osti kommunikatsiyalari",
+   "yo‘l kengaytirish",
+   "piyodalar ko‘prigi",
+   "kommunikatsiyalarni himoyalash",
+   "utility diversion",
+   "road widening",
+   "underground services",
+   "инженерные сети"
+  ],
+  "abs": "LTA quick guide (June 2023) on handling underground utilities that clash with road and commuter infrastructure works, treating diversion as a last resort. It gives alternatives for sidetable services, pedestrian overhead bridges, covered linkways, road widening (alignment review, concrete haunching, precast capping) and bus shelters. Key rules include at least 1 m cover under carriageways and 1.2 m in sidetables, no permanent structures over sewers, and mandatory consultation of utility owners.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/quick_guide_for_development_proposals/quick_guide_13.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l va yo‘lovchi infratuzilmasi ishlari ta’sir qiladigan kommunikatsiyalarni boshqarish (LTA tezkor qo‘llanmasi, 13-son)",
+    "ab": "LTA ning 2023-yil iyun oyidagi qo‘llanmasi yo‘l va yo‘lovchi infratuzilmasi qurilishiga xalaqit beradigan yer osti kommunikatsiyalarini qanday hal qilishni ko‘rsatadi va ularni ko‘chirishni oxirgi chora sifatida qaraydi. Yo‘l yoqasidagi tarmoqlar, piyodalar osma ko‘priklari, yopiq yo‘laklar, yo‘l kengaytirish (trassani qayta ko‘rib chiqish, beton qoplama, yig‘ma qopqoqlar) va avtobus bekatlari uchun muqobil yechimlar berilgan. Asosiy talablar: qatnov qismi ostida kamida 1 m, yo‘l yoqasida 1,2 m qoplama qalinligi, kanalizatsiya ustida doimiy inshoot qurmaslik va kommunikatsiya egalari bilan majburiy kelishuv. O‘zbekiston shaharlarida yo‘l kengaytirish ishlari ko‘pincha eski kommunikatsiyalar tufayli kechikadi va qimmatlashadi, shuning uchun bu yondashuv xarajat va muddatni qisqartirishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306276,
+  "updatedAt": 1798086306276
+ },
+ {
+  "id": "a20261225-14",
+  "ident": "YR-20261225-14",
+  "title": "Eliminating Design Errors and Determining Accurate Parking Requirements (Quick Guides for Development Proposals, Issue 17)",
+  "authors": [
+   "Land Transport Authority (LTA)"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtoturargoh loyihalash",
+   "rampa",
+   "burilish radiusi",
+   "ko‘rinish masofasi",
+   "parking design",
+   "car park ramps",
+   "turning radius",
+   "проектирование парковок"
+  ],
+  "abs": "LTA quick guide (July 2025) listing common car-park layout errors and how to compute parking provision correctly. It specifies 3.0 m end lots at dead-end aisles, 300 mm gaps between perpendicular lots, single-lane ramp widths of 3.6 m straight and 4.2 m curved, aisle ramps no steeper than 1:20 with 1–1.5 m transitions, 1 m x 1 m splay corners for sight distance, and separation of vehicles, cyclists and pedestrians. It also explains how to apply parking standards and zones using approved GFA.",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/quick_guide_for_development_proposals/quick_guide_17.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Loyihalash xatolarini bartaraf etish va avtoturargoh talablarini aniq hisoblash (LTA tezkor qo‘llanmasi, 17-son)",
+    "ab": "LTA ning 2025-yil iyul oyidagi qo‘llanmasi avtoturargohlarni loyihalashdagi keng tarqalgan xatolarni va joylar sonini to‘g‘ri hisoblash tartibini bayon qiladi. Unda berk yo‘lak oxiridagi joy kengligi 3,0 m, perpendikulyar joylar orasida 300 mm oraliq, bir bo‘lakli rampa kengligi to‘g‘ri qismda 3,6 m va egri qismda 4,2 m, yo‘lak rampalari qiyaligi 1:20 dan oshmasligi, ko‘rinishni ta’minlash uchun 1×1 m kesik burchaklar va avtomobil, velosiped hamda piyodalarni ajratish talablari keltirilgan. Shuningdek, ruxsat etilgan qavatlar maydoni va hududiy me’yorlar asosida joylar sonini hisoblash ko‘rsatilgan. O‘zbekiston shaharlarida avtomobillar soni tez o‘sayotgan va turargohlar yetishmayotgan sharoitda bu aniq geometrik me’yorlar loyihachilar uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306277,
+  "updatedAt": 1798086306277
+ },
+ {
+  "id": "a20261225-15",
+  "ident": "YR-20261225-15",
+  "title": "(Re)Purpose for the People",
+  "authors": [
+   "Land Transport Authority (LTA)"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l maydonini qayta taqsimlash",
+   "piyodalar zonasi",
+   "velosiped yo‘laklari",
+   "shahar ko‘chalari",
+   "road repurposing",
+   "pedestrianisation",
+   "cycling paths",
+   "перепрофилирование дорог"
+  ],
+  "abs": "LTA CONNECT article (May 2023) on converting road space into footpaths, cycling paths, bus priority lanes and community spaces under the Land Transport Master Plan 2040. It describes projects at Tiong Bahru, Woodlands Ring Road, Yung Sheng Road and Choa Chu Kang Terrace and the Friendly Streets pilot in five neighbourhoods. The cycling network is planned to grow from about 550 km to some 1,300 km by 2030.",
+  "link": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/statistics_and_publications/Connect/roadrepurposing.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Odamlar uchun qayta mo‘ljallash: yo‘l maydonini piyoda va velosipedchilarga berish (LTA, Singapur)",
+    "ab": "LTA CONNECT maqolasi 2040-yilgacha Quruqlik transporti bosh rejasi doirasida yo‘l qismlarini piyodalar yo‘laklari, velosiped yo‘llari, avtobus ustuvor bo‘laklari va jamoat joylariga aylantirish tajribasini bayon qiladi. Tiong Bahru, Woodlands Ring Road, Yung Sheng Road va Choa Chu Kang Terrace loyihalari hamda besh mahallada boshlangan «Do‘stona ko‘chalar» tajribasi tasvirlangan. Velosiped yo‘llari tarmog‘ini 2030-yilgacha taxminan 550 km dan 1 300 km gacha kengaytirish rejalashtirilgan, yo‘lak kengligi odatda kamida 2 m. O‘zbekiston shaharlarida ko‘cha maydonini avtomobil, jamoat transporti va piyodalar o‘rtasida qayta taqsimlash masalasi dolzarb bo‘lib, bu tajriba xavfsiz va qulay ko‘chalar loyihalashga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306278,
+  "updatedAt": 1798086306278
+ },
+ {
+  "id": "a20261225-16",
+  "ident": "YR-20261225-16",
+  "title": "Yo‘l bitumini oltingugurt va metallurgiya chiqindisi bilan modifikatsiyalash texnologiyasini ishlab chiqish hamda uni qo‘llash",
+  "authors": [
+   "Karimberdiyev Farrux Shuxratovich"
+  ],
+  "org": "Toshkent kimyo-texnologiya instituti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l bitumi",
+   "oltingugurt",
+   "metallurgiya chiqindisi",
+   "bitum modifikatsiyasi",
+   "road bitumen",
+   "sulfur modification",
+   "metallurgical waste",
+   "модифицированный битум"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi: yo‘l bitumini oltingugurt va metallurgiya sanoati chiqindisi bilan modifikatsiyalash texnologiyasini ishlab chiqish va amaliyotda qo‘llashga bag‘ishlangan. Ixtisosliklar: 02.00.14 – Organik moddalar va ular asosidagi materiallar texnologiyasi hamda 11.00.05 – Atrof-muhitni muhofaza qilish va tabiiy resurslardan oqilona foydalanish. Himoya Toshkent kimyo-texnologiya instituti huzuridagi DSc.03/2025.27.12.T.42.01 raqamli ilmiy kengashda 2026-yil 30-dekabr kuni soat 09:00 da bo‘lib o‘tadi.",
+  "link": "https://uza.uz/oz/posts/karimberdiyev-farrux-shuxratovichning-texnika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida_962874",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306279,
+  "updatedAt": 1798086306279
+ },
+ {
+  "id": "a20261225-17",
+  "ident": "YR-20261225-17",
+  "title": "Innovative practical crack propagation measurement of asphalt concrete specimens",
+  "authors": [
+   "Zehui Zhu"
+  ],
+  "org": "Illinois universiteti Urbana-Champaign (AQSh)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton",
+   "yoriq tarqalishi",
+   "raqamli tasvir korrelyatsiyasi",
+   "chuqur o‘rganish",
+   "asphalt concrete",
+   "crack propagation",
+   "digital image correlation",
+   "CrackPropNet"
+  ],
+  "abs": "PhD dissertation (Civil Engineering, University of Illinois Urbana-Champaign, 2023; advisor I. L. Al-Qadi). It develops an automated way to track crack growth in asphalt concrete fracture tests by combining digital image correlation with fracture mechanics, using a crack-tip-opening-displacement threshold to mark crack onset. A deep neural network (CrackPropNet) detects crack edges at roughly 26 frames per second with an F1 score of about 0.78, and a correction method allows tests to be filmed with ordinary smartphones even when the camera is not perpendicular to the specimen.",
+  "link": "https://www.ideals.illinois.edu/items/127716",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbeton namunalarida yoriq tarqalishini o‘lchashning innovatsion amaliy usuli",
+    "ab": "Illinois universiteti (Urbana-Champaign) qurilish muhandisligi bo‘yicha PhD dissertatsiyasi (2023) asfaltbeton namunalarini sinashda yoriqning paydo bo‘lishi va o‘sishini avtomatik o‘lchash usulini ishlab chiqadi. Raqamli tasvir korrelyatsiyasi (DIC) sinish mexanikasi bilan birlashtirilib, yoriq uchining ochilish siljishi chegarasi orqali yoriq boshlanishi aniqlanadi. CrackPropNet chuqur neyron tarmog‘i yoriq chegaralarini sekundiga taxminan 26 kadr tezlikda, F1≈0,78 aniqlik bilan topadi, kamera qiya turgan holatdagi xatolarni tuzatish usuli esa oddiy smartfon bilan sinovni kuzatish imkonini beradi. O‘zbekiston yo‘l laboratoriyalari uchun bu arzon vositalar bilan asfaltbetonning issiq iqlim va og‘ir yuk sharoitidagi yoriqbardoshligini ob’ektiv baholash yo‘lini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306280,
+  "updatedAt": 1798086306280
+ },
+ {
+  "id": "a20261225-18",
+  "ident": "YR-20261225-18",
+  "title": "Assessing the Compatibility Between Australian Roads and New Vehicle Technologies",
+  "authors": [
+   "Sujanie Peiris"
+  ],
+  "org": "Monash universiteti (Avstraliya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati xavfsizligi",
+   "haydovchiga yordam tizimlari",
+   "yo‘l infratuzilmasi",
+   "chiziq belgilari",
+   "road safety",
+   "ADAS",
+   "lane keep assist",
+   "intelligent speed assist"
+  ],
+  "abs": "PhD thesis (Monash University Accident Research Centre, 2023). It examines whether Australian roads provide the infrastructure that driver assist technologies such as Lane Keep Assist, Autonomous Emergency Braking and Intelligent Speed Assist rely on, arguing that these systems are marketed as working everywhere although many roads lack the necessary features. The work quantifies how much of the network is unsuitable for these systems and discusses the consequences for road safety and infrastructure planning.",
+  "link": "https://bridges.monash.edu/articles/thesis/Assessing_the_Compatibility_Between_Australian_Roads_and_New_Vehicle_Technologies/22597165",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avstraliya yo‘llari bilan yangi avtomobil texnologiyalarining mosligini baholash",
+    "ab": "Monash universiteti Yo‘l-transport hodisalarini tadqiq etish markazida himoya qilingan PhD dissertatsiyasi (2023) haydovchiga yordam beruvchi tizimlar – harakat bo‘lagida ushlab turish, avtomatik favqulodda tormozlash va tezlikni intellektual nazorat qilish – ishlashi uchun zarur yo‘l infratuzilmasi mavjudligini o‘rganadi. Muallif bu tizimlar har qanday yo‘lda samarali deb targ‘ib qilinsa-da, ko‘plab yo‘llarda chiziq belgilari, yo‘l belgilari kabi zarur elementlar yetishmasligini ko‘rsatadi. Tadqiqot tarmoqning qancha qismi bunday tizimlarga mos emasligini baholab, uning yo‘l harakati xavfsizligiga ta’sirini tahlil qiladi. O‘zbekistonda avtomobil parki tez yangilanayotgan sharoitda yo‘l chiziqlari va belgilarini zamonaviy avtomobil tizimlari talablariga moslash rejalashtirishi uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306281,
+  "updatedAt": 1798086306281
+ },
+ {
+  "id": "a20261225-19",
+  "ident": "YR-20261225-19",
+  "title": "Smart pavement crack detection and repair",
+  "authors": [
+   "Zhihao Pan"
+  ],
+  "org": "Monash universiteti Malayziya kampusi (Malayziya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasi yoriqlari",
+   "yoriqlarni aniqlash",
+   "avtomatlashtirilgan germetizatsiya",
+   "3D profil",
+   "pavement cracks",
+   "crack detection",
+   "automated crack sealing",
+   "path planning"
+  ],
+  "abs": "PhD thesis (Faculty of Engineering, Monash University Malaysia, 2023). It develops algorithms for an integrated system that both inspects and repairs pavement cracks: 2D pavement images and 3D surface profiles are used to produce binary crack maps and geometric crack data for condition assessment. Path-planning algorithms then compute the shortest route for an automated crack-sealing machine.",
+  "link": "https://bridges.monash.edu/articles/thesis/Smart_pavement_crack_detection_and_repair/24769824",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qoplamasidagi yoriqlarni aqlli aniqlash va ta’mirlash",
+    "ab": "Monash universiteti Malayziya kampusida himoya qilingan PhD dissertatsiyasi (2023) yo‘l qoplamasidagi yoriqlarni tekshirish va ta’mirlashni bitta avtomatlashtirilgan tizimga birlashtiruvchi algoritmlarni ishlab chiqadi. Yoriqlarni aniqlash uchun 2D tasvirlar va 3D qoplama profillari birga ishlatilib, ikkilik yoriq xaritalari hamda yoriq o‘lchamlari (uzunlik, kenglik) olinadi. So‘ngra marshrut rejalashtirish algoritmlari yoriqlarni germetiklovchi avtomatik qurilma uchun eng qisqa yo‘lni hisoblaydi. O‘zbekistonda issiq iqlim va harorat farqlari tufayli tez paydo bo‘ladigan yoriqlarni cheklangan byudjet bilan o‘z vaqtida aniqlash va germetiklash uchun bu yondashuv amaliy ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306282,
+  "updatedAt": 1798086306282
+ },
+ {
+  "id": "a20261225-20",
+  "ident": "YR-20261225-20",
+  "title": "Defects in Flexible Pavements: A Relationship Assessment of the Defects of a Low-Cost Pavement Management System",
+  "authors": [
+   "Shabir Hussain Khahro"
+  ],
+  "org": "Prince Sultan universiteti (Saudiya Arabistoni)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "egiluvchan yo‘l qoplamasi",
+   "qoplama nuqsonlari",
+   "yo‘l qoplamasini boshqarish tizimi",
+   "flexible pavement",
+   "pavement defects",
+   "pavement management system",
+   "дефекты покрытия"
+  ],
+  "abs": "Based on a survey of 283 pavement specialists, mostly from Pakistan's National Highway Authority, the paper ranks flexible pavement defects and tests how they are related. Bumps/sags, fatigue cracking and rutting rank highest, and chi-square tests show significant links between many structural, functional, safety and serviceability defects. A three-tier low-cost pavement management framework for developing countries is proposed.",
+  "link": "https://www.mdpi.com/2071-1050/14/24/16475",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Egiluvchan yo‘l qoplamalaridagi nuqsonlar: arzon yo‘l qoplamasini boshqarish tizimi uchun nuqsonlar o‘rtasidagi bog‘liqlikni baholash",
+    "ab": "Maqolada asosan Pokiston Milliy avtomobil yo‘llari boshqarmasida ishlovchi 283 nafar mutaxassis o‘rtasida o‘tkazilgan so‘rov asosida egiluvchan qoplamadagi nuqsonlar ahamiyati bo‘yicha tartiblangan. Eng muhimlari sifatida do‘nglik/cho‘kishlar (3,17), charchoq yoriqlari (3,07), iz hosil bo‘lishi va iz chuqurligi (2,98) qayd etilgan; xi-kvadrat testi tuzilmaviy, funksional, xavfsizlik va foydalanish nuqsonlari o‘rtasida sezilarli bog‘liqliklarni ko‘rsatgan. Muallif rivojlanayotgan mamlakatlar uchun uch bosqichli (holat, ko‘rsatkich va quyi ko‘rsatkich tanlash) arzon qoplamani boshqarish tizimi tuzilmasini taklif qiladi. Cheklangan byudjet va og‘ir yuk mashinalari sharoitida O‘zbekiston yo‘llarida ham diagnostika ko‘rsatkichlarini ustuvorlashtirish va arzon monitoring tizimini joriy etishda ushbu yondashuvdan foydalanish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306283,
+  "updatedAt": 1798086306283
+ },
+ {
+  "id": "a20261225-21",
+  "ident": "YR-20261225-21",
+  "title": "An Index for Assessing the Environmental Impact of Pavement Maintenance Operations on the Motorway Network: The Environmental Asphalt Rating",
+  "authors": [
+   "Davide Chiola",
+   "Vincenzo Cirimele",
+   "Cristina Tozzo"
+  ],
+  "org": "Movyon S.p.A. / Boloniya universiteti (Italiya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasini ta’mirlash",
+   "atrof-muhitga ta’sir",
+   "asfaltbeton",
+   "EPD",
+   "pavement maintenance",
+   "environmental impact index",
+   "экологическая оценка"
+  ],
+  "abs": "The authors propose the Environmental Asphalt Rating (EAR), a dimensionless index built from Environmental Product Declaration data to compare the environmental impact of motorway pavement maintenance options. Impact categories are weighted (emissions 0.65, resource use 0.25, waste 0.10) and normalised for Europe, and a corrected index (EARc) accounts for service life with respect to top-down cracking, fatigue and noise. The index is intended for maintenance design and for scoring tender bids.",
+  "link": "https://www.mdpi.com/2673-7108/3/1/5",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomagistral tarmog‘ida yo‘l qoplamasini ta’mirlash ishlarining atrof-muhitga ta’sirini baholash indeksi: Environmental Asphalt Rating",
+    "ab": "Maqolada asfalt aralashmalarining ekologik mahsulot deklaratsiyalari (EPD) ma’lumotlari asosida tuzilgan o‘lchovsiz EAR indeksi taklif etiladi; u avtomagistral qoplamasini ta’mirlash variantlarini ekologik ta’siri bo‘yicha taqqoslash imkonini beradi. Ta’sir toifalari og‘irliklari: chiqindilar emissiyasi 0,65, resurs sarfi 0,25, chiqindilar 0,10; zavoddan obyektgacha 80 km masofa va 400 t partiya hisobga olingan. Tuzatilgan EARc indeksi yuqoridan pastga yoriqlar, charchoq va shovqin bo‘yicha xizmat muddatini ham inobatga oladi va tender takliflarini baholashda qo‘llash tavsiya etiladi. O‘zbekistonda yo‘l ta’mirlash tenderlarida “yashil” mezonlarni joriy etish va asfalt zavodlari masofasini hisobga olishda bu indeks foydali namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306284,
+  "updatedAt": 1798086306284
+ },
+ {
+  "id": "a20261225-22",
+  "ident": "YR-20261225-22",
+  "title": "An Alternative System for Assessing Pavement Condition in the Event of an Epidemic: A Case of COVID-19",
+  "authors": [
+   "Amir Shtayat",
+   "Sara Moridpour"
+  ],
+  "org": "Jadara universiteti (Iordaniya) / RMIT (Avstraliya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasi holatini baholash",
+   "akselerometr",
+   "mashinaviy o‘qitish",
+   "pavement condition monitoring",
+   "accelerometer",
+   "SVM",
+   "мониторинг покрытия"
+  ],
+  "abs": "The paper presents a low-contact pavement monitoring system for periods when field inspections are restricted, using an e-bike fitted with a triaxial accelerometer and a line-scan camera. Vibration data from a local road in Melbourne were classified with a support vector machine, giving about 96% accuracy for patches, 94% for alligator cracks and 93% for longitudinal cracks. The approach offers a cheap alternative to conventional survey vehicles.",
+  "link": "https://www.mdpi.com/2071-1050/15/10/8227",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Epidemiya sharoitida yo‘l qoplamasi holatini baholashning muqobil tizimi: COVID-19 misolida",
+    "ab": "Tadqiqotda dala ko‘riklari cheklangan davrlar uchun uch o‘qli akselerometr va chiziqli skanerlovchi kamera o‘rnatilgan elektr velosiped yordamida qoplama holatini kuzatish tizimi taklif etilgan. Melburndagi mahalliy yo‘lning 150 m qismida 10 km/soat tezlikda, 5000 Gs chastotada yozilgan tebranishlar tayanch vektorlar mashinasi (SVM) bilan tasniflangan. Yamoqlar uchun taxminan 96%, “timsoh terisi” yoriqlari uchun 94%, bo‘ylama yoriqlar uchun 93% aniqlik olingan. O‘zbekistonda shahar va qishloq yo‘llarini qimmat diagnostika laboratoriyalarisiz arzon datchiklar bilan tezkor baholash uchun bu usul amaliy ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306285,
+  "updatedAt": 1798086306285
+ },
+ {
+  "id": "a20261225-23",
+  "ident": "YR-20261225-23",
+  "title": "Designing Sustainable Asphalt Pavement Structures with a Cement-Treated Base (CTB) and Recycled Concrete Aggregate (RCA): A Case Study from a Developing Country",
+  "authors": [
+   "Oswaldo Guerrero-Bustamante",
+   "Rafael Camargo",
+   "Jose Duque",
+   "Gilberto Martinez-Arguelles",
+   "Rodrigo Polo-Mendoza",
+   "Carlos Acosta",
+   "Michel Murillo"
+  ],
+  "org": "Universidad de la Costa / Universidad del Norte (Kolumbiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sement bilan ishlov berilgan asos",
+   "qayta ishlangan beton chaqiq toshi",
+   "hayot sikli tahlili",
+   "cement-treated base",
+   "recycled concrete aggregate",
+   "LCA/LCCA",
+   "цементогрунтовое основание"
+  ],
+  "abs": "The study evaluates the environmental and economic performance of asphalt pavements combining a cement-treated base with recycled concrete aggregate in Barranquilla, Colombia. Four structure types (conventional flexible, semi-rigid, inverted base, simple composite) at 0–45% coarse RCA replacement were designed for 7.8 million ESALs and assessed with LCA and LCCA. All 16 designs met mechanistic criteria, with the conventional flexible pavement with 30% RCA having the lowest impact and the semi-rigid design with 15% RCA being the most cost-effective.",
+  "link": "https://www.mdpi.com/2411-9660/9/3/65",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sement bilan ishlov berilgan asos (CTB) va qayta ishlangan beton chaqiq toshi (RCA) bilan barqaror asfalt qoplama konstruksiyalarini loyihalash: rivojlanayotgan mamlakat misoli",
+    "ab": "Kolumbiyaning Barranquilla shahrida to‘rt xil konstruksiya (an’anaviy egiluvchan, yarim qattiq, teskari asosli va oddiy kompozit) 0, 15, 30 va 45% yirik RCA almashtirish darajalarida, jami 16 ssenariyda, 7,8 mln ekvivalent o‘q yuklamasiga loyihalangan. Hayot sikli ekologik (LCA) va iqtisodiy (LCCA) tahlili natijasida eng kam ekologik yuk 30% RCA li egiluvchan qoplamada, eng tejamkor variant esa 15% RCA li yarim qattiq konstruksiyada aniqlangan; eng og‘ir variant undan 24,78% ko‘proq yuk keltirgan. Barcha variantlar mexanistik mezonlarni qanoatlantirgan. O‘zbekistonda eski beton inshootlar chiqindilarini yo‘l asoslarida qayta ishlatish va sementli asoslarni og‘ir yuk mashinalari uchun qo‘llashda bu natijalar foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798086306286,
+  "updatedAt": 1798086306286
  }
 ]
