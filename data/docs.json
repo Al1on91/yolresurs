@@ -81079,5 +81079,158 @@
   "fileSize": 0,
   "createdAt": 1798086306286,
   "updatedAt": 1798086306286
+ },
+ {
+  "id": "a20261225-24",
+  "ident": "YR-20261225-24",
+  "title": "ZTV Asphalt-StB 26 Teil 1: Neubau und Bau von Schichten in gleichmäßiger Dicke",
+  "authors": [
+   "FGSV Verlag"
+  ],
+  "org": "FGSV (Germaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt",
+   "yo‘l qoplamasi",
+   "qurilish shartlari",
+   "texnik shartnoma talablari",
+   "ZTV Asphalt",
+   "Asphaltbau",
+   "pavement construction"
+  ],
+  "abs": "Official FGSV edition 2026 (FGSV-Nr. 799/1, 96 pp.) regulating new construction of asphalt pavement layers of uniform thickness, including layers on finely milled surfaces. It replaces ZTV Asphalt-StB 07/13 and belongs to the 2026 asphalt rule set together with TL Asphalt-StB 26. Full text is paid; the link leads to the official FGSV Verlag page.",
+  "link": "https://www.fgsv-verlag.de/ztv-asphalt-stb-26-teil-1",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ZTV Asphalt-StB 26, 1-qism: Bir xil qalinlikdagi qatlamlarni yangi qurish",
+    "ab": "FGSV ning 2026-yilgi nashri (FGSV-Nr. 799/1, 96 bet) asfalt qoplama qatlamlarini bir xil qalinlikda yangi qurish, jumladan nozik frezalangan sirtlarda yotqizish bo‘yicha qo‘shimcha texnik shartnoma talablarini belgilaydi. U ZTV Asphalt-StB 07/13 o‘rnini bosadi va TL Asphalt-StB 26 bilan birga yangi asfalt me’yorlari to‘plamini tashkil etadi. O‘zbekiston yo‘llarida asfalt qoplama qurilishi shartnomalari va sifat nazorati talablarini zamonaviylashtirishda xorijiy namuna sifatida foydali. To‘liq matn pullik — havola rasmiy sahifaga olib boradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798192393386,
+  "updatedAt": 1798192393386
+ },
+ {
+  "id": "a20261225-25",
+  "ident": "YR-20261225-25",
+  "title": "ZTV Beton-StB 26",
+  "authors": [
+   "FGSV Verlag"
+  ],
+  "org": "FGSV (Germaniya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sement-beton qoplama",
+   "gidravlik bog‘lovchili qatlam",
+   "qurilish shartlari",
+   "barqarorlik",
+   "ZTV Beton",
+   "Betonfahrbahn",
+   "concrete pavement"
+  ],
+  "abs": "FGSV 2026 edition (FGSV-Nr. 899, 100 pp.) setting requirements for hydraulically bound base courses and concrete pavement slabs. Announced by the German federal transport ministry in April 2026, it replaces the ZTV Beton-StB 07 edition and adds sustainability aspects. Full text is paid; the link leads to the official FGSV Verlag page.",
+  "link": "https://www.fgsv-verlag.de/ztv-beton-stb-26",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ZTV Beton-StB 26",
+    "ab": "FGSV ning 2026-yilgi nashri (FGSV-Nr. 899, 100 bet) gidravlik bog‘lovchili tayanch qatlamlar va sement-beton yo‘l qoplamasi plitalarini qurishga qo‘yiladigan talablarni belgilaydi. Hujjat 2026-yil aprelida Germaniya transport vazirligi tomonidan e’lon qilingan, ZTV Beton-StB 07 o‘rnini bosadi va barqarorlik jihatlarini qo‘shadi. O‘zbekistonda beton qoplamalar qurilishi bo‘yicha texnik shartlarni takomillashtirishda xorijiy tajriba sifatida muhim. To‘liq matn pullik — havola rasmiy sahifaga olib boradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798192393387,
+  "updatedAt": 1798192393387
+ },
+ {
+  "id": "a20261225-26",
+  "ident": "YR-20261225-26",
+  "title": "New technology makes underwater inspections safer",
+  "authors": [
+   "Rijkswaterstaat",
+   "TNO"
+  ],
+  "org": "Rijkswaterstaat (Niderlandiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "suv osti inspeksiyasi",
+   "dron",
+   "infratuzilma monitoringi",
+   "shlyuz",
+   "underwater inspection",
+   "drones",
+   "asset management"
+  ],
+  "abs": "News item of 30 October 2026 on Rijkswaterstaat, TNO and partners testing new technologies during the 2025 Farmsum Challenge Week to inspect underwater structures without always using divers. It covers underwater drone surveys of sheet piling and mooring posts at the Farmsum lock; the final report was published in July 2026.",
+  "link": "https://www.rijkswaterstaat.nl/en/news/archive/2026/10/new-technology-makes-underwater-inspections-safer",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yangi texnologiya suv osti inspeksiyalarini xavfsizroq qiladi",
+    "ab": "Rijkswaterstaat, TNO va hamkorlar 2025-yilgi Farmsum Challenge Week davomida suv osti inshootlarini doim g‘avvoslarsiz tekshirish texnologiyalarini sinab ko‘rdi. Farmsum shlyuzida shpunt devori va bog‘lash tayanchlari suv osti dronlari yordamida o‘rganildi; yakuniy hisobot 2026-yil iyulida e’lon qilingan. Ko‘prik tayanchlari va gidrotexnik inshootlarni xavfsiz va tezroq tekshirish uchun O‘zbekiston yo‘l tashkilotlariga ham foydali tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798192393388,
+  "updatedAt": 1798192393388
+ },
+ {
+  "id": "a20261225-27",
+  "ident": "YR-20261225-27",
+  "title": "Go-Barry smart traffic barrier to be rolled out on national road network",
+  "authors": [
+   "Rijkswaterstaat"
+  ],
+  "org": "Rijkswaterstaat (Niderlandiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l ishlari xavfsizligi",
+   "mobil to‘siq",
+   "GPS",
+   "aqlli to‘siq",
+   "Go-Barry",
+   "roadworks safety",
+   "smart barrier"
+  ],
+  "abs": "News item of 9 July 2026: Rijkswaterstaat is rolling out the Go-Barry, a mobile barrier that follows roadworks using GPS guidance, across the national road network. A two-year full-service lease with Wagenaar Engineering took effect on 1 July 2026.",
+  "link": "https://www.rijkswaterstaat.nl/en/news/archive/2026/07/go-barry-smart-traffic-barrier-to-be-rolled-out-on-national-road-network",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Go-Barry aqlli yo‘l to‘sig‘i milliy yo‘l tarmog‘ida joriy etiladi",
+    "ab": "Rijkswaterstaat yo‘l ishlari bilan birga GPS yordamida harakatlanadigan mobil to‘siq Go-Barry ni milliy yo‘l tarmog‘ida joriy etmoqda. Wagenaar Engineering bilan ikki yillik to‘liq xizmatli ijara shartnomasi 2026-yil 1-iyuldan kuchga kirgan. Yo‘l ta’mirlash joylarida ishchilar xavfsizligini oshirish bo‘yicha O‘zbekiston uchun amaliy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798192393389,
+  "updatedAt": 1798192393389
  }
 ]
