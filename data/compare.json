@@ -113,6 +113,11 @@
    "t": "ShNQ 2.05.02-23 — Avtomobil yo‘llari. Loyihalash talablari (10–11-bandlar)",
    "u": "https://lex.uz/acts/-7205692",
    "d": "tasdiqlangan 23.08.2024; Adliyada 14.10.2024, № 304"
+  },
+  "ikn93": {
+   "t": "IKN 93-22* — Yo‘l asfaltbeton qoplamalarini qurish bo‘yicha yo‘riqnoma (atamalar bo‘limi)",
+   "u": "",
+   "d": "2025-yil tahriri"
   }
  },
  "cells": {
@@ -165,6 +170,13 @@
      "sc": "AQSh (Georgiya)",
      "s": "fhwa-sma22"
     }
+   ],
+   "climate": [
+    {
+     "v": "Polimer qo‘shimchalar chaqiq tosh-mastikali polimer asfaltbetonning yuqori va past haroratlarga chidamliligini oshiradi (sifat tavsifi; raqam berilmagan)",
+     "sc": "O‘zbekiston (me’yoriy yo‘riqnoma)",
+     "s": "ikn93"
+    }
    ]
   },
   "recycling": {
@@ -214,6 +226,15 @@
      "v": "Qalinlikni kamaytirish orqali qurilish va ta’mir xarajatlarini kamaytirish imkoniyati (miqdor berilmagan)",
      "sc": "Avstraliya (Austroads)",
      "s": "austroads-eme"
+    }
+   ]
+  },
+  "polymer-asphalt": {
+   "climate": [
+    {
+     "v": "Polimer qo‘shimchalar chaqiq tosh-mastikali polimer asfaltbetonning yuqori va past haroratlarga chidamliligini oshiradi (sifat tavsifi; raqam berilmagan)",
+     "sc": "O‘zbekiston (me’yoriy yo‘riqnoma)",
+     "s": "ikn93"
     }
    ]
   }
