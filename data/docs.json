@@ -1779,6 +1779,10 @@
    "ru": {
     "t": "Нормы по международному индексу ровности дорожных покрытий в Республике Узбекистан",
     "ab": "Автор рассматривает нормы неровности покрытий зарубежных стран и на основе многолетних полевых измерений IRI предлагает нормы неровности для автомобильных дорог Узбекистана. E3S Web of Conferences, том 401, 02046 (2023)."
+   },
+   "uz": {
+    "t": "O‘zbekiston Respublikasida yo‘l qoplamalarining xalqaro notekislik indeksi bo‘yicha me’yorlari",
+    "ab": "Muallif xorijiy davlatlarning qoplama notekisligi me’yorlarini ko‘rib chiqib, ko‘p yillik IRI dala o‘lchovlari asosida O‘zbekiston avtomobil yo‘llari uchun notekislik me’yorlarini taklif qiladi. E3S Web of Conferences, 401-jild, 02046 (2023)."
    }
   },
   "updatedAt": 1793500048926,
@@ -1820,6 +1824,10 @@
    "ru": {
     "t": "Технология цементобетонных покрытий при строительстве магистральных дорог в условиях Узбекистана",
     "ab": "Рассмотрена технология применения укатываемого цементобетона для покрытий и оснований на магистральных дорогах Узбекистана; оценены возможности увеличения срока службы в условиях движения тяжёлых грузовых автомобилей и сокращения сроков строительства. E3S Web of Conferences, том 458, 07018 (2023)."
+   },
+   "uz": {
+    "t": "O‘zbekiston sharoitida magistral yo‘llar qurilishida sement-beton qoplamalar texnologiyasi",
+    "ab": "O‘zbekiston magistral yo‘llarida qoplama va asoslar uchun zichlangan sement-betondan foydalanish texnologiyasi ko‘rib chiqilgan; og‘ir yuk harakati sharoitida xizmat muddatini uzaytirish va qurilish vaqtini qisqartirish imkoniyatlari baholangan. E3S Web of Conferences, 458-jild, 07018 (2023)."
    }
   },
   "updatedAt": 1793500048927,
@@ -1858,6 +1866,10 @@
    "ru": {
     "t": "Оценка влияния неровности дорожного покрытия на скорость движения транспорта",
     "ab": "Изучена зависимость между неровностью покрытия (IRI) и скоростью транспортных средств на улицах Ташкента: установлено, что с ростом неровности скорость снижается, и это оценено с точки зрения безопасности дорожного движения. Acta of Turin Polytechnic University in Tashkent, том 13, № 1 (2023)."
+   },
+   "uz": {
+    "t": "Qoplama notekisligining transport harakati tezligiga ta’sirini baholash",
+    "ab": "Toshkent shahar ko‘chalarida qoplama notekisligi (IRI) va transport vositalari tezligi o‘rtasidagi bog‘liqlik o‘rganilgan: notekislik oshgani sari tezlik pasayishi aniqlangan va bu yo‘l harakati xavfsizligi nuqtai nazaridan baholangan. Acta of Turin Polytechnic University in Tashkent, 13-jild, 1-son (2023)."
    }
   },
   "updatedAt": 1793500048928,
@@ -1938,6 +1950,10 @@
    "ru": {
     "t": "Влияние климатических условий на возникновение колейности на дорогах с асфальтобетонным покрытием",
     "ab": "Рассмотрено влияние температуры и солнечной радиации на возникновение деформаций колеи в асфальтобетонных покрытиях в жарком климате Узбекистана; предложено использование резинового порошкового модификатора «Унирем». Universum: технические науки, 5(86), 2021."
+   },
+   "uz": {
+    "t": "Iqlim sharoitlarining asfaltbeton qoplamali yo‘llarda g‘ildirak izi deformatsiyasi paydo bo‘lishiga ta’siri",
+    "ab": "O‘zbekistonning issiq iqlimida asfaltbeton qoplamalarda g‘ildirak izi (koleya) deformatsiyasining paydo bo‘lishiga harorat va quyosh radiatsiyasi ta’siri ko‘rib chiqilgan; rezina kukunli «Unirem» modifikatoridan foydalanish taklif etilgan. Universum: texnicheskie nauki, 5(86), 2021."
    }
   },
   "updatedAt": 1793500048930,
