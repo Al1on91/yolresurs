@@ -31,7 +31,8 @@ let D=null,sel=["cement-concrete","sma"],usr={};
 const load=()=>D?Promise.resolve(D):fetch("data/compare.json?v="+Math.floor(Date.now()/300000)).then(r=>r.json()).then(j=>D=j).catch(()=>D={criteria:[],techs:[],cells:{},src:{}});
 function cell(tid,cid){const a=((D.cells[tid]||{})[cid])||[];
  if(!a.length)return `<span class="cp-none">Ma’lumot mavjud emas</span>`;
- return a.map(e=>{const s=D.src[e.s]||{};return `<div class="cp-e">${E(e.v)}<div class="cp-meta"><span class="cp-tag">${E(e.sc||"")}</span>${e.n?E(e.n)+" · ":""}Manba: <a href="${E(s.u)}" target="_blank" rel="noopener noreferrer">${E(s.t)} ↗</a> · sana: ${E(s.d||"—")}</div></div>`}).join("")}
+ return a.map(e=>{const s=D.src[e.s]||{};return `<div class="cp-e">${E(e.v)}<div class="cp-meta"><span class="cp-tag">${E(e.sc||"")}</span>${e.n?E(e.n)+" · ":""}Manba: ${s.u?`<a href="${E(s.u)}" target="_blank" rel="noopener noreferrer">${E(s.t)} ↗</a>`:E(s.t)} · sana: ${E(s.d||"—")}</div></div>`}).join("")}
+function gen(){const g=D.general;if(!g)return"";return `<div class="cp-card"><h3>${E(g.t)}</h3>${g.items.map(e=>{const s=D.src[e.s]||{};return `<div class="cp-e">${E(e.v)}<div class="cp-meta">${e.n?E(e.n)+" · ":""}Manba: ${s.u?`<a href="${E(s.u)}" target="_blank" rel="noopener noreferrer">${E(s.t)} ↗</a>`:E(s.t)} · sana: ${E(s.d||"—")}</div></div>`}).join("")}</div>`}
 function render(){load().then(()=>{
  const techs=D.techs.filter(x=>sel.includes(x.id)),cols=`grid-template-columns:repeat(${techs.length},minmax(0,1fr))`;
  v.innerHTML=`<div class="page-h"><div class="crumbs"><a href="#home">${E(tt("nav_home"))}</a> / <span>${E(tt("compare_h"))}</span></div><h1>${E(tt("compare_h"))}</h1><p>${E(tt("compare_p"))}</p></div>
@@ -39,6 +40,7 @@ function render(){load().then(()=>{
  <p class="note" style="font-size:13px;color:var(--muted)">Tanlangan: ${sel.length}/3 (kamida 2 ta). ${E(D.rule)} Yangilangan: ${E(D.updated)}.</p>
  ${sel.length<2?`<p>Taqqoslash uchun kamida 2 ta texnologiya tanlang.</p>`:`
  ${D.criteria.map((c,i)=>`<div class="cp-card"><h3>${i+1}. ${E(c.t)}</h3><div class="cp-cols" style="${cols}">${techs.map(x=>`<div class="cp-col"><b class="tn">${E(x.t)}</b>${cell(x.id,c.id)}</div>`).join("")}</div></div>`).join("")}
+ ${gen()}
  <div class="cp-card cp-usr"><h3>Shartli narx (siz kiritgan)</h3><p class="cp-meta">Bu qiymat rasmiy emas: faqat shu sahifada, taqqoslash uchun. Birlikni o‘zingiz yozing (masalan, so‘m/m²).</p><div class="cp-cols" style="${cols}">${techs.map(x=>`<div class="cp-col"><b class="tn">${E(x.t)}</b><input data-u="${E(x.id)}" placeholder="narx va birlik" value="${E(usr[x.id]||"")}" aria-label="Shartli narx: ${E(x.t)}"></div>`).join("")}</div></div>
  <div class="cp-act"><button type="button" class="btn sm" id="cpCsv">⬇ CSV</button><button type="button" class="btn sm" id="cpPrint">🖨 Chop etish / PDF</button></div>
  <p class="cp-meta">Ogohlantirish: bu qiyoslash yakuniy loyiha qarori emas; xorijiy ma’lumotlar O‘zbekiston sharoitida tekshirilishi kerak.</p>`}`;

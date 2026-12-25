@@ -1,43 +1,240 @@
 {
- "updated":"2026-12-25",
- "rule":"Faqat ochilgan manbalardagi ma’lumot. Bo‘sh joy — ma’lumot topilmagan. Xorijiy ma’lumot O‘zbekiston uchun emas, tajriba sifatida ko‘rsatiladi.",
- "criteria":[
-  {"id":"cost","t":"Boshlang‘ich qurilish qiymati"},
-  {"id":"life","t":"Xizmat muddati"},
-  {"id":"maint","t":"Ta’mirlash xarajatlari"},
-  {"id":"local","t":"Mahalliy materiallardan foydalanish imkoniyati"},
-  {"id":"heavy","t":"Og‘ir yuk oqimiga chidamlilik"},
-  {"id":"climate","t":"O‘zbekiston iqlimiga mosligi"},
-  {"id":"eco","t":"Ekologik ko‘rsatkichlar"}],
- "techs":[
-  {"id":"cement-concrete","t":"Sement-beton qoplama","reg":"cement-concrete"},
-  {"id":"sma","t":"ShMA / SMA (shag‘al-mastikali asfaltbeton)","reg":"sma"},
-  {"id":"polymer-asphalt","t":"Polimer-asfaltbeton","reg":"polymer-asphalt"},
-  {"id":"recycling","t":"Resaykling (sovuq/issiq joyida qayta ishlash)","reg":"recycling"},
-  {"id":"wma","t":"Iliq asfaltbeton (WMA)","reg":"wma"},
-  {"id":"eme2","t":"Yuqori modulli asfaltbeton (EME2)","reg":"eme2"}],
- "src":{
-  "fhwa-intl":{"t":"FHWA: Life-cycle cost analysis in pavement type selection (xalqaro sharh)","u":"https://international.fhwa.dot.gov/pubs/pl07027/llcp_07_02.cfm","d":"sahifa yangilangan 07.11.2014; hisobot taxminan 2007"},
-  "fhwa-sma22":{"t":"FHWA-HIF-22-042: Advances in the Design, Production and Construction of SMA","u":"https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif22042.pdf","d":"2022-yil iyul"},
-  "fhwa-tops":{"t":"FHWA TOPS: Asphalt (SMA bo‘limi)","u":"https://www.fhwa.dot.gov/pavement/tops/pubs/asphalt_tops_combined_508_4.pdf","d":"sana ko‘rsatilmagan (FHWA-HIF-21-004)"},
-  "fhwa-cr":{"t":"FHWA-HIF-17-042: Project selection guidelines for cold in-place and cold central plant recycling","u":"https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif17042.pdf","d":"2018-yil fevral"},
-  "fhwa-wma":{"t":"FHWA Every Day Counts: Warm Mix Asphalt","u":"https://www.fhwa.dot.gov/INNOVATION/everydaycounts/edc-1/wma.cfm","d":"sahifa yangilangan 14.11.2016"},
-  "austroads-eme":{"t":"Austroads AP-T323-17: High Modulus High Fatigue Resistance Asphalt (EME2)","u":"https://austroads.gov.au/publications/pavement/ap-t323-17","d":"11.07.2017"}},
- "cells":{
-  "cement-concrete":{
-   "life":[{"v":"Birinchi kapital ta’mirgacha 28 yil (asfalt uchun 19 yil)","sc":"Ontario (Kanada) hisob farazi","n":"Bu yo‘l idorasining hisob farazi, o‘lchangan natija emas.","s":"fhwa-intl"}]},
-  "sma":{
-   "cost":[{"v":"Polimer-modifikatsiyalangan zich asfaltbetondan har tonnada 9–45 % qimmat (2011–2015 narxlari)","sc":"AQSh","n":"Narx sanaga va hududga bog‘liq.","s":"fhwa-sma22"},{"v":"Polimer-modifikatsiyalangan zich asfaltbetondan har tonnada 6–31 AQSh dollari qimmat","sc":"AQSh","s":"fhwa-tops"}],
-   "life":[{"v":"Bir tadqiqotda bashorat qilingan muddat 7 ta egiluvchan qoplamadan 4 tasida SMA uchun uzoqroq; kuzatuv ma’lumotlari 10 yil va undan kam","sc":"AQSh","n":"Bashorat o‘lchangan ma’lumotdan uzun; xulosa ehtiyotkorlik bilan.","s":"fhwa-sma22"},{"v":"Dala sinovida oddiy zich aralashmalarga teng yoki yaxshiroq (farq 1–13 yil)","sc":"AQSh","s":"fhwa-tops"}],
-   "heavy":[{"v":"Georgiya yo‘l idorasi: izlanish (koleya) 30–40 % kam, charchoq muddati 3–5 marta uzoq (standart aralashmaga nisbatan)","sc":"AQSh (Georgiya)","s":"fhwa-sma22"}]},
-  "recycling":{
-   "cost":[{"v":"To‘g‘ri tanlangan loyihada oddiy asfalt ishlariga nisbatan 30–50 % tejash (sovuq joyida va sovuq markaziy zavod qayta ishlash)","sc":"AQSh","n":"Shartlar: to‘g‘ri yo‘l, vaqt, loyiha va qurilish sifati.","s":"fhwa-cr"}],
-   "life":[{"v":"Sirt ishlovi bilan 6–10 yil, asfalt qatlam bilan 7–15 yil (hayot sikli tahlillari)","sc":"AQSh","n":"Muddatni asosan sirt qatlami belgilaydi.","s":"fhwa-cr"}],
-   "eco":[{"v":"Energiya va qayta tiklanmaydigan resurslarni tejash afzalligi sifatida qayd etilgan; miqdoriy ko‘rsatkich berilmagan","sc":"AQSh","s":"fhwa-cr"}]},
-  "wma":{
-   "eco":[{"v":"Ishlab chiqarish harorati odatdagi issiq aralashmadan 30–120 °F (≈17–67 °C) past; ishlab chiqarishda yoqilg‘i sarfi odatda 20 % kamayadi","sc":"AQSh","s":"fhwa-wma"}]},
-  "eme2":{
-   "heavy":[{"v":"Yuqori bikrlik, izlanish va charchoqqa yaxshi qarshilik (sifat tavsifi; raqam berilmagan). Bog‘lovchi taxminan 6 %","sc":"Avstraliya (Austroads)","s":"austroads-eme"}],
-   "cost":[{"v":"Qalinlikni kamaytirish orqali qurilish va ta’mir xarajatlarini kamaytirish imkoniyati (miqdor berilmagan)","sc":"Avstraliya (Austroads)","s":"austroads-eme"}]}
+ "updated": "2026-12-25",
+ "rule": "Faqat ochilgan manbalardagi ma’lumot. Bo‘sh joy — ma’lumot topilmagan. Xorijiy ma’lumot O‘zbekiston uchun emas, tajriba sifatida ko‘rsatiladi.",
+ "criteria": [
+  {
+   "id": "cost",
+   "t": "Boshlang‘ich qurilish qiymati"
+  },
+  {
+   "id": "life",
+   "t": "Xizmat muddati"
+  },
+  {
+   "id": "maint",
+   "t": "Ta’mirlash xarajatlari"
+  },
+  {
+   "id": "local",
+   "t": "Mahalliy materiallardan foydalanish imkoniyati"
+  },
+  {
+   "id": "heavy",
+   "t": "Og‘ir yuk oqimiga chidamlilik"
+  },
+  {
+   "id": "climate",
+   "t": "O‘zbekiston iqlimiga mosligi"
+  },
+  {
+   "id": "eco",
+   "t": "Ekologik ko‘rsatkichlar"
+  }
+ ],
+ "techs": [
+  {
+   "id": "cement-concrete",
+   "t": "Sement-beton qoplama",
+   "reg": "cement-concrete"
+  },
+  {
+   "id": "sma",
+   "t": "ShMA / SMA (shag‘al-mastikali asfaltbeton)",
+   "reg": "sma"
+  },
+  {
+   "id": "polymer-asphalt",
+   "t": "Polimer-asfaltbeton",
+   "reg": "polymer-asphalt"
+  },
+  {
+   "id": "recycling",
+   "t": "Resaykling (sovuq/issiq joyida qayta ishlash)",
+   "reg": "recycling"
+  },
+  {
+   "id": "wma",
+   "t": "Iliq asfaltbeton (WMA)",
+   "reg": "wma"
+  },
+  {
+   "id": "eme2",
+   "t": "Yuqori modulli asfaltbeton (EME2)",
+   "reg": "eme2"
+  }
+ ],
+ "src": {
+  "fhwa-intl": {
+   "t": "FHWA: Life-cycle cost analysis in pavement type selection (xalqaro sharh)",
+   "u": "https://international.fhwa.dot.gov/pubs/pl07027/llcp_07_02.cfm",
+   "d": "sahifa yangilangan 07.11.2014; hisobot taxminan 2007"
+  },
+  "fhwa-sma22": {
+   "t": "FHWA-HIF-22-042: Advances in the Design, Production and Construction of SMA",
+   "u": "https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif22042.pdf",
+   "d": "2022-yil iyul"
+  },
+  "fhwa-tops": {
+   "t": "FHWA TOPS: Asphalt (SMA bo‘limi)",
+   "u": "https://www.fhwa.dot.gov/pavement/tops/pubs/asphalt_tops_combined_508_4.pdf",
+   "d": "sana ko‘rsatilmagan (FHWA-HIF-21-004)"
+  },
+  "fhwa-cr": {
+   "t": "FHWA-HIF-17-042: Project selection guidelines for cold in-place and cold central plant recycling",
+   "u": "https://www.fhwa.dot.gov/pavement/asphalt/pubs/hif17042.pdf",
+   "d": "2018-yil fevral"
+  },
+  "fhwa-wma": {
+   "t": "FHWA Every Day Counts: Warm Mix Asphalt",
+   "u": "https://www.fhwa.dot.gov/INNOVATION/everydaycounts/edc-1/wma.cfm",
+   "d": "sahifa yangilangan 14.11.2016"
+  },
+  "austroads-eme": {
+   "t": "Austroads AP-T323-17: High Modulus High Fatigue Resistance Asphalt (EME2)",
+   "u": "https://austroads.gov.au/publications/pavement/ap-t323-17",
+   "d": "11.07.2017"
+  },
+  "vmq901": {
+   "t": "VMQ 901-son, 30.12.2024 — Avtomobil yo‘llarini qurish, rekonstruksiya qilish, ta’mirlash va ulardan foydalanish ishlarini tashkil etish (3-ilova nizomi)",
+   "u": "https://lex.uz/docs/7309816",
+   "d": "30.12.2024; kuchga kirgan 10.01.2025"
+  },
+  "ikn171": {
+   "t": "IKN 171-22 — Avtomobil yo‘llarini joriy ta’mirlash ishlarini loyihalash hamda kafolatlangan xizmat qilish normalari (VIII bo‘lim, 9-jadval)",
+   "u": "",
+   "d": "2022; Avtomobil yo‘llari qo‘mitasi rasmiy nashri"
+  },
+  "ikn75": {
+   "t": "IKN 75-12 — Sement-beton va asfaltbeton qoplamali yo‘llarni qayta qurish va mukammal ta’mirlashda sement-beton qoplamalarni loyihalash va qurish bo‘yicha yo‘riqnoma (hisob misollari)",
+   "u": "",
+   "d": "2012"
+  },
+  "shnq20502": {
+   "t": "ShNQ 2.05.02-23 — Avtomobil yo‘llari. Loyihalash talablari (10–11-bandlar)",
+   "u": "https://lex.uz/acts/-7205692",
+   "d": "tasdiqlangan 23.08.2024; Adliyada 14.10.2024, № 304"
+  }
+ },
+ "cells": {
+  "cement-concrete": {
+   "life": [
+    {
+     "v": "Hisobiy xizmat muddati 25 yil (qoplama hisobi misollarida qabul qilingan)",
+     "sc": "O‘zbekiston (me’yoriy yo‘riqnoma)",
+     "n": "Bu loyihaviy hisob qiymati; haqiqiy muddat yo‘l toifasi, harakat jadalligi va ish sharoitiga bog‘liq.",
+     "s": "ikn75"
+    },
+    {
+     "v": "Birinchi kapital ta’mirgacha 28 yil (asfalt uchun 19 yil)",
+     "sc": "Ontario (Kanada) hisob farazi",
+     "n": "Bu yo‘l idorasining hisob farazi, o‘lchangan natija emas.",
+     "s": "fhwa-intl"
+    }
+   ]
+  },
+  "sma": {
+   "cost": [
+    {
+     "v": "Polimer-modifikatsiyalangan zich asfaltbetondan har tonnada 9–45 % qimmat (2011–2015 narxlari)",
+     "sc": "AQSh",
+     "n": "Narx sanaga va hududga bog‘liq.",
+     "s": "fhwa-sma22"
+    },
+    {
+     "v": "Polimer-modifikatsiyalangan zich asfaltbetondan har tonnada 6–31 AQSh dollari qimmat",
+     "sc": "AQSh",
+     "s": "fhwa-tops"
+    }
+   ],
+   "life": [
+    {
+     "v": "Bir tadqiqotda bashorat qilingan muddat 7 ta egiluvchan qoplamadan 4 tasida SMA uchun uzoqroq; kuzatuv ma’lumotlari 10 yil va undan kam",
+     "sc": "AQSh",
+     "n": "Bashorat o‘lchangan ma’lumotdan uzun; xulosa ehtiyotkorlik bilan.",
+     "s": "fhwa-sma22"
+    },
+    {
+     "v": "Dala sinovida oddiy zich aralashmalarga teng yoki yaxshiroq (farq 1–13 yil)",
+     "sc": "AQSh",
+     "s": "fhwa-tops"
+    }
+   ],
+   "heavy": [
+    {
+     "v": "Georgiya yo‘l idorasi: izlanish (koleya) 30–40 % kam, charchoq muddati 3–5 marta uzoq (standart aralashmaga nisbatan)",
+     "sc": "AQSh (Georgiya)",
+     "s": "fhwa-sma22"
+    }
+   ]
+  },
+  "recycling": {
+   "cost": [
+    {
+     "v": "To‘g‘ri tanlangan loyihada oddiy asfalt ishlariga nisbatan 30–50 % tejash (sovuq joyida va sovuq markaziy zavod qayta ishlash)",
+     "sc": "AQSh",
+     "n": "Shartlar: to‘g‘ri yo‘l, vaqt, loyiha va qurilish sifati.",
+     "s": "fhwa-cr"
+    }
+   ],
+   "life": [
+    {
+     "v": "Sirt ishlovi bilan 6–10 yil, asfalt qatlam bilan 7–15 yil (hayot sikli tahlillari)",
+     "sc": "AQSh",
+     "n": "Muddatni asosan sirt qatlami belgilaydi.",
+     "s": "fhwa-cr"
+    }
+   ],
+   "eco": [
+    {
+     "v": "Energiya va qayta tiklanmaydigan resurslarni tejash afzalligi sifatida qayd etilgan; miqdoriy ko‘rsatkich berilmagan",
+     "sc": "AQSh",
+     "s": "fhwa-cr"
+    }
+   ]
+  },
+  "wma": {
+   "eco": [
+    {
+     "v": "Ishlab chiqarish harorati odatdagi issiq aralashmadan 30–120 °F (≈17–67 °C) past; ishlab chiqarishda yoqilg‘i sarfi odatda 20 % kamayadi",
+     "sc": "AQSh",
+     "s": "fhwa-wma"
+    }
+   ]
+  },
+  "eme2": {
+   "heavy": [
+    {
+     "v": "Yuqori bikrlik, izlanish va charchoqqa yaxshi qarshilik (sifat tavsifi; raqam berilmagan). Bog‘lovchi taxminan 6 %",
+     "sc": "Avstraliya (Austroads)",
+     "s": "austroads-eme"
+    }
+   ],
+   "cost": [
+    {
+     "v": "Qalinlikni kamaytirish orqali qurilish va ta’mir xarajatlarini kamaytirish imkoniyati (miqdor berilmagan)",
+     "sc": "Avstraliya (Austroads)",
+     "s": "austroads-eme"
+    }
+   ]
+  }
+ },
+ "general": {
+  "t": "O‘zbekiston me’yorlari (texnologiyaga bog‘lanmagan umumiy ma’lumot)",
+  "items": [
+   {
+    "v": "Kafolat muddati: yangi qurilish va rekonstruksiyada asosiy konstruktiv elementlar (qoplama, asos, yo‘l poyi va b.) uchun 3 yil; ta’mirlangan yo‘llarda qoplama uchun 1 yil. Shartnoma narxining 5 % i foydalanishga topshirilgandan 12 oy keyin qaytariladi.",
+    "n": "Kafolat muddati qoplamaning haqiqiy xizmat muddatini belgilamaydi (IKN 171-22 da shunday izohlangan).",
+    "s": "vmq901"
+   },
+   {
+    "v": "Joriy ta’mirlashlararo o‘rtacha muddat (qattiq bo‘lmagan qoplamalar): I–III toifa kapital qoplama — chuqurchalarni ta’mirlash 1 yil, qoplamaning yangi qatlami 5 yil; III toifa yengillashtirilgan — 1 va 4 yil; IV toifa yengillashtirilgan — 1 va 3 yil; V toifa o‘tish qoplamasi — 1 va 2 yil.",
+    "n": "Iqlim sharoitini hisobga olgan o‘rtacha me’yor; bu texnologiya bo‘yicha emas, qoplama turi va toifasi bo‘yicha.",
+    "s": "ikn171"
+   },
+   {
+    "v": "Loyihalash istiqbol davri 20 yil; qoplama konstruksiyasi uchun istiqbol davri ta’mirlashlararo muddatlarni hisobga olib belgilanadi.",
+    "s": "shnq20502"
+   }
+  ]
  }
 }
