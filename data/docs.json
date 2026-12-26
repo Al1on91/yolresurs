@@ -81248,5 +81248,119 @@
   "fileSize": 0,
   "createdAt": 1798192393389,
   "updatedAt": 1798192393389
+ },
+ {
+  "id": "a20261226-01",
+  "ident": "YR-20261226-01",
+  "title": "Coping with Extreme Weather Events (PIARC report 2026R14)",
+  "authors": [
+   "PIARC Technical Committee 1.5"
+  ],
+  "org": "PIARC (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ekstremal ob-havo",
+   "yo‘l chidamliligi",
+   "favqulodda holatlar",
+   "TK 1.5",
+   "extreme weather",
+   "disaster management",
+   "road resilience"
+  ],
+  "abs": "PIARC Technical Committee 1.5 (Disaster Management) report based on a survey of 67 responses from 29 countries, with 20 case studies. Floods, heavy rain, wildfires and droughts are the most frequent and damaging hazards for roads; about three-quarters of respondents have emergency procedures, but advanced forecasting, data sharing between agencies and funding remain gaps, especially in low- and middle-income countries.",
+  "link": "https://www.piarc.org/fr/fiche-publication/49543-fr-Faire%20face%20aux%20%C3%A9v%C3%A9nements%20m%C3%A9t%C3%A9orologiques%20extr%C3%AAmes",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ekstremal ob-havo hodisalariga qarshi kurashish (PIARC, 2026R14)",
+    "ab": "PIARCning 1.5-texnik qo‘mitasi (Ofatlarni boshqarish) hisoboti 29 mamlakatdan kelgan 67 ta so‘rovnoma javobi va 20 ta amaliy misolga asoslangan. Toshqin, kuchli yomg‘ir, yong‘in va qurg‘oqchilik yo‘llar uchun eng tez-tez uchraydigan va eng zararli xavflar; respondentlarning taxminan to‘rtdan uch qismida favqulodda tartib-qoidalar bor, ammo ilg‘or prognozlash, idoralararo ma’lumot almashish va moliyalashtirishda bo‘shliqlar saqlanib qolmoqda. O‘zbekiston uchun muhimligi: sel, yog‘ingarchilik va issiqlik ta’sirida yo‘llarni himoya qilish va favqulodda choralarni rejalashtirishda xalqaro tajriba beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798279048707,
+  "updatedAt": 1798279048707
+ },
+ {
+  "id": "a20261226-02",
+  "ident": "YR-20261226-02",
+  "title": "Navigating Neurodiversity: Clearing the way to an inclusive and digital road network",
+  "authors": [
+   "National Highways (Digital Lab / Insights Lab)"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "inklyuziv yo‘llar",
+   "raqamli yo‘l tarmog‘i",
+   "haydovchilar",
+   "kirish imkoniyati",
+   "neurodiversity",
+   "accessibility",
+   "Digital Lab"
+  ],
+  "abs": "National Highways Insights Lab stimulus report arguing that disabled and neurodivergent people face a transport accessibility gap on the Strategic Road Network. It cites disabled people making 38% fewer trips than non-disabled people, identifies five key moments (journey planning, in-vehicle information, digital signage, roadworks and diversions, breakdowns) and recommends actions such as using visuals rather than words.",
+  "link": "https://s3.eu-west-2.amazonaws.com/assets.nationalhighways.co.uk/Digital+lab/NavigatingNeurodiversity.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Neyrofarqlilikni hisobga olish: inklyuziv va raqamli yo‘l tarmog‘iga yo‘l ochish",
+    "ab": "National Highways Insights Lab hisoboti (2024-yil dekabr deb e’lon qilingan) nogironligi bo‘lgan va neyrofarqli odamlar strategik yo‘l tarmog‘ida transportdan foydalanishda to‘siqlarga duch kelishini ko‘rsatadi: nogironlar nogironligi yo‘q odamlarga qaraganda 38% kam sayohat qiladi. Hisobot besh muhim lahzani (sayohatni rejalashtirish, avtomobildagi axborot, raqamli belgilar, yo‘l ishlari va aylanma yo‘llar, avtomobil buzilishi) ajratadi va so‘z o‘rniga tasvirdan foydalanish kabi tavsiyalar beradi. O‘zbekiston uchun muhimligi: yo‘l belgilari va axborot tizimlarini turli haydovchilar uchun tushunarli qilib loyihalashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798279048708,
+  "updatedAt": 1798279048708
+ },
+ {
+  "id": "a20261226-03",
+  "ident": "YR-20261226-03",
+  "title": "Steering Inclusion: Creating safer, more inclusive and accessible journeys for neurodivergent commercial drivers",
+  "authors": [
+   "National Highways (Digital Lab)"
+  ],
+  "org": "National Highways (Buyuk Britaniya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tijorat haydovchilari",
+   "inklyuziv yo‘llar",
+   "xavfsizlik",
+   "real vaqt ma’lumotlari",
+   "neurodivergent drivers",
+   "road safety",
+   "Digital Lab"
+  ],
+  "abs": "National Highways Digital Lab report from an event with 15 organisations representing 155,000 drivers, arguing that the Strategic Road Network is not yet inclusive for neurodivergent commercial drivers. It sets out three focus areas (disruptive events, driver technology, employer support) and next steps such as sharing real-time closure and diversion data with satnav and in-vehicle providers.",
+  "link": "https://s3.eu-west-2.amazonaws.com/assets.nationalhighways.co.uk/Digital+lab/Digital+Lab_Steering+Inclusion.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Inklyuzivlikni ta’minlash: neyrofarqli tijorat haydovchilari uchun xavfsizroq va qulayroq safarlar",
+    "ab": "National Highways Digital Lab hisoboti (2025-yil sentabr deb e’lon qilingan) 155 000 haydovchini vakil qiluvchi 15 tashkilot ishtirokidagi tadbir natijalariga asoslanadi va strategik yo‘l tarmog‘i neyrofarqli tijorat haydovchilari uchun hali yetarlicha inklyuziv emasligini ko‘rsatadi. Uch yo‘nalish (to‘siqli vaziyatlar, haydovchi texnologiyalari, ish beruvchi yordami) va keyingi qadamlar, jumladan yo‘l yopilishi va aylanma yo‘llar haqidagi real vaqt ma’lumotlarini navigatsiya provayderlari bilan ulashish taklif etiladi. O‘zbekiston uchun muhimligi: yuk va yo‘lovchi tashuvchi haydovchilar xavfsizligini oshiruvchi raqamli axborot xizmatlarini rejalashtirishda ibrat bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798279048709,
+  "updatedAt": 1798279048709
  }
 ]
