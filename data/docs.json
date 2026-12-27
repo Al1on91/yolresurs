@@ -81837,5 +81837,82 @@
   "fileSize": 0,
   "createdAt": 1798345282516,
   "updatedAt": 1798345282516
+ },
+ {
+  "id": "a20261227-14",
+  "ident": "YR-20261227-14",
+  "title": "Bewertung der Tragfähigkeit von bestehenden Betonbrücken - Zusammenhang zwischen Traglastindex und Ausnutzungsgrad",
+  "authors": [
+   "BASt"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 24,
+  "kw": [
+   "ko‘priklar",
+   "yuk ko‘tarish qobiliyati",
+   "beton ko‘priklar",
+   "mavjud ko‘priklarni baholash",
+   "Tragfähigkeit",
+   "Traglastindex",
+   "load capacity index"
+  ],
+  "abs": "BASt report B 221 relates the load capacity index (Traglastindex) of existing concrete bridges to the results of level-2 recalculations, using data from the SIB-Bauwerke bridge database. The analysis finds that utilization rates generally rise with the index, supporting its use for prioritising structures with capacity deficits.",
+  "link": "https://www.bast.de/DE/Publikationen/BerichteBASt/Berichte/unterreihe-b/2026-2025/b-221.html?nn=472054",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mavjud beton ko‘priklarning yuk ko‘tarish qobiliyatini baholash: yuk ko‘tarish indeksi va foydalanish darajasi o‘rtasidagi bog‘liqlik",
+    "ab": "Germaniya BASt hisoboti (B 221, 2026) ko‘priklar ma’lumotlar bazasi SIB-Bauwerke asosida beton ko‘priklarning yuk ko‘tarish indeksini ikkinchi darajali qayta hisob natijalari bilan solishtiradi. Tahlilga ko‘ra, indeks oshgan sari konstruksiyadan foydalanish darajasi ham odatda ortadi, shuning uchun indeksdan yuk ko‘tarish qobiliyati yetishmaydigan ko‘priklarni ustuvor tartibda aniqlashda foydalanish mumkin. O‘zbekiston ko‘priklar parkini inventarizatsiya qilish va ta’mirlash navbatini belgilashda shunga o‘xshash tezkor skrining usuli foydali bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798366743315,
+  "updatedAt": 1798366743315
+ },
+ {
+  "id": "a20261227-15",
+  "ident": "YR-20261227-15",
+  "title": "IFC 4.4 Integration for ISO Submission approval voting",
+  "authors": [
+   "buildingSMART International"
+  ],
+  "org": "buildingSMART (xalqaro)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "IFC 4.4",
+   "BIM",
+   "infratuzilma",
+   "ISO standartlashtirish",
+   "buildingSMART",
+   "openBIM",
+   "IFC Road",
+   "IFC Bridge"
+  ],
+  "abs": "Announcement that the IFC 4.4 Integration for ISO Submission project plan was sent to the buildingSMART Standards Committee for an approval vote, with voting closing on 21 August 2026. The page links the project plan describing how IFC 4.4 will be prepared for ISO submission.",
+  "link": "https://www.buildingsmart.org/ifc-4-4-integration-for-iso-submission-approval-voting/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "IFC 4.4 ni ISO ga topshirish uchun integratsiya loyihasi: tasdiqlash ovozi",
+    "ab": "buildingSMART e’lonida IFC 4.4 ni ISO ga topshirishga tayyorlash loyihasi rejasi Standartlar qo‘mitasining tasdiqlash ovoziga qo‘yilgani va ovoz berish 2026-yil 21-avgustda yakunlanishi aytilgan. Sahifada loyiha rejasi havolasi keltirilgan. Bu ma’lumot yo‘l va ko‘priklar uchun IFC ma’lumot almashish standartining xalqaro standartga aylanish jarayonini ko‘rsatadi va O‘zbekistonda infratuzilma BIM talablarini ishlab chiqishda e’tiborga olinishi kerak."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798366743316,
+  "updatedAt": 1798366743316
  }
 ]
