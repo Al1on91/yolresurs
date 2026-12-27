@@ -81362,5 +81362,480 @@
   "fileSize": 0,
   "createdAt": 1798279048709,
   "updatedAt": 1798279048709
+ },
+ {
+  "id": "a20261227-01",
+  "ident": "YR-20261227-01",
+  "title": "Yo‘l sifati — ilmiy yondashuv va zamonaviy texnologiyalar samarasi",
+  "authors": [
+   "Muhayyo Toshqorayeva (UzA)"
+  ],
+  "org": "UzA (O‘zbekiston)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l sifati",
+   "laboratoriya",
+   "asfaltbeton",
+   "og‘ir yuk nazorati",
+   "WIM",
+   "качество дорог"
+  ],
+  "abs": "UzA maqolasi Avtomobil yo‘llari qo‘mitasining Toshkentdagi ilmiy-amaliy markazi haqida: 2,7 ga maydon, 42,3 mlrd so‘mlik majmua, asfaltbeton, sement-beton, bitum va to‘ldiruvchilarni sinovchi laboratoriya, 15 olim va 5 tadqiqotchi. Qamchiq dovonidagi A373 yo‘lining 100 km qismi vaziyat markazidan kuzatiladi; harakatdagi tortish (WIM) va sun’iy intellekt yordamida 30 mingdan ortiq ortiqcha yuk qoidabuzarligi qayd etilgan.",
+  "link": "https://uza.uz/oz/posts/yol-sifati-ilmiy-yondashuv-va-zamonaviy-texnologiyalar-samarasi_962448",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282504,
+  "updatedAt": 1798345282504
+ },
+ {
+  "id": "a20261227-02",
+  "ident": "YR-20261227-02",
+  "title": "Avtomobil yo‘llarini obodonlashtirish va jihozlash: o‘quv-uslubiy majmua (60730800 – Yo‘l muhandisligi)",
+  "authors": [
+   "U.A. Eshquvvatov"
+  ],
+  "org": "Termiz davlat muhandislik va agrotexnologiyalar universiteti (O‘zbekiston)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l obodonlashtirish",
+   "yo‘l jihozlari",
+   "servis majmualari",
+   "yo‘l bo‘yi ko‘kalamzorlashtirish",
+   "обустройство дорог",
+   "road furniture"
+  ],
+  "abs": "Yo‘l muhandisligi yo‘nalishi talabalari uchun o‘quv-uslubiy majmua (Termiz, 2025; universitet kengashi 2025-yil 28-avgustda tasdiqlagan): yo‘l arxitekturasi, dam olish joylari, yoqilg‘i quyish shoxobchalari, motel va to‘xtash joylari, yo‘l bo‘yi ko‘kalamzorlashtirish va harakat xavfsizligi jihozlari. Yo‘l toifasiga qarab arxitektura zonalari uzunligi tavsiyalari (I toifa 10–16 km, II–III 8–10 km, IV–V 6–8 km) keltirilgan.",
+  "link": "https://api.ziyonet.uz/api/uzc/library/download?book_id=142773",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282505,
+  "updatedAt": 1798345282505
+ },
+ {
+  "id": "a20261227-03",
+  "ident": "YR-20261227-03",
+  "title": "O‘zbekiston Respublikasi ichki xo‘jalik yo‘llari elektron bazasi",
+  "authors": [
+   "Avtomobil yo‘llari qo‘mitasi"
+  ],
+  "org": "Avtomobil yo‘llari qo‘mitasi (O‘zbekiston)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ichki xo‘jalik yo‘llari",
+   "qishloq yo‘llari",
+   "ochiq ma’lumotlar",
+   "hududlar",
+   "внутрихозяйственные дороги",
+   "rural roads"
+  ],
+  "abs": "Avtomobil yo‘llari qo‘mitasining rasmiy sahifasida ichki xo‘jalik yo‘llari hamda shahar, tuman markazlari va aholi punktlari ko‘chalarining holati bo‘yicha elektron baza joylashtirilgan. Qoraqalpog‘iston, 12 viloyat va Toshkent shahri bo‘yicha alohida PDF fayllar berilgan; sahifa oxirgi marta 2025-yil 19-martda yangilangan.",
+  "link": "https://gov.uz/oz/uzavtoyul/pages/ichki-xo-jalik-yo-llari",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282506,
+  "updatedAt": 1798345282506
+ },
+ {
+  "id": "a20261227-04",
+  "ident": "YR-20261227-04",
+  "title": "Effect of thermally activated sparingly soluble additives on rheological and strength properties of cements for vibration-resistant transport structures",
+  "authors": [
+   "Nargiza Lutfullaeva",
+   "Kamola Mukhitdinova",
+   "Jaloliddin Bakhtiyorov",
+   "Bekmurodjon Rakhimjonov",
+   "Shakhida Shamuratova",
+   "Yelena Kodirova"
+  ],
+  "org": "Toshkent davlat texnika universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sement",
+   "faollashtirilgan qo‘shimcha",
+   "fosfogips",
+   "ohaktosh",
+   "ko‘prik plitasi",
+   "цемент",
+   "cement additives"
+  ],
+  "abs": "Vibroengineering Procedia (vol. 60, 2025) maqolasida Quvasoy va Bekobod Portlandsementlariga 200–400 °C da termik faollashtirilgan 1–5 % fosfogips, ohaktosh va kul qo‘shimchalari sinalgan. 200 °C da faollashtirilgan 5 % ohaktosh bilan 28 kunlik siqilishdagi mustahkamlik 53,4 MPa ga yetgan, suv-sement nisbati 0,40 dan 0,37 gacha kamaygan; mualliflar ko‘prik plitalari va yo‘l qoplamalari uchun tebranishga chidamli sementlarni maqsad qilgan.",
+  "link": "https://www.extrica.com/article/25331",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282507,
+  "updatedAt": 1798345282507
+ },
+ {
+  "id": "a20261227-05",
+  "ident": "YR-20261227-05",
+  "title": "Qoraqalpog‘iston Respublikasi avtomobil yo‘l bo‘ylarini ko‘kalamzorlashtirishda asosiy daraxt va buta turlarini tanlash",
+  "authors": [
+   "Nargiza Bekturganovna Kamalova",
+   "Jaqsibay Sarsenbaevich Baltaniyazov"
+  ],
+  "org": "Zenodo (O‘zbekiston)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l bo‘yi ko‘kalamzorlashtirish",
+   "daraxt turlari",
+   "Qoraqalpog‘iston",
+   "sho‘rlangan tuproq",
+   "озеленение дорог",
+   "roadside greening"
+  ],
+  "abs": "Maqola Qoraqalpog‘iston sharoitida avtomobil yo‘llari bo‘ylarini ko‘kalamzorlashtirish uchun asosiy daraxt va buta turlarini tanlashga bag‘ishlangan (Zenodo, 2025-yil 5-noyabr). Orolbo‘yi iqlimi va sho‘rlangan tuproqlarda yo‘l bo‘yi himoya ixotalarini tashkil etish uchun foydali manba.",
+  "link": "https://zenodo.org/records/17537968",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282508,
+  "updatedAt": 1798345282508
+ },
+ {
+  "id": "a20261227-06",
+  "ident": "YR-20261227-06",
+  "title": "Avtomobil yo‘llari bo‘ylab joylashgan servis binolariga arxitekturaviy ta’sir etuvchi omillar va talablar",
+  "authors": [
+   "Abduvosit To‘lanov"
+  ],
+  "org": "Toshkent arxitektura-qurilish universiteti (O‘zbekiston)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l servisi",
+   "servis binolari",
+   "yo‘l bo‘yi infratuzilmasi",
+   "arxitektura",
+   "придорожный сервис",
+   "roadside services"
+  ],
+  "abs": "Journal of Science-Innovative Research in Uzbekistan (2-jild, 11-son, 2024, 462–469-betlar) maqolasida avtomobil yo‘llari bo‘ylab joylashadigan servis binolarining arxitektura yechimlari, funksional tashkil etilishi va me’yoriy talablari tahlil qilingan. Yo‘l bo‘yi servis infratuzilmasini loyihalashda foydalanish mumkin.",
+  "link": "https://zenodo.org/records/14252771",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282509,
+  "updatedAt": 1798345282509
+ },
+ {
+  "id": "a20261227-07",
+  "ident": "YR-20261227-07",
+  "title": "A Comprehensive Review of the Key Deterioration Factors of Concrete Bridge Decks",
+  "authors": [
+   "Abdelazim Ibrahim",
+   "Sherif Abdelkhalek",
+   "Tarek Zayed",
+   "Abdul Hannan Qureshi",
+   "Eslam Mohammed Abdelkader"
+  ],
+  "org": "Gonkong politexnika universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik plitasi",
+   "beton yemirilishi",
+   "degradatsiya modellari",
+   "diagnostika",
+   "мостовое полотно",
+   "bridge deck deterioration"
+  ],
+  "abs": "Open-access review in Buildings 14(11):3425 (2024) combining scientometric and systematic analysis of 300+ publications (1985–2023) on reinforced concrete bridge deck deterioration models. Factors are grouped into seven clusters: chemical, material, design/construction, physical, operational, environmental and force majeure; NDE-based deterioration models are identified as a research gap.",
+  "link": "https://www.mdpi.com/2075-5309/14/11/3425",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Temir-beton ko‘prik plitalarining yemirilishiga ta’sir etuvchi asosiy omillar: keng qamrovli sharh",
+    "ab": "Maqola 1985–2023-yillardagi 300 dan ortiq ilmiy ishni tahlil qilib, temir-beton ko‘prik plitalari yemirilishiga ta’sir qiluvchi omillarni yetti guruhga ajratadi: kimyoviy, material xossalari, loyihalash va qurilish, fizik, ekspluatatsion, ekologik va favqulodda omillar. Mualliflar buzmaydigan nazorat (NDT) ma’lumotlariga asoslangan yemirilish modellari yetishmasligini ta’kidlaydi. O‘zbekistonda eskirgan ko‘priklar, sho‘rlangan tuproq va katta harorat farqlari sharoitida ko‘priklarni tekshirish va ta’mirlashni rejalashtirishda bu tasnif amaliy foyda beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282510,
+  "updatedAt": 1798345282510
+ },
+ {
+  "id": "a20261227-08",
+  "ident": "YR-20261227-08",
+  "title": "Добавки в асфальтобетон. Обзор литературы",
+  "authors": [
+   "А.А. Игнатьев"
+  ],
+  "org": "ROSDORNII / YaGTU (Rossiya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton qo‘shimchalari",
+   "o‘z-o‘zini tiklash",
+   "tola",
+   "elektr o‘tkazuvchan asfalt",
+   "добавки в асфальтобетон",
+   "asphalt additives"
+  ],
+  "abs": "Обзор отечественных и зарубежных работ по добавкам в асфальтобетон (Известия КГАСУ, 2023, № 1(63), с. 14–30). Выделены четыре направления: самовосстановление при микроволновой активации, электропроводящие «умные» смеси, комбинированные вяжущие (цемент с битумом) и армирование волокнами.",
+  "link": "https://izvestija.kgasu.ru/files/1_2023/14_30_Ignatyev.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbetonga qo‘shimchalar: adabiyotlar sharhi",
+    "ab": "ROSDORNII mutaxassisining sharhida asfaltbeton xizmat muddatini uzaytirish va yangi funksional xossalar berish uchun qo‘shimchalar bo‘yicha jahon tajribasi umumlashtirilgan. To‘rt yo‘nalish ajratilgan: mikroto‘lqin bilan faollashtiriladigan o‘z-o‘zini tiklovchi qo‘shimchalar, elektr o‘tkazuvchan «aqlli» aralashmalar, sement va bitumli kombinatsiyalangan bog‘lovchilar hamda tabiiy va sun’iy tolalar. O‘zbekistonda bitum sifati past bo‘lgan sharoitda qoplama chidamliligini oshirish yo‘llarini tanlashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282511,
+  "updatedAt": 1798345282511
+ },
+ {
+  "id": "a20261227-09",
+  "ident": "YR-20261227-09",
+  "title": "A new method to evaluate the abrasion resistance of asphalt-based concrete",
+  "authors": [
+   "Rustem F. Gayfutdinov",
+   "Gadel F. Baimukhametov",
+   "Eduard R. Khafizov"
+  ],
+  "org": "Glavtatdortrans / KGASU (Rossiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton yeyilishi",
+   "Prall test",
+   "shipli shinalar",
+   "regressiya modeli",
+   "истираемость асфальтобетона",
+   "abrasion resistance"
+  ],
+  "abs": "Construction of Unique Buildings and Structures No. 105 (2022), DOI 10.4123/CUBS.105.6. Based on 101 Marshall-compacted samples tested with the Prall and Nordic methods, the authors derive a regression equation (R² = 0.98) predicting asphalt abrasion from aggregate abrasion, binder type, grading and air voids.",
+  "link": "https://unistroy.spbstu.ru/userfiles/files/2022/7(105)/10506.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbetonning yeyilishga chidamliligini baholashning yangi usuli",
+    "ab": "Tadqiqotda Marshall usulida zichlangan 101 ta asfaltbeton namunasi Prall va Nordic sinovlaridan o‘tkazilgan. To‘ldiruvchining yeyiluvchanligi, bog‘lovchi turi, granulometriya va g‘ovaklik bo‘yicha yeyilishni bashorat qiluvchi regressiya tenglamasi (R² = 0,98) taklif etilgan. O‘zbekistonda tosh materiallarni tanlash va aralashma tarkibini loyihalashda qoplama yeyilishini oldindan baholash uchun qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282512,
+  "updatedAt": 1798345282512
+ },
+ {
+  "id": "a20261227-10",
+  "ident": "YR-20261227-10",
+  "title": "Повышение эксплуатационных показателей дорожных покрытий с асфальтовым гранулятом",
+  "authors": [
+   "Ш.В. Бузиков",
+   "М.В. Мотовилова"
+  ],
+  "org": "Vyatka davlat universiteti (Rossiya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "asfalt granulyati",
+   "RAP",
+   "qayta ishlash",
+   "issiq asfaltbeton",
+   "асфальтовый гранулят",
+   "reclaimed asphalt"
+  ],
+  "abs": "Статья в журнале «Строительные материалы и технологии» (2023, № 2(106), с. 101–111) о применении асфальтового гранулята в верхнем слое горячего асфальтобетона. Гранулят делится на три фракции (0,05–5, 5–30, 30–60 мм) и вводится в количестве 20–25 % объёма; рекомендуемое соотношение 30/45/25 %, прочность при 20 °C 4,35–4,75 МПа, примерно на 10 % выше обычного покрытия.",
+  "link": "https://construction.elpub.ru/jour/article/download/603/485",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt granulyati qo‘shilgan yo‘l qoplamalarining ekspluatatsion ko‘rsatkichlarini oshirish",
+    "ab": "Maqolada eski asfaltdan olingan granulyat (RAP) uch fraksiyaga ajratilib (0,05–5; 5–30; 30–60 mm), issiq asfaltbetonning ustki qatlamiga hajmning 20–25 % miqdorida qo‘shiladi. Tavsiya etilgan nisbat 30/45/25 %, 20 °C dagi mustahkamlik 4,35–4,75 MPa — oddiy qoplamadan taxminan 10 % yuqori. O‘zbekistonda frezalangan asfaltni qayta ishlatib bitum va shag‘al tejash uchun amaliy yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282513,
+  "updatedAt": 1798345282513
+ },
+ {
+  "id": "a20261227-11",
+  "ident": "YR-20261227-11",
+  "title": "Automated Pavement Cracks Detection and Classification Using Deep Learning",
+  "authors": [
+   "Selvia Nafaa",
+   "Hafsa Essam",
+   "Karim Ashour",
+   "Doaa Emad",
+   "Rana Mohamed",
+   "Mohammed Elhenawy",
+   "Huthaifa I. Ashqar",
+   "Abdallah A. Hassan",
+   "Taqwa I. Alhadidi"
+  ],
+  "org": "arXiv (xalqaro)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yoriqlarni aniqlash",
+   "chuqur o‘rganish",
+   "YOLOv8",
+   "qoplama monitoringi",
+   "обнаружение трещин",
+   "crack detection"
+  ],
+  "abs": "arXiv preprint 2406.07674 (June 2024) applying YOLOv5 and YOLOv8 to detect and classify pavement cracks under varied illumination and image sizes, reaching precision up to 67.3%. The authors argue automated detection reduces the cost and time of manual inspection and highway asset maintenance.",
+  "link": "https://arxiv.org/abs/2406.07674",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chuqur o‘rganish yordamida yo‘l qoplamasidagi yoriqlarni avtomatik aniqlash va tasniflash",
+    "ab": "Ishda YOLOv5 va YOLOv8 neyron tarmoqlari yordamida turli yoritilganlik va tasvir o‘lchamlarida qoplama yoriqlari aniqlanib, tasniflangan; aniqlik 67,3 % gacha yetgan. Usul qo‘lda ko‘rikdan o‘tkazish xarajati va vaqtini qisqartiradi. O‘zbekistonda yo‘l holatini smartfon yoki avtomobil kamerasi orqali arzon monitoring qilish tizimlarini yaratishda asos bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282514,
+  "updatedAt": 1798345282514
+ },
+ {
+  "id": "a20261227-12",
+  "ident": "YR-20261227-12",
+  "title": "Asphalt Binder Modification for High Performance Asphalt Concrete Pavements (PhD dissertation)",
+  "authors": [
+   "Kosparmakova Samal Akhmetaliyevna"
+  ],
+  "org": "L.N. Gumilyov nomidagi Yevroosiyo milliy universiteti (Qozog‘iston)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "polimer-bitum",
+   "SBS",
+   "Superpave",
+   "PG sinfi",
+   "модифицированный битум",
+   "PhD thesis"
+  ],
+  "abs": "PhD dissertation (programme 8D07361 Production of building materials, products and structures), L.N. Gumilyov Eurasian National University, Astana; defence announced for 6 June 2024. Compares SBS, Butonal NS198 and Titan 3686 in 70/100 and 100/130 bitumens using Superpave: base binders PG 64-22 and PG 58-22, SBS and Butonal blends PG 70-22, Titan blend PG 76-22. The English abstract and the full text (.docx) are linked on the announcement page.",
+  "link": "https://enu.kz/en/events/666",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori sifatli asfaltbeton qoplamalar uchun bitumli bog‘lovchini modifikatsiyalash (PhD dissertatsiya)",
+    "ab": "Qozog‘istonlik tadqiqotchi SBS, Butonal NS198 va Titan 3686 polimerlarini 70/100 va 100/130 markali bitumlarda Superpave usuli bilan solishtirgan: asosiy bitumlar PG 64-22 va PG 58-22, SBS va Butonal bilan PG 70-22, Titan bilan PG 76-22 sinfiga yetgan; 3,5 % Butonal davlat me’yori talablariga javob bermagan. Superpave bilan taqqoslash qoplama qalinligini 16,7 % kamaytirish imkonini ko‘rsatgan. Iqlimi o‘xshash O‘zbekistonda issiqda izlanishga chidamli polimer-bitumlarni tanlash va PG tizimini joriy etishda bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282515,
+  "updatedAt": 1798345282515
+ },
+ {
+  "id": "a20261227-13",
+  "ident": "YR-20261227-13",
+  "title": "The Research of the Physical and Mechanical Properties of Modified Concrete for Road Construction (PhD dissertation abstract)",
+  "authors": [
+   "Aisanova Madina Akpanovna"
+  ],
+  "org": "Abilqas Saginov nomidagi Qarag‘anda texnika universiteti (Qozog‘iston)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "yo‘l betoni",
+   "metakaolin",
+   "vollastonit",
+   "sovuqqa chidamlilik",
+   "дорожный бетон",
+   "PhD thesis"
+  ],
+  "abs": "PhD dissertation abstract (programme 8D07302), Abylkas Saginov Karaganda Technical University, published 2025. A complex additive of metakaolin, superplasticiser and wollastonite raises road concrete compressive strength by 50% and flexural tensile strength by over 28% versus control, with water absorption 2.6%, water resistance W12 and frost resistance at least F400; pilot production at ElitTechGroup LLC, Kazakh patent No. 36733 (2024).",
+  "link": "https://www.kstu.kz/wp-content/uploads/2025/10/ANNOTATSIYA-angl.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l qurilishi uchun modifikatsiyalangan betonning fizik-mexanik xossalarini tadqiq etish (PhD dissertatsiya annotatsiyasi)",
+    "ab": "Dissertatsiyada metakaolin, superplastifikator va vollastonitdan iborat kompleks qo‘shimcha ishlab chiqilgan: yo‘l betonining siqilishdagi mustahkamligi 50 % ga, egilishdagi cho‘zilish mustahkamligi 28 % dan ortiq oshgan, suv shimuvchanlik 2,6 %, suv o‘tkazmaslik W12, sovuqqa chidamlilik F400 dan kam emas. Natijalar Qozog‘iston patenti bilan himoyalangan va ishlab chiqarishda sinalgan. O‘zbekistonda sement-beton yo‘llar qurilishi kengayayotgan bir paytda mahalliy mineral qo‘shimchalar bilan bardoshli yo‘l betoni olishda namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798345282516,
+  "updatedAt": 1798345282516
  }
 ]
