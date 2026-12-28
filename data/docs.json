@@ -81914,5 +81914,358 @@
   "fileSize": 0,
   "createdAt": 1798366743316,
   "updatedAt": 1798366743316
+ },
+ {
+  "id": "a20261228-01",
+  "ident": "YR-20261228-01",
+  "title": "ShNQ 2.01.20-24 «Seysmik hududlarda transport inshootlari qurilishi» shaharsozlik normalari va qoidalarini tasdiqlash to‘g‘risida (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 01/2-32-son buyrug‘i, 15.07.2024)",
+  "authors": [
+   "Qurilish va uy-joy kommunal xo‘jaligi vazirligi"
+  ],
+  "org": "Qurilish vazirligi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "seysmik hudud",
+   "transport inshootlari",
+   "ko‘prik",
+   "tunnel",
+   "yo‘l poyi",
+   "сейсмостойкость",
+   "seismic design"
+  ],
+  "abs": "Vazirlikning 15.07.2024 yildagi 01/2-32-son buyrug‘i (Adliya vazirligida 19.08.2024, 274-son bilan ro‘yxatga olingan, 26.08.2024 dan kuchga kirgan) bilan seysmik hududlarda avtomobil va temir yo‘llari, yo‘l poyi, ko‘priklar, ko‘tarma ostidagi quvurlar, tirgak devorlar hamda transport va metro tunnellarini joylashtirish va loyihalash talablari belgilangan. U ShNQ 2.01.20-16 va uning 1-sonli o‘zgartirishini almashtiradi; seysmikligi 9 balldan yuqori maydonlar va 200 km/soatdan tez temir yo‘llar qamrovdan tashqarida.",
+  "link": "https://lex.uz/docs/7082708",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344029,
+  "updatedAt": 1798431344029
+ },
+ {
+  "id": "a20261228-02",
+  "ident": "YR-20261228-02",
+  "title": "QR 06.04-23 «Ko‘priklar va quvurlar» qurilish reglamentini tasdiqlash to‘g‘risida (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 228-son buyrug‘i, 20.09.2024)",
+  "authors": [
+   "Qurilish va uy-joy kommunal xo‘jaligi vazirligi"
+  ],
+  "org": "Qurilish vazirligi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘priklar",
+   "quvurlar",
+   "qurilish reglamenti",
+   "estakada",
+   "yo‘l o‘tkazgich",
+   "мосты и трубы",
+   "bridges and culverts"
+  ],
+  "abs": "Qurilish reglamenti doimiy ko‘prik inshootlari (ko‘priklar, estakadalar, yo‘l o‘tkazgichlar, viaduklar, akveduklar, piyodalar ko‘priklari) va ko‘tarma ostidagi quvurlarni yangi qurish, rekonstruksiya va kapital ta’mirlashda ishlarni bajarish talablarini belgilaydi. Buyruq bilan 2015 yildagi ShNQ 3.06.04-14 «Ko‘priklar va quvurlar» o‘z kuchini yo‘qotgan deb topilgan; hujjat FVV, Transport va Sog‘liqni saqlash vazirliklari bilan kelishilgan.",
+  "link": "https://main.tmsiti.uz/media/FILES/shnk/QR_06.04.pdf",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344030,
+  "updatedAt": 1798431344030
+ },
+ {
+  "id": "a20261228-03",
+  "ident": "YR-20261228-03",
+  "title": "QR 06.02-23 «Tramvay yo‘llari» qurilish reglamentini tasdiqlash to‘g‘risida (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 358-son buyrug‘i, 02.11.2023)",
+  "authors": [
+   "Qurilish va uy-joy kommunal xo‘jaligi vazirligi"
+  ],
+  "org": "Qurilish vazirligi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2023,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tramvay yo‘llari",
+   "shahar ko‘chalari",
+   "ballast",
+   "beton plitalar",
+   "трамвайные пути",
+   "tram tracks"
+  ],
+  "abs": "Reglament 1524/1521, 1435 va 1000 mm kenglikdagi oddiy va tezkor tramvay yo‘llarini qurish va qabul qilish qoidalarini belgilaydi: yer poyi, suv qochirish, ballast prizmasi, beton plitalar, rels yotqizish va ko‘cha qatnov qismidagi qoplamalar. U QMQ 3.06.02-97 «Tramvay yo‘llari»ni almashtiradi.",
+  "link": "https://mc.uz/uploads/mcuz_951688386296.pdf",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344031,
+  "updatedAt": 1798431344031
+ },
+ {
+  "id": "a20261228-04",
+  "ident": "YR-20261228-04",
+  "title": "Qurilish sohasidagi normativ hujjatlarni xalqaro standartlar bilan uyg‘unlashtirish chora-tadbirlari to‘g‘risida (Vazirlar Mahkamasining 231-son qarori, 23.04.2024)",
+  "authors": [
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+  ],
+  "org": "Vazirlar Mahkamasi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2024,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "xalqaro standartlar",
+   "Yevrokodlar",
+   "ShNQ",
+   "QMQ",
+   "shaharsozlik normalari",
+   "гармонизация норм",
+   "Eurocodes"
+  ],
+  "abs": "Qaror (24.04.2024 dan kuchga kirgan, 07.10.2025 tahririda) qurilish normalarini xalqaro standartlar, jumladan Yevrokodlar bilan uyg‘unlashtirish bo‘yicha «yo‘l xaritasi»ni tasdiqlaydi. 2-ilovada 2024–2026 yillarda ishlab chiqiladigan yoki qayta ko‘riladigan ShNQ/QMQ ro‘yxati berilgan, jumladan seysmik hududlardagi transport inshootlari (ShNQ 2.01.20), shahar ko‘chalari va ko‘priklar normalari.",
+  "link": "https://lex.uz/docs/-6896291",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344032,
+  "updatedAt": 1798431344032
+ },
+ {
+  "id": "a20261228-05",
+  "ident": "YR-20261228-05",
+  "title": "QR 01.02-26 «Qurilishda ekologik faoliyat talablari» qurilish reglamentini tasdiqlash to‘g‘risida (Qurilish va uy-joy kommunal xo‘jaligi vazirining 45-son buyrug‘i, 25.03.2026)",
+  "authors": [
+   "Qurilish va uy-joy kommunal xo‘jaligi vazirligi"
+  ],
+  "org": "Qurilish vazirligi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ekologik talablar",
+   "qurilish maydonchasi",
+   "chang",
+   "monitoring",
+   "qurilish chiqindilari",
+   "экология строительства",
+   "construction environment"
+  ],
+  "abs": "Reglament yangi qurilish, rekonstruksiya, kapital ta’mirlash va buzish ishlarida atrof-muhitga ta’sirni kamaytirish talablarini belgilaydi: fon monitoringisiz ish boshlamaslik, turar joydan 300 m ichida monitoring stansiyalari, me’yordan oshishga 30 daqiqada javob, inert chiqindilarning kamida 30 % ini qayta ishlash. Transport kirish-chiqish yo‘llarida g‘ildirak yuvish va tezlikni cheklash orqali changni bostirish talab etiladi; buyruq PQ-343 (18.11.2025) asosida qabul qilingan va rasmiy e’lon qilingan kundan kuchga kiradi.",
+  "link": "https://main.tmsiti.uz/media/FILES/shnk/QR_01.02-26.pdf",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344033,
+  "updatedAt": 1798431344033
+ },
+ {
+  "id": "a20261228-06",
+  "ident": "YR-20261228-06",
+  "title": "Shahar yo‘lovchilar transportidan bepul foydalanish tizimini yanada takomillashtirishga doir chora-tadbirlar to‘g‘risida (Vazirlar Mahkamasining 664-son qarori, 04.12.2026)",
+  "authors": [
+   "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+  ],
+  "org": "Vazirlar Mahkamasi (O‘zbekiston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shahar yo‘lovchi transporti",
+   "ijtimoiy karta",
+   "imtiyozli yo‘l haqi",
+   "jamoat transporti",
+   "общественный транспорт",
+   "public transport"
+  ],
+  "abs": "Qaror (07.12.2026 dan kuchga kirgan) 2027 yil 1 martdan imtiyozli toifalar uchun shahar jamoat transportidan bepul foydalanishni faqat «Ijtimoiy karta» orqali amalga oshirishni belgilaydi va Transport vazirligi imtiyozli transport kartalarini berishni to‘xtatadi. Shuningdek, 2021 yildagi 630-son va 2024 yildagi 897-son qarorlarga o‘zgartishlar kiritilgan.",
+  "link": "https://lex.uz/uz/docs/-8655113",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344034,
+  "updatedAt": 1798431344034
+ },
+ {
+  "id": "a20261228-07",
+  "ident": "YR-20261228-07",
+  "title": "Модифицированные композиты общестроительного назначения с использованием золошлаковых отходов (диссертация на соискание учёной степени доктора технических наук; заключение диссертационного совета ПДС 2022.015)",
+  "authors": [
+   "Слободчикова Надежда Анатольевна"
+  ],
+  "org": "RUDN universiteti (Rossiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "kul-shlak chiqindilari",
+   "grunt stabilizatsiyasi",
+   "yo‘l asosi",
+   "золошлаковые смеси",
+   "укрепленные грунты",
+   "ash-slag stabilization"
+  ],
+  "abs": "Докторская диссертация (д.т.н., специальность 2.1.5 «Строительные материалы и изделия»), выполнена в ИРНИТУ и МАДИ, защищена в диссертационном совете ПДС 2022.015 РУДН (решение 24.04.2026, 15 голосов «за»). Разработаны составы золошлаковых смесей ТЭЦ Иркутска, укреплённых портландцементом или известью, с местными грунтами для земляного полотна и оснований дорог; предложены микроволновой способ ускоренного набора прочности, лабораторная методика определения модуля упругости укреплённых грунтов и ускоренный метод подбора состава. По ссылке — заключение совета.",
+  "link": "https://www.rudn.ru/storage/media/science_dissertation/b0f81d49-d8d4-4ad2-96e1-7805e649627a/DPTQUEZrpteLrrnN8OwcfeT1XH6Wot6BjbrSbkrk.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kul-shlak chiqindilari asosidagi umumqurilish modifikatsiyalangan kompozitlari (texnika fanlari doktori dissertatsiyasi, RUDN, 2026)",
+    "ab": "Doktorlik (DSc) dissertatsiyasida Irkutsk IESlarining kul-shlak aralashmalari portlandsement yoki ohak bilan mustahkamlanib, mahalliy gruntlar bilan birga yo‘l poyi va yo‘l asoslarida ishlatish uchun tarkiblar ishlab chiqilgan. Mustahkamlikni tezlashtirish uchun mikroto‘lqinli ishlov usuli, mustahkamlangan gruntlarning elastiklik modulini bir o‘qli siqish orqali aniqlash metodikasi va tarkibni tezkor tanlash usuli taklif etilgan; siqilishdagi mustahkamlik bilan sement/ohak miqdori va elastiklik moduli o‘rtasidagi empirik bog‘liqliklar olingan. Havola dissertatsiya kengashi xulosasiga olib boradi. O‘zbekiston uchun ahamiyati: Angren, Yangi Angren va Toshkent IESlarida to‘plangan kul-shlakni yo‘l asoslarida ishlatish chaqiq tosh tejashga va chiqindini kamaytirishga yordam beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344035,
+  "updatedAt": 1798431344035
+ },
+ {
+  "id": "a20261228-08",
+  "ident": "YR-20261228-08",
+  "title": "Effects of connected autonomous trucks on highway infrastructure performance: a whole-life costing approach to design optimisation",
+  "authors": [
+   "Hameed Jehanfo"
+  ],
+  "org": "Sautgempton universiteti (Buyuk Britaniya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "avtonom yuk mashinalari",
+   "yo‘l qoplamasi loyihasi",
+   "bo‘lak kengligi",
+   "hayotiy sikl narxi",
+   "автономные грузовики",
+   "connected autonomous trucks"
+  ],
+  "abs": "Doctoral thesis (PhD), University of Southampton, 2025 (192 pp.; abstract open, full text restricted). It evaluates 50 cross-sections under 11 connected-autonomous-truck (CAT) penetration ratios (550 scenarios) over a 20-year whole-life cost using TxME pavement analysis, accident, CO2e and fuel data. At low-to-medium CAT shares the optimum is a four-lane section with a 2.85 m CAT lane, a 3 m manual-truck lane and two 2.575 m car lanes; at high shares a standard three-lane section is best, and net benefits rise sharply above about 170,000 vehicles/day.",
+  "link": "https://eprints.soton.ac.uk/502059",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ulangan avtonom yuk mashinalarining avtomagistral infratuzilmasiga ta’siri: loyihani hayotiy sikl narxi bo‘yicha optimallashtirish (PhD, Sautgempton universiteti, 2025)",
+    "ab": "PhD dissertatsiyasida avtonom (ulangan) yuk mashinalari ulushi 11 xil bo‘lganda 50 ta ko‘ndalang profil (jami 550 ssenariy) 20 yillik hayotiy sikl narxi bo‘yicha — qoplama yemirilishi (TxME), avariyalar, CO2 va yoqilg‘i sarfi bilan — taqqoslangan. Avtonom yuk mashinalari ulushi past-o‘rta bo‘lsa, 2,85 m li maxsus bo‘lak, 3 m li oddiy yuk bo‘lagi va ikkita 2,575 m li yengil avtomobil bo‘lagidan iborat 4 bo‘lakli kesim eng tejamli; ulush yuqori bo‘lsa, standart 3 bo‘lakli kesim afzal, sutkalik oqim 170 ming avtomobildan oshganda foyda keskin o‘sadi. Annotatsiya ochiq, to‘liq matn cheklangan. O‘zbekiston yo‘llari uchun ahamiyati: tranzit yo‘laklarida (M-39, M-37) kelajakdagi avtonom yuk tashishga mos bo‘lak kengliklari va qoplama loyihasini oldindan rejalashtirishga yondashuv beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344036,
+  "updatedAt": 1798431344036
+ },
+ {
+  "id": "a20261228-09",
+  "ident": "YR-20261228-09",
+  "title": "Mechanical Properties of Cement-Stabilized Sandy Soils Modified with Consoil",
+  "authors": [
+   "Mustafa I. Ahmed",
+   "Alaa H. Abed"
+  ],
+  "org": "Al-Nahrain universiteti (Iroq)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qumli grunt",
+   "sement bilan stabilizatsiya",
+   "Consoil",
+   "yo‘l asosi",
+   "цементогрунт",
+   "soil stabilization"
+  ],
+  "abs": "Civil Engineering Journal, Vol. 11, No. 1 (2025), DOI 10.28991/CEJ-2025-011-01-011, CC BY 4.0. Sandy soil was stabilised with 3–9% cement and 0–20% Consoil (by cement mass), with 180 UCS tests at 3–90 days plus FESEM/XRD. 15% Consoil was optimal at all cement contents; 9% cement + 15% Consoil reached 17.74 MPa at 90 days versus 10.62 MPa without the additive (+67%).",
+  "link": "https://civilejournal.org/index.php/cej/article/download/5549/pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Consoil qo‘shimchasi bilan modifikatsiyalangan sement bilan mustahkamlangan qumli gruntlarning mexanik xossalari",
+    "ab": "Maqolada qumli grunt 3, 6 va 9 % sement hamda sement massasiga nisbatan 0–20 % Consoil kimyoviy qo‘shimchasi bilan mustahkamlanib, 3–90 kunlik saqlashda 180 ta bir o‘qli siqilish sinovi va FESEM/XRD tahlili o‘tkazilgan. Barcha sement miqdorlarida 15 % Consoil eng yaxshi natija bergan: 9 % sement + 15 % Consoil 90 kunda 17,74 MPa mustahkamlikka erishgan (qo‘shimchasiz 10,62 MPa, ya’ni +67 %), 15 % dan ortig‘i esa mustahkamlikni pasaytirgan. O‘zbekiston uchun ahamiyati: Qizilqum va Buxoro–Xorazm qumli hududlarida yo‘l asoslarini mahalliy grunt va kamroq sement bilan qurishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344037,
+  "updatedAt": 1798431344037
+ },
+ {
+  "id": "a20261228-10",
+  "ident": "YR-20261228-10",
+  "title": "Deep Learning for Crack Detection: A Review of Learning Paradigms, Generalizability, and Datasets",
+  "authors": [
+   "Xinan Zhang",
+   "Haolin Wang",
+   "Yung-An Hsieh",
+   "Zhongyu Yang",
+   "Anthony Yezzi",
+   "Yi-Chang Tsai"
+  ],
+  "org": "Georgia texnologiya instituti (AQSh)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yoriqlarni aniqlash",
+   "chuqur o‘rganish",
+   "sun’iy intellekt",
+   "yo‘l qoplamasi diagnostikasi",
+   "3D lazer skanerlash",
+   "обнаружение трещин",
+   "crack detection"
+  ],
+  "abs": "Open arXiv review (2508.10256, 2025) of deep-learning crack segmentation across supervised, semi-, weakly-supervised, domain-adaptation, few-shot, unsupervised and foundation-model paradigms. The authors release a 3D laser-scan dataset (3DCrack) and benchmark ResUNet, DeepCrack, DeepLabv3+, SegFormer, UniMatch and CrackSAM with 25–100% of training data and zero-/many-shot generalisation tests.",
+  "link": "https://arxiv.org/html/2508.10256v2",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yoriqlarni aniqlash uchun chuqur o‘rganish: o‘qitish paradigmalari, umumlashtirish qobiliyati va ma’lumotlar to‘plamlari bo‘yicha sharh",
+    "ab": "Sharhda yo‘l qoplamasidagi yoriqlarni sun’iy intellekt yordamida aniqlashning barcha asosiy yondashuvlari — to‘liq nazoratli, yarim nazoratli, kuchsiz nazoratli, domen moslashuvi, kam namunali va «foundation» modellar (SAM) — tizimlashtirilgan. Mualliflar yangi 3D lazer skaner ma’lumotlar to‘plami 3DCrack’ni e’lon qilib, ResUNet, DeepCrack, SegFormer, CrackSAM kabi modellarni o‘qitish ma’lumotlarining 25–100 % ulushida va yangi sharoitlarga ko‘chirishda sinab ko‘rgan. O‘zbekiston uchun ahamiyati: yo‘l laboratoriyalari va «O‘zavtoyo‘l» qoplama holatini avtomatik baholash tizimini tanlashda qaysi model kam ma’lumot bilan ham ishonchli ishlashini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798431344038,
+  "updatedAt": 1798431344038
  }
 ]
