@@ -82267,5 +82267,542 @@
   "fileSize": 0,
   "createdAt": 1798431344038,
   "updatedAt": 1798431344038
+ },
+ {
+  "id": "a20261229-01",
+  "ident": "YR-20261229-01",
+  "title": "Investigation of Physical and Chemical Properties of Bitumen Modified with Waste Engine and Industrial Oils",
+  "authors": [
+   "Gülşah Öz Kıcı",
+   "Mehmet Saltan"
+  ],
+  "org": "Süleyman Demirel universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "bitum modifikatsiyasi",
+   "ishlatilgan motor moyi",
+   "sanoat moyi",
+   "битум",
+   "waste engine oil",
+   "rejuvenator"
+  ],
+  "abs": "Bitumen was blended with 2–4% waste engine oil and waste industrial oil and tested for penetration, softening point, viscosity and chemistry. Both oils softened the binder; at 4% the waste engine oil lowered mixing temperature by about 5% and compaction temperature by about 10%. Published in the International Journal of Sustainable Engineering and Technology, vol. 9, no. 1 (2025).",
+  "link": "https://dergipark.org.tr/en/download/article-file/4891379",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ishlatilgan motor va sanoat moylari bilan modifikatsiyalangan bitumning fizik-kimyoviy xossalari",
+    "ab": "Turk tadqiqotchilari bitumga 2–4% ishlatilgan motor moyi va sanoat moyi qo‘shib, penetratsiya, yumshash harorati, qovushqoqlikni o‘rganishgan. Moylar bitumni yumshatadi; 4% motor moyida aralashtirish harorati ~5% ga (162,8 dan 155,1 °C gacha), zichlash harorati ~10% ga (154,8 dan 139,4 °C gacha) pasaygan, ya’ni energiya tejaladi. O‘zbekistonda chiqindi moylarni qayta ishlash va qattiq, eskirgan bitumni yoki RAP tarkibidagi bog‘lovchini “yoshartirish” uchun foydali, ammo issiq iqlimda yumshoq bog‘lovchi izlanish (rutting) xavfini oshirishini hisobga olish kerak."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764605,
+  "updatedAt": 1798517764605
+ },
+ {
+  "id": "a20261229-02",
+  "ident": "YR-20261229-02",
+  "title": "Effect of Temperature on the Fracture Characteristics of Hot Mix Asphalt Mixtures Using the Semi-Circular Bend (SCB) Test",
+  "authors": [
+   "Beyza Furtana Yalçın",
+   "Ragıp İnce",
+   "Mehmet Yılmaz"
+  ],
+  "org": "Fırat universiteti (Turkiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton",
+   "yoriqbardoshlik",
+   "SCB sinovi",
+   "harorat",
+   "асфальтобетон",
+   "fracture toughness"
+  ],
+  "abs": "Semi-circular bend tests on hot mix asphalt at 23, 0, −11 and −22 °C showed that temperature explains more than 75% of the variation in fracture behaviour. Lower temperatures increased stiffness and fracture toughness (brittle response), while higher temperatures increased critical crack-tip opening displacement (ductile response). Turkish Journal of Science and Technology 21(1), 2026.",
+  "link": "https://dergipark.org.tr/en/pub/tjst/article/1819998",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Issiq asfaltbeton aralashmalarining yoriqlanish xususiyatlariga haroratning ta’siri (SCB sinovi)",
+    "ab": "Maqolada yarim doira egilish (SCB) sinovi bilan asfaltbetonning +23, 0, −11 va −22 °C da yorilishi o‘rganilgan: yoriqlanish ko‘rsatkichlaridagi farqning 75% dan ortig‘i haroratga bog‘liq. Past haroratda material qattiq va mo‘rt, yuqori haroratda plastik bo‘ladi. O‘zbekistonning keskin kontinental iqlimida (yozda +45, qishda −20 °C gacha) qoplamaning past haroratli yoriqlanishini baholash va aralashma tanlash uchun SCB usulini joriy etishda foydali manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764606,
+  "updatedAt": 1798517764606
+ },
+ {
+  "id": "a20261229-03",
+  "ident": "YR-20261229-03",
+  "title": "Development of a Temperature-Sensitive Modulus Model for Flexible Pavements Based on Regional Climatic and Traffic Variations",
+  "authors": [
+   "Fırat Erkmen",
+   "Figen Kalyoncuoğlu",
+   "Mesut Tığdemir"
+  ],
+  "org": "Turkish Journal of Civil Engineering (Turkiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "nojesteks qoplama",
+   "elastiklik moduli",
+   "harorat tuzatmasi",
+   "FWD",
+   "модуль упругости",
+   "pavement design"
+  ],
+  "abs": "The authors derive regional reference temperatures for Türkiye from meteorological data weighted by traffic volume and develop a temperature correction of hot mix asphalt layer modulus from FWD/HWD field measurements. They show how the tolerance range used when updating the model changes the correction trend. Turkish Journal of Civil Engineering 37(5), 2026.",
+  "link": "https://dergipark.org.tr/en/pub/tjce/article/1799634",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mintaqaviy iqlim va harakat farqlariga asoslangan nojesteks qoplamalar uchun haroratga sezgir modul modeli",
+    "ab": "Turkiyada meteorologik ma’lumotlar harakat jadalligi bilan tortilib, har bir mintaqa uchun hisobiy harorat aniqlangan va FWD/HWD dala o‘lchovlari asosida asfalt qatlami modulini haroratga tuzatish modeli ishlab chiqilgan. Bu yondashuv qoplama qalinligini mintaqa iqlimiga moslab hisoblash imkonini beradi. O‘zbekistonda ham viloyatlar orasidagi harorat farqi katta, shuning uchun yo‘l kiyimini loyihalash va FWD natijalarini talqin qilishda shunday mintaqaviy tuzatish modeli kerak."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764607,
+  "updatedAt": 1798517764607
+ },
+ {
+  "id": "a20261229-04",
+  "ident": "YR-20261229-04",
+  "title": "Prediction of Skid Resistance in Asphalt Pavements Under High-Temperature and High-Humidity Conditions Using Machine Learning",
+  "authors": [
+   "Haifeng Wan",
+   "Huijie Wei",
+   "Fengmin Hou",
+   "Zhaodi Yuan",
+   "Zhao Yan"
+  ],
+  "org": "Turkish Journal of Civil Engineering (Turkiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ishqalanish koeffitsienti",
+   "g‘ildirak ilashishi",
+   "mashinaviy o‘rganish",
+   "yuqori harorat",
+   "сцепление",
+   "skid resistance"
+  ],
+  "abs": "Machine-learning models were trained to predict the British Pendulum Number of asphalt surfaces under high temperature and humidity using texture descriptors. CatBoost performed best (R² 0.938, MAPE 2.8%, RMSE 2.72); humidity mattered more than temperature, and the 3D fractal dimension was the most important macro-texture feature. Advance online publication, July 2026.",
+  "link": "https://dergipark.org.tr/en/pub/tjce/article/1909564",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori harorat va namlik sharoitida asfalt qoplamalarning ishqalanish qarshiligini mashinaviy o‘rganish bilan bashorat qilish",
+    "ab": "Xitoylik mualliflar asfalt yuzasining tekstura ko‘rsatkichlari asosida mayatnikli ishqalanish soni (BPN)ni bashorat qilish uchun ML modellarini sinagan: eng yaxshisi CatBoost (R² = 0,938, xato ~2,8%). Natijaga namlik haroratdan kuchliroq ta’sir qiladi. Issiq yozda qoplamalarning sirpanchiqligini monitoring qilish va xavfli uchastkalarni oldindan aniqlashda O‘zbekiston yo‘l xizmatlari uchun foydali yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764608,
+  "updatedAt": 1798517764608
+ },
+ {
+  "id": "a20261229-05",
+  "ident": "YR-20261229-05",
+  "title": "A comparative analysis of the thermal conductivity measurement of asphalt concrete under steady-state and transient heat transfer conditions",
+  "authors": [
+   "Duygu Demirtürk",
+   "Hande Işık Öztürk",
+   "Ali Murat Güler"
+  ],
+  "org": "ODTÜ / METU (Turkiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfaltbeton",
+   "issiqlik o‘tkazuvchanlik",
+   "issiqlik rejimi",
+   "теплопроводность",
+   "thermal conductivity",
+   "cool pavement"
+  ],
+  "abs": "Twelve asphalt concrete mixtures were tested for thermal conductivity with an improved steady-state method and a transient (Hot Disk) method. The transient method gave consistently higher values because of aggregate particles at the sensor contact, while the steady-state method gave lower but more reliable values. Materials and Structures 59(4), 2026; open access (CC BY-NC-ND) on the METU repository.",
+  "link": "https://open.metu.edu.tr/handle/11511/119396",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfaltbetonning issiqlik o‘tkazuvchanligini statsionar va nostatsionar usullarda o‘lchashni qiyosiy tahlil qilish",
+    "ab": "O‘rta Sharq texnika universiteti (Anqara) olimlari 12 xil asfaltbeton aralashmasida issiqlik o‘tkazuvchanlikni ikki usulda o‘lchab, nostatsionar (Hot Disk) usul muntazam yuqori qiymat berishini, statsionar usul esa ishonchliroq ekanini ko‘rsatgan. Qoplama haroratini hisoblash, issiqlikdan izlanish va “sovuq qoplama” yechimlarini baholash uchun to‘g‘ri issiqlik ko‘rsatkichlari zarur — bu O‘zbekistonning jazirama yozi uchun dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764609,
+  "updatedAt": 1798517764609
+ },
+ {
+  "id": "a20261229-06",
+  "ident": "YR-20261229-06",
+  "title": "Marshall-Based Thermal Performance Analysis of Conventional and Polymer-Modified Asphalt Binders",
+  "authors": [
+   "Mustafa Mohammed Jaleel",
+   "Mustafa Albdairi",
+   "Ali Almusawi"
+  ],
+  "org": "Construction Materials, MDPI (Shveytsariya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "polimer-bitum",
+   "PG 76-10",
+   "Marshall barqarorligi",
+   "issiqbardoshlik",
+   "ПБВ",
+   "polymer-modified binder"
+  ],
+  "abs": "Marshall specimens with conventional 40/50 bitumen and PG 76-10 polymer-modified binder were tested at 60–75 °C. The polymer-modified mix retained higher Marshall stability and stiffness, showed lower flow at 75 °C and an almost 39% lower rate of flow increase under thermal stress. Construction Materials 5(2), 40 (June 2025), open access.",
+  "link": "https://www.mdpi.com/2673-7108/5/2/40/html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Oddiy va polimer bilan modifikatsiyalangan bitumli aralashmalarning Marshall usulida issiqlik ta’siriga chidamliligi",
+    "ab": "Tadqiqotda 40/50 markali oddiy bitum va PG 76-10 polimer-bitum bilan tayyorlangan aralashmalar 60–75 °C da Marshall usulida sinalgan: polimerli aralashma barqarorlik va qattiqlikni yaxshiroq saqlab, 75 °C da oqimi kamroq, issiqlik ostida oqim o‘sish tezligi ~39% past bo‘lgan. O‘zbekistonda yozda qoplama harorati 65–70 °C ga yetadi, shuning uchun og‘ir yuk harakati bo‘lgan yo‘llarda polimer-bitum qo‘llashni asoslashda foydali dalil."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764610,
+  "updatedAt": 1798517764610
+ },
+ {
+  "id": "a20261229-07",
+  "ident": "YR-20261229-07",
+  "title": "Приказ и.о. Министра транспорта РК от 8 декабря 2026 года № 359 «Правила и условия классификации, перечня, наименования и индексов автомобильных дорог общего пользования международного и республиканского значения»",
+  "authors": [
+   "Министерство транспорта Республики Казахстан"
+  ],
+  "org": "Transport vazirligi (Qozog‘iston)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘llar tasnifi",
+   "yo‘l indekslari",
+   "respublika yo‘llari",
+   "классификация дорог",
+   "индексы KAZ/KZ",
+   "road classification"
+  ],
+  "abs": "Приказом от 8 декабря 2026 года № 359 (введён в действие с 18 декабря 2026 года) утверждены правила классификации, перечень, наименования и индексы автодорог общего пользования международного и республиканского значения. В перечень вошли 23 магистральные дороги (16 499,34 км) и 89 ответвлений, общая протяжённость 24 929,28 км; индексы KAZ и KZ строятся из латинских букв и цифр. Национальный оператор обязан вносить предложения о включении новой дороги в течение 30 календарных дней после ввода её в эксплуатацию.",
+  "link": "https://www.zakon.kz/pravo/6542769-v-kazakhstane-poschitali-vse-dorogi-i-utverdili-pravila-ikh-klassifikatsii.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston: xalqaro va respublika ahamiyatidagi umumiy foydalanishdagi avtomobil yo‘llarini tasniflash, ro‘yxati, nomlanishi va indekslari qoidalari (2026-yil 8-dekabr, № 359-buyruq)",
+    "ab": "Qozog‘iston Transport vazirligining 2026-yil 8-dekabrdagi 359-son buyrug‘i (18-dekabrdan kuchga kirgan) xalqaro va respublika yo‘llarini tasniflash qoidalarini, ro‘yxati va indekslarini tasdiqlagan: 23 ta magistral (16 499 km) va 89 ta tarmoq, jami 24 929 km; indekslar lotin harflari va raqamlardan iborat (KAZ, KZ). Yangi yo‘l foydalanishga topshirilgach 30 kun ichida ro‘yxatga kiritish taklifi beriladi. O‘zbekistonda yo‘llarni tasniflash va xalqaro koridorlarni indekslash tizimini qo‘shni davlat bilan muvofiqlashtirishda foydali namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764611,
+  "updatedAt": 1798517764611
+ },
+ {
+  "id": "a20261229-08",
+  "ident": "YR-20261229-08",
+  "title": "В 2027 году введут единый норматив по обеспечению экологической безопасности автодорог",
+  "authors": [
+   "Министерство транспорта Республики Казахстан",
+   "АО «КаздорНИИ»"
+  ],
+  "org": "Transport vazirligi / KazdorNII (Qozog‘iston)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ekologik xavfsizlik",
+   "yo‘l qurilishi",
+   "atrof-muhit muhofazasi",
+   "экологическая безопасность",
+   "норматив",
+   "road environment"
+  ],
+  "abs": "Минтранс РК сообщил (17 июля 2026 г.), что КаздорНИИ разрабатывает первый единый ведомственный норматив по экологической безопасности автодорог на всех стадиях — проектирование, строительство, ремонт, содержание; утверждение планируется до конца 2026 года, ввод с 1 января 2027 года. Документ охватит снятие и хранение плодородного слоя, защиту поверхностных и подземных вод, выбросы, пыль, шум, отходы, рекультивацию и сохранение путей миграции животных. Норматив пока не утверждён — запись носит информационный характер.",
+  "link": "https://www.gov.kz/memleket/entities/transport/press/news/details/1259299?lang=ru",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qozog‘iston 2027-yildan avtomobil yo‘llarining ekologik xavfsizligi bo‘yicha yagona normativni joriy etadi",
+    "ab": "Qozog‘iston Transport vazirligi xabariga ko‘ra, KazdorNII yo‘lni loyihalash, qurish, ta’mirlash va saqlashning barcha bosqichlari uchun birinchi yagona ekologik normativni ishlab chiqmoqda (2027-yil 1-yanvardan kuchga kirishi rejalashtirilgan). Unda unumdor tuproq qatlamini saqlash, suvlarni himoya qilish, chang, shovqin, chiqindilar, rekultivatsiya va hayvonlar migratsiya yo‘llari talablari bo‘ladi. Hujjat hali tasdiqlanmagan; O‘zbekistonda yo‘l qurilishida ekologik talablarni normativ darajaga ko‘tarish uchun kuzatib borishga arziydigan tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764612,
+  "updatedAt": 1798517764612
+ },
+ {
+  "id": "a20261229-09",
+  "ident": "YR-20261229-09",
+  "title": "Probabilistic-based methods for extreme traffic loads mapping to assist bridge portfolio management: From Synthetic Vehicle Load Observations to Bridge Criticality and Beyond",
+  "authors": [
+   "M.A. Mendoza Lugo"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik",
+   "WIM",
+   "og‘ir yuk",
+   "ekstremal yuklama",
+   "мосты",
+   "bridge portfolio management"
+  ],
+  "abs": "Doctoral thesis, Delft University of Technology, 2025 (promotor O. Morales Nápoles). Because weigh-in-motion systems are costly, many regions rely on cheaper traffic counters that cannot weigh vehicles; the thesis develops probabilistic methods to generate synthetic WIM observations and map extreme traffic loads at network level to identify critical roads and bridges. Full text PDF available from the TU Delft repository (DOI 10.4233/uuid:09bd9c99-be6b-487d-b835-c0f073ab3c1e).",
+  "link": "https://repository.tudelft.nl/record/uuid:09bd9c99-be6b-487d-b835-c0f073ab3c1e",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘priklar portfelini boshqarish uchun ekstremal transport yuklamalarini ehtimoliy usullarda xaritalash (PhD dissertatsiya)",
+    "ab": "TU Delftda 2025-yilda himoya qilingan doktorlik dissertatsiyasi: WIM (harakatda tortish) tizimlari qimmat bo‘lgani uchun ko‘p hududlarda faqat oddiy hisoblagichlar bor; muallif ularning ma’lumotlaridan “sintetik WIM” kuzatuvlarini yaratib, tarmoq bo‘ylab ekstremal yuklamalarni va eng xavfli ko‘priklarni aniqlash usullarini ishlab chiqqan. O‘zbekistonda WIM punktlari kam, ortiqcha yuklangan yuk mashinalari va eskirgan ko‘priklar ko‘p — cheklangan byudjetda ko‘priklarni ustuvorlik bo‘yicha tekshirish uchun juda mos yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764613,
+  "updatedAt": 1798517764613
+ },
+ {
+  "id": "a20261229-10",
+  "ident": "YR-20261229-10",
+  "title": "Structural design, degradation and condition assessment of cycle paths",
+  "authors": [
+   "Martin Larsson"
+  ],
+  "org": "KTH (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "velosiped yo‘laklari",
+   "qoplama nuqsonlari",
+   "yuk ko‘tarish qobiliyati",
+   "muzlash ko‘tarilishi",
+   "велодорожки",
+   "cycle paths"
+  ],
+  "abs": "Doctoral thesis at KTH Royal Institute of Technology (Building Materials), publicly defended on 23 May 2025 (supervisor S. Erlingsson). Surface roughness, longitudinal cracks and edge deformation are the main distresses of cycle paths, caused by utility interventions, tree roots, frost heave and heavy maintenance vehicles; bearing capacity drops near the edge and with higher moisture. The author recommends updating the Swedish design manual for cycle paths; abstract and DiVA link on the defence page.",
+  "link": "https://www.kth.se/en/om/upptack/kalender/disputationer/structural-design-degradation-and-condition-assessment-of-cycle-paths-1.1401322",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Velosiped yo‘laklarining konstruktiv loyihalanishi, buzilishi va holatini baholash (PhD dissertatsiya)",
+    "ab": "KTHda 2025-yil 23-mayda himoya qilingan doktorlik dissertatsiyasi: velosiped yo‘laklarida asosiy nuqsonlar — notekislik, bo‘ylama yoriqlar va chekka deformatsiyasi; sabablari kommunal qazishlar, daraxt ildizlari, muzlash ko‘tarilishi va og‘ir xizmat mashinalari. Chekkada va namlik oshganda yuk ko‘tarish qobiliyati kamayadi. O‘zbekiston shaharlarida velo-yo‘laklar tez qurilayotgani sababli ularning qatlamlarini va chekka mustahkamligini to‘g‘ri loyihalashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764614,
+  "updatedAt": 1798517764614
+ },
+ {
+  "id": "a20261229-11",
+  "ident": "YR-20261229-11",
+  "title": "A design approach for cost effective, climate smart and buildable bridges",
+  "authors": [
+   "Johan Lagerkvist"
+  ],
+  "org": "Chalmers texnologiya universiteti (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik loyihalash",
+   "CO2 kamaytirish",
+   "standart ko‘priklar",
+   "po‘lat-grunt ko‘prik",
+   "мосты",
+   "set-based design"
+  ],
+  "abs": "Doctoral thesis, Chalmers University of Technology, 2025 (Doktorsavhandlingar Ny serie 5750; DOI 10.63959/chalmers.dt/5750). It shows diverging productivity incentives among contractor, client and designer, demonstrates that set-based design reduces bridge material, cost and CO2, that grouping similar bridges saves cost and time through repetition, and that a less conservative load model for soil-steel composite bridges could reduce material. Full-text PDF linked from the record.",
+  "link": "https://research.chalmers.se/en/publication/548183",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Arzon, iqlimga mos va qurish oson ko‘priklarni loyihalash yondashuvi (PhD dissertatsiya)",
+    "ab": "Chalmers universitetida 2025-yilda himoya qilingan dissertatsiya: muallif “to‘plamga asoslangan loyihalash” (set-based design) bilan ko‘prik materialini, narxini va CO2 chiqindisini kamaytirish, o‘xshash ko‘priklarni guruhlab takroriylik hisobiga vaqt va pulni tejash mumkinligini ko‘rsatgan; po‘lat-grunt kompozit ko‘priklar uchun kamroq konservativ yuk modeli ham taklif qilingan. O‘zbekistonda ko‘plab kichik ko‘prik va quvurlarni almashtirish dasturlarida tipik yechimlar va tejamkor loyihalash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764615,
+  "updatedAt": 1798517764615
+ },
+ {
+  "id": "a20261229-12",
+  "ident": "YR-20261229-12",
+  "title": "Natural Bitumen in Hot Asphalt Mixture: Suitability of Using Treated Natural Bitumen Instead of Petroleum Asphalt Binder",
+  "authors": [
+   "Haneen Kareem Mohsin",
+   "Roaa Hamed Latief"
+  ],
+  "org": "IIUM Engineering Journal (Malayziya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "tabiiy bitum",
+   "asfaltbeton",
+   "Marshall",
+   "namlikka chidamlilik",
+   "природный битум",
+   "natural bitumen"
+  ],
+  "abs": "The study compares untreated and heat-treated natural bitumen with petroleum asphalt binder in hot mix asphalt. Untreated natural bitumen failed specification limits, while the heat-treated binder raised Marshall stability by 41.3%, tensile strength ratio by 5.72% and stiffness index by 40.36% relative to the conventional mix. IIUM Engineering Journal 26(2), May 2025 (DOI 10.31436/iiumej.v26i2.3452), indexed in DOAJ.",
+  "link": "https://doaj.org/article/78afe208a160432faa04cfa310526dbd",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Issiq asfalt aralashmasida tabiiy bitum: neft bitumi o‘rniga ishlov berilgan tabiiy bitumdan foydalanish",
+    "ab": "Iroqlik mualliflar tabiiy bitumni issiqlik bilan ishlov berib, neft bitumi o‘rniga qo‘llashni sinagan: ishlov berilmagan tabiiy bitum talablarga javob bermagan, ishlov berilgani esa Marshall barqarorligini 41,3%, qattiqlik indeksini 40,4% oshirgan. O‘zbekistonda yo‘l bitumi tanqis va sifati o‘zgaruvchan; mahalliy tabiiy bitum va bitumli jinslar zaxiralaridan foydalanish imkoniyatini baholashda qiziqarli tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764616,
+  "updatedAt": 1798517764616
+ },
+ {
+  "id": "a20261229-13",
+  "ident": "YR-20261229-13",
+  "title": "Road Crash Analysis and Modeling: A Systematic Review of Methods, Data, and Emerging Technologies",
+  "authors": [
+   "Lars Skaug",
+   "Mehrdad Nojoumian",
+   "Nolan Dang",
+   "Amy Yap"
+  ],
+  "org": "Florida Atlantika universiteti (AQSh)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "YTH tahlili",
+   "xavfsizlik modellari",
+   "mashinaviy o‘rganish",
+   "Bayes modellari",
+   "анализ ДТП",
+   "crash modeling"
+  ],
+  "abs": "A PRISMA 2020 systematic review synthesising about 144 studies on road crash analysis and modelling. Random-parameter models outperform fixed-parameter models in handling unobserved heterogeneity, while Bayesian hierarchical models and machine learning show promise for real-time crash prediction; the review also covers data sources and emerging technologies. Applied Sciences 15(13), 7115 (June 2025), open access.",
+  "link": "https://www.mdpi.com/2076-3417/15/13/7115",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l-transport hodisalarini tahlil qilish va modellashtirish: usullar, ma’lumotlar va yangi texnologiyalar bo‘yicha tizimli sharh",
+    "ab": "Maqola YTH tahlili bo‘yicha ~144 tadqiqotni tizimli ko‘rib chiqqan: tasodifiy parametrli modellar qat’iy parametrlilardan yaxshiroq, Bayes ierarxik modellari va mashinaviy o‘rganish real vaqtda avariyani bashorat qilishda istiqbolli. O‘zbekistonda YTH ma’lumotlari bazasini yaratish, xavfli uchastkalarni aniqlash va yo‘l xavfsizligi auditida qaysi usulni tanlashga yo‘l-yo‘riq beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764617,
+  "updatedAt": 1798517764617
+ },
+ {
+  "id": "a20261229-14",
+  "ident": "YR-20261229-14",
+  "title": "Mapping Research Trends in Road Safety: A Topic Modeling Perspective",
+  "authors": [
+   "Iulius Alexandru Tudor",
+   "Florin Gîrbacia"
+  ],
+  "org": "Transilvaniya universiteti, Brașov (Ruminiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi",
+   "ilmiy tendensiyalar",
+   "BERTopic",
+   "bibliometriya",
+   "безопасность дорожного движения",
+   "topic modeling"
+  ],
+  "abs": "Using BERTopic on 15,599 Scopus papers on road safety from 2016–2025, the authors identify 29 topics grouped into five themes (coherence 0.508, diversity 0.778). Publications on AI and machine learning rose sharply after 2020. Vehicles (MDPI) 8(4), 69, March 2026, open access.",
+  "link": "https://www.mdpi.com/2624-8921/8/4/69",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l xavfsizligi bo‘yicha ilmiy yo‘nalishlar xaritasi: mavzuli modellashtirish nuqtai nazaridan",
+    "ab": "Ruminiyalik olimlar 2016–2025-yillardagi 15 599 ta Scopus maqolasini BERTopic usulida tahlil qilib, yo‘l xavfsizligi bo‘yicha 29 mavzu va 5 asosiy yo‘nalishni aniqlagan; 2020-yildan keyin sun’iy intellekt va ML mavzusi keskin o‘sgan. O‘zbek tadqiqotchilari va doktorantlari uchun dolzarb, hali kam o‘rganilgan mavzularni tanlashda qulay qo‘llanma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798517764618,
+  "updatedAt": 1798517764618
  }
 ]
