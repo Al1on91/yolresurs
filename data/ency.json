@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "asphalt-rubber",
@@ -1183,6 +1183,233 @@
     "qorishma loyihalash"
    ],
    "updated": "2026-12-23"
+  },
+  {
+   "id": "fgsv",
+   "title": "FGSV — Germaniya yo‘l va transport tadqiqot jamiyati",
+   "cat": "org",
+   "ctry": "de",
+   "lead": "FGSV (Forschungsgesellschaft für Straßen- und Verkehrswesen) — Germaniyada yo‘l qurilishi, transport muhandisligi va transportni rejalashtirish bo‘yicha texnik me’yorlarni ishlab chiquvchi mustaqil mutaxassislar jamiyati.",
+   "body": [
+    "FGSV yo‘l va transport sohasida tadqiqot va ishlanmalarni rivojlantirish uchun 1924-yilda tashkil etilgan. Uning salafi StufA jamiyati 1924-yil oktabrida Berlinda tuzilgan. Bugun FGSV ro‘yxatdan o‘tgan notijorat birlashma (e. V.) bo‘lib, qarorgohi Kyoln shahrida, Berlinda ham vakolatxonasi bor.",
+    "Jamiyat o‘zini siyosiy va iqtisodiy jihatdan mustaqil mutaxassislar tarmog‘i sifatida tavsiflaydi. Rasmiy saytiga ko‘ra, 2024-yil avgust holatida uning 2 458 a’zosi va 318 ta qo‘mitasi bo‘lgan. Qo‘mitalar tarkibida muvofiqlashtiruvchi va tarmoqlararo qo‘mitalar, komissiyalar, ishchi guruhlar, ishchi qo‘mitalar va ishchi doiralar mavjud.",
+    "FGSV ishlab chiqadigan texnik yo‘riqnomalar (Richtlinien) va tavsiyalar (Empfehlungen) toifasiga qarab rejalashtirish va qurilishda majburiy standart vazifasini o‘tashi mumkin. Masalan, velosiped yo‘laklari bo‘yicha ERA tavsiyalari shu jamiyat nashri hisoblanadi. Germaniyaning asfalt me’yorlari (TL va ZTV Asphalt-StB) ham FGSV tizimiga kiradi.",
+    "Jamiyat Germaniya Federal raqamli texnologiyalar va transport vazirligi (BMDV) hamda BASt bilan tadqiqot loyihalarida hamkorlik qiladi, DIN bilan birga CEN qo‘mitalarining milliy «oyna» qo‘mitalarida ishtirok etadi. FGSV Germaniya yo‘l va transport kongressini (Deutscher Straßen- und Verkehrskongress) o‘tkazadi va 40 mingdan ortiq hujjatli ma’lumotlar bazalarini yuritadi."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "1924-yil"
+    ],
+    [
+     "Qarorgohi",
+     "Kyoln (Germaniya)"
+    ],
+    [
+     "Huquqiy shakli",
+     "ro‘yxatdan o‘tgan notijorat birlashma (e. V.)"
+    ],
+    [
+     "A’zolar soni",
+     "2 458 (2024-yil avgust)"
+    ],
+    [
+     "Qo‘mitalar soni",
+     "318 (2024-yil avgust)"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FGSV — The FGSV (rasmiy sayt)",
+     "u": "https://www.fgsv.de/en/the-fgsv"
+    },
+    {
+     "t": "FGSV — bosh sahifa",
+     "u": "https://www.fgsv.de/en/"
+    },
+    {
+     "t": "FGSV — dewiki.de (Vikipediya nusxasi)",
+     "u": "https://dewiki.de/Lexikon/FGSV"
+    }
+   ],
+   "tags": [
+    "FGSV",
+    "Germaniya",
+    "texnik me’yorlar",
+    "yo‘l tadqiqotlari"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "rta-dubai",
+   "title": "RTA — Dubay Yo‘llar va transport boshqarmasi",
+   "cat": "org",
+   "ctry": "ae",
+   "lead": "RTA (Roads and Transport Authority) — Dubay amirligida yo‘llar, harakat va jamoat transportini rejalashtirish, qurish va boshqarish uchun mas’ul davlat organi.",
+   "body": [
+    "RTA Dubayning 2005-yildagi 17-sonli «Yo‘llar va transport boshqarmasini tashkil etish to‘g‘risida»gi qonuni bilan 2005-yil 1-noyabrda tuzilgan. Qonunga ko‘ra, u mustaqil yuridik shaxs maqomiga ega, hukumatga tegishli davlat boshqarmasidir va bosh qarorgohi Dubayda joylashgan.",
+    "Qonun RTA tarkibiga bir nechta idoralarning bo‘linmalarini o‘tkazgan: Dubay munitsipalitetidan yo‘llar bo‘limi, yo‘llarni ta’mirlash va yoritish xizmatlari, Dubay politsiyasidan esa harakatni tashkil etish, yo‘l harakati xavfsizligi, transport vositalarini ro‘yxatga olish va haydovchilik guvohnomalari bo‘linmalari. Metro va jamoat transporti bo‘limlari ham shu boshqarmaga birlashtirilgan.",
+    "Qonunning 5-moddasi RTA zimmasiga transport, yo‘llar va harakat bo‘yicha strategik rejalarni ishlab chiqishni, yo‘l tarmog‘idan foydalanganlik uchun to‘lovlar (road tolls) va boshqa yig‘imlarni belgilashni yuklaydi. Boshqarma kengashi yo‘l to‘lovlari, jamoat to‘xtash joylari haqi va transport ro‘yxati yig‘imlarini tasdiqlaydi. Khaleej Times ma’lumotiga ko‘ra, Dubaydagi Salik elektron yo‘l to‘lovi tizimi 2007-yilda Al Garhud ko‘prigi va Al Barsha nuqtalarida joriy etilgan.",
+    "RTA Dubay metrosi (2009-yil 9-sentabrda ochilgan), tramvayi (2014), avtobus va suv transporti xizmatlarini boshqaradi. Uning yirik yo‘l loyihalari qatorida Al Shindag‘a yo‘lagi doirasidagi Infinity ko‘prigi (2022) bor."
+   ],
+   "facts": [
+    [
+     "Tashkil etilgan",
+     "2005-yil 1-noyabr"
+    ],
+    [
+     "Huquqiy asos",
+     "Dubayning 2005-yildagi 17-sonli qonuni"
+    ],
+    [
+     "Qarorgohi",
+     "Dubay (BAA)"
+    ],
+    [
+     "Yo‘l to‘lovi tizimi",
+     "Salik (2007-yildan)"
+    ],
+    [
+     "Metro ochilgan",
+     "2009-yil 9-sentabr"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Dubai Legislation Portal — Law No. (17) of 2005",
+     "u": "https://dlp.dubai.gov.ae/Legislation%20Reference/2005/Law%2017%20of%202005.html"
+    },
+    {
+     "t": "Khaleej Times — Dubai RTA turns 20",
+     "u": "https://www.khaleejtimes.com/uae/dubai-rta-turns-20-major-achievements-over-the-years"
+    },
+    {
+     "t": "Wikipedia — Roads & Transport Authority (Dubai)",
+     "u": "https://en.wikipedia.org/wiki/Roads_%26_Transport_Authority_(Dubai)"
+    }
+   ],
+   "tags": [
+    "RTA",
+    "Dubay",
+    "yo‘l boshqaruvi",
+    "Salik",
+    "jamoat transporti"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "tr-ts-014",
+   "title": "TR TS 014/2011 — Bojxona ittifoqining «Avtomobil yo‘llari xavfsizligi» texnik reglamenti",
+   "cat": "norm",
+   "ctry": "xx",
+   "lead": "TR TS 014/2011 — umumiy foydalanishdagi avtomobil yo‘llari, ulardagi inshootlar va yo‘l qurilishida qo‘llaniladigan materiallarga majburiy xavfsizlik talablarini belgilovchi Bojxona ittifoqi (hozir Yevroosiyo iqtisodiy ittifoqi) texnik reglamenti.",
+   "body": [
+    "Reglament Bojxona ittifoqi Komissiyasining 2011-yil 18-oktabrdagi 827-sonli qarori bilan qabul qilingan va 2015-yil 15-fevraldan kuchga kirgan. Yevroosiyo iqtisodiy komissiyasi ma’lumotiga ko‘ra, uni Rossiya Transport vazirligi Belarus va Qozog‘iston bilan hamkorlikda ishlab chiqqan.",
+    "Reglament umumiy foydalanishdagi avtomobil yo‘llari va yo‘l inshootlariga, shuningdek ularni loyihalash, qurish, rekonstruksiya qilish, ta’mirlash va saqlash jarayonlariga hamda qo‘llaniladigan yo‘l-qurilish materiallari va buyumlariga tatbiq etiladi. Sanoat, o‘rmon xo‘jaligi va vaqtinchalik yo‘llar hamda shahar ko‘chalari uning amal doirasidan chiqarilgan.",
+    "Reglamentning 5-moddasi muvofiqlikni baholashga bag‘ishlangan. 1-ilovada muvofiqlik deklaratsiyasi talab qilinadigan yo‘l-qurilish materiallari, 2-ilovada esa sertifikatlanishi lozim bo‘lgan mahsulotlar ro‘yxati berilgan. Kuchga kirishdan oldin berilgan hujjatlar muddati tugaguncha, ammo 2016-yil 1-sentabrdan kechiktirmay amal qilgan.",
+    "Reglament talablari ixtiyoriy qo‘llaniladigan standartlar ro‘yxatlari orqali amalga oshiriladi: bunday ro‘yxat YeOIK Kollegiyasining 2015-yil 29-dekabrdagi 176-sonli qarori bilan tasdiqlangan va 2017-yil 28-fevraldagi 22-sonli qaror bilan o‘zgartirilgan. Davlatlararo standartlarni ishlab chiqish dasturi esa 2012-yildagi 81-sonli qaror bilan qabul qilingan."
+   ],
+   "facts": [
+    [
+     "Qabul qilingan",
+     "BI Komissiyasining 2011-yil 18-oktabrdagi 827-son qarori"
+    ],
+    [
+     "Kuchga kirgan",
+     "2015-yil 15-fevral"
+    ],
+    [
+     "Mas’ul ishlab chiquvchi",
+     "Rossiya Transport vazirligi (Belarus, Qozog‘iston bilan)"
+    ],
+    [
+     "Muvofiqlikni tasdiqlash",
+     "deklaratsiya (1-ilova), sertifikatlash (2-ilova)"
+    ],
+    [
+     "Standartlar ro‘yxati",
+     "YeOIK Kollegiyasining 2015-yil 176-son qarori"
+    ]
+   ],
+   "src": [
+    {
+     "t": "Yevroosiyo iqtisodiy komissiyasi — TR TS «Bezopasnost avtomobilnyx dorog»",
+     "u": "https://eec.eaeunion.org/comission/department/deptexreg/tr/bezopAutodorog.php"
+    },
+    {
+     "t": "BI Komissiyasining 2011-yil 18-oktabrdagi 827-son qarori (zakon.uchet.kz)",
+     "u": "https://zakon.uchet.kz/rus/docs/H11T0000827"
+    }
+   ],
+   "tags": [
+    "TR TS 014/2011",
+    "texnik reglament",
+    "YeOII",
+    "yo‘l xavfsizligi",
+    "muvofiqlikni baholash"
+   ],
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "warm-mix-asphalt",
+   "title": "Iliq asfaltbeton (Warm Mix Asphalt, WMA)",
+   "cat": "tech",
+   "ctry": "us",
+   "lead": "Iliq asfaltbeton (WMA) — asfaltbeton qorishmasini an’anaviy issiq usuldagiga (HMA) qaraganda pastroq haroratda tayyorlash va zichlash imkonini beruvchi texnologiyalar umumiy nomi.",
+   "body": [
+    "FHWA ma’lumotiga ko‘ra, WMA qorishmalari odatda 300–350 °F (taxminan 150–175 °C) da tayyorlanadigan issiq asfaltbetonga nisbatan 30–120 °F pastroq haroratda ishlab chiqariladi. Texnologiyalar suv va suvli qo‘shimchalar (ko‘pirtirish), suv saqlovchi mineral qo‘shimchalar (masalan, seolitlar), kimyoviy qo‘shimchalar, mumlar va organik qo‘shimchalarga bo‘linadi.",
+    "Texnologiya dastlab Yevropada qo‘llanila boshlagan. AQSh mutaxassislari guruhi 2007-yil may oyida Belgiya, Fransiya, Germaniya va Norvegiyadagi tajribani o‘rganib, 2008-yilda FHWA-PL-08-007 hisobotini e’lon qilgan. Keyinchalik WMA FHWA ning «Every Day Counts» (EDC-1) innovatsiyalar dasturiga kiritilgan.",
+    "Pastroq harorat yoqilg‘i sarfini kamaytiradi: FHWA ga ko‘ra tejash odatda 20–35 foizni, ayrim hollarda 50 foizgacha yetadi. Yevropa hisobotida CO₂ va SO₂ chiqindilari 30–40 foizga, NOx 60–70 foizga, ishchilarga ta’sir qiluvchi bitum tutunlari 30–50 foizga kamaygani qayd etilgan.",
+    "WMA sekinroq soviydi, shu sababli qurilish mavsumini uzaytirish, qorishmani uzoqroq masofaga tashish va zichlashni yaxshilash imkonini beradi. FHWA qayd etishicha, 2009-yil holatida AQShning 40 dan ortiq shtatida WMA loyihalari amalga oshirilgan va bozorda 22 xil nomdagi WMA texnologiyasi taklif etilgan."
+   ],
+   "facts": [
+    [
+     "Haroratni pasaytirish",
+     "HMA ga nisbatan 30–120 °F (FHWA)"
+    ],
+    [
+     "Yoqilg‘i tejash",
+     "odatda 20–35 % (50 % gacha)"
+    ],
+    [
+     "Texnologiya turlari",
+     "ko‘pirtirish, seolitlar, kimyoviy, mum va organik qo‘shimchalar"
+    ],
+    [
+     "AQSh tajriba safari",
+     "2007-yil may (Yevropa)"
+    ],
+    [
+     "AQShda qo‘llanilishi",
+     "2009-yilda 40 dan ortiq shtat"
+    ]
+   ],
+   "src": [
+    {
+     "t": "FHWA — Warm-Mix Asphalt",
+     "u": "https://www.fhwa.dot.gov/pavement/asphalt/wma.cfm"
+    },
+    {
+     "t": "FHWA EDC-1 — Warm Mix Asphalt",
+     "u": "https://www.fhwa.dot.gov/INNOVATION/everydaycounts/edc-1/wma.cfm"
+    },
+    {
+     "t": "FHWA EDC-1 — WMA FAQs",
+     "u": "https://www.fhwa.dot.gov/INNOVATION/everydaycounts/edc-1/wma-faqs.cfm"
+    },
+    {
+     "t": "FHWA-PL-08-007 — Warm-Mix Asphalt: European Practice",
+     "u": "https://international.fhwa.dot.gov/pubs/pl08007/"
+    }
+   ],
+   "tags": [
+    "iliq asfaltbeton",
+    "WMA",
+    "asfaltbeton",
+    "energiya tejash",
+    "ekologiya"
+   ],
+   "updated": "2026-12-30"
   }
  ]
 }
