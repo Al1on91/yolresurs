@@ -82804,5 +82804,1124 @@
   "fileSize": 0,
   "createdAt": 1798517764618,
   "updatedAt": 1798517764618
+ },
+ {
+  "id": "a20261230-01",
+  "ident": "YR-20261230-01",
+  "title": "Safety Effectiveness of Left-Turn Traffic Calming Treatments (FHWA-HRT-27-039)",
+  "authors": [
+   "Texas A&M Transportation Institute",
+   "FHWA"
+  ],
+  "org": "FHWA / TTI (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "chapga burilish",
+   "svetoforli chorraha",
+   "CMF",
+   "left-turn traffic calming",
+   "безопасность движения",
+   "tubular markers"
+  ],
+  "abs": "FHWA poster (Dec 2026) on an empirical Bayes before-after evaluation of left-turn traffic calming at signalized intersections in six states and DC (2017–2025). Total crashes fell by about 13% (CMF 0.87); centerline tubular markers gave CMF 0.85 for all crashes and 0.53 for bicycle crashes.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-039.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chapga burilishni sekinlashtiruvchi choralarning xavfsizlik samaradorligi",
+    "ab": "Olti shtat va Kolumbiya okrugidagi svetoforli chorrahalarda (2017–2025) chapga buriluvchi transportni sekinlashtiruvchi choralar (o‘q chizig‘idagi quvursimon markerlar, ko‘tarma va h.k.) empirik Bayes usulida baholangan: umumiy avariyalar ~13% kamaygan (CMF 0,87), markerlar velosipedchilar bilan avariyalarni deyarli ikki barobar kamaytirgan (CMF 0,53). Toshkent va viloyat markazlaridagi gavjum chorrahalarda arzon, tez o‘rnatiladigan xavfsizlik chorasi sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836391,
+  "updatedAt": 1798604836391
+ },
+ {
+  "id": "a20261230-02",
+  "ident": "YR-20261230-02",
+  "title": "Analysis of the Safety Effectiveness of Roadway Departure Prevention ADAS Systems on Horizontal Curves of Interstate Highways (FHWA-HRT-27-019)",
+  "authors": [
+   "FHWA"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘ldan chiqib ketish",
+   "ADAS",
+   "egri uchastka",
+   "roadway departure",
+   "lane keeping",
+   "безопасность"
+  ],
+  "abs": "FHWA poster (Dec 2026) using 2015–2024 FARS fatal-crash data and quasi-induced exposure to estimate the effectiveness of lane departure warning, lane keeping and lane centering on interstate curves. Where speeding was involved, effectiveness reached about 43% on simple curves and 48% on reverse curves versus 17% on tangents.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-019.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Egri uchastkalarda yo‘ldan chiqib ketishning oldini oluvchi ADAS tizimlarining samaradorligi",
+    "ab": "AQSh magistrallarida 2015–2024 yillardagi halokatli avariyalar bazasi asosida qatordan chiqishni ogohlantirish va qatorda ushlab turish tizimlari baholangan: tezlik oshirilgan holatlarda oddiy egri uchastkalarda ~43%, S-simon egri uchastkalarda ~48% samaradorlik, to‘g‘ri uchastkalarda esa atigi 17%. Egri uchastkalarda halokatlarning 87% yo‘ldan chiqib ketish bilan bog‘liq. O‘zbekistonning tog‘li yo‘llari (Qamchiq, Taxtaqoracha) uchun yo‘l va avtomobil xavfsizligi tizimlarini birgalikda rejalashtirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836392,
+  "updatedAt": 1798604836392
+ },
+ {
+  "id": "a20261230-03",
+  "ident": "YR-20261230-03",
+  "title": "Operations and Safety Impacts of Connected and Automated Vehicles (CAVs) Under Imperfect Vehicle-to-Vehicles (V2Vs), Mixed Fleets, and Intersection Conflict Exposures (FHWA-HRT-27-021)",
+  "authors": [
+   "Pedram Beigi",
+   "et al.",
+   "FHWA"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "aloqador avtomatlashgan transport",
+   "CAV",
+   "V2V",
+   "mikrosimulyatsiya",
+   "SUMO",
+   "подключённые автомобили"
+  ],
+  "abs": "FHWA poster (Dec 2026) presenting trajectory-calibrated SUMO microsimulation (Waymo and TGSIM data) of connected and automated vehicles with V2V latency and packet loss. CAVs mainly reduced critical rear-end conflicts (about 4% vs 11% for human drivers) but did not improve pedestrian conflicts.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-021.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Nomukammal V2V aloqa sharoitida aloqador va avtomatlashgan transport vositalarining harakat va xavfsizlikka ta’siri",
+    "ab": "Waymo va TGSIM traektoriya ma’lumotlariga moslangan SUMO modelida V2V aloqa kechikishi (1 s) va 50% paket yo‘qotilishi sinovdan o‘tkazilgan. Avtomatlashgan avtomobillar orqadan urilish xavfli konfliktlarini ~11% dan ~4% gacha kamaytirgan, ammo piyodalar bilan konfliktlarda ustunlik bermagan. O‘zbekistonda kelajakdagi aqlli transport tizimlari va aralash oqimni rejalashtirish uchun ilmiy asos."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836393,
+  "updatedAt": 1798604836393
+ },
+ {
+  "id": "a20261230-04",
+  "ident": "YR-20261230-04",
+  "title": "Transferability and Exposure Sensitivity of HSM2 Network-Screening Segment SPFs (FHWA-HRT-27-017)",
+  "authors": [
+   "FHWA"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avariya prognozi",
+   "SPF",
+   "HSM",
+   "ikki qatorli yo‘l",
+   "safety performance function",
+   "прогноз ДТП"
+  ],
+  "abs": "FHWA presentation (Dec 2026) comparing six methods for transferring draft HSM2 safety performance functions for rural two-lane roads across five states (234,433 segments, 371,062 crashes, 2020–2024). The draft national SPFs overpredicted crashes in all comparisons; state-specific SPFs performed best.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-017.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "HSM2 avariya prognoz funksiyalarining boshqa hududlarga ko‘chirilishi",
+    "ab": "Qishloq ikki qatorli yo‘llar uchun Xavfsizlik qo‘llanmasi (HSM2) loyihasidagi avariya prognoz funksiyalari 5 shtatda (234 ming uchastka, 371 ming avariya) sinalgan: milliy funksiyalar barcha holatlarda avariyalarni oshirib ko‘rsatgan, eng aniq natijani mahalliy (shtatga xos) funksiyalar bergan. O‘zbekiston xorijiy modellarni to‘g‘ridan-to‘g‘ri ko‘chirmasdan, o‘z avariya ma’lumotlari asosida kalibrlashi zarurligini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836394,
+  "updatedAt": 1798604836394
+ },
+ {
+  "id": "a20261230-05",
+  "ident": "YR-20261230-05",
+  "title": "TRACES: Trajectory Research, Analysis, Correction, Exploration, and Simulation (FHWA-HRT-27-028)",
+  "authors": [
+   "FHWA Saxton Transportation Operations Laboratory"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "transport traektoriyalari",
+   "ochiq dasturiy ta’minot",
+   "trajectory data",
+   "harakat oqimi",
+   "траектории",
+   "ITS"
+  ],
+  "abs": "FHWA fact sheet (Dec 2026) introducing TRACES, an open-source modular toolbox for importing, filtering, stitching and quality-checking vehicle trajectory datasets, with space-time and shockwave visualisation. Source code is published on GitHub.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-028.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "TRACES — transport traektoriya ma’lumotlari bilan ishlash uchun ochiq platforma",
+    "ab": "FHWA dron va kamera orqali yig‘ilgan avtomobil traektoriyalarini import qilish, tozalash, birlashtirish va vaqt-makon diagrammalarida ko‘rsatish uchun bepul ochiq kodli vosita chiqardi (GitHub). O‘zbekistonda svetofor va chorrahalarni videokuzatuv ma’lumotlari asosida tahlil qiluvchi talabalar va mutaxassislar uchun tayyor bepul vosita."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836395,
+  "updatedAt": 1798604836395
+ },
+ {
+  "id": "a20261230-06",
+  "ident": "YR-20261230-06",
+  "title": "Quant CR for Transformative Bridge Asset Management",
+  "authors": [
+   "Bjorn Birgisson",
+   "Mi Geum Chorzepa",
+   "Sajib Saha",
+   "Adeyemi David Sowemimo"
+  ],
+  "org": "Jorjiya universiteti / ABC-UTC (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik aktivlarini boshqarish",
+   "LSTM",
+   "GIS",
+   "bridge deck",
+   "neyron tarmoq",
+   "мосты"
+  ],
+  "abs": "UTC final report (IBT/ABC-UTC-2024-C1-UGA01-Final, Dec 2025) combining GIS, graph-based network analysis and LSTM/GRU neural networks to forecast bridge deck condition from history, traffic, age and span. Applied to Georgia bridges, it identifies key performance factors and freight-network vulnerabilities.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94157",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "QUANT CR: ko‘priklarni boshqarishda yangi yondashuv",
+    "ab": "GIS, tarmoq grafi tahlili va LSTM/GRU neyron tarmoqlari birlashtirilib, har bir ko‘prik qatnov qismining holati tarix, transport yuklamasi, yosh va oraliq uzunligi bo‘yicha prognoz qilinadi; Jorjiya ko‘priklari misolida yuk tashish tarmog‘idagi zaif bo‘g‘inlar aniqlangan. O‘zbekistondagi eskirgan ko‘priklarni ta’mirlash navbatini ma’lumotlar asosida belgilashda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836396,
+  "updatedAt": 1798604836396
+ },
+ {
+  "id": "a20261230-07",
+  "ident": "YR-20261230-07",
+  "title": "Needs Assessment and Knowledge Base Development Towards Developing a Comprehensive, Human-centered, Risk-based Decision Support System for Prioritizing Bridge Projects",
+  "authors": [
+   "IBT/ABC Tier-1 University Transportation Center"
+  ],
+  "org": "ABC-UTC (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik loyihalari ustuvorligi",
+   "xavf asosida qaror",
+   "fragility",
+   "bridge prioritization",
+   "мосты",
+   "риск"
+  ],
+  "abs": "UTC final report (Jan 2024–Sep 2025) proposing a risk-based decision support system for bridge projects that combines structural fragility and NBI data, access to hospitals and groceries, demographics and replacement cost. A Duval County (Florida) case study shows that the bridges with the largest systemic consequences are not always those with the lowest condition ratings.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94153",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik loyihalarini ustuvorlashtirish uchun inson omiliga yo‘naltirilgan, xavf asosidagi qaror qabul qilish tizimi",
+    "ab": "Ko‘priklarni tanlashda faqat texnik holat emas, balki konstruktiv xavf, kasalxona va do‘konlarga yetib borish, aholi tarkibi va almashtirish narxi birgalikda hisobga olinadi; Florida misolida eng yomon holatdagi ko‘prik har doim eng muhimi emasligi ko‘rsatilgan. O‘zbekistonda cheklangan byudjetni ko‘priklarni ta’mirlashga taqsimlashda foydali metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836397,
+  "updatedAt": 1798604836397
+ },
+ {
+  "id": "a20261230-08",
+  "ident": "YR-20261230-08",
+  "title": "Investigating the Aging Behavior of Asphalt Binders at Different Production Stages and During the Service Life of the Pavement (FHWA-OK-26-01)",
+  "authors": [
+   "Mohamed Elkashef",
+   "Debakanta Mishra",
+   "Sina Mousavi Rad",
+   "Michael Olagunju",
+   "Mehdi Sadeghi",
+   "Adeoluwa Gbolade"
+  ],
+  "org": "Oklahoma shtat universiteti / ODOT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bitum eskirishi",
+   "IDEAL-CT",
+   "RAP",
+   "asfaltbeton",
+   "binder aging",
+   "старение битума"
+  ],
+  "abs": "Oklahoma DOT final report (FHWA-OK-26-01, Nov 2025) testing 36 Oklahoma asphalt mixtures. Long-term oven aging strongly reduced IDEAL-CT cracking resistance; NMAS, RAP content and binder grade significantly affected CTIndex, and an IDT-HT strength of 240 kPa is proposed as a production acceptance threshold for rutting.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92750",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt bog‘lovchining ishlab chiqarish bosqichlari va xizmat davrida eskirishi",
+    "ab": "Oklaxomadagi 36 ta asfaltbeton aralashmasi sinovidan o‘tgan: uzoq muddatli pechda eskirtirish yoriqbardoshlikni (IDEAL-CT) keskin pasaytirgan, RAP ulushi, maksimal fraksiya va bitum markasi sezilarli ta’sir qilgan; izlanish qarshiligi uchun IDT-HT ≥240 kPa qabul mezoni taklif qilingan. Issiq va quyoshli O‘zbekistonda bitum tez eskirishi sababli qabul mezonlarini ishlab chiqishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836398,
+  "updatedAt": 1798604836398
+ },
+ {
+  "id": "a20261230-09",
+  "ident": "YR-20261230-09",
+  "title": "Asphalt Paving Handbook (2025 Edition, Updated With Video Links)",
+  "authors": [
+   "Mark Buncher",
+   "Danny Gierhart",
+   "Mark Blow",
+   "Dave Johnson",
+   "Greg Harder"
+  ],
+  "org": "NAPA (AQSh)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt yotqizish",
+   "qo‘llanma",
+   "zichlash",
+   "asphalt paving",
+   "mix design",
+   "укладка асфальта"
+  ],
+  "abs": "National Asphalt Pavement Association handbook (2025 edition, April 2025) on best practices for paving roads and airfields: structural design, materials, mix design, plant production, surface preparation, laydown, compaction and quality assurance, with embedded instructional video links.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92679",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt yotqizish qo‘llanmasi (2025 yil nashri)",
+    "ab": "AQSh Asfalt qoplamalari assotsiatsiyasining amaliy qo‘llanmasi: loyihalash, materiallar tanlash, aralashma tarkibi, zavodda tayyorlash, asosni tayyorlash, yotqizish, zichlash va sifat nazorati bo‘yicha eng yaxshi amaliyotlar, video havolalar bilan. O‘zbekiston yo‘l pudratchilari va texnik nazoratchilari uchun tayyor o‘quv materiali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836399,
+  "updatedAt": 1798604836399
+ },
+ {
+  "id": "a20261230-10",
+  "ident": "YR-20261230-10",
+  "title": "Sustaining Performance of ASR-Affected Pavements: Effective Practices and Insights (MnDOT 2025-29)",
+  "authors": [
+   "Fatih Bektas"
+  ],
+  "org": "MnDOT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ishqor-kremnezem reaksiyasi",
+   "ASR",
+   "sement-beton qoplama",
+   "ta’mirlash",
+   "ultrasonic tomography",
+   "бетонные покрытия"
+  ],
+  "abs": "Minnesota DOT report 2025-29 evaluating maintenance and rehabilitation strategies for concrete pavements built in the 1980s–1990s that still show alkali-silica reaction distress, using Ride Quality Index and Surface Rating histories, field inspections and ultrasonic tomography.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/87595",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ishqor-kremnezem reaksiyasi (ASR) shikastlagan beton qoplamalarni saqlab qolish amaliyoti",
+    "ab": "Minnesotada 1980–90-yillarda qurilgan va ASR yemirilishiga uchragan sement-beton qoplamalar uchun ta’mirlash strategiyalari harakat sifati indeksi tarixlari, dala ko‘riklari va ultratovush tomografiyasi asosida baholangan. O‘zbekistonda quriladigan sement-beton yo‘llar uchun to‘ldiruvchilarni ASRga tekshirish va mavjud qoplamalarni ta’mirlash muhimligini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836400,
+  "updatedAt": 1798604836400
+ },
+ {
+  "id": "a20261230-11",
+  "ident": "YR-20261230-11",
+  "title": "Optimizing the Planning of Precast Concrete Bridge Construction Methods to Maximize Durability, Safety, and Sustainability (UI-23-RP-05)",
+  "authors": [
+   "Khaled El-Rayes",
+   "Ernest-John Ignacio",
+   "Hadil Helaly"
+  ],
+  "org": "Illinois universiteti / TRANS-IPIC (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yig‘ma temirbeton ko‘prik",
+   "mashinaviy o‘qitish",
+   "optimallashtirish",
+   "precast bridge",
+   "NBI",
+   "сборные мосты"
+  ],
+  "abs": "TRANS-IPIC UTC final report (Dec 2025) developing machine-learning models that predict deck condition ratings of cast-in-place and precast bridges from NBI data, a decision support tool for choosing construction methods, and a multi-objective optimisation model for precast bridge projects.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/89212",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yig‘ma beton ko‘priklar qurilish usullarini rejalashtirishni optimallashtirish",
+    "ab": "Monolit va yig‘ma ko‘priklar qatnov qismi holatini NBI ma’lumotlari asosida prognozlovchi mashinaviy o‘qitish modellari, qurilish usulini tanlash vositasi va chidamlilik–xavfsizlik–barqarorlikni birga hisobga oluvchi optimallashtirish modeli ishlab chiqilgan. O‘zbekistonda yig‘ma ko‘prik elementlaridan foydalanishni kengaytirishda qaror qabul qilish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836401,
+  "updatedAt": 1798604836401
+ },
+ {
+  "id": "a20261230-12",
+  "ident": "YR-20261230-12",
+  "title": "Traffic Disruption-Free Bridge Inspection Initiative with Robotic Systems (cmr 25-011)",
+  "authors": [
+   "Genda Chen",
+   "Zhenhua Shi",
+   "Son Nguyen",
+   "Mohammad Hossein Afsharmovahed",
+   "Peter Damilola Ogunjinmi",
+   "Ying Zhuo"
+  ],
+  "org": "Missuri fan va texnologiya universiteti / MoDOT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik ko‘rigi",
+   "dron",
+   "robot",
+   "payvand nuqsonlari",
+   "bridge inspection",
+   "обследование мостов"
+  ],
+  "abs": "Missouri DOT / FHWA pooled-fund final report (cmr 25-011, Sep 2025) evaluating the BIRDS robotic platform (drones, crawlers and hybrid vehicles) on 59 bridges for inspection without lane closures. Vision-based machine learning detected and quantified weld defects in steel bridges in real time.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/86977",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Harakatni to‘xtatmasdan robot tizimlari yordamida ko‘priklarni ko‘rikdan o‘tkazish",
+    "ab": "BIRDS robot tizimi (dronlar, devorga yopishib harakatlanuvchi robotlar va gibrid qurilmalar) 59 ta ko‘prikda sinalgan; kompyuter ko‘rishi po‘lat ko‘priklardagi payvand nuqsonlarini real vaqtda aniqlagan. O‘zbekistonda yo‘l harakatini yopmasdan, xavfsiz va tez ko‘prik ko‘rigini tashkil etish uchun istiqbolli texnologiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836402,
+  "updatedAt": 1798604836402
+ },
+ {
+  "id": "a20261230-13",
+  "ident": "YR-20261230-13",
+  "title": "Balanced Mix Design: Evaluation of Cracking Tests for Airfield Pavements, Final Report",
+  "authors": [
+   "Imad L. Al-Qadi",
+   "Eshan Dave",
+   "Hasan Ozer",
+   "et al."
+  ],
+  "org": "AAPTP / NAPA / FAA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "muvozanatli aralashma loyihasi",
+   "BMD",
+   "I-FIT",
+   "SCB",
+   "yoriqbardoshlik",
+   "трещиностойкость"
+  ],
+  "abs": "AAPTP (NAPA–FAA) final report (Aug 2026) evaluating asphalt cracking tests for balanced mix design. It recommends the simplified low-temperature SCB test (LCI threshold 15), I-FIT (Flexibility Index ≥7 for short-term aged specimens) and the DONUT test (index ≥6); the CT Index test was judged less reliable.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/93462/dot_93462_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Muvozanatli aralashma loyihasi: aerodrom qoplamalari uchun yoriqbardoshlik sinovlarini baholash",
+    "ab": "Illinoys, Nyu-Xempshir va Arizona universitetlari asfaltbeton yoriqbardoshlik sinovlarini taqqoslagan: past haroratda SLT-SCB (LCI ≥15), xizmat haroratida I-FIT (FI ≥7) va DONUT (≥6) tavsiya etilgan, CT Index esa kamroq ishonchli deb topilgan. Natijalar avtomobil yo‘llari uchun ham qo‘llanadi — O‘zbekistonda BMD usulini joriy etishda sinov tanlash bo‘yicha aniq tavsiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836403,
+  "updatedAt": 1798604836403
+ },
+ {
+  "id": "a20261230-14",
+  "ident": "YR-20261230-14",
+  "title": "Advanced Technologies for Airfield Pavement Projects",
+  "authors": [
+   "Y. Richard Kim",
+   "Nooralhuda F. Saleh",
+   "Felipe Pivetta"
+  ],
+  "org": "AAPTP / NAPA / FAA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "innovatsion texnologiyalar",
+   "asfalt qoplama",
+   "qurilish nazorati",
+   "advanced technologies",
+   "synthesis",
+   "инновации"
+  ],
+  "abs": "AAPTP final report (Aug 2026) synthesising advanced technologies for asphalt pavement projects: 10,677 article titles and abstracts from over 30 repositories were screened into 9 technology families and 97 candidates, 51 technologies were evaluated, and 59 expert survey responses were used to rank impact and feasibility.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94396/dot_94396_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Aerodrom qoplamalari loyihalari uchun ilg‘or texnologiyalar",
+    "ab": "10 677 ta ilmiy manbadan 97 ta istiqbolli texnologiya ajratilib, ulardan 51 tasi ta’sir va amalga oshirish imkoniyati bo‘yicha baholangan (sensorlar, intellektual zichlash, nazorat usullari va h.k.); 59 ta mutaxassis so‘rovi o‘tkazilgan. Yo‘l qurilishida qaysi innovatsiyani birinchi navbatda joriy etishni tanlashda O‘zbekiston uchun tayyor xarita."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836404,
+  "updatedAt": 1798604836404
+ },
+ {
+  "id": "a20261230-15",
+  "ident": "YR-20261230-15",
+  "title": "Local Roads Research Forum under TPF-5(495): 2023 Technology Exchange on Low Volume Road Design, Construction and Maintenance",
+  "authors": [
+   "Colleen Bos",
+   "Kirsten Seeber",
+   "Vanessa Goetz",
+   "Khyle Clute"
+  ],
+  "org": "Iowa DOT / FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "mahalliy yo‘llar",
+   "kam harakatli yo‘llar",
+   "tadqiqot dasturi",
+   "low volume roads",
+   "county roads",
+   "местные дороги"
+  ],
+  "abs": "Iowa DOT pooled-fund final report (May 2026) on a forum of six state DOTs, county engineers, universities and AASHTO on research for low-volume and local roads, describing local road research programmes and funding (e.g. Minnesota LRRB about $5.9 million per year) and research needs.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/91864/dot_91864_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mahalliy yo‘llar tadqiqot forumi: kam harakatli yo‘llarni loyihalash, qurish va saqlash",
+    "ab": "Olti shtat transport departamenti, okrug muhandislari va universitetlar mahalliy yo‘llar bo‘yicha tadqiqot dasturlari, moliyalash (masalan, Minnesota yiliga ~5,9 mln $) va dolzarb masalalarni muhokama qilgan. O‘zbekistonda ichki xo‘jalik va qishloq yo‘llari uchun alohida ilmiy-amaliy dastur tuzishda namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836405,
+  "updatedAt": 1798604836405
+ },
+ {
+  "id": "a20261230-16",
+  "ident": "YR-20261230-16",
+  "title": "Examine the Impact of Vehicle Automation Levels on Road Safety in Rural Areas",
+  "authors": [
+   "Emmanuel Kidando",
+   "Josiah S. Owusu-Danquah",
+   "Abdul S. Ngereza"
+  ],
+  "org": "Klivlend shtat universiteti / R-SEAT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "qishloq yo‘llari",
+   "ADAS",
+   "avtomatlashtirish darajasi",
+   "Bayes tarmog‘i",
+   "rural safety",
+   "ДТП"
+  ],
+  "abs": "R-SEAT UTC final report (Feb 2025) analysing 11,238 rear-end and 1,971 sideswipe crashes in 49 rural Ohio counties (2017–2023) with topic modelling and Bayesian networks. Vehicles with driver-assistance systems were less likely to be in fatal or severe crashes than Level 0 vehicles.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/94078/dot_94078_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtomatlashtirish darajasining qishloq yo‘llaridagi xavfsizlikka ta’siri",
+    "ab": "Ogayo shtatining 49 qishloq okrugidagi 13 mingdan ortiq avariya tahlil qilingan: haydovchiga yordam tizimlari (ADAS) bor avtomobillar og‘ir va halokatli avariyalarga kamroq tushgan. O‘zbekistonda qishloq yo‘llaridagi avariyalarni tahlil qilish va transport parkini yangilash siyosatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836406,
+  "updatedAt": 1798604836406
+ },
+ {
+  "id": "a20261230-17",
+  "ident": "YR-20261230-17",
+  "title": "Local Calibration of AASHTOWare Pavement ME Design Coefficients for VDOT's Upgrade to Web-Based Software (VTRC 27-R05)",
+  "authors": [
+   "Elizabeth Turochy",
+   "Mesbah Ahmed",
+   "Harikrishnan Nair"
+  ],
+  "org": "VTRC / VDOT (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "mexanik-empirik loyihalash",
+   "Pavement ME",
+   "mahalliy kalibrlash",
+   "MEPDG",
+   "yo‘l to‘shamasi",
+   "калибровка"
+  ],
+  "abs": "Virginia Transportation Research Council report 27-R05 (2026) recalibrating distress-model coefficients of the web-based AASHTOWare Pavement ME (version 3) for flexible, semi-rigid and CRCP pavements using VDOT pavement management data, with recommendations for implementation, training and periodic recalibration.",
+  "link": "https://vtrc.virginia.gov/reports/all-reports/27-r05/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Pavement ME dasturining veb versiyasi uchun koeffitsiyentlarni mahalliy kalibrlash (Virjiniya)",
+    "ab": "130 ming qator-mildan ortiq yo‘lga ega Virjiniya transport departamenti egiluvchan, yarim qattiq va uzluksiz armaturalangan beton qoplamalar uchun yemirilish modellari koeffitsiyentlarini o‘z yo‘l holati bazasi asosida qayta kalibrlagan. O‘zbekistonda mexanik-empirik loyihalashga o‘tishda mahalliy kalibrlash qanday bajarilishini ko‘rsatuvchi amaliy namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836407,
+  "updatedAt": 1798604836407
+ },
+ {
+  "id": "a20261230-18",
+  "ident": "YR-20261230-18",
+  "title": "PAV TPF 1542: Advance New Pavement Technologies, TPF-5(478) — Research Note (May 2026)",
+  "authors": [
+   "Caltrans DRISI"
+  ],
+  "org": "Caltrans (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yangi qoplama texnologiyalari",
+   "pooled fund",
+   "BMD",
+   "innovatsiya",
+   "pavement technologies",
+   "инновации"
+  ],
+  "abs": "Caltrans research note (May 2026) on the FHWA-led pooled fund TPF-5(478) for demonstrating innovative pavement technologies: FHWA contributes $2 million per year, partners can receive up to $250,000 and 100 hours of technical assistance, with progress such as North Dakota and Texas balanced-mix-design field sections.",
+  "link": "https://dot.ca.gov/-/media/dot-media/programs/research-innovation-system-information/documents/research-notes/task4186-rns-05-26-a11y.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yangi qoplama texnologiyalarini rivojlantirish bo‘yicha qo‘shma fond (TPF-5(478))",
+    "ab": "FHWA yiliga 2 mln $ ajratib, shtatlarga innovatsion qoplama texnologiyalarini sinashda 250 ming $ gacha mablag‘ va texnik yordam beradi; Shimoliy Dakota va Texasda muvozanatli aralashma loyihasi (BMD) bo‘yicha sinov uchastkalari qurilgan. O‘zbekistonda innovatsiyalarni sinov uchastkalari orqali bosqichma-bosqich joriy etish mexanizmiga namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836408,
+  "updatedAt": 1798604836408
+ },
+ {
+  "id": "a20261230-19",
+  "ident": "YR-20261230-19",
+  "title": "California Amendments to the AASHTO LRFD Bridge Design Specifications (2024 Tenth Edition) — Foreword and Preface (November 2026)",
+  "authors": [
+   "Caltrans Division of Engineering Services"
+  ],
+  "org": "Caltrans (AQSh)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik loyihalash normasi",
+   "LRFD",
+   "Kaliforniya tuzatishlari",
+   "bridge design",
+   "seysmik",
+   "проектирование мостов"
+  ],
+  "abs": "Caltrans front matter (Nov 2026) for the California Amendments to the AASHTO LRFD Bridge Design Specifications, 10th Edition. Caltrans adopted the amended 10th edition as its primary bridge design specification effective 1 December 2026, mandatory for projects with type selection approved from 1 January 2027.",
+  "link": "https://dot.ca.gov/-/media/dot-media/programs/engineering/documents/caamendments/202611-amendments10thedition-preface-a11y.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "AASHTO LRFD ko‘prik loyihalash spetsifikatsiyasi 10-nashriga Kaliforniya tuzatishlari",
+    "ab": "Kaliforniya transport departamenti LRFD 10-nashrini o‘z tuzatishlari bilan 2026 yil 1 dekabrdan asosiy ko‘prik loyihalash normasi sifatida qabul qildi; 2027 yil 1 yanvardan tur tanlovi tasdiqlangan loyihalar uchun majburiy. Seysmik hududdagi shtat tajribasi — O‘zbekistonda xalqaro normani milliy tuzatishlar bilan moslashtirish uchun namuna. AASHTO asosiy matni pullik: https://store.transportation.org/"
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836409,
+  "updatedAt": 1798604836409
+ },
+ {
+  "id": "a20261230-20",
+  "ident": "YR-20261230-20",
+  "title": "Research Digest, March 2026 (TxDOT Research Library)",
+  "authors": [
+   "TxDOT Research and Technology Implementation Division",
+   "Center for Transportation Research, UT Austin"
+  ],
+  "org": "TxDOT / CTR (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "tadqiqot dayjesti",
+   "FDR",
+   "GPR",
+   "asfalt sinovlari",
+   "Texas",
+   "обзор исследований"
+  ],
+  "abs": "TxDOT research digest (March 2026) summarising 15 recent research reports, e.g. Item 300 asphalt test procedures, bent-to-column connections, full-depth reclamation without cement (lime as 1:1 substitute), pavement widening practices, climate hazards for transport assets and air-coupled GPR selection.",
+  "link": "https://library.ctr.utexas.edu/digest/digest2603.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Texas transport departamenti tadqiqot dayjesti (2026 yil mart)",
+    "ab": "15 ta yangi hisobot qisqacha bayoni: asfalt sinov usullari, to‘liq chuqurlikda qayta tiklash (FDR)da sement o‘rniga ohak qo‘llash, yo‘lni kengaytirish amaliyoti, iqlim xavflari (eng xavflisi — suv toshqini), havo-antennali georadar tanlash va h.k. O‘zbekiston mutaxassislari uchun AQShning so‘nggi amaliy natijalariga tez kirish vositasi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836410,
+  "updatedAt": 1798604836410
+ },
+ {
+  "id": "a20261230-21",
+  "ident": "YR-20261230-21",
+  "title": "Dynamic Response-Based Bridge Monitoring and Structural Assessment: A Structured Scoping Review and Evidence Inventory",
+  "authors": [
+   "Muhammad Ziad Bacha",
+   "Mario Lucio Puppio",
+   "Marco Zucca",
+   "Mauro Sassu"
+  ],
+  "org": "Kalyari universiteti (Italiya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik monitoringi",
+   "dinamik javob",
+   "tebranish chastotasi",
+   "SHM",
+   "bridge monitoring",
+   "мониторинг мостов"
+  ],
+  "abs": "Open-access review in Infrastructures (MDPI) 11, 134 (April 2026), doi 10.3390/infrastructures11040134, mapping 4,337 records on vibration-based bridge monitoring. It concludes that natural frequencies are sensitive to stiffness loss but strongly confounded by temperature and boundary conditions, so damage localisation needs denser sensing.",
+  "link": "https://iris.unica.it/retrieve/fa500bbc-6211-4fe3-9760-b127dd221887/infrastructures-11-00134.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dinamik javob asosida ko‘priklarni monitoring qilish va baholash: qamrovli sharh",
+    "ab": "4 337 ta manba tahlili ko‘rsatishicha, ko‘prik xususiy chastotalari bikrlik kamayishini sezadi, ammo harorat va tayanch sharoitlari kuchli xalaqit beradi; shikast joyini aniqlash uchun zichroq sensorlar kerak. Yozda +45°C va qishda sovuq bo‘ladigan O‘zbekistonda ko‘prik monitoringi tizimlarida harorat ta’sirini albatta hisobga olish zarurligini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836411,
+  "updatedAt": 1798604836411
+ },
+ {
+  "id": "a20261230-22",
+  "ident": "YR-20261230-22",
+  "title": "The self-healing performance of asphalt binder and mixtures: a state-of-the-art review",
+  "authors": [
+   "Zahraa Jwaida",
+   "Anmar Dulaimi",
+   "Md Azree Othuman Mydin",
+   "Yasir N. Kadhim",
+   "Shakir Al-Busaltan"
+  ],
+  "org": "Liverpul Jon Murs universiteti (Buyuk Britaniya) / Karbalo universiteti (Iroq)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "o‘z-o‘zini tiklovchi asfalt",
+   "induksion isitish",
+   "mikrokapsula",
+   "self-healing",
+   "bitum",
+   "самовосстановление"
+  ],
+  "abs": "Review in Innovative Infrastructure Solutions 9:247 (2024), doi 10.1007/s41062-024-01547-w, covering self-healing mechanisms of asphalt binders and mixtures (surface energy, diffusion, capillary flow) and technologies such as encapsulated rejuvenators, induction heating and microwave heating, with identified research gaps.",
+  "link": "https://researchonline.ljmu.ac.uk/id/eprint/23953/1/The%20self-healing%20performance%20of%20asphalt%20binder%20and%20mixtures%20a%20state-of-the-art%20review.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt bog‘lovchi va aralashmalarning o‘z-o‘zini tiklash xususiyati: zamonaviy sharh",
+    "ab": "Asfaltdagi mikroyoriqlarning o‘z-o‘zidan bitishi mexanizmlari va uni kuchaytiruvchi texnologiyalar — regenerator to‘ldirilgan mikrokapsulalar, po‘lat tolali asfaltni induksion va mikroto‘lqinli isitish — ko‘rib chiqilgan, ilmiy bo‘shliqlar ko‘rsatilgan. O‘zbekistonda qoplama xizmat muddatini uzaytirish va ta’mir xarajatlarini kamaytirish bo‘yicha yangi tadqiqot yo‘nalishi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836412,
+  "updatedAt": 1798604836412
+ },
+ {
+  "id": "a20261230-23",
+  "ident": "YR-20261230-23",
+  "title": "Effects of Changes in Runoff Characteristics on Asphalt Mixtures' Performance Against Low-Temperature Cracking",
+  "authors": [
+   "Mehdi Mehdinazar",
+   "Ali Abdi Kordani",
+   "Mahyar Arabani"
+  ],
+  "org": "Results in Engineering (Eron)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "past haroratli yoriqlar",
+   "oqova suv pH",
+   "seolit",
+   "asfaltbeton",
+   "low-temperature cracking",
+   "трещины"
+  ],
+  "abs": "Open-access article in Results in Engineering 24, 103246 (Dec 2024). Twelve hot-mix asphalt mixtures with two binders, two zeolite levels and limestone or siliceous aggregate were exposed to runoff of pH 5–9; acidic or basic runoff raised low-temperature cracking potential by up to 32%, while zeolite improved fracture toughness and energy by up to 25%.",
+  "link": "https://doaj.org/article/f796e70ded6b4bf5b173834e11296363",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Oqova suv xususiyatlari o‘zgarishining asfaltbeton past haroratli yoriqbardoshligiga ta’siri",
+    "ab": "pH 5–9 bo‘lgan suv ta’sirida asfaltbetonning past haroratda yorilish moyilligi 32% gacha oshgan, seolit qo‘shimchasi esa sinish qattiqligini 25% gacha yaxshilagan. O‘zbekistonning sho‘rlangan, ishqoriy tuproqli hududlarida (Qoraqalpog‘iston, Xorazm) yo‘l qoplamalarini tanlashda muhim natija."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836413,
+  "updatedAt": 1798604836413
+ },
+ {
+  "id": "a20261230-24",
+  "ident": "YR-20261230-24",
+  "title": "Comparative Study between Recycled Fine and Coarse Aggregate Used in Roller Compacted Concrete Pavement",
+  "authors": [
+   "Mustafa Q. Khalid",
+   "Zena K. Abbas"
+  ],
+  "org": "Journal of Engineering, Bag‘dod universiteti (Iroq)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "katok bilan zichlangan beton",
+   "qayta ishlangan to‘ldiruvchi",
+   "RCC",
+   "recycled aggregate",
+   "beton qoplama",
+   "укатанный бетон"
+  ],
+  "abs": "Open-access article in Journal of Engineering 29(10), 2023, doi 10.31026/j.eng.2023.10.03. Replacing 10–20% of coarse or fine natural aggregate with recycled concrete aggregate in roller-compacted concrete pavement lowered compressive, tensile and flexural strength and raised absorption, with partial recovery at 90 days.",
+  "link": "https://doaj.org/article/53e5ab2fc58442ad8b26fd57b47d1f6d",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Katok bilan zichlangan beton qoplamada qayta ishlangan mayda va yirik to‘ldiruvchilarni taqqoslash",
+    "ab": "Qayta ishlangan beton to‘ldiruvchisi 10–20% almashtirilganda RCC qoplama mustahkamligi pasayib, suv shimishi oshgan, ammo 90 kunda qisman tiklangan (gidratlanmagan sement hisobiga). O‘zbekistonda buzilgan beton chiqindilarini mahalliy yo‘llar uchun RCC qoplamalarda ishlatish chegaralarini belgilashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836414,
+  "updatedAt": 1798604836414
+ },
+ {
+  "id": "a20261230-25",
+  "ident": "YR-20261230-25",
+  "title": "A literature review: AI models for road safety for prediction of crash frequency and severity",
+  "authors": [
+   "M. S. Butt",
+   "M. A. Shafique"
+  ],
+  "org": "Discover Civil Engineering, Springer (xalqaro)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "avariya prognozi",
+   "mashinaviy o‘qitish",
+   "crash severity",
+   "road safety",
+   "ИИ"
+  ],
+  "abs": "Open-access review in Discover Civil Engineering 2, 99 (2025), doi 10.1007/s44290-025-00255-3, tracing crash frequency and severity models from ordered probit to neural networks, deep learning and real-time prediction, and discussing data needs and limitations.",
+  "link": "https://link.springer.com/article/10.1007/s44290-025-00255-3",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l xavfsizligi uchun sun’iy intellekt modellari: avariyalar soni va og‘irligini prognozlash bo‘yicha sharh",
+    "ab": "Klassik statistik modellardan neyron tarmoqlar, chuqur o‘qitish va real vaqt prognoziga qadar avariya modellari tizimlashtirilgan; ma’lumot sifati va talablari muhokama qilingan. O‘zbekistonda YHXB avariya bazasi asosida xavfli uchastkalarni aniqlash tizimini yaratmoqchi bo‘lgan tadqiqotchilar uchun boshlang‘ich manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836415,
+  "updatedAt": 1798604836415
+ },
+ {
+  "id": "a20261230-26",
+  "ident": "YR-20261230-26",
+  "title": "Chemo-rheological Characterization of Asphalt Binders Using Different Aging Processes (PhD thesis)",
+  "authors": [
+   "Aditi Sharma"
+  ],
+  "org": "Vaterloo universiteti (Kanada)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "bitum eskirishi",
+   "UV eskirish",
+   "SBS",
+   "reologiya",
+   "старение битума"
+  ],
+  "abs": "PhD thesis, University of Waterloo, Civil and Environmental Engineering, 2025 (open access). It combines chemical and rheological testing with PCA and k-means clustering to classify binder types and aging states; SBS modification slowed thermo-oxidative aging, while in a UV chamber ZDC was ineffective and ascorbic acid accelerated aging.",
+  "link": "https://uwspace.uwaterloo.ca/items/91e6fd2d-217c-4cb9-9138-a2b52165564c/full",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli eskirtirish usullari yordamida asfalt bog‘lovchilarni kimyoviy-reologik tavsiflash (PhD dissertatsiya)",
+    "ab": "Bitumlar issiqlik-oksidlanish va ultrabinafsha nur ta’sirida eskirtirilib, kimyoviy va reologik sinovlar hamda klasterlash usullari bilan tasniflangan: SBS polimer eskirishni sekinlashtirgan, ayrim antioksidantlar UV ta’sirida samarasiz bo‘lgan. Quyoshli kunlar ko‘p bo‘lgan O‘zbekistonda UV eskirishini hisobga olgan holda bitum va qo‘shimchalar tanlash uchun muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836416,
+  "updatedAt": 1798604836416
+ },
+ {
+  "id": "a20261230-27",
+  "ident": "YR-20261230-27",
+  "title": "NMR Relaxometry Approach for The Detection of Asphalt Binder Performance Properties (PhD dissertation)",
+  "authors": [
+   "Rebecca Herndon"
+  ],
+  "org": "Missuri fan va texnologiya universiteti (AQSh)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "NMR relaksometriya",
+   "bitum sifati",
+   "regeneratsiya",
+   "asphalt binder",
+   "ЯМР"
+  ],
+  "abs": "Ph.D. dissertation in Civil Engineering, Missouri University of Science and Technology, Spring 2025 (open access). It applies 1H NMR T1 relaxation to evaluate modified binders under standard and UV aging, binder content in hot-mix asphalt and rejuvenation, introducing a new performance parameter and a standardised sample-preparation method.",
+  "link": "https://scholarsmine.mst.edu/doctoral_dissertations/3379",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt bog‘lovchi xususiyatlarini NMR relaksometriya usulida aniqlash (PhD dissertatsiya)",
+    "ab": "Bitum sifati, eskirishi, aralashmadagi bitum miqdori va regeneratsiya samarasini tez aniqlash uchun yadro magnit rezonansi (T1 relaksatsiya) usuli ishlab chiqilgan, yangi ko‘rsatkich va namuna tayyorlash usuli taklif qilingan. O‘zbekistonda import va mahalliy bitum sifatini tezkor nazorat qilishda istiqbolli usul."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836417,
+  "updatedAt": 1798604836417
+ },
+ {
+  "id": "a20261230-28",
+  "ident": "YR-20261230-28",
+  "title": "Asphalt durability improvements by way of specification advancements (PhD dissertation)",
+  "authors": [
+   "Jessica V. Lewis"
+  ],
+  "org": "Missisipi shtat universiteti (AQSh)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "asfalt chidamliligi",
+   "dala eskirishi",
+   "Cantabro",
+   "AASHTO R28",
+   "долговечность асфальтобетона"
+  ],
+  "abs": "Ph.D. dissertation, Mississippi State University, May 2025 (open access). 78 mixtures and 9 binders were followed for up to 10 years of field aging; Cantabro mass loss on cores detected field aging, and 20 h PAV aging simulated over 5 years of aging below the surface but only about 2 years in the top 1.3 cm, leading to proposed updates to AASHTO T 401.",
+  "link": "https://scholarsjunction.msstate.edu/td/6525",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Spetsifikatsiyalarni takomillashtirish orqali asfalt chidamliligini oshirish (PhD dissertatsiya)",
+    "ab": "78 ta aralashma va 9 ta bitum 10 yilgacha dalada kuzatilgan: Cantabro sinovi dala eskirishini aniqlagan, standart PAV eskirtirish (20 soat) qoplama ichki qismida 5 yildan ortiq, ammo yuza 1,3 sm qatlamida atigi ~2 yillik eskirishga teng ekani aniqlangan. O‘zbekistonning issiq iqlimida yuza qatlam tez eskirishini hisobga olib sinov talablarini qayta ko‘rib chiqish zarurligini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836418,
+  "updatedAt": 1798604836418
+ },
+ {
+  "id": "a20261230-29",
+  "ident": "YR-20261230-29",
+  "title": "Data-driven structure health monitoring (SHM) using wireless sensor network (PhD thesis)",
+  "authors": [
+   "Mingzhe Gao"
+  ],
+  "org": "Sidney texnologiya universiteti (Avstraliya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "ko‘prik monitoringi",
+   "simsiz sensorlar",
+   "CNN",
+   "structural health monitoring",
+   "мониторинг мостов"
+  ],
+  "abs": "PhD thesis, University of Technology Sydney, 2025 (open access). It develops a damage-classification method for short- and medium-span road bridges that applies synchrosqueezing transforms to vehicle and bridge responses and fuses them in a dual-stream convolutional neural network, validated numerically and experimentally.",
+  "link": "https://opus.lib.uts.edu.au/handle/10453/191094",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Simsiz sensor tarmog‘i yordamida ma’lumotlarga asoslangan konstruksiya holatini monitoring qilish (PhD dissertatsiya)",
+    "ab": "Qisqa va o‘rta oraliqli yo‘l ko‘priklari uchun avtomobil va ko‘prik tebranish signallarini sinxrosiqish o‘zgartirishlari bilan qayta ishlab, ikki oqimli konvolyutsion neyron tarmoqda shikastni tasniflash usuli yaratilgan va tajribada tasdiqlangan. O‘zbekistondagi ko‘plab kichik ko‘priklarni arzon simsiz sensorlar bilan kuzatish uchun istiqbolli yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798604836419,
+  "updatedAt": 1798604836419
  }
 ]
