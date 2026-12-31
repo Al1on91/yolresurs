@@ -83923,5 +83923,986 @@
   "fileSize": 0,
   "createdAt": 1798604836419,
   "updatedAt": 1798604836419
+ },
+ {
+  "id": "a20261231-01",
+  "ident": "YR-20261231-01",
+  "title": "ГОСТ Р 54809-2026. Технические средства организации дорожного движения. Разметка дорожная. Методы контроля",
+  "authors": [
+   "Росстандарт",
+   "ООО ЦИТИ «Дорконтроль»",
+   "ТК 418 «Дорожное хозяйство»"
+  ],
+  "org": "Rosstandart / TK 418 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l chiziqlari",
+   "sifat nazorati",
+   "дорожная разметка",
+   "методы контроля",
+   "road marking",
+   "ГОСТ Р 54809-2026"
+  ],
+  "abs": "ГОСТ Р 54809-2026 «Технические средства организации дорожного движения. Разметка дорожная. Методы контроля» утверждён приказом Росстандарта от 07.05.2026 № 460-ст и введён в действие с 01.07.2026 взамен ГОСТ Р 54809-2011. Стандарт устанавливает методы контроля и испытаний дорожной разметки на автомобильных дорогах общего пользования, выполняемой по ГОСТ 32953 и ГОСТ Р 51256. Разработчик — ООО ЦИТИ «Дорконтроль», внесён ТК 418 «Дорожное хозяйство».",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01072026/gost-r_gosudarstvennyj-standart/0/gost_r_54809-2026_natsionalnyy_standart_rossiyskoy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GOST R 54809-2026. Yo‘l harakatini tashkil etishning texnik vositalari. Yo‘l chiziqlari. Nazorat usullari",
+    "ab": "Standart Rosstandartning 2026-yil 7-maydagi 460-st-sonli buyrug‘i bilan tasdiqlangan va 2026-yil 1-iyuldan amalga kiritilgan; u 2011-yilgi GOST R 54809 o‘rnini bosadi. Hujjat umumiy foydalanishdagi avtomobil yo‘llaridagi yo‘l chiziqlarini (GOST 32953 va GOST R 51256 bo‘yicha) sinash va nazorat qilish usullarini belgilaydi. Ishlab chiquvchi — «Dorkontrol» MChJ muhandislik-texnik tadqiqotlar markazi, TK 418 «Yo‘l xo‘jaligi». O‘zbekiston yo‘llarida chiziqlar sifatini qabul qilish va ekspluatatsiya davrida tekshirish metodikasini yangilashda bevosita namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884383,
+  "updatedAt": 1798690884383
+ },
+ {
+  "id": "a20261231-02",
+  "ident": "YR-20261231-02",
+  "title": "ОДМ 218.9.1.003-2026. Знаки дорожные. Рекомендации по проведению контроля качества",
+  "authors": [
+   "Росавтодор",
+   "ООО ЦИТИ «Дорконтроль»"
+  ],
+  "org": "Rosavtodor (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l belgilari",
+   "sifat nazorati",
+   "дорожные знаки",
+   "контроль качества",
+   "световозвращение",
+   "ОДМ 218.9.1.003-2026"
+  ],
+  "abs": "ОДМ 218.9.1.003-2026 «Знаки дорожные. Рекомендации по проведению контроля качества» издан распоряжением Росавтодора от 23.03.2026 № 350-р, рекомендован к применению с 23.03.2026 и заменяет ОДМ 218.3.006-2011. Документ описывает входной, приёмочный и эксплуатационный контроль дорожных знаков: фотометрические и колориметрические показатели (коэффициент световозвращения, координаты цветности), геометрию, цинковое покрытие, испытания световозвращающих материалов и правила установки; задан объём выборки (не менее 3 образцов от партии и не менее 5 % установленных знаков на объекте). Разработчик — ООО ЦИТИ «Дорконтроль»; на знаки переменной информации не распространяется.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01052026/vedomost_forma/0/odm_218_9_1_003-2026_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.9.1.003-2026. Yo‘l belgilari. Sifat nazoratini o‘tkazish bo‘yicha tavsiyalar",
+    "ab": "Hujjat Rosavtodorning 2026-yil 23-martdagi 350-r-sonli farmoyishi bilan chiqarilgan va 2011-yilgi ODM 218.3.006 o‘rnini bosadi. Unda yo‘l belgilarini o‘rnatishdan oldin, o‘rnatilgandan keyin va ekspluatatsiya davrida nazorat qilish tartibi: nur qaytarish koeffitsiyenti, rang koordinatalari, geometriya, ruxli qoplama va nur qaytaruvchi plyonkalarni sinash berilgan. Tanlanma hajmi — har bir partiyadan kamida 3 namuna va obyektdagi yangi belgilarning kamida 5 foizi. O‘zbekistonda yo‘l belgilarini qabul qilish va texnik audit qilishda tayyor protokol shakllari bilan amaliy qo‘llanma bo‘lib xizmat qiladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884384,
+  "updatedAt": 1798690884384
+ },
+ {
+  "id": "a20261231-03",
+  "ident": "YR-20261231-03",
+  "title": "ОДМ 218.1.1.003-2026. Методические рекомендации по внедрению инноваций в системе Федерального дорожного агентства",
+  "authors": [
+   "Росавтодор",
+   "ФАУ «РОСДОРНИИ»",
+   "Ассоциация «Р.О.С.АСФАЛЬТ»",
+   "АНО «НИИ ТСК»"
+  ],
+  "org": "Rosavtodor (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "innovatsiyalar",
+   "ustuvor texnologiyalar",
+   "инновации",
+   "дорожное хозяйство",
+   "РОСДОРНИИ",
+   "ОДМ 218.1.1.003-2026"
+  ],
+  "abs": "ОДМ 218.1.1.003-2026 издан распоряжением Росавтодора от 23.03.2026 № 351-р, рекомендован к применению с 23.03.2026 и введён впервые. Документ регламентирует планирование, организацию и отчётность по внедрению инноваций подведомственными ФКУ: порядок включения технологий, материалов и конструкций в Перечень приоритетных технологий через реестр ФАУ «РОСДОРНИИ» (группы «лучшие», «инновационные», «новые»), ежегодные планы и показатель инновационности (не менее 10 % объектов), формы отчётов и мониторинга. Разработчики — ФАУ «РОСДОРНИИ» совместно с Ассоциацией «Р.О.С.АСФАЛЬТ» и АНО «НИИ ТСК».",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01052026/metodicheskie-rekomendacii/0/odm_218_1_1_003-2026_otraslevoy_dorozhnyy_metodicheskiy.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ODM 218.1.1.003-2026. Federal yo‘l agentligi tizimida innovatsiyalarni joriy etish bo‘yicha uslubiy tavsiyalar",
+    "ab": "Hujjat Rosavtodorning 2026-yil 23-martdagi 351-r-sonli farmoyishi bilan birinchi marta chiqarilgan, ishlab chiquvchi — FAU «ROSDORNII» hamkorlar bilan. U texnologiya, material va konstruksiyalarni ROSDORNII yuritadigan reyestr orqali «Ustuvor texnologiyalar ro‘yxati»ga kiritish tartibini, buyurtmachi tashkilotlarning yillik innovatsiya rejalarini va kamida 10 foiz obyektlarda yangi texnologiya qo‘llash ko‘rsatkichini belgilaydi. Hisobot va monitoring shakllari ilova qilingan. O‘zbekistonda yo‘l sohasida innovatsiyalarni tizimli joriy etish va yangi materiallarni tasdiqlash mexanizmini yaratish uchun tayyor model hisoblanadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884385,
+  "updatedAt": 1798690884385
+ },
+ {
+  "id": "a20261231-04",
+  "ident": "YR-20261231-04",
+  "title": "ГОСТ ISO 11819-2-2025. Акустика. Измерение влияния дорожных покрытий на транспортный шум. Часть 2. Метод измерения шума вблизи зоны контакта шины с дорогой",
+  "authors": [
+   "Росстандарт",
+   "МГС",
+   "ЗАО «НИЦ КД»"
+  ],
+  "org": "Rosstandart (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "transport shovqini",
+   "yo‘l qoplamasi",
+   "шум",
+   "дорожное покрытие",
+   "CPX",
+   "ISO 11819-2"
+  ],
+  "abs": "ГОСТ ISO 11819-2-2025 (IDT ISO 11819-2:2017) принят МГС (протокол от 11.12.2025 № 68-2025) и введён в РФ приказом Росстандарта от 25.12.2025 № 1796-ст с датой введения 01.01.2028; введён впервые. Стандарт описывает метод CPX — измерение шума качения вблизи пятна контакта шины с покрытием для оценки влияния дорожного покрытия на транспортный шум при скорости от 40 км/ч, когда шум силовой установки пренебрежимо мал. Русский текст подготовлен ЗАО «НИЦ КД»; стандарт дополняет статистический метод проезда по ISO 11819-1.",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01052026/gost_gosudarstvennyj-standart/0/gost_ISO_11819-2-2025_mezhgosudarstvennyy_standart_akustika.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GOST ISO 11819-2-2025. Akustika. Yo‘l qoplamalarining transport shovqiniga ta’sirini o‘lchash. 2-qism. Shina va yo‘l kontakt zonasi yaqinida shovqinni o‘lchash usuli",
+    "ab": "Davlatlararo standart ISO 11819-2:2017 bilan bir xil bo‘lib, Rossiyada Rosstandartning 2025-yil 25-dekabrdagi 1796-st-sonli buyrug‘i bilan 2028-yil 1-yanvardan kiritiladi. U CPX usulini — maxsus tirkama yoki avtomobilda shina-qoplama kontakti yaqinida shovqinni o‘lchab, qoplamalarni 40 km/soat va undan yuqori tezlikda shovqin bo‘yicha baholashni tavsiflaydi. Usul shinalarni baholash uchun emas, aynan qoplama turlarini solishtirish uchun mo‘ljallangan. MDH standarti sifatida O‘zbekistonda ham qo‘llanishi mumkin va shahar yo‘llarida «kam shovqinli» asfaltbeton tanlashda asos bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884386,
+  "updatedAt": 1798690884386
+ },
+ {
+  "id": "a20261231-05",
+  "ident": "YR-20261231-05",
+  "title": "ГОСТ ISO 11819-1-2025. Акустика. Измерение влияния дорожных покрытий на транспортный шум. Часть 1. Статистический метод",
+  "authors": [
+   "Росстандарт",
+   "МГС"
+  ],
+  "org": "Rosstandart (Rossiya)",
+  "cat": "norm",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "transport shovqini",
+   "yo‘l qoplamasi",
+   "шум",
+   "статистический метод проезда",
+   "SPB",
+   "ISO 11819-1"
+  ],
+  "abs": "ГОСТ ISO 11819-1-2025 — межгосударственный стандарт, введённый в РФ приказом Росстандарта от 25.12.2025 № 1795-ст; опубликован 12.02.2026, дата введения в действие — 01.01.2028. Стандарт устанавливает статистический метод проезда (SPB): оценку влияния дорожного покрытия на шум транспортного потока по измерениям уровней звука от случайной выборки автомобилей у края дороги. Вместе с частью 2 (метод CPX) образует комплект методов акустической классификации покрытий.",
+  "link": "https://files.stroyinf.ru/Index/87/87545.htm",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "GOST ISO 11819-1-2025. Akustika. Yo‘l qoplamalarining transport shovqiniga ta’sirini o‘lchash. 1-qism. Statistik usul",
+    "ab": "Davlatlararo standart Rossiyada Rosstandartning 2025-yil 25-dekabrdagi 1795-st-sonli buyrug‘i bilan kiritilgan, 2026-yil 12-fevralda nashr etilgan va 2028-yil 1-yanvardan amal qiladi. U yo‘l chetida oqimdan tasodifiy tanlangan avtomobillar o‘tishida shovqin darajasini o‘lchab, qoplamaning transport shovqiniga ta’sirini statistik baholash usulini belgilaydi. 2-qism (CPX usuli) bilan birga qoplamalarni akustik tasniflash to‘plamini tashkil etadi. O‘zbekistonda shahar ko‘chalari va aholi punktlari orqali o‘tuvchi yo‘llarda shovqinni kamaytiruvchi qoplamalarni tanlash va baholash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884387,
+  "updatedAt": 1798690884387
+ },
+ {
+  "id": "a20261231-06",
+  "ident": "YR-20261231-06",
+  "title": "ПНСТ 1056-2026. Системы искусственного интеллекта на автомобильном транспорте. Мониторинг выбросов вредных веществ в атмосферу. Общие положения",
+  "authors": [
+   "Росстандарт",
+   "ФГБУ «Институт стандартизации»",
+   "СибАДИ",
+   "ТК 164"
+  ],
+  "org": "Rosstandart / TK 164 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "chiqindi gazlar monitoringi",
+   "искусственный интеллект",
+   "ИТС",
+   "выбросы",
+   "ПНСТ 1056-2026"
+  ],
+  "abs": "ПНСТ 1056-2026 утверждён приказом Росстандарта от 11.03.2026 № 13-пнст, действует с 15.06.2026 по 15.06.2029. Стандарт задаёт требования к ИИ-системам мониторинга, оценки и прогнозирования выбросов автотранспорта — бортовой диагностике, придорожным и мобильным станциям, системам транспортной инфраструктуры и платформам дистанционного зондирования: точность и метрологическая прослеживаемость, обучение и валидация моделей (доля синтетических данных не более 30 %), работа в реальном времени с частотой не менее 1 Гц, хранение данных и кибербезопасность. Разработчики — ФГБУ «Институт стандартизации» и СибАДИ (ТК 164).",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01062026/pnst_predvaritelnyj-nacionalnyj-standart/0/pnst_1056-2026_predvaritelnyy_natsionalnyy_standart.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PNST 1056-2026. Avtomobil transportida sun’iy intellekt tizimlari. Atmosferaga zararli moddalar chiqishini monitoring qilish. Umumiy qoidalar",
+    "ab": "Dastlabki milliy standart Rosstandartning 2026-yil 11-martdagi 13-pnst-sonli buyrug‘i bilan tasdiqlangan va 2026-yil 15-iyundan 2029-yil 15-iyungacha amal qiladi. U avtotransport chiqindilarini kuzatuvchi sun’iy intellekt tizimlariga — bort diagnostikasi, yo‘l bo‘yi va mobil stansiyalar, transport infratuzilmasi tizimlariga talablarni belgilaydi: o‘lchov aniqligi, modellarni o‘qitish va tekshirish (sintetik ma’lumotlar ulushi 30 foizdan oshmasligi), kamida 1 Gs chastotada real vaqt rejimi va kiberxavfsizlik. Ishlab chiquvchilar — Standartlashtirish instituti va SibADI. O‘zbekistonda intellektual transport tizimlari doirasida yo‘l bo‘yi ekologik monitoring postlarini loyihalashda yo‘naltiruvchi hujjat bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884388,
+  "updatedAt": 1798690884388
+ },
+ {
+  "id": "a20261231-07",
+  "ident": "YR-20261231-07",
+  "title": "ПНСТ 1054-2026. Системы искусственного интеллекта на автомобильном транспорте. Системы мониторинга функционального состояния водителя. Общие положения",
+  "authors": [
+   "Росстандарт",
+   "ФГБУ «Институт стандартизации»",
+   "СибАДИ",
+   "ТК 164"
+  ],
+  "org": "Rosstandart / TK 164 (Rossiya)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sun’iy intellekt",
+   "haydovchi holati",
+   "искусственный интеллект",
+   "безопасность дорожного движения",
+   "утомляемость водителя",
+   "ПНСТ 1054-2026"
+  ],
+  "abs": "ПНСТ 1054-2026 утверждён приказом Росстандарта от 11.03.2026 № 11-пнст, действует с 15.06.2026 по 15.06.2029. Стандарт распространяется на системы мониторинга функционального состояния водителя с ИИ-компонентами на всём жизненном цикле: вводит термины (сонливость, микросон, отвлечение), классификацию систем (физиологические, компьютерное зрение, косвенный анализ управления, мультимодальные), минимальный набор функций (распознавание сонливости и отвлечения без интернета, видеофиксация) и целевые метрики качества и задержки обнаружения. Разработчики — ФГБУ «Институт стандартизации» и СибАДИ (ТК 164).",
+  "link": "https://meganorm.ru/mega_doc/norm_update_01062026/pnst_predvaritelnyj-nacionalnyj-standart/0/pnst_1054-2026_predvaritelnyy_natsionalnyy_standart.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "PNST 1054-2026. Avtomobil transportida sun’iy intellekt tizimlari. Haydovchining funksional holatini monitoring qilish tizimlari. Umumiy qoidalar",
+    "ab": "Dastlabki milliy standart Rosstandartning 2026-yil 11-martdagi 11-pnst-sonli buyrug‘i bilan tasdiqlangan, 2026-yil 15-iyundan 2029-yil 15-iyungacha amal qiladi. U haydovchining uyquchanligi, mikrouyqu va chalg‘ishini aniqlovchi SI tizimlarini to‘rt sinfga ajratadi va internetsiz ishlaydigan aniqlash, videoqayd kabi minimal funksiyalarni hamda aniqlik va kechikish ko‘rsatkichlarini belgilaydi. Ishlab chiquvchilar — Standartlashtirish instituti va SibADI. O‘zbekistonda yuk va yo‘lovchi tashuvchi avtomobillarda yo‘l harakati xavfsizligini oshirish va bunday tizimlarni sertifikatlash talablarini ishlab chiqishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884389,
+  "updatedAt": 1798690884389
+ },
+ {
+  "id": "a20261231-08",
+  "ident": "YR-20261231-08",
+  "title": "JTG/T 5212—2026 公路路面技术状况自动化检测规程 — Test Methods of Automated Pavement Condition",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l qoplamasi holati",
+   "avtomatlashtirilgan diagnostika",
+   "qoplama monitoringi",
+   "автоматизированная диагностика покрытий",
+   "pavement condition survey",
+   "JTG/T 5212"
+  ],
+  "abs": "Recommended highway industry standard issued by MOT Announcement No. 38 of 2026 (signed 4 June 2026), effective 1 September 2026. It sets procedures for automated, vehicle-based measurement of pavement technical condition and replaces JTG/T E61—2014, which is abolished on the same date.",
+  "link": "https://xxgk.mot.gov.cn/jigou/glj/202607/P020260710584344987516.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG/T 5212—2026 Avtomobil yo‘llari qoplamasining texnik holatini avtomatlashtirilgan tekshirish qoidalari",
+    "ab": "Xitoy Transport vazirligining 2026-yil 38-son e’loni bilan 2026-yil 4-iyunda tasdiqlangan va 2026-yil 1-sentabrdan kuchga kirgan tavsiyaviy tarmoq standarti. U yo‘l qoplamasi holatini (notekislik, yoriqlar, iz hosil bo‘lishi va boshqa ko‘rsatkichlarni) maxsus avtomobil-laboratoriyalar yordamida avtomatik o‘lchash tartibini belgilaydi. Standart 2014-yilgi JTG/T E61—2014 ni almashtiradi va u bir vaqtda bekor qilinadi. O‘zbekiston yo‘llarida diagnostika laboratoriyalari va qoplama holatini baholash tizimini zamonaviylashtirishda bu hujjat tayyor metodik namuna bo‘lib xizmat qiladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884390,
+  "updatedAt": 1798690884390
+ },
+ {
+  "id": "a20261231-09",
+  "ident": "YR-20261231-09",
+  "title": "JTG/T 3540—2026 公路交通安全设施工程测试规程 — Test Methods for Engineering of Highway Safety Facilities",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l harakati xavfsizligi vositalari",
+   "sinov usullari",
+   "to‘siqlar va belgilar",
+   "дорожные ограждения",
+   "highway safety facilities",
+   "JTG/T 3540"
+  ],
+  "abs": "Recommended highway industry standard issued by MOT Announcement No. 39 of 2026 (signed 8 June 2026), effective 1 August 2026. It specifies field and laboratory test methods for highway traffic safety facilities such as barriers, signs and markings; the lead drafting unit is the Research Institute of Highway, MOT. The announcement does not name a superseded document.",
+  "link": "https://xxgk.mot.gov.cn/jigou/glj/202606/P020260625587587610331.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG/T 3540—2026 Avtomobil yo‘llari harakat xavfsizligi inshootlarini sinash qoidalari",
+    "ab": "Xitoy Transport vazirligining 2026-yil 39-son e’loni (2026-yil 8-iyun) bilan chiqarilgan va 2026-yil 1-avgustdan amal qiladigan tavsiyaviy standart. Unda yo‘l to‘siqlari, belgilar, yo‘l chiziqlari va boshqa xavfsizlik inshootlarini qurilish va qabul qilishda dala va laboratoriya sinovlarini o‘tkazish usullari jamlangan. Hujjatni yuritish va izohlash Transport vazirligi Avtomobil yo‘llari ilmiy-tadqiqot institutiga topshirilgan. O‘zbekistonda xavfsizlik inshootlari sifatini nazorat qilish va qabul sinovlari tartibini takomillashtirishda foydali manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884391,
+  "updatedAt": 1798690884391
+ },
+ {
+  "id": "a20261231-10",
+  "ident": "YR-20261231-10",
+  "title": "JTG/T 3382—2026 公路服务设施设计规范 — Design Specification for Highway Service Facilities",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l bo‘yi servisi",
+   "dam olish maskanlari",
+   "loyihalash",
+   "придорожный сервис",
+   "highway service areas",
+   "JTG/T 3382"
+  ],
+  "abs": "Recommended highway industry standard issued by MOT Announcement No. 6 of 2026 (signed 26 January 2026), effective 1 May 2026. It governs the planning and design of highway service facilities such as service areas, parking areas and rest stops. The announcement does not state that it replaces an earlier standard. (English title is a translation; the PDF has no machine-readable text.)",
+  "link": "https://xxgk.mot.gov.cn/2020/jigou/glj/202602/P020260212527499751863.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG/T 3382—2026 Avtomobil yo‘llari servis inshootlarini loyihalash me’yorlari",
+    "ab": "Xitoy Transport vazirligining 2026-yil 6-son e’loni bilan 2026-yil 26-yanvarda tasdiqlangan va 2026-yil 1-maydan kuchga kirgan tavsiyaviy standart. U avtomagistrallar bo‘yidagi servis hududlari, to‘xtash joylari va dam olish maskanlarini joylashtirish, hajmini belgilash va loyihalash talablarini belgilaydi. E’londa avvalgi hujjat bekor qilinishi ko‘rsatilmagan. O‘zbekistonda xalqaro tranzit yo‘laklari bo‘ylab yo‘l bo‘yi servisini rivojlantirishda bu hujjat amaliy namunadir."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884392,
+  "updatedAt": 1798690884392
+ },
+ {
+  "id": "a20261231-11",
+  "ident": "YR-20261231-11",
+  "title": "JTG/T 3603—2026 公路工程智慧工地建设技术指南 — Technical Guidelines for Smart Construction Sites of Highway Engineering",
+  "authors": [
+   "Ministry of Transport of the People's Republic of China"
+  ],
+  "org": "MOT (Xitoy)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "aqlli qurilish maydoni",
+   "raqamlashtirish",
+   "yo‘l qurilishi boshqaruvi",
+   "цифровая стройплощадка",
+   "smart construction site",
+   "JTG/T 3603"
+  ],
+  "abs": "Recommended highway industry standard (technical guideline) issued by MOT Announcement No. 40 of 2026 (signed 10 June 2026), effective 1 August 2026. It guides the construction of 'smart' highway construction sites using digital monitoring and information systems for site management. The announcement does not name a superseded document.",
+  "link": "https://xxgk.mot.gov.cn/jigou/glj/202606/P020260626556803774011.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "JTG/T 3603—2026 Avtomobil yo‘llari qurilishida aqlli qurilish maydonlarini barpo etish bo‘yicha texnik qo‘llanma",
+    "ab": "Xitoy Transport vazirligining 2026-yil 40-son e’loni (2026-yil 10-iyun) bilan chiqarilgan va 2026-yil 1-avgustdan amal qiladigan tavsiyaviy texnik qo‘llanma. U yo‘l qurilish maydonlarida raqamli monitoring, sensorlar va axborot tizimlari orqali ish jarayoni, sifat va xavfsizlikni boshqarishni tashkil etish talablarini belgilaydi. Bu Xitoyda yo‘l qurilishini raqamlashtirish bo‘yicha birinchi tarmoq darajasidagi yo‘riqnomalardan biri. O‘zbekistonda yo‘l qurilishi sifatini raqamli nazorat qilish tizimlarini joriy etishda namunaviy hujjat bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884393,
+  "updatedAt": 1798690884393
+ },
+ {
+  "id": "a20261231-12",
+  "ident": "YR-20261231-12",
+  "title": "H SR — Hinweise für das Schließen von Rissen, schadhaften Nähten, Fugen und Anschlüssen in Verkehrsflächen aus Asphalt (FGSV 777), Ausgabe 2026",
+  "authors": [
+   "Forschungsgesellschaft für Straßen- und Verkehrswesen (FGSV)"
+  ],
+  "org": "FGSV (Germaniya)",
+  "cat": "guide",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "asfalt yoriqlarini yopish",
+   "choklar",
+   "joriy ta’mir",
+   "герметизация трещин",
+   "crack sealing",
+   "H SR"
+  ],
+  "abs": "FGSV guidance (No. 777, 2026 edition, replacing the 2003 edition) on closing cracks, damaged seams, joints and connections in asphalt traffic surfaces so that water and debris cannot enter the structure. It covers selection of materials and methods per damage type and notes on tendering and warranty periods. To‘liq matn pullik — havola rasmiy sahifaga olib boradi.",
+  "link": "https://www.fgsv-verlag.de/h-sr",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "H SR — Asfalt qoplamalarda yoriqlar, shikastlangan choklar, tirqishlar va ulanish joylarini yopish bo‘yicha tavsiyalar (2026)",
+    "ab": "FGSV ning 777-son qo‘llanmasi 2026-yilgi nashr bo‘lib, 2003-yilgi nashrni almashtiradi. Unda asfalt qoplamadagi yoriqlar, choklar va ulanish joylarini yopib, yer usti suvi va axlatning konstruksiyaga kirishini oldini olish usullari bayon qilingan; har bir shikast turi uchun material va texnologiya tanlash hamda tender va kafolat muddatlari bo‘yicha izohlar berilgan. To‘liq matn pullik — havola rasmiy sahifaga olib boradi. O‘zbekiston yo‘llarida keng tarqalgan harorat yoriqlarini o‘z vaqtida yopish orqali qoplama xizmat muddatini uzaytirishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884394,
+  "updatedAt": 1798690884394
+ },
+ {
+  "id": "a20261231-13",
+  "ident": "YR-20261231-13",
+  "title": "Weiterentwicklung der Bewertungsmethodik für kommunale Straßen (BASt-Bericht S 237)",
+  "authors": [
+   "Frank Schiffmann",
+   "Rade Hajdin",
+   "Tim Blumenfeld",
+   "Markus Stöckner",
+   "Ute Stöckner",
+   "Amina Wachsmann",
+   "Sven Kuder"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "shahar ko‘chalari",
+   "qoplama holatini baholash",
+   "vizual tekshiruv",
+   "оценка состояния покрытий",
+   "municipal roads",
+   "pavement condition assessment"
+  ],
+  "abs": "BASt report S 237 (2026, 191 pp.) develops the condition assessment methodology for municipal roads, finding that current indicators like evenness and cracking do not fit diverse urban surface types. A pilot in Bochum compared measurement-based, image-based and visual survey methods, and the report recommends adding extent and severity dimensions, assessment rules for cobblestone paving, standardised QA and minimum 20 m evaluation sections.",
+  "link": "https://doi.org/10.60850/bericht-s237",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Shahar ko‘chalari holatini baholash metodikasini takomillashtirish (BASt S 237)",
+    "ab": "BASt ning 2026-yilgi S 237-son hisoboti (191 bet) shahar ko‘chalari qoplamasi holatini baholash usulini rivojlantiradi. Mavjud ko‘rsatkichlar (notekislik, yoriqlar) turli shahar qoplamalariga mos emasligi aniqlangan; Bochumdagi sinov hududida o‘lchov, tasvir asosidagi va vizual usullar taqqoslangan. Ko‘rsatkichlarga shikast ko‘lami va og‘irligini qo‘shish, tosh yotqizilgan qoplamalar uchun alohida baholash, sifat nazorati va kamida 20 m baholash uchastkalari tavsiya qilingan. O‘zbekiston shaharlarida ko‘chalarni inventarizatsiya qilish va ta’mirni rejalashtirishda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884395,
+  "updatedAt": 1798690884395
+ },
+ {
+  "id": "a20261231-14",
+  "ident": "YR-20261231-14",
+  "title": "Abdichtung von Verkehrsflächen auf Betonbrücken nach TL BEL-B 1 (BASt-Bericht B 216)",
+  "authors": [
+   "Thomas Sikinger",
+   "Solveig Martens"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik gidroizolyatsiyasi",
+   "quyma asfalt",
+   "beton ko‘priklar",
+   "гидроизоляция мостов",
+   "bridge deck waterproofing",
+   "TL BEL-B 1"
+  ],
+  "abs": "BASt report B 216 (2026, 184 pp.) tests whether lowering the mastic asphalt laying temperature (190 °C vs 230 °C) affects bond to bridge-deck waterproofing systems per TL BEL-B 1, and whether a two-layer primer bonds better than a single sealing coat. Adhesion requirements were generally met; neither temperature nor surface treatment changed adhesion measurably, while PMMA resin fields showed weak bond.",
+  "link": "https://doi.org/10.60850/bericht-b216",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "TL BEL-B 1 bo‘yicha beton ko‘priklarda qatnov qismini gidroizolyatsiyalash (BASt B 216)",
+    "ab": "BASt ning 2026-yilgi B 216-son hisoboti (184 bet) beton ko‘prik qatnov qismidagi gidroizolyatsiya ustiga quyma asfaltni 230 °C o‘rniga 190 °C da yotqizish yopishqoqlikka ta’sirini sinab ko‘rgan. Barcha material kombinatsiyalari yopishqoqlik talablariga deyarli javob bergan; harorat va sirtni ishlov turi sezilarli farq bermagan, PMMA smolali maydonlarda esa yopishqoqlik past bo‘lgan. Natijalar haroratni pasaytirilgan asfaltni ko‘priklarda qo‘llash mumkinligini ko‘rsatadi. O‘zbekistonda ko‘prik gidroizolyatsiyasi buzilishi tufayli tez yemirilayotgan ko‘priklarni ta’mirlashda muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884396,
+  "updatedAt": 1798690884396
+ },
+ {
+  "id": "a20261231-15",
+  "ident": "YR-20261231-15",
+  "title": "Unfallgeschehen auf Landstraßen 2024 – Eine Auswertung der amtlichen Straßenverkehrsunfallstatistik (BASt-Bericht M 364)",
+  "authors": [
+   "Nadja Färber",
+   "Marie Kühn"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l-transport hodisalari",
+   "qishloq yo‘llari",
+   "halokatlar statistikasi",
+   "ДТП на загородных дорогах",
+   "rural road safety",
+   "accident statistics"
+  ],
+  "abs": "BASt report M 364 (2026, 124 pp.) analyses rural road crashes in Germany from official statistics, with trends since 2010. In 2024 there were 68,912 injury crashes, 96,493 injured and 1,571 killed; the fatality rate of 23 per 1,000 injury crashes is more than twice the all-road average, though deaths fell 29% since 2010.",
+  "link": "https://doi.org/10.60850/bericht-m364",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "2024-yilda shaharlararo (qishloq) yo‘llardagi avariyalar — rasmiy statistika tahlili (BASt M 364)",
+    "ab": "BASt ning 2026-yilgi M 364-son hisoboti Germaniyadagi shaharlararo yo‘llarda sodir bo‘lgan YTHlarni 2010-yildan buyon tendensiyalar bilan tahlil qiladi. 2024-yilda 68 912 ta jarohatli avariya, 96 493 jarohatlangan va 1 571 halok bo‘lgan; 1000 ta avariyaga 23 o‘lim to‘g‘ri kelib, bu barcha yo‘llar o‘rtachasidan (10) ikki baravar ko‘p. 2010-yildan beri o‘limlar 29% ga kamaygan, eng ko‘p halok bo‘lganlar avtomobil yo‘lovchilari (845) va mototsiklchilar (383). O‘zbekistonda xalqaro va davlat ahamiyatidagi yo‘llarda xavfsizlik tahlilini tashkil etish uchun namunaviy metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884397,
+  "updatedAt": 1798690884397
+ },
+ {
+  "id": "a20261231-16",
+  "ident": "YR-20261231-16",
+  "title": "Internationale „Safety Review Tools“ – Wie können die vorliegenden internationalen Erkenntnisse für Deutschland genutzt oder nutzbar gemacht werden? (BASt-Bericht V 420)",
+  "authors": [
+   "Hagen Schüller",
+   "Christian Sütterlin",
+   "Katrina Spingler"
+  ],
+  "org": "BASt (Germaniya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "de",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l xavfsizligi auditi",
+   "infratuzilma xavfsizligini boshqarish",
+   "avariya modifikatsiya koeffitsientlari",
+   "аудит безопасности дорог",
+   "road safety management",
+   "safety review tools"
+  ],
+  "abs": "BASt report V 420 (2026, 150 pp.) builds a database of international road infrastructure safety review tools and compares them with German safety management practice. Other countries digitise more and offer more free tools and crash modification factors; rather than copying a foreign tool, the report recommends transferring individual elements, with four focus areas including overview tools and improvements to the MaKaU catalogue and ESN procedure.",
+  "link": "https://doi.org/10.60850/bericht-v420",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Xalqaro yo‘l xavfsizligini tekshirish vositalari va ularni Germaniyada qo‘llash (BASt V 420)",
+    "ab": "BASt ning 2026-yilgi V 420-son hisoboti (150 bet) yo‘l infratuzilmasi xavfsizligini baholovchi xalqaro vositalar bazasini yaratib, ularni Germaniya amaliyoti bilan solishtiradi. Boshqa mamlakatlarda xavfsizlik boshqaruvi ko‘proq raqamlashgan, bepul vositalar va avariya modifikatsiya koeffitsientlari ko‘p ekani aniqlangan. Xorijiy vositani to‘g‘ridan-to‘g‘ri ko‘chirish emas, alohida elementlarini milliy vositalarga kiritish tavsiya etilgan va to‘rt ustuvor yo‘nalish (jumladan MaKaU katalogi va ESN usulini yaxshilash) taklif qilingan. O‘zbekistonda yo‘l xavfsizligi auditi tizimini shakllantirishda xalqaro tajribani tanlab qo‘llash uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884398,
+  "updatedAt": 1798690884398
+ },
+ {
+  "id": "a20261231-17",
+  "ident": "YR-20261231-17",
+  "title": "Mechanical Characterisation of Unsaturated Sandy Subgrades Based on Suction-Controlled Repeated Load Triaxial Testing",
+  "authors": [
+   "José Everton"
+  ],
+  "org": "KTH (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l poyi",
+   "to‘yinmagan grunt",
+   "matrik so‘rish",
+   "takroriy yuklama triaksial sinovi",
+   "rezilient modul",
+   "subgrade",
+   "resilient modulus",
+   "permanent deformation"
+  ],
+  "abs": "Doctoral thesis (KTH Royal Institute of Technology, Civil and Architectural Engineering – Building Materials), publicly defended on 7 November 2025; supervisor S. Erlingsson. Three sandy subgrade soils from southern Sweden were tested in suction-controlled repeated load triaxial tests to quantify how moisture, matric suction and stress govern resilient modulus and permanent deformation. Higher suction increased stiffness, suction/effective-stress based models predicted resilient modulus better (especially for finer soils), wetting sharply increased permanent deformation, and a new permanent-deformation model for unsaturated and near-saturated states was proposed.",
+  "link": "https://www.kth.se/en/om/upptack/kalender/disputationer/mechanical-characterisation-of-unsaturated-sandy-subgrades-based-on-suction-controlled-repeated-load-triaxial-testing-1.1431165",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "So‘rishi nazorat qilinadigan takroriy yuklamali triaksial sinovlar asosida to‘yinmagan qumli yo‘l poyi gruntlarining mexanik tavsifi",
+    "ab": "KTH (Shvetsiya) doktorlik dissertatsiyasi (himoya 2025-yil 7-noyabr). Janubiy Shvetsiyadan olingan uchta qumli grunt matrik so‘rishni nazorat qiluvchi takroriy yuklamali triaksial sinovlarda tekshirilib, namlik, so‘rish va kuchlanishning rezilient modul hamda qoldiq deformatsiyaga ta’siri aniqlangan. So‘rish oshganda (grunt quruqroq) bikrlik ortadi, namlanganda esa qoldiq deformatsiya keskin ko‘payadi; changli qumlar yomon saralangan qumga nisbatan chidamliroq. Effektiv kuchlanishga asoslangan modellar rezilient modulni yaxshiroq bashorat qiladi va to‘yinmagan holat uchun yangi qoldiq deformatsiya modeli taklif etilgan. O‘zbekistonda sug‘oriladigan hududlar va yer osti suvlari ko‘tarilgan joylarda yo‘l poyining namlik rejimini mexanik-empirik loyihalashda hisobga olish uchun bevosita foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884399,
+  "updatedAt": 1798690884399
+ },
+ {
+  "id": "a20261231-18",
+  "ident": "YR-20261231-18",
+  "title": "Совершенствование расчета дорожных конструкций по сопротивлению сдвигу в песчаных грунтах",
+  "authors": [
+   "Калинин Александр Львович"
+  ],
+  "org": "SibADI (Rossiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l konstruksiyasi",
+   "qumli grunt",
+   "siljishga qarshilik",
+   "geosintetika",
+   "сопротивление сдвигу",
+   "песчаные грунты",
+   "критерий прочности",
+   "дорожная одежда"
+  ],
+  "abs": "Автореферат диссертации на соискание учёной степени кандидата технических наук по специальности 2.1.8 (СибАДИ, Омск; защита 15 октября 2024 г., совет 24.2.400.01). Предложен трёхпараметрический критерий прочности, обобщающий условие Кулона–Мора (параметр b учитывает предельную деформацию; при b = 0,5 — Кулон–Мор, при b = 0 — критерий Арнольда), методика обработки трёхосных испытаний и метод цветных индикаторных полос для измерения углов распределения напряжений в песчаных основаниях, в т.ч. армированных георешётками. Натурные штамповые испытания в Омске показали наилучшее соответствие при b = 0,4 для неармированного песка; армирование увеличило угол распределения напряжений на 2,9–9,1 % в зависимости от размера ячейки.",
+  "link": "https://sibadi.org/upload/disser/kalinin/avtoreferat_kalinin.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qumli gruntlarda yo‘l konstruksiyalarini siljishga qarshilik bo‘yicha hisoblashni takomillashtirish",
+    "ab": "SibADI (Omsk) da 2.1.8 ixtisosligi bo‘yicha texnika fanlari nomzodi dissertatsiyasi avtoreferati (himoya 2024-yil 15-oktabr). Kulon–Mor mustahkamlik shartiga chegaraviy deformatsiyani hisobga oluvchi uchinchi parametr b kiritilgan: Arnold mezoni bo‘yicha siljish kuchlanishi Kulon–Mordan 1,77 marta farq qiladi. Drenajlangan sinovlarda qum uchun c ≈ 2,2 kPa va φ ≈ 35,6° olingan, geopanjara bilan armirlash kuchlanish tarqalish burchagini 2,9–9,1 % ga oshirgan, Omskdagi shtamp sinovlari b = 0,4 qiymatini tasdiqlagan. O‘zbekistonning qumli hududlarida (Qizilqum, Buxoro, Xorazm) yo‘l poyi va asoslarini siljishga hisoblash hamda geosintetik armirlashni asoslashda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884400,
+  "updatedAt": 1798690884400
+ },
+ {
+  "id": "a20261231-19",
+  "ident": "YR-20261231-19",
+  "title": "Управление транспортно-эксплуатационными параметрами платных автомобильных дорог для обеспечения надежности повышенного скоростного режима",
+  "authors": [
+   "Брызгалов Владислав Игоревич"
+  ],
+  "org": "PNIPU (Rossiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "pullik avtomobil yo‘llari",
+   "tezlik rejimi",
+   "qoplama tekisligi",
+   "yo‘l ekspluatatsiyasi",
+   "платные автомобильные дороги",
+   "транспортно-эксплуатационные показатели",
+   "ровность покрытия",
+   "надежность"
+  ],
+  "abs": "Диссертация на соискание учёной степени кандидата технических наук по специальности 2.1.8 (Пермский национальный исследовательский политехнический университет, Пермь, 2026; научный руководитель д.т.н., проф. А.М. Бургонутдинов), размещённая на сайте диссертационного совета СибАДИ. Разработана параметрическая модель, связывающая модуль упругости и ровность покрытия, геометрию трассы со средней скоростью, её дисперсией и коэффициентом соблюдения скоростного режима; размещение пунктов взимания платы обосновано по критерию минимума дисперсии скорости, предложена риск-ориентированная (VaR) оценка недостижения концессионной скорости. Эксперименты на трассе М-12 «Восток» (км 90–140, 9 360 авт./сут) показали, что каждый 1 мм неровности снижает скорость на 2,8–15,2 км/ч (R² = 0,83).",
+  "link": "https://sibadi.org/upload/disser/bryzgalov/bryzgalov_dis.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yuqori tezlik rejimi ishonchliligini ta’minlash uchun pullik avtomobil yo‘llarining transport-ekspluatatsion parametrlarini boshqarish",
+    "ab": "Perm milliy tadqiqot politexnika universitetida 2.1.8 ixtisosligi bo‘yicha tayyorlangan texnika fanlari nomzodi dissertatsiyasi (2026). Qoplamaning elastiklik moduli, tekisligi va trassa geometriyasini o‘rtacha tezlik, uning dispersiyasi va tezlik rejimiga rioya koeffitsiyenti bilan bog‘lovchi model hamda to‘lov punktlarini tezlik dispersiyasini minimallashtirish bo‘yicha joylashtirish usuli ishlab chiqilgan. M-12 «Vostok» yo‘lida (km 90–140, sutkasiga 9 360 avtomobil) har 1 mm notekislik tezlikni 2,8–15,2 km/soatga kamaytirishi aniqlangan, loyihaviy ishonchlilik 0,99 qabul qilingan. O‘zbekistonda yangi pullik va DXSh (PPP) asosidagi tezyurar yo‘llar uchun ekspluatatsion talablar va ta’mirlash muddatlarini belgilashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884401,
+  "updatedAt": 1798690884401
+ },
+ {
+  "id": "a20261231-20",
+  "ident": "YR-20261231-20",
+  "title": "Разработка конструкции и расчет модульного путепровода с учетом свойств грунтового основания",
+  "authors": [
+   "Аманбаев Сабит Шаяхметович"
+  ],
+  "org": "Karaganda texnik universiteti (Qozog‘iston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l o‘tkazgich",
+   "modulli ko‘prik",
+   "grunt asos",
+   "ANSYS",
+   "путепровод",
+   "модульная конструкция",
+   "грунтовое основание",
+   "PhD"
+  ],
+  "abs": "Аннотация диссертации на соискание степени доктора философии (PhD) по направлению 8D071 «Инженерия и инженерное дело», ОП 8D07102 «Транспорт, транспортная техника и технологии» (Карагандинский технический университет им. А. Сагинова, 2026). Разработан мобильный модульный путепровод, позволяющий пропускать транспорт над участком ремонта подземных коммуникаций без полного перекрытия дороги; выполнены аналитические и ANSYS-расчёты рамы модуля, ходовой части и напряжений в грунте под опорами (модель Мора–Кулона). Найден оптимальный диапазон соотношения жёсткостей ригелей и стоек, снижающий пиковые изгибающие моменты на 20–25 % и металлоёмкость на 15–18 %; срок окупаемости однополосного модуля оценён в 6–11 месяцев.",
+  "link": "https://www.kstu.kz/wp-content/uploads/2026/06/Annotatsiya.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Grunt asos xossalarini hisobga olgan holda modulli yo‘l o‘tkazgich konstruksiyasini ishlab chiqish va hisoblash",
+    "ab": "Qarag‘anda texnik universitetida (Qozog‘iston) 8D071 yo‘nalishi bo‘yicha PhD dissertatsiyasi annotatsiyasi (2026). Yer osti kommunikatsiyalari ta’mirlanayotgan joy ustidan transportni yo‘lni to‘liq yopmasdan o‘tkazadigan, tez yig‘iladigan va ko‘chiriladigan modulli yo‘l o‘tkazgich taklif etilgan; rama, yurish qismi va tayanchlar ostidagi grunt kuchlanishlari analitik va ANSYS (Mor–Kulon modeli) usulida hisoblangan. Optimal bikrlik nisbati eguvchi momentlarni 20–25 % ga, metall sarfini 15–18 % ga kamaytiradi, bir polosali modul 6–11 oyda o‘zini qoplaydi (NPV 320–480 mln tenge). Toshkent va boshqa shaharlarda ko‘cha ostidagi tarmoqlarni ta’mirlashda harakatni to‘xtatmaslik uchun vaqtinchalik inshoot sifatida qiziqarli."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884402,
+  "updatedAt": 1798690884402
+ },
+ {
+  "id": "a20261231-21",
+  "ident": "YR-20261231-21",
+  "title": "SHREC 2022: pothole and crack detection in the road pavement using images and RGB-D data",
+  "authors": [
+   "Elia Moscoso Thompson",
+   "Andrea Ranieri",
+   "Silvia Biasotti",
+   "Miguel Chicchon",
+   "Ivan Sipiran",
+   "Minh-Khoi Pham",
+   "Thang-Long Nguyen-Ho",
+   "Hai-Dang Nguyen",
+   "Minh-Triet Tran"
+  ],
+  "org": "CNR-IMATI (Italiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "chuqur va yoriqlarni aniqlash",
+   "yo‘l qoplamasi",
+   "chuqur o‘rganish",
+   "semantik segmentatsiya",
+   "выбоины и трещины",
+   "pothole detection",
+   "RGB-D"
+  ],
+  "abs": "Report of the SHREC 2022 benchmark track in which seven deep-learning runs segmented potholes and cracks on road surface images and RGB-D video. Training used 3,836 image/mask pairs and 797 RGB-D clips, with a common evaluation notebook on 504 test pairs and 8 clips. Methods performed close to each other, and the authors note that exploiting depth data remains difficult.",
+  "link": "https://arxiv.org/abs/2205.13326v5",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SHREC 2022: tasvirlar va RGB-D ma’lumotlari asosida yo‘l qoplamasidagi chuqurlar va yoriqlarni aniqlash",
+    "ab": "Maqolada SHREC 2022 xalqaro tanlovi natijalari keltirilgan: ishtirokchilar yo‘l qoplamasidagi chuqurlar (o‘yiqlar) va yoriqlarni chuqur o‘rganish modellari yordamida semantik segmentatsiya qilgan. O‘qitish uchun 3 836 ta tasvir/niqob juftligi va 797 ta RGB-D video, baholash uchun 504 ta test juftligi va 8 ta video ishlatilgan; yetti yechim yagona Jupyter muhitida solishtirilgan. Usullar orasida katta farq chiqmagan, chuqurlik (RGB-D) ma’lumotlaridan foydalanish esa hali murakkabligicha qolmoqda. Ochiq ma’lumotlar to‘plami va baholash tartibi O‘zbekiston yo‘llarida avtomatlashtirilgan holat monitoringi (smartfon yoki avtomobil kamerasi orqali nuqson aniqlash) tizimlarini yaratishda tayyor boshlang‘ich nuqta bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884403,
+  "updatedAt": 1798690884403
+ },
+ {
+  "id": "a20261231-22",
+  "ident": "YR-20261231-22",
+  "title": "Rheological Behaviour and Rutting Resistance of Asphalt Modified with SBS and Nano-silica",
+  "authors": [
+   "Ali Pirhadi Tavandashti",
+   "Mehrdad Mirshekarian Babaki"
+  ],
+  "org": "Jorjiya universiteti (AQSh)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "modifikatsiyalangan bitum",
+   "iz hosil bo‘lishi (kolejlik)",
+   "SBS polimer",
+   "nanokremnezem",
+   "колееобразование",
+   "rutting resistance",
+   "nano-silica"
+  ],
+  "abs": "Laboratory study of bitumen modified with SBS polymer and nano-silica to improve high-temperature behaviour and rutting resistance. Nano-silica proved more effective than SBS alone, and 1% nano-silica prevented phase separation of SBS in storage. The optimum blend (4.5% SBS + 4% nano-silica) cut cumulative creep strain by 51% at 50 °C and 41% at 60 °C versus neat bitumen, making it suitable for hot climates.",
+  "link": "https://jsst.uitm.edu.my/index.php/jsst/article/view/85",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SBS va nanokremnezem bilan modifikatsiyalangan asfaltning reologik xususiyatlari va iz hosil bo‘lishiga chidamliligi",
+    "ab": "Tadqiqotda bitum SBS polimeri va nanokremnezem (nano-SiO2) bilan modifikatsiya qilinib, yuqori haroratdagi xossalari va iz (kolejlik) hosil bo‘lishiga qarshiligi baholangan. Nanokremnezem SBS ga nisbatan kuchliroq ta’sir ko‘rsatgan, 1% nanokremnezem qo‘shilishi esa SBS ning bitumdan ajralib chiqishini to‘xtatgan. Eng yaxshi tarkib (4,5% SBS + 4% nanokremnezem) dinamik siljish sinovida jamlangan deformatsiyani toza bitumga nisbatan 50 °C da 51% ga, 60 °C da 41% ga kamaytirgan. Yozda qoplama harorati 60 °C dan oshadigan va og‘ir yuk mashinalari ko‘p bo‘lgan O‘zbekiston yo‘llari uchun bu natija iz hosil bo‘lishiga chidamli bitum tarkibini tanlashda amaliy ahamiyatga ega."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884404,
+  "updatedAt": 1798690884404
+ },
+ {
+  "id": "a20261231-23",
+  "ident": "YR-20261231-23",
+  "title": "Improving the Properties of Saline Soil Using a Deep Soil Mixing Technique",
+  "authors": [
+   "Mohamed A. Hammad",
+   "Yahia Mohamedzein",
+   "Mohamed Al-Aghbari"
+  ],
+  "org": "Sulton Qobus universiteti (Ummon)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "sho‘rlangan grunt",
+   "gruntni chuqur aralashtirish",
+   "sement",
+   "marmar kukuni",
+   "засолённые грунты",
+   "deep soil mixing",
+   "saline soil"
+  ],
+  "abs": "The authors built a laboratory deep-soil-mixing rig and treated a silt containing about 20% salt with a 30% binder of cement partly replaced by waste marble powder. Mixes of 70–80% cement and 20–30% marble powder at water/binder 1.1–1.3 gave the densest, most uniform columns; 70C30MP reached about 1.88 MPa UCS after 7 days, above the 1.034 MPa embankment criterion. After 12 wet–dry cycles, mass loss was about 4% and volume change about 2.6%.",
+  "link": "https://www.mdpi.com/2673-4109/4/4/57",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chuqur aralashtirish usuli yordamida sho‘rlangan grunt xossalarini yaxshilash",
+    "ab": "Sho‘rlangan gruntlar namlanganda tuz eriydi va ular kuchli siqiluvchan, siljishga bo‘sh bo‘lib qoladi; mualliflar laboratoriya sharoitida dala texnologiyasini takrorlovchi chuqur aralashtirish qurilmasini yaratib, taxminan 20% tuzli changsimon gruntni sement va chiqindi marmar kukunidan iborat bog‘lovchi (grunt massasining 30%) bilan mustahkamlagan. Eng maqbul tarkib 70–80% sement va 20–30% marmar kukuni, suv/bog‘lovchi nisbati 1,1–1,3 bo‘lgan; 70C30MP aralashmasi 7 kunda ~1,88 MPa bir o‘qli siqilish mustahkamligiga erishib, ko‘tarma asosi uchun talab etilgan 1,034 MPa dan oshgan. 12 ho‘llash-quritish siklidan keyin massa yo‘qotilishi ~4%, hajm o‘zgarishi ~2,6% bo‘lgan. Qoraqalpog‘iston, Xorazm, Buxoro va Mirzacho‘l kabi sho‘rlangan hududlarda yo‘l ko‘tarmalari asosini mustahkamlash va mahalliy chiqindilardan (marmar kukuni) foydalanish uchun bu usul bevosita qo‘llanilishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884405,
+  "updatedAt": 1798690884405
+ },
+ {
+  "id": "a20261231-24",
+  "ident": "YR-20261231-24",
+  "title": "Application of Adaptive Neuro–Fuzzy Inference System for Forecasting Pavement Roughness in Laos",
+  "authors": [
+   "Mohamed Gharieb",
+   "Takafumi Nishikawa",
+   "Shozo Nakamura",
+   "Khampaseuth Thepvongsa"
+  ],
+  "org": "Nagasaki universiteti (Yaponiya)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoplama notekisligi (IRI)",
+   "yo‘l holatini prognozlash",
+   "ANFIS",
+   "yo‘l aktivlarini boshqarish",
+   "ровность покрытия",
+   "pavement roughness",
+   "IRI prediction"
+  ],
+  "abs": "ANFIS models were developed to forecast the International Roughness Index of Laos national roads with double bituminous surface treatment (DBST) and asphalt concrete surfaces, using 14 years of monitoring data (2001–2015) with pavement age and traffic loading as inputs. The models reached R² of 0.93 (DBST) and 0.88 (AC) and outperformed earlier multiple linear regression models on the same data. The approach supports pavement management in developing countries with limited data.",
+  "link": "https://www.mdpi.com/2079-6412/12/3/380",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Laosda yo‘l qoplamasi notekisligini prognozlash uchun adaptiv neyro-noaniq xulosa tizimini (ANFIS) qo‘llash",
+    "ab": "Tadqiqotda Laos milliy yo‘llarining ikki qavatli bitumli sirt ishlovi (DBST) va asfaltbeton qoplamali uchastkalari uchun Xalqaro notekislik indeksini (IRI) bashorat qiluvchi ANFIS modellari ishlab chiqilgan. 2001–2015 yillardagi 14 yillik monitoring ma’lumotlari asosida kirish parametrlari sifatida qoplama yoshi va transport yuklamasi olingan. Modellar DBST uchun R² = 0,93, asfaltbeton uchun R² = 0,88 aniqlikka erishib, avvalgi ko‘p o‘lchovli chiziqli regressiya modellaridan ustun kelgan. Ma’lumotlari cheklangan va DBST hamda asfaltbeton qoplamalari keng tarqalgan O‘zbekiston mahalliy va xalqaro yo‘l tarmog‘ida ta’mirlashni rejalashtirish va IRI asosidagi yo‘l aktivlarini boshqarish tizimini joriy etishda bu yondashuvdan foydalanish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884406,
+  "updatedAt": 1798690884406
+ },
+ {
+  "id": "a20261231-25",
+  "ident": "YR-20261231-25",
+  "title": "Development of Pavement Deterioration Models Using Markov Chain Process",
+  "authors": [
+   "Muhammad Isradi",
+   "Andri I. Rifai",
+   "Joewono Prasetijo",
+   "Reni K. Kinasih",
+   "Muhammad I. Setiawan"
+  ],
+  "org": "Mercu Buana universiteti (Indoneziya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoplama yemirilishi modeli",
+   "Markov zanjiri",
+   "yo‘l ta’mirini rejalashtirish",
+   "yo‘l holati",
+   "модели деградации покрытия",
+   "Markov chain",
+   "pavement deterioration"
+  ],
+  "abs": "The paper builds probabilistic pavement deterioration models with a Markov chain using year-to-year distress history, to forecast condition and guide cost-effective maintenance policies. With repairs applied, the share of pavement in good condition increased by 92.8%. The authors conclude that consistent routine maintenance markedly improves network condition and simplifies management.",
+  "link": "https://civilejournal.org/index.php/cej/article/view/5225",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Markov zanjiri jarayoni yordamida yo‘l qoplamasi yemirilish modellarini ishlab chiqish",
+    "ab": "Maqolada yo‘l qoplamasining yillik shikastlanish tarixiga asoslangan Markov zanjiri ehtimoliy modeli tuzilib, kelgusidagi holatni bashorat qilish va eng tejamkor ta’mirlash siyosatini tanlash ko‘rsatilgan. Hisob-kitoblarga ko‘ra, ta’mirlash tadbirlari qo‘llanganda yaxshi holatdagi qoplama ulushi 92,8% ga oshgan. Mualliflar muntazam joriy ta’mir tarmoq holatini sezilarli yaxshilashi va boshqaruvni soddalashtirishini xulosa qilgan. O‘zbekistonda yo‘l fondi mablag‘larini taqsimlash va ta’mirlash navbatini asoslash uchun oddiy, kam ma’lumot talab qiladigan bunday prognoz modelini yo‘l aktivlarini boshqarish tizimiga kiritish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798690884407,
+  "updatedAt": 1798690884407
  }
 ]
