@@ -1,5 +1,5 @@
 {
- "v": "2026-12-21",
+ "v": "2027-01-01",
  "items": [
   {
    "id": "aholi-punktlarida-transport-va-kocha-yol-tarmogi",
@@ -181,6 +181,37 @@
    }
   },
   {
+   "id": "kopriklar-va-quvurlar-qurilishi",
+   "title": "Ko‘priklar va quvurlar qurilishi: geodeziya, armatura va beton, poydevorlar, montaj va in’eksiya ishlari",
+   "subject": "Ko‘priklar qurilishi texnologiyasi",
+   "date": "2027-01-01",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "ko‘prik qurilishi",
+    "geodezik nazorat",
+    "oldindan zo‘riqtirish",
+    "burg‘ulangan qoziq",
+    "beton ishlari",
+    "kanallarni in’eksiyalash",
+    "QR 06.04-23"
+   ],
+   "topics": [
+    "QR 06.04-23 «Ko‘priklar va quvurlar» qurilish reglamenti"
+   ],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 1928,
+    "15": 3479,
+    "20": 5025
+   }
+  },
+  {
    "id": "kopriklar-va-quvurlarni-loyihalash",
    "title": "Ko‘priklar va quvurlarni loyihalashning asosiy talablari",
    "subject": "Sun’iy inshootlarni loyihalash",
@@ -208,6 +239,38 @@
     "10": 1997,
     "15": 3615,
     "20": 5033
+   }
+  },
+  {
+   "id": "seysmik-hududlarda-transport-inshootlari",
+   "title": "Seysmik hududlarda transport inshootlarini loyihalash: yo‘llar, ko‘priklar, tirgak devorlar va tunnellar",
+   "subject": "Ko‘priklar va transport inshootlarini loyihalash",
+   "date": "2027-01-01",
+   "intl": false,
+   "srcN": 1,
+   "kw": [
+    "seysmik hudud",
+    "hisobiy seysmiklik",
+    "grunt toifasi",
+    "seysmik izolyatsiya",
+    "antiseysmik qurilma",
+    "tirgak devor",
+    "tunnel qoplamasi",
+    "ShNQ 2.01.20-24"
+   ],
+   "topics": [
+    "ShNQ 2.01.20-24 «Seysmik hududlarda transport inshootlari qurilishi»"
+   ],
+   "reqIds": [],
+   "pages": {
+    "10": 10,
+    "15": 15,
+    "20": 20
+   },
+   "words": {
+    "10": 1934,
+    "15": 3521,
+    "20": 5150
    }
   },
   {

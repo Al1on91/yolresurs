@@ -1,0 +1,908 @@
+{
+ "id": "kopriklar-va-quvurlar-qurilishi",
+ "title": "Ko‘priklar va quvurlar qurilishi: geodeziya, armatura va beton, poydevorlar, montaj va in’eksiya ishlari",
+ "subject": "Ko‘priklar qurilishi texnologiyasi",
+ "date": "2027-01-01",
+ "checked": "2027-01-01",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [
+  "QR 06.04-23 «Ko‘priklar va quvurlar» qurilish reglamenti"
+ ],
+ "kw": [
+  "ko‘prik qurilishi",
+  "geodezik nazorat",
+  "oldindan zo‘riqtirish",
+  "burg‘ulangan qoziq",
+  "beton ishlari",
+  "kanallarni in’eksiyalash",
+  "QR 06.04-23"
+ ],
+ "src": {
+  "q": {
+   "s": "QR 06.04-23",
+   "t": "QR 06.04-23 «Ko‘priklar va quvurlar» qurilish reglamenti (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 20-sentabrdagi 228-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://main.tmsiti.uz/media/FILES/shnk/QR_06.04.pdf",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik va quvurlar yo‘l tarmog‘ining eng murakkab va eng qimmat inshootlaridan hisoblanadi. Ular loyihada qanchalik puxta hisoblangan bo‘lmasin, qurilish ishlari texnologiyasi buzilsa — armatura noto‘g‘ri o‘rnatilsa, beton noto‘g‘ri yotqizilsa yoki qoziq loyiha chuqurligiga yetkazilmasa — inshootning xizmat muddati keskin qisqaradi. Shuning uchun qurilish ishlarini bajarish va qabul qilish qoidalari alohida me’yoriy hujjat bilan tartibga solinadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Amaldagi hujjat — **QR 06.04-23 «Ko‘priklar va quvurlar»** qurilish reglamenti. U Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 20-sentabrdagi 228-son buyrug‘i bilan tasdiqlangan va avvalgi ShNQ 3.06.04-14 ni almashtirgan [[q|buyruq]]. Reglament doimiy ko‘prik inshootlari — ko‘priklar, estakadalar, yo‘l o‘tkazgichlar, viaduklar, piyodalar ko‘priklari — va ko‘tarma ostidagi quvurlarni yangi qurish, rekonstruksiya va kapital ta’mirlashda ishlarni bajarish talablarini belgilaydi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ushbu ma’ruzada reglamentning dastlabki sakkiz bobidagi asosiy talablar ko‘rib chiqiladi: umumiy qoidalar, geodezik ta’minot, yordamchi inshootlar, armatura va oldindan zo‘riqtirish, beton ishlari, qoziqli va sayoz poydevorlar, yig‘ma elementlarni montaj qilish, birikmalar va kanallarni in’eksiyalash. Har bir son, ruxsat etilgan chetlanish va vaqt chegarasi reglamentning bandi bilan ko‘rsatiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruza ko‘prik qurilishida ishlaydigan texnik nazorat muhandislari, pudratchi tashkilotlarning ish yurituvchilari, laboratoriya xodimlari va «Ko‘priklar va transport tunnellari» yo‘nalishi talabalari uchun mo‘ljallangan.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Reglament talablarini o‘rganishda ikki narsani farqlash muhim: birinchisi — ish texnologiyasi (qanday bajariladi), ikkinchisi — nazorat (nima, qancha hajmda va qaysi usul bilan tekshiriladi). Reglamentdagi jadvallarning aksariyati aynan ikkinchi guruhga, ya’ni ruxsat etilgan chetlanishlar va nazorat hajmiga bag‘ishlangan.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Umumiy qoidalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kafolat muddatida aniqlangan nuqsonlar bartaraf etilishi shart [[q|4-band]]. Texnik yechimlar suvni xavfli ifloslantirish, botqoqlanish, eroziya va havoni ifloslantirishga olib kelmasligi kerak [[q|6-band]]; to‘silgan maydonchadan tashqarida daraxt kesish, grunt to‘kish va grunt suvi rejimini o‘zgartiruvchi drenaj qilish taqiqlanadi [[q|7-band]]. Foydalanishga topshirishdan oldin vaqtinchalik inshootlar olib tashlanadi, yer tekislanadi, rekultivatsiya qilinadi va ko‘prik hamda quvur teshiklari ostidagi o‘zan tozalanadi [[q|8-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ishlar usuli va muddatlari suv oqimi, suv sathi o‘zgarishi, yuvilish, to‘lqin, muz, sel va shamolni hisobga olib tanlanadi [[q|13-band]]. Mahalliy materiallar — chaqiq tosh, qum, shag‘al, yog‘och — kon joyida texnik talablarga muvofiqligi tekshiriladi [[q|15-band]]. Yig‘ma buyumlar, jumladan gofrirlangan metall va polimer-kompozit elementlar, sifat hujjati bilan yetkazib beriladi [[q|9-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ishlarni bajarishda ishchi suv sathi sifatida ishlar davrida oshib ketish ehtimoli 10 % bo‘lgan sath qabul qilinadi; iqtisodiy asoslangan holda 50 % ehtimolli sathga ruxsat beriladi [[q|20-band]]. Ko‘tarma qayta to‘ldirilgandan keyin quvurlar har 2–3 oyda ko‘zdan kechiriladi [[q|17-band]], natijalar dalolatnoma bilan rasmiylashtiriladi [[q|18-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qurilishi tugallangan inshoot topshirishdan oldin asbob-uskunalar bilan kuzatiladi, ayniqsa katta toshqin yoki zilziladan keyin [[q|16-band]]. Tugallangan ko‘prikni qisman yuklashga faqat ko‘rikdan keyin va vaqtinchalik qabul dalolatnomasi asosida ruxsat etiladi [[q|19-band]]. Suv havzasidagi ishlarda kema qatnovi, baliqchilik, sug‘orish va suv ta’minotiga yetkazilgan zarar qoplanadi [[q|14-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Polimer-kompozit elementlar GOST 33119-2014, qatnov qismi qoplamasi GOST 33376-2015 bo‘yicha [[q|10-band]], polimer suv quvurlari GOST 33123-2014, pultruziya profillari GOST 33344-2015 bo‘yicha qabul qilinadi [[q|11-band]]. Yetkazib beruvchi ulardan foydalanish va ta’mirlash yo‘riqnomasini taqdim etadi [[q|12-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Geodezik ta’minot",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Geodezik ishlar tarkibiga geodezik asosni yaratish, inshoot va vaqtinchalik qurilmalarni joyiga ko‘chirish, batafsil belgilash, geodezik nazorat va ijro syomkalari kiradi; geodezik asosni yaratish buyurtmachining, qolganlari pudratchining vazifasi [[q|21-band]]. Asos mavjud syomka tarmog‘i punktlariga bog‘lanadi [[q|23-band]], balandliklar esa davlat tarmog‘i reperlaridan uzatiladi [[q|30-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Geodezik asos turlari: nivelir yo‘li, poligonometriya, trilateratsiya, triangulyatsiya, ularning birikmasi yoki sun’iy yo‘ldosh usuli [[q|24-band]]. An’anaviy usullar qulay bo‘lmagan joylarda GPS/GLONASS qo‘llanadi [[q|29-band]]. Uzunligi 100 m dan ortiq, vantli, egri chiziqli yoki balandligi 15,0 m dan ortiq tayanchli ko‘priklarda asos punktlari payvandlangan temirbeton markazlar bilan mahkamlanadi [[q|31-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Geodezik asos va belgilashning o‘rtacha kvadratik xatolari",
+   "head": [
+    "Element",
+    "Xato, mm"
+   ],
+   "rows": [
+    [
+     "Asos punktlarining koordinatalari",
+     "6"
+    ],
+    [
+     "Poydevor markazlari",
+     "50"
+    ],
+    [
+     "Poydevor chetidan yuqoridagi tayanch markazlari",
+     "12"
+    ],
+    [
+     "Qirg‘oq va tayanch belgilari: doimiy",
+     "3"
+    ],
+    [
+     "Qirg‘oq va tayanch belgilari: vaqtinchalik",
+     "5"
+    ]
+   ],
+   "src": "q|1-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 300 m dan ortiq, vantli, egri chiziqda joylashgan yoki balandligi 15 m dan ortiq tayanchli ko‘priklar uchun alohida geodezik ishlar loyihasi (GIBL) ishlab chiqiladi [[q|34-band]]; boshqa ko‘prik va quvurlarda geodezik yechimlar ishlarni bajarish loyihasida beriladi [[q|35-band]]. Reperlar orasidagi masofa 80 m dan oshmasligi va ular ko‘tarma, karyer va ariqlardan tashqarida joylashishi kerak [[q|46-band]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Geodezik nazorat bosqichlari",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 820 300\" width=\"820\" height=\"300\" font-family=\"Arial, sans-serif\">\n<rect width=\"820\" height=\"300\" fill=\"#fff\"/>\n<text x=\"410\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Ko‘prik qurilishida geodezik nazorat bosqichlari (43-band)</text>\n<defs><marker id=\"a\" markerWidth=\"10\" markerHeight=\"10\" refX=\"9\" refY=\"5\" orient=\"auto\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"#0d5aa7\"/></marker></defs>\n<g font-size=\"12.5\" text-anchor=\"middle\" fill=\"#0f1c2d\">\n<rect x=\"20\" y=\"60\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"110\" y=\"90\" font-weight=\"700\" fill=\"#0d5aa7\">1</text><text x=\"110\" y=\"110\">ish boshlanishidan oldin</text>\n<rect x=\"220\" y=\"60\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"310\" y=\"90\" font-weight=\"700\" fill=\"#0d5aa7\">2</text><text x=\"310\" y=\"110\">tayanchlar belgilangach</text>\n<rect x=\"420\" y=\"60\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"510\" y=\"90\" font-weight=\"700\" fill=\"#0d5aa7\">3</text><text x=\"510\" y=\"110\">poydevorlar qurilgach</text>\n<rect x=\"620\" y=\"60\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"710\" y=\"90\" font-weight=\"700\" fill=\"#0d5aa7\">4</text><text x=\"710\" y=\"110\">tayanchlar qurilishida</text>\n<rect x=\"120\" y=\"180\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"210\" y=\"210\" font-weight=\"700\" fill=\"#0e7a52\">5</text><text x=\"210\" y=\"230\">oraliq o‘qlari belgilangach</text>\n<rect x=\"320\" y=\"180\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"410\" y=\"210\" font-weight=\"700\" fill=\"#0e7a52\">6</text><text x=\"410\" y=\"230\">tayanch qismlari o‘rnatilgach</text>\n<rect x=\"520\" y=\"180\" width=\"180\" height=\"70\" rx=\"8\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"610\" y=\"210\" font-weight=\"700\" fill=\"#0e7a52\">7</text><text x=\"610\" y=\"230\">oraliq qurilma o‘rnatilgach</text>\n</g>\n<g stroke=\"#0d5aa7\" stroke-width=\"2.5\" fill=\"none\"><line x1=\"200\" y1=\"95\" x2=\"218\" y2=\"95\" marker-end=\"url(#a)\"/><line x1=\"400\" y1=\"95\" x2=\"418\" y2=\"95\" marker-end=\"url(#a)\"/><line x1=\"600\" y1=\"95\" x2=\"618\" y2=\"95\" marker-end=\"url(#a)\"/><path d=\"M710,130 L710,155 L210,155 L210,178\" marker-end=\"url(#a)\"/><line x1=\"300\" y1=\"215\" x2=\"318\" y2=\"215\" marker-end=\"url(#a)\"/><line x1=\"500\" y1=\"215\" x2=\"518\" y2=\"215\" marker-end=\"url(#a)\"/></g>\n<text x=\"410\" y=\"285\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#44546a\">Har bir bosqich natijasi dalolatnoma bilan rasmiylashtiriladi</text>\n</svg>",
+   "src": "q|43-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Geodezik nazorat yetti bosqichda o‘tkaziladi: ish boshlanishidan oldin; tayanchlar belgilangandan keyin; poydevorlar qurilgandan keyin; tayanchlar qurilishi davomida; tayanch va oraliq o‘qlari belgilangandan keyin; tayanch qismlari o‘rnatilgandan keyin; oraliq qurilma tayanch qismlariga o‘rnatilgandan keyin [[q|43-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "O‘q orol orqali o‘tsa, qo‘shimcha bitta o‘q nuqtasi va bitta reper o‘rnatiladi [[q|25-band]]. Egri chiziqli o‘q xordaga bog‘lanadi [[q|26-band]]. Bog‘lanmagan loyihalarda kichik va o‘rta ko‘priklar uchun shartli koordinatalar tizimi qo‘llanadi: abssissa ko‘prik o‘qi bo‘ylab, boshlang‘ich nuqta esa o‘qning birinchi qirg‘oq tayanchi bilan kesishgan joyida [[q|28-band]]. Beton markaz langari mavsumiy muzlash chuqurligidan pastda joylashtiriladi [[q|32-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "GIBL rejasida ko‘zda tutilgan bo‘lsa, har bir tayanch ustuniga kamida ikkita deformatsiya belgisi o‘rnatiladi [[q|47-band]]. Geodezik ishlar ShNQ 3.01.01-22, ShNQ 3.01.03-19 va ushbu reglament talablariga muvofiq bajariladi [[q|39-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Geodezik asos ishlarning har bir bosqichida talab qilinadigan aniqlikni berishi, tayanch markazlariga kirishni ta’minlashi, foydalanish davrida saqlanishi va kengaytirilishi mumkin bo‘lishi kerak [[q|22-band]]. Koordinata va balandliklar loyihada qabul qilingan tizimda — davlat, shahar yoki shartli tizimda beriladi [[q|27-band]]. Egri chiziqdagi yaqinlashish yo‘llarida egri boshi va oxiri, bissektrisa va cho‘qqi bog‘lanadi [[q|45-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Geodezik asos dalolatnoma bilan qabul qilinadi, unda punktlar, koordinatalar va balandliklar ko‘rsatiladi [[q|40-band]]. Uzunligi 300 m dan ortiq va boshqa murakkab ko‘priklar uchun qo‘shimcha ravishda triangulyatsiya va balandlik tarmog‘i dalolatnomasi tuziladi [[q|41-band]]. Joyga ko‘chirish ishlari asos koordinatalari va balandliklaridan boshlanadi [[q|42-band]], asos punktlari esa uzoq muddatli belgilar bilan bog‘lanadi [[q|48-band]]. GIBL tarkibida ishlatiladigan asboblar ro‘yxati ham beriladi [[q|36-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Boshqa ko‘priklar va quvurlarda asos punktlari uchun yog‘och qoziqlardan foydalanish mumkin [[q|33-band]]. Bu yengillik kichik inshootlarda geodezik ishlar narxini kamaytiradi, ammo punktlar ishlar davomida saqlanishi va vaqti-vaqti bilan tekshirilishi kerakligini bekor qilmaydi [[q|22-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Maxsus va yordamchi inshootlar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yordamchi inshootlar — yig‘ish maydonchalari, surish yo‘llari, suzuvchi tizimlar, vaqtinchalik tayanchlar — asosiy konstruksiya xavfsizligini bevosita belgilaydi. Loyihada boshqacha ko‘rsatilmagan bo‘lsa, kontaktlardagi cho‘kish quyidagicha qabul qilinadi: yog‘ochning yog‘ochga tegishida 1 mm, yog‘ochning metallga tegishida 1 mm, qum to‘ldirilgan qutida 5 mm [[q|57-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Suzuvchi tizimlar bilan ishlashdan oldin butun akvatoriya tekshiriladi, pontonlar tubi ostidagi suv chuqurligi kamida 0,2 m bo‘lishi kerak [[q|63-band]]. Har bir ponton yoki barja o‘rnatishdan oldin sinovdan o‘tkaziladi va dalolatnoma bilan qabul qilinadi [[q|65-band]]. Suzuvchi kranlar 10 m/s gacha shamol va 2 ballgacha (to‘lqin balandligi 25 sm gacha) to‘lqinda ishlay olishi kerak [[q|71-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Sinxron harakat mexanizmiga ega bo‘lmagan o‘ziyurar portal kranlarda tayanch oyoqlari cho‘kishining notekisligi oyoqlar orasidagi masofaning 1/500 qismidan oshmasligi lozim [[q|72-band]]. Domkratlarga oraliq qurilma faqat taqsimlovchi po‘lat plitalar orqali tayanadi, domkrat ustiga fanera qistirma qo‘yiladi, po‘lat qistirmalar va o‘qdan tashqari yuklashga yo‘l qo‘yilmaydi [[q|74-band]]. Vaqtinchalik inshootlar yuklashdan oldin va toshqinlardan keyin ko‘zdan kechiriladi [[q|77-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kema qatnovi kanallaridagi inshootlar signal belgilari va kemalar urilishidan himoya bilan jihozlanadi [[q|54-band]]. Surish yo‘llari har bir yig‘ish davri yoki surishdan oldin va har bir kuchli jaladan keyin nivelirlanadi va suvdan qochiriladi [[q|59-band]]. Surishda gorizontal domkrat yurishi tezligi 5 mm/s dan oshmasligi kerak [[q|61-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yordamchi inshootlar ShNQ/QR 03.02-23, QR 03.01-23 va ushbu reglament talablari bo‘yicha quriladi [[q|49-band]]. Sirpanuvchi tayanchli vaqtinchalik tayanchlar atrofidan yer usti suvlari qochiriladi [[q|55-band]], tayanchlar yonidagi yer ishlari faqat ishlarni bajarish loyihasiga muvofiq olib boriladi [[q|56-band]]. Yaqinlashish ko‘tarmalaridagi yig‘ish maydonchalarida grunt qatlamlab yotqiziladi va zichlanadi, suv qochiriladi [[q|58-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Suzuvchi tizimlar yopiq pontonlar yoki metall barjalardan yig‘iladi [[q|64-band]]. Pontonlar burchaklariga suv o‘lchagich shkalalar bo‘yaladi va haqiqiy cho‘kish loyihadagi bilan solishtiriladi [[q|67-band]]. Suzuvchi tizimni suvga tushirishdan oldin ob-havo ma’lumotlari yig‘iladi [[q|68-band]], to‘g‘on yoki GES quyi byefidagi ishlarda suv tashlash rejimi kelishiladi [[q|69-band]]. Ish radioaloqa bilan jihozlangan suzuvchi boshqaruv punktidan boshqariladi [[q|70-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Vaqtinchalik inshootlar yuklashdan oldin dastur bo‘yicha sinovdan o‘tkaziladi [[q|75-band]]. Barcha nivelirlash uskunalari ishdan oldin sinaladi va jurnalga qayd etiladi [[q|62-band]]. Domkrat ustunlari markaziy boshqaruv, kalibrlangan manometrlar va stoper tipidagi xavfsizlik qurilmalari bilan jihozlanadi [[q|73-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Armatura ishlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Zanglagan armaturadan faqat davriy profilning mexanik xossalari va o‘lchamlari standart chegarasida qolgan holda foydalanish mumkin; yuqori mustahkam sim va arqonlarga bu tatbiq etilmaydi [[q|79-band]]. Payvand choklari GOST 10922-2012 bo‘yicha buzmaydigan usullar bilan tekshiriladi: 1-toifali choklar 100 %, 2-toifali choklar 50 %, 3-toifali choklar 15 % hajmda [[q|81-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Armatura karkaslarining ruxsat etilgan chetlanishlari",
+   "head": [
+    "Ko‘rsatkich",
+    "Chetlanish, mm"
+   ],
+   "rows": [
+    [
+     "Ustun, to‘sin, plita, arkalarda",
+     "±10"
+    ],
+    [
+     "Poydevorlarda",
+     "±20"
+    ],
+    [
+     "Qalinligi 1 m dan ortiq elementlarda qatlamlar orasidagi masofa",
+     "±20"
+    ],
+    [
+     "To‘sin, arka, plita qalinligi: 300 mm dan ortiq",
+     "±10"
+    ],
+    [
+     "To‘sin, arka, plita qalinligi: 100–300 mm",
+     "±5"
+    ],
+    [
+     "To‘sin, arka, plita qalinligi: 100 mm dan kam",
+     "±3"
+    ],
+    [
+     "Xomut va bog‘lamlar qadami",
+     "±10"
+    ],
+    [
+     "Bir qatordagi taqsimlovchi sterjenlar qadami",
+     "±25"
+    ]
+   ],
+   "src": "q|84-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yig‘ma va monolit elementlardagi barcha armatura betonlashdan oldin qabul qilinadi va dalolatnoma bilan rasmiylashtiriladi [[q|85-band]]. Yer ustidagi ko‘prik qismlarida sertifikatga ega yuqori zichlikdagi polietilen fiksatorlardan foydalanishga ruxsat beriladi [[q|83-band]]. Kanal hosil qiluvchilar karkaslarda har 80–120 sm da mahkamlanadi [[q|100-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kanal hosil qiluvchilar konteynerlarda tashiladi va bir-biridan 1 m dan ko‘p bo‘lmagan oraliqdagi tagliklarda, soyabon ostida saqlanadi [[q|96-band]]. Betonlashdan oldin kanalning ichki diametriga teng kalibr o‘tkazib tekshiriladi [[q|103-band]]. Yuqori mustahkam armatura yaqinida uchqundan himoyasiz payvandlash, uning orqali payvand tokini o‘tkazish [[q|105-band]], unga qolip osish yoki payvandlash taqiqlanadi [[q|106-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Sirtdan artib olinadigan bir tekis zang qatlamiga yo‘l qo‘yiladi, chuqurchali korroziyaga esa yo‘l qo‘yilmaydi [[q|104-band]]. Arqon bog‘lami yetaklovchi tros va chig‘ir bilan tortilganda tortish kuchi nazorat kuchidan 5 % dan ortiq bo‘lmasligi kerak [[q|107-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Zo‘riqtirilmaydigan armatura payvand birikmalarining sifati ShNQ 2.05.03-22 da belgilangan toifalar bo‘yicha ta’minlanadi [[q|80-band]], payvandsiz birikmalar esa maydondagi texnologiya reglamenti bo‘yicha bajariladi [[q|82-band]]. Saqlash qoidalari buzilgan bo‘lsa, yuqori mustahkam sim korroziya va yorilishga tekshiriladi [[q|86-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Kanal hosil qiluvchilar o‘rnatishdan oldin shakli saqlanganligi, to‘g‘riligi, shikastlanmaganligi, ezilmaganligi va metall kanallarda tashqi korroziya yo‘qligi bo‘yicha tekshiriladi [[q|97-band]]. Kanallar muftalar bilan ulanadi va birikmalari germetiklanadi [[q|99-band]]; foydalanilmaydigan kanal uchlari betonlashdan keyin yopiladi [[q|102-band]]. Betonlashdan oldin kanal issiq havo bilan puflab quritiladi [[q|103-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Oldindan zo‘riqtiriladigan armatura",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qurilish maydonida oldindan zo‘riqtirish ishlarni bajarish loyihasi tarkibidagi taranglash texnologiyasi reglamenti (OZTR) bo‘yicha bajariladi [[q|87-band]]. Taranglashdan oldin yuqori mustahkam armatura sertifikatidan qat’i nazar sinovdan o‘tkaziladi: uzilish kuchi, vaqtinchalik qarshilik, oquvchanlik chegarasi, elastiklik moduli va qoldiq uzayish aniqlanadi [[q|89-band]]. Har bir o‘ramning ikki uchidan namunalar olinadi [[q|90-band]]; o‘ram talabga javob bermasa, ikki baravar ko‘p namuna bilan qayta sinaladi, yana mos kelmasa, o‘ram yaroqsiz deb topiladi [[q|93-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yuqori mustahkam armaturani in’eksiya yoki taranglashdan oldin saqlash muddati 12 oygacha; korroziya-yorilish sinovlaridan keyin 24 oygacha ruxsat beriladi [[q|94-band]]. Domkratlar har 12 oyda 0,2 aniqlik sinfidagi asboblar bilan kalibrlanadi [[q|112-band]], manometrlar 0,6 aniqlik sinfida, gidravlik shlang uzunligi 1,5 m gacha bo‘ladi [[q|113-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Bosqichma-bosqich taranglash sxemasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 320\" width=\"760\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"760\" height=\"320\" fill=\"#fff\"/>\n<text x=\"380\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Armaturani bosqichma-bosqich taranglash (115, 119, 120-bandlar)</text>\n<line x1=\"90\" y1=\"270\" x2=\"700\" y2=\"270\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"270\" x2=\"90\" y2=\"50\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<g font-size=\"13\" fill=\"#0f1c2d\" text-anchor=\"end\"><text x=\"82\" y=\"274\">0</text><text x=\"82\" y=\"230\">20 %</text><text x=\"82\" y=\"190\">40 %</text><text x=\"82\" y=\"150\">60 %</text><text x=\"82\" y=\"110\">80 %</text><text x=\"82\" y=\"70\">100 %</text></g>\n<path d=\"M90,270 L90,226 L200,226 L200,186 L310,186 L310,146 L420,146 L420,106 L530,106 L530,66 L680,66\" fill=\"none\" stroke=\"#0d5aa7\" stroke-width=\"3\"/>\n<circle cx=\"90\" cy=\"226\" r=\"6\" fill=\"#b42318\"/>\n<text x=\"230\" y=\"240\" font-size=\"13\" fill=\"#b42318\">20 % — elastik uzayish uchun shartli nol</text>\n<text x=\"420\" y=\"90\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">har bir bosqich ≤ 20 % nazorat kuchidan</text>\n<text x=\"380\" y=\"300\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#44546a\">Biror bosqichda loyihadan chetlanish 15 % dan oshsa, taranglash to‘xtatiladi</text>\n<text x=\"690\" y=\"290\" font-size=\"13\" text-anchor=\"end\" fill=\"#0f1c2d\">bosqichlar</text>\n</svg>",
+   "src": "q|119-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Nazorat kuchining 20 % iga teng dastlabki taranglash elastik uzayishni o‘lchash uchun shartli nol hisoblanadi [[q|116-band]]. Har bir taranglash bosqichi nazorat kuchining 20 % idan oshmaydi va ko‘rsatkichlar jurnalga yoziladi [[q|119-band]]. Biror bosqichda loyihadan chetlanish 15 % dan oshsa, taranglash to‘xtatiladi [[q|120-band]]. Ikki tomonlama taranglash ikki tomondagi uzayishlar yig‘indisi bo‘yicha nazorat qilinadi [[q|117-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Taranglash va kanallarni o‘rnatishdagi ba’zi ruxsat etilgan chetlanishlar",
+   "head": [
+    "Ko‘rsatkich",
+    "Chetlanish"
+   ],
+   "rows": [
+    [
+     "Kabellar orasidagi loyiha masofasi 60 mm gacha",
+     "±5 mm"
+    ],
+    [
+     "Kabellar orasidagi loyiha masofasi 60 mm dan ortiq",
+     "±10 mm"
+    ],
+    [
+     "Kanalning kesimdagi holati: ko‘ndalang",
+     "±10 mm"
+    ],
+    [
+     "Kanalning kesimdagi holati: bo‘ylama",
+     "±50 mm"
+    ],
+    [
+     "Kanalning 20 m uzunlikdagi to‘g‘richiziqlikdan chetlanishi",
+     "15 mm"
+    ],
+    [
+     "Guruhli taranglashda domkrat o‘rnatish aniqligi",
+     "±10 mm"
+    ],
+    [
+     "Elastik uzayishni o‘lchash aniqligi",
+     "0,1 mm"
+    ]
+   ],
+   "src": "q|2-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Stendda taranglangan armaturani bo‘shatish faqat beton loyiha mustahkamligiga erishgandan keyin amalga oshiriladi; kesishdan oldin kamida 20 sm uzunlikdagi zona gaz gorelkasi bilan qizdiriladi [[q|123-band]]. Yuqori mustahkam armaturani elektr payvand apparati bilan kesish taqiqlanadi [[q|124-band]]. Taranglash paytida beton mustahkamligi shu bosqich uchun loyihada belgilangandan kam bo‘lmasligi kerak [[q|121-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "2-jadvalga ko‘ra yuqori mustahkam sim, armatura va arqonlar yopiq binolarda 1 yilgacha, nisbiy namlik 65 % dan yuqori bo‘lmagan sharoitda saqlanadi. O‘rtacha sutkalik namlik 75 % dan yuqori bo‘lganda kanallarda himoyasiz turish muddati parallel simlar uchun 30 kun, arqonlar uchun 15 kun; har qanday himoya usulida ham bu muddat 8 oydan oshmaydi [[q|2-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Taranglashda kuchlanishning nazorat kuchidan chetlanishi alohida elementlarni navbatma-navbat taranglashda ±5 %, guruhli taranglashda ±10 % dan oshmasligi kerak [[q|2-jadval]]. Chetlanish bu chegaradan oshsa, kelishilgan holda qayta taranglash yoki almashtirish talab etiladi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: taranglash bosqichlarini rejalash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Arqon bog‘lami uchun nazorat kuchi 1000 kN deb olinsa, dastlab 200 kN gacha taranglanadi va shu nuqtadan elastik uzayish hisoblanadi [[q|116-band]]. Keyingi bosqichlar har biri 200 kN dan oshmasligi kerak, shuning uchun 200 kN dan 1000 kN gacha yana kamida to‘rtta bosqich kerak bo‘ladi [[q|119-band]]. Agar uchinchi bosqichda o‘lchangan uzayish loyihadagidan 15 % dan ko‘p farq qilsa, ish to‘xtatiladi va sabab aniqlanadi [[q|120-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Taranglash materiallari va uskunalari sertifikat yoki pasportga ega bo‘lishi va foydalanishdan oldin kirish nazoratidan o‘tishi kerak [[q|88-band]]. Nazorat sinovidan oldin armatura to‘g‘rilanadi [[q|91-band]]; har bir o‘ramdan ikki namuna sinaladi, qolganlari zaxirada saqlanadi [[q|92-band]]. Kranlar bilan himoya moslamalarisiz sudrab tashish taqiqlanadi [[q|95-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Taranglash tartibi loyiha bo‘yicha belgilanadi va u boshlanishidan oldin barcha nazorat namunalarining mexanik sinov natijalari ijobiy bo‘lishi kerak [[q|111-band]]. Taranglash davomida zo‘riqtirish kuchi, ponaning o‘rnashishi, uzayish, anker deformatsiyasi va simlar bo‘yicha kuchlanishning bir tekisligi nazorat qilinadi [[q|114-band]]. Bir tomonlama taranglashdan oldin passiv anker tayyorlab qo‘yiladi [[q|118-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ankerlar va yig‘ma uzellar o‘rnatishdan oldin korroziyaga qarshi himoyadan tozalanadi va ishlab chiqaruvchi yo‘riqnomasi bo‘yicha yig‘iladi [[q|110-band]]. Eng past tashqi havo harorati uskuna pasportlariga ko‘ra belgilanadi [[q|125-band]], barcha ko‘rsatkichlar taranglash jurnaliga yoziladi [[q|126-band]]. Sterjenli armaturani elektrotermik usulda taranglashda eng yuqori qizdirish harorati va uzayish OZTR bo‘yicha qabul qilinadi [[q|127-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Beton ishlari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Beton qorishmasi tarkibi GOST 27006 bo‘yicha tanlanadi [[q|130-band]], qorishma GOST 7473-2010 talablariga javob beradi; majburiy aralashtirish qorgichlari qo‘llanadi, gravitatsion qorgichlarga faqat konus cho‘kishi 5 sm va undan ortiq bo‘lgan qorishmalar uchun ruxsat beriladi [[q|131-band]]. Harakatchanligini yo‘qotgan qorishma yotqizilmaydi, maydonda unga suv qo‘shish taqiqlanadi [[q|138-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Beton ishlarni bajarish loyihasiga muvofiq gorizontal qatlamlar bilan uzluksiz yotqiziladi; katta kesimlarda 1,5–2 m li gorizontal pog‘onali qiya qatlamlarga ruxsat beriladi, yotqizilgan sirt nishabligi 30° dan oshmaydi [[q|136-band]]. Vibroreyka va sirt vibratorlari bilan zichlanadigan har bir qatlam qalinligi 25 sm dan oshmasligi kerak [[q|139-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Asos harorati va beton harorati",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 320\" width=\"760\" height=\"320\" font-family=\"Arial, sans-serif\">\n<rect width=\"760\" height=\"320\" fill=\"#fff\"/>\n<text x=\"380\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Asos harorati va yotqiziladigan beton harorati (142-band, 3-jadval)</text>\n<line x1=\"100\" y1=\"260\" x2=\"700\" y2=\"260\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<line x1=\"100\" y1=\"260\" x2=\"100\" y2=\"50\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<g font-size=\"13\" fill=\"#0f1c2d\" text-anchor=\"end\"><text x=\"92\" y=\"264\">0 °C</text><text x=\"92\" y=\"184\">10 °C</text><text x=\"92\" y=\"104\">20 °C</text><text x=\"92\" y=\"64\">25 °C</text></g>\n<g stroke=\"#d5dde8\"><line x1=\"100\" y1=\"180\" x2=\"700\" y2=\"180\"/><line x1=\"100\" y1=\"100\" x2=\"700\" y2=\"100\"/><line x1=\"100\" y1=\"60\" x2=\"700\" y2=\"60\"/></g>\n<rect x=\"150\" y=\"180\" width=\"120\" height=\"80\" fill=\"#eef3fa\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<rect x=\"320\" y=\"100\" width=\"120\" height=\"160\" fill=\"#e3f5ec\" stroke=\"#0e7a52\" stroke-width=\"2\"/>\n<rect x=\"490\" y=\"60\" width=\"120\" height=\"120\" fill=\"#fff5df\" stroke=\"#9a6200\" stroke-width=\"2\"/>\n<g font-size=\"14\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"210\" y=\"172\" fill=\"#0d5aa7\">10 °C gacha</text><text x=\"380\" y=\"92\" fill=\"#0e7a52\">20 °C gacha</text><text x=\"550\" y=\"52\" fill=\"#9a6200\">10–25 °C</text></g>\n<g font-size=\"13.5\" text-anchor=\"middle\" fill=\"#0f1c2d\"><text x=\"210\" y=\"280\">asos 5 °C</text><text x=\"380\" y=\"280\">asos 10 °C</text><text x=\"550\" y=\"280\">asos 15–20 °C</text></g>\n<text x=\"380\" y=\"308\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#44546a\">Ustunlar — beton qorishmasining yotqizish paytidagi ruxsat etilgan harorati</text>\n</svg>",
+   "src": "q|142-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yotqiziladigan beton harorati asos haroratiga moslanadi: asos 5 °C bo‘lsa, beton 10 °C gacha; asos 10 °C bo‘lsa, 20 °C gacha; asos 15–20 °C bo‘lsa, 10–25 °C oralig‘ida bo‘ladi [[q|142-band]]. Quyosh radiatsiyasi ta’siri ishlarni bajarish loyihasida hisobga olinadi [[q|144-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Beton ishlarida nazorat",
+   "head": [
+    "Ko‘rsatkich",
+    "Talab",
+    "Nazorat"
+   ],
+   "rows": [
+    [
+     "Qorishma harakatchanligi",
+     "Loyihadan ±15 % gacha farq; bikrlik ±20 s",
+     "Smenada kamida 2 marta; to‘ldiruvchi donadorligi o‘zgarsa har 2 soatda"
+    ],
+    [
+     "Komponentlar va qorishma harorati",
+     "Loyihadan ±2 °C gacha",
+     "Qishda har 4 soatda"
+    ],
+    [
+     "Erkin tushish balandligi: armaturali konstruksiya",
+     "2 m",
+     "Doimiy"
+    ],
+    [
+     "Erkin tushish balandligi: yig‘ma elementlar",
+     "1 m",
+     "Doimiy"
+    ],
+    [
+     "Erkin tushish balandligi: armaturasiz, bir jinsli qorishma",
+     "6 m",
+     "Doimiy"
+    ]
+   ],
+   "src": "q|4-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Nasos yoki pnevmatik uzatgichlar bilan betonlash soatiga 6 m³ unumdorlikda va kirish qiyin joylarda qo‘llanadi [[q|137-band]]. Havo jalb qiluvchi qo‘shimchali qorishmalarda aralashtirish vaqti qat’iy nazorat qilinadi [[q|135-band]]. Betonlash davomida qolip va bog‘lamlar kuzatiladi, deformatsiya sezilsa ish to‘xtatiladi [[q|141-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: beton haroratini tanlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Erta bahorda poydevor plitasi ustiga tayanch tanasi betonlanmoqda, plita sirtining harorati 5 °C. 3-jadvalga ko‘ra yotqiziladigan qorishma harorati 10 °C dan oshmasligi kerak [[q|142-band]]. Agar zavoddan 18 °C li qorishma kelsa, u asos haroratiga mos emas va yo‘l qo‘yiladigan farqni ta’minlash uchun texnologiya reglamentida tadbir belgilanishi lozim [[q|129-band]]. Qorishma harorati loyihadagidan ±2 °C dan ko‘p farq qilmasligi kerak [[q|4-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Betonlashdan oldin texnologiya reglamenti bo‘yicha harorat hisoblari bajariladi [[q|129-band]]. O‘zi zichlanadigan beton ishlab chiqaruvchi spetsifikatsiyasi bo‘yicha qo‘llanadi [[q|132-band]], sement-qum qorishmasi qorishma qorgichlarida tayyorlanadi [[q|133-band]]. Qo‘shimchalar ishlab chiqaruvchi yo‘riqnomasi bo‘yicha qo‘shiladi, kontsentrlangan eritmalar oldindan tayyorlanadi [[q|134-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Plastifikator va superplastifikatorlarni maydonda qo‘shishga faqat laboratoriya nazorati ostida va eng katta dozadan oshmagan holda ruxsat beriladi [[q|138-band]]. Sirt vibratsiyasi ustki qatlamni pardozlash uchun qo‘llanadi [[q|140-band]]. Nuqsonlar maydondagi texnologiya reglamenti bo‘yicha bartaraf etiladi [[q|145-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "4-jadvalga ko‘ra qatlam qalinligi zichlash usuliga bog‘liq: chuqur qo‘l vibratorlari bilan 40 sm gacha, zich armaturali murakkab shakldagi konstruksiyalarda 25 sm gacha, ikki qatorli armaturali konstruksiyalarni sirt vibratorlari bilan zichlashda 12 sm gacha [[q|4-jadval]]. Qatlam qalinligi uzluksiz nazorat qilinadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Monolit betonlashda qoliplar oldindan zo‘riqtirish ta’siridagi deformatsiyani hisobga olib tanlanadi, burchaklarda 20 mm radius va kamida 10×10 mm faska ko‘zda tutiladi [[q|246-band]]. Ko‘p marta ishlatiladigan zavod qoliplari QR 03.01-23 bo‘yicha qabul qilinadi [[q|247-band]], qolip betonlashdan oldin dalolatnoma bilan qabul qilinadi [[q|248-band]]. Qolip moylash vositasi toza sirtga yupqa qatlam bilan surtiladi, armatura va qo‘yilma detallarga tegmasligi kerak [[q|249-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qoziqli poydevorlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Poydevor ishlarini qabul qilishda ijro chizmalari, qoziqlarni qoqish jurnallari, burg‘ulangan qoziqlarni betonlash jurnallari, dinamik va statik sinovlar hamda ultratovush yoki seysmoakustik nazorat natijalari taqdim etiladi [[q|148-band]]. Qoqiladigan qoziqlar bolg‘a bilan loyiha chuqurligigacha yoki qaytishgacha botiriladi [[q|149-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Qoziqlarni botirish va sinashdagi talablar",
+   "head": [
+    "Ko‘rsatkich",
+    "Talab"
+   ],
+   "rows": [
+    [
+     "Uchining chuqurlik bo‘yicha chetlanishi: uzunligi 10 m gacha qoziqlar",
+     "25 sm"
+    ],
+    [
+     "Uchining chuqurlik bo‘yicha chetlanishi: uzunligi 10 m dan ortiq qoziqlar",
+     "50 sm"
+    ],
+    [
+     "Muzlamagan gruntlarda yuk ko‘tarish qobiliyatini sinash",
+     "GOST 5686-2020 bo‘yicha; har bir ko‘prikda kamida 2 ta sinov"
+    ],
+    [
+     "Qoziq yaxlitligini buzmaydigan usulda tekshirish (rostverkli tayanchlar)",
+     "Qoziqlarning kamida 20 % i, har bir rostverkda kamida 4 ta"
+    ]
+   ],
+   "src": "q|5-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Burg‘ulangan qoziqlarda quduq o‘lchamlarining loyihadan chetlanishi: chuqurlik bo‘yicha ±25 sm, diametr bo‘yicha ±5 sm, kengaytma asosining chuqurligi va diametri bo‘yicha ±10 sm [[q|6-jadval]]. Quruq quduqlarda qolgan suv qatlami 10 sm dan oshmasligi kerak [[q|161-band]]. Suvli va qiya quduqlarda beton erkin tashlanmaydi — vertikal ko‘chma quvur yoki nasos qo‘llanadi [[q|162-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Burg‘ulangan qoziq armatura karkasining chetlanishlari",
+   "head": [
+    "Ko‘rsatkich",
+    "Chetlanish, sm"
+   ],
+   "rows": [
+    [
+     "Bo‘ylama sterjenlar orasidagi masofa",
+     "±1"
+    ],
+    [
+     "Sterjen uzunligi",
+     "±5"
+    ],
+    [
+     "Spiral qadami",
+     "±2"
+    ],
+    [
+     "Bog‘lovchi halqalar oralig‘i",
+     "±10"
+    ],
+    [
+     "Karkas diametri (bikrlik halqalarida)",
+     "±2"
+    ]
+   ],
+   "src": "q|6-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Harorat tebranishi zonasida qoziq elementining pastki qismi diametriga teng, lekin kamida 1 m uzunlikda maxsus qorishma bilan to‘ldiriladi [[q|155-band]]. Qum gruntlarda burg‘ulashda quvur kesuvchi qirrasidan 1–2 m pastgacha qazishga, grunt suvi bosimi 4–5 m yuqori bo‘lgan holda ruxsat beriladi [[q|150-band]]. Nam quduqlar tubi betonlashdan oldin tozalanadi [[q|159-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Suvosti betonlash qorishmasining harakatchanligi loyihadan ±2 sm, suv ajralishi ±2 % gacha farq qilishi mumkin; namunalar GOST 10181-2014 bo‘yicha olinadi [[q|6-jadval]]. Rostverkdagi qoziqlarning kamida 15 % i (kamida 2 ta) dan kern olinadi, ultratovush nazorati esa barcha qoziqlarda o‘tkaziladi [[q|6-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: nazorat hajmini aniqlash",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Tayanch rostverki ostida 16 ta qoziq bor. Yaxlitlikni buzmaydigan usulda qoziqlarning kamida 20 % i tekshiriladi: 16 · 0,2 = 3,2, lekin bir rostverkda kamida 4 ta bo‘lishi kerak, shuning uchun 4 ta qoziq tekshiriladi [[q|5-jadval]]. Uzunligi 12 m bo‘lgan qoziqning uchi loyiha belgisidan 40 sm yuqorida to‘xtagan bo‘lsa, bu 50 sm chegarasi ichida [[q|5-jadval]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Poydevor ishlari loyiha, ShNQ 3.01.01-22, QR 02.01-23, QR 03.01-23, qurilishni tashkil etish loyihasi va ishlarni bajarish loyihasi bo‘yicha bajariladi [[q|147-band]]. Majburiy to‘xtalishdan keyin qorishma harakatchanligini yo‘qotmagan bo‘lsa, betonlashni davom ettirish mumkin [[q|153-band]]; aks holda yaxshi tishlashuvni ta’minlovchi tadbirlardan keyingina davom ettiriladi [[q|154-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Quduq devorlarini ortiqcha suv bosimi yoki bentonit-gil eritmasi bilan ushlab turishga ruxsat beriladi [[q|157-band]]. Bog‘lanmagan gruntlarda vibrozichlash qo‘llanishi mumkin [[q|160-band]]. Vibroyotqizishda beton sathi va quvurning qorishmaga botish chuqurligi doimiy kuzatiladi [[q|163-band]]. Grunt va musbat haroratli suvdagi g‘iloflar asos va kengaytma qabul qilingandan hamda armatura karkasi o‘rnatilgandan keyin betonlanadi [[q|152-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Sayoz poydevorlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kotlovan qazish bilan poydevor qurish orasidagi tanaffus 2 kundan oshmasligi kerak, uzoqroq to‘xtalishlarda asos gruntini himoya qilish choralari ko‘riladi; kotlovan tubi betonlashdan bevosita oldin loyiha belgisidan 5–10 sm yuqorigacha tozalanadi [[q|165-band]]. Ho‘l, qor yoki muz bilan qoplangan asosga poydevor bloklari o‘rnatish yoki beton yotqizish taqiqlanadi [[q|175-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yig‘ma poydevor bloklari qalinligi kamida 5 sm bo‘lgan qum tayyorlov qatlamiga o‘rnatiladi, gilli gruntlarda qum-sement yostiq qo‘llanadi [[q|176-band]]. Shpunt to‘siq ichida suvni chiqarmasdan suvosti betoni bilan yostiq qatlami yotqizilganda uning qalinligi loyiha bo‘yicha, lekin 1 m dan ko‘p bo‘lmaydi [[q|169-band]]. Ortiqcha qazilgan joylar shu grunt bilan tabiiy zichlikkacha to‘ldiriladi [[q|177-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Poydevor va rostverklarning ruxsat etilgan chetlanishlari",
+   "head": [
+    "Ko‘rsatkich",
+    "Monolit",
+    "Yig‘ma"
+   ],
+   "rows": [
+    [
+     "Rejadagi o‘lchamlar",
+     "±5 sm",
+     "±2 sm"
+    ],
+    [
+     "Ustki sirt belgisi",
+     "±2 sm",
+     "±1 sm"
+    ],
+    [
+     "O‘qning rejadagi siljishi",
+     "2,5 sm",
+     "1 sm"
+    ]
+   ],
+   "src": "q|7-jadval",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Poydevor ishlari davomida kotlovandagi grunt tuzilishi buzilmaganligi, asos yumshamagan va yuvilmaganligi, asos grunti loyihaga mosligi, muzlashdan himoya yetarliligi va chuqurlik hamda o‘lchamlar loyihaga muvofiqligi tekshiriladi [[q|179-band]]. Asos zond yoki shtamp sinovi bilan, laboratoriya namunalari olinib tekshiriladi [[q|172-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Poydevorlar qurishdan oldin yer usti va grunt suvlari qochiriladi [[q|166-band]]; suvni pasaytirish usuli mahalliy sharoitga qarab tanlanadi [[q|167-band]]. Mavjud yoki qurilayotgan inshootlar ostidan grunt oqib ketishining oldi olinadi [[q|168-band]]. Qazish usullari tabiiy gruntning xossalarini yomonlashtirmasligi kerak [[q|170-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Betonlashdan oldin kotlovanning holati, o‘lchamlari, tub belgisi va grunt qatlamlanishi tekshiriladi [[q|171-band]]. Monolit poydevorlar ostiga zichlangan chaqiq tosh yoki oddiy beton tayyorlov qatlami yotqiziladi [[q|173-band]], uning sirti poydevor qurishdan oldin loyiha bo‘yicha tayyorlanadi [[q|174-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yig‘ma elementlarni montaj qilish va birikmalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yig‘ma elementlarni montaj qilish faqat tayanchlar, poydevorlar va vaqtinchalik qurilmalarning belgilari hamda rejadagi holati asbob bilan tekshirilib, dalolatnoma bilan rasmiylashtirilgandan keyin boshlanadi [[q|181-band]]. Montaj davomida asbobli nazorat boshidan oxirigacha uzluksiz olib boriladi [[q|183-band]]. Har bir element buyurtma raqami, og‘irligi, og‘irlik markazi, stroplash joylari va nazorat o‘qlari bilan markirovka qilinadi [[q|189-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Yig‘ma temirbeton elementlarni montaj qilishdagi chetlanishlar",
+   "head": [
+    "Ko‘rsatkich",
+    "Chetlanish"
+   ],
+   "rows": [
+    [
+     "Yonma-yon elementlar tashqi qirralarining siljishi",
+     "5 mm"
+    ],
+    [
+     "Ustun tepasida o‘q siljishi, H ≤ 4,5 m",
+     "10 mm"
+    ],
+    [
+     "Ustun tepasida o‘q siljishi, H = 4,5–15 m",
+     "15 mm"
+    ],
+    [
+     "Ustun tepasida o‘q siljishi, H > 15 m",
+     "0,001H, lekin 35 mm dan ko‘p emas"
+    ],
+    [
+     "Ustun va rigellar ustki belgilari",
+     "±10 mm"
+    ]
+   ],
+   "src": "q|8-jadval",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Birikma betoni yoki qorishmasining mustahkamligi qolip va vaqtinchalik bog‘lamlarni olish paytida kamida 15 MPa bo‘lishi kerak [[q|8-jadval]]. Birlashtiriladigan temirbeton elementlar sirtlari montajdan oldin qum oqimi yoki sim cho‘tka bilan tozalanadi, o‘yib tozalashga yo‘l qo‘yilmaydi [[q|190-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Yelimli va boltli birikmalar",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yelim ikkala sirtga surtiladi va siqilganda chok chetida valik hosil qilishga yetarli qalinlikda bo‘ladi [[q|202-band]]. Chok yelimning ishlash muddati tugaguncha 0,05–0,2 MPa bosim bilan siqiladi [[q|203-band]]. Epoksid choklarning o‘rtacha qalinligi 3 mm dan, eng kattasi 5 mm dan oshmaydi, yelimning elastiklik moduli 1500 MPa, Puasson koeffitsiyenti 0,25 [[q|8-jadval]]. Nishabligi 15 % gacha va qalinligi 5 mm gacha bo‘lgan ponasimon yelimli choklarga ruxsat beriladi [[q|204-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Boltli birikmalar dinamometrik kalit bilan loyiha momentigacha tortiladi [[q|208-band]]; yakuniy tortish gaykani 30–60° ga burash orqali bajariladi [[q|209-band]]. Germetik chokning ikki tomonida chok chetidan 8–10 mm chiqib turishi kerak [[q|211-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Birikma betonini yotqizishdan oldin po‘lat va po‘lat-temirbeton konstruksiyalar harorati kamida 5 °C bo‘lishi, isitish yoki sovitish tezligi soatiga 5–7 °C bo‘lishi talab etiladi [[q|8-jadval]]. Muzlash paytida oddiy konstruksiyalar birikmalaridagi beton loyiha mustahkamligining kamida 70 % iga erishgan bo‘lishi kerak [[q|8-jadval]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yirik tayanchlarda oraliq qurilma montajidan oldin tayanch o‘qlari belgilanadi [[q|182-band]]. Montaj davomida seksiyalarning tekislanishi, birikmalarni mahkamlash, qo‘yilma detallar va kanallarning mosligi tekshiriladi [[q|184-band]]. Har bir panel yoki seksiya o‘rnatilgach, notekis qizish va cho‘kishdan hosil bo‘ladigan vaqtinchalik deformatsiyalarni hisobga olgan holda reja va profil bo‘yicha geodezik tekshiruv o‘tkaziladi [[q|185-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Oraliq qurilma va tayanchlarni bo‘ylama yoki ko‘ndalang surishda uzluksiz geodezik nazorat olib boriladi [[q|186-band]]. Barcha elementlar montaj yoki yiriklashtirishdan oldin ko‘zdan kechiriladi, nuqsonlar bo‘yicha komissiya qaror qabul qiladi [[q|188-band]]. Yig‘ma temirbeton quvurlarning ko‘tarish ilgaklari keyingi seksiya o‘rnatilishidan oldin beton sathida kesiladi [[q|192-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Chiqib turgan armatura va qo‘yilma detallar elementlar joyiga o‘rnatilgandan keyin payvandlanadi, birikmalarni betonlash faqat payvandlash qabul qilinib, nuqsonlar bartaraf etilgandan keyin boshlanadi [[q|196-band]]. To‘sinlar orasidagi bo‘ylama choklar va diafragma choklari to‘sinlar doimiy tayanch qismlariga o‘rnatilgandan keyin betonlanadi [[q|197-band]]. Nam yoki manfiy haroratli betonga mo‘ljallangan yelimlar furil spirti tarkibiga ega bo‘lishi kerak [[q|201-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yelim tarkibi laboratoriyada oldindan tanlanadi, uning elastiklik moduli va Puasson koeffitsiyenti tekshiriladi, yelimlangan namunalar siljishga sinaladi [[q|198-band]]. Qishki sharoitda choklar materialga zarar yetkazmaydigan usulda mahalliy isitiladi [[q|212-band]]. Burg‘ulangan birikmalarni yakuniy yig‘ishdan oldin qirralardagi o‘siqlar va qirindilar olib tashlanadi [[q|210-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kranlar ishlarni bajarish loyihasida ko‘rsatilgan joylarga o‘rnatiladi, loyihada nazarda tutilmagan joylarga ko‘tarish moslamalari biriktirilmaydi; domkratlar siljishi, kuchlanishlar va holatlar ishlarni bajarish loyihasida belgilanadi [[q|187-band]]. Tashish tagliklari qoldiq deformatsiya keltirib chiqarmasligi, qirralar esa himoyalanishi kerak [[q|193-band]]. Yirik to‘sinlar va oldindan zo‘riqtirilgan elementlar maxsus loyiha bo‘yicha tashiladi [[q|194-band]], transport vositasidagi yuk shamol, dinamik va markazdan qochma kuchlarga qarshi mahkamlanadi [[q|195-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yelim tarkiblari past musbat va manfiy haroratlarga mo‘ljallangan bo‘lib, manfiy haroratda isitishsiz qotishi mumkin bo‘lishi kerak [[q|199-band]]. Yelimlangan qatnov qismini harorat rejimini saqlaydigan va materialga zarar yetkazmaydigan har qanday usulda isitishga ruxsat beriladi [[q|200-band]]. Ponasimon choklar uchun qishki tezlatgichli yelimlar ishlatilmaydi [[q|205-band]]. Balandlik bo‘yicha yig‘iladigan yelimli tayanchlarda yelim bir tomonga surtiladi va keyingi blok bilan siqiladi [[q|206-band]]. Polimer-kompozit oraliq qurilmalar tasdiqlangan montaj reglamenti bo‘yicha, nazorat yig‘ishdan keyin o‘rnatiladi [[q|207-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Kanallarni in’eksiyalash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Kanallarni in’eksiyalashni ixtisoslashgan brigada bajaradi [[q|214-band]]; ochiq kanallar guruhdagi barcha armatura taranglangandan keyin to‘ldiriladi [[q|215-band]]. In’eksiyagacha himoyasiz armaturaning kanalda turish muddati parallel simlar uchun 30 kun, arqonlar uchun 15 kun, har qanday vaqtinchalik himoyada ham 8 oydan oshmaydi [[q|216-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "In’eksiya ishlarining asosiy parametrlari",
+   "head": [
+    "Parametr",
+    "Qiymat",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Nasosning eng katta bosimi",
+     "1,5 MPa",
+     "[[q|217-band]]"
+    ],
+    [
+     "Zichlash bosimi",
+     "kamida 0,6 MPa",
+     "[[q|217-band]]"
+    ],
+    [
+     "Tashqi havo harorati",
+     "+5 °C dan +25 °C gacha",
+     "[[q|220-band]]"
+    ],
+    [
+     "Muzlash paytidagi qorishma mustahkamligi",
+     "kamida 20 MPa",
+     "[[q|221-band]]"
+    ],
+    [
+     "7 kunlik mustahkamlik",
+     "kamida 20 MPa",
+     "[[q|226-band]]"
+    ],
+    [
+     "28 kunlik mustahkamlik",
+     "kamida 30 MPa",
+     "[[q|226-band]]"
+    ],
+    [
+     "Aralashtirish vaqti",
+     "kamida 2 min",
+     "[[q|232-band]]"
+    ],
+    [
+     "Ishlatilmagan qorishmani yaroqsiz deb topish",
+     "30 min dan keyin",
+     "[[q|232-band]]"
+    ]
+   ],
+   "src": "q|217-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Qorishma pastki ankerdan uzluksiz haydaladi [[q|230-band]]. To‘ldirilgandan keyin zichlash 0,6 ± 0,05 MPa bosimda 5 ± 2 min davomida kirish tomonidan boshlab bajariladi [[q|238-band]]. Vertikal kanallar balandligi 20–25 m bo‘lgan yaruslar bilan to‘ldiriladi [[q|239-band]]; pastki yarus to‘liq balandlikka zichlashsiz to‘ldiriladi, yuqori yarus 5 soatdan keyin to‘ldiriladi [[q|241-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 45 m gacha bo‘lgan kanallarni quruq holda to‘ldirishga ruxsat beriladi; 85 m gacha bo‘lgan kanallar kamida 100 l plastifikatorli suv bilan oldindan namlanishi mumkin [[q|219-band]]. Havo tiqini, tiqilish yoki 30 minutdan ortiq tanaffus yuz bersa, kanal yuviladi [[q|242-band]]. Nazoratning uch turi mavjud: texnologik parametrlar, qorishma xossalari va kanal to‘lganligi; kanallardagi qorishma hajmining kamayishi boshlang‘ich hajmning 2 % idan oshmasligi kerak [[q|245-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qorishma tarkibi in’eksiyadan kamida 10 kun oldin tanlanadi [[q|227-band]], in’eksiyadan bir kun oldin kanallar germetikligi tekshiriladi va oqishlar bartaraf etiladi [[q|228-band]]. In’eksiya shlangi diametri kamida 25 mm va 1,2 MPa bosimga mo‘ljallangan bo‘ladi [[q|218-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: in’eksiya rejimini tekshirish",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Yozda havo harorati +32 °C bo‘lgan kunda in’eksiya rejalashtirilgan. Bu +25 °C chegarasidan yuqori, shuning uchun ishni kechki salqin vaqtga ko‘chirish kerak [[q|220-band]]. Uzunligi 60 m bo‘lgan gorizontal kanal 45 m dan uzun, demak uni quruq holda to‘ldirish mumkin emas; oldindan kamida 100 l plastifikatorli suv bilan namlanadi [[q|219-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qorishma tayyorlashda komponentlar suv, sement, qo‘shimcha, sement tartibida solinadi [[q|231-band]]. Havo kirib qolishiga yo‘l qo‘yilmaydi va in’eksiya tugamaguncha yangi qorishma tayyorlanmaydi [[q|233-band]]. Har bir havo chiqarish quvuridan havo, suv va kamida 5 l loyqa qorishma chiqarilgandan keyin quvur yopiladi [[q|234-band]]. Vertikal kanallarda pastki va oraliq yaruslarga qo‘shimcha havo chiqarish quvurlari o‘rnatiladi [[q|240-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ochiq kanallar tozalanadi, siqilgan havo bilan puflanadi, to‘ldiriladi va qurib qolishdan himoyalanadi [[q|243-band]]. Yuvib bo‘lmaydigan darajada tiqilgan kanallar faqat nuqson dalolatnomasi asosida oraliq quvurlar yoki chiqish teshigi orqali to‘ldiriladi, aniqlangan nuqson keyin tuzatiladi [[q|244-band]]. Foydalanishda 10 yildan ortiq bo‘lgan ko‘priklarda sinovdan o‘tgan qo‘shimchalar yoki maxsus sementlar qo‘llanishi mumkin [[q|225-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "In’eksiya uchun qo‘shimchasiz oddiy portlandsement ishlatiladi, mineral qo‘shimchalar 8 % dan oshmasligi kerak [[q|222-band]]. Qorishma harakatchanligi aralashtirishdan keyin 20–40 s, in’eksiya oxirida 80 s bo‘lishi talab etiladi; mustahkamlik 10×10×10 sm kublarda aniqlanadi [[q|226-band]]. In’eksiya qorishmasi har smenada har bir guruh uchun kamida 2 ta namuna bilan nazorat qilinadi [[q|229-band]]. Qorishma chiqishi tekshirilib, havo chiqarish quvurlari qorishma paydo bo‘lgach ketma-ket yopiladi [[q|234–237-bandlar]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "QR 06.04-23 ko‘prik va quvurlar qurilishining barcha bosqichlarida — geodezik asosdan tortib kanallarni in’eksiyalashgacha — nima bajarilishi va qanday nazorat qilinishini belgilaydi. Reglamentning asosiy tamoyili: har bir yashirin ish (armatura, qoziq, asos, kanal) keyingi bosqich boshlanishidan oldin tekshiriladi va dalolatnoma bilan qabul qilinadi [[q|85-band]], [[q|181-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Eng muhim raqamli talablar: payvand choklari toifasiga qarab 100, 50 va 15 % hajmda tekshiriladi [[q|81-band]]; taranglash 20 % li bosqichlar bilan bajariladi [[q|119-band]]; beton harorati asos haroratiga moslanadi [[q|142-band]]; qoziqlarning kamida 20 % i yaxlitlikka tekshiriladi [[q|5-jadval]]; in’eksiya +5 °C dan +25 °C gacha haroratda bajariladi [[q|220-band]]. Bu talablarni bilish texnik nazorat muhandisining kundalik ishi uchun zarur.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Reglamentning keyingi boblarida tayanch qismlari, gidroizolyatsiya, qoplama, quvurlar va polimer-kompozit konstruksiyalar qurilishi tartibga solingan; ular alohida ma’ruzada ko‘rib chiqilishi mumkin.",
+   "k": 2
+  }
+ ],
+ "questions": [
+  "QR 06.04-23 qaysi inshootlar qurilishini tartibga soladi va qaysi hujjatni almashtirgan?",
+  "Ishlarni bajarish uchun ishchi suv sathi qanday ehtimollik bilan qabul qilinadi?",
+  "Geodezik ishlarda buyurtmachi va pudratchining vazifalari qanday taqsimlangan?",
+  "Qaysi ko‘priklar uchun alohida geodezik ishlar loyihasi (GIBL) ishlab chiqiladi?",
+  "Geodezik nazoratning yetti bosqichini sanab bering.",
+  "Payvand choklari qaysi hajmda buzmaydigan usulda tekshiriladi?",
+  "Armatura karkaslarining poydevorlar va ustunlardagi ruxsat etilgan chetlanishlari qancha?",
+  "Oldindan zo‘riqtiriladigan armaturani taranglash bosqichlari qanday tashkil etiladi va qachon taranglash to‘xtatiladi?",
+  "Beton qorishmasi harorati asos haroratiga qarab qanday tanlanadi?",
+  "Beton qorishmasining erkin tushish balandligi qanday cheklangan?",
+  "Qoziqlar uchining chuqurlik bo‘yicha ruxsat etilgan chetlanishlari qancha?",
+  "Rostverkli tayanchlarda qoziqlarning yaxlitligi qanday hajmda tekshiriladi?",
+  "Sayoz poydevor kotlovanini qazish bilan betonlash orasidagi tanaffusga qanday talab qo‘yilgan?",
+  "Yig‘ma ustunlar o‘qining tepadagi siljishi balandlikka qarab qanday cheklangan?",
+  "Kanallarni in’eksiyalashda harorat, bosim va qorishma mustahkamligiga qanday talablar qo‘yiladi?"
+ ]
+}

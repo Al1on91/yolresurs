@@ -1,0 +1,890 @@
+{
+ "id": "seysmik-hududlarda-transport-inshootlari",
+ "title": "Seysmik hududlarda transport inshootlarini loyihalash: yo‘llar, ko‘priklar, tirgak devorlar va tunnellar",
+ "subject": "Ko‘priklar va transport inshootlarini loyihalash",
+ "date": "2027-01-01",
+ "checked": "2027-01-01",
+ "lang": "uz",
+ "reqIds": [],
+ "topics": [
+  "ShNQ 2.01.20-24 «Seysmik hududlarda transport inshootlari qurilishi»"
+ ],
+ "kw": [
+  "seysmik hudud",
+  "hisobiy seysmiklik",
+  "grunt toifasi",
+  "seysmik izolyatsiya",
+  "antiseysmik qurilma",
+  "tirgak devor",
+  "tunnel qoplamasi",
+  "ShNQ 2.01.20-24"
+ ],
+ "src": {
+  "s": {
+   "s": "ShNQ 2.01.20-24",
+   "t": "ShNQ 2.01.20-24 «Seysmik hududlarda transport inshootlari qurilishi» (Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 15-iyuldagi 01/2-32-son buyrug‘i bilan tasdiqlangan)",
+   "u": "https://lex.uz/docs/7082708",
+   "st": "active"
+  }
+ },
+ "blocks": [
+  {
+   "t": "h2",
+   "x": "Kirish",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "O‘zbekiston hududining katta qismi seysmik faol mintaqada joylashgan, shuning uchun avtomobil yo‘llari, ko‘priklar, yo‘l o‘tkazgichlar, quvurlar, tirgak devorlar va tunnellarni loyihalashda zilzila ta’sirini hisobga olish majburiy talab hisoblanadi. Zilzila paytida transport inshootining buzilishi nafaqat moddiy zarar, balki qutqaruv ishlarining to‘xtab qolishi, aholini evakuatsiya qilishning imkonsizligi va iqtisodiy aloqalarning uzilishi demakdir. Shu sababli seysmik hududda yo‘l inshooti zilziladan keyin ham ishlashda davom etishi, ya’ni avariya-qutqaruv transportini o‘tkaza olishi kerak.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Bu sohadagi amaldagi asosiy hujjat — **ShNQ 2.01.20-24 «Seysmik hududlarda transport inshootlari qurilishi»** shaharsozlik normalari va qoidalari. U Qurilish va uy-joy kommunal xo‘jaligi vazirligining 2024-yil 15-iyuldagi 01/2-32-son buyrug‘i bilan tasdiqlangan va avvalgi ShNQ 2.01.20-16 hamda uning o‘zgartirishini almashtirgan [[s|buyruqning 1-bandi]]. Me’yor avtomobil va temir yo‘llari, yo‘l poyi, ko‘priklar, ko‘tarma ostidagi quvurlar, tirgak devorlar hamda transport va metro tunnellarini qamrab oladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzada quyidagi masalalar ko‘rib chiqiladi: hisobiy seysmiklikni belgilash va inshootlarning mas’uliyat toifalari; qurilish maydonchasi gruntlarini seysmik xossalari bo‘yicha toifalash; yo‘lni trassalash va yo‘l poyini loyihalash; ko‘priklarning konstruktiv yechimlari, seysmik izolyatsiya qurilmalari va seysmik yuklarni hisoblash; quvurlar, tirgak devorlar va tunnellarga qo‘yiladigan talablar. Har bir son va chegaraviy qiymat me’yorning tegishli bandi bilan ko‘rsatiladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruzaning maqsadi — talabaga seysmik hududda transport inshootini loyihalashning me’yoriy mantiqini tushuntirish: avval joy va grunt sharoiti baholanadi, keyin inshoot turi va konstruksiyasi tanlanadi, so‘ngra seysmik yuklar hisoblanadi va konstruktiv antiseysmik choralar belgilanadi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Ma’ruza «Avtomobil yo‘llari va aerodromlar», «Ko‘priklar va transport tunnellari» yo‘nalishlari talabalari, loyiha institutlari muhandislari va ekspertiza mutaxassislari uchun mo‘ljallangan. Materialni o‘zlashtirish uchun qurilish mexanikasi, gruntlar mexanikasi va ko‘priklarni loyihalash asoslarini bilish tavsiya etiladi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Me’yoriy asos va asosiy tushunchalar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.01.20-24 boshqa bir qator amaldagi hujjatlarga tayanadi. Uning 1-bobida havola qilingan me’yorlar ro‘yxati keltirilgan: ShNQ 2.06.11-04, QMQ 2.01.03-19, QMQ 2.01.07-97, ShNQ 2.02.01-19, ShNQ 2.02.03-21 va QMQ 2.05.05-96 [[s|1-band]]. Amalda bu shuni anglatadiki, seysmik hisob alohida emas, balki yuklar va ta’sirlar, poydevorlar, qoziqli poydevorlar va ko‘priklarni loyihalash me’yorlari bilan birgalikda bajariladi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Me’yorning 2-bobida asosiy atamalar ta’riflangan: **transport inshooti**, **zilzila akselerogrammasi**, **seysmik ta’sir** va **seysmik mikrorayonlashtirish (SMT)** [[s|2-band]]. Shuningdek, matnda qo‘llanadigan qisqartmalar — SMT va MSX (muhandislik-seysmometrik xizmat) berilgan [[s|3-band]]. Akselerogramma — zilzila paytida grunt tezlanishining vaqt bo‘yicha o‘zgarish yozuvi bo‘lib, inshootni to‘g‘ridan-to‘g‘ri dinamik hisoblashda ishlatiladi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "ShNQ 2.01.20-24 tuzilmasi",
+   "head": [
+    "Bob / ilova",
+    "Mazmuni"
+   ],
+   "rows": [
+    [
+     "1–3-boblar",
+     "Havolalar, atamalar, umumiy qoidalar (seysmiklikni belgilash, mas’uliyat toifalari)"
+    ],
+    [
+     "4-bob",
+     "Yo‘llarni trassalash"
+    ],
+    [
+     "5-bob",
+     "Yo‘l poyi va temir yo‘lning ustki qurilmasi"
+    ],
+    [
+     "6-bob",
+     "Ko‘priklar: 1-§ seysmik chidamlilik talablari, 2-§ seysmik ta’sirlarga hisoblash"
+    ],
+    [
+     "7–9-boblar",
+     "Ko‘tarma ostidagi quvurlar, tirgak devorlar, transport va metro tunnellari"
+    ],
+    [
+     "1–6-ilovalar",
+     "Aholi punktlari seysmikligi, seysmik rayonlashtirish xaritasi, seysmik himoya qurilmalari, hisob sxemalari, grunt toifalari"
+    ]
+   ],
+   "src": "s|toc",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Umumiy qoidalarga ko‘ra, seysmik hududdagi loyiha quyidagilarni ta’minlashi kerak: yuk ko‘taruvchi konstruksiyalar va yondosh qiyaliklar qulamasligi, hisobiy zilzilaga bardosh berish, ijtimoiy, iqtisodiy va ekologik yo‘qotishlarni kamaytirish hamda hisobiy jadallikdagi zilziladan keyin xavfsiz foydalanish [[s|19-band]]. Seysmik izolyatsiya va dinamik yuklarni boshqarish tizimlarini qo‘llashga ruxsat berilgan [[s|20-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Antiseysmik choralarning vazifasi — hisobiy ta’sirda asosiy konstruksiyalarni shikastlanishdan saqlash, avariyalar va harakatning uzoq muddat to‘xtab qolishining oldini olish [[s|21-band]]. Bundan tashqari, qo‘shimcha xavflardan — tosh qulashi, sel, qor ko‘chkisi va boshqalardan muhandislik himoyasi nazarda tutiladi [[s|22-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Me’yor o‘z mohiyatiga ko‘ra «ikki pog‘onali» yondashuvni aks ettiradi: birinchi pog‘onada joy tanlash va konstruktiv choralar orqali xavf kamaytiriladi, ikkinchi pog‘onada esa qolgan xavf hisob yo‘li bilan tekshiriladi. Shu sababli 4-bobdagi trassalash talablari va 6-bobning 1-§ idagi konstruktiv talablar hisob formulalaridan kam ahamiyatga ega emas.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Hisobiy seysmiklik va inshootlarning mas’uliyat toifalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Loyihalashda kutilayotgan seysmik jadallik ballarda, grunt tebranishining tezlanishi va maydonchaning seysmologik sharoiti, jumladan zilzilaning takrorlanuvchanligi hisobga olinadi. Seysmiklik hisobiy zilzilalarning takrorlanishi va MSK-64 shkalasidagi jadallik xaritasi (2-ilova) asosida belgilanadi [[s|6-band]]. Jadallik va takrorlanuvchanlik 1- va 2-ilovalar bo‘yicha olinadi hamda o‘rtacha seysmik xossali gruntli hududlarga mos keladi; I toifali inshootlar uchun maxsus muhandislik-seysmologik ma’lumotlar talab qilinadi [[s|7-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Transport inshootlari mas’uliyat darajasiga ko‘ra uch toifaga bo‘linadi. Toifa seysmiklikni aniqlashtirish, SMT ishlari, monitoring va antiseysmik choralar hajmini tanlashda hisobga olinadi [[s|6-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Transport inshootlarining mas’uliyat toifalari",
+   "head": [
+    "Toifa",
+    "Inshootlar"
+   ],
+   "rows": [
+    [
+     "I (yuqori mas’uliyat)",
+     "Klassdan tashqari ko‘priklar, tunnellar; uzunligi 500 m dan ortiq viaduk, galereya, yo‘l o‘tkazgich va estakadalar; magistral quvurlar kesishmalari; ko‘p sathli transport yechimlari"
+    ],
+    [
+     "II (normal mas’uliyat)",
+     "Uzunligi 500 m dan oshmaydigan ko‘priklar va tunnellar"
+    ],
+    [
+     "III (past mas’uliyat)",
+     "Balandligi 10 m dan kam ko‘tarma va o‘yma, shamollatish va drenaj tunnellari, quvurlar"
+    ]
+   ],
+   "src": "s|6-band (1-jadval)",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "III toifali inshootlar uchun hisobiy seysmiklikni maydoncha seysmikligidan bir ball past qabul qilishga ruxsat beriladi [[s|8-band]]. Seysmikligi 6 ball va undan yuqori bo‘lgan maydonchalar seysmik mikrorayonlashtirish (SMT) xaritasi bo‘yicha belgilanadi; bunday xarita bo‘lmasa — hudud seysmikligi va muhandislik-geologik qidiruvlar natijasida [[s|10-band]]. I toifali inshootlar loyihasida muhandislik-seysmometrik xizmat (MSX) stansiyalari nazarda tutilishi shart [[s|23-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "1-ilova izohiga ko‘ra, «9*» ball bilan belgilangan maydonchalar magnitudasi 7,1 va undan yuqori bo‘lgan zilzila o‘chog‘i yuzaga kelishi mumkin bo‘lgan zonalarda joylashadi; grunt xossalariga qarab hisobiy seysmiklik bir ballga oshirilsa yoki kamaytirilsa ham, 1-ilovadagi zilzilaning takrorlanish davri o‘zgarmaydi [[s|1-ilova izohlari]].",
+   "k": 2
+  },
+  {
+   "t": "fig",
+   "cap": "Hisobiy seysmiklikka mos grunt tezlanishi amplitudasi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 330\" width=\"760\" height=\"330\" font-family=\"Arial, sans-serif\">\n<rect width=\"760\" height=\"330\" fill=\"#fff\"/>\n<text x=\"380\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Grunt tebranishi tezlanishining eng katta amplitudasi A (84-band)</text>\n<line x1=\"90\" y1=\"280\" x2=\"700\" y2=\"280\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"280\" x2=\"90\" y2=\"50\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<g font-size=\"13\" fill=\"#0f1c2d\" text-anchor=\"end\"><text x=\"82\" y=\"284\">0</text><text x=\"82\" y=\"229\">0,1</text><text x=\"82\" y=\"174\">0,2</text><text x=\"82\" y=\"119\">0,3</text><text x=\"82\" y=\"64\">0,4</text></g>\n<g stroke=\"#d5dde8\" stroke-width=\"1\"><line x1=\"90\" y1=\"225\" x2=\"700\" y2=\"225\"/><line x1=\"90\" y1=\"170\" x2=\"700\" y2=\"170\"/><line x1=\"90\" y1=\"115\" x2=\"700\" y2=\"115\"/><line x1=\"90\" y1=\"60\" x2=\"700\" y2=\"60\"/></g>\n<rect x=\"150\" y=\"225\" width=\"120\" height=\"55\" fill=\"#e3f5ec\" stroke=\"#0e7a52\" stroke-width=\"2\"/>\n<rect x=\"320\" y=\"170\" width=\"120\" height=\"110\" fill=\"#fff5df\" stroke=\"#9a6200\" stroke-width=\"2\"/>\n<rect x=\"490\" y=\"60\" width=\"120\" height=\"220\" fill=\"#fde8e8\" stroke=\"#b42318\" stroke-width=\"2\"/>\n<g font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"210\" y=\"215\" fill=\"#0e7a52\">0,1</text><text x=\"380\" y=\"160\" fill=\"#9a6200\">0,2</text><text x=\"550\" y=\"52\" fill=\"#b42318\">0,4</text></g>\n<g font-size=\"15\" text-anchor=\"middle\" fill=\"#0f1c2d\"><text x=\"210\" y=\"302\">7 ball</text><text x=\"380\" y=\"302\">8 ball</text><text x=\"550\" y=\"302\">9 ball</text></g>\n<text x=\"380\" y=\"324\" font-size=\"13\" text-anchor=\"middle\" fill=\"#44546a\">MSK-64 shkalasi bo‘yicha hisobiy seysmiklik; har bir ball qo‘shilganda A ikki baravar ortadi</text>\n</svg>",
+   "src": "s|84-band",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Hisobiy seysmiklik ballda ifodalansa-da, hisobda u grunt tezlanishining eng katta amplitudasi A orqali ishlatiladi: 7 ballda 0,1; 8 ballda 0,2; 9 ballda 0,4 [[s|84-band]]. Bu bir ballning farqi seysmik yukni ikki baravar o‘zgartirishini ko‘rsatadi — shuning uchun seysmiklikni to‘g‘ri belgilash loyiha narxiga bevosita ta’sir qiladi.",
+   "k": 1
+  },
+  {
+   "t": "h3",
+   "x": "Misol: III toifali inshoot uchun hisobiy seysmiklik",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘tarma ostidagi quvur (III toifa) joylashgan maydonchaning seysmikligi 8 ball. 8-bandga ko‘ra III toifali inshoot uchun hisobiy seysmiklikni bir ball past, ya’ni 7 ball qabul qilish mumkin [[s|8-band]]. Shunda hisobda A = 0,1 olinadi, 8 ballda esa bu qiymat 0,2 bo‘lar edi [[s|84-band]]. Demak, quvurga ta’sir qiluvchi seysmik yuk ikki baravar kamayadi. Ammo xuddi shu maydonchadagi uzunligi 600 m bo‘lgan estakada I toifaga kiradi [[s|6-band]] va unga bunday yengillik tatbiq etilmaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Qurilish maydonchasi va gruntlarning seysmik xossalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Yo‘llarning sun’iy inshootlari, maydonchalar, ko‘tarma va o‘ymalarning seysmikligi 6-ilova va 11-band asosida belgilanadi [[s|9-band]]. 6-ilovada gruntlar seysmik xossalari bo‘yicha uch toifaga ajratiladi va har bir toifa uchun hudud seysmikligiga qarab qurilish maydonchasining seysmikligi beriladi.",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Grunt toifasiga qarab qurilish maydonchasining seysmikligi, ball",
+   "head": [
+    "Grunt toifasi",
+    "Asosiy gruntlar",
+    "Hudud 7",
+    "Hudud 8",
+    "Hudud 9"
+   ],
+   "rows": [
+    [
+     "I",
+     "Har qanday qoyatosh (Rс > 1 MPa yoki Vp > 3000, Vs > 1700 m/s); yirik bo‘lakli gruntlar (Vp > 2500, Vs > 900 m/s)",
+     "6",
+     "7",
+     "8"
+    ],
+    [
+     "II",
+     "Nurash darajasi yuqori qoyatosh (Rс ≤ 1 MPa); yirik chaqiqli, qumli, gilli gruntlar; JL ≤ 0,5 bo‘lgan gilli va lyossimon gruntlar; zichlangan to‘kma gruntlar (E0 > 12 MPa)",
+     "7",
+     "8",
+     "9"
+    ],
+    [
+     "III",
+     "Bo‘sh holdagi yoki suvga to‘yingan (Sr > 0,8) qumlar; JL > 0,5 bo‘lgan gilli va lyossimon gruntlar; E0 ≤ 12 MPa bo‘lgan to‘kma gruntlar",
+     "8",
+     "9",
+     "> 9"
+    ]
+   ],
+   "src": "s|6-ilova",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Grunt toifasi va maydoncha seysmikligi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 330\" width=\"800\" height=\"330\" font-family=\"Arial, sans-serif\">\n<rect width=\"800\" height=\"330\" fill=\"#fff\"/>\n<text x=\"400\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Grunt toifasiga qarab qurilish maydonchasining seysmikligi (6-ilova)</text>\n<g font-size=\"14\" font-weight=\"700\" fill=\"#0f1c2d\" text-anchor=\"middle\"><text x=\"120\" y=\"70\">Grunt toifasi</text><text x=\"330\" y=\"70\">Hudud 7 ball</text><text x=\"500\" y=\"70\">Hudud 8 ball</text><text x=\"670\" y=\"70\">Hudud 9 ball</text></g>\n<g font-size=\"15\" text-anchor=\"middle\">\n<rect x=\"30\" y=\"85\" width=\"180\" height=\"60\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"120\" y=\"112\" font-weight=\"700\" fill=\"#0d5aa7\">I toifa</text><text x=\"120\" y=\"132\" font-size=\"12\" fill=\"#0f1c2d\">qoyatosh, yirik bo‘lakli</text>\n<rect x=\"250\" y=\"85\" width=\"160\" height=\"60\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"330\" y=\"121\" fill=\"#0e7a52\">6</text>\n<rect x=\"420\" y=\"85\" width=\"160\" height=\"60\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"500\" y=\"121\" fill=\"#0e7a52\">7</text>\n<rect x=\"590\" y=\"85\" width=\"160\" height=\"60\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"670\" y=\"121\" fill=\"#9a6200\">8</text>\n<rect x=\"30\" y=\"155\" width=\"180\" height=\"60\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"120\" y=\"182\" font-weight=\"700\" fill=\"#0d5aa7\">II toifa</text><text x=\"120\" y=\"202\" font-size=\"12\" fill=\"#0f1c2d\">nurash, qum, gil, lyoss</text>\n<rect x=\"250\" y=\"155\" width=\"160\" height=\"60\" fill=\"#e3f5ec\" stroke=\"#0e7a52\"/><text x=\"330\" y=\"191\" fill=\"#0e7a52\">7</text>\n<rect x=\"420\" y=\"155\" width=\"160\" height=\"60\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"500\" y=\"191\" fill=\"#9a6200\">8</text>\n<rect x=\"590\" y=\"155\" width=\"160\" height=\"60\" fill=\"#fde8e8\" stroke=\"#b42318\"/><text x=\"670\" y=\"191\" fill=\"#b42318\">9</text>\n<rect x=\"30\" y=\"225\" width=\"180\" height=\"60\" fill=\"#eef3fa\" stroke=\"#0d5aa7\"/><text x=\"120\" y=\"252\" font-weight=\"700\" fill=\"#0d5aa7\">III toifa</text><text x=\"120\" y=\"272\" font-size=\"12\" fill=\"#0f1c2d\">suvga to‘yingan bo‘sh gruntlar</text>\n<rect x=\"250\" y=\"225\" width=\"160\" height=\"60\" fill=\"#fff5df\" stroke=\"#9a6200\"/><text x=\"330\" y=\"261\" fill=\"#9a6200\">8</text>\n<rect x=\"420\" y=\"225\" width=\"160\" height=\"60\" fill=\"#fde8e8\" stroke=\"#b42318\"/><text x=\"500\" y=\"261\" fill=\"#b42318\">9</text>\n<rect x=\"590\" y=\"225\" width=\"160\" height=\"60\" fill=\"#fde8e8\" stroke=\"#b42318\"/><text x=\"670\" y=\"261\" fill=\"#b42318\">9 dan ortiq</text>\n</g>\n<text x=\"400\" y=\"315\" font-size=\"13\" text-anchor=\"middle\" fill=\"#44546a\">II toifa — o‘rtacha gruntlar: maydoncha seysmikligi hudud seysmikligiga teng</text>\n</svg>",
+   "src": "s|6-ilova",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Jadvaldan ko‘rinadiki, I toifali gruntda maydoncha seysmikligi hududnikidan bir ball past, II toifada unga teng, III toifada esa bir ball yuqori bo‘ladi. 6-ilova izohlariga ko‘ra: seysmikligi 6 ball bo‘lgan hududda grunt III toifaga kirsa, maydoncha seysmikligi 7 ball qabul qilinadi; foydalanish davrida grunt suvi ko‘tarilishi kutilsa, grunt suvga to‘yingan deb tasniflanadi; Vp va Vs gruntni tasniflashning qo‘shimcha ko‘rsatkichlaridir [[s|6-ilova izohlari]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Poydevor asosidan hisoblaganda 10 m qalinlikdagi qatlamda 5 m dan ortiq qismi bir jinsli bo‘lmagan tarkibga ega bo‘lsa, maydoncha toifasi bo‘yicha «noqulay» hisoblanadi; grunt suvi 5 m dan yuqori joylashib, muhandislik-geologik yoki seysmik ma’lumotlar bo‘lmasa, gil va to‘kma gruntlar seysmik jihatdan noqulay deb olinadi va batafsil tadqiqot talab etiladi [[s|6-ilova izohlari]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Seysmiklik qaysi qatlam bo‘yicha aniqlanadi",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Chuqur poydevorli tayanchlar uchun seysmiklik tabiiy grunt sathidan, qazilma tubidagi sathdan yoki yuqori 10 m qatlamga qarab aniqlanadi [[s|13-band]]. Ko‘tarmalar va ularning ostidagi quvurlar uchun seysmiklik asos gruntining yuqori 10 m qatlami bo‘yicha [[s|15-band]], o‘ymalar uchun esa o‘yma qirrasidan boshlab 10 m qatlam bo‘yicha belgilanishi mumkin [[s|16-band]]. Tunnellarning seysmikligi atrofdagi grunt massivining seysmik xossalaridan kelib chiqadi [[s|12-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Noqulay maydonchalar",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "17-bandda seysmik jihatdan noqulay maydonchalar sanab o‘tilgan: nishabligi 15° dan ortiq qiyaliklar; yaqin atrofda sirpanish tekisliklari mavjud joylar; fizik jihatdan buzilgan qoyatoshlar; tosh qulashi, qor ko‘chkisi, sel, surilma, karst, kon lahimlari va suv bosish xavfi bo‘lgan joylar; poydevor tagidan 10 m chuqurlikkacha bo‘lgan qatlamda qalinligi 3 m dan ortiq suvga to‘yingan bo‘sh qumlar (shag‘alli qumlarda g‘ovaklik koeffitsiyenti e ≥ 0,7, mayda va changsimon qumlarda e ≥ 0,6) [[s|17-band]]. Bunday joylarda qumlarni yaxshilash, bo‘sh gruntlarni almashtirish yoki konstruksiyalarni kuchaytirish choralari ko‘riladi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Noqulay maydonchalarning hisobiy seysmikligi 6-ilova bo‘yicha qayta baholanadi va takroriy SMT o‘tkaziladi [[s|18-band]]. Loyihachi uchun amaliy xulosa shundan iboratki, qidiruv topshirig‘ida grunt suvi sathi, qumlarning g‘ovakligi va suvga to‘yinganlik darajasi albatta aniqlanishi kerak, aks holda maydoncha III toifaga o‘tib, seysmiklik bir ballga oshishi mumkin.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: maydoncha seysmikligini aniqlash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik o‘ng qirg‘oq tayanchi 8 balli hududda, suvga to‘yingan (Sr > 0,8) mayda qumlarda joylashgan. 6-ilova bo‘yicha bu grunt III toifaga kiradi, demak maydoncha seysmikligi 9 ball bo‘ladi [[s|6-ilova]]. Chap qirg‘oq tayanchi esa yirik bo‘lakli gruntda (I toifa) — uning seysmikligi 7 ball. Bir ko‘prikning ikki tayanchi uchun seysmiklik ikki ballga farq qilishi, tayanchlar tebranishining turli amplitudada bo‘lishini hisobda ko‘rib chiqish zarurligini ko‘rsatadi [[s|80-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Yo‘llarni trassalash va yo‘l poyini loyihalash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "7, 8 va 9 balli hamda xavfli tog‘li hududlarda yo‘l trassasi tektonik yoriqlar, tosh qulashi, suv bosish, qor ko‘chkisi, sel va karst zonalarini aylanib o‘tishi kerak; buning imkoni bo‘lmasa, himoya inshootlari quriladi yoki xavfli zona ko‘prik yoki tunnel bilan kesib o‘tiladi [[s|24-band]]. Trassa tektonik uzilishlarning yer yuzasiga chiqqan joylaridan chetlab o‘tkaziladi; ular seysmotektonik tadqiqotlarda aniqlanadi [[s|27-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "8 va 9 balli hududlarda nishabligi 1:1,5 dan tik bo‘lgan qoyatosh bo‘lmagan qiyaliklarda trassani faqat maxsus qidiruv natijalari asosida joylashtirish mumkin, nishabligi 1:1 va undan tik bo‘lgan bir nechta qiyaliklarni kesib o‘tuvchi trassalashga esa yo‘l qo‘yilmaydi [[s|25-band]]. Sel tez-tez bo‘ladigan tog‘ vodiylarida trassa sel oqimi sathidan yuqorida o‘tkaziladi [[s|26-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Trassalashda ijtimoiy talablar ham hisobga olinadi: yo‘l falokat hududlariga kirishni va zudlik bilan qidiruv-qutqaruv ishlarini ta’minlashi, ogohlantirish yoki evakuatsiya paytida yetarli o‘tkazuvchanlikka ega bo‘lishi kerak [[s|28-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Yo‘l poyi",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Seysmik hududda yo‘l poyiga qo‘yiladigan asosiy talablar",
+   "head": [
+    "Shart",
+    "Talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "9 ball, ko‘tarma yoki o‘yma balandligi 4 m dan ortiq",
+     "Qiyalik seysmik bo‘lmagan holatdagidan 1:0,25 ga yotiqroq loyihalanadi; 1:2,25 va undan yotiq qiyaliklar seysmik bo‘lmagan me’yor bo‘yicha loyihalanishi mumkin",
+     "[[s|29-band]]"
+    ],
+    [
+     "Mayda to‘ldiruvchisi massa bo‘yicha 20 % dan kam bo‘lgan qoyatosh va to‘kma gruntli o‘ymalar",
+     "Seysmik bo‘lmagan me’yorlar bo‘yicha loyihalash mumkin",
+     "[[s|30-band]]"
+    ],
+    [
+     "Nishabligi 1:1,5 dan kam qiyaliklar",
+     "Kengligi kamida 3 m bo‘lgan mexanizatsiyalashgan pog‘onalar (bermalar)",
+     "[[s|35-band]]"
+    ],
+    [
+     "Aralash gruntli ko‘tarma",
+     "Og‘ir gruntlar pastga, yengilroqlari yuqoriga joylashtiriladi",
+     "[[s|33-band]]"
+    ]
+   ],
+   "src": "s|29-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Suyuq-plastik holatdagi gillarda kuchsiz gruntlar almashtiriladi yoki sementatsiya bilan mustahkamlanadi [[s|31-band]]. Qiyalikdagi yo‘l poyini tiklashda uning asosi to‘liq o‘ymada yoki to‘liq ko‘tarmada bo‘lishi, o‘tish uchastkasi esa iloji boricha qisqa bo‘lishi kerak [[s|34-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Temir yo‘llarga oid talablar ham shu bobda berilgan: 8 va 9 ballda qulash xavfi bor qiyaliklarda maydoncha va qiyalik tepasi orasida tutib qoluvchi xandaqlar quriladi [[s|36-band]], temir yo‘l ko‘tarmasining 1:2 dan tik pastki qiyaligi tirgak devorlar bilan mustahkamlanadi [[s|37-band]], yo‘l esa chaqiq tosh ballastda quriladi [[s|38-band]]. Avtomobil yo‘li temir yo‘l bilan yonma-yon o‘tadigan tog‘ daralarida bu talablar umumiy loyiha yechimlariga ta’sir qiladi.",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ko‘tarma qiyaligini belgilash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "9 balli hududda qoyatosh gruntdan qurilgan balandligi 6 m bo‘lgan ko‘tarma uchun seysmik bo‘lmagan sharoitda 1:1,5 qiyalik qabul qilingan bo‘lsin. Balandlik 4 m dan ortiq bo‘lgani uchun qiyalik 1:0,25 ga yotiqroq olinadi: 1,5 + 0,25 = 1,75, ya’ni 1:1,75 [[s|29-band]]. Agar loyihada boshidanoq 1:2,25 yoki undan yotiq qiyalik qabul qilingan bo‘lsa, qo‘shimcha yotiqlashtirish talab etilmaydi.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘priklarni joylashtirish va konstruktiv yechimlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘priklar tektonik yoriqlar zonasidan tashqarida, qulay maydonchalarda va qiyaliklari turg‘un vodiylarda joylashtiriladi [[s|39-band]]. Daryo ostonalari va to‘siqlarini hosil qiluvchi seysmotektonik dislokatsiya zonalari ko‘prik uchun noqulay hisoblanadi [[s|41-band]]. Yirik daryolardagi ko‘priklar vodiyning to‘g‘ri uchastkalarida, tayanchlar uchun mustahkam va kam siqiluvchan gruntlar mavjud joylarda quriladi [[s|42-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘prik faol yoriqni kesib o‘tishi muqarrar bo‘lsa, poydevorlar maydalanish zonasidan tashqariga chiqariladi, tayanch maydonchalari kengaytiriladi va oraliq qurilmalari qulab tushmasligi uchun zanjirsimon bog‘lanadi [[s|43-band]]. Turg‘un bo‘lmagan qiyaliklardagi ko‘priklarda drenaj, suv qochirish va tirgak devorlar nazarda tutiladi [[s|44-band]]. Sel xavfi yuqori bo‘lgan vodiylarda tayanchlar so‘nggi 100 yildagi eng yuqori sel sathidan yuqorida joylashtiriladi [[s|46-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Ko‘prik tizimini tanlash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Seysmik hududlarda asosan to‘sinli (kesik va uzluksiz oraliq qurilmali), ramali, sharnirli arkali, osma va vantli ko‘priklar qo‘llanadi. 9 ballda uzunligi 18 m dan katta kesik to‘sinli oraliq qurilmalar tayanchdan tushib ketmasligi uchun antiseysmik qurilmalar bilan jihozlanadi [[s|47-band]]. Arkali ko‘priklarni faqat qoyatosh grunt mavjud joylarda qo‘llash mumkin [[s|48-band]]. Zilzila paytida har qanday tizimdagi oraliq qurilma o‘z holatini o‘zgartirmasligi kerak [[s|50-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Ko‘prik tayanchlari va poydevorlariga konstruktiv talablar",
+   "head": [
+    "Element",
+    "Talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "Poydevor asosi",
+     "Qoyatosh, yirik bo‘lakli grunt, zich shag‘alli qum yoki qattiq va yarim qattiq gilga o‘rnatiladi",
+     "[[s|52-band]]"
+    ],
+    [
+     "9 ball, qoyatosh bo‘lmagan asos",
+     "Ko‘ndalang ramali tayanchlar umumiy sayoz poydevorga yoki qoziq boshlarini birlashtiruvchi plitaga tayanadi",
+     "[[s|53-band]]"
+    ],
+    [
+     "Sayoz poydevor tagi",
+     "Gorizontal; pog‘onali poydevor faqat qoyatosh asosda",
+     "[[s|54-band]]"
+    ],
+    [
+     "Qiya qoziqlar (o‘rta va katta ko‘priklar, rostverk grunt ustida)",
+     "Kesimi 400×400 mm gacha yoki diametri 600 mm gacha",
+     "[[s|55-band]]"
+    ],
+    [
+     "7 va 8 ball",
+     "Qo‘shimcha antiseysmik elementli yig‘ma, yig‘ma-monolit va monolit beton tayanchlar mumkin",
+     "[[s|58-band]]"
+    ]
+   ],
+   "src": "s|52-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Seysmik hududda to‘sinli ko‘priklarning tayanchlari asosan ustunli yoki ramali monolit, yig‘ma yoki yig‘ma-monolit temirbeton, yoxud devorsimon qilib loyihalanadi; kesim o‘lchamlari va armaturasi hisob bilan belgilanadi [[s|56-band]]. Ramalarning ustunlari va tugunlari plastik deformatsiyalar rivojlanishiga imkon berishi kerak [[s|57-band]]. Baland viaduklarda egiluvchan juft ustunli temirbeton tayanchlar qo‘llanishi mumkin [[s|49-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Oraliq qurilmalar orasidagi deformatsiya choklari kengligini belgilashda zilzila paytida chokning ikki tomonidagi oraliq qurilma chetlarining nisbiy siljishlari hisobga olinadi [[s|64-band]]. Seysmik chidamli tayanch qismlari yuklarni ko‘prikning bo‘ylama va ko‘ndalang o‘qlari bo‘yicha uzatishi va tayanch tugunlarining sakrab chiqishiga yo‘l qo‘ymasligi kerak [[s|62-band]], shu bilan birga qo‘shni uchastkalarning mustaqil tebranishiga to‘sqinlik qilmasligi lozim [[s|63-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yig‘ma-monolit tayanchlarda monolit o‘zak poydevor bilan armatura orqali bog‘lanadi, kontur bloklar esa o‘zakka armatura chiqishlari yoki boshqa ishonchli usul bilan biriktiriladi [[s|51-band]]. Tik vodiylardan o‘tuvchi viaduklarda qulashga qarshi choralar, beqaror xarsanglarni olib tashlash va qiyaliklarni beton yoki to‘r bilan qoplash ko‘zda tutiladi [[s|45-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Antiseysmik va seysmik izolyatsiya qurilmalari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "7, 8 va 9 ballda seysmik ko‘rsatkichlar oraliq qurilmaning turg‘unligini ta’minlay olmasa, ko‘prikni antiseysmik yoki seysmik izolyatsiya qurilmalari bilan himoyalash nazarda tutiladi [[s|59-band]]. Bu ikki turdagi qurilmalarning vazifasi turlicha.",
+   "k": 1
+  },
+  {
+   "t": "ul",
+   "x": [
+    "**Antiseysmik qurilmalar** oraliq qurilmaning yerga qulab tushishiga va asosiy to‘sinlarning tayanch o‘rindiqlaridan sakrab chiqib shikastlanishiga yo‘l qo‘ymaydi, tayanch tepasiga zarbani kamaytiradi hamda tayanch qismlari va deformatsiya choklarining normal ishlashini saqlaydi [[s|60-band]].",
+    "**Seysmik izolyatsiya qurilmalari** zilzila energiyasini sochib, ko‘prikka seysmik ta’sirni sezilarli kamaytiradi; ular 3-ilovaga muvofiq oraliq qurilmaning ostki yuzasiga, oraliq va chetki tayanchlar tepasiga o‘rnatiladi [[s|61-band]]."
+   ],
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "9 ballda oraliq qurilma tayanch tugunining ag‘darilishiga qarshi antiseysmik tayanch qismlari va ankerli qurilmalardagi kuchlar xususiy og‘irlikdan hosil bo‘lgan tayanch vertikal reaksiyasining kamida 10 foizini tashkil etishi kerak [[s|90-band]]. Tayanch qismlarining sirpanishiga qarshi anker boltlar ishonchlilik koeffitsiyenti γf = 1,5 bilan hisoblanadi, bolt diametri kamida 25 mm [[s|91-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Rezina-metall tayanch qismlari (KMQI) uchun rezina turlari",
+   "head": [
+    "Ko‘rsatkich",
+    "I tur (yumshoq)",
+    "II tur (o‘rta)",
+    "III tur (qattiq)"
+   ],
+   "rows": [
+    [
+     "Siljish moduli G, N/mm²",
+     "0,7 ± 0,1",
+     "0,9 ± 0,15",
+     "1,15 ± 0,2"
+    ],
+    [
+     "Uzilishdagi cho‘zilish mustahkamligi",
+     "≥ 16",
+     "≥ 16",
+     "≥ 16"
+    ],
+    [
+     "Uzilishdagi eng kichik nisbiy uzayish",
+     "450",
+     "425",
+     "300"
+    ]
+   ],
+   "src": "s|3-ilova (1-jadval)",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "3-ilovaga ko‘ra rezina-metall tayanch qismlarining ichki va tashqi po‘lat plastinalari qalinligi kamida 2 mm; ichki plastinalar 8 mm va undan yupqa bo‘lsa, tashqi plastinaning eng kichik qalinligi 15 mm, 8 mm dan qalin bo‘lsa — 18 mm. Manfiy haroratda rezinaning siljish moduli 3 baravar ortadi. Po‘lat va ankerlash plastinalari GOST 27772 bo‘yicha C 235 markali po‘latdan tayyorlanadi [[s|3-ilova]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Sirpanuvchi mayatnikli izolyatorlar (SMI) uchun ekvivalent yopishqoq so‘nish koeffitsiyenti 15 foizdan 30 foizgacha bo‘ladi [[s|3-ilova]]. 3-ilovada shuningdek gidravlik seysmik so‘ndirgichlar (GSHQ) va elastik cheklagichli izolyatsiya qurilmalari tavsiflangan. Qurilma turini tanlash ko‘prik sxemasi, oraliqlar uzunligi va tayanchlar bikrligiga bog‘liq bo‘lib, tanlov hisob bilan asoslanadi.",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Izolyatsiya qurilmasini tanlashda manfiy harorat ta’siri alohida e’tiborga loyiq: qishda rezina qattiqlashib, siljish moduli uch baravar ortgani sababli izolyatsiya samaradorligi pasayadi [[s|3-ilova]]. Shu bois O‘zbekistonning sovuq tog‘li hududlarida izolyatorlarni tekshirish ikki harorat holati uchun bajarilishi maqsadga muvofiq.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘priklarni seysmik ta’sirlarga hisoblash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘priklarning seysmik hisobida uchta narsa tekshiriladi: yuk ko‘taruvchi konstruksiyalarning mustahkamligi va turg‘unligi; tayanchlar ostidagi asos gruntining yuk ko‘tarish qobiliyati; deformatsiya choki bilan ajratilgan qo‘shni uchastkalarning chegaraviy nisbiy chiziqli va burchak siljishlari [[s|65-band]]. Seysmik ta’sir doimiy yuklar, harakatlanuvchi tayanch qismlaridagi ishqalanish kuchlari va harakatlanuvchi tarkib yuklari bilan birgalikda ko‘riladi [[s|66-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Hisobiy seysmik yuk k nuqtada, tanlangan yo‘nalishda va i-xususiy tebranish shakli uchun quyidagi formula bilan aniqlanadi [[s|84-band]]:",
+   "k": 1
+  },
+  {
+   "t": "note",
+   "x": "Sik = K0 · Kp · K1 · A · βi · ηik · Qk,  yoki  Sik = K0 · Kp · Kс · βi · ηik · Qk,  bunda Kс = K1 · A  [[s|84-band]]",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Seysmik yuk formulasidagi koeffitsiyentlar",
+   "head": [
+    "Belgi",
+    "Ma’nosi",
+    "Qiymati"
+   ],
+   "rows": [
+    [
+     "K0",
+     "Inshootning mas’uliyat koeffitsiyenti",
+     "I toifa — 1,2; II — 1,0; III — 0,8"
+    ],
+    [
+     "Kp",
+     "Zilzila takrorlanuvchanligini hisobga oluvchi koeffitsiyent",
+     "QMQ 2.01.03-19 bo‘yicha"
+    ],
+    [
+     "K1",
+     "Yoriqlar va plastik deformatsiyalarning ta’siri",
+     "I toifa — 0,5; II — 0,37; III — 0,25"
+    ],
+    [
+     "A",
+     "Grunt gorizontal tezlanishining eng katta amplitudasi",
+     "7 ball — 0,1; 8 — 0,2; 9 — 0,4"
+    ],
+    [
+     "βi",
+     "Dinamiklik koeffitsiyenti, βi = 1,1/Ti",
+     "0,8 va 2,7 chegaralarida"
+    ],
+    [
+     "ηik",
+     "i-shakl bo‘yicha k nuqtadagi shakl koeffitsiyenti",
+     "Xususiy tebranish shaklidan"
+    ],
+    [
+     "Qk",
+     "k nuqtaga keltirilgan hisobiy og‘irlik",
+     "Harakatlanuvchi tarkib va tayanchga qo‘shiluvchi suv massasi bilan"
+    ]
+   ],
+   "src": "s|84-band",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Dinamiklik koeffitsiyentining tebranish davriga bog‘liqligi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 340\" width=\"760\" height=\"340\" font-family=\"Arial, sans-serif\">\n<rect width=\"760\" height=\"340\" fill=\"#fff\"/>\n<text x=\"380\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Dinamiklik koeffitsiyenti βi = 1,1/Ti, chegaralari 0,8 va 2,7 (84-band)</text>\n<line x1=\"90\" y1=\"290\" x2=\"710\" y2=\"290\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"290\" x2=\"90\" y2=\"50\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<g font-size=\"13\" fill=\"#0f1c2d\" text-anchor=\"end\"><text x=\"82\" y=\"294\">0</text><text x=\"82\" y=\"246\">0,8</text><text x=\"82\" y=\"128\">2,7</text></g>\n<g font-size=\"13\" fill=\"#0f1c2d\" text-anchor=\"middle\"><text x=\"90\" y=\"310\">0</text><text x=\"203\" y=\"310\">0,41</text><text x=\"400\" y=\"310\">0,8</text><text x=\"516\" y=\"310\">1,375</text><text x=\"690\" y=\"310\">Ti, s</text></g>\n<line x1=\"90\" y1=\"133\" x2=\"203\" y2=\"133\" stroke=\"#b42318\" stroke-width=\"3\"/>\n<path d=\"M203,133 C260,175 330,215 400,232 S470,243 516,242\" fill=\"none\" stroke=\"#0d5aa7\" stroke-width=\"3\"/>\n<line x1=\"516\" y1=\"242\" x2=\"700\" y2=\"242\" stroke=\"#0e7a52\" stroke-width=\"3\"/>\n<line x1=\"203\" y1=\"133\" x2=\"203\" y2=\"290\" stroke=\"#b42318\" stroke-dasharray=\"5,4\"/>\n<line x1=\"516\" y1=\"242\" x2=\"516\" y2=\"290\" stroke=\"#0e7a52\" stroke-dasharray=\"5,4\"/>\n<text x=\"150\" y=\"122\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b42318\">βi = 2,7</text>\n<text x=\"330\" y=\"198\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0d5aa7\">βi = 1,1/Ti</text>\n<text x=\"610\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" fill=\"#0e7a52\">βi = 0,8</text>\n<text x=\"380\" y=\"332\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#44546a\">Chegara davrlari hisoblab topilgan: 1,1/2,7 ≈ 0,41 s va 1,1/0,8 = 1,375 s</text>\n</svg>",
+   "src": "s|84-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Seysmik yuk bo‘ylama va ko‘ndalang o‘qlar bo‘yicha alohida aniqlanadi [[s|75-band]]. Massalar inshoot bo‘ylab 5–10 nuqtada jamlangan deb qabul qilinishi mumkin [[s|79-band]]. Birinchi xususiy tebranish davri 0,4 s dan kichik bo‘lgan konstruksiyalarni faqat birinchi tebranish shakli bo‘yicha hisoblash mumkin [[s|88-band]]. Seysmik yuklar spektral-moda usuli bilan aniqlanadi, akselerogrammalar yordamida to‘g‘ridan-to‘g‘ri dinamik hisobga ham ruxsat beriladi [[s|78-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Turg‘unlikni tekshirishda, shuningdek uzunligi 18 m dan ortiq oraliq qurilmalarning mustahkamligini tekshirishda seysmik yuk grunt tebranishining vertikal yoki gorizontal tashkil etuvchilaridan biri bo‘yicha olinadi; vertikal tashkil etuvchidan hosil bo‘lgan yuk 0,5 ga ko‘paytiriladi [[s|76-band]]. Boshqa hisoblarda vertikal tashkil etuvchini hisobga olmaslik mumkin [[s|77-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Yuklar birikmasi",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Seysmik hisobda harakatlanuvchi tarkibning dinamik koeffitsiyenti 1,0 ga teng qabul qilinadi [[s|73-band]]. Avtomobil va shahar yo‘llari ko‘priklarida vaqtinchalik vertikal yuk har bir harakat bo‘lagida jadalligi 0,1K (tk/m) bo‘lgan tekis taqsimlangan yuk sifatida olinadi, bunda K = 14 [[s|72-band]]. Seysmik yuk to‘rt o‘qli NK-100 yuki, tormozlanish kuchlari va transportning to‘siqqa urilishi bilan birga qo‘shilmaydi [[s|70-band]]. IIIp, IV va IVp toifali avtomobil yo‘llaridagi ko‘priklarda, agar loyiha topshirig‘ida boshqacha ko‘rsatilmagan bo‘lsa, seysmik yuk bilan harakatlanuvchi tarkib yukining birikmasi ko‘rilmaydi [[s|68-band]].",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Seysmik ta’sir harakatlanuvchi yuklar bilan birga ko‘rilganda, tayanchga tutashgan oraliq qurilmalardagi vaqtinchalik vertikal yuk to‘liq massasining yarmi sifatida olinadi [[s|82-band]]. Harakatlanuvchi tayanch qismlaridagi ishqalanish koeffitsiyenti ko‘prik joylashgan hududning o‘rtacha yillik haroratiga mos qabul qilinadi [[s|67-band]]. Ko‘priklarni seysmik chidamlilikka hisoblash 5-ilova bo‘yicha bajariladi [[s|86-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: seysmik yuk koeffitsiyentini hisoblash",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Uzunligi 300 m bo‘lgan ko‘prik II toifaga kiradi [[s|6-band]], shuning uchun K0 = 1,0 va K1 = 0,37 [[s|84-band]]. Maydoncha seysmikligi 8 ball, demak A = 0,2. U holda Kс = K1 · A = 0,37 · 0,2 = 0,074. Birinchi tebranish davri T1 = 0,8 s bo‘lsa, β1 = 1,1/0,8 = 1,375; bu qiymat 0,8 va 2,7 chegaralari ichida. Natijada Sik = 1,0 · Kp · 0,074 · 1,375 · ηik · Qk ≈ 0,102 · Kp · ηik · Qk, ya’ni Kp = 1 va ηik = 1 bo‘lgan shartli holatda seysmik kuch nuqta og‘irligining taxminan 10 foizini tashkil qiladi. Kp koeffitsiyenti QMQ 2.01.03-19 bo‘yicha alohida aniqlanadi.",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Xuddi shu ko‘prik 9 balli maydonchada bo‘lganida A = 0,4, Kс = 0,148 bo‘lib, yuk ikki baravar ortar edi. Agar T1 = 2,0 s bo‘lsa, 1,1/2,0 = 0,55 chiqadi, lekin βi 0,8 dan kichik olinmaydi, shuning uchun hisobda β1 = 0,8 qabul qilinadi [[s|84-band]]. Agar T1 = 0,3 s bo‘lsa, u 0,4 s dan kichik, shu sababli faqat birinchi tebranish shakli bilan chegaralanish mumkin [[s|88-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Tayanchlar va poydevorlarni tekshirish",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tayanchlarning ag‘darilish va sirpanishga turg‘unligi QMQ 2.05.05-96 bo‘yicha tekshiriladi [[s|89-band]]. Ag‘darilishga turg‘unlikda ish sharoiti koeffitsiyentlari: alohida tayanch qismlari uchun 1; qoyatosh asosdagi beton konstruksiya va poydevorlar kesimini tekshirishda 0,9; qoyatosh bo‘lmagan asosdagi poydevorlar uchun 0,8; sirpanishga turg‘unlikda esa 0,9 [[s|92-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Poydevor tagidagi faol kuchlar teng ta’sir etuvchisining ekssentrisiteti qoyatosh bo‘lmagan gruntlarda e0 ≤ 1,5R, qoyatosh gruntlarda e0 ≤ 2,0R bilan cheklanadi, bunda R — eng ko‘p yuklangan qirradan o‘lchanadigan yadro radiusi [[s|94-band]]. Sayoz poydevor va qoziqlarning grunt bo‘yicha yuk ko‘tarish qobiliyati ShNQ 2.02.01-19 va ShNQ 2.02.03-21 bo‘yicha seysmik ta’sirni hisobga olib aniqlanadi [[s|93-band]].",
+   "k": 2
+  },
+  {
+   "t": "tbl",
+   "cap": "Seysmiklikka qarab grunt ichki ishqalanish burchagining kamaytirilishi",
+   "head": [
+    "Hisobiy seysmiklik",
+    "Burchak kamayishi"
+   ],
+   "rows": [
+    [
+     "7 ball",
+     "1,5°"
+    ],
+    [
+     "8 ball",
+     "3°"
+    ],
+    [
+     "9 ball",
+     "6°"
+    ]
+   ],
+   "src": "s|97-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Qirg‘oq tayanchlari Kulon formulasi bo‘yicha seysmik grunt bosimiga tekshiriladi; bunda ko‘tarma inersiya kuchlari va grunt ichki ishqalanish burchagining o‘zgarishi hisobga olinadi [[s|96-band]]. Ichki ishqalanish burchagi hisobiy seysmiklik 7, 8 va 9 ballda mos ravishda 1,5°, 3° va 6° ga kamaytiriladi [[s|97-band]]. Tayanch yonida kam suvli davrdagi chuqurlik 5 m dan ortiq bo‘lsa, tayanchlar seysmik suv bosimiga tekshiriladi; bunda suv massasi tayanchga qo‘shilgan inersion yuk sifatida olinadi [[s|95-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: ishqalanish burchagini tuzatish",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Qirg‘oq tayanchi ortidagi ko‘tarma gruntining ichki ishqalanish burchagi φ = 30° bo‘lsin. 8 ballda burchak 3° ga kamaytiriladi va hisobda φ = 27° olinadi; 9 ballda esa φ = 24° bo‘ladi [[s|97-band]]. Burchak kamaygan sari faol bosim ortadi, demak tayanchning ag‘darilishga turg‘unligi zaxirasi kamayadi va u yuqoridagi koeffitsiyentlar bilan qayta tekshiriladi [[s|92-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Ko‘tarma ostidagi quvurlar va tirgak devorlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "9 ballda asosan temirbeton poydevorli va yopiq konturli kesimli quvurlar afzal ko‘riladi, seksiyalar uzunligi kamida 2 m qabul qilinadi [[s|98-band]]. 9 ballda yassi temirbeton plitali to‘g‘ri to‘rtburchak quvurlarda vertikal devorlar poydevor bilan bikr biriktiriladi, alohida poydevorlar orasiga tirgaklar o‘rnatiladi [[s|99-band]]. Kichik ko‘prikni quvur bilan almashtirishda hisobiy suv sarfini kamaytirish mumkin emas [[s|101-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Tirgak devorlar",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Quruq terilgan toshli tirgak devorlarga uzunligi 50 m gacha ruxsat beriladi, ammo 8 va 9 balli hisobiy seysmiklikda temir yo‘l va avtomobil yo‘llarining tirgak devorlarida quruq terishga yo‘l qo‘yilmaydi. Noto‘g‘ri shakldagi toshdan terilgan balandligi 5 m va undan ortiq devorlarda har 3 m balandlikda monolit temirbeton belbog‘lar quriladi [[s|103-band]].",
+   "k": 1
+  },
+  {
+   "t": "fig",
+   "cap": "Tirgak devorlarining chegaraviy balandligi va seksiya uzunligi",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 800 340\" width=\"800\" height=\"340\" font-family=\"Arial, sans-serif\">\n<rect width=\"800\" height=\"340\" fill=\"#fff\"/>\n<text x=\"400\" y=\"28\" font-size=\"17\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#0b3a6e\">Seysmik hududda tirgak devorlarining chegaraviy balandligi (104-band)</text>\n<line x1=\"60\" y1=\"290\" x2=\"760\" y2=\"290\" stroke=\"#0f1c2d\" stroke-width=\"2\"/>\n<rect x=\"110\" y=\"62\" width=\"90\" height=\"228\" fill=\"#eef3fa\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<rect x=\"260\" y=\"100\" width=\"90\" height=\"190\" fill=\"#eef3fa\" stroke=\"#0d5aa7\" stroke-width=\"2\"/>\n<rect x=\"470\" y=\"233\" width=\"90\" height=\"57\" fill=\"#fff5df\" stroke=\"#9a6200\" stroke-width=\"2\"/>\n<g font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\"><text x=\"155\" y=\"54\" fill=\"#0d5aa7\">12 m</text><text x=\"305\" y=\"92\" fill=\"#0d5aa7\">10 m</text><text x=\"515\" y=\"225\" fill=\"#9a6200\">3 m</text></g>\n<g font-size=\"13\" text-anchor=\"middle\" fill=\"#0f1c2d\"><text x=\"155\" y=\"310\">beton, 8 ball</text><text x=\"305\" y=\"310\">beton, 9 ball</text><text x=\"515\" y=\"310\">quruq terilgan</text></g>\n<rect x=\"610\" y=\"150\" width=\"140\" height=\"80\" fill=\"#fde8e8\" stroke=\"#b42318\"/>\n<text x=\"680\" y=\"178\" font-size=\"13\" text-anchor=\"middle\" fill=\"#b42318\">seksiya uzunligi</text>\n<text x=\"680\" y=\"200\" font-size=\"16\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#b42318\">≤ 15 m</text>\n<text x=\"680\" y=\"220\" font-size=\"12\" text-anchor=\"middle\" fill=\"#0f1c2d\">(105-band)</text>\n<text x=\"400\" y=\"332\" font-size=\"12.5\" text-anchor=\"middle\" fill=\"#44546a\">Balandlik poydevor tagidan o‘lchanadi; 8 va 9 ballda yo‘l tirgak devorlarini quruq terish mumkin emas (103-band)</text>\n</svg>",
+   "src": "s|104-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Poydevor tagidan o‘lchanadigan devor balandligi beton devorlar uchun 8 ballda 12 m, 9 ballda 10 m dan, quruq terilgan devorlar uchun 3 m dan oshmasligi kerak [[s|104-band]]. Devorlar bo‘yiga to‘liq kesimli antiseysmik vertikal choklar bilan seksiyalarga bo‘linadi, har bir seksiya poydevori bir jinsli gruntda bo‘lishi va seksiya uzunligi 15 m dan oshmasligi lozim [[s|105-band]]. Qo‘shni seksiyalar poydevorlari turli sathda bo‘lsa, o‘tish pog‘onali qilinadi va pog‘ona balandligining uzunligiga nisbati 1:2 bo‘ladi [[s|106-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Devorlar QMQ 2.05.05-96 bo‘yicha mustahkamlik, turg‘unlik, sirpanish va ag‘darilishga hisoblanadi; bunda statik va seysmik grunt bosimi hamda devorning o‘z seysmik yuki hisobga olinadi [[s|107-band]]. Seysmik faol bosim (1 + 2Kс·tgφ)·Ea, passiv bosim esa (1 − 2Kс·tgφ)·Eп ko‘rinishida olinadi, bunda Ea va Eп — seysmik ta’sirsiz aniqlangan bosimlar [[s|108-band]]. Ko‘tarma og‘irligidan hosil bo‘lgan seysmik bosim teng ta’sir etuvchisining yelkasi 0,59H ga teng [[s|108-band]].",
+   "k": 2
+  },
+  {
+   "t": "h3",
+   "x": "Misol: tirgak devor seksiyalarini belgilash",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "9 balli hududda avtomobil yo‘li bo‘ylab uzunligi 120 m, balandligi 9 m bo‘lgan beton tirgak devor loyihalanmoqda. Balandlik 10 m chegarasidan oshmaydi [[s|104-band]]. Seksiya uzunligi 15 m dan oshmasligi kerakligi sababli devor kamida 120 / 15 = 8 ta seksiyaga bo‘linadi [[s|105-band]]. Quruq terilgan tosh devor varianti ko‘rib chiqilmaydi, chunki 9 ballda bunga ruxsat yo‘q [[s|103-band]]. H = 9 m uchun seysmik bosim yelkasi 0,59 · 9 ≈ 5,3 m ni tashkil etadi [[s|108-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Kс = 0,074 va tgφ = tg27° ≈ 0,51 bo‘lganda faol bosim ko‘paytuvchisi 1 + 2 · 0,074 · 0,51 ≈ 1,075 ga teng, ya’ni seysmik ta’sir faol bosimni taxminan 7,5 foizga oshiradi; passiv bosim esa shuncha kamayadi [[s|108-band]]. Bu yerda φ = 27° qiymati 30° li grunt uchun 8 balldagi 3° kamaytirish natijasidir [[s|97-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Transport va metro tunnellari",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tunnel trassasi tektonik buzilish zonalaridan tashqarida, seysmik jihatdan bir jinsli gruntlarda joylashtiriladi; murakkab sharoitda chuqurroq variantlar ko‘riladi [[s|109-band]]. Bekatlarni tektonik yoriqlar kesib o‘tadigan joylarda joylashtirish mumkin emas [[s|110-band]]. Massiv siljishi mumkin bo‘lgan yoriqni kesib o‘tuvchi tunnellarda kesim texnik-iqtisodiy asoslangan holda kattalashtiriladi [[s|111-band]].",
+   "k": 1
+  },
+  {
+   "t": "tbl",
+   "cap": "Tunnel qoplamalariga qo‘yiladigan seysmik talablar",
+   "head": [
+    "Shart",
+    "Talab",
+    "Band"
+   ],
+   "rows": [
+    [
+     "8 va 9 ball",
+     "Qoplama yaxlit monolit kesim sifatida loyihalanadi",
+     "[[s|112-band]]"
+    ],
+    [
+     "7 ball, tog‘ tunneli",
+     "Qoplamani ankerlangan armatura to‘ri ustidan torkret-beton bilan tiklash mumkin",
+     "[[s|112-band]]"
+    ],
+    [
+     "Tunnel gumbazlari va kirish tirgak devorlari",
+     "Temirbetondan; 7 ballda beton gumbazlarga ruxsat",
+     "[[s|115-band]]"
+    ],
+    [
+     "Kameralar va yordamchi tunnellar tutashgan joylar",
+     "Antiseysmik deformatsiya choklari; oraliq hisob bilan",
+     "[[s|114-band]]"
+    ]
+   ],
+   "src": "s|112-band",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Seysmik yuklarga qoplamaning xususiy og‘irligidan inersiya kuchlari, seysmik tog‘ bosimi va atrofdagi muhitning seysmik kuchlanganlik holatidan hosil bo‘ladigan bosim kiradi [[s|116-band]]. Qoplama xususiy og‘irligining seysmik ta’siri S = 1,5·Kс·Q formulasi bilan aniqlanadi, bunda Q — tunnel kesimining o‘z og‘irligi [[s|117-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Sayoz ochiq usulda quriladigan tunnellarda seysmik grunt bosimi tunnel ustidagi tog‘ jinsi og‘irligini hisobga olib aniqlanadi [[s|119-band]], chuqur tunnellarda esa gumbaz hosil bo‘lishi farazi asosida [[s|120-band]]. Atrof muhitning seysmik kuchlanganlik holatidan bosim kvazistatik usulda hisoblanadi [[s|121-band]]; uzun bo‘ylama va ko‘ndalang to‘lqinlar cheksizlikdagi normal va urinma kuchlanishlar sifatida modellashtiriladi, bunda grunt zarralari xususiy tebranishining ustun davri T0 seysmologik tadqiqotlardan olinishi mumkin [[s|123-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Ochiq usulda quriladigan metro tunnellarida halqasimon yoki yaxlit monolit temirbeton qoplamalar, bekat tunnellarida bir gumbazli konstruksiyalar qo‘llanadi; yig‘ma elementlar kesim tekisligida armatura, payvand, boltli va qistirmali birikmalar bilan bog‘lanadi [[s|113-band]]. Antiseysmik choklar qoplamaning bo‘ylama deformatsiyasini kompensatsiyalashi va gidroizolyatsiyani saqlagan holda elementlarning siljishiga imkon berishi kerak [[s|114-band]].",
+   "k": 3
+  },
+  {
+   "t": "h3",
+   "x": "Misol: tunnel qoplamasi og‘irligidan seysmik kuch",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "8 balli hududdagi II toifali tunnel uchun Kс = 0,37 · 0,2 = 0,074 [[s|84-band]]. Qoplamaning 1 metr uzunlikdagi og‘irligi Q = 200 kN bo‘lsin. U holda S = 1,5 · 0,074 · 200 = 22,2 kN [[s|117-band]]. Shu tunnel 8 ballda ekan, qoplama yaxlit monolit kesim qilib loyihalanadi [[s|112-band]].",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Loyihalashning amaliy tartibi",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Yuqorida ko‘rilgan talablarni loyiha jarayonida quyidagi ketma-ketlikda qo‘llash qulay. Bu tartib me’yorning tuzilishini takrorlaydi va muhim qadamlarni o‘tkazib yubormaslikka yordam beradi.",
+   "k": 3
+  },
+  {
+   "t": "ol",
+   "x": [
+    "Inshootning mas’uliyat toifasini aniqlash (I, II yoki III) [[s|6-band]].",
+    "1- va 2-ilovalar bo‘yicha hudud seysmikligini, mavjud bo‘lsa SMT xaritasini olish [[s|7-band]], [[s|10-band]].",
+    "Muhandislik-geologik ma’lumotlar asosida 6-ilova bo‘yicha grunt toifasini va maydoncha seysmikligini belgilash; noqulay maydonchalarni ajratish [[s|17-band]].",
+    "III toifali inshootlar uchun bir ball pasaytirish imkoniyatini ko‘rib chiqish [[s|8-band]].",
+    "Trassa va inshoot joyini xavfli zonalarni chetlab tanlash [[s|24-band]], [[s|39-band]].",
+    "Konstruktiv sxema, antiseysmik yoki izolyatsiya qurilmalarini tanlash [[s|47-band]], [[s|59-band]].",
+    "Seysmik yuklarni 84-band formulasi bo‘yicha hisoblash, yuklar birikmasini tuzish [[s|74-band]].",
+    "Poydevorlar, tayanchlar, devorlar va tunnel qoplamalarining turg‘unligi va mustahkamligini tekshirish [[s|92-band]], [[s|107-band]], [[s|116-band]]."
+   ],
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Seysmik hisobda yuklar birikmasi koeffitsiyenti nс doimiy yuklar va ta’sirlar uchun 1, temir yo‘l harakatlanuvchi tarkibi yuklari uchun 0,7 qabul qilinadi; avtomobil yo‘li yuklari uchun koeffitsiyentlar 74-bandda alohida berilgan va loyihachi ularni me’yorning asl matnidan olishi kerak [[s|74-band]].",
+   "k": 3
+  },
+  {
+   "t": "p",
+   "x": "Me’yor sanoat va fuqaro inshootlari uchun dinamiklik koeffitsiyentini o‘tgan zilzilalar ma’lumotlari asosida belgilashni, ko‘priklar va boshqa maxsus muhandislik inshootlari uchun esa seysmik chidamlilikni baholash va tadqiqot o‘tkazishni talab qiladi [[s|85-band]]. Bundan kelib chiqadiki, yirik ko‘priklar loyihasida ilmiy-tadqiqot tashkilotlarining ishtiroki maqsadga muvofiq.",
+   "k": 3
+  },
+  {
+   "t": "h2",
+   "x": "Xulosa",
+   "k": 1,
+   "nn": 1
+  },
+  {
+   "t": "p",
+   "x": "ShNQ 2.01.20-24 seysmik hududlarda transport inshootlarini loyihalashning yagona me’yoriy asosini tashkil etadi. Uning asosiy g‘oyasi — xavfni avvalo to‘g‘ri joy tanlash va grunt sharoitini baholash orqali kamaytirish, keyin konstruktiv choralar va hisob bilan inshootning zilzilaga bardoshini kafolatlash. Maydoncha seysmikligi grunt toifasiga qarab hudud seysmikligidan bir ballga farq qilishi mumkin [[s|6-ilova]], bir ball esa hisobdagi tezlanishni ikki baravar o‘zgartiradi [[s|84-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Ko‘priklarda asosiy e’tibor oraliq qurilmaning tayanchdan tushib ketmasligiga qaratiladi: 9 ballda 18 m dan uzun kesik to‘sinli oraliq qurilmalar antiseysmik qurilmalar bilan jihozlanadi [[s|47-band]], ag‘darilishga qarshi qurilmalardagi kuch esa tayanch reaksiyasining kamida 10 foizini tashkil qiladi [[s|90-band]]. Seysmik yuk mas’uliyat, takrorlanuvchanlik, plastik deformatsiya, tezlanish va dinamiklik koeffitsiyentlari orqali aniqlanadi [[s|84-band]].",
+   "k": 1
+  },
+  {
+   "t": "p",
+   "x": "Tirgak devorlar va tunnellar uchun ham aniq cheklovlar mavjud: beton devor balandligi 9 ballda 10 m dan oshmaydi [[s|104-band]], seksiya uzunligi 15 m gacha [[s|105-band]], 8–9 ballda tunnel qoplamasi yaxlit monolit bo‘ladi [[s|112-band]]. Ushbu talablarni bilish va to‘g‘ri qo‘llash O‘zbekiston yo‘l tarmog‘ining zilziladan keyin ham ishlashini ta’minlaydi.",
+   "k": 2
+  },
+  {
+   "t": "p",
+   "x": "Loyihachi doimo hujjatning amaldagi tahririni tekshirishi kerak: ShNQ 2.01.20-24 ShNQ 2.01.20-16 ni almashtirgan [[s|buyruqning 1-bandi]], shuning uchun eski me’yorga havola qilingan loyiha hujjatlari yangilanishi lozim.",
+   "k": 3
+  }
+ ],
+ "questions": [
+  "ShNQ 2.01.20-24 qaysi transport inshootlarini qamrab oladi va qaysi hujjatni almashtirgan?",
+  "Transport inshootlarining mas’uliyat toifalari qanday belgilanadi? Har bir toifaga misol keltiring.",
+  "Qaysi holda hisobiy seysmiklikni maydoncha seysmikligidan bir ball past qabul qilish mumkin?",
+  "7, 8 va 9 balli seysmiklikda grunt tezlanishi amplitudasi A qanday qiymatlarga ega?",
+  "Gruntlar seysmik xossalari bo‘yicha qanday toifalarga bo‘linadi va grunt toifasi maydoncha seysmikligiga qanday ta’sir qiladi?",
+  "Qanday maydonchalar seysmik jihatdan noqulay hisoblanadi?",
+  "8 va 9 balli hududlarda tik qiyaliklarda trassalashga qanday cheklovlar qo‘yilgan?",
+  "9 ballda balandligi 4 m dan ortiq ko‘tarma qiyaligi qanday belgilanadi?",
+  "Seysmik hududda qaysi ko‘prik tizimlari qo‘llanadi va arkali ko‘priklarga qanday cheklov bor?",
+  "Antiseysmik qurilmalar va seysmik izolyatsiya qurilmalarining vazifasi nimada farq qiladi?",
+  "Ko‘prik uchun hisobiy seysmik yuk formulasidagi K0, K1, A va βi koeffitsiyentlarini izohlang.",
+  "Qaysi holda ko‘prikni faqat birinchi tebranish shakli bo‘yicha hisoblash mumkin?",
+  "Seysmiklikka qarab grunt ichki ishqalanish burchagi qanchaga kamaytiriladi?",
+  "Seysmik hududda tirgak devorlarning balandligi va seksiya uzunligiga qanday cheklovlar bor?",
+  "8 va 9 balli hududlarda tunnel qoplamalariga qanday talab qo‘yiladi va qoplama og‘irligidan seysmik kuch qanday aniqlanadi?"
+ ]
+}
