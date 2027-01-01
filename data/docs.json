@@ -84904,5 +84904,867 @@
   "fileSize": 0,
   "createdAt": 1798690884407,
   "updatedAt": 1798690884407
+ },
+ {
+  "id": "a20270101-01",
+  "ident": "YR-20270101-01",
+  "title": "Research into the revision of the “Guidelines for Facilitating Smooth Transportation on Roads” – Experiments to evaluate the Method of Installing Guidance Indicators for the Visually Impaired on Road Crossings",
+  "authors": [
+   "KUBOTA Sayuri",
+   "IKEDA Takeshi",
+   "IKEHARA Keiichi",
+   "OHASHI Sachiko"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "piyodalar o‘tish joyi",
+   "ko‘zi ojizlar uchun taktil ko‘rsatkich",
+   "yo‘l xavfsizligi",
+   "inklyuziv yo‘l",
+   "пешеходный переход",
+   "tactile guidance",
+   "accessibility"
+  ],
+  "abs": "NILIM Annual Report 2025 paper: after a 2022 crossing accident in Nara, researchers tested tactile guidance indicators with visually impaired participants (4 layouts before and 5 within the crossing, then a combined main experiment). The results fed the January 2024 revision of Japan's road barrier-free guidelines, which adopted a standard and a small-width installation method.",
+  "link": "https://www.nilim.go.jp/english/annual/annual2025/pdf_file/ar2025_413.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "“Yo‘llarda qulay harakatlanish bo‘yicha qo‘llanma”ni qayta ko‘rib chiqish: piyodalar o‘tish joylarida ko‘zi ojizlar uchun yo‘naltiruvchi ko‘rsatkichlarni o‘rnatish usullarini sinash",
+    "ab": "2022-yilda Naradagi o‘tish joyidagi baxtsiz hodisadan so‘ng NILIM ko‘zi ojiz ishtirokchilar bilan taktil (bo‘rtma) yo‘naltiruvchi plitkalarning bir necha joylashuv variantini sinab ko‘rdi: o‘tish joyi oldida 4 ta, o‘tish joyi ichida 5 ta variant, so‘ng eng yaxshilari birlashtirilgan asosiy tajriba. Natijalar asosida 2024-yil yanvarida Yaponiyaning yo‘llardagi to‘siqsiz muhit qo‘llanmasi yangilanib, standart va tor kenglikdagi o‘rnatish usullari kiritildi. O‘zbekiston shaharlarida piyoda o‘tish joylarini nogironligi bor odamlar uchun qulay qilib loyihalashda tayyor sinalgan yechim sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222506,
+  "updatedAt": 1798777222506
+ },
+ {
+  "id": "a20270101-02",
+  "ident": "YR-20270101-02",
+  "title": "Development of Standard Activity-based Simulator (ABS) Utilizing the Nationwide Urban Transportation Characteristics Survey Data",
+  "authors": [
+   "OGASAWARA Hiromitsu",
+   "SHINGAI Hiroyasu"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "transport modellashtirish",
+   "faoliyatga asoslangan simulyator",
+   "shahar harakati",
+   "transport rejalashtirish",
+   "транспортное моделирование",
+   "activity-based model",
+   "travel demand"
+  ],
+  "abs": "NILIM paper describing a standard activity-based travel simulator that combines a synthetic population model (census data and a Bayesian network) with an activity model trained on Japan's nationwide person-trip survey. A prototype was completed and offered for rental from October 2024; a Yamagata case study compared two 20-year scenarios on urban structure and public transport, and calibration with mobile spatial statistics improved agreement with observed movement.",
+  "link": "https://www.nilim.go.jp/english/annual/annual2025/pdf_file/ar2025_430.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Butun mamlakat shahar transporti xususiyatlari so‘rovi ma’lumotlari asosida standart faoliyatga asoslangan simulyator (ABS) yaratish",
+    "ab": "NILIM aholining sintetik modeli (aholi ro‘yxati va Bayes tarmog‘i) va odamlar safari so‘rovi asosida o‘qitilgan faoliyat modelini birlashtirgan standart transport simulyatorini ishlab chiqdi; prototip 2024-yil oktyabridan ijaraga berilmoqda. Yamagata misolida shahar tuzilmasi va jamoat transporti bo‘yicha ikki 20 yillik ssenariy taqqoslangan, mobil aloqa statistikasi bilan kalibrlash natijani haqiqiy harakatga yaqinlashtirgan. O‘zbekistonda shaharlar bosh rejasi va yo‘l tarmog‘ini rivojlantirishda transport talabini prognozlash uchun namunali yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222507,
+  "updatedAt": 1798777222507
+ },
+ {
+  "id": "a20270101-03",
+  "ident": "YR-20270101-03",
+  "title": "持続可能な社会の実現に向けた道路交通サービスの研究開発（国総研レポート2026）",
+  "authors": [
+   "吉田 秀範 (NILIM 道路交通研究部長)"
+  ],
+  "org": "NILIM / MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "avtonom yuk mashinalari",
+   "yo‘l harakati xizmatlari",
+   "dekarbonizatsiya",
+   "velosiped yo‘llari",
+   "автономное вождение",
+   "autonomous trucks",
+   "road traffic services"
+  ],
+  "abs": "Overview article in the NILIM Report 2026 by the Director of the Road Traffic Department on R&D for road traffic services: automated driving, cycling, decarbonisation and better network use. It notes the government target of Level 4 automated trucks from FY2026 and Level 4 mobility services at 100+ sites by FY2027, the FY2025 merging-support trial on the Shin-Tomei Expressway, and the April 2025 Road Act revision adding decarbonisation as a basic principle.",
+  "link": "https://www.nilim.go.jp/lab/bcg/siryou/2026report/ar2026hp009.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror jamiyat uchun yo‘l harakati xizmatlari bo‘yicha ilmiy-tadqiqot ishlari (NILIM hisoboti 2026)",
+    "ab": "NILIM yo‘l harakati bo‘limi rahbarining maqolasi avtonom haydash, velosiped harakati, uglerod chiqindisini kamaytirish va yo‘l tarmog‘idan samarali foydalanish bo‘yicha ishlarni umumlashtiradi. Hukumat maqsadi: 2026-moliya yilidan 4-darajali avtonom yuk mashinalari, 2027-yilgacha 100 dan ortiq joyda avtonom xizmatlar; Shin-Tomei ekspress yo‘lida qo‘shilishni qo‘llab-quvvatlash sinovi o‘tkazilgan, 2025-yil aprelida Yo‘llar to‘g‘risidagi qonunga dekarbonizatsiya asosiy tamoyil sifatida kiritilgan. O‘zbekistonda tranzit yo‘laklar va raqamli yo‘llar strategiyasini ishlab chiqishda yo‘nalish ko‘rsatkichi bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222508,
+  "updatedAt": 1798777222508
+ },
+ {
+  "id": "a20270101-04",
+  "ident": "YR-20270101-04",
+  "title": "令和９年度 道路関係予算概算要求 概要",
+  "authors": [
+   "国土交通省 道路局・都市局"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l byudjeti",
+   "yo‘l moliyalashtirish",
+   "ko‘priklarni ta’mirlash",
+   "yo‘l cho‘kishi",
+   "бюджет дорожного хозяйства",
+   "road budget",
+   "Japan"
+  ],
+  "abs": "MLIT Road and City Bureaus' summary (August 2026) of the FY2027 road budget request: total project cost about ¥6.5 trillion (national share about ¥3.1 trillion). It sets targets such as raising the share of repaired bridges needing measures (about 92,000) from 55% to 80% and closing missing links of the high-standard network, and reports 53,816 road cave-in cases in FY2021–2025 and the 36 sections closed by the July 2026 Kumamoto earthquake.",
+  "link": "https://www.mlit.go.jp/road/content/002018658.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yaponiya: 2027-moliya yili uchun yo‘l sohasi byudjet so‘rovi (qisqacha)",
+    "ab": "Yaponiya Qurilish va transport vazirligi yo‘l byudjeti so‘rovining qisqacha bayoni (2026-yil avgust): umumiy loyiha qiymati taxminan 6,5 trln iyena, shundan davlat ulushi ~3,1 trln. Maqsadlar: ta’mirga muhtoj ~92 ming ko‘prikning ta’mirlangan ulushini 55% dan 80% ga yetkazish, yuqori standartli yo‘l tarmog‘idagi uzilishlarni bartaraf etish; 2021–2025 yillarda 53 816 ta yo‘l cho‘kishi holati qayd etilgan, 2026-yil iyulidagi Kumamoto zilzilasida 36 yo‘l uchastkasi yopilgan. Yo‘l byudjetini ko‘rsatkichlarga bog‘lab rejalashtirish tajribasi O‘zbekiston yo‘l fondi uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222509,
+  "updatedAt": 1798777222509
+ },
+ {
+  "id": "a20270101-05",
+  "ident": "YR-20270101-05",
+  "title": "道路データブック 2026（目次）",
+  "authors": [
+   "国土交通省 道路局"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l statistikasi",
+   "yo‘l ma’lumotnomasi",
+   "yo‘l investitsiyalari",
+   "yo‘l qonunchiligi",
+   "дорожная статистика",
+   "road data book",
+   "Japan"
+  ],
+  "abs": "Contents of MLIT's Road Data Book 2026, the annual Japanese road handbook covering road history, road investment, the high-standard arterial network, road laws, road administration and road traffic (about 257 pages). The contents page links the statistical chapters of the 2026 edition.",
+  "link": "https://www.mlit.go.jp/road/toukei_chousa/road_db/pdf/2026/0-2.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘llar ma’lumotlar kitobi 2026 (mundarija)",
+    "ab": "Yaponiya yo‘l boshqarmasining har yilgi “Yo‘llar ma’lumotlar kitobi” 2026-yil nashri mundarijasi: yo‘llar tarixi, investitsiyalar, yuqori standartli magistral tarmoq, yo‘l qonunchiligi, yo‘l boshqaruvi va yo‘l harakati bo‘yicha bo‘limlar (~257 bet). Yaponiya yo‘l statistikasini qanday tizimlashtirishini ko‘rsatadi — O‘zbekistonda yo‘l sohasi yillik statistik to‘plamini tayyorlash uchun namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222510,
+  "updatedAt": 1798777222510
+ },
+ {
+  "id": "a20270101-06",
+  "ident": "YR-20270101-06",
+  "title": "点検支援技術性能カタログを拡充 ～橋梁・トンネル・土工・舗装・道路巡視の点検支援技術を追加～",
+  "authors": [
+   "国土交通省 道路局 国道・技術課"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik ko‘rigi",
+   "diagnostika texnologiyalari",
+   "qoplama holatini baholash",
+   "dronlar",
+   "обследование мостов",
+   "inspection technology catalog",
+   "new technology"
+  ],
+  "abs": "MLIT press release of 1 April 2026: 54 technologies were added to the national catalog of inspection-support technologies, bringing it to 407 entries, including 141 image-measurement, 55 pavement and 32 road-patrol technologies. The catalog lists verified performance values so that road administrators can use new inspection tools for bridges, tunnels, earthworks and pavements.",
+  "link": "https://www.mlit.go.jp/report/press/road01_hh_002079.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Tekshiruvni qo‘llab-quvvatlovchi texnologiyalar katalogi kengaytirildi (ko‘prik, tunnel, yer ishlari, qoplama, yo‘l patruli)",
+    "ab": "2026-yil 1-apreldagi MLIT xabari: milliy katalogga 54 ta yangi texnologiya qo‘shilib, jami 407 taga yetdi, jumladan 141 ta tasvir asosida o‘lchash, 55 ta qoplama va 32 ta yo‘l patruli texnologiyasi. Katalog har bir vositaning sinovda tasdiqlangan ko‘rsatkichlarini beradi, shunda yo‘l egalari dron, kamera va sensorlarni ishonch bilan tanlaydi. O‘zbekistonda ko‘prik va yo‘llarni ko‘rikdan o‘tkazishni raqamlashtirishda shunday rasmiy “tasdiqlangan texnologiyalar ro‘yxati”ni yuritish tavsiya etiladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222511,
+  "updatedAt": 1798777222511
+ },
+ {
+  "id": "a20270101-07",
+  "ident": "YR-20270101-07",
+  "title": "持続可能なインフラメンテナンスを支える点検支援技術を募集します ～橋梁、トンネル点検支援技術の社会実装・普及を推進～",
+  "authors": [
+   "国土交通省 道路局 国道・技術課"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik ko‘rigi",
+   "tunnel ko‘rigi",
+   "innovatsiya tanlovi",
+   "texnik xizmat",
+   "обследование тоннелей",
+   "bridge inspection",
+   "call for technologies"
+  ],
+  "abs": "MLIT public call (14 September – 15 October 2026) for bridge and tunnel inspection-support technologies to be evaluated and listed in the performance catalog. Bridge entries are handled by the Japan Bridge Survey Association and tunnel entries by the Japan Construction Machinery and Construction Association's research institute.",
+  "link": "https://www.mlit.go.jp/report/press/road01_hh_002142.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror infratuzilma xizmatini qo‘llab-quvvatlovchi ko‘prik va tunnel tekshiruv texnologiyalari tanlovi",
+    "ab": "MLIT 2026-yil 14-sentabrdan 15-oktabrgacha ko‘prik va tunnellarni tekshirishga yordam beruvchi texnologiyalarni qabul qildi; ular sinovdan o‘tkazilib katalogga kiritiladi. Ko‘prik arizalarini Ko‘priklarni tadqiq etish assotsiatsiyasi, tunnel arizalarini qurilish mashinalari institutining tadqiqot markazi ko‘rib chiqadi. Davlat yangi texnologiyalarni ochiq tanlov orqali sinab, amaliyotga joriy etish mexanizmi O‘zbekiston uchun ham qo‘llasa bo‘ladigan model."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222512,
+  "updatedAt": 1798777222512
+ },
+ {
+  "id": "a20270101-08",
+  "ident": "YR-20270101-08",
+  "title": "「舗装点検、道路巡視の支援技術」を公募します ～点検支援技術性能カタログの充実を図り、新技術の活用を促進～",
+  "authors": [
+   "国土交通省 道路局 国道・技術課 道路メンテナンス企画室"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "ja",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoplama holatini o‘lchash",
+   "IRI",
+   "izlar chuqurligi",
+   "chuqurcha aniqlash",
+   "дорожный патруль",
+   "pavement inspection",
+   "pothole detection"
+  ],
+  "abs": "MLIT call (30 July – 31 August 2026) for pavement-inspection technologies measuring cracking ratio, rut depth and IRI, and road-patrol technologies that detect potholes, worn lane lines, clearance violations and hidden signs. It is part of the FY2026 new-technology promotion plan and is administered by the Japan Institute of Country-ology and Engineering.",
+  "link": "https://www.mlit.go.jp/report/press/road01_hh_002125.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "“Qoplama tekshiruvi va yo‘l patrulini qo‘llab-quvvatlovchi texnologiyalar” tanlovi",
+    "ab": "MLIT 2026-yil 30-iyuldan 31-avgustgacha yoriqlar ulushi, izlar chuqurligi va IRI ni o‘lchovchi qoplama texnologiyalari hamda chuqurchalar, yeyilgan chiziqlar, gabarit buzilishi va ko‘rinmay qolgan belgilarni aniqlovchi patrul texnologiyalarini qabul qildi. Tanlov 2026-yilgi yangi texnologiyalarni joriy etish rejasi doirasida o‘tkaziladi. O‘zbekiston yo‘llarida qoplama holatini avtomatik kuzatish tizimini yaratishda qaysi ko‘rsatkichlar o‘lchanishi kerakligi bo‘yicha aniq yo‘riqnoma."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222513,
+  "updatedAt": 1798777222513
+ },
+ {
+  "id": "a20270101-09",
+  "ident": "YR-20270101-09",
+  "title": "ROAD 2026 — Advanced Road Technologies",
+  "authors": [
+   "MLIT Road Bureau"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ilg‘or yo‘l texnologiyalari",
+   "ko‘prik monitoringi",
+   "tasvir asosida o‘lchash",
+   "raqamli ko‘rik",
+   "новые дорожные технологии",
+   "advanced road technologies",
+   "inspection"
+  ],
+  "abs": "English chapter of MLIT's ROAD 2026 brochure on advanced road technologies, including the inspection-support technology catalog: 55 pavement (15 new) and 32 road-patrol (7 new) technologies, 91 bridge image-measurement, 40 tunnel image-measurement and 76 bridge-monitoring technologies, with additions made in April 2026.",
+  "link": "https://www.mlit.go.jp/road/road_e/pdf/ROAD2026_08.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ROAD 2026 — Ilg‘or yo‘l texnologiyalari",
+    "ab": "Yaponiya yo‘l boshqarmasining ROAD 2026 inglizcha risolasidagi ilg‘or texnologiyalar bo‘limi: tekshiruv texnologiyalari katalogida 55 ta qoplama (15 tasi yangi), 32 ta yo‘l patruli (7 tasi yangi), 91 ta ko‘prikni tasvir orqali o‘lchash, 40 ta tunnel va 76 ta ko‘prik monitoringi texnologiyasi (2026-yil aprel holati). Ingliz tilida bo‘lgani uchun O‘zbekiston mutaxassislari Yaponiyaning raqamli ko‘rik tizimi bilan oson tanishishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222514,
+  "updatedAt": 1798777222514
+ },
+ {
+  "id": "a20270101-10",
+  "ident": "YR-20270101-10",
+  "title": "ROAD 2026 — Summary of Principal Policies",
+  "authors": [
+   "MLIT Road Bureau"
+  ],
+  "org": "MLIT (Yaponiya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l siyosati",
+   "dekarbonizatsiya",
+   "tirbandlik",
+   "zilzilaga bardoshlilik",
+   "дорожная политика",
+   "road policy",
+   "Japan"
+  ],
+  "abs": "English chapter of MLIT's ROAD 2026 brochure summarising Japan's principal road policies: CO2 reduction targets for the road sector against FY2013 (46%, 60% and 73% by FY2030, FY2035 and FY2040; carbon neutrality by 2050), recovery after the 2024 Noto Peninsula earthquake, and network speed problems (101 of 235 intercity links below 60 km/h; congestion losses of 6.1 billion person-hours a year).",
+  "link": "https://www.mlit.go.jp/road/road_e/pdf/ROAD2026_10.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "ROAD 2026 — Asosiy siyosat yo‘nalishlari",
+    "ab": "Yaponiya yo‘l siyosatining inglizcha qisqacha bayoni: yo‘l sohasida CO2 ni 2013-yilga nisbatan 2030-yilgacha 46%, 2035-yilgacha 60%, 2040-yilgacha 73% kamaytirish va 2050-yilda uglerod neytralligi; Noto zilzilasidan keyingi tiklash; shaharlararo 235 bog‘lanishdan 101 tasida tezlik 60 km/soatdan past, tirbandlik yiliga 6,1 mlrd kishi-soat yo‘qotishga olib keladi. O‘zbekiston yo‘l strategiyasida aniq o‘lchanadigan maqsadlar qo‘yish uchun yaxshi namuna."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222515,
+  "updatedAt": 1798777222515
+ },
+ {
+  "id": "a20270101-11",
+  "ident": "YR-20270101-11",
+  "title": "Korea exports road technology to Laos in W10.8b project",
+  "authors": [
+   "Koo Bon-hyuk (The Herald Business)"
+  ],
+  "org": "KICT (Koreya)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l standartlari",
+   "salohiyatni oshirish",
+   "Laos",
+   "shag‘alli yo‘llar",
+   "международное сотрудничество",
+   "road standards",
+   "capacity building"
+  ],
+  "abs": "News report (17 September 2026): KICT won phase two (5.4 billion won) of the Laos Road Construction and Management Capacity Building project, bringing the total to 10.8 billion won through 2030. Phase one revised the Lao national road standards, now bilingual and aligned with Korean standards; phase two extends unpaved-road pilot sections beyond Vientiane.",
+  "link": "https://mbiz.heraldcorp.com/article/10877585",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Koreya Laosga 10,8 mlrd von qiymatidagi loyiha orqali yo‘l texnologiyasini eksport qilmoqda",
+    "ab": "KICT Laosda yo‘l qurilishi va boshqaruvi salohiyatini oshirish loyihasining ikkinchi bosqichini (5,4 mlrd von) yutdi; umumiy qiymat 2030-yilgacha 10,8 mlrd vonni tashkil etadi. Birinchi bosqichda Laos milliy yo‘l standartlari qayta ishlanib, ikki tilda va Koreya standartlariga moslashtirilgan; ikkinchi bosqichda qoplamasiz yo‘llarda tajriba uchastkalari kengaytiriladi. O‘zbekiston ham yo‘l normativlarini yangilashda Koreya kabi hamkorlar bilan shunday dasturlarni ko‘rib chiqishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222516,
+  "updatedAt": 1798777222516
+ },
+ {
+  "id": "a20270101-12",
+  "ident": "YR-20270101-12",
+  "title": "Multi-Year Field Evaluation of Friction, Acoustic Aging, and Permeability Across Diverse Asphalt Pavement Systems",
+  "authors": [
+   "Sung Pil Shin",
+   "Sang Yum Lee",
+   "Tri Ho Minh Le"
+  ],
+  "org": "KICT / Induk universiteti (Koreya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ishqalanish koeffitsienti",
+   "shovqin",
+   "drenajli asfalt",
+   "qoplama eskirishi",
+   "сцепление покрытия",
+   "skid resistance",
+   "porous asphalt"
+  ],
+  "abs": "Three-year field study (2021–2024, 20 sites in Korea) of wet skid resistance, tyre-road noise and permeability of different asphalt surfaces. Wheel-path friction fell about 1.77 BPN per year on average (about 5.5 for WC-6, 2.5 for drainage asphalt), giving predicted service lives of 3.8–5.7 years; permeability dropped 9–18% and correlated with noise (r = −0.84). Applied Sciences 16(1):289, open access, DOI 10.3390/app16010289.",
+  "link": "https://www.mdpi.com/2076-3417/16/1/289",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Turli asfalt qoplamalarda ishqalanish, akustik eskirish va suv o‘tkazuvchanlikning ko‘p yillik dala bahosi",
+    "ab": "Koreyada 20 ta uchastkada 2021–2024 yillarda asfalt qoplamalarning nam holatdagi tishlashuvi, shovqini va suv o‘tkazuvchanligi o‘lchangan. G‘ildirak izidagi ishqalanish yiliga o‘rtacha 1,77 BPN ga kamaygan (WC-6 da ~5,5, drenajli asfaltda ~2,5), shu asosida xizmat muddati 3,8–5,7 yil deb baholangan; suv o‘tkazuvchanlik 3 yilda 9–18% pasaygan va shovqin bilan kuchli bog‘liq (r = −0,84). O‘zbekistonda qoplamaning sirpanchiqlik ko‘rsatkichini muntazam o‘lchab, yuza qatlamni o‘z vaqtida yangilash rejasini tuzishda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222517,
+  "updatedAt": 1798777222517
+ },
+ {
+  "id": "a20270101-13",
+  "ident": "YR-20270101-13",
+  "title": "State-Dependent Asphalt Pavement Deterioration Modeling via Noise-Filtered Reaction Signatures: A Data-Driven Framework Using Korea Highway Pavement Management System (K-HPMS) Data",
+  "authors": [
+   "Sungjin Hong",
+   "Jeongyeon Cho",
+   "Kyungyoung Yu",
+   "Duecksu Sohn",
+   "Intai Kim"
+  ],
+  "org": "Myongji universiteti / Korea Expressway Corporation (Koreya)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "qoplama boshqaruv tizimi",
+   "yemirilish modeli",
+   "IRI",
+   "izlar",
+   "машинное обучение",
+   "pavement management",
+   "deterioration model"
+  ],
+  "abs": "Data-driven deterioration modelling of asphalt expressway pavements using eight years (2015–2022) of Korean K-HPMS data. Measurement-noise bands (±0.089 m/km for ΔIRI, ±0.993 mm for rut depth) are filtered out, and UMAP/HDBSCAN clustering identifies five condition-dependent reaction regimes (weighted purity 0.927). Infrastructures 11(1):15 (2026), open access, DOI 10.3390/infrastructures11010015.",
+  "link": "https://www.mdpi.com/2412-3811/11/1/15",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Koreya avtomagistral qoplamalarini boshqarish tizimi (K-HPMS) ma’lumotlari asosida asfalt qoplama yemirilishini holatga bog‘liq modellashtirish",
+    "ab": "Koreya ekspress yo‘llarining 8 yillik (2015–2022) qoplama ma’lumotlari asosida yemirilish modeli qurilgan: avval o‘lchash xatoligi (IRI uchun ±0,089 m/km, iz chuqurligi uchun ±0,993 mm) ajratib olinib, so‘ng klasterlash orqali qoplamaning beshta xarakterli “reaksiya rejimi” aniqlangan. Bu ta’mirni qoplamaning joriy holatiga qarab aniqroq rejalashtirish imkonini beradi. O‘zbekistonda yo‘l holati ma’lumotlar bazasi yaratilayotganda shovqinli o‘lchovlarni tozalash va model qurish bo‘yicha amaliy metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222518,
+  "updatedAt": 1798777222518
+ },
+ {
+  "id": "a20270101-14",
+  "ident": "YR-20270101-14",
+  "title": "Assessing the Viability of Waste Plastic Aggregate in Stone-Modified Asphalt Concrete Mix for Bus Rapid Transit Pavement Maintenance",
+  "authors": [
+   "Byung-Sik Ohm",
+   "Kyungnam Kim",
+   "Yeong-Min Kim",
+   "Tri Ho Minh Le"
+  ],
+  "org": "KICT / Korea Expressway Corporation (Koreya)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "plastik chiqindi",
+   "asfaltbeton",
+   "avtobus yo‘lagi",
+   "iz hosil bo‘lishi",
+   "пластиковые отходы",
+   "waste plastic aggregate",
+   "BRT pavement"
+  ],
+  "abs": "Laboratory and Seoul BRT field evaluation of stone-modified asphalt mixes with waste plastic aggregate and RAP. In Hamburg wheel tracking the 13 mm NMAS mix needed 20,000 cycles to reach 9 mm rutting versus 12,400 for 10 mm NMAS; in the field the 13 mm mix with 4% plastic aggregate showed 75 µm rutting against 220 µm for the comparison mix. Buildings 13(12):3069, open access, DOI 10.3390/buildings13123069.",
+  "link": "https://www.mdpi.com/2075-5309/13/12/3069",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Avtobus yo‘laklari qoplamasini ta’mirlashda tosh bilan modifikatsiyalangan asfaltbetonga plastik chiqindi to‘ldirgichini qo‘shish samaradorligi",
+    "ab": "Seul shahridagi tezkor avtobus (BRT) yo‘lagida plastik chiqindi to‘ldirgich va RAP qo‘shilgan asfaltbeton sinalgan. Gamburg g‘ildirak izi sinovida 13 mm li aralashma 9 mm izga 20 000 siklda yetgan (10 mm li aralashmada 12 400), dalada 4% plastik qo‘shilgan aralashmada iz 75 mkm, taqqoslov aralashmada 220 mkm bo‘lgan. Toshkentdagi og‘ir avtobus yo‘laklari va chorrahalarda iz hosil bo‘lishiga qarshi hamda plastik chiqindini qayta ishlash uchun qiziqarli yechim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222519,
+  "updatedAt": 1798777222519
+ },
+ {
+  "id": "a20270101-15",
+  "ident": "YR-20270101-15",
+  "title": "Optimizing Rural Pavements with SBS-Modified Asphalt Binders and Petroleum Resin",
+  "authors": [
+   "Je-won Kim",
+   "Kyungnam Kim",
+   "Tri Ho Minh Le"
+  ],
+  "org": "KICT / Korea Expressway Corporation (Koreya)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "SBS modifikatsiya",
+   "neft smolasi",
+   "RAP",
+   "qishloq yo‘llari",
+   "модифицированный битум",
+   "SBS binder",
+   "rural roads"
+  ],
+  "abs": "Study of SBS-modified binders with petroleum resin combined with 25–50% RAP for rural roads in Korea. The 50% RAP mix gave the lowest Hamburg rut depth (3.9 mm), the 25% RAP mix reached 880 mm ductility at 25 °C, and overlay-test load reduction ranged from 64.5% to 82.1%; field LFWD testing gave up to 58.5 MPa elastic modulus. Buildings 14(1):116 (2024), open access, DOI 10.3390/buildings14010116.",
+  "link": "https://www.mdpi.com/2075-5309/14/1/116",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SBS bilan modifikatsiyalangan bitum va neft smolasi yordamida qishloq yo‘llari qoplamasini optimallashtirish",
+    "ab": "Koreyada qishloq yo‘llari uchun SBS polimerli bitum va neft smolasi 25–50% qayta ishlangan asfalt (RAP) bilan birga sinalgan: 50% RAP li aralashmada Gamburg sinovidagi iz eng kichik — 3,9 mm, 25% RAP li aralashmada 25 °C da cho‘ziluvchanlik 880 mm, dalada elastiklik moduli 58,5 MPa gacha. O‘zbekistonda mahalliy yo‘llarni arzonroq, lekin chidamli qilish uchun RAP va modifikatsiyalangan bitumni birga qo‘llash bo‘yicha amaliy ma’lumot."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222520,
+  "updatedAt": 1798777222520
+ },
+ {
+  "id": "a20270101-16",
+  "ident": "YR-20270101-16",
+  "title": "Singapore Elevates National Standard for Electric Vehicle (EV) Charging Systems to Support Safer and More Reliable Charging Infrastructure (SS 722)",
+  "authors": [
+   "Land Transport Authority",
+   "Enterprise Singapore"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "norm",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "elektromobil quvvatlash",
+   "milliy standart",
+   "SS 722",
+   "zaryadlash stansiyalari",
+   "зарядная инфраструктура",
+   "EV charging standard",
+   "Singapore"
+  ],
+  "abs": "Joint LTA–Enterprise Singapore factsheet (31 March 2026): technical reference TR 25:2022 is elevated to Singapore Standard SS 722, effective 1 April 2026, covering design, installation, maintenance and operation of EV charging systems in four parts (general safety; low-power and wireless charging; DC charging aligned with IEC with stricter temperature and insulation checks; battery swapping and mobile charging). Compliance becomes mandatory for new chargers after a 2.5-year transition. The standard text itself is sold via the Singapore Standards eShop — full text is paid.",
+  "link": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/3/news-releases/singapore-elevates-national-standard-ev-charging-systems.html",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Singapur elektromobil quvvatlash tizimlari bo‘yicha milliy standartni (SS 722) joriy etdi",
+    "ab": "2026-yil 1-apreldan TR 25:2022 texnik hujjati Singapur standarti SS 722 ga aylantirildi: u EV zaryadlash tizimlarini loyihalash, o‘rnatish, xizmat ko‘rsatish va ishlatishni 4 qismda qamraydi (umumiy elektr xavfsizligi; past quvvatli va simsiz zaryadlash; IEC ga moslangan DC zaryadlash — qattiqroq harorat va izolyatsiya nazorati; batareya almashtirish va mobil zaryadlash). Yangi zaryadlagichlar uchun 2,5 yillik o‘tish davridan keyin majburiy. To‘liq matn pullik — havola rasmiy sahifaga olib boradi. O‘zbekiston yo‘l bo‘yi servis va zaryadlash infratuzilmasi normalarini ishlab chiqishda namuna bo‘la oladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222521,
+  "updatedAt": 1798777222521
+ },
+ {
+  "id": "a20270101-17",
+  "ident": "YR-20270101-17",
+  "title": "LTA Sustainability Report 2024/25 – Highlights from FY2024",
+  "authors": [
+   "Land Transport Authority"
+  ],
+  "org": "LTA (Singapur)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "barqaror transport",
+   "emissiyalar",
+   "elektr avtobuslar",
+   "velosiped tarmog‘i",
+   "устойчивый транспорт",
+   "sustainability report",
+   "Singapore"
+  ],
+  "abs": "Highlights of LTA's sustainability reporting for FY2024: land transport emissions fell from a 2016 peak of 8.52 MtCO2e to 6.70 MtCO2e in 2023 (−21%), EVs reached 6.3% of the car fleet, the cycling network exceeds 750 km, 420 electric buses are due by January 2026, and five North-South Corridor sites switched to electric machinery and battery storage (data as of 30 September 2025).",
+  "link": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/report/pdf/LTA_SR2425_Highlights.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "LTA barqarorlik hisoboti 2024/25 — 2024-moliya yili asosiy natijalari",
+    "ab": "Singapurda quruqlik transporti chiqindilari 2016-yildagi 8,52 mln t CO2e cho‘qqidan 2023-yilda 6,70 mln t ga tushdi (−21%); elektromobillar avtoparkning 6,3% ini tashkil etadi, velosiped yo‘llari 750 km dan oshdi, 2026-yil yanvarigacha 420 ta elektr avtobus keladi, Shimol–Janub yo‘lagi qurilishining 5 ta maydonida elektr texnika va batareya jamg‘armalari qo‘llanmoqda. Yo‘l qurilishida emissiyani kamaytirish va yashil transportni rivojlantirish bo‘yicha O‘zbekiston uchun aniq ko‘rsatkichli tajriba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222522,
+  "updatedAt": 1798777222522
+ },
+ {
+  "id": "a20270101-18",
+  "ident": "YR-20270101-18",
+  "title": "Sustainability promotion through asphalt pavements: A review of existing tools and innovations",
+  "authors": [
+   "Araz Hasheminezhad",
+   "Halil Ceylan",
+   "Sunghwan Kim"
+  ],
+  "org": "Ayova shtat universiteti (AQSh)",
+  "cat": "article",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "barqaror asfalt",
+   "hayot sikli bahosi",
+   "qayta ishlash",
+   "innovatsiyalar",
+   "устойчивые покрытия",
+   "sustainable asphalt",
+   "LCA"
+  ],
+  "abs": "Review in Sustainable Materials and Technologies 42 (2024) e01162 (DOI 10.1016/j.susmat.2024.e01162) of strategies, assessment tools and innovations for sustainable asphalt pavements, covering materials, design and construction, maintenance, life-cycle assessment and case studies. The accepted manuscript is openly available in the Iowa State University repository (CC BY-NC-ND) after the embargo ended in November 2025.",
+  "link": "https://dr.lib.iastate.edu/handle/20.500.12876/gwW79QNw",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Asfalt qoplamalar orqali barqarorlikni rivojlantirish: mavjud vositalar va innovatsiyalar sharhi",
+    "ab": "Sharhda asfalt qoplamalarni ekologik barqaror qilish yo‘llari — material tanlash, loyihalash va qurilish, ta’mirlash, hayot sikli bahosi (LCA) vositalari va amaliy misollar tizimlashtirilgan. Maqola qo‘lyozmasi Ayova universiteti repozitoriyasida bepul. O‘zbekistonda “yashil” yo‘l qurilishi talablarini, RAP va iliq asfaltni joriy etishni rejalashtirishda umumiy yo‘l xaritasi sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222523,
+  "updatedAt": 1798777222523
+ },
+ {
+  "id": "a20270101-19",
+  "ident": "YR-20270101-19",
+  "title": "Structural Health Monitoring of Concrete Bridges Through Artificial Intelligence: A Narrative Review",
+  "authors": [
+   "Vijay Prakash",
+   "Carl James Debono",
+   "Muhammad Ali Musarat",
+   "Ruben Paul Borg",
+   "Dylan Seychell",
+   "Wei Ding",
+   "Jiangpeng Shu"
+  ],
+  "org": "Malta universiteti (Malta)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik monitoringi",
+   "sun’iy intellekt",
+   "yoriqlarni aniqlash",
+   "temir-beton ko‘priklar",
+   "мониторинг мостов",
+   "structural health monitoring",
+   "deep learning"
+  ],
+  "abs": "Open-access narrative review in Applied Sciences 15 (2025) 4855 (DOI 10.3390/app15094855) of machine-learning and deep-learning methods for crack and defect detection and structural health monitoring of concrete bridges, comparing detection networks such as YOLO, Faster R-CNN and U-Net and discussing data, sensors and deployment challenges.",
+  "link": "https://www.um.edu.mt/library/oar/bitstream/123456789/134872/1/Structural%20health%20monitoring%20of%20concrete%20bridges%20through%20artificial%20intelligence.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sun’iy intellekt yordamida temir-beton ko‘priklarning konstruktiv holatini monitoring qilish: sharh",
+    "ab": "Sharhda temir-beton ko‘priklardagi yoriq va nuqsonlarni aniqlash hamda doimiy monitoring uchun mashinaviy va chuqur o‘qitish usullari (YOLO, Faster R-CNN, U-Net va b.) taqqoslanib, ma’lumot yig‘ish, sensorlar va amaliyotga joriy etish muammolari ko‘rib chiqilgan. O‘zbekistondagi eskirgan sovet davri ko‘priklarini dron va kamera tasvirlari asosida arzon va tez baholash tizimini yaratishda asosiy adabiyot sifatida foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222524,
+  "updatedAt": 1798777222524
+ },
+ {
+  "id": "a20270101-20",
+  "ident": "YR-20270101-20",
+  "title": "A Multitask Deep Learning Model for Parsing Bridge Elements and Segmenting Defect in Bridge Inspection Images",
+  "authors": [
+   "Chenyu Zhang",
+   "Muhammad Monjurul Karim",
+   "Ruwen Qin"
+  ],
+  "org": "Stony Brook universiteti (AQSh)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "ko‘prik ko‘rigi",
+   "chuqur o‘qitish",
+   "korroziya",
+   "tasvir segmentatsiyasi",
+   "коррозия мостов",
+   "bridge inspection",
+   "multitask learning"
+  ],
+  "abs": "Preprint (arXiv 2209.02190, prepared for Transportation Research Record, 2022) proposing a multitask network that simultaneously identifies steel-girder bridge elements and segments corrosion in inspection photos. On a dataset of 145 images with six element classes, it improved mIoU by 2.59% for element parsing and 1.65% for corrosion segmentation over single-task networks.",
+  "link": "https://arxiv.org/pdf/2209.02190",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Ko‘prik ko‘rigi tasvirlarida elementlarni ajratish va nuqsonlarni segmentlash uchun ko‘p vazifali chuqur o‘qitish modeli",
+    "ab": "Model bir vaqtning o‘zida ko‘prik fotosuratidagi po‘lat to‘sin elementlarini aniqlaydi va ulardagi korroziyani belgilaydi; 145 ta tasvirda element aniqlash aniqligi (mIoU) 2,59%, korroziya segmentatsiyasi 1,65% ga oshgan. Nuqson qaysi elementda joylashganini avtomatik ko‘rsatish ko‘prik ko‘rigi hisobotlarini tezlashtiradi — O‘zbekistonda po‘lat ko‘priklar va yo‘l o‘tkazgichlarni raqamli ko‘rikdan o‘tkazishda qo‘llasa bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222525,
+  "updatedAt": 1798777222525
+ },
+ {
+  "id": "a20270101-21",
+  "ident": "YR-20270101-21",
+  "title": "実測データに基づく損傷の深層化を考慮した高速道路舗装マネジメントに関する研究",
+  "authors": [
+   "中村 和博 (Nakamura Kazuhiro)"
+  ],
+  "org": "Osaka universiteti (Yaponiya)",
+  "cat": "thesis",
+  "year": 2024,
+  "lang": "ja",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "ekspress yo‘l qoplamasi",
+   "qoplama boshqaruvi",
+   "shikastlanish chuqurlashuvi",
+   "управление покрытиями",
+   "pavement management",
+   "expressway"
+  ],
+  "abs": "Doctoral dissertation (Osaka University, Graduate School of Engineering, June 2024) on expressway pavement management that accounts for damage propagating into deeper layers, based on NEXCO West survey and inspection data. It shows that a section with a 21 cm asphalt layer developed pumping and local deformation while a 30 cm section needed no repair, and it develops deflection-based evaluation and life estimates linking asphalt thickness to expected service life.",
+  "link": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/98801/34617_Dissertation.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Haqiqiy o‘lchov ma’lumotlari asosida shikastlanishning chuqur qatlamlarga tarqalishini hisobga olgan ekspress yo‘l qoplamalarini boshqarish (doktorlik dissertatsiyasi)",
+    "ab": "Osaka universitetida 2024-yilda himoya qilingan doktorlik dissertatsiyasi NEXCO West ekspress yo‘llarining ko‘rik ma’lumotlarini bog‘lab, qoplama shikastlanishi yuza qatlamdan pastki qatlamlarga qanday o‘tishini o‘rganadi: 21 sm asfalt qatlamli uchastkada suv “nasos” effekti va mahalliy deformatsiya yuzaga kelgan, 30 sm li uchastkada esa ta’mir talab qilinmagan. Muallif egilish (deflektsiya) o‘lchovlari asosida baholash va asfalt qalinligi bilan xizmat muddatini bog‘lovchi hisoblarni taklif etadi. O‘zbekistonning og‘ir yuk tashiladigan magistrallarida qoplama qalinligini va kapital ta’mir vaqtini asoslashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222526,
+  "updatedAt": 1798777222526
+ },
+ {
+  "id": "a20270101-22",
+  "ident": "YR-20270101-22",
+  "title": "Experimental Study of Thermal and Mechanical Properties of Hydrated Lime Asphalt Concrete and Numerical Modelling of Constructed Pavement Performance",
+  "authors": [
+   "Azedin A. Ibrik Hashem Al Ashaibi"
+  ],
+  "org": "Salford universiteti (Buyuk Britaniya)",
+  "cat": "thesis",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "dissertatsiya",
+   "gidratlangan ohak",
+   "asfaltbeton",
+   "issiqlik xossalari",
+   "гашёная известь",
+   "hydrated lime",
+   "thermal properties"
+  ],
+  "abs": "PhD thesis (University of Salford, April 2023). Replacing 2.5% of limestone filler with hydrated lime raised thermal conductivity by 27%, 7% and 17% and specific heat by 25%, 6% and 16% for wearing, binder and base courses. Numerical modelling showed about 1.5% less surface deformation and 39% lower stress under traffic alone, while winter thermal effects raised peak tensile stress by 26%; overall the lime mix improved deformation resistance and fatigue life.",
+  "link": "https://salford-repository.worktribe.com/OutputFile/1776450",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Gidratlangan ohakli asfaltbetonning issiqlik va mexanik xossalarini tajribaviy o‘rganish hamda qoplama ishlashini sonli modellashtirish (PhD dissertatsiya)",
+    "ab": "Salford universitetida 2023-yilda himoya qilingan PhD dissertatsiya: ohaktosh mineral kukunining 2,5% ini gidratlangan ohak bilan almashtirish yuza, oraliq va asos qatlamlarida issiqlik o‘tkazuvchanlikni 27%, 7% va 17%, solishtirma issiqlik sig‘imini 25%, 6% va 16% ga oshirgan. Modellashtirish transport yuki ostida deformatsiya ~1,5% va kuchlanish 39% kamayishini, ammo qishki harorat ta’sirida cho‘zuvchi kuchlanish 26% oshishini ko‘rsatgan; umuman ohakli aralashma izga va charchashga chidamliroq. O‘zbekistonda issiq yoz va sovuq qish sharoitida bitumning tosh bilan yopishishini yaxshilash uchun ohak qo‘shimchasini qo‘llashni asoslashda foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798777222527,
+  "updatedAt": 1798777222527
  }
 ]
