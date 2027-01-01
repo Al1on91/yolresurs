@@ -85766,5 +85766,44 @@
   "fileSize": 0,
   "createdAt": 1798777222527,
   "updatedAt": 1798777222527
+ },
+ {
+  "id": "a20270101-23",
+  "ident": "YR-20270101-23",
+  "title": "Safety Effects of Full-Length Retroreflective Posts For In-Curve Horizontal Alignment Signs",
+  "authors": [
+   "FHWA"
+  ],
+  "org": "FHWA (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "egri yo‘l",
+   "yo‘l belgilari",
+   "qaytaruvchi ustunlar",
+   "xavfsizlik",
+   "avariyalar",
+   "crash modification factor",
+   "retroreflective posts",
+   "curve safety"
+  ],
+  "abs": "FHWA TechBrief (December 2026) summarizing an Empirical Bayes before-after study of 237 treated curves and 894 reference curves in Pennsylvania and Texas. Combined results show about 18% fewer total crashes (CMF 0.82), 27% fewer fatal and injury crashes and 34% fewer nighttime crashes, with a benefit-cost ratio of 10.1. The Pennsylvania result alone was not statistically significant and sample size is named as the main limitation.",
+  "link": "https://highways.dot.gov/sites/fhwa.dot.gov/files/FHWA-HRT-27-049.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Egri yo‘l qismlaridagi ogohlantiruvchi belgilar uchun to‘liq uzunlikdagi qaytaruvchi ustunlarning xavfsizlikka ta’siri",
+    "ab": "FHWA qisqa texnik hisoboti (2026-yil dekabr) Pensilvaniya va Texasdagi 237 ta ishlov berilgan va 894 ta nazorat egri yo‘l qismida Empirical Bayes usulida «oldin-keyin» tahlilini umumlashtiradi. Umumiy natijada jami avariyalar taxminan 18% (CMF 0,82), o‘lim va jarohatli avariyalar 27%, tungi avariyalar 34% kamaygan; foyda-xarajat nisbati 10,1. Faqat Pensilvaniya bo‘yicha natija statistik ahamiyatli emas, asosiy cheklov — tanlanma hajmi. O‘zbekiston uchun egri qismlarda, ayniqsa tungi xavfsizlikni oshirishda arzon va samarali chora sifatida muhim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798797382437,
+  "updatedAt": 1798797382437
  }
 ]
