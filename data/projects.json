@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2027-01-01",
  "note": "Xaritadagi belgilar loyiha hududini taxminiy ko‘rsatadi (tuman yoki shahar markazi bo‘yicha); aniq trassa loyiha hujjatlarida.",
  "items": [
   {
@@ -263,7 +263,7 @@
    "len": "29 km (25 + 4 km)",
    "cost": "—",
    "years": "2024–",
-   "desc": "To‘liq sement-beton qoplama (250 mm). Qurilish 2024-yil sentabr–oktabrda boshlangan.",
+   "desc": "To‘liq sement-beton qoplama (250 mm). Qurilish 2024-yil sentabr–oktabrda boshlangan. Qo‘mita ma’lumotiga ko‘ra (22.12.2026), 673–698 km uchastkada qoplama ishlari yakunlangan.",
    "pts": [
     [
      42.95,
@@ -274,19 +274,23 @@
     {
      "t": "Avtomobil yo‘llari qo‘mitasi — ekologik monitoring hisoboti",
      "u": "https://gov.uz/en/uzavtoyul/sections/view/101019"
+    },
+    {
+     "t": "UzA — Avtomobil yo‘llari qo‘mitasi brifingi, 22.12.2026",
+     "u": "https://uza.uz/oz/posts/toshkent-andijon-pulli-avtomobil-yoli-tenderi-yakunlanadi-yangi-loyihalar-moliyalashtiriladi_962744"
     }
    ]
   },
   {
    "id": "kk-aiib",
-   "st": "tender",
+   "st": "construction",
    "fin": "AIIB",
    "title": "Qoraqalpog‘iston va Xorazm mahalliy yo‘llar tarmog‘ini rekonstruksiya qilish",
    "region": "Xorazm (188 km), Qoraqalpog‘iston (328,1 km)",
    "len": "516,1 km",
    "cost": "173,47 mln AQSh dollari (AIIB)",
    "years": "2025–2029",
-   "desc": "23 tumanda mahalliy yo‘llar. 1-bosqich — Xorazm (71,1 mln $ qarz shartnomasi imzolangan), 2-bosqich — Qoraqalpog‘iston. Raqamli geofazoviy platforma ham yaratiladi. 2-bosqich bo‘yicha KKLRNP-CW-02-2 (2-lot, 83 km: Kegeyli, Chimboy, Nukus, Taxtako‘pir, Qorao‘zak) shartnomasi «Asilbek Fayz» MChJ va Yüksel İnşaat konsorsiumiga berildi — 24,53 mln $, qurilish muddati 1095 kun.",
+   "desc": "23 tumanda mahalliy yo‘llar. 1-bosqich — Xorazm (71,1 mln $ qarz shartnomasi imzolangan), 2-bosqich — Qoraqalpog‘iston. Raqamli geofazoviy platforma ham yaratiladi. 2-bosqich bo‘yicha KKLRNP-CW-02-2 (2-lot, 83 km: Kegeyli, Chimboy, Nukus, Taxtako‘pir, Qorao‘zak) shartnomasi «Asilbek Fayz» MChJ va Yüksel İnşaat konsorsiumiga berildi — 24,53 mln $, qurilish muddati 1095 kun. Qo‘mita 22.12.2026 dagi brifingda 516 km mahalliy yo‘llar bo‘yicha pudratchilar bilan shartnomalar imzolanib, qurilish ishlari boshlanganini ma’lum qildi.",
    "pts": [
     [
      41.55,
@@ -309,6 +313,10 @@
     {
      "t": "AIIB — KKLRNP-CW-02-2 shartnomasi berilgani haqida e’lon",
      "u": "https://www.aiib.org/en/projects/details/2026/_download/Uzbekistan/Karakalpakstan-and-Khorezm-Local-Roads-Network-Rehabilitation-ProjectKKLRNP-CW-02-2_Contract_AwardGoods_Works_NCS.pdf"
+    },
+    {
+     "t": "UzA — Avtomobil yo‘llari qo‘mitasi brifingi, 22.12.2026",
+     "u": "https://uza.uz/oz/posts/toshkent-andijon-pulli-avtomobil-yoli-tenderi-yakunlanadi-yangi-loyihalar-moliyalashtiriladi_962744"
     }
    ]
   },

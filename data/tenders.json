@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-18",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "id": "rrrsp-cw13-rb",
+   "kind": "tender",
+   "title": "Qoraqalpog‘iston qishloq yo‘llarini tiklash va natijaga asoslangan saqlash (4 lot, qayta tender)",
+   "ref": "RRRSP-CW13 (qayta tender)",
+   "org": "Avtomobil yo‘llari qo‘mitasi («Avtoyo‘linvest» agentligi)",
+   "fin": "OTB (4426-UZB)",
+   "deadline": "2027-01-20",
+   "issued": "2026-12-23",
+   "desc": "Qayta tender: Qoraqalpog‘iston Respublikasidagi qishloq yo‘llari (1-lot 17,46 km, 2-lot 18,99 km, 3-lot 7,58 km, 4-lot 18,36 km) tiklanadi va natijaga asoslangan saqlanadi. Takliflar 20.01.2027 soat 15:00 gacha (Toshkent vaqti); qayta ko‘rilgan malaka talablari bo‘yicha tender oldi uchrashuvi 06.01.2027.",
+   "u": "https://www.adb.org/node/1201491"
+  },
   {
    "id": "rrrsp-w07",
    "kind": "tender",
