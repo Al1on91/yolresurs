@@ -85805,5 +85805,870 @@
   "fileSize": 0,
   "createdAt": 1798797382437,
   "updatedAt": 1798797382437
+ },
+ {
+  "id": "a20270102-01",
+  "ident": "YR-20270102-01",
+  "title": "Sustainable Transport Infrastructure: Road Asset Management in the CAREC Region (ADBI Working Paper 1437)",
+  "authors": [
+   "Dildar Zakir",
+   "Ian Greenwood",
+   "Ayoob Ayoobi"
+  ],
+  "org": "ADBI / ADB (xalqaro)",
+  "cat": "report",
+  "year": 2024,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l aktivlarini boshqarish",
+   "CAREC",
+   "Markaziy Osiyo",
+   "управление дорожными активами",
+   "road asset management",
+   "climate resilience"
+  ],
+  "abs": "ADBI working paper reporting road asset management maturity self-assessments on 17 aspects of practice in CAREC countries, validated in four of them. Best regional practice on individual aspects is acceptable, but results vary widely between and within countries; the paper proposes policies for a more sustainable and climate-resilient road network.",
+  "link": "https://www.adb.org/publications/sustainable-transport-infrastructure-road-asset-management-in-the-carec-region",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Barqaror transport infratuzilmasi: CAREC mintaqasida yo‘l aktivlarini boshqarish (ADBI ishchi hujjati 1437)",
+    "ab": "Osiyo taraqqiyot banki instituti CAREC davlatlarida (Ozarbayjon, Xitoy, Gruziya, Qozog‘iston, Qirg‘iziston, Pokiston, Tojikiston) yo‘l aktivlarini boshqarishning 17 jihati bo‘yicha yetuklik darajasini baholagan. Natijalar davlatlar orasida ham, bitta davlat ichida ham keskin farq qiladi; hujjat iqlimga moslashuvda aktivlarni boshqarishning rolini va tarmoqni barqaror qilish siyosatlarini taklif etadi. O‘zbekiston bahoga kirmagan, lekin qo‘shni davlatlar bilan bir xil metodika O‘zbekiston yo‘llari uchun o‘z-o‘zini baholash va ta’mirlash byudjetini rejalashtirishda tayyor namuna bo‘ladi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060108,
+  "updatedAt": 1798864060108
+ },
+ {
+  "id": "a20270102-02",
+  "ident": "YR-20270102-02",
+  "title": "CAREC Road Crash Investigation Manual",
+  "authors": [
+   "Asian Development Bank"
+  ],
+  "org": "ADB / CAREC (xalqaro)",
+  "cat": "guide",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yo‘l-transport hodisasi",
+   "avariyalarni tergov qilish",
+   "yo‘l xavfsizligi",
+   "CAREC",
+   "расследование ДТП",
+   "road crash investigation"
+  ],
+  "abs": "ADB manual (March 2025, 94 pp., CC BY 3.0 IGO) on improving the collection, investigation and analysis of road crash data in the 11 CAREC countries, including Uzbekistan. It notes that fatal and serious crashes cost countries up to 5% of GDP and recommends clear crash reporting and maintained road safety databases to guide education, enforcement and engineering measures.",
+  "link": "https://www.adb.org/publications/carec-road-crash-investigation-manual",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CAREC: yo‘l-transport hodisalarini tergov qilish bo‘yicha qo‘llanma",
+    "ab": "OTB 2025-yil martida chiqargan 94 sahifalik bepul qo‘llanma CAREC dasturining 11 davlatida, jumladan O‘zbekistonda, YTH ma’lumotlarini yig‘ish, tergov qilish, tahlil qilish va hisobot berish tartibini bayon qiladi. Unda o‘lim va og‘ir jarohat bilan tugagan avariyalar mamlakatlarga YaIMning 5 foizigacha zarar keltirishi qayd etilgan va yagona avariya ma’lumotlar bazasini yuritish tavsiya qilinadi. O‘zbekiston yo‘llarida “xavfli uchastkalar”ni aniqlash va muhandislik choralarini asoslash uchun bevosita foydali hujjat."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060109,
+  "updatedAt": 1798864060109
+ },
+ {
+  "id": "a20270102-03",
+  "ident": "YR-20270102-03",
+  "title": "CAREC Road Subsector Overview and Updates (2026)",
+  "authors": [
+   "Woo-Hyun Kwon (ADB)"
+  ],
+  "org": "CAREC / ADB (xalqaro)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "CAREC",
+   "yo‘l sektori",
+   "investitsiya",
+   "O‘zbekiston",
+   "дорожный сектор",
+   "road investment",
+   "road working group"
+  ],
+  "abs": "ADB presentation on the CAREC road subsector: transport makes up 68.1% of cumulative CAREC investment (about USD 39.5 billion, 2001–2025), with roads taking 85–95% of it. In 2025 six road projects worth USD 2.45 billion were approved, including Uzbekistan’s CAREC Road Corridor 2 Resilience and Modernization Project (USD 233.1 million); a CAREC Road Working Group was set up in March 2026 with priorities in asset management, safety, green and smart roads.",
+  "link": "https://carecprogram.org/uploads/S2C2_1-Road_Subsector_Update_2026.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "CAREC yo‘l sektori: umumiy sharh va yangiliklar (2026)",
+    "ab": "OTB taqdimotiga ko‘ra, 2001–2025-yillarda CAREC investitsiyalarining 68,1 foizi (taxminan 39,5 mlrd dollar) transportga to‘g‘ri kelgan, uning 85–95 foizi yo‘llarga sarflangan. 2025-yilda 2,45 mlrd dollarlik 6 ta yo‘l loyihasi tasdiqlangan, ulardan biri — O‘zbekistondagi “CAREC 2-yo‘lagi barqarorligi va modernizatsiyasi” loyihasi (233,1 mln dollar). 2026-yil martida tuzilgan CAREC yo‘l ishchi guruhining uch yillik rejasi aktivlarni boshqarish, xavfsizlik, “yashil” va “aqlli” yo‘llarga qaratilgan — bu O‘zbekiston yo‘l tashkilotlari uchun hamkorlik yo‘nalishlarini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060110,
+  "updatedAt": 1798864060110
+ },
+ {
+  "id": "a20270102-04",
+  "ident": "YR-20270102-04",
+  "title": "Comparing transport infrastructure investment policies around the globe (ITF Statistics Brief)",
+  "authors": [
+   "International Transport Forum"
+  ],
+  "org": "ITF / OECD (xalqaro)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "transport investitsiyalari",
+   "statistika",
+   "yo‘l va temir yo‘l",
+   "инвестиции в инфраструктуру",
+   "infrastructure investment",
+   "ITF"
+  ],
+  "abs": "ITF statistics brief (July 2023, data to 2021) comparing transport infrastructure investment across countries. Road spending still dominates, with only six countries putting more than half into rail; the brief finds no significant Covid-19 effect on investment in 2019–2021 and notes major highway investment in Central Asian Belt and Road countries, with Uzbekistan shown in its charts.",
+  "link": "https://www.itf-oecd.org/sites/default/files/compare-transport-infrastructure-investment-statistics-brief.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Dunyo bo‘yicha transport infratuzilmasiga investitsiya siyosatlarini taqqoslash (ITF statistik sharhi)",
+    "ab": "Xalqaro transport forumi 2021-yilgacha bo‘lgan ma’lumotlar asosida davlatlarning transport investitsiyalarini solishtiradi: aksariyat mamlakatlarda yo‘llarga sarf hali ham ustun, faqat 6 davlat mablag‘ning yarmidan ko‘pini temir yo‘lga yo‘naltiradi. Covid-19 2019–2021-yillarda investitsiyalarga sezilarli ta’sir qilmagani, Markaziy Osiyoning “Bir makon – bir yo‘l” davlatlarida eskirgan infratuzilma katta avtomagistral investitsiyalariga turtki bergani ta’kidlanadi. O‘zbekiston grafiklarda aks etgan — yo‘l byudjetini xalqaro darajada taqqoslash uchun foydali manba."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060111,
+  "updatedAt": 1798864060111
+ },
+ {
+  "id": "a20270102-05",
+  "ident": "YR-20270102-05",
+  "title": "Evaluation of the Self-Healing Capacity of Asphalt Concrete with Polymer Capsules Containing Rejuvenator Under Various Cyclic Load Conditions",
+  "authors": [
+   "Pei Wan",
+   "Zirong Ma",
+   "Zhiming Lin",
+   "Xing Gong",
+   "et al."
+  ],
+  "org": "Fujian transport ilmiy-tadqiqot instituti / Wuhan texnologiya universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘z-o‘zini tiklovchi asfalt",
+   "kapsulalar",
+   "rejuvenator",
+   "самовосстанавливающийся асфальтобетон",
+   "self-healing asphalt",
+   "cyclic loading"
+  ],
+  "abs": "Open-access Materials (MDPI) article testing asphalt concrete with polymer capsules that release a rejuvenator under repeated traffic loading. The healing ratio reached 75% after 128,000 load cycles at 0.7 MPa and 1 Hz, and rejuvenator release rose from 49.5% to 61.5% when pressure increased from 0.7 to 1.4 MPa; healing improved with more cycles and higher pressure but fell at higher load frequency.",
+  "link": "https://www.mdpi.com/1996-1944/18/22/5201",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Siklik yuklamalar ostida rejuvenatorli polimer kapsulalar qo‘shilgan asfaltbetonning o‘z-o‘zini tiklash qobiliyati",
+    "ab": "Asfaltbetonga ichida bitumni “yoshartiruvchi” modda (rejuvenator) bo‘lgan polimer kapsulalar qo‘shiladi: g‘ildirak bosimi ostida kapsulalar yorilib, mikro-yoriqlarni bitum bilan to‘ldiradi. 0,7 MPa va 1 Hz da 128 ming yuklash siklidan keyin tiklanish darajasi 75 foizga yetgan, bosim 1,4 MPa ga oshganda rejuvenator chiqishi 49,5 dan 61,5 foizga ko‘tarilgan. Og‘ir yuk mashinalari ko‘p va bitum tez eskiradigan O‘zbekiston yo‘llarida qoplama xizmat muddatini uzaytirish uchun istiqbolli yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060112,
+  "updatedAt": 1798864060112
+ },
+ {
+  "id": "a20270102-06",
+  "ident": "YR-20270102-06",
+  "title": "Development and optimization of sustainable asphalt self-healing systems for SMA mix",
+  "authors": [
+   "Shi Xu",
+   "Amir Tabaković",
+   "Alan Lynch",
+   "Erik Schlangen",
+   "et al."
+  ],
+  "org": "TU Delft / Transport Infrastructure Ireland (Niderlandiya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "o‘z-o‘zini tiklovchi asfalt",
+   "SMA",
+   "induksion qizdirish",
+   "альгинатные капсулы",
+   "self-healing",
+   "induction heating",
+   "steel fibres"
+  ],
+  "abs": "Open-access article (Construction and Building Materials, vol. 492, 2025) comparing four self-healing systems for stone mastic asphalt: alginate capsules, conductive capsules, induction heating with steel fibres, and a hybrid. Capsules reduced strength, stiffness and high-temperature stability while steel fibres improved them; induction and hybrid systems kept a healing index above 60% over eight bending–healing cycles.",
+  "link": "https://repository.tudelft.nl/record/uuid:28a9929f-638f-40fb-aa39-d6bc04412505",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "SMA aralashmasi uchun barqaror o‘z-o‘zini tiklovchi asfalt tizimlarini ishlab chiqish va optimallashtirish",
+    "ab": "TU Delft va Irlandiya yo‘l agentligi shchebyon-mastikali asfalt (SMA) uchun to‘rt xil “o‘zini davolash” usulini solishtirgan: alginat kapsulalar, elektr o‘tkazuvchi kapsulalar, po‘lat tola + induksion qizdirish va gibrid usul. Kapsulalar mustahkamlik va issiqqa chidamlilikni pasaytirgan, po‘lat tolalar esa oshirgan; induksion va gibrid tizimlar 8 marta sindirish–tiklash siklida 60 foizdan yuqori tiklanishni saqlagan. Yozda qizib ketadigan O‘zbekiston qoplamalari uchun kapsula emas, induksion yoki gibrid yondashuv afzalroq ekanini ko‘rsatadi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060113,
+  "updatedAt": 1798864060113
+ },
+ {
+  "id": "a20270102-07",
+  "ident": "YR-20270102-07",
+  "title": "The Quest for Renewable Energy—Effects of Different Asphalt Mixes and Laboratory Loading on Piezoelectric Energy Harvesters",
+  "authors": [
+   "Lubinda F. Walubita",
+   "Abu N. M. Faruk",
+   "Jerome Helffrich",
+   "Samer Dessouky",
+   "et al."
+  ],
+  "org": "Texas A&M Transportation Institute (AQSh)",
+  "cat": "article",
+  "year": 2022,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "pyezoelektrik energiya",
+   "energiya yig‘ish",
+   "asfalt",
+   "пьезоэлектрический генератор",
+   "piezoelectric energy harvesting",
+   "smart pavement"
+  ],
+  "abs": "Open-access Energies (MDPI) article testing piezoelectric energy harvesters embedded in different asphalt mixes under laboratory loading (HWTT and UTM) at several temperatures. Output rose roughly linearly with applied stress (around 120 V but only about 13–14 mW at 20 °C), fell notably above 40 °C, and was not significantly affected by mix type; the authors see promise but call for refinement.",
+  "link": "https://www.mdpi.com/1996-1073/16/1/157",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Qayta tiklanuvchi energiya izlab: turli asfalt aralashmalari va laboratoriya yuklamasining pyezoelektrik energiya yig‘gichlarga ta’siri",
+    "ab": "Asfalt ichiga joylashtirilgan pyezoelektrik datchiklar g‘ildirak bosimidan elektr hosil qiladi. Laboratoriyada 20 °C da taxminan 120 V kuchlanish olingan, ammo quvvat atigi 13–14 mVt atrofida; harorat 40 °C dan oshganda chiqish sezilarli kamaygan, aralashma turi esa deyarli ta’sir qilmagan. Demak, issiq O‘zbekiston yozida bu texnologiya katta energiya bermaydi, lekin yo‘l bo‘yidagi datchik va belgilarni avtonom quvvatlash uchun sinab ko‘rish mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060114,
+  "updatedAt": 1798864060114
+ },
+ {
+  "id": "a20270102-08",
+  "ident": "YR-20270102-08",
+  "title": "A Pavement Piezoelectric Energy Harvester for Small Input Displacements",
+  "authors": [
+   "Bin Yin",
+   "Jiaming Wei",
+   "Xin Jiang",
+   "Yan Liu"
+  ],
+  "org": "Sidian universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "pyezoelektrik",
+   "yo‘l qoplamasi",
+   "energiya",
+   "пьезоэлектрик",
+   "piezoelectric harvester",
+   "pavement"
+  ],
+  "abs": "Open-access Micromachines (MDPI) article presenting a pavement piezoelectric harvester with an axially deformed beam that works at input displacements below 1 mm. At about 0.96 mm it produced 49.8 V peak-to-peak and up to 680 μW at a 370 kΩ load, a 356% voltage gain over a conventional bending cantilever.",
+  "link": "https://www.mdpi.com/2072-666X/14/2/292",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Kichik siljishlar uchun yo‘l qoplamasiga o‘rnatiladigan pyezoelektrik energiya yig‘gich",
+    "ab": "Qoplama 1 mm dan kam egilganda ham ishlaydigan, o‘qi bo‘yicha deformatsiyalanadigan balkali pyezo-generator taklif etilgan. 0,96 mm siljishda 49,8 V kuchlanish va 370 kOm yuklamada 680 mkVt quvvat olingan — oddiy konsol balkadan 356 foiz yuqori kuchlanish. Qattiq qoplamalarda ham energiya olish imkonini beradi; O‘zbekistonda yo‘l bo‘yi sensorlari, transport hisoblagichlari va yoritgich belgilar uchun kichik quvvat manbai sifatida qiziq."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060115,
+  "updatedAt": 1798864060115
+ },
+ {
+  "id": "a20270102-09",
+  "ident": "YR-20270102-09",
+  "title": "Preparation of long afterglow luminescent road marking coatings and its applicability simulation",
+  "authors": [
+   "Guojun Li",
+   "Ning Li",
+   "Yan Zhang",
+   "Jie Han",
+   "et al."
+  ],
+  "org": "Gansu transport investitsiya kompaniyasi (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "yorug‘lik to‘plovchi chiziqlar",
+   "yo‘l belgilari",
+   "tunnel",
+   "люминесцентная разметка",
+   "luminescent road marking",
+   "afterglow"
+  ],
+  "abs": "Open-access PLOS ONE article (2025) developing long-afterglow luminescent road-marking coatings. The optimal formulation (30% luminescent powder, 8% glass powder, 4% TiO2) glowed for about 9 hours, reached adhesion of 2.53 MPa against a 1.5 MPa requirement, and in a DIALux simulation raised average tunnel brightness by 22.3%.",
+  "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12435651/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Uzoq nurlanuvchi lyuminessent yo‘l chiziqlari qoplamasini tayyorlash va uni qo‘llashni modellashtirish",
+    "ab": "Kunduzi yorug‘lik to‘plab, kechasi 9 soatgacha nurlanadigan yo‘l chizig‘i bo‘yog‘i ishlab chiqilgan: 30 % lyuminofor kukuni, 8 % shisha kukuni va 4 % titan dioksidi. Yopishqoqligi 2,53 MPa (talab ≥1,5 MPa), tunnelda modellashtirishda o‘rtacha yorqinlik 22,3 foizga oshgan. Quyoshli kunlari ko‘p bo‘lgan O‘zbekistonda yoritilmagan qishloq va tog‘ yo‘llarida, tunnel kirishlarida tungi xavfsizlikni arzon oshirish vositasi bo‘lishi mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060116,
+  "updatedAt": 1798864060116
+ },
+ {
+  "id": "a20270102-10",
+  "ident": "YR-20270102-10",
+  "title": "Review of Bio-Stabilized Construction Materials (CMRC-26-02)",
+  "authors": [
+   "Ashley S. Carey",
+   "Isaac L. Howard",
+   "Wayne D. Hodo",
+   "Jesse D. Doyle"
+  ],
+  "org": "Mississippi State University / US Army ERDC (AQSh)",
+  "cat": "report",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "biostabilizatsiya",
+   "MICP",
+   "grunt mustahkamlash",
+   "бактериальная стабилизация",
+   "bio-stabilization",
+   "microbial calcite",
+   "soil improvement"
+  ],
+  "abs": "Mississippi State University report for the US Army ERDC (June 2026) reviewing 265 references on bio-stabilized construction materials, chiefly microbially induced calcite precipitation (MICP). Sporosarcina pasteurii is the dominant organism; the review compiles strength data for MICP-treated sands and compares them with traditionally stabilized materials and assesses erosion resistance and technology readiness.",
+  "link": "https://www.cee.msstate.edu/wp-content/uploads/Carey-et-al.-2026-CMRC-26-02.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Biologik usulda mustahkamlangan qurilish materiallari sharhi (CMRC-26-02)",
+    "ab": "AQSh armiyasi tadqiqot markazi buyurtmasi bilan 265 manba tahlil qilingan: bakteriyalar (asosan Sporosarcina pasteurii) yordamida grunt donalari orasida kalsit cho‘ktirish (MICP) orqali qumni sementsiz mustahkamlash. Sharhda MICP bilan ishlangan qumlarning mustahkamligi, shamol eroziyasiga chidamliligi va an’anaviy stabilizatsiya bilan taqqoslash ma’lumotlari jamlangan. Qumli cho‘l hududlari (Qizilqum, Orolbo‘yi) va shamol eroziyasi muammosi bor O‘zbekiston yo‘llari uchun sementni tejaydigan yangi yo‘nalish."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060117,
+  "updatedAt": 1798864060117
+ },
+ {
+  "id": "a20270102-11",
+  "ident": "YR-20270102-11",
+  "title": "Effect of Microbially Induced Calcium Carbonate Precipitation on Swelling and Performance Degradation of Expansive Soil",
+  "authors": [
+   "Bolin Jiang",
+   "Shanshan Wu",
+   "Feng Huang",
+   "Fuchuan Zhou",
+   "Xiaopeng Li"
+  ],
+  "org": "Chongqing muhandislik kolleji / Chongqing Jiaotong universiteti (Xitoy)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bo‘kuvchi grunt",
+   "MICP",
+   "yo‘l poyi",
+   "набухающий грунт",
+   "expansive soil",
+   "bio-cementation"
+  ],
+  "abs": "Open-access Applied Sciences (MDPI) article on treating expansive soil with MICP. Free swell fell 39.29% and unconfined swell 71%, while UCS rose from 0.24 to 1.18 MPa (+391.67%) and friction angle from 18.53° to 35.52°; wet–dry cycling still reduced UCS by up to 62.24%, with a 1 M cementation solution found optimal.",
+  "link": "https://www.mdpi.com/2076-3417/15/12/6570",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mikrobiologik kalsiy karbonat cho‘ktirishning bo‘kuvchi gruntning bo‘kishi va xossalari yomonlashuviga ta’siri",
+    "ab": "Bakteriyalar yordamida kalsit hosil qilish (MICP) bo‘kuvchi gil gruntda erkin bo‘kishni 39 foizga, cheklanmagan bo‘kishni 71 foizga kamaytirgan; siqilishdagi mustahkamlik 0,24 dan 1,18 MPa ga (deyarli 5 barobar) oshgan. Ammo namlanish–qurish sikllari mustahkamlikni 62 foizgacha pasaytirgan, ya’ni suv rejimini nazorat qilish zarur. O‘zbekistonda sug‘oriladigan hududlardagi gil va lyossli yo‘l poylari uchun sement va ohakka muqobil sifatida o‘rganishga arziydi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060118,
+  "updatedAt": 1798864060118
+ },
+ {
+  "id": "a20270102-12",
+  "ident": "YR-20270102-12",
+  "title": "One-Part Geopolymer for Stabilising Crushed Rock Road Base Material",
+  "authors": [
+   "Guilherme C. Camarini",
+   "Hayder H. Abdullah",
+   "Mohamed A. Shahin"
+  ],
+  "org": "Curtin universiteti (Avstraliya)",
+  "cat": "article",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "geopolimer",
+   "asos qatlami",
+   "chaqiq tosh",
+   "геополимер",
+   "geopolymer",
+   "road base",
+   "resilient modulus"
+  ],
+  "abs": "Open-access Geosciences (MDPI) article on stabilising crushed-rock road base with a one-part geopolymer (OPG). Resilient modulus rose from 1151 MPa at 1% OPG to 2165 MPa at 3%, UCS from about 2 to 11 MPa, and permanent strain after 30,000 cycles stayed below 0.05% at 2–3%; 2% OPG gave properties comparable to cement-bound materials.",
+  "link": "https://www.mdpi.com/2076-3263/15/4/122",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Chaqiq toshli yo‘l asosini bir komponentli geopolimer bilan mustahkamlash",
+    "ab": "Kul yoki shlak asosidagi, faqat suv qo‘shib ishlatiladigan “bir komponentli” geopolimer chaqiq tosh asosga 1–3 foiz qo‘shilgan. Elastik modul 1151 dan 2165 MPa gacha, siqilishdagi mustahkamlik ~2 dan ~11 MPa gacha oshgan; 2 foiz geopolimer portlandsement bilan mustahkamlangan asosga teng natija bergan. O‘zbekistondagi IES kuli va metallurgiya shlaklaridan foydalanib, sement sarfini va CO2 chiqindisini kamaytirish imkonini beradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060119,
+  "updatedAt": 1798864060119
+ },
+ {
+  "id": "a20270102-13",
+  "ident": "YR-20270102-13",
+  "title": "Integrating Additive Manufacturing with Accelerated Bridge Construction Techniques (IRISE-24-P23-01-01)",
+  "authors": [
+   "Amir Alavi",
+   "Wenyun Lu",
+   "Jianzhe Luo",
+   "Daeik Jang"
+  ],
+  "org": "University of Pittsburgh / PennDOT (AQSh)",
+  "cat": "report",
+  "year": 2023,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "3D bosma beton",
+   "tezkor ko‘prik qurilishi",
+   "ko‘prik",
+   "3D-печать бетона",
+   "3D concrete printing",
+   "accelerated bridge construction"
+  ],
+  "abs": "University of Pittsburgh IRISE report for PennDOT (December 2023) testing 3D-printed concrete (3DCP) elements for accelerated bridge construction. Beams with 3D-printed formwork and studs reached the highest tested flexural strength (2029.7 psi, versus 1687.1 psi for cast beams), and a 3DCP pier cap matched a cast one in capacity while taking roughly half the fabrication time.",
+  "link": "https://www.engineering.pitt.edu/contentassets/115147e446d84e63b816d88d7031bbc4/final_report_v4_1.5.24_abc-construction_final.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Additiv ishlab chiqarish (3D bosma)ni ko‘priklarni tezkor qurish usullari bilan birlashtirish",
+    "ab": "Pensilvaniya yo‘l departamenti buyurtmasi bilan 3D printerda bosilgan beton elementlar ko‘prik qurilishida sinalgan. 3D bosma qolip + ankerli balka eng yuqori egilishdagi mustahkamlikni ko‘rsatgan (2029,7 psi, quyma balkada 1687,1 psi), 3D bosma ustun boshi (rigel) quymaga teng yuk ko‘targan, lekin taxminan ikki barobar tez tayyorlangan. O‘zbekistonda kichik ko‘prik va suv o‘tkazgichlarni qisqa muddatda, qolip xarajatisiz qurish uchun kelajakdagi texnologiya."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060120,
+  "updatedAt": 1798864060120
+ },
+ {
+  "id": "a20270102-14",
+  "ident": "YR-20270102-14",
+  "title": "Deep Learning with LiDAR Point Cloud Data for Automatic Roadway Health Monitoring",
+  "authors": [
+   "Rafael Trinidad",
+   "Ardavan Sherafat",
+   "Hao Ji",
+   "Yongping Zhang",
+   "et al."
+  ],
+  "org": "Cal Poly Pomona / TBD UTC (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "LiDAR",
+   "chuqur o‘qitish",
+   "yo‘l holati monitoringi",
+   "облако точек",
+   "point cloud",
+   "deep learning",
+   "pavement monitoring"
+  ],
+  "abs": "Final report (2025) of the TBD National University Transportation Center (California State Polytechnic University, Pomona) presenting a cost-effective image-based framework that builds dense 3D point clouds and combines geometric modelling with deep learning to monitor pavement condition and traffic signs automatically.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/87064",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l holatini avtomatik monitoring qilish uchun LiDAR nuqtalar buluti va chuqur o‘qitish",
+    "ab": "AQSh universitet transport markazi hisobotida oddiy kamera tasvirlaridan zich 3D nuqtalar buluti qurib, geometrik modellash va neyron tarmoqlar yordamida qoplama nuqsonlari hamda yo‘l belgilarini avtomatik aniqlaydigan arzon tizim taklif etilgan. Qimmat lazer skanerlarsiz yo‘l diagnostikasini avtomatlashtirish imkonini beradi — O‘zbekistonning katta mahalliy yo‘llar tarmog‘ini cheklangan byudjet bilan muntazam kuzatish uchun mos."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060121,
+  "updatedAt": 1798864060121
+ },
+ {
+  "id": "a20270102-15",
+  "ident": "YR-20270102-15",
+  "title": "Roadside Asset Extraction from Mobile LiDAR Point Cloud (MTI Report 25-15)",
+  "authors": [
+   "Yushin Ahn",
+   "Riadh Munjy",
+   "Stephen Choi"
+  ],
+  "org": "Mineta Transportation Institute / San Jose State University (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "mobil LiDAR",
+   "yo‘l bo‘yi aktivlari",
+   "inventarizatsiya",
+   "мобильное лазерное сканирование",
+   "mobile LiDAR",
+   "asset inventory",
+   "PointNet"
+  ],
+  "abs": "Mineta Transportation Institute report 25-15 (August 2025) on extracting roadside assets from mobile LiDAR. A dataset of over 5.7 billion points in 68 LAS files was preprocessed, a PointNet-style classifier was trained on more than 500 million labelled points to separate ground from non-ground, and lane markings were modelled from elevation and reflectivity maps.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/86099",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mobil LiDAR nuqtalar bulutidan yo‘l bo‘yi aktivlarini ajratib olish",
+    "ab": "Kaliforniya tadqiqotida avtomobilga o‘rnatilgan lazer skanerdan olingan 5,7 mlrd nuqta qayta ishlangan; 500 mln dan ortiq belgilangan nuqtada o‘qitilgan neyron tarmoq yer sirti va boshqa obyektlarni ajratgan, yo‘l chiziqlari esa balandlik va aks ettirish xaritalaridan aniqlangan. Belgilar, to‘siqlar, ustunlar va chiziqlarni avtomatik inventarizatsiya qilish O‘zbekiston yo‘llarining raqamli pasportini tuzishni tezlashtiradi."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060122,
+  "updatedAt": 1798864060122
+ },
+ {
+  "id": "a20270102-16",
+  "ident": "YR-20270102-16",
+  "title": "Multi-Source Comprehensive Program to Assess, Monitor, and Report Retroreflectivity of Pavement Markings (UT-26.16)",
+  "authors": [
+   "Abbas Mohammadi",
+   "Juan C. Medina",
+   "Abbas Rashidi"
+  ],
+  "org": "University of Utah / UDOT (AQSh)",
+  "cat": "report",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "yo‘l chiziqlari",
+   "retroaks ettirish",
+   "sun’iy intellekt",
+   "световозвращение разметки",
+   "retroreflectivity",
+   "pavement markings",
+   "image analysis"
+  ],
+  "abs": "University of Utah report for UDOT (December 2025) combining images and other data sources with machine learning to assess pavement-marking retroreflectivity. Image-only models exceeded 84% test accuracy on most highways, fusion models exceeded 95% on some corridors, mile-level agreement reached up to 97%, and image-feature regression gave R² above 0.85.",
+  "link": "https://rosap.ntl.bts.gov/view/dot/92743/dot_92743_DS1.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Yo‘l chiziqlarining retroaks ettirish xususiyatini ko‘p manbali baholash, monitoring va hisobot dasturi",
+    "ab": "Yuta universiteti yo‘l chiziqlarining tunda yorug‘likni qaytarish darajasini maxsus asbobsiz, video tasvirlar va boshqa ma’lumotlarni sun’iy intellekt bilan tahlil qilib baholash usulini ishlab chiqqan. Faqat tasvir asosidagi modellar 84 foizdan yuqori, birlashtirilgan modellar ayrim yo‘llarda 95 foizdan yuqori aniqlikka erishgan, 1 milya bo‘yicha moslik 97 foizgacha. O‘zbekistonda chiziqlarni qachon yangilash kerakligini arzon aniqlash va tungi avariyalarni kamaytirish uchun foydali."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060123,
+  "updatedAt": 1798864060123
+ },
+ {
+  "id": "a20270102-17",
+  "ident": "YR-20270102-17",
+  "title": "AI-Driven Extraction of Road Geometry and Asset Inventory from Mobile LiDAR Point Clouds",
+  "authors": [
+   "Divya Priya Balasubramani",
+   "Zaffar Sadiq Mohamed-Ghouse",
+   "Sanjay Khanna Diwakar",
+   "Ravichandran Narayanan",
+   "Muthu Kumara Samy Sudharsan"
+  ],
+  "org": "Anna universiteti (Hindiston)",
+  "cat": "article",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "LiDAR",
+   "yo‘l geometriyasi",
+   "PointNet++",
+   "инвентаризация дорог",
+   "road geometry",
+   "asset inventory",
+   "ISPRS"
+  ],
+  "abs": "Open-access ISPRS Archives paper (XXV ISPRS Congress, 2026) applying a custom PointNet++ model to mobile LiDAR point clouds to segment roads, poles, vehicles, trees and buildings. It reached 0.86 mIoU and 92.4% overall accuracy, automatically extracted lane width, road length, crossings and pole heights, and cut manual processing time by 85% (from 40 to 6 hours per km).",
+  "link": "https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/627/2026/",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mobil LiDAR nuqtalar bulutidan sun’iy intellekt yordamida yo‘l geometriyasi va aktivlar inventarini ajratish",
+    "ab": "Hindistonlik olimlar PointNet++ neyron tarmog‘i bilan lazer skaner ma’lumotlarini yo‘l, ustun, avtomobil, daraxt va binolarga ajratgan: umumiy aniqlik 92,4 %, mIoU 0,86. Tizim bo‘lak kengligi, yo‘l uzunligi, piyodalar o‘tish joyi va ustun balandligini avtomatik o‘lchagan va qo‘lda ishlov vaqtini 85 foizga (1 km ga 40 soatdan 6 soatga) qisqartirgan. O‘zbekistonda yo‘llarni pasportlashtirish va raqamli egizak yaratish ishlarini tezlashtirish uchun amaliy yechim."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060124,
+  "updatedAt": 1798864060124
+ },
+ {
+  "id": "a20270102-18",
+  "ident": "YR-20270102-18",
+  "title": "Structural reliability updating through proof load testing: A Bayesian methodology applied to reinforced concrete road bridges and viaducts",
+  "authors": [
+   "R. de Vries"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik ishonchliligi",
+   "sinov yuklamasi",
+   "Bayes usuli",
+   "испытание мостов",
+   "proof load testing",
+   "reliability",
+   "reinforced concrete bridges"
+  ],
+  "abs": "Doctoral thesis, Delft University of Technology (defended 15 April 2026; promotors M.A.N. Hendriks and R.D.J.M. Steenbergen). It develops Bayesian reliability updating for reinforced concrete road bridges after proof load testing, showing that reliability rises substantially once a bridge survives the target load and that combining monitoring with laboratory data can reduce the required test loads; hierarchical models handle spatial correlation and test-vehicle choice.",
+  "link": "https://repository.tudelft.nl/record/uuid:c320dc73-b4b1-4642-8c7c-fc04adffd3fb",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Sinov yuklamasi orqali konstruktiv ishonchlilikni yangilash: temirbeton avtomobil ko‘priklari va estakadalariga qo‘llangan Bayes metodikasi",
+    "ab": "TU Delft doktorlik dissertatsiyasi (2026) eski temirbeton ko‘priklarni haqiqiy yuk bilan sinab, natijani Bayes statistikasi orqali ishonchlilik hisobiga kiritishni taklif etadi. Ko‘prik maqsadli yukni ko‘targanidan keyin uning ishonchliligi sezilarli oshadi; monitoring va laboratoriya ma’lumotlarini birlashtirish sinov yukini kamaytirish imkonini beradi. Sovet davridan qolgan va hujjatlari to‘liq bo‘lmagan O‘zbekiston ko‘priklarini buzmasdan, ekspluatatsiyada qoldirish yoki cheklash to‘g‘risida asosli qaror qabul qilish uchun muhim metodika."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060125,
+  "updatedAt": 1798864060125
+ },
+ {
+  "id": "a20270102-19",
+  "ident": "YR-20270102-19",
+  "title": "Fatigue behaviour of welded connections in steel orthotropic bridge decks: Experiments and assessments",
+  "authors": [
+   "W. Wu"
+  ],
+  "org": "TU Delft (Niderlandiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ortotrop plita",
+   "po‘lat ko‘prik",
+   "charchoq",
+   "ортотропная плита",
+   "orthotropic deck",
+   "fatigue",
+   "welded joints"
+  ],
+  "abs": "Doctoral thesis, Delft University of Technology (defended 28 April 2025; promotors M. Veljkovic and J. Maljaars). Using a full-scale 5.1 × 9.4 m orthotropic deck specimen and 19 small-scale specimens, it proposes six fatigue detail categories for 10–20 mm deck plates (two not in EN 1993-1-9), finds relatively high fatigue resistance, and shows linear elastic fracture mechanics predicts weld toe and root cracking well; results fed into TS 1993-1-901.",
+  "link": "https://repository.tudelft.nl/record/uuid:b7f7b552-2f18-407d-8fa0-2af271e40b86",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Po‘lat ortotrop ko‘prik plitalari payvand birikmalarining charchoqqa chidamliligi: tajribalar va baholash",
+    "ab": "TU Delft doktorlik dissertatsiyasi (2025): 5,1×9,4 m o‘lchamli haqiqiy ortotrop plita va 19 ta kichik namuna sinalgan. 10–20 mm plitalar uchun charchoq bo‘yicha 6 ta detal toifasi taklif qilingan (ikkitasi Evrokodda yo‘q), natijalar ikkinchi avlod Evrokodi TS 1993-1-901 ga kiritilgan. Og‘ir yuk mashinalari oqimi ko‘p bo‘lgan O‘zbekistondagi po‘lat va katta oraliqli ko‘priklarni loyihalash va ularning charchoq resursini baholashda qo‘llash mumkin."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060126,
+  "updatedAt": 1798864060126
+ },
+ {
+  "id": "a20270102-20",
+  "ident": "YR-20270102-20",
+  "title": "Remaining service life estimation of existing concrete bridges through probabilistic and reliability analyses",
+  "authors": [
+   "Silvia Sarmiento"
+  ],
+  "org": "Luleå texnologiya universiteti (Shvetsiya)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "en",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "ko‘prik qoldiq resursi",
+   "ishonchlilik",
+   "beton ko‘prik",
+   "остаточный ресурс мостов",
+   "remaining service life",
+   "reliability analysis"
+  ],
+  "abs": "Doctoral thesis at Luleå University of Technology (announced 26 February 2026; link is the university news page about the defence). It estimates the remaining service life of existing concrete bridges by calibrating finite element models with sensor measurements and load tests on a demolished prestressed road bridge and a purpose-built reinforced concrete test bridge, linked to reliability analyses with efficient computational methods for maintenance prioritisation.",
+  "link": "https://www.ltu.se/en/latest-news/news/news/2026-02-26-new-methods-for-estimating-the-remaining-service-life-of-concrete-bridges",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Mavjud beton ko‘priklarning qoldiq xizmat muddatini ehtimoliy va ishonchlilik tahlillari orqali baholash",
+    "ab": "Shvetsiyaning Luleå universitetida 2026-yilda himoya qilingan doktorlik dissertatsiyasi (havola universitetning himoya haqidagi xabariga olib boradi). Buzib tashlangan oldindan zo‘riqtirilgan ko‘prik va maxsus qurilgan sinov ko‘prigida datchik o‘lchovlari va yuk sinovlari bilan chekli elementlar modeli kalibrlanib, ishonchlilik tahliliga bog‘langan; hisob hajmini kamaytiruvchi samarali usullar ishlab chiqilgan. Eskirayotgan O‘zbekiston ko‘priklarini ta’mirlash navbatini ilmiy asosda belgilash uchun foydali yondashuv."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060127,
+  "updatedAt": 1798864060127
+ },
+ {
+  "id": "a20270102-21",
+  "ident": "YR-20270102-21",
+  "title": "Комплексная методика построения телематической автоматизированной информационно-управляющей системы доставки опасных грузов транспортными средствами",
+  "authors": [
+   "Тянь Хаотянь"
+  ],
+  "org": "Sankt-Peterburg kon universiteti (Rossiya)",
+  "cat": "thesis",
+  "year": 2025,
+  "lang": "ru",
+  "ftype": "PDF",
+  "pages": 0,
+  "kw": [
+   "xavfli yuklar",
+   "telematika",
+   "intellektual transport tizimlari",
+   "опасные грузы",
+   "телематика",
+   "ИТС",
+   "dangerous goods"
+  ],
+  "abs": "Автореферат диссертации на соискание учёной степени кандидата технических наук по специальности 2.9.8 «Интеллектуальные транспортные системы» (Санкт-Петербургский горный университет, совет ГУ.12, защита 25 июня 2025 г.). Предложена методика построения телематической системы управления перевозками опасных грузов автотранспортом: регрессионные модели связи параметров системы с безопасностью, метод выбора аппаратуры по критерию считывания QR-кода и оценка эффективности (по данным автора — рост пропускной способности около 20% и сокращение времени доставки около 20%).",
+  "link": "https://spmi.ru/sites/default/files/zashita/tyan_khaotyan_avtoreferat.pdf",
+  "intl": true,
+  "tr": {
+   "uz": {
+    "t": "Xavfli yuklarni avtotransportda tashishning telematik avtomatlashtirilgan axborot-boshqaruv tizimini qurish kompleks metodikasi",
+    "ab": "Sankt-Peterburg kon universitetida 2025-yilda himoya qilingan texnika fanlari nomzodi dissertatsiyasi (2.9.8 “Intellektual transport tizimlari”). Xavfli yuklar tashishni real vaqtda kuzatuvchi telematik tizim qurish metodikasi, QR-kod orqali yukni identifikatsiya qilish uskunasini tanlash usuli va samaradorlik baholari taklif etilgan; muallif hisobiga ko‘ra o‘tkazish qobiliyati ~20 % oshadi, yetkazish vaqti ~20 % qisqaradi. Tranzit yuk oqimi o‘sayotgan O‘zbekiston yo‘llarida neft mahsulotlari va kimyoviy yuklar tashish xavfsizligini nazorat qilish uchun dolzarb."
+   }
+  },
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060128,
+  "updatedAt": 1798864060128
+ },
+ {
+  "id": "a20270102-22",
+  "ident": "YR-20270102-22",
+  "title": "Bazalt va po‘lat tolalari bilan dispers armaturalangan egiluvchi temirbeton elementlarning deformatsiyalanuvchanligi, darzbardoshligi va mustahkamligi",
+  "authors": [
+   "Axmedov Akmaljon Rustamovich"
+  ],
+  "org": "Namangan davlat texnika universiteti (O‘zbekiston)",
+  "cat": "thesis",
+  "year": 2026,
+  "lang": "uz",
+  "ftype": "WEB",
+  "pages": 0,
+  "kw": [
+   "bazalt tola",
+   "po‘lat tola",
+   "dispers armaturalash",
+   "temirbeton",
+   "базальтовая фибра",
+   "fibre-reinforced concrete"
+  ],
+  "abs": "Texnika fanlari bo‘yicha falsafa doktori (PhD) dissertatsiyasi, ixtisoslik 05.09.01 “Qurilish konstruksiyalari, bino va inshootlar”; Namangan davlat texnika universiteti huzuridagi PhD.03/2025.27.12.T.15.04 raqamli ilmiy kengash, himoya 2026-yil 15-avgustga belgilangan. Ish bazalt va po‘lat tolalari bilan dispers armaturalangan egiluvchi temirbeton elementlarning deformatsiyalanuvchanligi, darzbardoshligi va mustahkamligini o‘rganadi; havola uza.uz dagi himoya e’loniga olib boradi (natijalar e’londa keltirilmagan).",
+  "link": "https://uza.uz/oz/posts/axmedov-akmaljon-rustamovichning-texnika-fanlari-boyicha-falsafa-doktori-phd-dissertatsiya-ishi-himoyasi-togrisida_891889",
+  "intl": false,
+  "tr": {},
+  "fileId": "",
+  "fileUrl": "",
+  "fileName": "",
+  "fileSize": 0,
+  "createdAt": 1798864060129,
+  "updatedAt": 1798864060129
  }
 ]
